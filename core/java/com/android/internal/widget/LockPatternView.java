@@ -566,6 +566,9 @@ public class LockPatternView extends View {
                         final ArrayList<Cell> pattern = mPattern;
                         final float radius = mSquareWidth * mDiameterFactor * 0.5f;
 
+                        if (pattern.isEmpty())
+                            return false;
+
                         Cell cell = pattern.get(patternSize - 1);
 
                         float startX = getCenterXForColumn(cell.column);
