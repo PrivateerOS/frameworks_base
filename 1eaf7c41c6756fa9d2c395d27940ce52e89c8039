@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "zb8ba7cb0645d9c34595310df42da17a7",
+        "filename": "core/java/android/webkit/CookieSyncManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1000773
+      },
+      "writtenOn": "2009-01-21T18:12:30Z",
+      "side": 1,
+      "message": "How about sync interval is 5 minutes.",
+      "revId": "1eaf7c41c6756fa9d2c395d27940ce52e89c8039",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "z6a36d8e13079c0e3cd1796bf4bcb5891",
+        "filename": "core/java/android/webkit/CookieSyncManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1000773
+      },
+      "writtenOn": "2009-01-21T18:12:30Z",
+      "side": 1,
+      "message": "WebViewClient.onPageFinished() or WebChromeClient.onProgressChanged() with progress is 100.",
+      "revId": "1eaf7c41c6756fa9d2c395d27940ce52e89c8039",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "zfb95e1e8ebcdcc0d8085e5f3b3cd9dc3",
+        "filename": "core/java/android/webkit/WebSettings.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 476,
+      "author": {
+        "id": 1000773
+      },
+      "writtenOn": "2009-01-21T18:12:30Z",
+      "side": 1,
+      "message": "Actually we want to deprecate the functionality in the webkit. So can we make it obsolete and do nothing?",
+      "revId": "1eaf7c41c6756fa9d2c395d27940ce52e89c8039",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
