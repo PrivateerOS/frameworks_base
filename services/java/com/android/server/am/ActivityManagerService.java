@@ -4723,10 +4723,10 @@ public final class ActivityManagerService extends ActivityManagerNative implemen
                     r.state = ActivityState.PAUSED;
                     completePauseLocked();
                 } else {
-                	EventLog.writeEvent(LOG_AM_FAILED_TO_PAUSE_ACTIVITY,
-                	        System.identityHashCode(r), r.shortComponentName, 
-                			mPausingActivity != null
-                			    ? mPausingActivity.shortComponentName : "(none)");
+                        EventLog.writeEvent(LOG_AM_FAILED_TO_PAUSE_ACTIVITY,
+                                System.identityHashCode(r), r.shortComponentName, 
+                                        mPausingActivity != null
+                                            ? mPausingActivity.shortComponentName : "(none)");
                 }
             }
         }
@@ -10420,19 +10420,22 @@ public final class ActivityManagerService extends ActivityManagerNative implemen
                 (ResolveInfo)nextReceiver;
 
             boolean skip = false;
-            int perm = checkComponentPermission(info.activityInfo.permission,
-                    r.callingPid, r.callingUid,
-                    info.activityInfo.exported
-                            ? -1 : info.activityInfo.applicationInfo.uid);
-            if (perm != PackageManager.PERMISSION_GRANTED) {
-                Log.w(TAG, "Permission Denial: broadcasting "
-                        + r.intent.toString()
-                        + " from " + r.callerPackage + " (pid=" + r.callingPid
-                        + ", uid=" + r.callingUid + ")"
-                        + " requires " + info.activityInfo.permission
-                        + " due to receiver " + info.activityInfo.packageName
-                        + "/" + info.activityInfo.name);
-                skip = true;
+            int perm;
+            if (info.activityInfo.permission != null) {
+                perm = checkComponentPermission(info.activityInfo.permission,
+                                                    r.callingPid, r.callingUid,
+                                                    info.activityInfo.exported
+                                                    ? -1 : info.activityInfo.applicationInfo.uid);
+                if (perm != PackageManager.PERMISSION_GRANTED) {
+                    Log.w(TAG, "Permission Denial: broadcasting "
+                          + r.intent.toString()
+                          + " from " + r.callerPackage + " (pid=" + r.callingPid
+                          + ", uid=" + r.callingUid + ")"
+                          + " requires " + info.activityInfo.permission
+                          + " due to receiver " + info.activityInfo.packageName
+                          + "/" + info.activityInfo.name);
+                    skip = true;
+                }
             }
             if (r.callingUid != Process.SYSTEM_UID &&
                 r.requiredPermission != null) {
