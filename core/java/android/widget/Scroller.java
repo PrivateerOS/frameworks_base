@@ -177,8 +177,8 @@ public class Scroller  {
             return false;
         }
 
-        int timePassed = (int)(AnimationUtils.currentAnimationTimeMillis() - mStartTime);
-    
+        final int timePassed = timePassed();
+
         if (timePassed < mDuration) {
             switch (mMode) {
             case SCROLL_MODE:
