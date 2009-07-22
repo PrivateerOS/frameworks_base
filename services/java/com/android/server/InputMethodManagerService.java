@@ -1517,16 +1517,20 @@ public class InputMethodManagerService extends IInputMethodManager.Stub
             mItems = new CharSequence[N];
             mIms = new InputMethodInfo[N];
     
-            int j = 0;
+            final Map<CharSequence, InputMethodInfo> imMap =
+                new TreeMap<CharSequence, InputMethodInfo>(Collator.getInstance());
+
             for (int i = 0; i < N; ++i) {
                 InputMethodInfo property = immis.get(i);
                 if (property == null) {
                     continue;
                 }
-                mItems[j] = property.loadLabel(pm);
-                mIms[j] = property;
-                j++;
+                imMap.put(property.loadLabel(pm), property);
             }
+
+            N = imMap.size();
+            mItems = imMap.keySet().toArray(new CharSequence[N]);
+            mIms = imMap.values().toArray(new InputMethodInfo[N]);
     
             int checkedItem = 0;
             for (int i = 0; i < N; ++i) {
