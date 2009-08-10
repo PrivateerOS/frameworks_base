@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAfX///+A\u003d",
+        "filename": "opengl/libs/hooks.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1001056
+      },
+      "writtenOn": "2009-08-10T22:13:50Z",
+      "side": 1,
+      "message": "This definition should be in the libc, not here. Moreover, it needs to be guarded as it works only on ARM targets.",
+      "revId": "f1250264f8796fd6897e0dc6a31f22b1a6259e04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAfX///98\u003d",
+        "filename": "opengl/libs/hooks.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1001056
+      },
+      "writtenOn": "2009-08-10T22:13:50Z",
+      "side": 1,
+      "message": "I do not understand why adding a barrier here fixes the problem, since this variable is only accessed from the same thread by definition (it\u0027s in the tls). No synchronization should be needed. Could explain why a memory barrier is needed on a TLS variable.",
+      "revId": "f1250264f8796fd6897e0dc6a31f22b1a6259e04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
