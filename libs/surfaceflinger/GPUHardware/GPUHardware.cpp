@@ -292,7 +292,7 @@ sp<MemoryHeapPmem::MemoryPmem> GPURegisterHeap::MemoryHeapRegs::createMemory(
     sp<GPUHandle> memory;
     sp<GPUHardware> gpu = mGPU.promote();
     if (heapID()>0 && gpu!=0) {
-#if HAVE_ANDROID_OS
+#if 0 && HAVE_ANDROID_OS
         /* this is where the GPU is powered on and the registers are mapped
          * in the client */
         //LOGD("ioctl(HW3D_GRANT_GPU)");
@@ -313,7 +313,7 @@ sp<MemoryHeapPmem::MemoryPmem> GPURegisterHeap::MemoryHeapRegs::createMemory(
 void GPURegisterHeap::MemoryHeapRegs::revoke() 
 {
     MemoryHeapPmem::revoke();
-#if HAVE_ANDROID_OS
+#if 0 && HAVE_ANDROID_OS
     if (heapID() > 0) {
         //LOGD("ioctl(HW3D_REVOKE_GPU)");
         int err = ioctl(heapID(), HW3D_REVOKE_GPU, base());
