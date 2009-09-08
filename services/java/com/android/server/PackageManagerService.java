@@ -1871,7 +1871,7 @@ class PackageManagerService extends IPackageManager.Stub {
             scanMode |= SCAN_FORWARD_LOCKED;
         }
         File resFile = destResourceFile;
-        if ((scanMode & SCAN_FORWARD_LOCKED) != 0) {
+        if (ps != null && (scanMode & SCAN_FORWARD_LOCKED) != 0) {
             resFile = getFwdLockedResource(ps.name);
         }
         // Note that we invoke the following method only if we are about to unpack an application
@@ -1966,6 +1966,11 @@ class PackageManagerService extends IPackageManager.Stub {
     private PackageParser.Package scanPackageLI(
         File scanFile, File destCodeFile, File destResourceFile,
         PackageParser.Package pkg, int parseFlags, int scanMode) {
+
+        if (destResourceFile == null) {
+            mLastScanError = PackageManager.INSTALL_FAILED_INVALID_APK;
+            return null;
+        }
 
         mScanningPath = scanFile;
         if (pkg == null) {
@@ -5521,7 +5526,7 @@ class PackageManagerService extends IPackageManager.Stub {
             this.codePath = codePath;
             this.codePathString = codePath.toString();
             this.resourcePath = resourcePath;
-            this.resourcePathString = resourcePath.toString();
+            this.resourcePathString = resourcePath == null ? null : resourcePath.toString();
             this.versionCode = pVersionCode;
         }
 
