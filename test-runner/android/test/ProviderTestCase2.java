@@ -63,7 +63,6 @@ public abstract class ProviderTestCase2<T extends ContentProvider> extends Andro
 
         mProvider = mProviderClass.newInstance();
         mProvider.attachInfo(mProviderContext, null);
-        assertNotNull(mProvider);
         mResolver.addProvider(mProviderAuthority, getProvider());
     }
 
