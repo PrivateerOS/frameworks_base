@@ -5115,7 +5115,8 @@ public final class ActivityManagerService extends ActivityManagerNative implemen
         
         for (i=mHistory.size()-1; i>=0; i--) {
             HistoryRecord r = (HistoryRecord)mHistory.get(i);
-            if (r.packageName.equals(name)) {
+            // check and do not finish home activity
+            if (r.packageName.equals(name) && !r.isHomeActivity) {
                 if (Config.LOGD) Log.d(
                     TAG, "  Force finishing activity "
                     + r.intent.getComponent().flattenToShortString());
