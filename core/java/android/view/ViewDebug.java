@@ -972,21 +972,30 @@ public class ViewDebug {
     private static boolean dumpViewWithProperties(Context context, View view,
             BufferedWriter out, int level) {
 
-        try {
-            for (int i = 0; i < level; i++) {
+        boolean dumpOk = false;
+
+        // Gaurd against null views passed to this function - may be
+        // due to thread race conditions or careless external usage
+        // of the viewGruop class.
+        if(view != null) {
+            try {
+                for (int i = 0; i < level; i++) {
+                    out.write(' ');
+                }
+
+                out.write(view.getClass().getName());
+                out.write('@');
+                out.write(Integer.toHexString(view.hashCode()));
                 out.write(' ');
+                dumpViewProperties(context, view, out);
+                out.newLine();
+                dumpOk = true;
+            } catch (IOException e) {
+                Log.w("View", "Error while dumping hierarchy tree");
             }
-            out.write(view.getClass().getName());
-            out.write('@');
-            out.write(Integer.toHexString(view.hashCode()));
-            out.write(' ');
-            dumpViewProperties(context, view, out);
-            out.newLine();
-        } catch (IOException e) {
-            Log.w("View", "Error while dumping hierarchy tree");
-            return false;
         }
-        return true;
+
+        return dumpOk;
     }
 
     private static Field[] getExportedPropertyFields(Class<?> klass) {
