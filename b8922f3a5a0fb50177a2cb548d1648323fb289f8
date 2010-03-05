@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAvX////c\u003d",
+        "filename": "core/java/android/widget/DatePicker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-03-05T16:42:20Z",
+      "side": 1,
+      "message": "This should be called only if year !\u003d mYear || mMonth !\u003d monthOfYear || mDay !\u003d dayOfMonth (and the test should be done before the assignments.) Not doing so could potentially cause loops in some apps.",
+      "revId": "b8922f3a5a0fb50177a2cb548d1648323fb289f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
