@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAwH///wQ\u003d",
+        "filename": "telephony/java/android/telephony/SmsMessage.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2010-03-26T00:53:55Z",
+      "side": 1,
+      "message": "Does this make sense for CDMA?  Or should it be defined in a GSM-specific file?  (eg, add com.android.internal.telephony.gsm.SmsMessage.isType0() method)",
+      "revId": "cf12d3f063f22d08a2011bbcf69f52cc3c381795",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
