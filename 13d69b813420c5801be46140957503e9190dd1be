@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAyX///fM\u003d",
+        "filename": "wifi/java/android/net/wifi/WifiConfiguration.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-05-10T20:37:25Z",
+      "side": 1,
+      "message": "If you add public fields you need to run make current-api, or mark these fields @hide.",
+      "revId": "13d69b813420c5801be46140957503e9190dd1be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
