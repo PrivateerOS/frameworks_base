@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAyn///sA\u003d",
+        "filename": "cmds/screenshot/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-05-11T23:29:25Z",
+      "side": 1,
+      "message": "A copyright notice would be helpful",
+      "revId": "3c484d9649eb577cf0dd20a4f5178982961ebaff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAyn///r8\u003d",
+        "filename": "cmds/screenshot/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-05-11T23:29:25Z",
+      "side": 1,
+      "message": "If this is considered a development tool and not a production tool, it should have LOCAL_MODULE_TAGS :\u003d eng",
+      "revId": "3c484d9649eb577cf0dd20a4f5178982961ebaff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAyn///sQ\u003d",
+        "filename": "cmds/screenshot/screenshot.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-05-11T23:29:25Z",
+      "side": 1,
+      "message": "Spurious whitespace",
+      "revId": "3c484d9649eb577cf0dd20a4f5178982961ebaff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAyn///sM\u003d",
+        "filename": "cmds/screenshot/screenshot.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-05-11T23:29:25Z",
+      "side": 1,
+      "message": "Trailing whitespace",
+      "revId": "3c484d9649eb577cf0dd20a4f5178982961ebaff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAyn///sE\u003d",
+        "filename": "cmds/screenshot/screenshot.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-05-11T23:29:25Z",
+      "side": 1,
+      "message": "Inconsistent style about whether the curly brace is on the same line as the if (not sure what the style guide is for C++, but I\u0027m sure it asks for consistency).",
+      "revId": "3c484d9649eb577cf0dd20a4f5178982961ebaff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
