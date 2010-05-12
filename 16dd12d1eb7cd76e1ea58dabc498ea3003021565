@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAyn///nc\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/AdnRecord.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1002951
+      },
+      "writtenOn": "2010-05-12T09:10:58Z",
+      "side": 1,
+      "message": "what if the alphaTag is null then? leads to NPE when doing the alphaTag.length test?",
+      "revId": "16dd12d1eb7cd76e1ea58dabc498ea3003021565",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
