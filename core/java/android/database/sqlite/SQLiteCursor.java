@@ -272,20 +272,30 @@ public class SQLiteCursor extends AbstractWindowedCursor {
     }
 
     private void fillWindow (int startPos) {
-        if (mWindow == null) {
-            // If there isn't a window set already it will only be accessed locally
-            mWindow = new CursorWindow(true /* the window is local only */);
-        } else {
+        if (mWindow != null) {
+            // The queryThreadLock must be taken before the database lock,
+            // to avoid deadlock with QueryThread
             mCursorState++;
-                queryThreadLock();
-                try {
-                    mWindow.clear();
-                } finally {
-                    queryThreadUnlock();
-                }
+            queryThreadLock();
         }
-        mWindow.setStartPosition(startPos);
-        mCount = mQuery.fillWindow(mWindow, mInitialRead, 0);
+        mDatabase.lock(); // Database lock must be taken to avoid calling mWindow.clear() on a window being
+                          // filled in another thread.
+        try {
+            if (mWindow == null) {
+                // If there isn't a window set already it will only be accessed locally
+                mWindow = new CursorWindow(true /* the window is local only */);
+            } else {
+                    try {
+                        mWindow.clear();
+                    } finally {
+                        queryThreadUnlock();
+                    }
+            }
+            mWindow.setStartPosition(startPos);
+            mCount = mQuery.fillWindow(mWindow, mInitialRead, 0);
+        } finally {
+            mDatabase.unlock();
+        }
         // return -1 means not finished
         if (mCount == NO_COUNT){
             mCount = startPos + mInitialRead;
