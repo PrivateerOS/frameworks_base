@@ -16,6 +16,24 @@
       "revId": "16dd12d1eb7cd76e1ea58dabc498ea3003021565",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAzH///3c\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/AdnRecord.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1003544
+      },
+      "writtenOn": "2010-05-14T02:24:20Z",
+      "side": 1,
+      "message": "I\u0027ll fix this.",
+      "parentUuid": "AAAAyn///nc\u003d",
+      "revId": "16dd12d1eb7cd76e1ea58dabc498ea3003021565",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
