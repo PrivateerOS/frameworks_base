@@ -564,8 +564,13 @@ public abstract class KeyInputQueue {
                         }
                         
                         // first crack at it
-                        send = preprocessEvent(di, ev);
-
+                        try {
+                            send = preprocessEvent(di, ev);
+                        }
+                        catch (Throwable e) {
+                            Log.w(TAG, "Event received before init ready");
+                            continue;
+                        }
                         if (ev.type == RawInputEvent.EV_KEY) {
                             di.mMetaKeysState = makeMetaState(ev.keycode,
                                     ev.value != 0, di.mMetaKeysState);
