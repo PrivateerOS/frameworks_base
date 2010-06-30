@@ -17,7 +17,11 @@
 package android.net;
 
 import java.net.InetAddress;
+import java.net.Inet4Address;
+import java.net.Inet6Address;
 import java.net.UnknownHostException;
+
+import android.util.Log;
 
 /**
  * Native methods for managing network interfaces.
@@ -25,17 +29,17 @@ import java.net.UnknownHostException;
  * {@hide}
  */
 public class NetworkUtils {
+
+    private static final String TAG = "NetworkUtils";
+
     /** Bring the named network interface up. */
     public native static int enableInterface(String interfaceName);
 
     /** Bring the named network interface down. */
     public native static int disableInterface(String interfaceName);
 
-    /** Add a route to the specified host via the named interface. */
-    public native static int addHostRoute(String interfaceName, int hostaddr);
-
-    /** Add a default route for the named interface. */
-    public native static int setDefaultRoute(String interfaceName, int gwayAddr);
+    /** Add a route to the specified host or gateway via the named interface. */
+    public native static int addRoute(String interfaceName, String addr, int prefixLength);
 
     /** Return the gateway address for the default route for the named interface. */
     public native static int getDefaultRoute(String interfaceName);
@@ -106,26 +110,64 @@ public class NetworkUtils {
         String interfaceName, int ipAddress, int netmask, int gateway, int dns1, int dns2);
 
     /**
-     * Look up a host name and return the result as an int. Works if the argument
-     * is an IP address in dot notation. Obviously, this can only be used for IPv4
-     * addresses.
-     * @param hostname the name of the host (or the IP address)
-     * @return the IP address as an {@code int} in network byte order
+     * Look up a host name and return the result as an InetAddress.
+     * This can only be used for IPv4 addresses.
+     * @param hostAddr is an Int corresponding to the IPv4 host name
+     * @return the IP address as an {@code InetAddress}, returns null if
+     * unable to lookup host address.
      */
-    public static int lookupHost(String hostname) {
+    public static InetAddress lookupHost(int hostAddress) {
         InetAddress inetAddress;
+        String hostName;
+
+        hostName = Integer.toString(0xff & hostAddress) + "." +
+            Integer.toString(0xff & (hostAddress >> 8)) + "." +
+            Integer.toString(0xff & (hostAddress >> 16)) + "." +
+            Integer.toString(0xff & (hostAddress >> 24));
+
         try {
-            inetAddress = InetAddress.getByName(hostname);
+            inetAddress = InetAddress.getByName(hostName);
         } catch (UnknownHostException e) {
-            return -1;
+            return null;
         }
-        byte[] addrBytes;
-        int addr;
-        addrBytes = inetAddress.getAddress();
-        addr = ((addrBytes[3] & 0xff) << 24)
-                | ((addrBytes[2] & 0xff) << 16)
-                | ((addrBytes[1] & 0xff) << 8)
-                |  (addrBytes[0] & 0xff);
-        return addr;
+
+        return inetAddress;
     }
+
+    /**
+     * Add a route to the specified host/gateway.
+     * @param interfaceName interface on which the route should be added
+     * @param address the IP address of the host/gateway to which the route is desired,
+     * @param prefixLength specifies default or host route, value=32/128 for IPv4/IPv6
+     * host route respectively and value=0 for default IPv4/IPv6 route to a gateway.
+     * @return {@code true} on success, {@code false} on failure
+     */
+    public static boolean addRoute(String interfaceName, InetAddress address, int prefixLength) {
+        String addressString = address.getHostAddress();
+        return addRoute(interfaceName, addressString, prefixLength) == 0;
+    }
+
+    /**
+     * Add a route to the specified host via the named interface.
+     * @param interfaceName interface on which the route should be added
+     * @param hostAddress the IP address to which the route is desired,
+     * @return {@code true} on success, {@code false} on failure
+     */
+    public static boolean addHostRoute(String interfaceName, InetAddress hostAddress) {
+        int prefixLength;
+        String address = hostAddress.getHostAddress();
+
+        if (hostAddress instanceof Inet4Address) {
+            prefixLength = 32;
+        } else if (hostAddress instanceof Inet6Address) {
+            prefixLength = 128;
+        } else {
+            Log.w(TAG, "addHostRoute failure: address is neither IPv4 nor IPv6" +
+                       "(" + address + ")");
+            return false;
+        }
+
+        return addRoute(interfaceName, address, prefixLength) == 0;
+    }
+
 }
