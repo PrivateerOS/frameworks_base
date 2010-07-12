@@ -235,13 +235,15 @@ public abstract class IccPhoneBookInterfaceManager extends IIccPhoneBook.Stub {
                     "Requires android.permission.READ_CONTACTS permission");
         }
 
-        efid = updateEfForIccType(efid);
-        if (DBG) logd("getAdnRecordsInEF: efid=" + efid);
+        int updatedEfid = updateEfForIccType(efid);
+        if (DBG) logd("getAdnRecordsInEF: efid=" + updatedEfid);
 
         synchronized(mLock) {
             checkThread();
             Message response = mBaseHandler.obtainMessage(EVENT_LOAD_DONE);
-            adnCache.requestLoadAllAdnLike(efid, adnCache.extensionEfForEf(efid), response);
+
+            adnCache.requestLoadAllAdnLike(updatedEfid, 
+                adnCache.extensionEfForEf(updatedEfid), response, efid);
             try {
                 mLock.wait();
             } catch (InterruptedException e) {

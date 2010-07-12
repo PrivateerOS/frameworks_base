@@ -285,7 +285,7 @@ public class UsimPhoneBookManager extends Handler implements IccConstants {
         if (fileIds == null || fileIds.isEmpty()) return;
 
         mAdnCache.requestLoadAllAdnLike(fileIds.get(USIM_EFADN_TAG),
-            fileIds.get(USIM_EFEXT1_TAG), obtainMessage(EVENT_USIM_ADN_LOAD_DONE));
+            fileIds.get(USIM_EFEXT1_TAG), obtainMessage(EVENT_USIM_ADN_LOAD_DONE), EF_PBR);
         try {
             mLock.wait();
         } catch (InterruptedException e) {
