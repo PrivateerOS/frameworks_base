@@ -40,6 +40,9 @@ public final class AdnRecordCache extends Handler implements IccConstants {
     SparseArray<ArrayList<AdnRecord>> adnLikeFiles
         = new SparseArray<ArrayList<AdnRecord>>();
 
+    // Indexed by EF ID. Stores the mapping between the EF ID asked for and the EF ID really read.
+    SparseArray<Integer> efidAliases = new SparseArray<Integer>();
+
     // People waiting for ADN-like files to be loaded
     SparseArray<ArrayList<Message>> adnLikeWaiters
         = new SparseArray<ArrayList<Message>>();
@@ -68,6 +71,7 @@ public final class AdnRecordCache extends Handler implements IccConstants {
      */
     public void reset() {
         adnLikeFiles.clear();
+        efidAliases.clear();
         mUsimPhoneBookManager.reset();
 
         clearWaiters();
@@ -100,6 +104,20 @@ public final class AdnRecordCache extends Handler implements IccConstants {
     public ArrayList<AdnRecord>
     getRecordsIfLoaded(int efid) {
         return adnLikeFiles.get(efid);
+    }
+
+    /**
+     * Looks for the EF ID under which the cache array has really been created.
+     */
+    private int getRealEfid(int efid) {
+        Integer realEfid = efidAliases.get(efid);
+        if (realEfid == null) return efid; // no indirection found
+
+        efid = realEfid.intValue();
+        realEfid = efidAliases.get(efid); // 2nd level of indirection?
+        if (realEfid != null) efid = realEfid.intValue();
+
+        return efid;
     }
 
     /**
@@ -186,7 +204,7 @@ public final class AdnRecordCache extends Handler implements IccConstants {
         }
 
         ArrayList<AdnRecord>  oldAdnList;
-        oldAdnList = getRecordsIfLoaded(efid);
+        oldAdnList = getRecordsIfLoaded(getRealEfid(efid));
 
         if (oldAdnList == null) {
             sendErrorResponse(response, "Adn list not exist for EF:" + efid);
@@ -228,14 +246,17 @@ public final class AdnRecordCache extends Handler implements IccConstants {
      * record
      */
     public void
-    requestLoadAllAdnLike (int efid, int extensionEf, Message response) {
+    requestLoadAllAdnLike (int efid, int extensionEf, Message response, int aliasEfid) {
         ArrayList<Message> waiters;
         ArrayList<AdnRecord> result;
 
-        if (efid == EF_PBR) {
+        if (aliasEfid != efid) {
+            efidAliases.put(aliasEfid, new Integer(efid));
+        }
+
+        result = getRecordsIfLoaded(getRealEfid(efid));
+        if (result == null && efid == EF_PBR) {
             result = mUsimPhoneBookManager.loadEfFilesFromUsim();
-        } else {
-            result = getRecordsIfLoaded(efid);
         }
 
         // Have we already loaded this efid?
@@ -330,7 +351,7 @@ public final class AdnRecordCache extends Handler implements IccConstants {
                 AdnRecord adn = (AdnRecord) (ar.userObj);
 
                 if (ar.exception == null) {
-                    adnLikeFiles.get(efid).set(index - 1, adn);
+                    adnLikeFiles.get(getRealEfid(efid)).set(index - 1, adn);
                 }
 
                 Message response = userWriteResponse.get(efid);
