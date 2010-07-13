@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA03///8w\u003d",
+        "filename": "core/java/android/net/http/Headers.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1000773
+      },
+      "writtenOn": "2010-07-13T18:04:09Z",
+      "side": 1,
+      "message": "Please use either \u0027,\u0027 or \", \".",
+      "revId": "9db0c56fdd2c4717a09e6ecfec6d23b5ff6435ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
