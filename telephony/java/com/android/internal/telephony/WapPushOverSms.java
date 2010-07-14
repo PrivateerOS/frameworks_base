@@ -132,6 +132,9 @@ public class WapPushOverSms {
                 case WspTypeDecoder.CONTENT_TYPE_B_VND_DOCOMO_PF:
                     mimeType = WspTypeDecoder.CONTENT_MIME_TYPE_B_VND_DOCOMO_PF;
                     break;
+               case WspTypeDecoder.CONTENT_TYPE_B_EMN:
+                	mimeType = WspTypeDecoder.CONTENT_MIME_TYPE_B_EMN;
+                	break;
                 default:
                     if (Config.LOGD) {
                         Log.w(LOG_TAG,
@@ -153,7 +156,10 @@ public class WapPushOverSms {
             } else if (mimeType.equals(WspTypeDecoder.CONTENT_MIME_TYPE_B_MMS)) {
                 binaryContentType = WspTypeDecoder.CONTENT_TYPE_B_MMS;
             } else if (mimeType.equals(WspTypeDecoder.CONTENT_MIME_TYPE_B_VND_DOCOMO_PF)) {
-                binaryContentType = WspTypeDecoder.CONTENT_TYPE_B_VND_DOCOMO_PF;
+                binaryContentType = WspTypeDecoder.CONTENT_TYPE_B_VND_DOCOMO_PF;                
+            } else if (mimeType.equals(WspTypeDecoder.CONTENT_MIME_TYPE_B_EMN)) {
+                binaryContentType = WspTypeDecoder.CONTENT_TYPE_B_EMN;
+                Log.w(LOG_TAG, "Received PDU. CONTENT_TYPE_B_EMN");                                            
             } else {
                 if (Config.LOGD) Log.w(LOG_TAG, "Received PDU. Unknown Content-Type = " + mimeType);
                 return Intents.RESULT_SMS_HANDLED;
