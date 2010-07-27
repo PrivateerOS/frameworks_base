@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA3X///t8\u003d",
+        "filename": "media/libmediaplayerservice/FLACPlayer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-07-27T22:51:16Z",
+      "side": 1,
+      "message": "Android code style asks to put the opening brace on the line above.",
+      "revId": "c66e10f7e256233ea9062a29dfe555b26889eb8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3X///t4\u003d",
+        "filename": "media/libmediaplayerservice/FLACPlayer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-07-27T22:51:16Z",
+      "side": 1,
+      "message": "Android code style asks to wrap lines to 100 columns (indent continuation lines with 8 extra spaces).",
+      "revId": "c66e10f7e256233ea9062a29dfe555b26889eb8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3X///t0\u003d",
+        "filename": "media/libstagefright/StagefrightMediaScanner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-07-27T22:51:16Z",
+      "side": 1,
+      "message": "Stray whitespace",
+      "revId": "c66e10f7e256233ea9062a29dfe555b26889eb8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
