@@ -36,6 +36,23 @@
     },
     {
       "key": {
+        "uuid": "AAAA3X///ts\u003d",
+        "filename": "media/libmediaplayerservice/MediaPlayerService.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2010-07-27T22:59:13Z",
+      "side": 1,
+      "message": "This shouldn\u0027t depend on having OpenCore",
+      "revId": "c66e10f7e256233ea9062a29dfe555b26889eb8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3X///t0\u003d",
         "filename": "media/libstagefright/StagefrightMediaScanner.cpp",
         "patchSetId": 1
