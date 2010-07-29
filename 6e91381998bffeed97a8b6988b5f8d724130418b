@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA3n///14\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/stk/ResponseData.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1001401
+      },
+      "writtenOn": "2010-07-29T19:04:34Z",
+      "side": 1,
+      "message": "Maybe add buf.writeLength(int lengthByte);",
+      "revId": "6e91381998bffeed97a8b6988b5f8d724130418b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///4M\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/stk/StkService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1001401
+      },
+      "writtenOn": "2010-07-29T19:04:34Z",
+      "side": 1,
+      "message": "Are you sure we don\u0027t want to send the Intent, maybe the return should be a break?",
+      "revId": "6e91381998bffeed97a8b6988b5f8d724130418b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///2A\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/stk/StkService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1001401
+      },
+      "writtenOn": "2010-07-29T19:04:34Z",
+      "side": 1,
+      "message": "I\u0027m a little nervous about this change, since this bug has been in for a long time. How much testing are you able to do of the STK?",
+      "revId": "6e91381998bffeed97a8b6988b5f8d724130418b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///18\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/stk/StkService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1001401
+      },
+      "writtenOn": "2010-07-29T19:04:34Z",
+      "side": 1,
+      "message": "Use buf.writeLength()?",
+      "revId": "6e91381998bffeed97a8b6988b5f8d724130418b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
