@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA33///9U\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/stk/ResponseData.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1003413
+      },
+      "writtenOn": "2010-07-30T06:02:53Z",
+      "side": 1,
+      "message": "Will do this change and upload a new patch",
+      "parentUuid": "AAAA3n///14\u003d",
+      "revId": "6e91381998bffeed97a8b6988b5f8d724130418b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3n///4M\u003d",
         "filename": "telephony/java/com/android/internal/telephony/gsm/stk/StkService.java",
         "patchSetId": 4
@@ -30,6 +48,24 @@
       "writtenOn": "2010-07-29T19:04:34Z",
       "side": 1,
       "message": "Are you sure we don\u0027t want to send the Intent, maybe the return should be a break?",
+      "revId": "6e91381998bffeed97a8b6988b5f8d724130418b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///9Q\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/stk/StkService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1003413
+      },
+      "writtenOn": "2010-07-30T06:02:53Z",
+      "side": 1,
+      "message": "Normally we need to send an Intent so that the Stk App can do some processing and send a response. In this case, frameworks can directly find out the language from a property and send a response. So, we can return directly from here and sending an intent will not be necessary.",
+      "parentUuid": "AAAA3n///4M\u003d",
       "revId": "6e91381998bffeed97a8b6988b5f8d724130418b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA33///9M\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/stk/StkService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1003413
+      },
+      "writtenOn": "2010-07-30T06:02:53Z",
+      "side": 1,
+      "message": "This change has been tested thoroughly and seems to be as per the spec.",
+      "parentUuid": "AAAA3n///2A\u003d",
+      "revId": "6e91381998bffeed97a8b6988b5f8d724130418b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3n///18\u003d",
         "filename": "telephony/java/com/android/internal/telephony/gsm/stk/StkService.java",
         "patchSetId": 4
@@ -64,6 +118,24 @@
       "writtenOn": "2010-07-29T19:04:34Z",
       "side": 1,
       "message": "Use buf.writeLength()?",
+      "revId": "6e91381998bffeed97a8b6988b5f8d724130418b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///9I\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/stk/StkService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1003413
+      },
+      "writtenOn": "2010-07-30T06:02:53Z",
+      "side": 1,
+      "message": "Will do.",
+      "parentUuid": "AAAA3n///18\u003d",
       "revId": "6e91381998bffeed97a8b6988b5f8d724130418b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
