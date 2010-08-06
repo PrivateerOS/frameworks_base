@@ -189,6 +189,7 @@ public final class HeadsetBase {
                     new Intent(BluetoothDevice.ACTION_VENDOR_SPECIFIC_HEADSET_EVENT);
 
             broadcastIntent.putExtra(BluetoothDevice.EXTRA_VENDOR_SPECIFIC_HEADSET_EVENT_CMD, mCommandName);
+            // assert: all elements of args are Serializable
             broadcastIntent.putExtra(BluetoothDevice.EXTRA_VENDOR_SPECIFIC_HEADSET_EVENT_ARGS, args);
             broadcastIntent.putExtra(BluetoothDevice.EXTRA_DEVICE, mRemoteDevice);
             mContext.sendBroadcast(broadcastIntent);
