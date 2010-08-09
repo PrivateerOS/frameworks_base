@@ -29653,17 +29653,6 @@
  visibility="public"
 >
 </field>
-<field name="ACTION_VENDOR_SPECIFIC_HEADSET_EVENT"
- type="java.lang.String"
- transient="false"
- volatile="false"
- value="&quot;android.bluetooth.device.action.VENDOR_SPECIFIC_HEADSET_EVENT&quot;"
- static="true"
- final="true"
- deprecated="not deprecated"
- visibility="public"
->
-</field>
 <field name="BOND_BONDED"
  type="int"
  transient="false"
@@ -29778,28 +29767,6 @@
  transient="false"
  volatile="false"
  value="&quot;android.bluetooth.device.extra.RSSI&quot;"
- static="true"
- final="true"
- deprecated="not deprecated"
- visibility="public"
->
-</field>
-<field name="EXTRA_VENDOR_SPECIFIC_HEADSET_EVENT_ARGS"
- type="java.lang.String"
- transient="false"
- volatile="false"
- value="&quot;android.bluetooth.device.extra.VENDOR_SPECIFIC_HEADSET_EVENT_ARGS&quot;"
- static="true"
- final="true"
- deprecated="not deprecated"
- visibility="public"
->
-</field>
-<field name="EXTRA_VENDOR_SPECIFIC_HEADSET_EVENT_CMD"
- type="java.lang.String"
- transient="false"
- volatile="false"
- value="&quot;android.bluetooth.device.extra.VENDOR_SPECIFIC_HEADSET_EVENT_CMD&quot;"
  static="true"
  final="true"
  deprecated="not deprecated"
@@ -214158,7 +214125,7 @@
  deprecated="not deprecated"
  visibility="public"
 >
-<parameter name="t" type="T">
+<parameter name="arg0" type="T">
 </parameter>
 </method>
 </interface>
@@ -237906,7 +237873,7 @@
 <method name="availableProcessors"
  return="int"
  abstract="false"
- native="true"
+ native="false"
  synchronized="false"
  static="false"
  final="false"

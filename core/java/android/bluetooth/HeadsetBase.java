@@ -16,15 +16,10 @@
 
 package android.bluetooth;
 
-import android.content.Context;
-import android.content.Intent;
-
 import android.os.Handler;
 import android.os.PowerManager;
 import android.os.PowerManager.WakeLock;
 import android.util.Log;
-
-import java.util.ArrayList;
 
 /**
  * The Android Bluetooth API is not finalized, and *will* change. Use at your
@@ -46,8 +41,6 @@ public final class HeadsetBase {
     public static final int DIRECTION_OUTGOING = 2;
 
     private static int sAtInputCount = 0;  /* TODO: Consider not using a static variable */
-
-    private Context mContext;
 
     private final BluetoothAdapter mAdapter;
     private final BluetoothDevice mRemoteDevice;
@@ -82,15 +75,13 @@ public final class HeadsetBase {
     private native void cleanupNativeDataNative();
 
     public HeadsetBase(PowerManager pm, BluetoothAdapter adapter,
-                       BluetoothDevice device, int rfcommChannel,
-                       Context context) {
+                       BluetoothDevice device, int rfcommChannel) {
         mDirection = DIRECTION_OUTGOING;
         mConnectTimestamp = System.currentTimeMillis();
         mAdapter = adapter;
         mRemoteDevice = device;
         mAddress = device.getAddress();
         mRfcommChannel = rfcommChannel;
-        mContext = context;
         mWakeLock = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "HeadsetBase");
         mWakeLock.setReferenceCounted(false);
         initializeAtParser();
@@ -101,8 +92,7 @@ public final class HeadsetBase {
     /* Create from an existing rfcomm connection */
     public HeadsetBase(PowerManager pm, BluetoothAdapter adapter,
                        BluetoothDevice device,
-                       int socketFd, int rfcommChannel, Handler handler,
-                       Context context) {
+                       int socketFd, int rfcommChannel, Handler handler) {
         mDirection = DIRECTION_INCOMING;
         mConnectTimestamp = System.currentTimeMillis();
         mAdapter = adapter;
@@ -110,7 +100,6 @@ public final class HeadsetBase {
         mAddress = device.getAddress();
         mRfcommChannel = rfcommChannel;
         mEventThreadHandler = handler;
-        mContext = context;
         mWakeLock = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "HeadsetBase");
         mWakeLock.setReferenceCounted(false);
         initializeAtParser();
@@ -148,16 +137,6 @@ public final class HeadsetBase {
         releaseWakeLock();
     }
 
-    /*
-     * Register a vendor-specific command.
-     * @param commandName the name of the command.  For example, if the expected
-     * incoming command is <code>AT+FOO=bar,baz</code>, the value of this should be
-     * <code>"+FOO"</code>.
-     */
-    private void registerVendorSpecificCommand(String commandName) {
-        mAtParser.register(commandName, new VendorSpecificCommandHandler(commandName));
-    }
-
     /**
      * Register AT commands that are common to all Headset / Handsets. This
      * function is called by the HeadsetBase constructor.
@@ -165,37 +144,8 @@ public final class HeadsetBase {
     protected void initializeAtParser() {
         mAtParser = new AtParser();
 
-        // Plantronics vendor-specific headset events
-        registerVendorSpecificCommand("+XEVENT");
-    }
-
-    /*
-     * This class handles vendor-specific commands by broadcasting them to
-     * interested receivers.
-     */
-    private class VendorSpecificCommandHandler extends AtCommandHandler {
-
-        private String mCommandName;
-
-        private VendorSpecificCommandHandler(String commandName) {
-            mCommandName = commandName;
-        }
-
-        @Override
-        public AtCommandResult handleSetCommand(Object[] args) {
-
-            // put the AT command, arguments, and device in an Intent and broadcast it
-            Intent broadcastIntent =
-                    new Intent(BluetoothDevice.ACTION_VENDOR_SPECIFIC_HEADSET_EVENT);
-
-            broadcastIntent.putExtra(BluetoothDevice.EXTRA_VENDOR_SPECIFIC_HEADSET_EVENT_CMD, mCommandName);
-            // assert: all elements of args are Serializable
-            broadcastIntent.putExtra(BluetoothDevice.EXTRA_VENDOR_SPECIFIC_HEADSET_EVENT_ARGS, args);
-            broadcastIntent.putExtra(BluetoothDevice.EXTRA_DEVICE, mRemoteDevice);
-            mContext.sendBroadcast(broadcastIntent);
-
-            return new AtCommandResult(AtCommandResult.OK);
-        }
+        //TODO(): Get rid of this as there are no parsers registered. But because of dependencies
+        // it needs to be done as part of refactoring HeadsetBase and BluetoothHandsfree    
     }
 
     public AtParser getAtParser() {
