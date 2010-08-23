@@ -95,6 +95,15 @@ public class GSMPhone extends PhoneBase {
     public static final String VM_NUMBER = "vm_number_key";
     // Key used to read/write the SIM IMSI used for storing the voice mail
     public static final String VM_SIM_IMSI = "vm_sim_imsi_key";
+    // Key used to read/write if Call Forwarding is enabled
+    public static final String CF_ENABLED = "cf_enabled_key";
+
+    // Event constant for checking if Call Forwarding is enabled
+    private static final int CHECK_CALLFORWARDING_STATUS = 75;
+    // Event constant for notification when the SIM card is ready
+    private static final int EVENT_SIM_READY = 30;
+    // Event constant for retrieving the IMSI
+    private static final int EVENT_GOT_IMSI = 31;
 
     // Instance Variables
     GsmCallTracker mCT;
@@ -125,6 +134,8 @@ public class GSMPhone extends PhoneBase {
     private String mImeiSv;
     private String mVmNumber;
 
+    private boolean mCFOnBootDone = false;
+    private boolean mCFOnBootSim = false;
 
     // Constructors
 
@@ -163,6 +174,7 @@ public class GSMPhone extends PhoneBase {
         mCM.registerForOn(this, EVENT_RADIO_ON, null);
         mCM.setOnUSSD(this, EVENT_USSD, null);
         mCM.setOnSuppServiceNotification(this, EVENT_SSN, null);
+        mCM.registerForSIMReady(this, EVENT_SIM_READY, null);
         mSST.registerForNetworkAttach(this, EVENT_REGISTERED_TO_NETWORK, null);
 
         if (false) {
@@ -213,6 +225,7 @@ public class GSMPhone extends PhoneBase {
             mSIMRecords.unregisterForRecordsLoaded(this); //EVENT_SIM_RECORDS_LOADED
             mCM.unregisterForOffOrNotAvailable(this); //EVENT_RADIO_OFF_OR_NOT_AVAILABLE
             mCM.unregisterForOn(this); //EVENT_RADIO_ON
+            mCM.unregisterForSIMReady(this); //EVENT_SIM_READY
             mSST.unregisterForNetworkAttach(this); //EVENT_REGISTERED_TO_NETWORK
             mCM.unSetOnUSSD(this);
             mCM.unSetOnSuppServiceNotification(this);
@@ -283,7 +296,12 @@ public class GSMPhone extends PhoneBase {
     }
 
     public boolean getCallForwardingIndicator() {
-        return mSIMRecords.getVoiceCallForwardingFlag();
+        boolean cf = false;
+        cf = mSIMRecords.getVoiceCallForwardingFlag();
+        if (!cf) {
+            cf = retrieveCFPref();
+        }
+        return cf;
     }
 
     public List<? extends MmiCode>
@@ -961,6 +979,20 @@ public class GSMPhone extends PhoneBase {
         }
     }
 
+    /**
+     * This method stores the CF_ENABLED flag in preferences
+     * @param enabled
+     */
+    public void storeCFPref(boolean enabled) {
+        SharedPreferences sp = PreferenceManager.getDefaultSharedPreferences(mContext);
+        SharedPreferences.Editor edit = sp.edit();
+        edit.putBoolean(CF_ENABLED, enabled);
+        edit.commit();
+
+        // Using the same method as VoiceMail to be able to track when the sim card is changed.
+        setVmSimImsi(getSubscriberId());
+    }
+
     public void getOutgoingCallerIdDisplay(Message onComplete) {
         mCM.getCLIR(onComplete);
     }
@@ -1133,6 +1165,11 @@ public class GSMPhone extends PhoneBase {
         }
     }
 
+    private boolean retrieveCFPref() {
+        SharedPreferences sp = PreferenceManager.getDefaultSharedPreferences(mContext);
+        boolean cf = sp.getBoolean(CF_ENABLED, false);
+        return cf;
+    }
 
     private void
     onNetworkInitiatedUssd(GsmMmiCode mmi) {
@@ -1231,6 +1268,7 @@ public class GSMPhone extends PhoneBase {
                     storeVoiceMailNumber(null);
                     setVmSimImsi(null);
                 }
+                onBootCallForwardStatus(EVENT_SIM_RECORDS_LOADED);
 
             break;
 
@@ -1302,6 +1340,7 @@ public class GSMPhone extends PhoneBase {
                 ar = (AsyncResult)msg.obj;
                 if (ar.exception == null) {
                     mSIMRecords.setVoiceCallForwardingFlag(1, msg.arg1 == 1);
+                    storeCFPref(msg.arg1 == 1);
                 }
                 onComplete = (Message) ar.userObj;
                 if (onComplete != null) {
@@ -1334,6 +1373,7 @@ public class GSMPhone extends PhoneBase {
                     AsyncResult.forMessage(onComplete, ar.result, ar.exception);
                     onComplete.sendToTarget();
                 }
+                mCFOnBootDone = true;
                 break;
 
             // handle the select network completion callbacks.
@@ -1353,6 +1393,32 @@ public class GSMPhone extends PhoneBase {
                     onComplete.sendToTarget();
                 }
                 break;
+
+                case CHECK_CALLFORWARDING_STATUS:
+                    boolean cfEnabled = retrieveCFPref();
+                    if (cfEnabled) {
+                        notifyCallForwardingIndicator();
+                    }
+                    break;
+
+                case EVENT_SIM_READY:
+                    mCM.getIMSI(obtainMessage(EVENT_GOT_IMSI));
+                    break;
+
+                case EVENT_GOT_IMSI:
+                    ar = (AsyncResult)msg.obj;
+                    if (ar.exception != null) {
+                        Log.e(LOG_TAG, "Exception querying IMSI, Exception:" + ar.exception);
+                        break;
+                    }
+                    String imsiNbr = getVmSimImsi();
+                    String subId = (String)ar.result;
+
+                    //If it is a different sim than before reset the Call Forwarding flag.
+                    if (imsiNbr != null && !subId.equals(imsiNbr)) {
+                        storeCFPref(false);
+                    }
+                    break;
 
              default:
                  super.handleMessage(msg);
@@ -1377,6 +1443,33 @@ public class GSMPhone extends PhoneBase {
             }
         }
         return false;
+    }
+
+    /**
+     * Used to check if Call Forwarding status is present on sim card. If not, a message is
+     * sent so we can check if the CF status is stored as a Shared Preference.
+     */
+    void onBootCallForwardStatus(int caller) {
+        if (!mCFOnBootDone) {
+            if (caller == EVENT_SIM_RECORDS_LOADED) {
+                if (LOCAL_DEBUG) {
+                    Log.d(LOG_TAG, "onBootCallForwardStatus got sim records");
+                }
+                if (mSIMRecords != null &&  mSIMRecords.isCallForwardStatusStored()) {
+                    //The Sim card has the CF info, so we dont need to check with the network
+                    if (LOCAL_DEBUG) {
+                        Log.d(LOG_TAG, "info is present on sim");
+                    }
+                    mCFOnBootDone = true;
+                }
+                mCFOnBootSim = true;
+            }
+
+            if (!mCFOnBootDone && mCFOnBootSim) {
+                Message msg = obtainMessage(CHECK_CALLFORWARDING_STATUS);
+                sendMessage(msg);
+            }
+        }
     }
 
     /**
@@ -1435,10 +1528,12 @@ public class GSMPhone extends PhoneBase {
             // Assume the default is not active
             // Set unconditional CFF in SIM to false
             mSIMRecords.setVoiceCallForwardingFlag(1, false);
+            storeCFPref(false);
         } else {
             for (int i = 0, s = infos.length; i < s; i++) {
                 if ((infos[i].serviceClass & SERVICE_CLASS_VOICE) != 0) {
                     mSIMRecords.setVoiceCallForwardingFlag(1, (infos[i].status == 1));
+                    storeCFPref((infos[i].status == 1));
                     // should only have the one
                     break;
                 }

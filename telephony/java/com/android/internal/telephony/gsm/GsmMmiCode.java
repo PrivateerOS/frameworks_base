@@ -807,6 +807,7 @@ public final class GsmMmiCode extends Handler implements MmiCode {
                 if ((ar.exception == null) && (msg.arg1 == 1)) {
                     boolean cffEnabled = (msg.arg2 == 1);
                     phone.mSIMRecords.setVoiceCallForwardingFlag(1, cffEnabled);
+                    phone.storeCFPref(cffEnabled);
                 }
 
                 onSetComplete(ar);
@@ -1125,6 +1126,7 @@ public final class GsmMmiCode extends Handler implements MmiCode {
                         == CommandsInterface.SERVICE_CLASS_VOICE) {
             boolean cffEnabled = (info.status == 1);
             phone.mSIMRecords.setVoiceCallForwardingFlag(1, cffEnabled);
+            phone.storeCFPref(cffEnabled);
         }
 
         return TextUtils.replace(template, sources, destinations);
@@ -1150,6 +1152,7 @@ public final class GsmMmiCode extends Handler implements MmiCode {
 
                 // Set unconditional CFF in SIM to false
                 phone.mSIMRecords.setVoiceCallForwardingFlag(1, false);
+                phone.storeCFPref(false);
             } else {
 
                 SpannableStringBuilder tb = new SpannableStringBuilder();
