@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA6X///2I\u003d",
+        "filename": "core/java/android/text/Layout.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1571,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2010-08-25T13:30:31Z",
+      "side": 1,
+      "message": "style consistency: space after \"if\"",
+      "revId": "40df303bd0dc6c58916404cd0e7d2d3c307bb803",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
