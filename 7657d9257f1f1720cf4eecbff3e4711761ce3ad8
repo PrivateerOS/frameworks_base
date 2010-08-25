@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA6X///zQ\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/SmsMessage.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2010-08-25T18:24:25Z",
+      "side": 1,
+      "message": "Change to mStatus",
+      "revId": "7657d9257f1f1720cf4eecbff3e4711761ce3ad8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA6X///zI\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/SmsMessage.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2010-08-25T18:24:25Z",
+      "side": 1,
+      "message": "The comment seems incorrect now.  Is this a concern?",
+      "revId": "7657d9257f1f1720cf4eecbff3e4711761ce3ad8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
