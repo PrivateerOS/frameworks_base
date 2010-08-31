@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA7H///78\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/SmsMessage.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 428,
+      "author": {
+        "id": 1001401
+      },
+      "writtenOn": "2010-08-31T17:46:07Z",
+      "side": 1,
+      "message": "This changes the contract with frameworks/base/telephoney/java/android/telephony/SmsMessage.java. So I\u0027m nervous that this may break something.",
+      "revId": "725444aba259d20489401b3c447b1fd89cab6293",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
