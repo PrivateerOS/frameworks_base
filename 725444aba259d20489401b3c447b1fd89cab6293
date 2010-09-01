@@ -16,6 +16,24 @@
       "revId": "725444aba259d20489401b3c447b1fd89cab6293",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA7H///tU\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/SmsMessage.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 428,
+      "author": {
+        "id": 1003618
+      },
+      "writtenOn": "2010-09-01T18:13:01Z",
+      "side": 1,
+      "message": "getStatus() is used in the messaging app in updateMessageStatus() in MessageStatusReceiver.java. Have you tested the messaging app that it reflects the correct status?  (See DeliveryReportActivity.java).",
+      "parentUuid": "AAAA7H///78\u003d",
+      "revId": "725444aba259d20489401b3c447b1fd89cab6293",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
