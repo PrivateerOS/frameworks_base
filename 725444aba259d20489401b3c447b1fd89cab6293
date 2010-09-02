@@ -34,6 +34,24 @@
       "revId": "725444aba259d20489401b3c447b1fd89cab6293",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA7H///hQ\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/SmsMessage.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 428,
+      "author": {
+        "id": 1004300
+      },
+      "writtenOn": "2010-09-02T04:59:47Z",
+      "side": 1,
+      "message": "We have tested this and App displays correct status based on the data from the delivery report(Error Class).",
+      "parentUuid": "AAAA7H///tU\u003d",
+      "revId": "725444aba259d20489401b3c447b1fd89cab6293",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
