@@ -869,6 +869,7 @@ void rsi_AssignName(Context *rsc, void * obj, const char *name, uint32_t len)
 {
     ObjectBase *ob = static_cast<ObjectBase *>(obj);
     rsc->assignName(ob, name, len);
+    ob->incUserRef();
 }
 
 void rsi_ObjDestroy(Context *rsc, void *obj)
