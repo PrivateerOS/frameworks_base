@@ -193,7 +193,7 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the current location of the device.
+     * Returns the current location of the device for default subscription.
      * Return null if current location is not available.
      *
      * <p>Requires Permission:
@@ -201,8 +201,22 @@ public class TelephonyManager {
      * {@link android.Manifest.permission#ACCESS_COARSE_LOCATION ACCESS_FINE_LOCATION}.
      */
     public CellLocation getCellLocation() {
+        return getCellLocation(getDefaultSubscription());
+    }
+
+     /**
+     * Returns the current location of the device of a subscription.
+     * Return null if current location is not available.
+     *
+     * <p>Requires Permission:
+     * {@link android.Manifest.permission#ACCESS_COARSE_LOCATION ACCESS_COARSE_LOCATION} or
+     * {@link android.Manifest.permission#ACCESS_COARSE_LOCATION ACCESS_FINE_LOCATION}.
+     *
+     * @hide
+     */
+     public CellLocation getCellLocation(int subscription) {
         try {
-            Bundle bundle = getITelephony().getCellLocation();
+            Bundle bundle = getITelephony().getCellLocationOnSubscription(subscription);
             CellLocation cl = CellLocation.newFromBundle(bundle);
             if (cl.isEmpty())
                 return null;
@@ -215,7 +229,7 @@ public class TelephonyManager {
     }
 
     /**
-     * Enables location update notifications.  {@link PhoneStateListener#onCellLocationChanged
+     * Enables location update notifications for default subscription. {@link PhoneStateListener#onCellLocationChanged
      * PhoneStateListener.onCellLocationChanged} will be called on location updates.
      *
      * <p>Requires Permission: {@link android.Manifest.permission#CONTROL_LOCATION_UPDATES
@@ -224,15 +238,30 @@ public class TelephonyManager {
      * @hide
      */
     public void enableLocationUpdates() {
+        enableLocationUpdates(getDefaultSubscription());
+    }
+
+    /**
+     * Enables location update notifications for a subscription.
+     * {@link PhoneStateListener#onCellLocationChanged
+     * PhoneStateListener.onCellLocationChanged} will be called on location updates.
+     *
+     * <p>Requires Permission: {@link android.Manifest.permission#CONTROL_LOCATION_UPDATES
+     * CONTROL_LOCATION_UPDATES}
+     *
+     * @hide
+     */
+    public void enableLocationUpdates(int subscription) {
         try {
-            getITelephony().enableLocationUpdates();
+            getITelephony().enableLocationUpdatesOnSubscription(subscription);
         } catch (RemoteException ex) {
         } catch (NullPointerException ex) {
         }
     }
 
     /**
-     * Disables location update notifications.  {@link PhoneStateListener#onCellLocationChanged
+     * Disables location update notifications for default subscripton.
+     * {@link PhoneStateListener#onCellLocationChanged
      * PhoneStateListener.onCellLocationChanged} will be called on location updates.
      *
      * <p>Requires Permission: {@link android.Manifest.permission#CONTROL_LOCATION_UPDATES
@@ -241,15 +270,29 @@ public class TelephonyManager {
      * @hide
      */
     public void disableLocationUpdates() {
+        disableLocationUpdates(getDefaultSubscription());
+    }
+
+    /**
+     * Disables location update notifications for a subscription.
+     * {@link PhoneStateListener#onCellLocationChanged
+     * PhoneStateListener.onCellLocationChanged} will be called on location updates.
+     *
+     * <p>Requires Permission: {@link android.Manifest.permission#CONTROL_LOCATION_UPDATES
+     * CONTROL_LOCATION_UPDATES}
+     *
+     * @hide
+     */
+    public void disableLocationUpdates(int subscription) {
         try {
-            getITelephony().disableLocationUpdates();
+            getITelephony().disableLocationUpdatesOnSubscription(subscription);
         } catch (RemoteException ex) {
         } catch (NullPointerException ex) {
         }
     }
 
     /**
-     * Returns the neighboring cell information of the device.
+     * Returns the neighboring cell information of the device for default subscription.
      *
      * @return List of NeighboringCellInfo or null if info unavailable.
      *
@@ -257,8 +300,22 @@ public class TelephonyManager {
      * (@link android.Manifest.permission#ACCESS_COARSE_UPDATES}
      */
     public List<NeighboringCellInfo> getNeighboringCellInfo() {
+        return getNeighboringCellInfo(getDefaultSubscription());
+    }
+
+    /**
+     * Returns the neighboring cell information of the device for a subscription.
+     *
+     * @return List of NeighboringCellInfo or null if info unavailable.
+     *
+     * <p>Requires Permission:
+     * (@link android.Manifest.permission#ACCESS_COARSE_UPDATES}
+     *
+     * @hide
+     */
+    public List<NeighboringCellInfo> getNeighboringCellInfo(int subscription) {
         try {
-            return getITelephony().getNeighboringCellInfo();
+            return getITelephony().getNeighboringCellInfoOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -274,17 +331,30 @@ public class TelephonyManager {
     public static final int PHONE_TYPE_CDMA = Phone.PHONE_TYPE_CDMA;
 
     /**
-     * Returns a constant indicating the device phone type.
+     * Returns a constant indicating the device phone type for default subscription.
      *
      * @see #PHONE_TYPE_NONE
      * @see #PHONE_TYPE_GSM
      * @see #PHONE_TYPE_CDMA
      */
     public int getPhoneType() {
+        return getPhoneType(getDefaultSubscription());
+    }
+
+    /**
+     * Returns a constant indicating the device phone type for a subscription.
+     *
+     * @see #PHONE_TYPE_NONE
+     * @see #PHONE_TYPE_GSM
+     * @see #PHONE_TYPE_CDMA
+     *
+     * @hide
+     */
+    public int getPhoneType(int subscription) {
         try{
             ITelephony telephony = getITelephony();
             if (telephony != null) {
-                return telephony.getActivePhoneType();
+                return telephony.getActivePhoneTypeOnSubscription(subscription);
             } else {
                 // This can happen when the ITelephony interface is not up yet.
                 return getPhoneTypeFromProperty();
@@ -300,6 +370,13 @@ public class TelephonyManager {
         }
     }
 
+    /**
+     * Gets the default subscription.
+     * Returns 0 for single standby, corresponding to default phone object
+     */
+    private int getDefaultSubscription() {
+        return PhoneFactory.getDefaultSubscription();
+    }
 
     private int getPhoneTypeFromProperty() {
         int type =
@@ -324,7 +401,7 @@ public class TelephonyManager {
     //
 
     /**
-     * Returns the alphabetic name of current registered operator.
+     * Returns the alphabetic name of registered operator of the default subscription.
      * <p>
      * Availability: Only when user is registered to a network. Result may be
      * unreliable on CDMA networks (use {@link #getPhoneType()} to determine if
@@ -335,7 +412,22 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the numeric name (MCC+MNC) of current registered operator.
+     * Returns the alphabetic name of registered operator of the given subscription
+     * <p>
+     * Availability: Only when user is registered to a network. Result may be
+     * unreliable on CDMA networks (use {@link #getPhoneType()} to determine if
+     * on a CDMA network).
+     */
+    public String getNetworkOperatorName(int subscription) {
+        if (subscription == getDefaultSubscription()) {
+            return SystemProperties.get(TelephonyProperties.PROPERTY_OPERATOR_ALPHA);
+        } else {
+            return SystemProperties.get(TelephonyProperties.PROPERTY_OPERATOR_ALPHA_SUB);
+        }
+    }
+
+    /**
+     * Returns the numeric name (MCC+MNC) of registered operator of the default subscription.
      * <p>
      * Availability: Only when user is registered to a network. Result may be
      * unreliable on CDMA networks (use {@link #getPhoneType()} to determine if
@@ -346,7 +438,23 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns true if the device is considered roaming on the current
+     * Returns the numeric name (MCC+MNC) of registered operator of the given subscription.
+     * <p>
+     * Availability: Only when user is registered to a network. Result may be
+     * unreliable on CDMA networks (use {@link #getPhoneType()} to determine if
+     * on a CDMA network).
+     */
+    public String getNetworkOperator(int subscription) {
+        if (subscription == getDefaultSubscription()) {
+            return SystemProperties.get(TelephonyProperties.PROPERTY_OPERATOR_NUMERIC);
+        } else {
+        return SystemProperties.get(TelephonyProperties.PROPERTY_OPERATOR_NUMERIC_SUB);
+        }
+    }
+
+
+    /**
+     * Returns true if the device is considered roaming on the default subscription
      * network, for GSM purposes.
      * <p>
      * Availability: Only when user registered to a network.
@@ -356,7 +464,21 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the ISO country code equivalent of the current registered
+     * Returns true if the device is considered roaming on the given subscription
+     * network, for GSM purposes.
+     * <p>
+     * Availability: Only when user registered to a network.
+     */
+    public boolean isNetworkRoaming(int subscription) {
+        if (subscription == getDefaultSubscription()) {
+            return "true".equals(SystemProperties.get(TelephonyProperties.PROPERTY_OPERATOR_ISROAMING));
+        } else {
+            return "true".equals(SystemProperties.get(TelephonyProperties.PROPERTY_OPERATOR_ISROAMING_SUB));
+        }
+    }
+
+    /**
+     * Returns the ISO country code equivalent of the default subscription registered
      * operator's MCC (Mobile Country Code).
      * <p>
      * Availability: Only when user is registered to a network. Result may be
@@ -365,6 +487,22 @@ public class TelephonyManager {
      */
     public String getNetworkCountryIso() {
         return SystemProperties.get(TelephonyProperties.PROPERTY_OPERATOR_ISO_COUNTRY);
+    }
+
+    /**
+     * Returns the ISO country code equivalent of the subscription given, registered
+     * operator's MCC (Mobile Country Code).
+     * <p>
+     * Availability: Only when user is registered to a network. Result may be
+     * unreliable on CDMA networks (use {@link #getPhoneType()} to determine if
+     * on a CDMA network).
+     */
+    public String getNetworkCountryIso(int subscription) {
+        if (subscription == getDefaultSubscription()) {
+            return SystemProperties.get(TelephonyProperties.PROPERTY_OPERATOR_ISO_COUNTRY);
+        } else {
+            return SystemProperties.get(TelephonyProperties.PROPERTY_OPERATOR_ISO_COUNTRY_SUB);
+        }
     }
 
     /** Network type is unknown */
@@ -396,7 +534,7 @@ public class TelephonyManager {
 
 
     /**
-     * Returns a constant indicating the radio technology (network type)
+     * Returns a constant indicating the radio technology (network type) of default subscription.
      * currently in use on the device.
      * @return the network type
      *
@@ -414,10 +552,21 @@ public class TelephonyManager {
      * @see #NETWORK_TYPE_1xRTT
      */
     public int getNetworkType() {
+        return getNetworkType(getDefaultSubscription());
+    }
+
+    /**
+     * Returns a constant indicating the radio technology (network type) for the given subscription.
+     * currently in use on the device for a subscription.
+     * @return the network type
+     *
+     * @hide
+     */
+    public int getNetworkType(int subscription) {
         try{
             ITelephony telephony = getITelephony();
             if (telephony != null) {
-                return telephony.getNetworkType();
+                return telephony.getNetworkTypeOnSubscription(subscription);
             } else {
                 // This can happen when the ITelephony interface is not up yet.
                 return NETWORK_TYPE_UNKNOWN;
@@ -490,11 +639,18 @@ public class TelephonyManager {
     public static final int SIM_STATE_READY = 5;
 
     /**
-     * @return true if a ICC card is present
+     * @return true if a ICC card is present for default subscription.
      */
     public boolean hasIccCard() {
+            hasIccCard(getDefaultSubscription());
+    }
+
+    /**
+     * @return true if a ICC card is present for the given subscription
+     */
+    public boolean hasIccCard(int subscription) {
         try {
-            return getITelephony().hasIccCard();
+            return getITelephony().hasIccCardOnSubscription();
         } catch (RemoteException ex) {
             // Assume no ICC card if remote exception which shouldn't happen
             return false;
@@ -506,7 +662,7 @@ public class TelephonyManager {
 
     /**
      * Returns a constant indicating the state of the
-     * device SIM card.
+     * device SIM card for default subscription
      *
      * @see #SIM_STATE_UNKNOWN
      * @see #SIM_STATE_ABSENT
@@ -538,8 +694,46 @@ public class TelephonyManager {
     }
 
     /**
+     * Returns a constant indicating the state of the
+     * device SIM card of a given subscription
+     *
+     * @see #SIM_STATE_UNKNOWN
+     * @see #SIM_STATE_ABSENT
+     * @see #SIM_STATE_PIN_REQUIRED
+     * @see #SIM_STATE_PUK_REQUIRED
+     * @see #SIM_STATE_NETWORK_LOCKED
+     * @see #SIM_STATE_READY
+     */
+    public int getSimState(int subscription) {
+        String prop = null;
+        if (subscription == getDefaultSubscription()) {
+            prop = SystemProperties.get(TelephonyProperties.PROPERTY_SIM_STATE);
+        } else {
+            prop = SystemProperties.get(TelephonyProperties.PROPERTY_SIM_STATE_SUB);
+        }
+        if ("ABSENT".equals(prop)) {
+            return SIM_STATE_ABSENT;
+        }
+        else if ("PIN_REQUIRED".equals(prop)) {
+            return SIM_STATE_PIN_REQUIRED;
+        }
+        else if ("PUK_REQUIRED".equals(prop)) {
+            return SIM_STATE_PUK_REQUIRED;
+        }
+        else if ("NETWORK_LOCKED".equals(prop)) {
+            return SIM_STATE_NETWORK_LOCKED;
+        }
+        else if ("READY".equals(prop)) {
+            return SIM_STATE_READY;
+        }
+        else {
+            return SIM_STATE_UNKNOWN;
+        }
+    }
+
+    /**
      * Returns the MCC+MNC (mobile country code + mobile network code) of the
-     * provider of the SIM. 5 or 6 decimal digits.
+     * provider of the SIM of default subscription. 5 or 6 decimal digits.
      * <p>
      * Availability: SIM state must be {@link #SIM_STATE_READY}
      *
@@ -550,7 +744,24 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the Service Provider Name (SPN).
+     * Returns the MCC+MNC (mobile country code + mobile network code) of the
+     * provider of the SIM of the given subscription. 5 or 6 decimal digits.
+     * <p>
+     * Availability: SIM state must be {@link #SIM_STATE_READY}
+     *
+     * @see #getSimState
+     */
+    public String getSimOperator(int subscription) {
+        if (subscription == getDefaultSubscription()) {
+            return SystemProperties.get(TelephonyProperties.PROPERTY_ICC_OPERATOR_NUMERIC);
+        } else {
+            return SystemProperties.get(TelephonyProperties.PROPERTY_ICC_OPERATOR_NUMERIC_SUB);
+        }
+    }
+
+
+    /**
+     * Returns the Service Provider Name (SPN) of the default subscription.
      * <p>
      * Availability: SIM state must be {@link #SIM_STATE_READY}
      *
@@ -561,22 +772,61 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the ISO country code equivalent for the SIM provider's country code.
+     * Returns the Service Provider Name (SPN) of the given subscription.
+     * <p>
+     * Availability: SIM state must be {@link #SIM_STATE_READY}
+     *
+     * @see #getSimState
+     */
+    public String getSimOperatorName(int subscription) {
+        if (subscription == getDefaultSubscription()) {
+            return SystemProperties.get(TelephonyProperties.PROPERTY_ICC_OPERATOR_ALPHA);
+        } else {
+            return SystemProperties.get(TelephonyProperties.PROPERTY_ICC_OPERATOR_ALPHA_SUB);
+        }
+    }
+
+    /**
+     * Returns the ISO country code equivalent for the SIM provider's country code
+     * of the default subscription.
      */
     public String getSimCountryIso() {
         return SystemProperties.get(TelephonyProperties.PROPERTY_ICC_OPERATOR_ISO_COUNTRY);
     }
 
     /**
-     * Returns the serial number of the SIM, if applicable. Return null if it is
-     * unavailable.
+     * Returns the ISO country code equivalent for the SIM provider's country code
+     * of the given subscription.
+     */
+    public String getSimCountryIso(int subscription) {
+        if (subscription == getDefaultSubscription()) {
+            return SystemProperties.get(TelephonyProperties.PROPERTY_ICC_OPERATOR_ISO_COUNTRY);
+        } else {
+            return SystemProperties.get(TelephonyProperties.PROPERTY_ICC_OPERATOR_ISO_COUNTRY_SUB);
+        }
+    }
+
+    /**
+     * Returns the serial number of the SIM of default subscription, if applicable.
+     * Return null if it is unavailable.
      * <p>
      * Requires Permission:
      *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
      */
     public String getSimSerialNumber() {
+        getSimSerialNumber(getDefaultSubscription())
+    }
+
+    /**
+     * Returns the serial number of the SIM, of given subscription, if applicable.
+     * Return null if it is unavailable.
+     * <p>
+     * Requires Permission:
+     *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
+     */
+    public String getSimSerialNumber(int subscription) {
         try {
-            return getSubscriberInfo().getIccSerialNumber();
+            return getSubscriberInfo().getIccSerialNumberOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -592,15 +842,30 @@ public class TelephonyManager {
     //
 
     /**
-     * Returns the unique subscriber ID, for example, the IMSI for a GSM phone.
+     * Returns the unique subscriber ID of the default subscription,
+     * for example,the IMSI for a GSM phone.
      * Return null if it is unavailable.
      * <p>
      * Requires Permission:
      *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
      */
     public String getSubscriberId() {
+        getSubscriberId(getDefaultSubscription());
+    }
+
+    /**
+     * Returns the unique subscriber ID for a given subscription,
+     * for example, the IMSI for a GSM phone.
+     * Return null if it is unavailable.
+     * <p>
+     * Requires Permission:
+     *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
+     *
+     * @hide
+     */
+    public String getSubscriberId(int subscription) {
         try {
-            return getSubscriberInfo().getSubscriberId();
+            return getSubscriberInfo().getSubscriberIdOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -610,15 +875,29 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the phone number string for line 1, for example, the MSISDN
-     * for a GSM phone. Return null if it is unavailable.
+     * Returns the phone number string for line 1, of default subscription.
+     * for example, the MSISDN for a GSM phone.
+     * Return null if it is unavailable.
      * <p>
      * Requires Permission:
      *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
      */
     public String getLine1Number() {
+        getLine1Number(getDefaultSubscription());
+    }
+
+    /**
+     * Returns the phone number string for line 1, for example, the MSISDN
+     * for a GSM phone for a particular subscription. Return null if it is unavailable.
+     * <p>
+     * Requires Permission:
+     *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
+     *
+     * @hide
+     */
+    public String getLine1Number(int subscription) {
         try {
-            return getSubscriberInfo().getLine1Number();
+            return getSubscriberInfo().getLine1NumberOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -628,7 +907,8 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the alphabetic identifier associated with the line 1 number.
+     * Returns the alphabetic identifier associated with the line 1 number
+     * of default subscription.
      * Return null if it is unavailable.
      * <p>
      * Requires Permission:
@@ -637,8 +917,22 @@ public class TelephonyManager {
      * nobody seems to call this.
      */
     public String getLine1AlphaTag() {
+        getLine1AlphaTag(getDefaultSubscription());
+    }
+
+    /**
+     * Returns the alphabetic identifier associated with the line 1 number
+     * for a subscription.
+     * Return null if it is unavailable.
+     * <p>
+     * Requires Permission:
+     *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
+     * @hide
+     * nobody seems to call this.
+     */
+    public String getLine1AlphaTag(int subscription) {
         try {
-            return getSubscriberInfo().getLine1AlphaTag();
+            return getSubscriberInfo().getLine1AlphaTagOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -648,14 +942,26 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the voice mail number. Return null if it is unavailable.
+     * Returns the voice mail number of default subscription.Return null if it is unavailable.
      * <p>
      * Requires Permission:
      *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
      */
     public String getVoiceMailNumber() {
+        getVoiceMailNumber(getDefaultSubscription());
+    }
+
+    /**
+     * Returns the voice mail number for a subscription.
+     * Return null if it is unavailable.
+     * <p>
+     * Requires Permission:
+     *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
+     * @hide
+     */
+    public String getVoiceMailNumber(int subscription) {
         try {
-            return getSubscriberInfo().getVoiceMailNumber();
+            return getSubscriberInfo().getVoiceMailNumberOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -672,8 +978,19 @@ public class TelephonyManager {
      * @hide
      */
     public int getVoiceMessageCount() {
+        return getVoiceMessageCount(getDefaultSubscription());
+    }
+
+    /**
+     * Returns the voice mail count for a subscription. Return 0 if unavailable.
+     * <p>
+     * Requires Permission:
+     *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
+     * @hide
+     */
+    public int getVoiceMessageCount(int subscription) {
         try {
-            return getITelephony().getVoiceMessageCount();
+            return getITelephony().getVoiceMessageCountOnSubscription(subscription);
         } catch (RemoteException ex) {
             return 0;
         } catch (NullPointerException ex) {
@@ -684,14 +1001,26 @@ public class TelephonyManager {
 
     /**
      * Retrieves the alphabetic identifier associated with the voice
-     * mail number.
+     * mail number of default subscription.
      * <p>
      * Requires Permission:
      *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
      */
     public String getVoiceMailAlphaTag() {
+        getVoiceMailAlphaTag(getDefaultSubscription());
+    }
+
+    /**
+     * Retrieves the alphabetic identifier associated with the voice
+     * mail number for a subscription.
+     * <p>
+     * Requires Permission:
+     *   {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
+     * @hide
+     */
+    public String getVoiceMailAlphaTag(int subscription) {
         try {
-            return getSubscriberInfo().getVoiceMailAlphaTag();
+            return getSubscriberInfo().getVoiceMailAlphaTagOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -718,11 +1047,22 @@ public class TelephonyManager {
     public static final int CALL_STATE_OFFHOOK = 2;
 
     /**
-     * Returns a constant indicating the call state (cellular) on the device.
+     * Returns a constant indicating the call state (cellular) of
+     * the device on default subscription.
      */
     public int getCallState() {
+        return getCallState(getDefaultSubscription());
+    }
+
+    /**
+     * Returns a constant indicating the call state (cellular) on the device
+     * for a subscription.
+     *
+     * @hide
+     */
+    public int getCallState(int subscription) {
         try {
-            return getITelephony().getCallState();
+            return getITelephony().getCallStateOnSubscription(subscription);
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return CALL_STATE_IDLE;
@@ -748,7 +1088,7 @@ public class TelephonyManager {
 
     /**
      * Returns a constant indicating the type of activity on a data connection
-     * (cellular).
+     * (cellular) on default subscription.
      *
      * @see #DATA_ACTIVITY_NONE
      * @see #DATA_ACTIVITY_IN
@@ -757,8 +1097,18 @@ public class TelephonyManager {
      * @see #DATA_ACTIVITY_DORMANT
      */
     public int getDataActivity() {
+        return getDataActivity(getDefaultSubscription());
+    }
+
+    /**
+     * Returns a constant indicating the type of activity on a data connection
+     * (cellular) for a subscription.
+     *
+     * @hide
+     */
+    public int getDataActivity(int subscription) {
         try {
-            return getITelephony().getDataActivity();
+            return getITelephony().getDataActivityOnSubscription(subscription);
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return DATA_ACTIVITY_NONE;
@@ -781,7 +1131,7 @@ public class TelephonyManager {
 
     /**
      * Returns a constant indicating the current data connection state
-     * (cellular).
+     * (cellular) for default subscription.
      *
      * @see #DATA_DISCONNECTED
      * @see #DATA_CONNECTING
@@ -789,8 +1139,18 @@ public class TelephonyManager {
      * @see #DATA_SUSPENDED
      */
     public int getDataState() {
+        return getDataState(getDefaultSubscription());
+    }
+
+    /**
+     * Returns a constant indicating the current data connection state
+     * (cellular) of a subscription.
+     *
+     * @hide
+     */
+    public int getDataState(int subscription) {
         try {
-            return getITelephony().getDataState();
+            return getITelephony().getDataStateOnSubscription(subscription);
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return DATA_DISCONNECTED;
@@ -845,13 +1205,22 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the CDMA ERI icon index to display
+     * Returns the CDMA ERI icon index to display for default subscription.
      *
      * @hide
      */
     public int getCdmaEriIconIndex() {
+        return getCdmaEriIconIndex(getDefaultSubscription());
+    }
+
+    /**
+     * Returns the CDMA ERI icon index to display for a subscription
+     *
+     * @hide
+     */
+    public int getCdmaEriIconIndex(int subscription) {
         try {
-            return getITelephony().getCdmaEriIconIndex();
+            return getITelephony().getCdmaEriIconIndexOnSubscription(subscription);
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return -1;
@@ -861,15 +1230,26 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the CDMA ERI icon mode,
+     * Returns the CDMA ERI icon mode for default subscription.
      * 0 - ON
      * 1 - FLASHING
      *
      * @hide
      */
     public int getCdmaEriIconMode() {
+        getCdmaEriIconMode(getDefaultSubscription());
+    }
+
+    /**
+     * Returns the CDMA ERI icon mode for a subscription.
+     * 0 - ON
+     * 1 - FLASHING
+     *
+     * @hide
+     */
+    public int getCdmaEriIconMode(int subscription) {
         try {
-            return getITelephony().getCdmaEriIconMode();
+            return getITelephony().getCdmaEriIconModeOnSubscription(subscription);
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return -1;
@@ -879,13 +1259,22 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the CDMA ERI text,
+     * Returns the CDMA ERI text for default subscription.
      *
      * @hide
      */
     public String getCdmaEriText() {
+        getCdmaEriText(getDefaultSubscription());
+    }
+
+    /**
+     * Returns the CDMA ERI text, of a subscription
+     *
+     * @hide
+     */
+    public String getCdmaEriText(int subscription) {
         try {
-            return getITelephony().getCdmaEriText();
+            return getITelephony().getCdmaEriTextOnSubscription(subscription);
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return null;

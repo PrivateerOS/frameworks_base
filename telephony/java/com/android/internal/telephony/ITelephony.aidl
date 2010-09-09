@@ -38,10 +38,26 @@ interface ITelephony {
     void dial(String number);
 
     /**
+     * Dial a number. This doesn't place the call. It displays
+     * the Dialer screen.
+     * @param number the number to be dialed. If null, this
+     * would display the Dialer screen with no number pre-filled.
+     * @param subscription user preferred subscription.
+     */
+    void dialOnSubscription(String number, int subscription);
+
+    /**
      * Place a call to the specified number.
      * @param number the number to be called.
      */
     void call(String number);
+
+    /**
+     * Place a call to the specified number.
+     * @param number the number to be called.
+     * @param subscription user preferred subscription.
+     */
+    void callOnSubscription(String number, int subscription);
 
     /**
      * If there is currently a call in progress, show the call screen.
@@ -71,6 +87,13 @@ interface ITelephony {
      * @return whether it hung up
      */
     boolean endCall();
+
+    /**
+     * End call or go to the Home screen
+     * @param subscription user preferred subscription.
+     * @return whether it hung up
+     */
+    boolean endCallOnSubscription(int subscription);
 
     /**
      * Answer the currently-ringing call.
@@ -109,10 +132,25 @@ interface ITelephony {
     boolean isOffhook();
 
     /**
+     * Check if we are in either an active or holding call
+     * @param subscription user preferred subscription.
+     * @return true if the phone state is OFFHOOK.
+     */
+    boolean isOffhookOnSubscription(int subscription);
+
+    /**
      * Check if an incoming phone call is ringing or call waiting.
      * @return true if the phone state is RINGING.
      */
     boolean isRinging();
+
+    /**
+     * Check if an incoming phone call is ringing or call waiting.
+     *
+     * @param subscription user preferred subscription.
+     * @return true if the phone state is RINGING.
+     */
+    boolean isRingingOnSubscription(int subscription);
 
     /**
      * Check if the phone is idle.
@@ -127,10 +165,25 @@ interface ITelephony {
     boolean isRadioOn();
 
     /**
+     * Check to see if the radio is on or not.
+     * @param subscription user preferred subscription.
+     * @return returns true if the radio is on.
+     */
+    boolean isRadioOnOnSubscription(int subscription);
+
+    /**
      * Check if the SIM pin lock is enabled.
      * @return true if the SIM pin lock is enabled.
      */
     boolean isSimPinEnabled();
+
+    /**
+     * Check if the SIM pin lock is enabled.
+     *
+     * @param subscription user preferred subscription.
+     * @return true if the SIM pin lock is enabled.
+     */
+    boolean isSimPinEnabledOnSubscription(int subscription);
 
     /**
      * Cancels the missed calls notification.
@@ -138,11 +191,25 @@ interface ITelephony {
     void cancelMissedCallsNotification();
 
     /**
+     * Cancels the missed calls notification.
+     * @param subscription user preferred subscription.
+     */
+    void cancelMissedCallsNotificationOnSubscription(int subscription);
+
+    /**
      * Supply a pin to unlock the SIM.  Blocks until a result is determined.
      * @param pin The pin to check.
      * @return whether the operation was a success.
      */
     boolean supplyPin(String pin);
+
+    /**
+     * Supply a pin to unlock the SIM.  Blocks until a result is determined.
+     * @param pin The pin to check.
+     * @param subscription user preferred subscription.
+     * @return whether the operation was a success.
+     */
+    boolean supplyPinOnSubscription(String pin, int subscription);
 
     /**
      * Handles PIN MMI commands (PIN/PIN2/PUK/PUK2), which are initiated
@@ -154,9 +221,25 @@ interface ITelephony {
     boolean handlePinMmi(String dialString);
 
     /**
+     * Handles PIN MMI commands (PIN/PIN2/PUK/PUK2), which are initiated
+     * without SEND (so <code>dial</code> is not appropriate).
+     *
+     * @param dialString the MMI command to be executed.
+     * @param subscription user preferred subscription.
+     * @return true if MMI command is executed.
+     */
+    boolean handlePinMmiOnSubscription(String dialString, int subscription);
+
+    /**
      * Toggles the radio on or off.
      */
     void toggleRadioOnOff();
+
+     /**
+     * Toggles the radio on or off.
+     * @param subscription user preferred subscription.
+     */
+    void toggleRadioOnOffOnSubscription(int subscription);
 
     /**
      * Set the radio to on or off
@@ -164,9 +247,21 @@ interface ITelephony {
     boolean setRadio(boolean turnOn);
 
     /**
+     * Set the radio to on or off
+     * @param subscription user preferred subscription.
+     */
+    boolean setRadioOnSubscription(boolean turnOn, int subscription);
+
+    /**
      * Request to update location information in service state
      */
     void updateServiceLocation();
+
+    /**
+     * Request to update location information in service state
+     * @param subscription user preferred subscription.
+     */
+    void updateServiceLocationOnSubscription(int subscription);
 
     /**
      * Enable location update notifications.
@@ -174,14 +269,32 @@ interface ITelephony {
     void enableLocationUpdates();
 
     /**
+     * Enable location update notifications.
+     * @param subscription user preferred subscription.
+     */
+    void enableLocationUpdatesOnSubscription(int subscription);
+
+    /**
      * Disable location update notifications.
      */
     void disableLocationUpdates();
 
     /**
+     * Disable location update notifications.
+     * @param subscription user preferred subscription.
+     */
+    void disableLocationUpdatesOnSubscription(int subscription);
+
+    /**
      * Enable a specific APN type.
      */
     int enableApnType(String type);
+
+     /**
+     * Enable a specific APN type.
+     * @param subscription user preferred subscription.
+     */
+    int enableApnTypeOnSubscription(String type, int subscription);
 
     /**
      * Disable a specific APN type.
@@ -189,9 +302,21 @@ interface ITelephony {
     int disableApnType(String type);
 
     /**
+     * Disable a specific APN type.
+     * @param subscription user preferred subscription.
+     */
+    int disableApnTypeOnSubscription(String type, int subscription);
+
+    /**
      * Allow mobile data connections.
      */
     boolean enableDataConnectivity();
+
+    /**
+     * Allow mobile data connections.
+     * @param subscription user preferred subscription.
+     */
+    boolean enableDataConnectivityOnSubscription(int subscription);
 
     /**
      * Disallow mobile data connections.
@@ -199,20 +324,44 @@ interface ITelephony {
     boolean disableDataConnectivity();
 
     /**
+     * Disallow mobile data connections.
+     * @param subscription user preferred subscription.
+     */
+    boolean disableDataConnectivityOnSubscription(int subscription);
+
+    /**
      * Report whether data connectivity is possible.
      */
     boolean isDataConnectivityPossible();
 
+    /**
+     * Report whether data connectivity is possible.
+     * @param subscription user preferred subscription.
+     */
+    boolean isDataConnectivityPossibleOnSubscription(int subscription);
+
     Bundle getCellLocation();
+
+    Bundle getCellLocationOnSubscription(int subscription);
 
     /**
      * Returns the neighboring cell information of the device.
      */
     List<NeighboringCellInfo> getNeighboringCellInfo();
 
+    /**
+     * Returns the neighboring cell information of the device.
+     * @param subscription user preferred subscription.
+     */
+    List<NeighboringCellInfo> getNeighboringCellInfoOnSubscription(int subscription);
+
      int getCallState();
      int getDataActivity();
      int getDataState();
+
+     int getCallStateOnSubscription(int subscription);
+     int getDataActivityOnSubscription(int subscription);
+     int getDataStateOnSubscription(int subscription);
 
     /**
      * Returns the current active phone type as integer.
@@ -222,9 +371,23 @@ interface ITelephony {
     int getActivePhoneType();
 
     /**
+     * Returns the current active phone type as integer.
+     * Returns TelephonyManager.PHONE_TYPE_CDMA if RILConstants.CDMA_PHONE
+     * and TelephonyManager.PHONE_TYPE_GSM if RILConstants.GSM_PHONE
+     * @param subscription user preferred subscription.
+     */
+    int getActivePhoneTypeOnSubscription(int subscription);
+
+    /**
      * Returns the CDMA ERI icon index to display
      */
     int getCdmaEriIconIndex();
+
+    /**
+     * Returns the CDMA ERI icon index to display
+     * @param subscription user preferred subscription.
+     */
+    int getCdmaEriIconIndexOnSubscription(int subscription);
 
     /**
      * Returns the CDMA ERI icon mode,
@@ -234,9 +397,23 @@ interface ITelephony {
     int getCdmaEriIconMode();
 
     /**
+     * Returns the CDMA ERI icon mode,
+     * 0 - ON
+     * 1 - FLASHING
+     * @param subscription user preferred subscription.
+     */
+    int getCdmaEriIconModeOnSubscription(int subscription);
+
+    /**
      * Returns the CDMA ERI text,
      */
     String getCdmaEriText();
+
+    /**
+     * Returns the CDMA ERI text,
+     * @param subscription user preferred subscription.
+     */
+    String getCdmaEriTextOnSubscription(int subscription);
 
     /**
      * Returns true if CDMA provisioning needs to run.
@@ -244,18 +421,41 @@ interface ITelephony {
     boolean getCdmaNeedsProvisioning();
 
     /**
+     * Returns true if CDMA provisioning needs to run.
+     * @param subscription user preferred subscription.
+     */
+    boolean getCdmaNeedsProvisioningOnSubscription(int subscription);
+
+    /**
       * Returns the unread count of voicemails
       */
     int getVoiceMessageCount();
 
     /**
+      * Returns the unread count of voicemails
+      */
+    int getVoiceMessageCountOnSubscription(int subscription);
+
+    /**
       * Returns the network type
+      * @param subscription user preferred subscription.
       */
     int getNetworkType();
-    
+
+    /**
+     * @param subscription user preferred subscription.
+     * Returns the network type
+     */
+    int getNetworkTypeOnSubscription(int subscription);
+
     /**
      * Return true if an ICC card is present
      */
     boolean hasIccCard();
+
+    /**
+     * Return true if an ICC card is present for a subscription
+     */
+    boolean hasIccCardOnSubscription(int subscription);
 }
 
