@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA7n///iY\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1004649
+      },
+      "writtenOn": "2010-09-21T19:39:55Z",
+      "side": 1,
+      "message": "Does FileMap use mmap, and can this data be on sdcard? I remember hearing a rumor that mmapped files on sdcard will cause a signal when the sdcard is removed. Is this a concern here?",
+      "revId": "20a096ec1e5bc97248a41ebc5271e83695558648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA7n///iU\u003d",
+        "filename": "drm/drmserver/DrmManagerService.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1004649
+      },
+      "writtenOn": "2010-09-21T19:39:55Z",
+      "side": 1,
+      "message": "I suggest a macro / constant for these strings.",
+      "revId": "20a096ec1e5bc97248a41ebc5271e83695558648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA7n///iM\u003d",
+        "filename": "drm/java/android/drm/DrmManagerClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1004649
+      },
+      "writtenOn": "2010-09-21T19:39:55Z",
+      "side": 1,
+      "message": "I personally prefer marking the method implementation \"synchronized\" instead of explicit \"synchronized (this)\", but that is just a style issue. I didn\u0027t see anything in our Java style guide or Android-specific addendum about this.",
+      "revId": "20a096ec1e5bc97248a41ebc5271e83695558648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
