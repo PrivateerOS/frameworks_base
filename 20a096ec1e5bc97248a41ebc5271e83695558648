@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA7n///hk\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1004291
+      },
+      "writtenOn": "2010-09-22T00:02:00Z",
+      "side": 1,
+      "message": "I did not know that rumor.\nDo you mean, it is better not to use FileMap here?",
+      "parentUuid": "AAAA7n///iY\u003d",
+      "revId": "20a096ec1e5bc97248a41ebc5271e83695558648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA7n///iU\u003d",
         "filename": "drm/drmserver/DrmManagerService.cpp",
         "patchSetId": 4
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA7n///hs\u003d",
+        "filename": "drm/drmserver/DrmManagerService.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1004291
+      },
+      "writtenOn": "2010-09-22T00:02:00Z",
+      "side": 1,
+      "message": "Yes, it would be fixed by next patch.",
+      "parentUuid": "AAAA7n///iU\u003d",
+      "revId": "20a096ec1e5bc97248a41ebc5271e83695558648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA7n///iM\u003d",
         "filename": "drm/java/android/drm/DrmManagerClient.java",
         "patchSetId": 4
@@ -47,6 +83,24 @@
       "writtenOn": "2010-09-21T19:39:55Z",
       "side": 1,
       "message": "I personally prefer marking the method implementation \"synchronized\" instead of explicit \"synchronized (this)\", but that is just a style issue. I didn\u0027t see anything in our Java style guide or Android-specific addendum about this.",
+      "revId": "20a096ec1e5bc97248a41ebc5271e83695558648",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA7n///ho\u003d",
+        "filename": "drm/java/android/drm/DrmManagerClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1004291
+      },
+      "writtenOn": "2010-09-22T00:02:00Z",
+      "side": 1,
+      "message": "Yes, after confirming no issue, I\u0027ll move \"synchronized\" to the method itself.",
+      "parentUuid": "AAAA7n///iM\u003d",
       "revId": "20a096ec1e5bc97248a41ebc5271e83695558648",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
