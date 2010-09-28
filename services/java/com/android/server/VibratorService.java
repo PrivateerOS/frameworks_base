@@ -33,6 +33,7 @@ import android.util.Slog;
 
 import java.util.LinkedList;
 import java.util.ListIterator;
+import java.util.NoSuchElementException;
 
 public class VibratorService extends IVibratorService.Stub {
     private static final String TAG = "VibratorService";
@@ -263,15 +264,29 @@ public class VibratorService extends IVibratorService.Stub {
             Vibration vib = iter.next();
             if (vib.mToken == token) {
                 iter.remove();
+                unlinkToDeath(vib);
                 return vib;
             }
         }
         // We might be looking for a simple vibration which is only stored in
         // mCurrentVibration.
         if (mCurrentVibration != null && mCurrentVibration.mToken == token) {
+            unlinkToDeath(mCurrentVibration);
             return mCurrentVibration;
         }
         return null;
+    }
+
+    private void unlinkToDeath(Vibration vib) {
+        if (vib.mPattern != null) {
+            // If Vibration object has a pattern,
+            // the Vibration object has also been linkedToDeath.
+            try {
+                vib.mToken.unlinkToDeath(vib, 0);
+            } catch (NoSuchElementException e) {
+                // Do nothing.
+            }
+        }
     }
 
     private class VibrateThread extends Thread {
@@ -348,6 +363,7 @@ public class VibratorService extends IVibratorService.Stub {
                     // If this vibration finished naturally, start the next
                     // vibration.
                     mVibrations.remove(mVibration);
+                    unlinkToDeath(mVibration);
                     startNextVibrationLocked();
                 }
             }
