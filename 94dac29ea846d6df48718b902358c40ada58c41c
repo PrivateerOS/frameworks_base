@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA7n//+0E\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1004649
+      },
+      "writtenOn": "2010-09-29T16:42:27Z",
+      "side": 1,
+      "message": "if (size !\u003d write(...)) might be safer ... \nwrite can return _either_ -1 on error, or a value \u003c size but not -1 if it was able to write partial data [for example if disk / flash full]",
+      "revId": "94dac29ea846d6df48718b902358c40ada58c41c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA7n//+0A\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1004649
+      },
+      "writtenOn": "2010-09-29T16:42:27Z",
+      "side": 1,
+      "message": "same here",
+      "revId": "94dac29ea846d6df48718b902358c40ada58c41c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
