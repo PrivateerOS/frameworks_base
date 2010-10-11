@@ -30,6 +30,7 @@ import com.android.ninepatch.NinePatch;
 import com.android.tools.layoutlib.create.MethodAdapter;
 import com.android.tools.layoutlib.create.OverrideMethod;
 
+import android.content.pm.PackageParser.NewPermissionInfo;
 import android.content.res.Configuration;
 import android.graphics.Bitmap;
 import android.graphics.Canvas;
@@ -77,6 +78,7 @@ public final class Bridge implements ILayoutBridge {
 
     private static final int DEFAULT_TITLE_BAR_HEIGHT = 25;
     private static final int DEFAULT_STATUS_BAR_HEIGHT = 25;
+    private static final int API_LEVEL = 8;
 
     public static class StaticMethodNotImplementedException extends RuntimeException {
         private static final long serialVersionUID = 1L;
@@ -150,7 +152,7 @@ public final class Bridge implements ILayoutBridge {
      * @see com.android.layoutlib.api.ILayoutBridge#getApiLevel()
      */
     public int getApiLevel() {
-        return API_CURRENT;
+        return API_LEVEL;
     }
 
     /*
@@ -369,7 +371,8 @@ public final class Bridge implements ILayoutBridge {
             metrics.xdpi = xdpi;
             metrics.ydpi = ydpi;
 
-            context = new BridgeContext(projectKey, metrics, currentTheme, projectResources,
+            ProjectKeyWrapper projectKeyWrapper = new ProjectKeyWrapper(getApiLevel(), projectKey);
+            context = new BridgeContext(projectKeyWrapper, metrics, currentTheme, projectResources,
                     frameworkResources, styleParentMap, customViewLoader, logger);
             BridgeInflater inflater = new BridgeInflater(context, customViewLoader);
             context.setBridgeInflater(inflater);
@@ -1167,4 +1170,27 @@ public final class Bridge implements ILayoutBridge {
         }
     }
 
+
+    /**
+     * Adds API level to the context
+     *
+     */
+    public static final class ProjectKeyWrapper {
+
+        private int mSdkVersion;
+        private Object mProjectKey;
+
+        public ProjectKeyWrapper(int sdkVersion, Object projectKey) {
+            super();
+            this.mSdkVersion = sdkVersion;
+            this.mProjectKey = projectKey;
+        }
+
+        public int getSdkVersion() {
+            return mSdkVersion;
+        }
+        public Object getProjectKey() {
+            return mProjectKey;
+        }
+    }
 }

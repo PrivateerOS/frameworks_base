@@ -42,6 +42,7 @@ import android.database.sqlite.SQLiteDatabase.CursorFactory;
 import android.graphics.Bitmap;
 import android.graphics.drawable.Drawable;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
@@ -87,6 +88,7 @@ public final class BridgeContext extends Context {
     private final IProjectCallback mProjectCallback;
     private final ILayoutLog mLogger;
     private BridgeContentResolver mContentResolver;
+    private ApplicationInfo mApplicationInfo;
 
     /**
      * @param projectKey An Object identifying the project. This is used for the cache mechanism.
@@ -109,7 +111,15 @@ public final class BridgeContext extends Context {
             Map<String, Map<String, IResourceValue>> frameworkResources,
             Map<IStyleResourceValue, IStyleResourceValue> styleInheritanceMap,
             IProjectCallback customViewLoader, ILayoutLog logger) {
-        mProjectKey = projectKey;
+        int sdkVersion = Build.VERSION_CODES.DONUT;
+        if (projectKey instanceof Bridge.ProjectKeyWrapper) {
+            mProjectKey = ((Bridge.ProjectKeyWrapper) projectKey).getProjectKey();
+            sdkVersion = ((Bridge.ProjectKeyWrapper) projectKey).getSdkVersion();
+        } else {
+            mProjectKey = projectKey;
+        }
+        mApplicationInfo = new ApplicationInfo();
+        mApplicationInfo.targetSdkVersion = sdkVersion;
         mProjectCallback = customViewLoader;
         mLogger = logger;
         Configuration config = new Configuration();
@@ -991,8 +1001,7 @@ public final class BridgeContext extends Context {
 
     @Override
     public ApplicationInfo getApplicationInfo() {
-        // TODO Auto-generated method stub
-        return null;
+        return mApplicationInfo;
     }
 
     @Override
