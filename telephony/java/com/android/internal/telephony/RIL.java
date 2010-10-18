@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2006 The Android Open Source Project
+ * Copyright (C) 2006,2010 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -53,8 +53,6 @@ import com.android.internal.telephony.DataCallState;
 import com.android.internal.telephony.gsm.NetworkInfo;
 import com.android.internal.telephony.gsm.SmsBroadcastConfigInfo;
 import com.android.internal.telephony.gsm.SuppServiceNotification;
-import com.android.internal.telephony.IccCardApplication;
-import com.android.internal.telephony.IccCardStatus;
 import com.android.internal.telephony.IccUtils;
 import com.android.internal.telephony.RILConstants;
 import com.android.internal.telephony.SmsResponse;
@@ -712,89 +710,89 @@ public final class RIL extends BaseCommands implements CommandsInterface {
     }
 
     public void
-    supplyIccPin(String pin, Message result) {
+    supplyIccPin(String aid, String pin, Message result) {
         //Note: This RIL request has not been renamed to ICC,
         //       but this request is also valid for SIM and RUIM
         RILRequest rr = RILRequest.obtain(RIL_REQUEST_ENTER_SIM_PIN, result);
 
         if (RILJ_LOGD) riljLog(rr.serialString() + "> " + requestToString(rr.mRequest));
 
-        rr.mp.writeInt(1);
         rr.mp.writeString(pin);
+        rr.mp.writeString(aid);
 
         send(rr);
     }
 
     public void
-    supplyIccPuk(String puk, String newPin, Message result) {
+    supplyIccPuk(String aid, String puk, String newPin, Message result) {
         //Note: This RIL request has not been renamed to ICC,
         //       but this request is also valid for SIM and RUIM
         RILRequest rr = RILRequest.obtain(RIL_REQUEST_ENTER_SIM_PUK, result);
 
         if (RILJ_LOGD) riljLog(rr.serialString() + "> " + requestToString(rr.mRequest));
 
-        rr.mp.writeInt(2);
         rr.mp.writeString(puk);
         rr.mp.writeString(newPin);
+        rr.mp.writeString(aid);
 
         send(rr);
     }
 
     public void
-    supplyIccPin2(String pin, Message result) {
+    supplyIccPin2(String aid, String pin, Message result) {
         //Note: This RIL request has not been renamed to ICC,
         //       but this request is also valid for SIM and RUIM
         RILRequest rr = RILRequest.obtain(RIL_REQUEST_ENTER_SIM_PIN2, result);
 
         if (RILJ_LOGD) riljLog(rr.serialString() + "> " + requestToString(rr.mRequest));
 
-        rr.mp.writeInt(1);
         rr.mp.writeString(pin);
+        rr.mp.writeString(aid);
 
         send(rr);
     }
 
     public void
-    supplyIccPuk2(String puk, String newPin2, Message result) {
+    supplyIccPuk2(String aid, String puk, String newPin2, Message result) {
         //Note: This RIL request has not been renamed to ICC,
         //       but this request is also valid for SIM and RUIM
         RILRequest rr = RILRequest.obtain(RIL_REQUEST_ENTER_SIM_PUK2, result);
 
         if (RILJ_LOGD) riljLog(rr.serialString() + "> " + requestToString(rr.mRequest));
 
-        rr.mp.writeInt(2);
         rr.mp.writeString(puk);
         rr.mp.writeString(newPin2);
+        rr.mp.writeString(aid);
 
         send(rr);
     }
 
     public void
-    changeIccPin(String oldPin, String newPin, Message result) {
+    changeIccPin(String aid, String oldPin, String newPin, Message result) {
         //Note: This RIL request has not been renamed to ICC,
         //       but this request is also valid for SIM and RUIM
         RILRequest rr = RILRequest.obtain(RIL_REQUEST_CHANGE_SIM_PIN, result);
 
         if (RILJ_LOGD) riljLog(rr.serialString() + "> " + requestToString(rr.mRequest));
 
-        rr.mp.writeInt(2);
         rr.mp.writeString(oldPin);
         rr.mp.writeString(newPin);
+        rr.mp.writeString(aid);
 
         send(rr);
     }
 
     public void
-    changeIccPin2(String oldPin2, String newPin2, Message result) {
+    changeIccPin2(String aid, String oldPin2, String newPin2, Message result) {
         //Note: This RIL request has not been renamed to ICC,
         //       but this request is also valid for SIM and RUIM
         RILRequest rr = RILRequest.obtain(RIL_REQUEST_CHANGE_SIM_PIN2, result);
 
         if (RILJ_LOGD) riljLog(rr.serialString() + "> " + requestToString(rr.mRequest));
 
-        rr.mp.writeInt(2);
         rr.mp.writeString(oldPin2);
         rr.mp.writeString(newPin2);
+        rr.mp.writeString(aid);
 
         send(rr);
     }
@@ -876,13 +874,14 @@ public final class RIL extends BaseCommands implements CommandsInterface {
     }
 
     public void
-    getIMSI(Message result) {
+    getIMSI(String aid, Message result) {
         RILRequest rr = RILRequest.obtain(RIL_REQUEST_GET_IMSI, result);
 
+        rr.mp.writeString(aid);
+
         if (RILJ_LOGD) riljLog(rr.serialString() +
-                              "> getIMSI:RIL_REQUEST_GET_IMSI " +
-                              RIL_REQUEST_GET_IMSI +
-                              " " + requestToString(rr.mRequest));
+                              "> getIMSI: " + requestToString(rr.mRequest)
+                              + " aid: " + aid);
 
         send(rr);
     }
@@ -1470,7 +1469,7 @@ public final class RIL extends BaseCommands implements CommandsInterface {
 
 
     public void
-    iccIO (int command, int fileid, String path, int p1, int p2, int p3,
+    iccIO (String aid, int command, int fileid, String path, int p1, int p2, int p3,
             String data, String pin2, Message result) {
         //Note: This RIL request has not been renamed to ICC,
         //       but this request is also valid for SIM and RUIM
@@ -1485,12 +1484,15 @@ public final class RIL extends BaseCommands implements CommandsInterface {
         rr.mp.writeInt(p3);
         rr.mp.writeString(data);
         rr.mp.writeString(pin2);
+        rr.mp.writeString(aid);
 
-        if (RILJ_LOGD) riljLog(rr.serialString() + "> iccIO: " + requestToString(rr.mRequest)
+        if (RILJ_LOGD) riljLog(rr.serialString() + "> iccIO: "
+                + requestToString(rr.mRequest)
                 + " 0x" + Integer.toHexString(command)
                 + " 0x" + Integer.toHexString(fileid) + " "
                 + " path: " + path + ","
-                + p1 + "," + p2 + "," + p3);
+                + p1 + "," + p2 + "," + p3
+                + " aid: " + aid);
 
         send(rr);
     }
@@ -1658,40 +1660,44 @@ public final class RIL extends BaseCommands implements CommandsInterface {
     }
 
     public void
-    queryFacilityLock (String facility, String password, int serviceClass,
+    queryFacilityLock (String aid, String facility, String password, int serviceClass,
                             Message response) {
         RILRequest rr = RILRequest.obtain(RIL_REQUEST_QUERY_FACILITY_LOCK, response);
 
-        if (RILJ_LOGD) riljLog(rr.serialString() + "> " + requestToString(rr.mRequest));
+        if (RILJ_LOGD) riljLog(rr.serialString() + "> " + requestToString(rr.mRequest)
+                + " facility: " + facility + " aid: " + aid);
 
         // count strings
-        rr.mp.writeInt(3);
+        rr.mp.writeInt(4);
 
         rr.mp.writeString(facility);
         rr.mp.writeString(password);
-
         rr.mp.writeString(Integer.toString(serviceClass));
+        rr.mp.writeString(aid);
 
         send(rr);
     }
 
     public void
-    setFacilityLock (String facility, boolean lockState, String password,
+    setFacilityLock (String aid, String facility, boolean lockState, String password,
                         int serviceClass, Message response) {
         String lockString;
          RILRequest rr
                 = RILRequest.obtain(RIL_REQUEST_SET_FACILITY_LOCK, response);
 
-        if (RILJ_LOGD) riljLog(rr.serialString() + "> " + requestToString(rr.mRequest));
+        if (RILJ_LOGD) riljLog(rr.serialString() + "> " + requestToString(rr.mRequest)
+                + " facility: " + facility
+                + " lockstate: " + lockState + " aid: " + aid);
 
         // count strings
-        rr.mp.writeInt(4);
+        rr.mp.writeInt(5);
 
         rr.mp.writeString(facility);
         lockString = (lockState)?"1":"0";
         rr.mp.writeString(lockString);
         rr.mp.writeString(password);
         rr.mp.writeString(Integer.toString(serviceClass));
+        rr.mp.writeString(aid);
 
         send(rr);
 
@@ -2907,34 +2913,35 @@ public final class RIL extends BaseCommands implements CommandsInterface {
 
     private Object
     responseIccCardStatus(Parcel p) {
-        IccCardApplication ca;
+        UiccCardStatusResponse r = new UiccCardStatusResponse();
+        UiccCardStatusResponse.CardStatus cs = r.new CardStatus();
+        cs.card_state = UiccConstants.CardState.values()[p.readInt()];
+        cs.universal_pin_state = UiccConstants.PinState.values()[p.readInt()];
+        cs.subscription_3gpp_app_index = p.readInt();
+        cs.subscription_3gpp2_app_index = p.readInt();
+        cs.subscription_ims_app_index = p.readInt();
+        int num_applications = p.readInt();
 
-        IccCardStatus status = new IccCardStatus();
-        status.setCardState(p.readInt());
-        status.setUniversalPinState(p.readInt());
-        status.setGsmUmtsSubscriptionAppIndex(p.readInt());
-        status.setCdmaSubscriptionAppIndex(p.readInt());
-        int numApplications = p.readInt();
-
-        // limit to maximum allowed applications
-        if (numApplications > IccCardStatus.CARD_MAX_APPS) {
-            numApplications = IccCardStatus.CARD_MAX_APPS;
+        if (num_applications > UiccConstants.RIL_CARD_MAX_APPS) {
+            num_applications = UiccConstants.RIL_CARD_MAX_APPS;
         }
-        status.setNumApplications(numApplications);
 
-        for (int i = 0 ; i < numApplications ; i++) {
-            ca = new IccCardApplication();
-            ca.app_type       = ca.AppTypeFromRILInt(p.readInt());
-            ca.app_state      = ca.AppStateFromRILInt(p.readInt());
-            ca.perso_substate = ca.PersoSubstateFromRILInt(p.readInt());
+        cs.applications = new UiccCardStatusResponse.CardStatus.AppStatus[num_applications];
+        for (int j = 0 ; j < num_applications ; j++) {
+            UiccCardStatusResponse.CardStatus.AppStatus ca;
+            ca = cs.new AppStatus();
+            ca.app_type       = UiccConstants.AppType.values()[p.readInt()];
+            ca.app_state      = UiccConstants.AppState.values()[p.readInt()];
+            ca.perso_substate = UiccConstants.PersoSubState.values()[p.readInt()];
             ca.aid            = p.readString();
             ca.app_label      = p.readString();
             ca.pin1_replaced  = p.readInt();
-            ca.pin1           = p.readInt();
-            ca.pin2           = p.readInt();
-            status.addApplication(ca);
+            ca.pin1           = UiccConstants.PinState.values()[p.readInt()];
+            ca.pin2           = UiccConstants.PinState.values()[p.readInt()];
+            cs.applications[j] = ca;
         }
-        return status;
+        r.card = cs;
+        return r;
     }
 
     private Object
