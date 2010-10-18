@@ -57,6 +57,9 @@ public class PhoneFactory {
      * instances
      */
     public static void makeDefaultPhone(Context context) {
+        try {
+            Thread.sleep(5000);
+        } catch (Exception e) {};
         synchronized(Phone.class) {
             if (!sMadeDefaults) {
                 sLooper = Looper.myLooper();
