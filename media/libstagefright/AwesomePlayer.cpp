@@ -554,6 +554,7 @@ status_t AwesomePlayer::play_l() {
     if (mVideoSource != NULL) {
         // Kick off video playback
         postVideoEvent_l();
+        deferredAudioSeek = true;
     }
 
     if (deferredAudioSeek) {
@@ -727,6 +728,12 @@ void AwesomePlayer::seekAudioIfNecessary_l() {
         mWatchForAudioSeekComplete = true;
         mWatchForAudioEOS = true;
         mSeekNotificationSent = false;
+    }
+
+    if (mAudioPlayer!=NULL && mVideoSource != NULL && (mFlags & PLAYING) && mSeeking) {
+        //pause the audio to prevent the audioplayer from playing the part we don't like to hear
+        LOGI("pause audio due to seek");
+        mAudioPlayer->pause();
     }
 }
 
@@ -910,6 +917,8 @@ void AwesomePlayer::onVideoEvent() {
             mAudioPlayer->seekTo(timeUs);
             mWatchForAudioSeekComplete = true;
             mWatchForAudioEOS = true;
+            LOGI("resume audio due to seek");
+            mAudioPlayer->resume();
         } else if (!mSeekNotificationSent) {
             // If we're playing video only, report seek complete now,
             // otherwise audio player will notify us later.
