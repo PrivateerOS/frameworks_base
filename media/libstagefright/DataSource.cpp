@@ -95,7 +95,8 @@ void DataSource::RegisterDefaultSniffers() {
     RegisterSniffer(SniffAMR);
     RegisterSniffer(SniffWAV);
     RegisterSniffer(SniffOgg);
-    RegisterSniffer(SniffDRM);
+    // comment out this method because drmserver is disabled
+    //RegisterSniffer(SniffDRM);
 }
 
 // static
