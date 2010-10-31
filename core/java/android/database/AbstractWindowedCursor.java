@@ -22,7 +22,7 @@ package android.database;
 public abstract class AbstractWindowedCursor extends AbstractCursor
 {
     @Override
-    public byte[] getBlob(int columnIndex)
+    public byte[] getBlob(int columnIndex) throws SQLException
     {
         checkPosition();
 
@@ -36,7 +36,7 @@ public abstract class AbstractWindowedCursor extends AbstractCursor
     }
 
     @Override
-    public String getString(int columnIndex)
+    public String getString(int columnIndex) throws SQLException
     {
         checkPosition();
 
@@ -64,7 +64,7 @@ public abstract class AbstractWindowedCursor extends AbstractCursor
     }
 
     @Override
-    public short getShort(int columnIndex)
+    public short getShort(int columnIndex) throws SQLException
     {
         checkPosition();
 
@@ -79,7 +79,7 @@ public abstract class AbstractWindowedCursor extends AbstractCursor
     }
 
     @Override
-    public int getInt(int columnIndex)
+    public int getInt(int columnIndex) throws SQLException
     {
         checkPosition();
 
@@ -94,7 +94,7 @@ public abstract class AbstractWindowedCursor extends AbstractCursor
     }
 
     @Override
-    public long getLong(int columnIndex)
+    public long getLong(int columnIndex) throws SQLException
     {
         checkPosition();
 
@@ -109,7 +109,7 @@ public abstract class AbstractWindowedCursor extends AbstractCursor
     }
 
     @Override
-    public float getFloat(int columnIndex)
+    public float getFloat(int columnIndex) throws SQLException
     {
         checkPosition();
 
@@ -124,7 +124,7 @@ public abstract class AbstractWindowedCursor extends AbstractCursor
     }
 
     @Override
-    public double getDouble(int columnIndex)
+    public double getDouble(int columnIndex) throws SQLException
     {
         checkPosition();
 

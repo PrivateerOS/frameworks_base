@@ -236,7 +236,7 @@ public class CursorWindow extends SQLiteClosable implements Parcelable {
      * @param col the column to read from
      * @return a String value for the given field
      */
-    public byte[] getBlob(int row, int col) {
+    public byte[] getBlob(int row, int col) throws SQLException {
         acquireReference();
         try {
             return getBlob_native(row - mStartPos, col);
@@ -254,7 +254,7 @@ public class CursorWindow extends SQLiteClosable implements Parcelable {
      * string value. If the type of column <code>col</code> is integral or floating-point,
      * then an {@link SQLiteException} is thrown.
      */
-    private native byte[] getBlob_native(int row, int col);
+    private native byte[] getBlob_native(int row, int col) throws SQLException;
 
     /**
      * Checks if a field contains either a blob or is null.
@@ -332,7 +332,7 @@ public class CursorWindow extends SQLiteClosable implements Parcelable {
      * @param col the column to read from
      * @return a String value for the given field
      */
-    public String getString(int row, int col) {
+    public String getString(int row, int col) throws SQLException {
         acquireReference();
         try {
             return getString_native(row - mStartPos, col);
@@ -354,7 +354,7 @@ public class CursorWindow extends SQLiteClosable implements Parcelable {
      * If the type of column <code>col</code> is a blob type, then an
      * {@link SQLiteException} is thrown.
      */
-    private native String getString_native(int row, int col);
+    private native String getString_native(int row, int col) throws SQLException;
 
     /**
      * copy the text for the given field in the provided char array.
@@ -396,7 +396,7 @@ public class CursorWindow extends SQLiteClosable implements Parcelable {
      * @param col the column to read from
      * @return a long value for the given field
      */
-    public long getLong(int row, int col) {
+    public long getLong(int row, int col) throws SQLException {
         acquireReference();
         try {
             return getLong_native(row - mStartPos, col);
@@ -417,7 +417,7 @@ public class CursorWindow extends SQLiteClosable implements Parcelable {
      * If the type of column <code>col</code> is a blob type, then an
      * {@link SQLiteException} is thrown.
      */
-    private native long getLong_native(int row, int col);
+    private native long getLong_native(int row, int col) throws SQLException;
 
     /**
      * Returns a double for the given field.
@@ -427,7 +427,7 @@ public class CursorWindow extends SQLiteClosable implements Parcelable {
      * @param col the column to read from
      * @return a double value for the given field
      */
-    public double getDouble(int row, int col) {
+    public double getDouble(int row, int col) throws SQLException {
         acquireReference();
         try {
             return getDouble_native(row - mStartPos, col);
@@ -447,7 +447,7 @@ public class CursorWindow extends SQLiteClosable implements Parcelable {
      * If the type of column <code>col</code> is a blob type, then an
      * {@link SQLiteException} is thrown.
      */
-    private native double getDouble_native(int row, int col);
+    private native double getDouble_native(int row, int col) throws SQLException;
 
     /**
      * Returns a short for the given field.
@@ -457,7 +457,7 @@ public class CursorWindow extends SQLiteClosable implements Parcelable {
      * @param col the column to read from
      * @return a short value for the given field
      */
-    public short getShort(int row, int col) {
+    public short getShort(int row, int col) throws SQLException {
         acquireReference();
         try {
             return (short) getLong_native(row - mStartPos, col);
@@ -473,7 +473,7 @@ public class CursorWindow extends SQLiteClosable implements Parcelable {
      * @param col the column to read from
      * @return an int value for the given field
      */
-    public int getInt(int row, int col) {
+    public int getInt(int row, int col) throws SQLException {
         acquireReference();
         try {
             return (int) getLong_native(row - mStartPos, col);
@@ -490,7 +490,7 @@ public class CursorWindow extends SQLiteClosable implements Parcelable {
      * @param col the column to read from
      * @return a float value for the given field
      */
-    public float getFloat(int row, int col) {
+    public float getFloat(int row, int col) throws SQLException {
         acquireReference();
         try {
             return (float) getDouble_native(row - mStartPos, col);
