@@ -40,6 +40,7 @@ import android.os.Binder;
 import android.os.Handler;
 import android.os.Message;
 import android.os.SystemClock;
+import android.provider.Settings;
 import android.provider.Telephony;
 import android.util.Slog;
 import android.view.Display;
@@ -319,7 +320,7 @@ public class StatusBarService extends IStatusBar.Stub
         mDateView.setVisibility(View.INVISIBLE);
 
         // before we register for broadcasts
-        mPlmnLabel.setText(R.string.lockscreen_carrier_default);
+        mPlmnLabel.setText(getDefaultPlmnText());
         mPlmnLabel.setVisibility(View.VISIBLE);
         mSpnLabel.setText("");
         mSpnLabel.setVisibility(View.GONE);
@@ -330,6 +331,7 @@ public class StatusBarService extends IStatusBar.Stub
         filter.addAction(Intent.ACTION_CLOSE_SYSTEM_DIALOGS);
         filter.addAction(Intent.ACTION_SCREEN_OFF);
         filter.addAction(Telephony.Intents.SPN_STRINGS_UPDATED_ACTION);
+        filter.addAction(Intent.ACTION_AIRPLANE_MODE_CHANGED);
         context.registerReceiver(mBroadcastReceiver, filter);
     }
 
@@ -1757,9 +1759,25 @@ public class StatusBarService extends IStatusBar.Stub
             else if (Intent.ACTION_CONFIGURATION_CHANGED.equals(action)) {
                 updateResources();
             }
+            else if (Intent.ACTION_AIRPLANE_MODE_CHANGED.equals(action)) {
+                final boolean showSpn = (mSpnLabel.getVisibility() == View.VISIBLE);
+                updateNetworkName(showSpn, mSpnLabel.getText().toString(), true, null);
+            }
         }
     };
-
+    private String getDefaultPlmnText() {
+        String plmn;
+        if (Settings.System.getInt(mContext.getContentResolver(),
+            Settings.System.AIRPLANE_MODE_ON, 0) == 1) {
+            plmn = mContext
+                    .getText(R.string.global_actions_airplane_mode_on_status)
+                    .toString();
+        } else {
+            plmn = mContext.getText(R.string.lockscreen_carrier_default)
+                    .toString();
+        }
+        return plmn;
+    }
     void updateNetworkName(boolean showSpn, String spn, boolean showPlmn, String plmn) {
         if (false) {
             Slog.d(TAG, "updateNetworkName showSpn=" + showSpn + " spn=" + spn
@@ -1771,7 +1789,7 @@ public class StatusBarService extends IStatusBar.Stub
             if (plmn != null) {
                 mPlmnLabel.setText(plmn);
             } else {
-                mPlmnLabel.setText(R.string.lockscreen_carrier_default);
+                mPlmnLabel.setText(getDefaultPlmnText());
             }
         } else {
             mPlmnLabel.setText("");
