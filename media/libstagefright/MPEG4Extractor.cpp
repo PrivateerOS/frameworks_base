@@ -667,7 +667,6 @@ status_t MPEG4Extractor::parseChunk(off_t *offset, int depth) {
         case FOURCC('m', 'o', 'o', 'f'):
         case FOURCC('t', 'r', 'a', 'f'):
         case FOURCC('m', 'f', 'r', 'a'):
-        case FOURCC('s', 'k', 'i' ,'p'):
         case FOURCC('u', 'd', 't', 'a'):
         case FOURCC('i', 'l', 's', 't'):
         {
@@ -1251,7 +1250,8 @@ status_t MPEG4Extractor::parseChunk(off_t *offset, int depth) {
 
             return parseDrmSINF(offset, data_offset);
         }
-
+        case FOURCC('s', 'k', 'i' ,'p'):
+        //Fall through; we can completely ignore this atom
         default:
         {
             *offset += chunk_size;
