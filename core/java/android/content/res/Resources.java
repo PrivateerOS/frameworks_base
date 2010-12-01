@@ -39,7 +39,7 @@ import android.view.Display;
 
 import java.io.IOException;
 import java.io.InputStream;
-import java.lang.ref.WeakReference;
+import java.lang.ref.SoftReference;
 import java.util.Locale;
 
 /**
@@ -74,12 +74,12 @@ public class Resources {
     /*package*/ final TypedValue mTmpValue = new TypedValue();
 
     // These are protected by the mTmpValue lock.
-    private final LongSparseArray<WeakReference<Drawable.ConstantState> > mDrawableCache
-            = new LongSparseArray<WeakReference<Drawable.ConstantState> >();
-    private final SparseArray<WeakReference<ColorStateList> > mColorStateListCache
-            = new SparseArray<WeakReference<ColorStateList> >();
-    private final LongSparseArray<WeakReference<Drawable.ConstantState> > mColorDrawableCache
-            = new LongSparseArray<WeakReference<Drawable.ConstantState> >();
+    private final LongSparseArray<SoftReference<Drawable.ConstantState> > mDrawableCache
+            = new LongSparseArray<SoftReference<Drawable.ConstantState> >();
+    private final SparseArray<SoftReference<ColorStateList> > mColorStateListCache
+            = new SparseArray<SoftReference<ColorStateList> >();
+    private final LongSparseArray<SoftReference<Drawable.ConstantState> > mColorDrawableCache
+            = new LongSparseArray<SoftReference<Drawable.ConstantState> >();
     private boolean mPreloading;
 
     /*package*/ TypedArray mCachedStyledAttributes = null;
@@ -1321,7 +1321,7 @@ public class Resources {
     }
 
     private void clearDrawableCache(
-            LongSparseArray<WeakReference<ConstantState>> cache,
+            LongSparseArray<SoftReference<ConstantState>> cache,
             int configChanges) {
         int N = cache.size();
         if (DEBUG_CONFIG) {
@@ -1329,7 +1329,7 @@ public class Resources {
                     + Integer.toHexString(configChanges));
         }
         for (int i=0; i<N; i++) {
-            WeakReference<Drawable.ConstantState> ref = cache.valueAt(i);
+            SoftReference<Drawable.ConstantState> ref = cache.valueAt(i);
             if (ref != null) {
                 Drawable.ConstantState cs = ref.get();
                 if (cs != null) {
@@ -1758,9 +1758,9 @@ public class Resources {
                         //        Integer.toHexString(key.intValue())
                         //        + " in " + this + ": " + cs);
                         if (isColorDrawable) {
-                            mColorDrawableCache.put(key, new WeakReference<Drawable.ConstantState>(cs));
+                            mColorDrawableCache.put(key, new SoftReference<Drawable.ConstantState>(cs));
                         } else {
-                            mDrawableCache.put(key, new WeakReference<Drawable.ConstantState>(cs));
+                            mDrawableCache.put(key, new SoftReference<Drawable.ConstantState>(cs));
                         }
                     }
                 }
@@ -1771,12 +1771,12 @@ public class Resources {
     }
 
     private Drawable getCachedDrawable(
-            LongSparseArray<WeakReference<ConstantState>> drawableCache,
+            LongSparseArray<SoftReference<ConstantState>> drawableCache,
             long key) {
         synchronized (mTmpValue) {
-            WeakReference<Drawable.ConstantState> wr = drawableCache.get(key);
-            if (wr != null) {   // we have the key
-                Drawable.ConstantState entry = wr.get();
+            SoftReference<Drawable.ConstantState> ref = drawableCache.get(key);
+            if (ref != null) {   // we have the key
+                Drawable.ConstantState entry = ref.get();
                 if (entry != null) {
                     //Log.i(TAG, "Returning cached drawable @ #" +
                     //        Integer.toHexString(((Integer)key).intValue())
@@ -1866,7 +1866,7 @@ public class Resources {
                     //        Integer.toHexString(key.intValue())
                     //        + " in " + this + ": " + csl);
                     mColorStateListCache.put(
-                        key, new WeakReference<ColorStateList>(csl));
+                        key, new SoftReference<ColorStateList>(csl));
                 }
             }
         }
@@ -1876,9 +1876,9 @@ public class Resources {
 
     private ColorStateList getCachedColorStateList(int key) {
         synchronized (mTmpValue) {
-            WeakReference<ColorStateList> wr = mColorStateListCache.get(key);
-            if (wr != null) {   // we have the key
-                ColorStateList entry = wr.get();
+            SoftReference<ColorStateList> ref = mColorStateListCache.get(key);
+            if (ref != null) {   // we have the key
+                ColorStateList entry = ref.get();
                 if (entry != null) {
                     //Log.i(TAG, "Returning cached color state list @ #" +
                     //        Integer.toHexString(((Integer)key).intValue())
