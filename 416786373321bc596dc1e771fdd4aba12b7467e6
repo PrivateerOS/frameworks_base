@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA9n//9w0\u003d",
+        "filename": "core/java/android/net/http/AndroidHttpClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2010-12-02T23:27:31Z",
+      "side": 1,
+      "message": "Shouldn\u0027t this timeout change then too?  Perhaps we should have a single const that\u0027s used in all these spots?",
+      "revId": "416786373321bc596dc1e771fdd4aba12b7467e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
