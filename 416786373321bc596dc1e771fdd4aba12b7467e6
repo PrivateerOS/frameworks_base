@@ -16,6 +16,24 @@
       "revId": "416786373321bc596dc1e771fdd4aba12b7467e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA9n//9tU\u003d",
+        "filename": "core/java/android/net/http/AndroidHttpClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1004424
+      },
+      "writtenOn": "2010-12-03T13:06:12Z",
+      "side": 1,
+      "message": "I agree, why should not handshake have the same timeout as the other, I will prepare an update.",
+      "parentUuid": "AAAA9n//9w0\u003d",
+      "revId": "416786373321bc596dc1e771fdd4aba12b7467e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
