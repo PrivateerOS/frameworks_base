@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA9n//9rI\u003d",
+        "filename": "core/java/android/net/http/AndroidHttpClient.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-12-03T18:29:59Z",
+      "side": 1,
+      "message": "This should probably be static",
+      "revId": "eff71f6b2784ede371d5bf77f6c6131ddde28916",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA9n//9rQ\u003d",
+        "filename": "core/java/android/net/http/AndroidHttpClient.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-12-03T18:29:59Z",
+      "side": 1,
+      "message": "Please wrap this to 100 columns :)",
+      "revId": "eff71f6b2784ede371d5bf77f6c6131ddde28916",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
