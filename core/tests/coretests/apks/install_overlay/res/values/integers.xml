@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="overlay_integer">0x12341234</integer>
+</resources>

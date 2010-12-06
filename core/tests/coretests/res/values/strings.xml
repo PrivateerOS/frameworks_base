@@ -85,6 +85,12 @@
     <string name="menu_add">Add</string>
     <string name="menu_remove">Remove</string>
 
+    <!-- Overlay (keep as is) -->
+    <string name="do_not_overlay_string">foo</string>
+
+    <!-- Overlay (to be overridden) -->
+    <string name="overlay_string">foo</string>
+
     <!-- Misc. -->
     <string name="add_row_button">Add Row</string>
     <string name="disabled_button">Disabled</string>

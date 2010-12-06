@@ -460,6 +460,12 @@ public:
     bool isUTF8() const;
 #endif
 
+    inline void setOverlay(const ResStringPool* overlayPool) {
+        if (mError == NO_ERROR) {
+            mOverlayStringPool = overlayPool;
+        }
+    }
+
 private:
     status_t                    mError;
     void*                       mOwnedData;
@@ -473,6 +479,7 @@ private:
     uint32_t                    mStringPoolSize;    // number of uint16_t
     const uint32_t*             mStyles;
     uint32_t                    mStylePoolSize;    // number of uint32_t
+    const ResStringPool*        mOverlayStringPool;
 };
 
 /** ********************************************************************
@@ -797,6 +804,9 @@ struct ResTable_package
  */
 struct ResTable_config
 {
+    enum {
+        CONFIG_OVERLAID = 0xffffffff
+    };
     // Number of bytes in this structure.
     uint32_t size;
     
@@ -1064,6 +1074,9 @@ struct ResTable_config
         // The order of the following tests defines the importance of one
         // configuration parameter over another.  Those tests first are more
         // important, trumping any values in those following them.
+        if (isOverlaid()) return true;
+        if (o.isOverlaid()) return false;
+
         if (imsi || o.imsi) {
             if (mcc != o.mcc) {
                 if (!mcc) return false;
@@ -1184,6 +1197,9 @@ struct ResTable_config
     inline bool
     isBetterThan(const ResTable_config& o,
             const ResTable_config* requested) const {
+        if (isOverlaid()) {
+            return true;
+        }
         if (requested) {
             if (imsi || o.imsi) {
                 if ((mcc != o.mcc) && requested->mcc) {
@@ -1343,6 +1359,9 @@ struct ResTable_config
     // (ie, request with no mcc should not match a particular mcc's data)
     // settings is the requested settings
     inline bool match(const ResTable_config& settings) const {
+        if (isOverlaid()) {
+            return true;
+        }
         if (imsi != 0) {
             if ((settings.mcc != 0 && mcc != 0
                  && mcc != settings.mcc) || 
@@ -1486,6 +1505,14 @@ struct ResTable_config
                 uiMode&MASK_UI_MODE_TYPE, uiMode&MASK_UI_MODE_NIGHT,
                 sdkVersion, minorVersion);
         return String8(buf);
+    }
+
+    inline void markAsOverlaid() {
+        imsi = CONFIG_OVERLAID;
+    }
+
+    inline bool isOverlaid() const {
+        return imsi == CONFIG_OVERLAID;
     }
 };
 
@@ -1975,7 +2002,20 @@ private:
         const ResTable_package* const pkg, const Header* const header);
 
     void print_value(const Package* pkg, const Res_value& value) const;
-    
+
+    const Package* getOverlayPackage(const String16& targetPackageName) const;
+    bool isTypeOverlaid(const String16& packageName, const String16& typeName) const;
+    bool isResourceOverlaid(const String16& packageName,
+                            const String16& typeName,
+                            const String16& resourceName,
+                            uint32_t* outOverlaidValue) const;
+    bool doOverlayType(Package* package,
+                       Type* parent,
+                       const String16& packageName,
+                       const String16& typeName,
+                       bool isString);
+    bool doOverlayPackage(Package* pkg);
+
     mutable Mutex               mLock;
 
     status_t                    mError;

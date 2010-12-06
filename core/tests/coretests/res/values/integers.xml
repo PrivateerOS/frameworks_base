@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Overlay (keep as is) -->
+    <integer name="do_not_overlay_integer">0xcafebabe</integer>
+
+    <!-- Overlay (to be overridden) -->
+    <integer name="overlay_integer">0xdeadd00d</integer>
+
+</resources>
