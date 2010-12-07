@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA93///8o\u003d",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1249,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2010-12-07T15:18:06Z",
+      "side": 1,
+      "message": "Sorry, this is the old place that Intent action constants were declared.\n\nWe\u0027re trying to stop adding stuff to this file now, though.\n\nCould you move this constant to DropBoxManager.java instead?",
+      "revId": "0a3c4619a4bc47ca0c3ef371fc3a236a1027effd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA93///8k\u003d",
+        "filename": "core/java/android/os/DropBoxManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2010-12-07T15:18:06Z",
+      "side": 1,
+      "message": "time in what format? and what type?",
+      "revId": "0a3c4619a4bc47ca0c3ef371fc3a236a1027effd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
