@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA+X///5w\u003d",
+        "filename": "services/java/com/android/server/DropBoxManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-12-13T22:45:26Z",
+      "side": 1,
+      "message": "Sorry I missed this, but I really want this Intent to have Intent.FLAG_RECEIVER_REGISTERED_ONLY so that apps can\u0027t have themselves launched every time the broadcast is sent.",
+      "revId": "b247536aa3d458750edbc6b45b2348a994d83426",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
