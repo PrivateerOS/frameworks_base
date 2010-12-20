@@ -16,6 +16,24 @@
       "revId": "a53fb21f53727b38c84500509729539efb237819",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3///pE\u003d",
+        "filename": "core/java/android/content/ContentResolver.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1002951
+      },
+      "writtenOn": "2010-12-20T19:04:11Z",
+      "side": 1,
+      "message": "Well, see how this method is implemented a few lines above. This seems to be the way it is designed. Also the method is not documented to throw exceptions.",
+      "parentUuid": "AAAA+3///pg\u003d",
+      "revId": "a53fb21f53727b38c84500509729539efb237819",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
