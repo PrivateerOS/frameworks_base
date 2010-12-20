@@ -1478,4 +1478,8 @@ public final class SimulatedCommands extends BaseCommands
     public void getGsmBroadcastConfig(Message response) {
         unimplemented(response);
     }
+
+    public void validateAndStoreAuthenticationKey(String akey, Message response) {
+        unimplemented(response);
+    }
 }
