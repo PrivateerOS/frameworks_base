@@ -34,6 +34,24 @@
       "revId": "a53fb21f53727b38c84500509729539efb237819",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3///o0\u003d",
+        "filename": "core/java/android/content/ContentResolver.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2010-12-20T19:42:08Z",
+      "side": 1,
+      "message": "What method?  getDefault? getProviderMimeType?  I see neither of those in this file.\n\nReally, if I\u0027m this confused, this needs a comment.",
+      "parentUuid": "AAAA+3///pE\u003d",
+      "revId": "a53fb21f53727b38c84500509729539efb237819",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
