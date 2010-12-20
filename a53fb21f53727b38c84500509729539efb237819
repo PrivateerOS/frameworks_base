@@ -70,6 +70,24 @@
       "revId": "a53fb21f53727b38c84500509729539efb237819",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3///oM\u003d",
+        "filename": "core/java/android/content/ContentResolver.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2010-12-20T20:52:17Z",
+      "side": 1,
+      "message": "oh, I see.  Lame.  Generally catching Exception is just hiding problems elsewhere.\n\nokay, I guess I could live with this patch since it just parallels that above, but now I hate both parts.\n\nHow about this as a compromise:  add two Log.w statements in both catch blocks so we can at least aid debugging and clean them up if necessary.  (both built-in Providers and 3rd party ones....)",
+      "parentUuid": "AAAA+3///oU\u003d",
+      "revId": "a53fb21f53727b38c84500509729539efb237819",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
