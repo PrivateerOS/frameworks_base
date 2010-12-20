@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA+3///pg\u003d",
+        "filename": "core/java/android/content/ContentResolver.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2010-12-20T17:15:24Z",
+      "side": 1,
+      "message": "Catching an Exception this broad is very much frowned upon unless it\u0027s in main() and/or has a very large comment explaining why it\u0027s necessary.\n\nWhy can\u0027t you catch something more specific here?  Is getProviderMimeType documented to throw something in particular?  Maybe getProviderMimeType needs fixing and/or documenting in addition to this CL?",
+      "revId": "a53fb21f53727b38c84500509729539efb237819",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
