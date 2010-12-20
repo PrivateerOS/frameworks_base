@@ -52,6 +52,24 @@
       "revId": "a53fb21f53727b38c84500509729539efb237819",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3///oU\u003d",
+        "filename": "core/java/android/content/ContentResolver.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1002951
+      },
+      "writtenOn": "2010-12-20T20:45:56Z",
+      "side": 1,
+      "message": "I just mean this method as in ContentResolver.getType, the method we are editing. A few lines above this line it also catches Exception, and I guess for a good reason.",
+      "parentUuid": "AAAA+3///o0\u003d",
+      "revId": "a53fb21f53727b38c84500509729539efb237819",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
