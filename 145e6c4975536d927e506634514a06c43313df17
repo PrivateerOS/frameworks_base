@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA+3///jA\u003d",
+        "filename": "core/java/android/content/ContentResolver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2010-12-21T16:52:18Z",
+      "side": 1,
+      "message": "Oh, I was thinking of including the full stack trace,\n\nLog.w(TAG, \"Failed to get type for: \" + url, e);\n\nBut this works too, I guess, and might be less spammy.",
+      "revId": "145e6c4975536d927e506634514a06c43313df17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
