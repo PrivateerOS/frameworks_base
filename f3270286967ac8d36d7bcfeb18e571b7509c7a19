@@ -16,6 +16,24 @@
       "revId": "f3270286967ac8d36d7bcfeb18e571b7509c7a19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//9xQ\u003d",
+        "filename": "services/java/com/android/server/AlarmManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 790,
+      "author": {
+        "id": 1002951
+      },
+      "writtenOn": "2011-01-07T15:56:38Z",
+      "side": 1,
+      "message": "The code just follows the pattern from setTimeZone around line #285 in this file.",
+      "parentUuid": "AAAA+3//9x0\u003d",
+      "revId": "f3270286967ac8d36d7bcfeb18e571b7509c7a19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
