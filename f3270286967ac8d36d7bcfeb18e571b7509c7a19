@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA+3//9x0\u003d",
+        "filename": "services/java/com/android/server/AlarmManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 790,
+      "author": {
+        "id": 1000717
+      },
+      "writtenOn": "2011-01-07T14:56:31Z",
+      "side": 1,
+      "message": "Can you change this to:\n\nint gmtOffest \u003d zone.getOffest(System.currentTimeMillis());\n\n?",
+      "revId": "f3270286967ac8d36d7bcfeb18e571b7509c7a19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
