@@ -66,6 +66,9 @@ public class LockPatternKeyguardView extends KeyguardViewBase {
     // time after launching EmergencyDialer before the screen goes blank.
     private static final int EMERGENCY_CALL_TIMEOUT = 10000;
 
+    private static final int SUB1 = 0;
+    private static final int SUB2 = 1;
+
     // intent action for launching emergency dialer activity.
     static final String ACTION_EMERGENCY_DIAL = "com.android.phone.EmergencyDialer.DIAL";
 
@@ -163,14 +166,20 @@ public class LockPatternKeyguardView extends KeyguardViewBase {
      */
     private Configuration mConfiguration;
 
+    private boolean[] isPinUnlockCancelled = {false, false};
     /**
      * @return Whether we are stuck on the lock screen because the sim is
      *   missing.
      */
     private boolean stuckOnLockScreenBecauseSimMissing() {
-        return mRequiresSim
-                && (!mUpdateMonitor.isDeviceProvisioned())
-                && (mUpdateMonitor.getSimState() == IccCard.State.ABSENT);
+        boolean result = mRequiresSim && !mUpdateMonitor.isDeviceProvisioned();
+        for (int i = 0; i < TelephonyManager.getPhoneCount(); i++) {
+            //In case of dual subscription, stuck on lock screen
+            //only when SIM is absent on both subscriptions.
+            result = result && (getSimState(i) == IccCard.State.ABSENT);
+            if (!result) break;
+        }
+        return result;
     }
 
     /**
@@ -214,9 +223,14 @@ public class LockPatternKeyguardView extends KeyguardViewBase {
             }
 
             public void goToUnlockScreen() {
-                final IccCard.State simState = mUpdateMonitor.getSimState();
+                boolean isPukRequired = true;
+                for (int i = 0; i < TelephonyManager.getPhoneCount(); i++) {
+                    isPukRequired = isPukRequired && isSimPukLocked(i);
+                    if (!isPukRequired) break;
+                }
+
                 if (stuckOnLockScreenBecauseSimMissing()
-                         || (simState == IccCard.State.PUK_REQUIRED)){
+                         || isPukRequired) {
                     // stuck on lock screen when sim missing or puk'd
                     return;
                 }
@@ -225,6 +239,17 @@ public class LockPatternKeyguardView extends KeyguardViewBase {
                 } else {
                     updateScreen(Mode.UnlockScreen);
                 }
+            }
+
+            /**
+             * SimUnlockScreen invokes this method when user dismisses the
+             * PIN dialog for any of the subscription.PIN Dialog will not be
+             * prompted again for that subscription if the other subscription
+             * is in ready state.
+             */
+            public void updatePinUnlockCancel(int subscription) {
+                Log.d(TAG, "updatePinUnlockCancel sub :" + subscription);
+                isPinUnlockCancelled[subscription] = true;
             }
 
             public void forgotPattern(boolean isForgotten) {
@@ -462,11 +487,56 @@ public class LockPatternKeyguardView extends KeyguardViewBase {
         updateScreen(mMode);
     }
 
+    /**
+     * Get the subscription that is PIN-Locked.
+     * Return '0' if SUB1 is PIN-Locked and,
+     * 1. PIN dialog for SUB1 was not dismissed by user.
+     * 2. SUB2 is PUK-Locked.
+     * 3. SUB2 is also PIN-Locked and user dismissed PIN dialog.
+     * Return '1' if SUB2 is PIN-Locked.
+     */
+    private int getPinLockedSubscription() {
+        int subscription = SUB1;
+        // PIN Dialog can be cancelled if user does not wish to unlock
+        // the particular subscription. In that case, user will not be
+        // prompted with PIN Dialog again for that subscription provided
+        // the other subscription is in ready state.
+
+        if ((isSimPinLocked(SUB1) && !isPinUnlockCancelled[SUB1])
+                || (isSimPinLocked(SUB1) && isSimPukLocked(SUB2))
+                || (isSimPinLocked(SUB1) && isPinUnlockCancelled[SUB1] && isPinUnlockCancelled[SUB2])) {
+            subscription = SUB1;
+        } else if(isSimPinLocked(SUB2)) {
+            subscription = SUB2;
+        } else {
+            Log.i(TAG, "No subscription is PIN-Locked!!!");
+        }
+        return subscription;
+    }
+
+    private IccCard.State getSimState(int subscription) {
+        return mUpdateMonitor.getSimState(subscription);
+    }
+
+    private boolean isSimPinLocked(int subscription) {
+        return (getSimState(subscription) == IccCard.State.PIN_REQUIRED);
+    }
+
+    private boolean isSimPukLocked(int subscription) {
+        return (getSimState(subscription) == IccCard.State.PUK_REQUIRED);
+    }
+
     @Override
     public void wakeWhenReadyTq(int keyCode) {
         if (DEBUG) Log.d(TAG, "onWakeKey");
+        boolean isPukRequired = true;
+        for (int i = 0; i < TelephonyManager.getPhoneCount(); i++) {
+            isPukRequired = isPukRequired && isSimPukLocked(i);
+            if (!isPukRequired) break;
+        }
+
         if (keyCode == KeyEvent.KEYCODE_MENU && isSecure() && (mMode == Mode.LockScreen)
-                && (mUpdateMonitor.getSimState() != IccCard.State.PUK_REQUIRED)) {
+                && !isPukRequired) {
             if (DEBUG) Log.d(TAG, "switching screens to unlock screen because wake key was MENU");
             updateScreen(Mode.UnlockScreen);
             getCallback().pokeWakelock();
@@ -507,8 +577,11 @@ public class LockPatternKeyguardView extends KeyguardViewBase {
                 secure = mLockPatternUtils.isLockPatternEnabled();
                 break;
             case SimPin:
-                secure = mUpdateMonitor.getSimState() == IccCard.State.PIN_REQUIRED
-                            || mUpdateMonitor.getSimState() == IccCard.State.PUK_REQUIRED;
+                for (int i = 0; i < TelephonyManager.getPhoneCount(); i++) {
+                    // Check if subscription is PIN locked.
+                    secure = secure || getSimState(i).isPinLocked();
+                    if (secure) break;
+                }
                 break;
             case Account:
                 secure = true;
@@ -531,8 +604,17 @@ public class LockPatternKeyguardView extends KeyguardViewBase {
 
         // Re-create the unlock screen if necessary. This is primarily required to properly handle
         // SIM state changes. This typically happens when this method is called by reset()
-        if (mode == Mode.UnlockScreen && mCurrentUnlockMode != getUnlockMode()) {
-            recreateUnlockScreen();
+        if (TelephonyManager.isDsdsEnabled()) {
+            // To clean up the previous SimUnlockScreen and display screen for
+            // the other subscription if it is PIN locked.
+            if ((mode == Mode.UnlockScreen && mCurrentUnlockMode != getUnlockMode())
+                    || (getUnlockMode() == UnlockMode.SimPin)) {
+                recreateUnlockScreen();
+            }
+        } else {
+            if (mode == Mode.UnlockScreen && mCurrentUnlockMode != getUnlockMode()) {
+                recreateUnlockScreen();
+            }
         }
 
         final View goneScreen = (mode == Mode.LockScreen) ? mUnlockScreen : mLockScreen;
@@ -590,12 +672,17 @@ public class LockPatternKeyguardView extends KeyguardViewBase {
             view.setEnableFallback(mEnableFallback);
             unlockView = view;
         } else if (unlockMode == UnlockMode.SimPin) {
+            int subscription = 0;
+            if (TelephonyManager.isDsdsEnabled()) {
+                subscription = getPinLockedSubscription();
+            }
+            Log.d(TAG, "Display SimUnlockScreen for sub :" + subscription);
             unlockView = new SimUnlockScreen(
                     mContext,
                     mConfiguration,
                     mUpdateMonitor,
                     mKeyguardScreenCallback,
-                    mLockPatternUtils);
+                    mLockPatternUtils, subscription);
         } else if (unlockMode == UnlockMode.Account) {
             try {
                 unlockView = new AccountUnlockScreen(
@@ -638,8 +725,12 @@ public class LockPatternKeyguardView extends KeyguardViewBase {
      * the lock screen (lock or unlock).
      */
     private Mode getInitialMode() {
-        final IccCard.State simState = mUpdateMonitor.getSimState();
-        if (stuckOnLockScreenBecauseSimMissing() || (simState == IccCard.State.PUK_REQUIRED)) {
+        boolean isPukRequired = false;
+        for (int i = 0; i < TelephonyManager.getPhoneCount(); i++) {
+            isPukRequired = isPukRequired || isSimPukLocked(i);
+            if (isPukRequired) break;
+        }
+        if (stuckOnLockScreenBecauseSimMissing() || isPukRequired) {
             return Mode.LockScreen;
         } else {
             // Show LockScreen first for any screen other than Pattern unlock.
@@ -657,9 +748,30 @@ public class LockPatternKeyguardView extends KeyguardViewBase {
      * Given the current state of things, what should the unlock screen be?
      */
     private UnlockMode getUnlockMode() {
-        final IccCard.State simState = mUpdateMonitor.getSimState();
+        boolean isSimPinPukRequired = false;
+        if (TelephonyManager.isDsdsEnabled()) {
+            // Set the unlock mode to "SimPin" in any of these cases.
+            // 1. SUB1 is PIN-Locked and user has not rejected PIN entry
+            // 2. SUB2 is PIN-Locked and user has not rejected PIN entry
+            // 3. Both SUB1 and SUB2 are PIN Locked.
+            // 4. Both SUB1 and SUB2 are PUK Locked.
+            // 5. SUB1 is PIN-Locked and SUB2 is PUK-Locked.
+            // 6. SUB2 is PIN-Locked and SUB1 is PUK-Locked.
+
+            // Do not display SimUnlockScreen when
+            // SUB1 in ready state, SUB2 is PIN-Locked and user dismissed the
+            // SimUnlockScreen when prompted for the first time and vice-versa.
+
+            isSimPinPukRequired = ((isSimPinLocked(SUB1) && !isPinUnlockCancelled[SUB1])
+                    || (isSimPinLocked(SUB2) && !isPinUnlockCancelled[SUB2])
+                    || (isSimPinLocked(SUB1) && isSimPinLocked(SUB2))
+                    || (isSimPinLocked(SUB1) && isSimPukLocked(SUB2))
+                    || (isSimPinLocked(SUB2) && isSimPukLocked(SUB1)));
+        } else {
+            isSimPinPukRequired = (isSimPinLocked(SUB1) || isSimPukLocked(SUB1));
+        }
         UnlockMode currentMode;
-        if (simState == IccCard.State.PIN_REQUIRED || simState == IccCard.State.PUK_REQUIRED) {
+        if (isSimPinPukRequired) {
             currentMode = UnlockMode.SimPin;
         } else {
             final int mode = mLockPatternUtils.getKeyguardStoredPasswordQuality();
