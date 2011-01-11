@@ -42,10 +42,18 @@ bool DrmSupportInfo::operator==(const DrmSupportInfo& drmSupportInfo) const {
 }
 
 bool DrmSupportInfo::isSupportedMimeType(const String8& mimeType) const {
-    for (unsigned int i = 0; i < mMimeTypeVector.size(); i++) {
-        const String8 item = mMimeTypeVector.itemAt(i);
+    if (String8("") == mimeType) {
+        return false;
+    }
 
-        if (String8("") != mimeType && item.find(mimeType) != -1) {
+    String8 smallLetterMimeType = mimeType;
+    smallLetterMimeType.toLower();
+
+    for (unsigned int i = 0; i < mMimeTypeVector.size(); i++) {
+        String8  smallLetterItem = mMimeTypeVector.itemAt(i);
+        smallLetterItem.toLower();
+
+        if (smallLetterItem.find(smallLetterMimeType) != -1) {
             return true;
         }
     }
@@ -53,10 +61,14 @@ bool DrmSupportInfo::isSupportedMimeType(const String8& mimeType) const {
 }
 
 bool DrmSupportInfo::isSupportedFileSuffix(const String8& fileType) const {
+    if (String8("") == fileType) {
+        return false;
+    }
+
     for (unsigned int i = 0; i < mFileSuffixVector.size(); i++) {
         const String8 item = mFileSuffixVector.itemAt(i);
 
-        if (String8("") != fileType && item.find(fileType) != -1) {
+        if (!strcasecmp(fileType.string(), item.string())) {
             return true;
         }
     }
