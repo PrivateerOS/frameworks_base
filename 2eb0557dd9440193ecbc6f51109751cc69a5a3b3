@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA+3//87I\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1933,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2011-01-12T22:29:48Z",
+      "side": 1,
+      "message": "style: space after \"if\"\n\nLook at all the other if statements in the file.  Always be consistent.",
+      "revId": "2eb0557dd9440193ecbc6f51109751cc69a5a3b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
