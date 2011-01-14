@@ -193,10 +193,8 @@ public class GestureDetector {
         }
     }
 
-    // TODO: ViewConfiguration
-    private int mBiggerTouchSlopSquare = 20 * 20;
-
     private int mTouchSlopSquare;
+    private int mBiggerTouchSlopSquare;
     private int mDoubleTapSlopSquare;
     private int mMinimumFlingVelocity;
     private int mMaximumFlingVelocity;
@@ -400,6 +398,8 @@ public class GestureDetector {
             mMaximumFlingVelocity = configuration.getScaledMaximumFlingVelocity();
         }
         mTouchSlopSquare = touchSlop * touchSlop;
+        // This should be a bit bigger than mTouchSlopSquare
+        mBiggerTouchSlopSquare = (int)(mTouchSlopSquare * 1.2f);
         mDoubleTapSlopSquare = doubleTapSlop * doubleTapSlop;
     }
 
