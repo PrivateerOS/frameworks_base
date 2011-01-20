@@ -93,6 +93,20 @@ public:
      */
     bool addAssetPath(const String8& path, void** cookie);
 
+    /*
+     * Like addAssetPath, but adds an overlay asset which will shadow part of
+     * all of the values defined in another asset. Use the provided idmap to
+     * translate resource IDs between packages.
+     */
+    bool addOverlayAssetPath(const String8& overlayPath, const String8& idmapPath,
+                             void** cookie);
+
+    /*
+     * Create ID mapping (original -> overlay) at the specificed file path.
+     */
+    bool createIDMapping(const String8& originalPath, const String8& overlayPath,
+                         const String8& idmapPath);
+
     /*                                                                       
      * Convenience for adding the standard system assets.  Uses the
      * ANDROID_ROOT environment variable to find them.
@@ -261,6 +275,8 @@ private:
     const ResTable* getResTable(bool required = true) const;
     void setLocaleLocked(const char* locale);
     void updateResourceParamsLocked() const;
+
+    void addDefaultAssetOverlays();
 
     class SharedZip : public RefBase {
     public:

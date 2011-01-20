@@ -65,6 +65,7 @@ import android.content.pm.ProviderInfo;
 import android.content.pm.ResolveInfo;
 import android.content.pm.ServiceInfo;
 import android.content.pm.Signature;
+import android.content.res.AssetManager;
 import android.net.Uri;
 import android.os.Binder;
 import android.os.Build;
@@ -2809,6 +2810,27 @@ class PackageManagerService extends IPackageManager.Stub {
         }
         return dataPath;
     }
+
+    private void generateResourceIDMappings(PackageParser.Package pkg) {
+        // FIXME: this expects overlay packages be installed later than the packages they target
+        //        update to handle the reverse case too
+        Iterator<PackageParser.Package> itr = mPackages.values().iterator();
+        while (itr.hasNext()) {
+            PackageParser.Package p = itr.next();
+            String prefix = p.packageName + ".overlay.";
+            if (pkg.packageName.startsWith(prefix)) {
+                Log.d("DEBUG", "apparently installing overlay package " + pkg.packageName +
+                        " targets " + p.packageName + "(" + pkg.mPath + ", " + p.mPath + ")");
+                // FIXME: check if id map file exists, if not create id map file and generate contents
+                AssetManager am = new AssetManager();
+                if (!am.createIDMapping(p.mPath, pkg.mPath, "/data/foo.idmap")) {
+                    Log.w(TAG, "Failed to create ID mapping for " + pkg.packageName + " -> " +
+                            p.packageName);
+                    // FIXME: propagate error to calling function, abort installation of pkg?
+                }
+            }
+        }
+    }
     
     private PackageParser.Package scanPackageLI(PackageParser.Package pkg,
             int parseFlags, int scanMode, long currentTime) {
@@ -3226,6 +3248,7 @@ class PackageManagerService extends IPackageManager.Stub {
                     Log.v(TAG, "Want this data dir: " + dataPath);
                 //invoke installer to do the actual installation
                 if (mInstaller != null) {
+
                     int ret = mInstaller.install(pkgName, useEncryptedFSDir, pkg.applicationInfo.uid,
                             pkg.applicationInfo.uid);
                     if(ret < 0) {
@@ -3340,6 +3363,8 @@ class PackageManagerService extends IPackageManager.Stub {
             killApplication(pkg.applicationInfo.packageName,
                         pkg.applicationInfo.uid);
         }
+
+        generateResourceIDMappings(pkg);
 
         synchronized (mPackages) {
             // We don't expect installation to fail beyond this point,
