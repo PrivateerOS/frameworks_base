@@ -83,6 +83,7 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.PrintWriter;
 import java.lang.ref.WeakReference;
+import java.util.Arrays;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Iterator;
@@ -1193,6 +1194,25 @@ public final class ActivityThread {
         if (assets.addAssetPath(resDir) == 0) {
             return null;
         }
+
+        // load overlay packages, if present
+        String[] overlayPackages = null;
+        IPackageManager pm = getPackageManager();
+        try {
+            overlayPackages = getPackageManager().getOverlayPackages(resDir);
+            if (overlayPackages != null) {
+                for (String overlayPath : overlayPackages) {
+                    String idmapPath = null;
+                    idmapPath = getPackageManager().getIDMappingPath(overlayPath);
+                    // FIXME: check presence of id map file?
+                    if (assets.addOverlayAssetPath(overlayPath, idmapPath) == 0) {
+                        Log.w(TAG, "Failed to load overlay package " + overlayPath);
+                    }
+                }
+            }
+        } catch (RemoteException ex) {
+        }
+
 
         //Slog.i(TAG, "Resource: key=" + key + ", display metrics=" + metrics);
         DisplayMetrics metrics = getDisplayMetricsLocked(false);

@@ -36,6 +36,7 @@
 #include <dirent.h>
 #include <errno.h>
 #include <assert.h>
+#include <fcntl.h> // FIXME: temporarily needed for ::open()
 
 using namespace android;
 
@@ -48,6 +49,8 @@ static const char* kDefaultVendor = "default";
 static const char* kAssetsRoot = "assets";
 static const char* kAppZipName = NULL; //"classes.jar";
 static const char* kSystemAssets = "framework/framework-res.apk";
+static const String8 kOverlayDir = String8("/system/overlay/");
+static const char* kSystemOverlayPrefix = "android.overlay.";
 
 static const char* kExcludeExtension = ".EXCLUDE";
 
@@ -90,7 +93,7 @@ AssetManager::~AssetManager(void)
     delete[] mVendor;
 }
 
-bool AssetManager::addAssetPath(const String8& path, void** cookie)
+bool AssetManager::addAssetPath(const String8& path, void** cookie, const String8& idmapPath)
 {
     AutoMutex _l(mLock);
 
@@ -122,6 +125,8 @@ bool AssetManager::addAssetPath(const String8& path, void** cookie)
             return true;
         }
     }
+
+    ap.idmap = idmapPath;
     
     LOGV("In %p Asset %s path: %s", this,
          ap.type == kFileTypeDirectory ? "dir" : "zip", ap.path.string());
@@ -136,6 +141,97 @@ bool AssetManager::addAssetPath(const String8& path, void** cookie)
     return true;
 }
 
+bool AssetManager::addOverlayAssetPath(const String8& overlayPath, const String8& idmapPath,
+                                       void** cookie)
+{
+    // FIXME: 1. call addAssetPath
+    //        2. associate newly added resources with idmap (ResTable::addResourceIDMap)
+    bool b = addAssetPath(overlayPath, cookie, idmapPath);
+    LOGD("%s: overlayPath=%s idmapPath=%s retval=%s\n",
+         __FUNCTION__, overlayPath.string(), idmapPath.string(), b ? "true" : "false");
+    return b;
+}
+
+bool AssetManager::createIDMapping(const String8& originalPath, const String8& overlayPath,
+                                   const String8& idmapPath)
+{
+    LOGD("%s: originalPath=%s overlayPath=%s idmapPath=%s\n",
+         __FUNCTION__, originalPath.string(), overlayPath.string(), idmapPath.string());
+    ResTable tables[2];
+    const String8* paths[2] = { &originalPath, &overlayPath };
+
+    mLock.lock();
+    for (int i = 0; i < 2; ++i) {
+        asset_path ap;
+        ap.type = kFileTypeRegular;
+        ap.path = *paths[i];
+        Asset* ass = openNonAssetInPathLocked("resources.arsc", Asset::ACCESS_BUFFER, ap);
+        if (ass == NULL) {
+            LOGD("%s:%d: FIXME: handle error\n", __FUNCTION__, __LINE__);
+            return false;
+        }
+        tables[i].add(ass, (void*)1, false);
+    }
+    mLock.unlock();
+
+    uint32_t* data;
+    size_t size;
+    status_t status = tables[0].generateResIDMapping(tables[1], (void**)&data, &size);
+
+    if (status == NO_ERROR) {
+#if 0
+        uint32_t* p = (uint32_t*)data;
+        for (size_t i = 0; i < size / sizeof(uint32_t); ++i) {
+            LOGD("p[%2zd]: 0x%08x\n", i, dtohl(*p++));
+        }
+#endif
+
+        // FIXME: abstract this, set permissions
+        int fd = ::open(idmapPath.string(), O_WRONLY | O_CREAT);
+        if (fd != -1) {
+            write(fd, data, size);
+            close(fd);
+        } else {
+            // FIXME: handle this more gratiously
+            LOGD("errno=%d\n", errno);
+            free(data);
+            return false;
+        }
+
+        free(data);
+    }
+
+    return true;
+}
+
+#define str_ends_with_dot_apk(str, n) \
+    (n > 4 && str[n - 4] == '.' && str[n - 3] == 'a' && str[n - 2] == 'p' && str[n - 1] == 'k')
+
+void AssetManager::addDefaultAssetOverlays()
+{
+    mLock.lock();
+    SortedVector<AssetDir::FileInfo>* pContents = scanDirLocked(kOverlayDir);
+    mLock.unlock();
+    if (pContents != NULL) {
+        for (size_t i = 0; i < pContents->size(); ++i) {
+            AssetDir::FileInfo info = pContents->itemAt(i);
+            if (info.getFileType() != kFileTypeRegular) {
+                continue;
+            }
+            const char* filename = info.getFileName().string();
+            const size_t N = strlen(filename);
+            if (strncmp(kSystemOverlayPrefix, filename, strlen(kSystemOverlayPrefix)) != 0 &&
+                str_ends_with_dot_apk(filename, N)) {
+                continue;
+            }
+            String8 path(kOverlayDir);
+            path.append(filename);
+            (void)addAssetPath(path, NULL);
+        }
+        delete pContents;
+    }
+}
+
 bool AssetManager::addDefaultAssets()
 {
     const char* root = getenv("ANDROID_ROOT");
@@ -144,7 +240,10 @@ bool AssetManager::addDefaultAssets()
     String8 path(root);
     path.appendPath(kSystemAssets);
 
-    return addAssetPath(path, NULL);
+    bool b = addAssetPath(path, NULL);
+    // FIXME: support for framework-res.apk without bundled resources.idmap not implemented yet
+    // addDefaultAssetOverlays();
+    return b;
 }
 
 void* AssetManager::nextAssetPath(void* cookie) const
@@ -462,6 +561,19 @@ const ResTable* AssetManager::getResTable(bool required) const
 
             if (!shared) {
                 delete ass;
+            }
+
+            if (ap.idmap.size() != 0) {
+                // FIXME: handle locked part
+                ass = const_cast<AssetManager*>(this)->
+                    openAssetFromFileLocked(ap.idmap, Asset::ACCESS_BUFFER);
+                if (ass) {
+                    LOGD("%s:%d: loading idmap %s\n", __FUNCTION__, __LINE__, ap.idmap.string());
+                    rt->addResourceIDMap(ass, (void*)(i + 1));
+                } else {
+                    LOGD("%s:%d: failed to load idmap %s\n",
+                         __FUNCTION__, __LINE__, ap.idmap.string());
+                }
             }
         }
     }

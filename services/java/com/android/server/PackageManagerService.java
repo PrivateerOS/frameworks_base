@@ -65,6 +65,7 @@ import android.content.pm.ProviderInfo;
 import android.content.pm.ResolveInfo;
 import android.content.pm.ServiceInfo;
 import android.content.pm.Signature;
+import android.content.res.AssetManager;
 import android.net.Uri;
 import android.os.Binder;
 import android.os.Build;
@@ -275,6 +276,8 @@ class PackageManagerService extends IPackageManager.Stub {
     // this lock held have the prefix "LP".
     final HashMap<String, PackageParser.Package> mPackages =
             new HashMap<String, PackageParser.Package>();
+
+    final ArrayList<OverlayPackage> mOverlayPackages = new ArrayList<OverlayPackage>();
 
     final Settings mSettings;
     boolean mRestoredSettings;
@@ -671,6 +674,18 @@ class PackageManagerService extends IPackageManager.Stub {
                 } break;
             }
         }
+    }
+
+    private class OverlayPackage {
+        public OverlayPackage(String originalPath, String overlayPath, String idmapPath) {
+            this.originalPath = originalPath;
+            this.overlayPath = overlayPath;
+            this.idmapPath = idmapPath;
+        }
+
+        public String originalPath;
+        public String overlayPath;
+        public String idmapPath;
     }
 
     void scheduleWriteSettingsLocked() {
@@ -1590,6 +1605,32 @@ class PackageManagerService extends IPackageManager.Stub {
             }
         }
         return null;
+    }
+
+    public String[] getOverlayPackages(String originalApkPath) {
+        Set<String> matchesSet = new HashSet<String>();
+        synchronized (mPackages) {
+            Iterator<OverlayPackage> itr = mOverlayPackages.iterator();
+            while (itr.hasNext()) {
+                OverlayPackage op = itr.next();
+                if (op.originalPath.equals(originalApkPath)) {
+                    Log.d("DEBUG", "found overlay package for " + originalApkPath + ": " +
+                            op.overlayPath + ", " + op.idmapPath);
+                    matchesSet.add(op.overlayPath);
+                }
+            }
+        }
+        int size = matchesSet.size();
+        if (size > 0) {
+            String[] matches = new String[size];
+            matchesSet.toArray(matches);
+            return matches;
+        }
+        return null;
+    }
+
+    public String getIDMappingPath(String apkPath) {
+        return "/data/dalvik-cache/" + apkPath.substring(1).replace('/', '@') + "@idmap";
     }
 
     public ActivityInfo getReceiverInfo(ComponentName component, int flags) {
@@ -2809,6 +2850,48 @@ class PackageManagerService extends IPackageManager.Stub {
         }
         return dataPath;
     }
+
+    private void generateResourceIDMappings(PackageParser.Package pkg) {
+        // FIXME: this expects overlay packages be installed later than the packages they target
+        //        update to handle the reverse case too
+        Iterator<PackageParser.Package> itr = mPackages.values().iterator();
+        while (itr.hasNext()) {
+            PackageParser.Package p = itr.next();
+            String prefix = p.packageName + ".overlay.";
+            if (pkg.packageName.startsWith(prefix)) {
+                String idmapPath = getIDMappingPath(pkg.mPath);
+
+                // FIXME: remove entry from this list should a package be uninstalled
+                mOverlayPackages.add(new OverlayPackage(p.mPath, pkg.mPath, idmapPath));
+
+                File idmapFile = new File(idmapPath);
+                if (idmapFile.exists()) {
+                    Log.d("DEBUG", "idmap file already exists");
+                    continue;
+                }
+
+                boolean fileCreatedOK = false;
+                try {
+                    // FIXME: permissions will be incorrect (system system 600);
+                    //        extend installd to create the file correctly?
+                    fileCreatedOK = idmapFile.createNewFile();
+                } catch (IOException e) {
+                }
+                if (!fileCreatedOK) {
+                    Log.d(TAG, "failed to create idmap file " + idmapPath);
+                    // FIXME: propagate error to calling function, abort installation of pkg?
+                    continue;
+                }
+
+                AssetManager am = new AssetManager();
+                if (!am.createIDMapping(p.mPath, pkg.mPath, idmapPath)) {
+                    Log.w(TAG, "Failed to create ID mapping for " + pkg.packageName + " -> " +
+                            p.packageName);
+                    // FIXME: propagate error to calling function, abort installation of pkg?
+                }
+            }
+        }
+    }
     
     private PackageParser.Package scanPackageLI(PackageParser.Package pkg,
             int parseFlags, int scanMode, long currentTime) {
@@ -3226,6 +3309,7 @@ class PackageManagerService extends IPackageManager.Stub {
                     Log.v(TAG, "Want this data dir: " + dataPath);
                 //invoke installer to do the actual installation
                 if (mInstaller != null) {
+
                     int ret = mInstaller.install(pkgName, useEncryptedFSDir, pkg.applicationInfo.uid,
                             pkg.applicationInfo.uid);
                     if(ret < 0) {
@@ -3340,6 +3424,8 @@ class PackageManagerService extends IPackageManager.Stub {
             killApplication(pkg.applicationInfo.packageName,
                         pkg.applicationInfo.uid);
         }
+
+        generateResourceIDMappings(pkg);
 
         synchronized (mPackages) {
             // We don't expect installation to fail beyond this point,

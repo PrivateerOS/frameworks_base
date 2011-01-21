@@ -91,7 +91,21 @@ public:
      * then on success, *cookie is set to the value corresponding to the
      * newly-added asset source.
      */
-    bool addAssetPath(const String8& path, void** cookie);
+    bool addAssetPath(const String8& path, void** cookie, const String8& idmapPath = String8());
+
+    /*
+     * Like addAssetPath, but adds an overlay asset which will shadow part of
+     * all of the values defined in another asset. Use the provided idmap to
+     * translate resource IDs between packages.
+     */
+    bool addOverlayAssetPath(const String8& overlayPath, const String8& idmapPath,
+                             void** cookie);
+
+    /*
+     * Create ID mapping (original -> overlay) at the specificed file path.
+     */
+    bool createIDMapping(const String8& originalPath, const String8& overlayPath,
+                         const String8& idmapPath);
 
     /*                                                                       
      * Convenience for adding the standard system assets.  Uses the
@@ -222,6 +236,7 @@ private:
     {
         String8 path;
         FileType type;
+        String8 idmap;
     };
 
     Asset* openInPathLocked(const char* fileName, AccessMode mode,
@@ -261,6 +276,8 @@ private:
     const ResTable* getResTable(bool required = true) const;
     void setLocaleLocked(const char* locale);
     void updateResourceParamsLocked() const;
+
+    void addDefaultAssetOverlays();
 
     class SharedZip : public RefBase {
     public:
