@@ -1,0 +1,208 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA+3//52Y\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "Should design this to not require these magical constants.",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//52U\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "By having a single .apk contain overlays for multiple packages, we can avoid scanning a directory here.  Instead there can be a fixed location for a vendor-supplied overlay (such as /vendor/overlay.apk or something), and the framework can also add in another file if there is a third-party overlay (what we will be calling a \"skin\") that the user has selected.",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//52Q\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "Hm, why would framework-res.apk need a resources.idmap at all?  It defines the official blessed resource ID constants, so the reason anything else would have a map is to make their values match it.  Likewise for an app\u0027s resources.",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//520\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 2009,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "It would be nice to take care of this remapping at load time, rather than each time we do a lookup.  I realize the existing data structures don\u0027t lend themselves to that, since they are intended to be used directly access the mmapped data, and one additional array lookup isn\u0027t *that* big a deal.",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//524\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 2070,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "Hm, I\u0027m not sure about this.  We go from end to start in searching through the packages, and I think the overlays should be at the end, so if we match one of those we should keep it and not replace it with earlier (more basic) ones.",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//52w\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 4598,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "entires -\u003e entries",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//52s\u003d",
+        "filename": "services/java/com/android/server/PackageManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1613,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "Use for(i\u003d0; i\u003csize; i++) to avoid creating a temporary (and consistent with style used by rest of platform impl).",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//52o\u003d",
+        "filename": "services/java/com/android/server/PackageManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1633,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "I\u0027d prefer not to put this in dalvik-cache, since that namespace is really reserved for Dalvik.  How about /data/resource-cache?",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//52g\u003d",
+        "filename": "services/java/com/android/server/PackageManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2857,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "This is using mPackages, so either needs to acquire the lock or be called with the lock.  It would be best for it to not be called with the lock held, only hold the lock to get the work that needs to be done, and NOT hold the lock while doing file IO.",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//52c\u003d",
+        "filename": "services/java/com/android/server/PackageManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2861,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "Moving to the .apk internally having multiple packages it can overlay, this should extract that information from the .apk to determine if it has anything to contribute to pkg here.",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//52k\u003d",
+        "filename": "services/java/com/android/server/PackageManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2875,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "Yeah this is an interesting question -- in a way, the design should be that installd is responsible for generating these files like it does for the .odex files.  However, this puts an even more significant onus on the resource code to not have security holes since installd runs as root.  (OTOH, it already has a strong required for that since the system process loads app resources a lot.)\n\nThat said, I think it is correct for these to just be world readable, which the system process is entirely capable of doing.",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//528\u003d",
+        "filename": "tools/aapt/Main.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-02-06T06:57:08Z",
+      "side": 1,
+      "message": "Instead of this being an argument, this should be a new mechanism to have overlay resources in an .apk.  This should allow for overlays of multiple packages to be specified in one .apk; you\u0027ll see some initial work in ResTable to support this -- look at the mapping array of the package part of resource identifiers, this is to allow an .apk to be built with an overlay using an arbitrary package index, which will be mapped to the correct package index once included in a ResTable containing base resources that will be overlayed.",
+      "revId": "2183df32a42472fab2db23e949af77e3c7dde689",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
