@@ -598,14 +598,18 @@ public final class RIL extends BaseCommands implements CommandsInterface {
             case RILConstants.NETWORK_MODE_GSM_ONLY:
             case RILConstants.NETWORK_MODE_WCDMA_ONLY:
             case RILConstants.NETWORK_MODE_GSM_UMTS:
+            case RILConstants.NETWORK_MODE_GSM_WCDMA_LTE:
                 mPhoneType = RILConstants.GSM_PHONE;
                 break;
             case RILConstants.NETWORK_MODE_CDMA:
             case RILConstants.NETWORK_MODE_CDMA_NO_EVDO:
             case RILConstants.NETWORK_MODE_EVDO_NO_CDMA:
+            case RILConstants.NETWORK_MODE_CDMA_AND_LTE_EVDO:
                 mPhoneType = RILConstants.CDMA_PHONE;
                 break;
             case RILConstants.NETWORK_MODE_GLOBAL:
+            case RILConstants.NETWORK_MODE_GLOBAL_LTE:
+            case RILConstants.NETWORK_MODE_LTE_ONLY:
                 mPhoneType = RILConstants.CDMA_PHONE;
                 break;
             default:
