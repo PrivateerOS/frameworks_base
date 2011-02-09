@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA+3//5dE\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 1003716
+      },
+      "writtenOn": "2011-02-09T14:37:36Z",
+      "side": 1,
+      "message": "ACTION_DOWN for the first pointer is taken care of above the for loop. Regarding the subsequent pointers, do you mean something like:\n\n    for (int n \u003d 0; n \u003c points; n++) {\n        event \u003d MotionEvent.obtain(..., (MotionEvent.ACTION_POINTER_DOWN | (n \u003c\u003c ACTION_POINTER_INDEX_SHIFT), points, pointerIds, pointerCoords, ...);\n        // send event\n    }\n\nMy question is if all pointerCoords, etc., should be sent in every event. It seems a bit odd to me...",
+      "parentUuid": "AAAA+3//5fA\u003d",
+      "revId": "07ca6e735685b836eb496794b8f9ff9d3c5566a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA+3//5fI\u003d",
         "filename": "test-runner/src/android/test/TouchUtils.java",
         "patchSetId": 1
