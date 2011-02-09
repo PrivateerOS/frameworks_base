@@ -53,6 +53,12 @@ public class ActivityGroup extends Activity {
     }
 
     @Override
+    protected void onRestart() {
+        super.onRestart();
+        mLocalActivityManager.dispatchRestart();
+    }
+
+    @Override
     protected void onResume() {
         super.onResume();
         mLocalActivityManager.dispatchResume();

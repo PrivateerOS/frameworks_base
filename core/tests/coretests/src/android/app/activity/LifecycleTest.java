@@ -20,6 +20,7 @@ import android.content.ComponentName;
 import android.content.Intent;
 import android.test.suitebuilder.annotation.MediumTest;
 import android.test.suitebuilder.annotation.Suppress;
+import android.test.suitebuilder.annotation.LargeTest;
 
 public class LifecycleTest extends ActivityTestsBase {
     private Intent mTopIntent;
@@ -76,6 +77,18 @@ public class LifecycleTest extends ActivityTestsBase {
     public void testTabDialog() throws Exception {
         mIntent = mTabIntent;
         runLaunchpad(LaunchpadActivity.LIFECYCLE_DIALOG);
+    }
+
+    @LargeTest
+    public void testDialogScreen() throws Exception {
+        mIntent = mTopIntent;
+        runLaunchpad(LaunchpadActivity.LIFECYCLE_DIALOG_SCREEN);
+    }
+
+    @LargeTest
+    public void testTabDialogScreen() throws Exception {
+        mIntent = mTabIntent;
+        runLaunchpad(LaunchpadActivity.LIFECYCLE_DIALOG_SCREEN);
     }
 
     @MediumTest

@@ -23653,6 +23653,17 @@
 <parameter name="finishing" type="boolean">
 </parameter>
 </method>
+<method name="dispatchRestart"
+ return="void"
+ abstract="false"
+ native="false"
+ synchronized="false"
+ static="false"
+ final="false"
+ deprecated="not deprecated"
+ visibility="public"
+>
+</method>
 <method name="dispatchResume"
  return="void"
  abstract="false"

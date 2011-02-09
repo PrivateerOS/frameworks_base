@@ -505,6 +505,27 @@ public class LocalActivityManager {
     }
 
     /**
+     * Called by the container activity in its {@link Activity#onRestart}
+     * so that LocalActivityManager can perform the corresponding action on
+     * activities it holds.
+     *
+     * @see Activity#onRestart
+     */
+    public void dispatchRestart() {
+        mCurState = STARTED;
+        if (mSingleMode) {
+            if (mResumed != null) {
+                moveToState(mResumed, STARTED);
+            }
+        } else {
+            final int N = mActivityArray.size();
+            for (int i = 0; i < N; i++) {
+                moveToState(mActivityArray.get(i), STARTED);
+            }
+        }
+    }
+
+    /**
      * Called by the container activity in its {@link Activity#onResume} so
      * that LocalActivityManager can perform the corresponding action on the
      * activities it holds.

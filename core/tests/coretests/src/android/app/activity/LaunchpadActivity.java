@@ -83,6 +83,7 @@ public class LaunchpadActivity extends Activity {
 
     public static final int LAUNCHED_RESULT = 1;
     public static final int FORWARDED_RESULT = 2;
+    public static final int SCREEN_RESULT = 3;
 
     public static final String LIFECYCLE_BASIC =
             "com.android.frameworks.coretests.activity.LIFECYCLE_BASIC";
@@ -90,6 +91,8 @@ public class LaunchpadActivity extends Activity {
             "com.android.frameworks.coretests.activity.LIFECYCLE_SCREEN";
     public static final String LIFECYCLE_DIALOG =
             "com.android.frameworks.coretests.activity.LIFECYCLE_DIALOG";
+    public static final String LIFECYCLE_DIALOG_SCREEN =
+            "com.android.frameworks.coretests.activity.LIFECYCLE_DIALOG_SCREEN";
     public static final String LIFECYCLE_FINISH_CREATE =
             "com.android.frameworks.coretests.activity.LIFECYCLE_FINISH_CREATE";
     public static final String LIFECYCLE_FINISH_START =
@@ -134,6 +137,9 @@ public class LaunchpadActivity extends Activity {
     public static final String DO_FINISH = "finish";
     public static final String DO_LOCAL_SCREEN = "local-screen";
     public static final String DO_LOCAL_DIALOG = "local-dialog";
+    public static final String DO_LOCAL_DIALOG_SCREEN = "local-dialog-screen";
+
+    public static final String ON_ACTIVITY_RESULT = "onActivityResult";
 
     private boolean mBadParcelable = false;
 
@@ -182,6 +188,11 @@ public class LaunchpadActivity extends Activity {
         } else if (LIFECYCLE_DIALOG.equals(action)) {
             setExpectedLifecycle(new String[]{ON_START, ON_RESUME,
                     DO_LOCAL_DIALOG, ON_FREEZE, ON_PAUSE, ON_RESUME,
+                    DO_FINISH, ON_PAUSE, ON_STOP, ON_DESTROY});
+        } else if (LIFECYCLE_DIALOG_SCREEN.equals(action)) {
+            setExpectedLifecycle(new String[]{ON_START, ON_RESUME,
+                    DO_LOCAL_DIALOG_SCREEN, ON_FREEZE, ON_PAUSE, ON_STOP,
+                    ON_RESTART, ON_START, ON_ACTIVITY_RESULT, ON_RESUME,
                     DO_FINISH, ON_PAUSE, ON_STOP, ON_DESTROY});
         } else if (LIFECYCLE_FINISH_CREATE.equals(action)) {
             // This one behaves a little differently when running in a group.
@@ -338,6 +349,8 @@ public class LaunchpadActivity extends Activity {
     @Override
     protected void onActivityResult(int requestCode, int resultCode,
             Intent data) {
+        if (ActivityTests.DEBUG_LIFECYCLE) Log.v("test", "ONRESULT lauchpad "
+                + Integer.toHexString(System.identityHashCode(this)) + ": " + data);
         switch (requestCode) {
             case LAUNCHED_RESULT:
                 sCallingTest.finishTiming(true);
@@ -351,6 +364,9 @@ public class LaunchpadActivity extends Activity {
                     finishWithResult(RESULT_CANCELED, (new Intent()).setAction(
                             "Bad data returned: " + data));
                 }
+                break;
+            case SCREEN_RESULT:
+                checkLifecycle(ON_ACTIVITY_RESULT);
                 break;
             default:
                 sCallingTest.finishTiming(true);
@@ -422,6 +438,11 @@ public class LaunchpadActivity extends Activity {
             Intent intent = new Intent(TestedScreen.WAIT_BEFORE_FINISH);
             intent.setClass(this, LocalDialog.class);
             startActivity(intent);
+        } else if (next.equals(DO_LOCAL_DIALOG_SCREEN)) {
+            mNextLifecycle++;
+            Intent intent = new Intent(TestedScreen.LAUNCH_SCREEN);
+            intent.setClass(this, LocalDialog.class);
+            startActivityForResult(intent, SCREEN_RESULT);
         }
     }
 

@@ -31,6 +31,7 @@ public class TestedScreen extends Activity
     public static final String WAIT_BEFORE_FINISH = "TestedScreen.WAIT_BEFORE_FINISH";
     public static final String DELIVER_RESULT = "TestedScreen.DELIVER_RESULT";
     public static final String CLEAR_TASK = "TestedScreen.CLEAR_TASK";
+    public static final String LAUNCH_SCREEN = "TestedScreen.LAUNCH_SCREEN";
     
     public TestedScreen() {
     }
@@ -57,6 +58,10 @@ public class TestedScreen extends Activity
             if (!getIntent().getBooleanExtra(ClearTop.WAIT_CLEAR_TASK, false)) {
                 launchClearTask();
             }
+        } else if (LAUNCH_SCREEN.equals(getIntent().getAction())) {
+            Intent intent = new Intent(this, TestedScreen.class);
+            intent.setAction(WAIT_BEFORE_FINISH);
+            startActivity(intent);
         }
     }
 
@@ -100,7 +105,8 @@ public class TestedScreen extends Activity
                 launchClearTask();
             } else {
                 if (ActivityTests.DEBUG_LIFECYCLE) Log.v("test", "Finishing tested "
-                        + Integer.toHexString(System.identityHashCode(this)) + ": " + getIntent());
+                        + Integer.toHexString(System.identityHashCode(TestedScreen.this))
+                        + ": " + getIntent());
                 setResult(RESULT_OK);
                 finish();
             }
@@ -115,9 +121,13 @@ public class TestedScreen extends Activity
             } else if (CLEAR_TASK.equals(getIntent().getAction())) {
                 Message m = Message.obtain();
                 mHandler.sendMessageAtTime(m, SystemClock.uptimeMillis()+1000);
+            } else if (LAUNCH_SCREEN.equals(getIntent().getAction())) {
+                Message m = Message.obtain();
+                mHandler.sendMessageAtTime(m, SystemClock.uptimeMillis()+2000);
             } else {
                 if (ActivityTests.DEBUG_LIFECYCLE) Log.v("test", "Finishing tested "
-                        + Integer.toHexString(System.identityHashCode(this)) + ": " + getIntent());
+                        + Integer.toHexString(System.identityHashCode(TestedScreen.this))
+                        + ": " + getIntent());
                 setResult(RESULT_OK);
                 finish();
             }
