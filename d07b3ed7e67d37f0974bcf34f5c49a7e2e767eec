@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA+3//5ag\u003d",
+        "filename": "core/java/com/android/internal/content/PackageHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-02-09T17:27:58Z",
+      "side": 1,
+      "message": "I\u0027d be okay with just changing MountService#getSecureContainerPath to return null instead of throwing IllegalArgumentException.",
+      "revId": "d07b3ed7e67d37f0974bcf34f5c49a7e2e767eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
