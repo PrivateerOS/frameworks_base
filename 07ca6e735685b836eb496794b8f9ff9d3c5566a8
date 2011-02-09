@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA+3//5fQ\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 811,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2011-02-09T03:15:09Z",
+      "side": 1,
+      "message": "These values are identical.  Can just set eventTime \u003d downTime instead of calling uptimeMillis twice.",
+      "revId": "07ca6e735685b836eb496794b8f9ff9d3c5566a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//5fA\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2011-02-09T03:15:09Z",
+      "side": 1,
+      "message": "This won\u0027t work.  The code needs to send ACTION_DOWN for the first pointer down, then send ACTION_POINTER_DOWN | (n \u003c\u003c ACTION_POINTER_SHIFT) for each subsequent pointer going down.\n\nDitto when the pointers go up.  Each pointer needs to go up one at a time (in any order).",
+      "revId": "07ca6e735685b836eb496794b8f9ff9d3c5566a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+3//5fI\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 848,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2011-02-09T03:15:09Z",
+      "side": 1,
+      "message": "Can simplify this and eliminate the xStep and yStep arrays.\nThe code as written also duplicates the first x/y value.  When i is 0, then pointerCoords[n].x \u003d fromX[n] + xStep[n] * i \u003d\u003d fromX[n].\n\nInstead consider doing:\n\nfor (int i \u003d 1; i \u003c stepCount; ++i) {\n  for (int n \u003d 0; n \u003c points; n++) {\n    pointerCoords[n].x \u003d fromX[n] + (toX[n] - fromX[n]) * i / stepCount;\n    pointerCoords[n].y \u003d fromY[n] + (toY[n] - fromY[n]) * i / stepCount;\n}",
+      "revId": "07ca6e735685b836eb496794b8f9ff9d3c5566a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
