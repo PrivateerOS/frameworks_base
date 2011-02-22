@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA+3//4BA\u003d",
+        "filename": "core/java/android/bluetooth/BluetoothDeviceProfileState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2011-02-22T15:33:29Z",
+      "side": 1,
+      "message": "XXX is a little harsh.  Generally XXX is for in-development hacks that aren\u0027t checked in.  I think \"Note:\" would suffice here.",
+      "revId": "eeec11c5814300aeaeebc3a7887b54767365222d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
