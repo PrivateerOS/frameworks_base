@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA/X///tU\u003d",
+        "filename": "core/java/android/text/method/DateTimeKeyListener.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2011-03-16T18:34:40Z",
+      "side": 1,
+      "message": "case on KeyData is wrong.  This code won\u0027t compile.\n\nI don\u0027t see how the function\u0027s behavior actually reflects the comment.",
+      "revId": "752b4300160dc615792e1445a3782da1a6056508",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X///tQ\u003d",
+        "filename": "core/java/android/text/method/DigitsKeyListener.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2011-03-16T18:34:40Z",
+      "side": 1,
+      "message": "Case on KeyData variable is wrong.  This doesn\u0027t compile.  I don\u0027t see anything related to a number field.",
+      "revId": "752b4300160dc615792e1445a3782da1a6056508",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X///tM\u003d",
+        "filename": "core/java/android/text/method/TimeKeyListener.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2011-03-16T18:34:40Z",
+      "side": 1,
+      "message": "Ok, third time I\u0027ve seen this code.  Maybe we should change NumberKeyListener itself instead.",
+      "revId": "752b4300160dc615792e1445a3782da1a6056508",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
