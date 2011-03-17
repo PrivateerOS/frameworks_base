@@ -71,6 +71,10 @@ public class Paint {
     public static final int SUBPIXEL_TEXT_FLAG  = 0x80;
     /** bit mask for the flag enabling device kerning for text */
     public static final int DEV_KERN_TEXT_FLAG  = 0x100;
+    /** bit mask for the flag enabling lcd rendering */
+    public static final int LCD_RENDER_TEXT_FLAG = 0x200;
+    /** bit mask for the flag enabling embedded bitmap text */
+    public static final int EMBEDDED_BITMAP_TEXT_FLAG = 0x400;
 
     // we use this when we first create a paint
     private static final int DEFAULT_PAINT_FLAGS = DEV_KERN_TEXT_FLAG;
