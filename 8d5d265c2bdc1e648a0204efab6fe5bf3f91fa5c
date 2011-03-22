@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA/X///aU\u003d",
+        "filename": "include/utils/ResourceTypes.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 1738,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-03-22T19:51:46Z",
+      "side": 1,
+      "message": "To keep the semantics consistent, this should take a const void* data for the idmap as well.",
+      "revId": "8d5d265c2bdc1e648a0204efab6fe5bf3f91fa5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X///Cw\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-03-22T19:51:46Z",
+      "side": 1,
+      "message": "I would like this to not take a second path; instead, if the input path is on /system/XXX it should look to see if it can also find a file at /vendor/overlay/XXX.",
+      "revId": "8d5d265c2bdc1e648a0204efab6fe5bf3f91fa5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X///Cs\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-03-22T19:51:46Z",
+      "side": 1,
+      "message": "Shouldn\u0027t go through all overlays here.  We should do the same thing as we do with .odex files -- at first open time, generate the id map if needed.  There is no need for a separate service for this.  The system idmap will be generate by zygote as root.  That is fine.  The others will be generated as a side-effect of package manager scanning through system .apks as the system uid.  That is also fine.  It just need to make sure the files are world readable.\n\nAlso this needs to take care of rebuilding the idmap if the base or overlay .apk changes.  We should probably do something like .odex where we have a hash in the file to determine if it has changed.",
+      "revId": "8d5d265c2bdc1e648a0204efab6fe5bf3f91fa5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X///BI\u003d",
+        "filename": "libs/utils/README",
+        "patchSetId": 11
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-03-22T19:51:46Z",
+      "side": 1,
+      "message": "We shouldn\u0027t be using different package IDs for overlays -- they should have the same package ID as the resources they are overlaying.  I thought that is what the implementation does.  Am I wrong?",
+      "revId": "8d5d265c2bdc1e648a0204efab6fe5bf3f91fa5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X///BQ\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 2079,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-03-22T19:51:46Z",
+      "side": 1,
+      "message": "We shouldn\u0027t need to do this.  We should look in the overlay first.",
+      "revId": "8d5d265c2bdc1e648a0204efab6fe5bf3f91fa5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X///BM\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 2447,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2011-03-22T19:51:46Z",
+      "side": 1,
+      "message": "I don\u0027t think I agree with this.  An overlay shouldn\u0027t hide potentially better matches.  For example, if my application has a \"layout\" and \"layout-xlarge\" and the overlay has a corresponding \"layout\" but no \"xlarge\", if I am on an xlarge screen I should end up with the layout that is designed for xlarge.",
+      "revId": "8d5d265c2bdc1e648a0204efab6fe5bf3f91fa5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
