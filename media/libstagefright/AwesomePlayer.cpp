@@ -607,11 +607,16 @@ void AwesomePlayer::onBufferingUpdate() {
 
                 if ((mFlags & PLAYING) && !eos
                         && (cachedDataRemaining < kLowWaterMarkBytes)) {
-                    LOGI("cache is running low (< %d) , pausing.",
-                         kLowWaterMarkBytes);
-                    mFlags |= CACHE_UNDERRUN;
-                    pause_l();
-                    notifyListener_l(MEDIA_INFO, MEDIA_INFO_BUFFERING_START);
+                    if (!mWatchForAudioSeekComplete) {
+                        //if low cache duration is caused by a seek,
+                        //wait audio callback to avoid MEDIA_SEEK_COMPLETE being lost.
+                        LOGI("cache is running low (< %d) , pausing.",
+                             kLowWaterMarkBytes);
+                        mFlags |= CACHE_UNDERRUN;
+                        pause_l();
+                        notifyListener_l(MEDIA_INFO, MEDIA_INFO_BUFFERING_START);
+                    }
+
                 } else if (eos || cachedDataRemaining > kHighWaterMarkBytes) {
                     if (mFlags & CACHE_UNDERRUN) {
                         LOGI("cache has filled up (> %d), resuming.",
@@ -634,11 +639,15 @@ void AwesomePlayer::onBufferingUpdate() {
     if (getCachedDuration_l(&cachedDurationUs, &eos)) {
         if ((mFlags & PLAYING) && !eos
                 && (cachedDurationUs < kLowWaterMarkUs)) {
-            LOGI("cache is running low (%.2f secs) , pausing.",
-                 cachedDurationUs / 1E6);
-            mFlags |= CACHE_UNDERRUN;
-            pause_l();
-            notifyListener_l(MEDIA_INFO, MEDIA_INFO_BUFFERING_START);
+            if (!mWatchForAudioSeekComplete) {
+                //if low cache duration is caused by a seek,
+                // wait audio callback to avoid MEDIA_SEEK_COMPLETE being lost.
+                LOGI("cache is running low (%.2f secs) , pausing.",
+                     cachedDurationUs / 1E6);
+                mFlags |= CACHE_UNDERRUN;
+                pause_l();
+                notifyListener_l(MEDIA_INFO, MEDIA_INFO_BUFFERING_START);
+           }
         } else if (eos || cachedDurationUs > kHighWaterMarkUs) {
             if (mFlags & CACHE_UNDERRUN) {
                 LOGI("cache has filled up (%.2f secs), resuming.",
