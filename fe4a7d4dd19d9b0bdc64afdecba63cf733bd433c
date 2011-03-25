@@ -1,0 +1,310 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA/X//+ro\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "This should use ANDROID_DATA to find the parent directory similar to how kSystemAssets works with ANDROID_ROOT.",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+rk\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "These should probably use the ANDROID_ROOT, but we don\u0027t have anything for /vendor yet, so we can leave it as is until that\u0027s added.",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+rY\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "There should probably be a logcat entry if the errno !\u003d ENOENT so filesystems problems can be spotted.",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+rA\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "should use TEMP_FAILURE_RETRY",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+rc\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "This should probably write something to logcat here. There is probably some permissions problem if it can\u0027t be opened.",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+qw\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "How big are the overlays typically?",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+q8\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "should use TEMP_FAILURE_RETRY",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+rg\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "All the functions addAssetPath to this should be annotated as locked because it calls this",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+rU\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "can size be less than zero?",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+rE\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "should use TEMP_FAILURE_RETRY",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+rM\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "strerror would be nice",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+rI\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "should use TEMP_FAILURE_RETRY",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+rQ\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "strerror here would be nice",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+q0\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 556,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "should use TEMP_FAILURE_RETRY here as well (whoops)",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+qs\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "These could use more descriptive names for those unfamiliar with the quirks of the resource system.\n\nt -\u003e type;\ne -\u003e entry;\nOT -\u003e tableOffset (?);\netc",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+qc\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "Also, there are Res_GETENTRY macros you could use...",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+qU\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 3957,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "doesn\u0027t this still need a !\u003d 0 check? 0 means it\u0027s not a base package",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+qM\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 4245,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-03-25T17:33:13Z",
+      "side": 1,
+      "message": "Are we not worried about endianness because this is generated on the device it\u0027s intended for? It seems like these should use htodl() as well.",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
