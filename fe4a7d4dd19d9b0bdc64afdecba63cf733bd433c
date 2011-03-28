@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA/X//+gs\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+ro\u003d",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA/X//+rk\u003d",
         "filename": "libs/utils/AssetManager.cpp",
         "patchSetId": 14
@@ -30,6 +48,24 @@
       "writtenOn": "2011-03-25T17:33:13Z",
       "side": 1,
       "message": "These should probably use the ANDROID_ROOT, but we don\u0027t have anything for /vendor yet, so we can leave it as is until that\u0027s added.",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+go\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+rk\u003d",
       "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA/X//+gk\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+rY\u003d",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA/X//+rA\u003d",
         "filename": "libs/utils/AssetManager.cpp",
         "patchSetId": 14
@@ -64,6 +118,24 @@
       "writtenOn": "2011-03-25T17:33:13Z",
       "side": 1,
       "message": "should use TEMP_FAILURE_RETRY",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+gg\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+rA\u003d",
       "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA/X//+gc\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+rc\u003d",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA/X//+qw\u003d",
         "filename": "libs/utils/AssetManager.cpp",
         "patchSetId": 14
@@ -98,6 +188,24 @@
       "writtenOn": "2011-03-25T17:33:13Z",
       "side": 1,
       "message": "How big are the overlays typically?",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+gY\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Changed from heap to stack based allocation, will now only allocate enough to hold idmap header.",
+      "parentUuid": "AAAA/X//+qw\u003d",
       "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA/X//+gU\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+q8\u003d",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA/X//+rg\u003d",
         "filename": "libs/utils/AssetManager.cpp",
         "patchSetId": 14
@@ -132,6 +258,24 @@
       "writtenOn": "2011-03-25T17:33:13Z",
       "side": 1,
       "message": "All the functions addAssetPath to this should be annotated as locked because it calls this",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+gQ\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+rg\u003d",
       "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -155,6 +299,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA/X//+gM\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "No. The size !\u003d 0 check was redundant and has been removed.",
+      "parentUuid": "AAAA/X//+rU\u003d",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA/X//+rE\u003d",
         "filename": "libs/utils/AssetManager.cpp",
         "patchSetId": 14
@@ -166,6 +328,24 @@
       "writtenOn": "2011-03-25T17:33:13Z",
       "side": 1,
       "message": "should use TEMP_FAILURE_RETRY",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+gI\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+rE\u003d",
       "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -189,6 +369,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA/X//+gE\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+rM\u003d",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA/X//+rI\u003d",
         "filename": "libs/utils/AssetManager.cpp",
         "patchSetId": 14
@@ -200,6 +398,24 @@
       "writtenOn": "2011-03-25T17:33:13Z",
       "side": 1,
       "message": "should use TEMP_FAILURE_RETRY",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+gA\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+rI\u003d",
       "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -223,6 +439,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA/X//+f8\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+rQ\u003d",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA/X//+q0\u003d",
         "filename": "libs/utils/AssetManager.cpp",
         "patchSetId": 14
@@ -234,6 +468,24 @@
       "writtenOn": "2011-03-25T17:33:13Z",
       "side": 1,
       "message": "should use TEMP_FAILURE_RETRY here as well (whoops)",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+f4\u003d",
+        "filename": "libs/utils/AssetManager.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 556,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "TEMP_FAILURE_RETRY not applicable for AssetManager::open.",
+      "parentUuid": "AAAA/X//+q0\u003d",
       "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -257,6 +509,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA/X//+f0\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+qs\u003d",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA/X//+qc\u003d",
         "filename": "libs/utils/ResourceTypes.cpp",
         "patchSetId": 14
@@ -268,6 +538,24 @@
       "writtenOn": "2011-03-25T17:33:13Z",
       "side": 1,
       "message": "Also, there are Res_GETENTRY macros you could use...",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+fw\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+qc\u003d",
       "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -291,6 +579,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA/X//+fs\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 3957,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "If at this point id \u003d\u003d 0, pkg is an overlay package without a corresponding idmap. During regular usage, overlay packages are always loaded alongside their idmaps, but during idmap creation the package is temporarily loaded by itself.",
+      "parentUuid": "AAAA/X//+qU\u003d",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA/X//+qM\u003d",
         "filename": "libs/utils/ResourceTypes.cpp",
         "patchSetId": 14
@@ -302,6 +608,24 @@
       "writtenOn": "2011-03-25T17:33:13Z",
       "side": 1,
       "message": "Are we not worried about endianness because this is generated on the device it\u0027s intended for? It seems like these should use htodl() as well.",
+      "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/X//+fo\u003d",
+        "filename": "libs/utils/ResourceTypes.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 4245,
+      "author": {
+        "id": 1005768
+      },
+      "writtenOn": "2011-03-28T14:47:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA/X//+qM\u003d",
       "revId": "fe4a7d4dd19d9b0bdc64afdecba63cf733bd433c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
