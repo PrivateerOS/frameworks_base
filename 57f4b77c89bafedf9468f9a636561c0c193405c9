@@ -2,6 +2,40 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAA/n///ow\u003d",
+        "filename": "core/tests/overlaytests/OverlayTest/src/com/android/overlaytest/OverlayBaseTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-04-06T19:55:47Z",
+      "side": 1,
+      "message": "This fails on my Crespo because it has automatic brightness already :-)",
+      "revId": "57f4b77c89bafedf9468f9a636561c0c193405c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/n///o4\u003d",
+        "filename": "core/tests/overlaytests/OverlayTest/src/com/android/overlaytest/OverlayBaseTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-04-06T19:55:47Z",
+      "side": 1,
+      "message": "Is this set somewhere in the overlay?",
+      "revId": "57f4b77c89bafedf9468f9a636561c0c193405c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA/n///pE\u003d",
         "filename": "core/tests/overlaytests/runtests.sh",
         "patchSetId": 16
