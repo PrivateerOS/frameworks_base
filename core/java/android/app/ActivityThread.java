@@ -3356,7 +3356,7 @@ public final class ActivityThread {
         IContentProvider prov = installProvider(context, holder.provider,
                 holder.info, true);
         //Slog.i(TAG, "noReleaseNeeded=" + holder.noReleaseNeeded);
-        if (holder.noReleaseNeeded || holder.provider == null) {
+        if (prov != null && (holder.noReleaseNeeded || holder.provider == null)) {
             // We are not going to release the provider if it is an external
             // provider that doesn't care about being released, or if it is
             // a local provider running in this process.
