@@ -16,6 +16,24 @@
       "revId": "6b25ae98b3d0f983d210263df3707a7b59d00750",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/n///rQ\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2011-04-06T08:02:28Z",
+      "side": 1,
+      "message": "Maybe \u003cFollowing characters were added\u003e ?",
+      "parentUuid": "AAAA/n///rY\u003d",
+      "revId": "6b25ae98b3d0f983d210263df3707a7b59d00750",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
