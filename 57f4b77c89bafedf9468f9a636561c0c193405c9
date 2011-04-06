@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA/n///pE\u003d",
+        "filename": "core/tests/overlaytests/runtests.sh",
+        "patchSetId": 16
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-04-06T19:41:18Z",
+      "side": 1,
+      "message": "You probably want ${ANDROID_BUILD_TOP} instead of relative paths here.",
+      "revId": "57f4b77c89bafedf9468f9a636561c0c193405c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/n///pI\u003d",
+        "filename": "core/tests/overlaytests/runtests.sh",
+        "patchSetId": 16
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-04-06T19:41:18Z",
+      "side": 1,
+      "message": "You might want to use $(readlink -f $0) instead of $PWD  Maybe even:\n\n  SCRIPT\u003d$(readlink -f $0)\n  DIRNAME\u003d$(dirname ${SCRIPT})\n  SUBDIR\u003d${DIRNAME#${ANDROID_BUILD_TOP}}\n\nThat might interact better with the implementation of compile_module",
+      "revId": "57f4b77c89bafedf9468f9a636561c0c193405c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA/n///pA\u003d",
+        "filename": "core/tests/overlaytests/runtests.sh",
+        "patchSetId": 16
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-04-06T19:41:18Z",
+      "side": 1,
+      "message": "nothing checks for errors for these commands.",
+      "revId": "57f4b77c89bafedf9468f9a636561c0c193405c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
