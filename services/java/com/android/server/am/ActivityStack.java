@@ -813,7 +813,7 @@ public class ActivityStack {
             prev.resumeKeyDispatchingLocked();
         }
 
-        if (prev.app != null && prev.cpuTimeAtResume > 0
+        if (prev != null && prev.app != null && prev.cpuTimeAtResume > 0
                 && mService.mBatteryStatsService.isOnBattery()) {
             long diff = 0;
             synchronized (mService.mProcessStatsThread) {
