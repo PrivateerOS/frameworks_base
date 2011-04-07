@@ -191,6 +191,8 @@ InputDispatcher::InputDispatcher(const sp<InputDispatcherPolicyInterface>& polic
     mThrottleState.originalSampleCount = 0;
     LOGD("Throttling - Max events per second = %d", maxEventsPerSecond);
 #endif
+
+    mDropStrokeOnce = false;
 }
 
 InputDispatcher::~InputDispatcher() {
@@ -829,6 +831,12 @@ void InputDispatcher::dispatchEventToCurrentInputTargetsLocked(nsecs_t currentTi
 #endif
         }
     }
+}
+
+bool InputDispatcher::resetDropStrokeOnce() {
+    bool result = mDropStrokeOnce;
+    mDropStrokeOnce = false;
+    return result;
 }
 
 void InputDispatcher::resetTargetsLocked() {
@@ -2640,6 +2648,9 @@ void InputDispatcher::resetAndDropEverythingLocked(const char* reason) {
     releasePendingEventLocked();
     drainInboundQueueLocked();
     resetTargetsLocked();
+
+    // Reset finger
+    mDropStrokeOnce = true;
 
     mTouchState.reset();
 }

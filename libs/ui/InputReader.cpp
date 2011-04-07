@@ -2088,6 +2088,11 @@ void TouchInputMapper::syncTouch(nsecs_t when, bool havePointerIds) {
         dispatchTouches(when, policyFlags);
     }
 
+    // Override from dispatcher due to screen-off event.
+    if (getDispatcher()->resetDropStrokeOnce()) {
+        touchResult = DROP_STROKE;
+    }
+
     // Copy current touch to last touch in preparation for the next cycle.
 
     if (touchResult == DROP_STROKE) {

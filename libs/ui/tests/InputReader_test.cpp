@@ -262,6 +262,10 @@ public:
     }
 
 private:
+    virtual bool resetDropStrokeOnce() {
+        return false;
+    }
+
     virtual void notifyConfigurationChanged(nsecs_t eventTime) {
         NotifyConfigurationChangedArgs args;
         args.eventTime = eventTime;

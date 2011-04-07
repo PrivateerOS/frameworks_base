@@ -343,6 +343,9 @@ public:
      */
     virtual void dispatchOnce() = 0;
 
+    // resets the flag that suggests that the last stroke should be dropped due to screen-off event.
+    virtual bool resetDropStrokeOnce() = 0;
+
     /* Notifies the dispatcher about new events.
      *
      * These methods should only be called on the input reader thread.
@@ -981,6 +984,11 @@ private:
     nsecs_t mInputTargetWaitStartTime;
     nsecs_t mInputTargetWaitTimeoutTime;
     bool mInputTargetWaitTimeoutExpired;
+
+    bool mDropStrokeOnce;
+
+    // resets the flag that suggests that the last stroke should be dropped due to screen-off event.
+    bool resetDropStrokeOnce();
 
     // Finding targets for input events.
     void resetTargetsLocked();
