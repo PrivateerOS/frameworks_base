@@ -25,6 +25,7 @@ import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
+import android.os.Build;
 import android.os.Debug;
 import android.os.Handler;
 import android.os.Message;
@@ -39,6 +40,8 @@ import android.util.Log;
 import android.util.Slog;
 
 import java.io.File;
+import java.io.FileWriter;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Calendar;
 
@@ -422,11 +425,11 @@ public class Watchdog extends Thread {
             }
 
             // If we got here, that means that the system is most likely hung.
-            // First collect stack traces from all threads of the system process.
-            // Then kill this process so that the system will restart.
 
             final String name = (mCurrentMonitor != null) ?
                     mCurrentMonitor.getClass().getName() : "null";
+
+            Slog.w(TAG, "WATCHDOG PROBLEM IN SYSTEM SERVER: " + name);
             EventLog.writeEvent(EventLogTags.WATCHDOG, name);
 
             ArrayList<Integer> pids = new ArrayList<Integer>();
@@ -460,16 +463,44 @@ public class Watchdog extends Thread {
                 dropboxThread.join(2000);  // wait up to 2 seconds for it to return.
             } catch (InterruptedException ignored) {}
 
-            // Only kill the process if the debugger is not attached.
+            // Only kill/crash if the debugger is not attached.
             if (!Debug.isDebuggerConnected()) {
-                Slog.w(TAG, "*** WATCHDOG KILLING SYSTEM PROCESS: " + name);
-                Process.killProcess(Process.myPid());
-                System.exit(10);
+                if (Build.TYPE.equals("eng") || Build.TYPE.equals("userdebug")) {
+                    Slog.w(TAG, "*** WATCHDOG KILLING THE SYSTEM: " + name);
+
+                    // Give some extra time to make sure CrashMonitorService reacts to
+                    // the dropbox entry before the crash
+                    SystemClock.sleep(2000);
+
+                    forceCrashDump();
+                } else {
+                    Slog.w(TAG, "*** WATCHDOG KILLING SYSTEM PROCESS: " + name);
+                    Process.killProcess(Process.myPid());
+                    System.exit(10);
+                }
             } else {
                 Slog.w(TAG, "Debugger connected: Watchdog is *not* killing the system process");
             }
 
             waitedHalf = false;
+        }
+    }
+
+    private void forceCrashDump() {
+        FileWriter out = null;
+        try {
+            out = new FileWriter("/proc/sysrq-trigger");
+            out.write("c");
+        } catch (IOException e) {
+            Slog.e(TAG, "Trigger crash dump: " + e);
+        } finally {
+            if (out != null) {
+                try {
+                    out.close();
+                } catch (IOException e) {
+                    Slog.e(TAG, "Trigger crash dump: " + e);
+                }
+            }
         }
     }
 
