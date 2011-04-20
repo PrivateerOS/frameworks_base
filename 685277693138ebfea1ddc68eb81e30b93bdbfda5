@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA/n//+Gs\u003d",
+        "filename": "wifi/java/android/net/wifi/WifiStateTracker.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1481,
+      "author": {
+        "id": 1006232
+      },
+      "writtenOn": "2011-04-20T09:37:09Z",
+      "side": 1,
+      "message": "That will not work for SSIDs like -\u003d^-^\u003d-\nIt should better look like in patch set 1:\nString[] prop \u003d line.split(\" *\u003d\", 2);\n\nI think the \"\u003d\" ssid fix was mistakenly reverted by this merge: http://android.git.kernel.org/?p\u003dplatform/frameworks/base.git;a\u003dcommitdiff;h\u003dfa804aa367e4c5c52c8a92d489b1a4ef405811f7",
+      "revId": "685277693138ebfea1ddc68eb81e30b93bdbfda5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
