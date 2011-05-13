@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAABAX///5k\u003d",
+        "filename": "packages/SmartcardService/src/android/smartcard/terminals/UiccTerminal.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000678
+      },
+      "writtenOn": "2011-05-13T19:11:50Z",
+      "side": 1,
+      "message": "Please move this file over to Change-Id: I05469de464a21f20efdc7da892f4ccfcedc4b2b8 along with the rest of the smart card API implementation so we can keep this change isolated to just the telephony stack.",
+      "revId": "0163b6d2675e30ec62015d90deb6c203f104ebff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
