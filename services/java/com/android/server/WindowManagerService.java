@@ -5035,10 +5035,10 @@ public class WindowManagerService extends IWindowManager.Stub
                     mScreenLayout = Configuration.SCREENLAYOUT_SIZE_NORMAL;
                 }
                 
-                // If this screen is wider than normal HVGA, or taller
-                // than FWVGA, then for old apps we want to run in size
+                // If this screen is larger than QHD,
+                // then for old apps we want to run in size
                 // compatibility mode.
-                if (shortSize > 321 || longSize > 570) {
+                if (shortSize > 360 || longSize > 640) {
                     mScreenLayout |= Configuration.SCREENLAYOUT_COMPAT_NEEDED;
                 }
 
