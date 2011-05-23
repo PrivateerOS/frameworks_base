@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAABBn///9U\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/RIL.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1479,
+      "author": {
+        "id": 1001401
+      },
+      "writtenOn": "2011-05-23T23:49:50Z",
+      "side": 1,
+      "message": "Clean up formatting of the long lines and white space.",
+      "revId": "5f4ed857037034aee3beb3ef05bc419d479372e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABBn///9Y\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/RILConstants.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1001401
+      },
+      "writtenOn": "2011-05-23T23:49:50Z",
+      "side": 1,
+      "message": "keep these in numeric order.",
+      "revId": "5f4ed857037034aee3beb3ef05bc419d479372e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
