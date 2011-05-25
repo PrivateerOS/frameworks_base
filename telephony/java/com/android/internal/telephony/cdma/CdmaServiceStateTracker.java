@@ -699,7 +699,7 @@ final class CdmaServiceStateTracker extends ServiceStateTracker {
                 int defaultRoamingIndicator = 0;  //[12] Is default roaming indicator from PRL
                 int reasonForDenial = 0;       //[13] Denial reason if registrationState = 3
 
-                if (states.length == 14) {
+                if (states.length >= 14) {
                     try {
                         if (states[0] != null) {
                             registrationState = Integer.parseInt(states[0]);
@@ -747,7 +747,7 @@ final class CdmaServiceStateTracker extends ServiceStateTracker {
                     }
                 } else {
                     throw new RuntimeException("Warning! Wrong number of parameters returned from "
-                                         + "RIL_REQUEST_REGISTRATION_STATE: expected 14 got "
+                                         + "RIL_REQUEST_REGISTRATION_STATE: expected 15 got "
                                          + states.length);
                 }
 
