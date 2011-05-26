@@ -961,6 +961,14 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
         setLongClickable(longClickable);
 
         prepareCursorControllers();
+        ViewTreeObserver vto=this.getViewTreeObserver();
+        vto.addOnPreDrawListener(new ViewTreeObserver.OnPreDrawListener() {
+			@Override
+			public boolean onPreDraw() {
+		    	updateCursorControllerPositions();
+				return true;
+			}
+		});
     }
 
     private void setTypefaceByIndex(int typefaceIndex, int styleIndex) {
@@ -996,6 +1004,10 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
             }
         }
         super.setEnabled(enabled);
+    }
+    @Override
+    public Bitmap getDrawingCache(boolean autoScale){
+    	return super.getDrawingCache(autoScale);
     }
 
     /**
