@@ -7,7 +7,8 @@ page.title=Designing for Responsiveness
 <h2>In this document</h2>
 <ol>
   <li><a href="#anr">What Triggers ANR?</a></li>
-  <li><a href="#avoiding">How to Avoid ANR</a></li>
+  <li><a href="#avoiding">How to Avoid ANRs</a></li>
+  <li><a href="#debugging">Debugging ANRs</a></li>
   <li><a href="#reinforcing">Reinforcing Responsiveness</a></li>
 </ol>
 
@@ -15,15 +16,16 @@ page.title=Designing for Responsiveness
 </div>
 
 <div class="figure">
-<img src="{@docRoot}images/anr.png" alt="Screenshot of ANR dialog box" width="240" height="320"/>
+<img src="{@docRoot}images/anr.png" alt="Screenshot of ANR dialog box"
+width="240" height="320"/>
 <p><strong>Figure 1.</strong> An ANR dialog displayed to the user.</p>
 </div>
 
 <p>It's possible to write code that wins every performance test in the world,
-but still sends users in a fiery rage when they try to use the application.
+but still sends users into a fiery rage when they try to use the application.
 These are the applications that aren't <em>responsive</em> enough &mdash; the
 ones that feel sluggish, hang or freeze for significant periods, or take too
-long to process input. </p>
+long to process input.</p>
 
 <p>In Android, the system guards against applications that are insufficiently
 responsive for a period of time by displaying a dialog to the user, called the
@@ -31,92 +33,223 @@ Application Not Responding (ANR) dialog, shown at right in Figure 1. The user
 can choose to let the application continue, but the user won't appreciate having
 to act on this dialog every time he or she uses your application. It's critical
 to design responsiveness into your application, so that the system never has
-cause to display an ANR dialog to the user. </p>
+cause to display an ANR dialog to the user.</p>
 
 <p>Generally, the system displays an ANR if an application cannot respond to
-user input. For example, if an  application blocks on some I/O operation
+user input. For example, if an application blocks on some I/O operation
 (frequently a network access), then the main application thread won't be able to
 process incoming user input events. After a time, the system concludes that the
 application is frozen, and displays the ANR to give the user the option to kill
-it. </p>
+it.</p>
 
-<p>Similarly, if your application spends too much time building an elaborate in-memory
-structure, or perhaps computing the next move in a game, the system will 
-conclude that your application has hung. It's always important to make
-sure these computations are efficient using the techniques above, but even the
-most efficient code still takes time to run.</p>
+<p>Similarly, if your application spends too much time building an elaborate
+in-memory structure, or perhaps computing the next move in a game, the system
+will conclude that your application has hung if you do this in your main
+thread. It's always important to make sure these computations are efficient
+using the techniques above, but even the most efficient code still takes time
+to run.</p>
 
-<p>In both of these cases, the recommended approach is to create a child thread and do
-most of your work there. This keeps the main thread (which drives the user
-interface event loop) running and prevents the system from concluding that your code
-has frozen. Since such threading usually is accomplished at the class
+<p>In both of these cases, the recommended approach is to create a child thread
+and do most of your work there. This keeps the main thread (which drives the
+user interface event loop) running and prevents the system from concluding that
+your code has frozen. Since such threading usually is accomplished at the class
 level, you can think of responsiveness as a <em>class</em> problem. (Compare
-this with basic performance, which was described above as a <em>method</em>-level
-concern.)</p>
+this with basic performance, which was described above as a
+<em>method</em>-level concern.)</p>
 
 <p>This document describes how the Android system determines whether an
 application is not responding and provides guidelines for ensuring that your
-application stays responsive. </p>
+application stays responsive. Some debugging help is also supplied.</p>
 
 <h2 id="anr">What Triggers ANR?</h2>
 
-<p>In Android, application responsiveness is monitored by the Activity Manager
-and Window Manager system services. Android will display the ANR dialog
-for a particular application when it detects one of the following
-conditions:</p>
-<ul>  
-    <li>No response to an input event (e.g. key press, screen touch) 
+<p>Application responsiveness is monitored by the Activity Manager and Window
+Manager system services in Android versions before GingerBread. From
+GingerBread and onwards the Window Manager has been rewritten and relieved of
+this responsibility. A new system component was created called InputDispatcher
+that is responsible for handling user input and monitor the application's
+responsiveness together with the Activity Manager.</p>
+
+<p>Android will display the ANR dialog for a particular application when it
+detects among others one of the following conditions:</p>
+<ul>
+    <li>No response to an input event (e.g. key press, screen touch)
     within 5 seconds</li>
-    <li>A {@link android.content.BroadcastReceiver BroadcastReceiver} 
+    <li>A {@link android.content.BroadcastReceiver BroadcastReceiver}
     hasn't finished executing within 10 seconds</li>
 </ul>
 
-<h2 id="avoiding">How to Avoid ANR</h2>
+<h2 id="avoiding">How to Avoid ANRs</h2>
 
-<p>Given the above definition for ANR, let's examine why this can occur in
-Android applications and how best to structure your application to avoid ANR.</p>
+<p>Given the above definition of an ANR, let's examine why they can occur in
+Android applications and how best to structure your application to avoid
+them.</p>
 
 <p>Android applications normally run entirely on a single (i.e. main) thread.
-This means that anything your application is doing in the main thread that
-takes a long time to complete can trigger the ANR dialog because your
-application is not giving itself a chance to handle the input event or Intent
-broadcast.</p>
+The definition of ANRs above means that anything your application is doing in
+the main thread that takes a long time to complete can trigger the ANR dialog,
+because your application is not giving itself a chance to handle the input
+event or Intent broadcasts that are supposed to execute in the application's
+main thread.</p>
 
 <p>Therefore any method that runs in the main thread should do as little work
 as possible. In particular, Activities should do as little as possible to set
-up in key life-cycle methods such as <code>onCreate()</code> and
-<code>onResume()</code>. Potentially long running operations such as network
-or database operations, or computationally expensive calculations such as
-resizing bitmaps should be done in a child thread (or in the case of databases
-operations, via an asynchronous request). However, this does not mean that
-your main thread should block while waiting for the child thread to
-complete &mdash; nor should you call <code>Thread.wait()</code> or
-<code>Thread.sleep()</code>. Instead of blocking while waiting for a child
-thread to complete, your main thread should provide a {@link
-android.os.Handler Handler} for child threads to post back to upon completion.
-Designing your application in this way will allow your main thread to remain
-responsive to input and thus avoid ANR dialogs caused by the 5 second input
-event timeout. These same practices should be followed for any other threads
-that display UI, as they are also subject to the same timeouts.</p>
+up in key life-cycle methods, such as <code>onCreate()</code> and
+<code>onResume()</code>, as these are executed in the main thread. Potentially
+long running operations such as binder, network, database operations, or
+computationally expensive calculations such as resizing bitmaps should be done
+in a child thread or asynchronously. However, this does not mean that your main
+thread should block while waiting for the child thread to complete &mdash; nor
+should it call <code>Thread.wait()</code> or <code>Thread.sleep()</code>.
+Instead of blocking while waiting for a child thread to complete, your main
+thread should provide a {@link android.os.Handler Handler} for child threads to
+post back to upon completion. Designing your application in this way will allow
+your main thread to remain responsive to input and thus avoid ANR dialogs
+caused by the 5 second input event timeout. These same practices should be
+followed for any other threads that display UI, as they are also subject to the
+same timeouts.</p>
 
-<p>You can use {@link android.os.StrictMode} to help find potentially
-long running operations such as network or database operations that
-you might accidentally be doing your main thread.</p>
+<p>You can use {@link android.os.StrictMode} to help find potentially long
+running operations such as network or database operations that you might
+accidentally be doing your main thread. Keep in mind that StrictMode only
+detects problems in code that is executed. No static analysis is performed.
+This means that when you use StrictMode, you have to run through as much of
+your code base as possible. This includes error handling.</p>
 
-<p>The specific constraint on IntentReceiver execution time emphasizes what
-they were meant to do: small, discrete amounts of work in the background such
-as saving a setting or registering a Notification. So as with other methods
-called in the main thread, applications should avoid potentially long-running
-operations or calculations in BroadcastReceivers. But instead of doing intensive
-tasks via child threads (as the life of a BroadcastReceiver is short), your
-application should start a {@link android.app.Service Service} if a
-potentially long running action needs to be taken in response to an Intent
-broadcast. As a side note, you should also avoid starting an Activity from an
-Intent Receiver, as it will spawn a new screen that will steal focus from
-whatever application the user is currently has running. If your application
-has something to show the user in response to an Intent broadcast, it should
-do so using the {@link android.app.NotificationManager Notification
-Manager}.</p>
+<p>The specific constraint on the execution time of BroadcastReceivers
+emphasizes what they were meant to do: small, discrete amounts of work in the
+background such as saving a setting or registering a Notification. So as with
+other methods called in the main thread, applications should avoid potentially
+long-running operations or calculations in BroadcastReceivers. Creating a
+service in the main thread to solve this is not a stable solution because
+starting a service will boil down to a blocking binder call that can
+potentially hang the main thread long enough to cause an ANR. As a side note,
+you should also avoid starting an Activity from an Intent Receiver, as it will
+spawn a new screen that will steal focus from whatever application the user
+currently has running. If your application has something to show the user in
+response to an Intent broadcast, it should do so using the {@link
+android.app.NotificationManager Notification Manager}.</p>
+
+<h2 id="debugging">Debugging ANRs</h2>
+
+<p>A few pointers will be given here to help out with the debugging of ANRs.
+When debugging ANRs, it really helps to know how the ANR mechanisms such as
+detection work.</p>
+
+<p>In this section, the UI-related threads will be mentioned a lot. What is
+meant here by a UI-related thread is any thread in the application (not limited
+to activity) able to handle the UI. In most activities there is only one UI
+related thread, the main thread.</p>
+
+<p>In general, one can say that there is a design issue in one of the
+UI-related threads in the application if an ANR occurs. When applications are
+developed the developer should only use operations that are explicitly deemed
+suitable for running in the main thread. If the API documentation does not
+explicitly declare this suitability then the API should not be used in the main
+thread.</p>
+
+<p>When investigating an ANR the investigator could find that an issue has
+occured in the platform or something the activity is using, such as a library.
+This platform issue is not the cause of the ANR, merely how the issue was
+detected. It is because of bad design in the UI-related threads that an ANR
+occurs.</p>
+
+<p>When you get an ANR you know a few useful things:</p>
+
+<ul>
+    <li>The application's UI-related threads have been busy doing something and
+    there is a design flaw in at least one of them</li>
+
+    <li>Only the UI-related threads are at fault here.</li>
+
+    <li>The first point of interest is always: what is the Activity's main
+    thread doing? The activity in question is the one causing the ANR</li>
+
+    <li>If any platform issues are found, these are not the cause of the
+    ANR.</li>
+</ul>
+
+<h3 id="timeout_measurement">The Timeout Measurements</h3>
+
+<p>The points "from" and "to" in this section are code positions. They do not
+have the same position when measuring the time it takes to execute an input
+event handler compared to those for an broadcast receiver.</p>
+
+<h4>Input Event Handlers</h4>
+<p>Events come from keys being pressed and the user touching the screen. The
+"from" in this case is when the user performs the event. The "to" is placed
+when the event gets to enter the event handler, not when the event handler is
+done processing the event.</p>
+
+<h4>Broadcast Receivers</h4>
+<p>Intents originate from the system itself. When an intent is to be sent it
+is first sent to the Activity Manager that will compose a list of all receviers
+registered for the intent. Then for each receiver the "from" is placed when the
+receiver is starting and "to" is placed when the receiver is done executing.
+There is no timeout measured for the entire collection of registered
+receivers.</p>
+
+<h3 id="actions_produce_anr">What Actions Performed in UI-Related Threads Can
+Produce an ANR?</h3>
+
+<p>Any and all operations that can take a long time to execute!</p>
+
+<p>Examples of such operations include database, network, and file system
+access and two-way binder communications. It is sufficient for the application
+programmer to perform an operation resulting in the execution of anything
+similar to the above for the risk of getting an ANR to arise. This means that
+the application programmer has to keep track of which operations involve which
+work.</p>
+
+<p>A problem the developer should keep in mind is that functionallity sometimes
+gets reimplemented. Protecting the application against this is not an easy
+task. Doing as little as possible in the receivers and handlers executing in a
+UI related thread is one way to mitigate the effects of reimplementation.</p>
+
+<p>Whatever the handlers and receivers do, one can argue that they should keep
+their operations within the application. The reason for this is that the
+application programmer can keep track of what gets reimplemented in this way.
+Other threads, for example worker threads, can then be implemented to utilize
+any platform functionallity without affecting the application's UI-related
+threads.</p>
+
+<h3 id="report_anr">The ANR Report</h3>
+
+<p>What information is provided in the different logs, and how should it be
+interpreted? This will be discussed in this section.</p>
+
+<p>When investigating ANRs there are mainly three sources of logs one should
+start with; logcat (adb logcat), event (adb logcat -b events), and traces.txt
+(/data/anr/traces.txt). If you have a long traces.txt file then logcat and
+event log can help in determining what process should be investigated. The
+traces.txt file is the only file that often (but not always) will provide the
+investigator with information about what is wrong using a call stack.
+Information will always be presented in the traces.txt file. It might just not
+be accurate at all times, this applies to all information in the traces.txt
+file. The reason for this is that time pass between when the system detects the
+ANR situation until when the thread of interest to the investigation is dumped.
+The traces.txt file should only be regarded as a hint for debugging, not an
+absolute truth.</p>
+
+<p>The traces.txt file contains more useful information than just the call
+stack. For example, threads waiting on each other are listed here. If the
+investigator followed this chain of threads waiting for each other, the root
+cause of the issue can be located. If the chain goes into a loop so that
+everyone is waiting for someone else, a deadlock has occurred.</p>
+
+<p>There are two ways the system can present that a thread is hung on a Java
+construct:</p>
+
+<pre>
+(1) waiting to lock <0x2affb868> (a com.foo.bar) held by threadid=1 (main)
+(2) waiting on <0x2b091cb8> (a java.lang.VMThread)
+</pre>
+
+<p>(1) describes that the thread where this line was found in is waiting for
+too long on something held by the main thread. Similarly (2) describes that the
+thread the line comes from is waiting for a VMThread to finish. Here, the
+connection is often more important than the reference within angle
+brackets.</p>
 
 <h2 id="reinforcing">Reinforcing Responsiveness</h2>
 
