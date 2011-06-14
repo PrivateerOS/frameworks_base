@@ -1353,6 +1353,8 @@ int doPackage(Bundle* bundle)
     status_t err;
     sp<AaptAssets> assets;
     int N;
+    FILE* fp;
+    String8 dependencyFile;
 
     // -c zz_ZZ means do pseudolocalization
     ResourceFilter filter;
@@ -1410,6 +1412,21 @@ int doPackage(Bundle* bundle)
         goto bail;
     }
 
+    if (bundle->getRClassDir()) {
+        dependencyFile = String8(bundle->getRClassDir());
+        // Make sure we have a clean dependency file to start with
+        dependencyFile.appendPath("R.d");
+        fp = fopen(dependencyFile, "w");
+        
+        /** // Add the manifest file
+        const DefaultKeyedVector<String8, sp<AaptGroup> >* otherFiles
+                                                  = &assets->getFiles();
+        for (size_t i = 0; i < otherFiles->size(); ++i) {
+            fprintf(fp, "%s\\\n", otherFiles->valueAt(i)->getPath().string());
+        } */
+        fclose(fp);
+    }
+    
     // Write out R.java constants
     if (assets->getPackage() == assets->getSymbolsPrivatePackage()) {
         if (bundle->getCustomPackage() == NULL) {
@@ -1430,6 +1447,16 @@ int doPackage(Bundle* bundle)
         if (err < 0) {
             goto bail;
         }
+    }
+    
+    if (bundle->getRClassDir()) {
+        // Now that writeResourceSymbols has taken care of writing the
+        // dependency targets to the dependencyFile, we'll write the
+        // pre-requisites.
+        fp = fopen(dependencyFile, "a+");
+        fprintf(fp, " : ");
+        err = writeDependencyPreReqs(bundle, assets, fp);
+        fclose(fp);
     }
 
     // Write out the ProGuard file
@@ -1452,5 +1479,8 @@ bail:
     if (SourcePos::hasErrors()) {
         SourcePos::printErrors(stderr);
     }
+    //if (fp) {
+    //    fclose(fp);
+    //}
     return retVal;
 }

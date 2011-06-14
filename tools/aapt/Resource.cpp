@@ -1849,6 +1849,14 @@ status_t writeResourceSymbols(Bundle* bundle, const sp<AaptAssets>& assets,
             return err;
         }
         fclose(fp);
+        
+        // Add this R.java to the dependency file
+        String8 dependencyFile(bundle->getRClassDir());
+        dependencyFile.appendPath("R.d");
+        
+        fp = fopen(dependencyFile.string(), "a");
+        fprintf(fp,"%s \\\n", dest.string());
+        fclose(fp);
     }
 
     return NO_ERROR;
@@ -2168,5 +2176,29 @@ writeProguardFile(Bundle* bundle, const sp<AaptAssets>& assets)
     }
     fclose(fp);
 
+    return err;
+}
+
+status_t
+writeDependencyPreReqs(Bundle* bundle, const sp<AaptAssets>& assets, FILE* fp)
+{
+    status_t err = -1;
+    
+    // Loop over resource types
+    KeyedVector<String8, sp<ResourceTypeSet> >* resTypes(assets->getResources());
+    for (size_t type_i = 0; type_i < resTypes->size(); ++type_i) {
+        // Loop over the groups in each resource type
+        sp<ResourceTypeSet> resGroups(resTypes->valueAt(type_i));
+        for (size_t group_i = 0; group_i < resGroups->size(); ++group_i) {
+            // Loop over all the variations of the file in the group
+            sp<AaptGroup> overlays(resGroups->valueAt(group_i));
+            const DefaultKeyedVector<AaptGroupEntry, sp<AaptFile> >* files = &overlays->getFiles();
+            for (size_t file_i = 0; file_i < files->size(); ++file_i) {
+                // Add the file path to the dependency file
+                fprintf(fp, "%s\\\n", files->valueAt(file_i)->getPath().string());
+                err++;
+            }
+        }
+    }
     return err;
 }
