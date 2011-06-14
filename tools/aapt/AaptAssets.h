@@ -86,7 +86,7 @@ public:
     bool initFromDirName(const char* dir, String8* resType);
 
     static status_t parseNamePart(const String8& part, int* axis, uint32_t* value);
-    
+
     static bool getMccName(const char* name, ResTable_config* out = NULL);
     static bool getMncName(const char* name, ResTable_config* out = NULL);
     static bool getLocaleName(const char* name, ResTable_config* out = NULL);
@@ -108,12 +108,24 @@ public:
 
     ResTable_config toParams() const;
 
-    inline bool operator<(const AaptGroupEntry& o) const { return compare(o) < 0; }
-    inline bool operator<=(const AaptGroupEntry& o) const { return compare(o) <= 0; }
-    inline bool operator==(const AaptGroupEntry& o) const { return compare(o) == 0; }
-    inline bool operator!=(const AaptGroupEntry& o) const { return compare(o) != 0; }
-    inline bool operator>=(const AaptGroupEntry& o) const { return compare(o) >= 0; }
-    inline bool operator>(const AaptGroupEntry& o) const { return compare(o) > 0; }
+    inline bool operator<(const AaptGroupEntry& o) const {
+        return compare(o) < 0;
+    }
+    inline bool operator<=(const AaptGroupEntry& o) const {
+        return compare(o) <= 0;
+    }
+    inline bool operator==(const AaptGroupEntry& o) const {
+        return compare(o) == 0;
+    }
+    inline bool operator!=(const AaptGroupEntry& o) const {
+        return compare(o) != 0;
+    }
+    inline bool operator>=(const AaptGroupEntry& o) const {
+        return compare(o) >= 0;
+    }
+    inline bool operator>(const AaptGroupEntry& o) const {
+        return compare(o) > 0;
+    }
 
     String8 toString() const;
     String8 toDirName(const String8& resType) const;
@@ -146,39 +158,57 @@ public:
         , mDataSize(0)
         , mBufferSize(0)
         , mCompression(ZipEntry::kCompressStored)
-        {
-            //printf("new AaptFile created %s\n", (const char*)sourceFile);
-        }
+    {
+        //printf("new AaptFile created %s\n", (const char*)sourceFile);
+    }
     virtual ~AaptFile() {
         free(mData);
     }
 
-    const String8& getPath() const { return mPath; }
-    const AaptGroupEntry& getGroupEntry() const { return mGroupEntry; }
+    const String8& getPath() const {
+        return mPath;
+    }
+    const AaptGroupEntry& getGroupEntry() const {
+        return mGroupEntry;
+    }
 
     // Data API.  If there is data attached to the file,
     // getSourceFile() is not used.
-    bool hasData() const { return mData != NULL; }
-    const void* getData() const { return mData; }
-    size_t getSize() const { return mDataSize; }
+    bool hasData() const {
+        return mData != NULL;
+    }
+    const void* getData() const {
+        return mData;
+    }
+    size_t getSize() const {
+        return mDataSize;
+    }
     void* editData(size_t size);
     void* editData(size_t* outSize = NULL);
     void* padData(size_t wordSize);
     status_t writeData(const void* data, size_t size);
     void clearData();
 
-    const String8& getResourceType() const { return mResourceType; }
+    const String8& getResourceType() const {
+        return mResourceType;
+    }
 
     // File API.  If the file does not hold raw data, this is
     // a full path to a file on the filesystem that holds its data.
-    const String8& getSourceFile() const { return mSourceFile; }
+    const String8& getSourceFile() const {
+        return mSourceFile;
+    }
 
     String8 getPrintableSource() const;
 
     // Desired compression method, as per utils/ZipEntry.h.  For example,
     // no compression is ZipEntry::kCompressStored.
-    int getCompressionMethod() const { return mCompression; }
-    void setCompressionMethod(int c) { mCompression = c; }
+    int getCompressionMethod() const {
+        return mCompression;
+    }
+    void setCompressionMethod(int c) {
+        mCompression = c;
+    }
 private:
     friend class AaptGroup;
 
@@ -203,13 +233,19 @@ public:
         : mLeaf(leaf), mPath(path) { }
     virtual ~AaptGroup() { }
 
-    const String8& getLeaf() const { return mLeaf; }
+    const String8& getLeaf() const {
+        return mLeaf;
+    }
 
     // Returns the relative path after the AaptGroupEntry dirs.
-    const String8& getPath() const { return mPath; }
+    const String8& getPath() const {
+        return mPath;
+    }
 
     const DefaultKeyedVector<AaptGroupEntry, sp<AaptFile> >& getFiles() const
-        { return mFiles; }
+    {
+        return mFiles;
+    }
 
     status_t addFile(const sp<AaptFile>& file);
     void removeFile(size_t index);
@@ -236,12 +272,20 @@ public:
         : mLeaf(leaf), mPath(path) { }
     virtual ~AaptDir() { }
 
-    const String8& getLeaf() const { return mLeaf; }
+    const String8& getLeaf() const {
+        return mLeaf;
+    }
 
-    const String8& getPath() const { return mPath; }
+    const String8& getPath() const {
+        return mPath;
+    }
 
-    const DefaultKeyedVector<String8, sp<AaptGroup> >& getFiles() const { return mFiles; }
-    const DefaultKeyedVector<String8, sp<AaptDir> >& getDirs() const { return mDirs; }
+    const DefaultKeyedVector<String8, sp<AaptGroup> >& getFiles() const {
+        return mFiles;
+    }
+    const DefaultKeyedVector<String8, sp<AaptDir> >& getDirs() const {
+        return mDirs;
+    }
 
     status_t addFile(const String8& name, const sp<AaptGroup>& file);
     status_t addDir(const String8& name, const sp<AaptDir>& dir);
@@ -260,6 +304,14 @@ public:
                                   const String8& srcDir,
                                   const AaptGroupEntry& kind,
                                   const String8& resType);
+
+    inline Vector<String8>* getFullResPaths() {
+        return sFullResPaths;
+    }
+    inline void setFullResPaths(Vector<String8>* paths) {
+        delete sFullResPaths;
+        sFullResPaths = paths;
+    }
 
     /*
      * Perform some sanity checks on the names of files and directories here.
@@ -283,6 +335,9 @@ public:
     void print() const;
 
     String8 getPrintableSource() const;
+
+    // Data storage
+    static Vector<String8>* sFullResPaths;
 
 private:
     String8 mLeaf;
@@ -323,23 +378,23 @@ public:
         stringVal = o.stringVal;
         return *this;
     }
-    
+
     const String8 name;
-    
+
     SourcePos sourcePos;
     bool isPublic;
-    
+
     String16 comment;
     String16 typeComment;
-    
+
     enum {
         TYPE_UNKNOWN = 0,
         TYPE_INT32,
         TYPE_STRING
     };
-    
+
     int typeCode;
-    
+
     // Value.  May be one of these.
     int32_t int32Val;
     String8 stringVal;
@@ -366,7 +421,7 @@ public:
     }
 
     status_t addStringSymbol(const String8& name, const String8& value,
-            const SourcePos& pos) {
+                             const SourcePos& pos) {
         if (!check_valid_symbol_name(name, pos, "symbol")) {
             return BAD_VALUE;
         }
@@ -410,12 +465,12 @@ public:
             sym.typeComment.append(comment);
         }
     }
-    
+
     sp<AaptSymbols> addNestedSymbol(const String8& name, const SourcePos& pos) {
         if (!check_valid_symbol_name(name, pos, "nested symbol")) {
             return NULL;
         }
-        
+
         sp<AaptSymbols> sym = mNestedSymbols.valueFor(name);
         if (sym == NULL) {
             sym = new AaptSymbols();
@@ -426,14 +481,22 @@ public:
     }
 
     const KeyedVector<String8, AaptSymbolEntry>& getSymbols() const
-        { return mSymbols; }
+    {
+        return mSymbols;
+    }
     const DefaultKeyedVector<String8, sp<AaptSymbols> >& getNestedSymbols() const
-        { return mNestedSymbols; }
+    {
+        return mNestedSymbols;
+    }
 
     const String16& getComment(const String8& name) const
-        { return get_symbol(name).comment; }
+    {
+        return get_symbol(name).comment;
+    }
     const String16& getTypeComment(const String8& name) const
-        { return get_symbol(name).typeComment; }
+    {
+        return get_symbol(name).typeComment;
+    }
 
 private:
     bool check_valid_symbol_name(const String8& symbol, const SourcePos& pos, const char* label) {
@@ -468,7 +531,7 @@ private:
 };
 
 class ResourceTypeSet : public RefBase,
-                        public KeyedVector<String8,sp<AaptGroup> >
+    public KeyedVector<String8,sp<AaptGroup> >
 {
 public:
     ResourceTypeSet();
@@ -482,12 +545,21 @@ class AaptAssets : public AaptDir
 {
 public:
     AaptAssets() : AaptDir(String8(), String8()), mHaveIncludedAssets(false), mRes(NULL) { }
-    virtual ~AaptAssets() { delete mRes; }
+    virtual ~AaptAssets() {
+        delete mRes;
+    }
 
-    const String8& getPackage() const { return mPackage; }
-    void setPackage(const String8& package) { mPackage = package; mSymbolsPrivatePackage = package; }
+    const String8& getPackage() const {
+        return mPackage;
+    }
+    void setPackage(const String8& package) {
+        mPackage = package;
+        mSymbolsPrivatePackage = package;
+    }
 
-    const SortedVector<AaptGroupEntry>& getGroupEntries() const { return mGroupEntries; }
+    const SortedVector<AaptGroupEntry>& getGroupEntries() const {
+        return mGroupEntries;
+    }
 
     sp<AaptFile> addFile(const String8& filePath,
                          const AaptGroupEntry& entry,
@@ -500,8 +572,10 @@ public:
                      const sp<AaptFile>& file,
                      const String8& resType);
 
-    void addGroupEntry(const AaptGroupEntry& entry) { mGroupEntries.add(entry); }
-    
+    void addGroupEntry(const AaptGroupEntry& entry) {
+        mGroupEntries.add(entry);
+    }
+
     ssize_t slurpFromArgs(Bundle* bundle);
 
     virtual ssize_t slurpFullTree(Bundle* bundle,
@@ -514,26 +588,43 @@ public:
 
     sp<AaptSymbols> getSymbolsFor(const String8& name);
 
-    const DefaultKeyedVector<String8, sp<AaptSymbols> >& getSymbols() const { return mSymbols; }
+    const DefaultKeyedVector<String8, sp<AaptSymbols> >& getSymbols() const {
+        return mSymbols;
+    }
 
-    String8 getSymbolsPrivatePackage() const { return mSymbolsPrivatePackage; }
-    void setSymbolsPrivatePackage(const String8& pkg) { mSymbolsPrivatePackage = pkg; }
-    
+    String8 getSymbolsPrivatePackage() const {
+        return mSymbolsPrivatePackage;
+    }
+    void setSymbolsPrivatePackage(const String8& pkg) {
+        mSymbolsPrivatePackage = pkg;
+    }
+
     status_t buildIncludedResources(Bundle* bundle);
     status_t addIncludedResources(const sp<AaptFile>& file);
     const ResTable& getIncludedResources() const;
 
     void print() const;
 
-    inline const Vector<sp<AaptDir> >& resDirs() { return mDirs; }
+    inline const Vector<sp<AaptDir> >& resDirs() {
+        return mDirs;
+    }
     sp<AaptDir> resDir(const String8& name);
 
-    inline sp<AaptAssets> getOverlay() { return mOverlay; }
-    inline void setOverlay(sp<AaptAssets>& overlay) { mOverlay = overlay; }
-    
-    inline KeyedVector<String8, sp<ResourceTypeSet> >* getResources() { return mRes; }
-    inline void 
-        setResources(KeyedVector<String8, sp<ResourceTypeSet> >* res) { delete mRes; mRes = res; }
+    inline sp<AaptAssets> getOverlay() {
+        return mOverlay;
+    }
+    inline void setOverlay(sp<AaptAssets>& overlay) {
+        mOverlay = overlay;
+    }
+
+    inline KeyedVector<String8, sp<ResourceTypeSet> >* getResources() {
+        return mRes;
+    }
+    inline void
+    setResources(KeyedVector<String8, sp<ResourceTypeSet> >* res) {
+        delete mRes;
+        mRes = res;
+    }
 
 private:
     String8 mPackage;

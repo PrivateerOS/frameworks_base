@@ -59,13 +59,25 @@ public:
     {
     }
 
-    inline const sp<AaptGroup>& getGroup() const { return mGroup; }
-    inline const sp<AaptFile>& getFile() const { return mFile; }
+    inline const sp<AaptGroup>& getGroup() const {
+        return mGroup;
+    }
+    inline const sp<AaptFile>& getFile() const {
+        return mFile;
+    }
 
-    inline const String8& getBaseName() const { return mBaseName; }
-    inline const String8& getLeafName() const { return mLeafName; }
-    inline String8 getPath() const { return mPath; }
-    inline const ResTable_config& getParams() const { return mParams; }
+    inline const String8& getBaseName() const {
+        return mBaseName;
+    }
+    inline const String8& getLeafName() const {
+        return mLeafName;
+    }
+    inline String8 getPath() const {
+        return mPath;
+    }
+    inline const ResTable_config& getParams() const {
+        return mParams;
+    }
 
     enum {
         EOD = 1
@@ -82,7 +94,7 @@ public:
                 group = mGroup;
                 file = group->getFiles().valueAt(mGroupPos++);
 
-            // Try to get the next group/file in this directory
+                // Try to get the next group/file in this directory
             } else if (mSetPos < mSet->size()) {
                 mGroup = group = mSet->valueAt(mSetPos++);
                 if (group->getFiles().size() < 1) {
@@ -91,7 +103,7 @@ public:
                 file = group->getFiles().valueAt(0);
                 mGroupPos = 1;
 
-            // All done!
+                // All done!
             } else {
                 return EOD;
             }
@@ -102,14 +114,14 @@ public:
             mLeafName = String8(leaf);
             mParams = file->getGroupEntry().toParams();
             NOISY(printf("Dir %s: mcc=%d mnc=%d lang=%c%c cnt=%c%c orient=%d ui=%d density=%d touch=%d key=%d inp=%d nav=%d\n",
-                   group->getPath().string(), mParams.mcc, mParams.mnc,
-                   mParams.language[0] ? mParams.language[0] : '-',
-                   mParams.language[1] ? mParams.language[1] : '-',
-                   mParams.country[0] ? mParams.country[0] : '-',
-                   mParams.country[1] ? mParams.country[1] : '-',
-                   mParams.orientation, mParams.uiMode,
-                   mParams.density, mParams.touchscreen, mParams.keyboard,
-                   mParams.inputFlags, mParams.navigation));
+                         group->getPath().string(), mParams.mcc, mParams.mnc,
+                         mParams.language[0] ? mParams.language[0] : '-',
+                         mParams.language[1] ? mParams.language[1] : '-',
+                         mParams.country[0] ? mParams.country[0] : '-',
+                         mParams.country[1] ? mParams.country[1] : '-',
+                         mParams.orientation, mParams.uiMode,
+                         mParams.density, mParams.touchscreen, mParams.keyboard,
+                         mParams.inputFlags, mParams.navigation));
             mPath = "res";
             mPath.appendPath(file->getGroupEntry().toDirName(mResType));
             mPath.appendPath(leaf);
@@ -149,8 +161,8 @@ private:
 bool isValidResourceType(const String8& type)
 {
     return type == "anim" || type == "drawable" || type == "layout"
-        || type == "values" || type == "xml" || type == "raw"
-        || type == "color" || type == "menu";
+           || type == "values" || type == "xml" || type == "raw"
+           || type == "color" || type == "menu";
 }
 
 static sp<AaptFile> getResourceFile(const sp<AaptAssets>& assets, bool makeIfNecessary=true)
@@ -168,11 +180,11 @@ static sp<AaptFile> getResourceFile(const sp<AaptAssets>& assets, bool makeIfNec
         return NULL;
     }
     return assets->addFile(String8("resources.arsc"), AaptGroupEntry(), String8(),
-                            NULL, String8());
+                           NULL, String8());
 }
 
 static status_t parsePackage(Bundle* bundle, const sp<AaptAssets>& assets,
-    const sp<AaptGroup>& grp)
+                             const sp<AaptGroup>& grp)
 {
     if (grp->getFiles().size() != 1) {
         fprintf(stderr, "warning: Multiple AndroidManifest.xml files found, using %s\n",
@@ -190,8 +202,8 @@ static status_t parsePackage(Bundle* bundle, const sp<AaptAssets>& assets,
 
     ResXMLTree::event_code_t code;
     while ((code=block.next()) != ResXMLTree::START_TAG
-           && code != ResXMLTree::END_DOCUMENT
-           && code != ResXMLTree::BAD_DOCUMENT) {
+            && code != ResXMLTree::END_DOCUMENT
+            && code != ResXMLTree::BAD_DOCUMENT) {
     }
 
     size_t len;
@@ -218,11 +230,11 @@ static status_t parsePackage(Bundle* bundle, const sp<AaptAssets>& assets,
 
     String16 uses_sdk16("uses-sdk");
     while ((code=block.next()) != ResXMLTree::END_DOCUMENT
-           && code != ResXMLTree::BAD_DOCUMENT) {
+            && code != ResXMLTree::BAD_DOCUMENT) {
         if (code == ResXMLTree::START_TAG) {
             if (strcmp16(block.getElementName(&len), uses_sdk16.string()) == 0) {
                 ssize_t minSdkIndex = block.indexOfAttribute(RESOURCES_ANDROID_NAMESPACE,
-                                                             "minSdkVersion");
+                                      "minSdkVersion");
                 if (minSdkIndex >= 0) {
                     const uint16_t* minSdk16 = block.getAttributeStringValue(minSdkIndex, &len);
                     const char* minSdk8 = strdup(String8(minSdk16).string());
@@ -284,7 +296,7 @@ static status_t makeFileResources(Bundle* bundle, const sp<AaptAssets>& assets,
 }
 
 static status_t preProcessImages(Bundle* bundle, const sp<AaptAssets>& assets,
-                          const sp<ResourceTypeSet>& set)
+                                 const sp<ResourceTypeSet>& set)
 {
     ResourceDirIterator it(set, String8("drawable"));
     Vector<sp<AaptFile> > newNameFiles;
@@ -319,7 +331,7 @@ status_t postProcessImages(const sp<AaptAssets>& assets,
 }
 
 static void collect_files(const sp<AaptDir>& dir,
-        KeyedVector<String8, sp<ResourceTypeSet> >* resources)
+                          KeyedVector<String8, sp<ResourceTypeSet> >* resources)
 {
     const DefaultKeyedVector<String8, sp<AaptGroup> >& groups = dir->getFiles();
     int N = groups.size();
@@ -328,7 +340,7 @@ static void collect_files(const sp<AaptDir>& dir,
         const sp<AaptGroup>& group = groups.valueAt(i);
 
         const DefaultKeyedVector<AaptGroupEntry, sp<AaptFile> >& files
-                = group->getFiles();
+            = group->getFiles();
 
         if (files.size() == 0) {
             continue;
@@ -359,7 +371,7 @@ static void collect_files(const sp<AaptDir>& dir,
 }
 
 static void collect_files(const sp<AaptAssets>& ass,
-        KeyedVector<String8, sp<ResourceTypeSet> >* resources)
+                          KeyedVector<String8, sp<ResourceTypeSet> >* resources)
 {
     const Vector<sp<AaptDir> >& dirs = ass->resDirs();
     int N = dirs.size();
@@ -380,8 +392,8 @@ enum {
     ATTR_TRAILING_SPACES = -4
 };
 static int validateAttr(const String8& path, const ResTable& table,
-        const ResXMLParser& parser,
-        const char* ns, const char* attr, const char* validChars, bool required)
+                        const ResXMLParser& parser,
+                        const char* ns, const char* attr, const char* validChars, bool required)
 {
     size_t len;
 
@@ -400,15 +412,15 @@ static int validateAttr(const String8& path, const ResTable& table,
                         value.data);
                 return ATTR_NOT_FOUND;
             }
-            
+
             pool = table.getTableStringBlock(strIdx);
-            #if 0
+#if 0
             if (pool != NULL) {
                 str = pool->stringAt(value.data, &len);
             }
             printf("***** RES ATTR: %s specFlags=0x%x strIdx=%d: %s\n", attr,
-                    specFlags, strIdx, str != NULL ? String8(str).string() : "???");
-            #endif
+                   specFlags, strIdx, str != NULL ? String8(str).string() : "???");
+#endif
             if ((specFlags&~ResTable_typeSpec::SPEC_PUBLIC) != 0 && false) {
                 fprintf(stderr, "%s:%d: Tag <%s> attribute %s varies by configurations 0x%x.\n",
                         path.string(), parser.getLineNumber(),
@@ -484,7 +496,7 @@ static void checkForIds(const String8& path, ResXMLParser& parser)
 {
     ResXMLTree::event_code_t code;
     while ((code=parser.next()) != ResXMLTree::END_DOCUMENT
-           && code > ResXMLTree::BAD_DOCUMENT) {
+            && code > ResXMLTree::BAD_DOCUMENT) {
         if (code == ResXMLTree::START_TAG) {
             ssize_t index = parser.indexOfAttribute(NULL, "id");
             if (index >= 0) {
@@ -537,17 +549,17 @@ static bool applyFileOverlay(Bundle *bundle,
                     sp<AaptGroup> baseGroup = (*baseSet)->valueAt(baseIndex);
 
                     DefaultKeyedVector<AaptGroupEntry, sp<AaptFile> > overlayFiles =
-                            overlayGroup->getFiles();
+                        overlayGroup->getFiles();
                     if (bundle->getVerbose()) {
                         DefaultKeyedVector<AaptGroupEntry, sp<AaptFile> > baseFiles =
-                                baseGroup->getFiles();
+                            baseGroup->getFiles();
                         for (size_t i=0; i < baseFiles.size(); i++) {
                             printf("baseFile %ld has flavor %s\n", i,
-                                    baseFiles.keyAt(i).toString().string());
+                                   baseFiles.keyAt(i).toString().string());
                         }
                         for (size_t i=0; i < overlayFiles.size(); i++) {
                             printf("overlayFile %ld has flavor %s\n", i,
-                                    overlayFiles.keyAt(i).toString().string());
+                                   overlayFiles.keyAt(i).toString().string());
                         }
                     }
 
@@ -556,14 +568,14 @@ static bool applyFileOverlay(Bundle *bundle,
                             overlayGroupIndex<overlayGroupSize;
                             overlayGroupIndex++) {
                         size_t baseFileIndex =
-                                baseGroup->getFiles().indexOfKey(overlayFiles.
-                                keyAt(overlayGroupIndex));
+                            baseGroup->getFiles().indexOfKey(overlayFiles.
+                                                             keyAt(overlayGroupIndex));
                         if(baseFileIndex < UNKNOWN_ERROR) {
                             if (bundle->getVerbose()) {
                                 printf("found a match (%ld) for overlay file %s, for flavor %s\n",
-                                        baseFileIndex,
-                                        overlayGroup->getLeaf().string(),
-                                        overlayFiles.keyAt(overlayGroupIndex).toString().string());
+                                       baseFileIndex,
+                                       overlayGroup->getLeaf().string(),
+                                       overlayFiles.keyAt(overlayGroupIndex).toString().string());
                             }
                             baseGroup->removeFile(baseFileIndex);
                         } else {
@@ -579,11 +591,11 @@ static bool applyFileOverlay(Bundle *bundle,
                     }
                     // this group doesn't exist (a file that's only in the overlay)
                     (*baseSet)->add(overlaySet->keyAt(overlayIndex),
-                            overlaySet->valueAt(overlayIndex));
+                                    overlaySet->valueAt(overlayIndex));
                     // make sure all flavors are defined in the resources.
                     sp<AaptGroup> overlayGroup = overlaySet->valueAt(overlayIndex);
                     DefaultKeyedVector<AaptGroupEntry, sp<AaptFile> > overlayFiles =
-                            overlayGroup->getFiles();
+                        overlayGroup->getFiles();
                     size_t overlayGroupSize = overlayFiles.size();
                     for (size_t overlayGroupIndex = 0;
                             overlayGroupIndex<overlayGroupSize;
@@ -601,29 +613,29 @@ static bool applyFileOverlay(Bundle *bundle,
 }
 
 void addTagAttribute(const sp<XMLNode>& node, const char* ns8,
-        const char* attr8, const char* value)
+                     const char* attr8, const char* value)
 {
     if (value == NULL) {
         return;
     }
-    
+
     const String16 ns(ns8);
     const String16 attr(attr8);
-    
+
     if (node->getAttribute(ns, attr) != NULL) {
         fprintf(stderr, "Warning: AndroidManifest.xml already defines %s (in %s);"
-                        " using existing value in manifest.\n",
+                " using existing value in manifest.\n",
                 String8(attr).string(), String8(ns).string());
         return;
     }
-    
+
     node->addAttribute(ns, attr, String16(value));
 }
 
 static void fullyQualifyClassName(const String8& package, sp<XMLNode> node,
-        const String16& attrName) {
+                                  const String16& attrName) {
     XMLNode::attribute_entry* attr = node->editAttribute(
-            String16("http://schemas.android.com/apk/res/android"), attrName);
+                                         String16("http://schemas.android.com/apk/res/android"), attrName);
     if (attr != NULL) {
         String8 name(attr->string);
 
@@ -655,12 +667,12 @@ status_t massageManifest(Bundle* bundle, sp<XMLNode> root)
         fprintf(stderr, "No <manifest> tag.\n");
         return UNKNOWN_ERROR;
     }
-    
+
     addTagAttribute(root, RESOURCES_ANDROID_NAMESPACE, "versionCode",
-            bundle->getVersionCode());
+                    bundle->getVersionCode());
     addTagAttribute(root, RESOURCES_ANDROID_NAMESPACE, "versionName",
-            bundle->getVersionName());
-    
+                    bundle->getVersionName());
+
     if (bundle->getMinSdkVersion() != NULL
             || bundle->getTargetSdkVersion() != NULL
             || bundle->getMaxSdkVersion() != NULL) {
@@ -669,13 +681,13 @@ status_t massageManifest(Bundle* bundle, sp<XMLNode> root)
             vers = XMLNode::newElement(root->getFilename(), String16(), String16("uses-sdk"));
             root->insertChildAt(vers, 0);
         }
-        
+
         addTagAttribute(vers, RESOURCES_ANDROID_NAMESPACE, "minSdkVersion",
-                bundle->getMinSdkVersion());
+                        bundle->getMinSdkVersion());
         addTagAttribute(vers, RESOURCES_ANDROID_NAMESPACE, "targetSdkVersion",
-                bundle->getTargetSdkVersion());
+                        bundle->getTargetSdkVersion());
         addTagAttribute(vers, RESOURCES_ANDROID_NAMESPACE, "maxSdkVersion",
-                bundle->getMaxSdkVersion());
+                        bundle->getMaxSdkVersion());
     }
 
     if (bundle->getDebugMode()) {
@@ -728,14 +740,14 @@ status_t massageManifest(Bundle* bundle, sp<XMLNode> root)
             String8 tag(child->getElementName());
             if (tag == "instrumentation") {
                 XMLNode::attribute_entry* attr = child->editAttribute(
-                        String16("http://schemas.android.com/apk/res/android"), String16("targetPackage"));
+                                                     String16("http://schemas.android.com/apk/res/android"), String16("targetPackage"));
                 if (attr != NULL) {
                     attr->string.setTo(String16(instrumentationPackageNameOverride));
                 }
             }
         }
     }
-    
+
     return NO_ERROR;
 }
 
@@ -752,7 +764,7 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
     // First, look for a package file to parse.  This is required to
     // be able to generate the resource information.
     sp<AaptGroup> androidManifestFile =
-            assets->getFiles().valueFor(String8("AndroidManifest.xml"));
+        assets->getFiles().valueFor(String8("AndroidManifest.xml"));
     if (androidManifestFile == NULL) {
         fprintf(stderr, "ERROR: No AndroidManifest.xml file found.\n");
         return UNKNOWN_ERROR;
@@ -791,8 +803,8 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
     // --------------------------------------------------------------
 
     // resType -> leafName -> group
-    KeyedVector<String8, sp<ResourceTypeSet> > *resources = 
-            new KeyedVector<String8, sp<ResourceTypeSet> >;
+    KeyedVector<String8, sp<ResourceTypeSet> > *resources =
+        new KeyedVector<String8, sp<ResourceTypeSet> >;
     collect_files(assets, resources);
 
     sp<ResourceTypeSet> drawables;
@@ -815,8 +827,8 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
     // now go through any resource overlays and collect their files
     sp<AaptAssets> current = assets->getOverlay();
     while(current.get()) {
-        KeyedVector<String8, sp<ResourceTypeSet> > *resources = 
-                new KeyedVector<String8, sp<ResourceTypeSet> >;
+        KeyedVector<String8, sp<ResourceTypeSet> > *resources =
+            new KeyedVector<String8, sp<ResourceTypeSet> >;
         current->setResources(resources);
         collect_files(current, resources);
         current = current->getOverlay();
@@ -879,8 +891,8 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
     // compile resources
     current = assets;
     while(current.get()) {
-        KeyedVector<String8, sp<ResourceTypeSet> > *resources = 
-                current->getResources();
+        KeyedVector<String8, sp<ResourceTypeSet> > *resources =
+            current->getResources();
 
         ssize_t index = resources->indexOfKey(String8("values"));
         if (index >= 0) {
@@ -888,7 +900,7 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
             ssize_t res;
             while ((res=it.next()) == NO_ERROR) {
                 sp<AaptFile> file = it.getFile();
-                res = compileResourceFile(bundle, assets, file, it.getParams(), 
+                res = compileResourceFile(bundle, assets, file, it.getParams(),
                                           (current!=assets), &table);
                 if (res != NO_ERROR) {
                     hasErrors = true;
@@ -994,7 +1006,7 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
     if (colors != NULL) {
         ResourceDirIterator it(colors, String8("color"));
         while ((err=it.next()) == NO_ERROR) {
-          err = compileXmlFile(assets, it.getFile(), &table, xmlFlags);
+            err = compileXmlFile(assets, it.getFile(), &table, xmlFlags);
             if (err != NO_ERROR) {
                 hasErrors = true;
             }
@@ -1028,7 +1040,7 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
     if (table.validateLocalizations()) {
         hasErrors = true;
     }
-    
+
     if (hasErrors) {
         return UNKNOWN_ERROR;
     }
@@ -1061,7 +1073,7 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
 
     ResTable finalResTable;
     sp<AaptFile> resFile;
-    
+
     if (table.hasResources()) {
         sp<AaptSymbols> symbols = assets->getSymbolsFor(String8("R"));
         err = table.addSymbols(symbols);
@@ -1093,18 +1105,18 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
             table.writePublicDefinitions(String16(assets->getPackage()), fp);
             fclose(fp);
         }
-        
+
         // Read resources back in,
         finalResTable.add(resFile->getData(), resFile->getSize(), NULL);
-        
+
 #if 0
         NOISY(
-              printf("Generated resources:\n");
-              finalResTable.print();
+            printf("Generated resources:\n");
+            finalResTable.print();
         )
 #endif
     }
-    
+
     // Perform a basic validation of the manifest file.  This time we
     // parse it with the comments intact, so that we can use them to
     // generate java docs...  so we are not going to write this one
@@ -1113,9 +1125,9 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
             manifestFile->getGroupEntry(),
             manifestFile->getResourceType());
     err = compileXmlFile(assets, manifestFile,
-            outManifestFile, &table,
-            XML_COMPILE_ASSIGN_ATTRIBUTE_IDS
-            | XML_COMPILE_STRIP_WHITESPACE | XML_COMPILE_STRIP_RAW_VALUES);
+                         outManifestFile, &table,
+                         XML_COMPILE_ASSIGN_ATTRIBUTE_IDS
+                         | XML_COMPILE_STRIP_WHITESPACE | XML_COMPILE_STRIP_RAW_VALUES);
     if (err < NO_ERROR) {
         return err;
     }
@@ -1135,24 +1147,24 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
     String16 category16("category");
     String16 data16("scheme");
     const char* packageIdentChars = "abcdefghijklmnopqrstuvwxyz"
-        "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789";
+                                    "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789";
     const char* packageIdentCharsWithTheStupid = "abcdefghijklmnopqrstuvwxyz"
-        "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789-";
+            "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789-";
     const char* classIdentChars = "abcdefghijklmnopqrstuvwxyz"
-        "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789$";
+                                  "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789$";
     const char* processIdentChars = "abcdefghijklmnopqrstuvwxyz"
-        "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789:";
+                                    "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789:";
     const char* authoritiesIdentChars = "abcdefghijklmnopqrstuvwxyz"
-        "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789-:;";
+                                        "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789-:;";
     const char* typeIdentChars = "abcdefghijklmnopqrstuvwxyz"
-        "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789:-/*+";
+                                 "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789:-/*+";
     const char* schemeIdentChars = "abcdefghijklmnopqrstuvwxyz"
-        "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789-";
+                                   "ABCDEFGHIJKLMNOPQRSTUVWXYZ._0123456789-";
     ResXMLTree::event_code_t code;
     sp<AaptSymbols> permissionSymbols;
     sp<AaptSymbols> permissionGroupSymbols;
     while ((code=block.next()) != ResXMLTree::END_DOCUMENT
-           && code > ResXMLTree::BAD_DOCUMENT) {
+            && code > ResXMLTree::BAD_DOCUMENT) {
         if (code == ResXMLTree::START_TAG) {
             size_t len;
             if (block.getElementNamespace(&len) != NULL) {
@@ -1168,9 +1180,9 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
                     hasErrors = true;
                 }
             } else if (strcmp16(block.getElementName(&len), permission16.string()) == 0
-                    || strcmp16(block.getElementName(&len), permission_group16.string()) == 0) {
+                       || strcmp16(block.getElementName(&len), permission_group16.string()) == 0) {
                 const bool isGroup = strcmp16(block.getElementName(&len),
-                        permission_group16.string()) == 0;
+                                              permission_group16.string()) == 0;
                 if (validateAttr(manifestPath, finalResTable, block, RESOURCES_ANDROID_NAMESPACE,
                                  "name", isGroup ? packageIdentCharsWithTheStupid
                                  : packageIdentChars, true) != ATTR_OKAY) {
@@ -1182,24 +1194,24 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
                     syms = permissionSymbols;
                     if (syms == NULL) {
                         sp<AaptSymbols> symbols =
-                                assets->getSymbolsFor(String8("Manifest"));
+                            assets->getSymbolsFor(String8("Manifest"));
                         syms = permissionSymbols = symbols->addNestedSymbol(
-                                String8("permission"), srcPos);
+                                                       String8("permission"), srcPos);
                     }
                 } else {
                     syms = permissionGroupSymbols;
                     if (syms == NULL) {
                         sp<AaptSymbols> symbols =
-                                assets->getSymbolsFor(String8("Manifest"));
+                            assets->getSymbolsFor(String8("Manifest"));
                         syms = permissionGroupSymbols = symbols->addNestedSymbol(
-                                String8("permission_group"), srcPos);
+                                                            String8("permission_group"), srcPos);
                     }
                 }
                 size_t len;
                 ssize_t index = block.indexOfAttribute(RESOURCES_ANDROID_NAMESPACE, "name");
                 const uint16_t* id = block.getAttributeStringValue(index, &len);
                 if (id == NULL) {
-                    fprintf(stderr, "%s:%d: missing name attribute in element <%s>.\n", 
+                    fprintf(stderr, "%s:%d: missing name attribute in element <%s>.\n",
                             manifestPath.string(), block.getLineNumber(),
                             String8(block.getElementName(&len)).string());
                     hasErrors = true;
@@ -1212,14 +1224,14 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
                 while (e > p) {
                     e--;
                     if (*e >= '0' && *e <= '9') {
-                      begins_with_digit = true;
-                      continue;
+                        begins_with_digit = true;
+                        continue;
                     }
                     if ((*e >= 'a' && *e <= 'z') ||
-                        (*e >= 'A' && *e <= 'Z') ||
-                        (*e == '_')) {
-                      begins_with_digit = false;
-                      continue;
+                            (*e >= 'A' && *e <= 'Z') ||
+                            (*e == '_')) {
+                        begins_with_digit = false;
+                        continue;
                     }
                     if (isGroup && (*e == '-')) {
                         *e = '_';
@@ -1234,10 +1246,10 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
                 // the beginning of the string, and that the
                 // identifier didn't begin with a digit.
                 if (begins_with_digit || (e != p && *(e-1) != '.')) {
-                  fprintf(stderr,
-                          "%s:%d: Permission name <%s> is not a valid Java symbol\n",
-                          manifestPath.string(), block.getLineNumber(), idStr.string());
-                  hasErrors = true;
+                    fprintf(stderr,
+                            "%s:%d: Permission name <%s> is not a valid Java symbol\n",
+                            manifestPath.string(), block.getLineNumber(), idStr.string());
+                    hasErrors = true;
                 }
                 syms->addStringSymbol(String8(e), idStr, srcPos);
                 const uint16_t* cmt = block.getComment(&len);
@@ -1357,14 +1369,14 @@ status_t buildResources(Bundle* bundle, const sp<AaptAssets>& assets)
             return err;
         }
     }
-    
+
     return err;
 }
 
 static const char* getIndentSpace(int indent)
 {
-static const char whitespace[] =
-"                                                                                       ";
+    static const char whitespace[] =
+        "                                                                                       ";
 
     return whitespace + sizeof(whitespace) - 1 - indent*4;
 }
@@ -1433,15 +1445,15 @@ static status_t writeLayoutClasses(
         for (a=0; a<NA; a++) {
             const AaptSymbolEntry& sym(nsymbols->getSymbols().valueAt(a));
             int32_t code = sym.typeCode == AaptSymbolEntry::TYPE_INT32
-                    ? sym.int32Val : 0;
+                           ? sym.int32Val : 0;
             bool isPublic = true;
             if (code == 0) {
                 String16 name16(sym.name);
                 uint32_t typeSpecFlags;
                 code = assets->getIncludedResources().identifierForName(
-                    name16.string(), name16.size(),
-                    attr16.string(), attr16.size(),
-                    package16.string(), package16.size(), &typeSpecFlags);
+                           name16.string(), name16.size(),
+                           attr16.string(), attr16.size(),
+                           package16.string(), package16.size(), &typeSpecFlags);
                 if (code == 0) {
                     fprintf(stderr, "ERROR: In <declare-styleable> %s, unable to find attribute %s\n",
                             nclassName.string(), sym.name.string());
@@ -1457,7 +1469,7 @@ static status_t writeLayoutClasses(
         NA = idents.size();
 
         bool deprecated = false;
-        
+
         String16 comment = symbols->getComment(realClassName);
         fprintf(fp, "%s/** ", indentStr);
         if (comment.size() > 0) {
@@ -1544,7 +1556,7 @@ static status_t writeLayoutClasses(
         if (deprecated) {
             fprintf(fp, "%s@Deprecated\n", indentStr);
         }
-        
+
         fprintf(fp,
                 "%spublic static final int[] %s = {\n"
                 "%s",
@@ -1583,7 +1595,7 @@ static status_t writeLayoutClasses(
                 if (fixupSymbol(&name) != NO_ERROR) {
                     hasErrors = true;
                 }
-                
+
                 uint32_t typeSpecFlags = 0;
                 String16 name16(sym.name);
                 assets->getIncludedResources().identifierForName(
@@ -1593,9 +1605,9 @@ static status_t writeLayoutClasses(
                 //printf("%s:%s/%s: 0x%08x\n", String8(package16).string(),
                 //    String8(attr16).string(), String8(name16).string(), typeSpecFlags);
                 const bool pub = (typeSpecFlags&ResTable_typeSpec::SPEC_PUBLIC) != 0;
-                
+
                 bool deprecated = false;
-                
+
                 fprintf(fp, "%s/**\n", indentStr);
                 if (comment.size() > 0) {
                     String8 cmt(comment);
@@ -1610,7 +1622,7 @@ static status_t writeLayoutClasses(
                             "%s  attribute's value can be found in the {@link #%s} array.\n",
                             indentStr,
                             pub ? assets->getPackage().string()
-                                : assets->getSymbolsPrivatePackage().string(),
+                            : assets->getSymbolsPrivatePackage().string(),
                             String8(name).string(),
                             indentStr, nclassName.string());
                 }
@@ -1667,8 +1679,8 @@ static status_t writeSymbolClass(
     status_t err = NO_ERROR;
 
     const char * id_format = nonConstantId ?
-            "%spublic static int %s=0x%08x;\n" :
-            "%spublic static final int %s=0x%08x;\n";
+                             "%spublic static int %s=0x%08x;\n" :
+                             "%spublic static final int %s=0x%08x;\n";
 
     size_t N = symbols->getSymbols().size();
     for (i=0; i<N; i++) {
@@ -1698,8 +1710,8 @@ static status_t writeSymbolClass(
             }
         } else if (sym.isPublic && !includePrivate) {
             sym.sourcePos.warning("No comment for public symbol %s:%s/%s",
-                assets->getPackage().string(), className.string(),
-                String8(sym.name).string());
+                                  assets->getPackage().string(), className.string(),
+                                  String8(sym.name).string());
         }
         String16 typeComment(sym.typeComment);
         if (typeComment.size() > 0) {
@@ -1745,7 +1757,7 @@ static status_t writeSymbolClass(
             String8 cmt(comment);
             fprintf(fp,
                     "%s/** %s\n"
-                     "%s */\n",
+                    "%s */\n",
                     getIndentSpace(indent), cmt.string(),
                     getIndentSpace(indent));
             if (strstr(cmt.string(), "@deprecated") != NULL) {
@@ -1753,8 +1765,8 @@ static status_t writeSymbolClass(
             }
         } else if (sym.isPublic && !includePrivate) {
             sym.sourcePos.warning("No comment for public symbol %s:%s/%s",
-                assets->getPackage().string(), className.string(),
-                String8(sym.name).string());
+                                  assets->getPackage().string(), className.string(),
+                                  String8(sym.name).string());
         }
         if (deprecated) {
             fprintf(fp, "%s@Deprecated\n", getIndentSpace(indent));
@@ -1793,7 +1805,7 @@ static status_t writeSymbolClass(
 }
 
 status_t writeResourceSymbols(Bundle* bundle, const sp<AaptAssets>& assets,
-    const String8& package, bool includePrivate)
+                              const String8& package, bool includePrivate)
 {
     if (!bundle->getRClassDir()) {
         return NO_ERROR;
@@ -1835,19 +1847,27 @@ status_t writeResourceSymbols(Bundle* bundle, const sp<AaptAssets>& assets,
         }
 
         fprintf(fp,
-        "/* AUTO-GENERATED FILE.  DO NOT MODIFY.\n"
-        " *\n"
-        " * This class was automatically generated by the\n"
-        " * aapt tool from the resource data it found.  It\n"
-        " * should not be modified by hand.\n"
-        " */\n"
-        "\n"
-        "package %s;\n\n", package.string());
+                "/* AUTO-GENERATED FILE.  DO NOT MODIFY.\n"
+                " *\n"
+                " * This class was automatically generated by the\n"
+                " * aapt tool from the resource data it found.  It\n"
+                " * should not be modified by hand.\n"
+                " */\n"
+                "\n"
+                "package %s;\n\n", package.string());
 
         status_t err = writeSymbolClass(fp, assets, includePrivate, symbols, className, 0, bundle->getNonConstantId());
         if (err != NO_ERROR) {
             return err;
         }
+        fclose(fp);
+
+        // Add this R.java to the dependency file
+        String8 dependencyFile(bundle->getRClassDir());
+        dependencyFile.appendPath("R.d");
+
+        fp = fopen(dependencyFile.string(), "a");
+        fprintf(fp,"%s \\\n", dest.string());
         fclose(fp);
     }
 
@@ -1876,7 +1896,7 @@ void ProguardKeepSet::add(const String8& rule, const String8& where)
 
 void
 addProguardKeepRule(ProguardKeepSet* keep, const String8& inClassName,
-        const char* pkg, const String8& srcName, int line)
+                    const char* pkg, const String8& srcName, int line)
 {
     String8 className(inClassName);
     if (pkg != NULL) {
@@ -1971,10 +1991,10 @@ writeProguardForAndroidManifest(ProguardKeepSet* keep, const sp<AaptAssets>& ass
                 keepTag = true;
 
                 String8 agent = getAttribute(tree, "http://schemas.android.com/apk/res/android",
-                        "backupAgent", &error);
+                                             "backupAgent", &error);
                 if (agent.length() > 0) {
                     addProguardKeepRule(keep, agent, pkg.string(),
-                            assFile->getPrintableSource(), tree.getLineNumber());
+                                        assFile->getPrintableSource(), tree.getLineNumber());
                 }
             } else if (tag == "instrumentation") {
                 keepTag = true;
@@ -1987,14 +2007,14 @@ writeProguardForAndroidManifest(ProguardKeepSet* keep, const sp<AaptAssets>& ass
         }
         if (keepTag) {
             String8 name = getAttribute(tree, "http://schemas.android.com/apk/res/android",
-                    "name", &error);
+                                        "name", &error);
             if (error != "") {
                 fprintf(stderr, "ERROR: %s\n", error.string());
                 return -1;
             }
             if (name.length() > 0) {
                 addProguardKeepRule(keep, name, pkg.string(),
-                        assFile->getPrintableSource(), tree.getLineNumber());
+                                    assFile->getPrintableSource(), tree.getLineNumber());
             }
         }
     }
@@ -2012,7 +2032,7 @@ struct NamespaceAttributePair {
 
 status_t
 writeProguardForXml(ProguardKeepSet* keep, const sp<AaptFile>& layoutFile,
-        const char* startTag, const KeyedVector<String8, NamespaceAttributePair>* tagAttrPairs)
+                    const char* startTag, const KeyedVector<String8, NamespaceAttributePair>* tagAttrPairs)
 {
     status_t err;
     ResXMLTree tree;
@@ -2052,7 +2072,7 @@ writeProguardForXml(ProguardKeepSet* keep, const sp<AaptFile>& layoutFile,
         // If there is no '.', we'll assume that it's one of the built in names.
         if (strchr(tag.string(), '.')) {
             addProguardKeepRule(keep, tag, NULL,
-                    layoutFile->getPrintableSource(), tree.getLineNumber());
+                                layoutFile->getPrintableSource(), tree.getLineNumber());
         } else if (tagAttrPairs != NULL) {
             ssize_t tagIndex = tagAttrPairs->indexOfKey(tag);
             if (tagIndex >= 0) {
@@ -2076,7 +2096,7 @@ writeProguardForXml(ProguardKeepSet* keep, const sp<AaptFile>& layoutFile,
 }
 
 static void addTagAttrPair(KeyedVector<String8, NamespaceAttributePair>* dest,
-        const char* tag, const char* ns, const char* attr) {
+                           const char* tag, const char* ns, const char* attr) {
     dest->add(String8(tag), NamespaceAttributePair(ns, attr));
 }
 
@@ -2169,4 +2189,17 @@ writeProguardFile(Bundle* bundle, const sp<AaptAssets>& assets)
     fclose(fp);
 
     return err;
+}
+
+status_t
+writeDependencyPreReqs(Bundle* bundle, const sp<AaptAssets>& assets, FILE* fp)
+{
+    status_t deps = -1;
+    Vector<String8>* files = assets->getFullResPaths();
+    for (size_t file_i = 0; file_i < files->size(); ++file_i) {
+        // Add the full file path to the dependency file
+        fprintf(fp, "%s \\\n", files->itemAt(file_i).string());
+        deps++;
+    }
+    return deps;
 }
