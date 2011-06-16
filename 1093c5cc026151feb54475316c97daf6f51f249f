@@ -16,6 +16,24 @@
       "revId": "1093c5cc026151feb54475316c97daf6f51f249f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABDH///8s\u003d",
+        "filename": "media/libstagefright/codecs/aacenc/src/memalign.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1002068
+      },
+      "writtenOn": "2011-06-16T19:51:43Z",
+      "side": 1,
+      "message": "Indeed, but the rest of this codec is already adapted to build on MSVC (e.g. using the MSVC specific type __int64 at http://android.git.kernel.org/?p\u003dplatform/frameworks/base.git;a\u003dblob;f\u003dmedia/libstagefright/codecs/aacenc/basic_op/typedefs.h;h\u003dc7e774b75f2567ae6c008bcd6f9d494e055fbf45;hb\u003dd8b027b18f5a922ef729c6ee363eecb053358d47#l89), and maintaining that feature might be valuable, and doesn\u0027t cost many extra lines.\n\nThe vo-aacenc project which is a repackaging of this codec (where these patches stem from) is compileable on both linux and windows (both mingw/gcc and MSVC).\n\nAnyway, if you still want me to drop these lines, I can do that.",
+      "parentUuid": "AAABCn////Y\u003d",
+      "revId": "1093c5cc026151feb54475316c97daf6f51f249f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
