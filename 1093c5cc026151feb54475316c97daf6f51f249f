@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAABCn////Y\u003d",
+        "filename": "media/libstagefright/codecs/aacenc/src/memalign.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1006668
+      },
+      "writtenOn": "2011-06-16T02:20:13Z",
+      "side": 1,
+      "message": "this is not needed, since android is based on linux, not windows.",
+      "revId": "1093c5cc026151feb54475316c97daf6f51f249f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
