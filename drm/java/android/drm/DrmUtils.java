@@ -167,11 +167,14 @@ public class DrmUtils {
 
                 //Fetch Value
                 String strValue = readMultipleBytes(constraintData, valueLength, index);
-                if (strValue.equals(" ")) {
-                    strValue = "";
+
+                if (strValue != null) {
+                    String trimString = strValue.trim();
+                    if (trimString.length() > 0) {
+                        mMap.put(strKey, trimString);
+                    }
                 }
                 index += valueLength;
-                mMap.put(strKey, strValue);
             }
         }
 
