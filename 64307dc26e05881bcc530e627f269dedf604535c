@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAACCX///2c\u003d",
+        "filename": "media/libstagefright/codecs/aacenc/src/interface.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2012-01-18T02:39:03Z",
+      "side": 1,
+      "message": "Let\u0027s use this opportunity to remove those two tabs.",
+      "revId": "64307dc26e05881bcc530e627f269dedf604535c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
