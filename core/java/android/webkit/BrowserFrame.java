@@ -753,12 +753,19 @@ class BrowserFrame extends Handler {
             }
 
         // file:///android_asset
+        // Note: The Anchor Tags and Query Params need stripping
         } else if (url.startsWith(ANDROID_ASSET)) {
             url = url.replaceFirst(ANDROID_ASSET, "");
+            url = URLUtil.stripAnchor(url);
+            int queryIndex = url.lastIndexOf('?');
+            if (queryIndex != -1) {
+              url = url.substring(0, queryIndex);
+            }
             try {
                 AssetManager assets = mContext.getAssets();
                 return assets.open(url, AssetManager.ACCESS_STREAMING);
             } catch (IOException e) {
+                Log.e(LOGTAG, "Exception: " + url);
                 return null;
             }
 
