@@ -12,6 +12,7 @@
  * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
  * See the License for the specific language governing permissions and
  * limitations under the License.
+ *
  */
 
 //#define LOG_NDEBUG 0
@@ -42,6 +43,7 @@ SoftG711::SoftG711(
     : SimpleSoftOMXComponent(name, callbacks, appData, component),
       mIsMLaw(true),
       mNumChannels(1),
+      mSampleRate(8000),
       mSignalledError(false) {
     if (!strcmp(name, "OMX.google.g711.alaw.decoder")) {
         mIsMLaw = false;
@@ -122,7 +124,7 @@ OMX_ERRORTYPE SoftG711::internalGetParameter(
             pcmParams->eChannelMapping[1] = OMX_AUDIO_ChannelRF;
 
             pcmParams->nChannels = mNumChannels;
-            pcmParams->nSamplingRate = 8000;
+            pcmParams->nSamplingRate = mSampleRate;
 
             return OMX_ErrorNone;
         }
@@ -149,6 +151,7 @@ OMX_ERRORTYPE SoftG711::internalSetParameter(
             }
 
             mNumChannels = pcmParams->nChannels;
+            mSampleRate = pcmParams->nSamplingRate;
 
             return OMX_ErrorNone;
         }
