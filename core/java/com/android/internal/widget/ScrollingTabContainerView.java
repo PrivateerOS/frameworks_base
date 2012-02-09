@@ -119,7 +119,7 @@ public class ScrollingTabContainerView extends HorizontalScrollView
 
         if (lockedExpanded && oldWidth != newWidth) {
             // Recenter the tab display if we're at a new (scrollable) size.
-            setTabSelected(mSelectedTabIndex);
+            setTabHostSelection(mSelectedTabIndex);
         }
     }
 
@@ -161,12 +161,20 @@ public class ScrollingTabContainerView extends HorizontalScrollView
         removeView(mTabSpinner);
         addView(mTabLayout, new ViewGroup.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
                 ViewGroup.LayoutParams.MATCH_PARENT));
-        setTabSelected(mTabSpinner.getSelectedItemPosition());
+        setTabHostSelection(mTabSpinner.getSelectedItemPosition());
         return false;
     }
 
     public void setTabSelected(int position) {
         mSelectedTabIndex = position;
+        if (isCollapsed()) {
+            mTabSpinner.setSelection(position);
+        } else {
+            setTabHostSelection(position);
+        }
+    }
+
+    private void setTabHostSelection(int position) {
         final int tabCount = mTabLayout.getChildCount();
         for (int i = 0; i < tabCount; i++) {
             final View child = mTabLayout.getChildAt(i);
