@@ -16,6 +16,24 @@
       "revId": "23d3628628e4d3a89a41b6429a40745b304de8e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAADCn////Y\u003d",
+        "filename": "media/libstagefright/codecs/aacenc/src/adj_thr.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 468,
+      "author": {
+        "id": 1002068
+      },
+      "writtenOn": "2012-02-21T20:33:09Z",
+      "side": 1,
+      "message": "Yes, I ran into this case in a real-life setup. I can share the sample reproducing it to you in private.",
+      "parentUuid": "AAADDH////g\u003d",
+      "revId": "23d3628628e4d3a89a41b6429a40745b304de8e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
