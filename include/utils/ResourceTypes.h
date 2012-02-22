@@ -1256,7 +1256,9 @@ struct ResTable_config
                 // The configuration closest to the actual size is best.
                 // We assume that larger configs have already been filtered
                 // out at this point.  That means we just want the largest one.
-                return smallestScreenWidthDp >= o.smallestScreenWidthDp;
+                if (smallestScreenWidthDp != o.smallestScreenWidthDp) {
+                    return smallestScreenWidthDp > o.smallestScreenWidthDp;
+                }
             }
 
             if (screenSizeDp || o.screenSizeDp) {
@@ -1280,7 +1282,9 @@ struct ResTable_config
                 //ALOGI("Comparing this %dx%d to other %dx%d in %dx%d: myDelta=%d otherDelta=%d",
                 //    screenWidthDp, screenHeightDp, o.screenWidthDp, o.screenHeightDp,
                 //    requested->screenWidthDp, requested->screenHeightDp, myDelta, otherDelta);
-                return (myDelta <= otherDelta);
+                if (myDelta != otherDelta) {
+                    return myDelta < otherDelta;
+                }
             }
 
             if (screenLayout || o.screenLayout) {
