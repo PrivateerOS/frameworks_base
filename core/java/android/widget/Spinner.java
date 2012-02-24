@@ -260,15 +260,6 @@ public class Spinner extends AbsSpinner implements OnClickListener {
         }
     }
 
-    @Override
-    protected void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        
-        if (mPopup != null && mPopup.isShowing()) {
-            mPopup.dismiss();
-        }
-    }
-
     /**
      * <p>A spinner does not support item click events. Calling this method
      * will raise an exception.</p>
