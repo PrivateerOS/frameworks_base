@@ -1083,9 +1083,9 @@ public class PhoneWindowManager implements WindowManagerPolicy {
         try {
             int sw = mWindowManager.getSwitchState(SW_LID);
             if (sw > 0) {
-                mLidOpen = LID_OPEN;
+                mLidOpen = LID_CLOSE;
             } else if (sw == 0) {
-                mLidOpen = LID_CLOSED;
+                mLidOpen = LID_OPEN;
             } else {
                 mLidOpen = LID_ABSENT;
             }
