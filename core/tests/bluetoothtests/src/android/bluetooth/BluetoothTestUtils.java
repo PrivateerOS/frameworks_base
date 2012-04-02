@@ -178,9 +178,6 @@ public class BluetoothTestUtils extends Assert {
                     case BluetoothDevice.PAIRING_VARIANT_CONSENT:
                         mDevice.setPairingConfirmation(true);
                         break;
-                    case BluetoothDevice.PAIRING_VARIANT_OOB_CONSENT:
-                        mDevice.setRemoteOutOfBandData();
-                        break;
                 }
             } else if (BluetoothDevice.ACTION_BOND_STATE_CHANGED.equals(intent.getAction())) {
                 int state = intent.getIntExtra(BluetoothDevice.EXTRA_BOND_STATE, -1);

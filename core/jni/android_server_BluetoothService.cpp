@@ -19,6 +19,7 @@
 #define DBUS_INPUT_IFACE BLUEZ_DBUS_BASE_IFC ".Input"
 #define DBUS_NETWORK_IFACE BLUEZ_DBUS_BASE_IFC ".Network"
 #define DBUS_NETWORKSERVER_IFACE BLUEZ_DBUS_BASE_IFC ".NetworkServer"
+#define DBUS_OUTOFBAND_IFACE BLUEZ_DBUS_BASE_IFC ".OutOfBand"
 #define DBUS_HEALTH_MANAGER_PATH "/org/bluez"
 #define DBUS_HEALTH_MANAGER_IFACE BLUEZ_DBUS_BASE_IFC ".HealthManager"
 #define DBUS_HEALTH_DEVICE_IFACE BLUEZ_DBUS_BASE_IFC ".HealthDevice"
@@ -305,6 +306,61 @@ done:
 #endif
 }
 
+static jboolean addRemoteOutOfBandDataNative(JNIEnv *env, jobject object,
+                                             jstring address , jbyteArray hash,
+                                             jbyteArray rand) {
+    ALOGV("%s", __FUNCTION__);
+#ifdef HAVE_BLUETOOTH
+    native_data_t *nat = get_native_data(env, object);
+
+    if (nat) {
+        if (env->GetArrayLength(hash) != 16 || env->GetArrayLength(rand) != 16) {
+            return JNI_FALSE;
+        }
+
+        const char *c_address = env->GetStringUTFChars(address, NULL);
+        jbyte *c_hash = env->GetByteArrayElements(hash, NULL);
+        jbyte *c_rand = env->GetByteArrayElements(rand, NULL);
+        ALOGV("... address = %s", c_address);
+
+        bool ret = dbus_func_args(env, nat->conn,
+                                  get_adapter_path(env, object),
+                                  DBUS_OUTOFBAND_IFACE, "AddRemoteData",
+                                  DBUS_TYPE_STRING, &c_address,
+                                  DBUS_TYPE_ARRAY, DBUS_TYPE_BYTE, &c_hash, 16,
+                                  DBUS_TYPE_ARRAY, DBUS_TYPE_BYTE, &c_rand, 16,
+                                  DBUS_TYPE_INVALID);
+        env->ReleaseStringUTFChars(address, c_address);
+        env->ReleaseByteArrayElements(hash, c_hash, 0);
+        env->ReleaseByteArrayElements(rand, c_rand, 0);
+        return ret ? JNI_TRUE : JNI_FALSE;
+    }
+#endif
+    return JNI_FALSE;
+}
+
+static jboolean removeRemoteOutOfBandDataNative(JNIEnv *env, jobject object,
+                                                jstring address) {
+    ALOGV("%s", __FUNCTION__);
+#ifdef HAVE_BLUETOOTH
+    native_data_t *nat = get_native_data(env, object);
+
+    if (nat) {
+        const char *c_address = env->GetStringUTFChars(address, NULL);
+        ALOGV("... address = %s", c_address);
+
+        bool ret = dbus_func_args(env, nat->conn,
+                                  get_adapter_path(env, object),
+                                  DBUS_OUTOFBAND_IFACE, "RemoveRemoteData",
+                                  DBUS_TYPE_STRING, &c_address,
+                                  DBUS_TYPE_INVALID);
+        env->ReleaseStringUTFChars(address, c_address);
+        return ret ? JNI_TRUE : JNI_FALSE;
+    }
+#endif
+    return JNI_FALSE;
+}
+
 static jbyteArray readAdapterOutOfBandDataNative(JNIEnv *env, jobject object) {
     ALOGV("%s", __FUNCTION__);
 #ifdef HAVE_BLUETOOTH
@@ -316,7 +372,7 @@ static jbyteArray readAdapterOutOfBandDataNative(JNIEnv *env, jobject object) {
     if (nat) {
        DBusMessage *reply = dbus_func_args(env, nat->conn,
                            get_adapter_path(env, object),
-                           DBUS_ADAPTER_IFACE, "ReadLocalOutOfBandData",
+                           DBUS_OUTOFBAND_IFACE, "ReadLocalData",
                            DBUS_TYPE_INVALID);
        if (!reply) return NULL;
 
@@ -376,41 +432,6 @@ static jboolean createPairedDeviceNative(JNIEnv *env, jobject object,
         env->ReleaseStringUTFChars(address, c_address);
         return ret ? JNI_TRUE : JNI_FALSE;
 
-    }
-#endif
-    return JNI_FALSE;
-}
-
-static jboolean createPairedDeviceOutOfBandNative(JNIEnv *env, jobject object,
-                                                jstring address, jint timeout_ms) {
-    ALOGV("%s", __FUNCTION__);
-#ifdef HAVE_BLUETOOTH
-    native_data_t *nat = get_native_data(env, object);
-    jobject eventLoop = env->GetObjectField(object, field_mEventLoop);
-    struct event_loop_native_data_t *eventLoopNat =
-            get_EventLoop_native_data(env, eventLoop);
-
-    if (nat && eventLoopNat) {
-        const char *c_address = env->GetStringUTFChars(address, NULL);
-        ALOGV("... address = %s", c_address);
-        char *context_address = (char *)calloc(BTADDR_SIZE, sizeof(char));
-        const char *capabilities = "DisplayYesNo";
-        const char *agent_path = "/android/bluetooth/remote_device_agent";
-
-        strlcpy(context_address, c_address, BTADDR_SIZE);  // for callback
-        bool ret = dbus_func_args_async(env, nat->conn, (int)timeout_ms,
-                                        onCreatePairedDeviceResult, // callback
-                                        context_address,
-                                        eventLoopNat,
-                                        get_adapter_path(env, object),
-                                        DBUS_ADAPTER_IFACE,
-                                        "CreatePairedDeviceOutOfBand",
-                                        DBUS_TYPE_STRING, &c_address,
-                                        DBUS_TYPE_OBJECT_PATH, &agent_path,
-                                        DBUS_TYPE_STRING, &capabilities,
-                                        DBUS_TYPE_INVALID);
-        env->ReleaseStringUTFChars(address, c_address);
-        return ret ? JNI_TRUE : JNI_FALSE;
     }
 #endif
     return JNI_FALSE;
@@ -572,40 +593,6 @@ static jboolean setPasskeyNative(JNIEnv *env, jobject object, jstring address,
 
         dbus_message_append_args(reply, DBUS_TYPE_UINT32, (uint32_t *)&passkey,
                                  DBUS_TYPE_INVALID);
-
-        dbus_connection_send(nat->conn, reply, NULL);
-        dbus_message_unref(msg);
-        dbus_message_unref(reply);
-        return JNI_TRUE;
-    }
-#endif
-    return JNI_FALSE;
-}
-
-static jboolean setRemoteOutOfBandDataNative(JNIEnv *env, jobject object, jstring address,
-                         jbyteArray hash, jbyteArray randomizer, int nativeData) {
-#ifdef HAVE_BLUETOOTH
-    ALOGV("%s", __FUNCTION__);
-    native_data_t *nat = get_native_data(env, object);
-    if (nat) {
-        DBusMessage *msg = (DBusMessage *)nativeData;
-        DBusMessage *reply = dbus_message_new_method_return(msg);
-        jbyte *h_ptr = env->GetByteArrayElements(hash, NULL);
-        jbyte *r_ptr = env->GetByteArrayElements(randomizer, NULL);
-        if (!reply) {
-            ALOGE("%s: Cannot create message reply to return remote OOB data to "
-                 "D-Bus\n", __FUNCTION__);
-            dbus_message_unref(msg);
-            return JNI_FALSE;
-        }
-
-        dbus_message_append_args(reply,
-                                DBUS_TYPE_ARRAY, DBUS_TYPE_BYTE, &h_ptr, 16,
-                                DBUS_TYPE_ARRAY, DBUS_TYPE_BYTE, &r_ptr, 16,
-                                DBUS_TYPE_INVALID);
-
-        env->ReleaseByteArrayElements(hash, h_ptr, 0);
-        env->ReleaseByteArrayElements(randomizer, r_ptr, 0);
 
         dbus_connection_send(nat->conn, reply, NULL);
         dbus_message_unref(msg);
@@ -1698,9 +1685,9 @@ static JNINativeMethod sMethods[] = {
     {"stopDiscoveryNative", "()Z", (void *)stopDiscoveryNative},
 
     {"readAdapterOutOfBandDataNative", "()[B", (void *)readAdapterOutOfBandDataNative},
+    {"addRemoteOutOfBandDataNative", "(Ljava/lang/String;[B[B)Z", (void *)addRemoteOutOfBandDataNative},
+    {"removeRemoteOutOfBandDataNative", "(Ljava/lang/String;)Z", (void *)removeRemoteOutOfBandDataNative},
     {"createPairedDeviceNative", "(Ljava/lang/String;I)Z", (void *)createPairedDeviceNative},
-    {"createPairedDeviceOutOfBandNative", "(Ljava/lang/String;I)Z",
-                                    (void *)createPairedDeviceOutOfBandNative},
     {"cancelDeviceCreationNative", "(Ljava/lang/String;)Z", (void *)cancelDeviceCreationNative},
     {"removeDeviceNative", "(Ljava/lang/String;)Z", (void *)removeDeviceNative},
     {"getDeviceServiceChannelNative", "(Ljava/lang/String;Ljava/lang/String;I)I",
@@ -1709,7 +1696,6 @@ static JNINativeMethod sMethods[] = {
     {"setPairingConfirmationNative", "(Ljava/lang/String;ZI)Z",
             (void *)setPairingConfirmationNative},
     {"setPasskeyNative", "(Ljava/lang/String;II)Z", (void *)setPasskeyNative},
-    {"setRemoteOutOfBandDataNative", "(Ljava/lang/String;[B[BI)Z", (void *)setRemoteOutOfBandDataNative},
     {"setAuthorizationNative", "(Ljava/lang/String;ZI)Z", (void *)setAuthorizationNative},
     {"setPinNative", "(Ljava/lang/String;Ljava/lang/String;I)Z", (void *)setPinNative},
     {"cancelPairingUserInputNative", "(Ljava/lang/String;I)Z",

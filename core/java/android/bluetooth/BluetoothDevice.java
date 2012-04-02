@@ -447,12 +447,6 @@ public final class BluetoothDevice implements Parcelable {
     public static final int PAIRING_VARIANT_DISPLAY_PIN = 5;
 
     /**
-     * The user will be prompted to accept or deny the OOB pairing request
-     * @hide
-     */
-    public static final int PAIRING_VARIANT_OOB_CONSENT = 6;
-
-    /**
      * Used as an extra field in {@link #ACTION_UUID} intents,
      * Contains the {@link android.os.ParcelUuid}s of the remote device which
      * is a parcelable version of {@link UUID}.
@@ -657,7 +651,8 @@ public final class BluetoothDevice implements Parcelable {
      */
     public boolean createBondOutOfBand(byte[] hash, byte[] randomizer) {
         try {
-            return sService.createBondOutOfBand(mAddress, hash, randomizer);
+            if (sService.setDeviceOutOfBandData(mAddress, hash, randomizer))
+                return sService.createBond(mAddress);
         } catch (RemoteException e) {Log.e(TAG, "", e);}
         return false;
     }
@@ -666,6 +661,8 @@ public final class BluetoothDevice implements Parcelable {
      * Set the Out Of Band data for a remote device to be used later
      * in the pairing mechanism. Users can obtain this data through other
      * trusted channels
+     *
+     * If hash or randomizer is null old Out Of Band data are removed.
      *
      * <p>Requires {@link android.Manifest.permission#BLUETOOTH_ADMIN}.
      *
@@ -845,14 +842,6 @@ public final class BluetoothDevice implements Parcelable {
             return sService.setPairingConfirmation(mAddress, confirm);
         } catch (RemoteException e) {Log.e(TAG, "", e);}
         return false;
-    }
-
-    /** @hide */
-    public boolean setRemoteOutOfBandData() {
-        try {
-          return sService.setRemoteOutOfBandData(mAddress);
-      } catch (RemoteException e) {Log.e(TAG, "", e);}
-      return false;
     }
 
     /** @hide */
