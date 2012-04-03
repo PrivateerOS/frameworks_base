@@ -16,6 +16,24 @@
       "revId": "bda0256a9e6329f5e1b566694589bff0ff16505d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAEcn///us\u003d",
+        "filename": "wifi/java/android/net/wifi/WifiStateMachine.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2621,
+      "author": {
+        "id": 1001703
+      },
+      "writtenOn": "2012-04-03T22:54:43Z",
+      "side": 1,
+      "message": "I tried passing an argument to PendingIntent, but with no success.\nI could not get it to work and the value was always 0 in on Receive",
+      "parentUuid": "AAAEcX///50\u003d",
+      "revId": "bda0256a9e6329f5e1b566694589bff0ff16505d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
