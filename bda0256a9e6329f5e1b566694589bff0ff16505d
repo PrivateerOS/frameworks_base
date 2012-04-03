@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAEcX///50\u003d",
+        "filename": "wifi/java/android/net/wifi/WifiStateMachine.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2621,
+      "author": {
+        "id": 1003344
+      },
+      "writtenOn": "2012-04-03T02:03:37Z",
+      "side": 1,
+      "message": "This is not correct. The mDelayedStopCounter value at this very moment in the handler needs to be used to pass a delayed message.  The alarm as it is coded now fetches the mDelayedStopCounter value in its onReceive(). \n\n\nsee http://stackoverflow.com/questions/2062564/passing-arguments-to-a-broadcastreceiver-through-an-intent-in-android for some discussion on passing an argument to a PendingIntent. You need to pass mDelayedStopCounter in the intent as an argument.",
+      "revId": "bda0256a9e6329f5e1b566694589bff0ff16505d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
