@@ -188,6 +188,7 @@ OSCL_EXPORT_REF AVCEnc_Status PVAVCEncInitialize(AVCHandle *avcHandle, AVCEncPar
     {
         return AVCENC_MEMORY_FAIL;
     }
+    memset(video->MbToSliceGroupMap, 0, sizeof(uint) * video->PicSizeInMapUnits * 2);
 
     encvid->mot16x16 = (AVCMV*) avcHandle->CBAVC_Malloc(userData, sizeof(AVCMV) * framesize, DEFAULT_ATTR);
     if (encvid->mot16x16 == NULL)

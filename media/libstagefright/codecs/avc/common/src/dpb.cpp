@@ -16,6 +16,7 @@
  * -------------------------------------------------------------------
  */
 #include "avclib_common.h"
+#include <string.h>
 
 #define DPB_MEM_ATTR 0
 
@@ -195,6 +196,7 @@ OSCL_EXPORT_REF AVCStatus AVCConfigureSequence(AVCHandle *avcHandle, AVCCommonOb
         {
             return AVC_FAIL;
         }
+        memset(video->MbToSliceGroupMap, 0, sizeof(uint) * PicSizeInMapUnits * 2);
         video->PicSizeInMapUnits = PicSizeInMapUnits;
         video->level_idc = video->currSeqParams->level_idc;
 
