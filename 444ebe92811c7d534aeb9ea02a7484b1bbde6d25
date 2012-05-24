@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAFyn////U\u003d",
+        "filename": "wifi/java/android/net/wifi/WifiStateMachine.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2623,
+      "author": {
+        "id": 1003344
+      },
+      "writtenOn": "2012-05-24T19:32:16Z",
+      "side": 1,
+      "message": "can you fix this long line ?",
+      "revId": "444ebe92811c7d534aeb9ea02a7484b1bbde6d25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
