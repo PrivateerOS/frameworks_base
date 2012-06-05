@@ -30,6 +30,7 @@ public class TrackingView extends LinearLayout {
     boolean mTracking;
     int mStartX, mStartY;
     Handler mHandler = new Handler();
+    boolean mIsAttachedToWindow;
 
     public TrackingView(Context context, AttributeSet attrs) {
         super(context, attrs);
@@ -57,6 +58,13 @@ public class TrackingView extends LinearLayout {
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
         mService.onTrackingViewAttached();
+        mIsAttachedToWindow = true;
+    }
+
+    @Override
+    protected void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        mIsAttachedToWindow = false;
     }
 
     @Override

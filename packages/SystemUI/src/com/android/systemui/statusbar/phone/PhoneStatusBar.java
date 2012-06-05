@@ -1461,6 +1461,10 @@ public class PhoneStatusBar extends StatusBar {
             return false;
         }
 
+        if (!mTrackingView.mIsAttachedToWindow) {
+            return false;
+        }
+
         final int action = event.getAction();
         final int statusBarSize = mStatusBarView.getHeight();
         final int hitSize = statusBarSize*2;
