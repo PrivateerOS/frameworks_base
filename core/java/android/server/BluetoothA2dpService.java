@@ -212,6 +212,9 @@ public class BluetoothA2dpService extends IBluetoothA2dp.Stub {
             String [] paths = devices.split(",");
             for (String path: paths) {
                 String address = mBluetoothService.getAddressFromObjectPath(path);
+                if (address == null) {
+                    continue;
+                }
                 BluetoothDevice device = mAdapter.getRemoteDevice(address);
                 ParcelUuid[] remoteUuids = mBluetoothService.getRemoteUuids(address);
                 if (remoteUuids != null)
