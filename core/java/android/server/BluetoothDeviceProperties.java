@@ -58,16 +58,31 @@ class BluetoothDeviceProperties {
                 }
                 if (name.equals("UUIDs") || name.equals("Nodes")) {
                     StringBuilder str = new StringBuilder();
-                    len = Integer.valueOf(properties[++i]);
+                    if (++i < properties.length)
+                        len = Integer.valueOf(properties[i]);
+                    else {
+                        Log.e(TAG, "Error: Remote Device Property out of range");
+                        break;
+                    }
                     for (int j = 0; j < len; j++) {
-                        str.append(properties[++i]);
-                        str.append(",");
+                        if (++i < properties.length) {
+                            str.append(properties[i]);
+                            str.append(",");
+                        } else {
+                            Log.e(TAG, "Error: Remote Device Property out of range");
+                            break;
+                        }
                     }
                     if (len > 0) {
                         newValue = str.toString();
                     }
                 } else {
-                    newValue = properties[++i];
+                    if (++i < properties.length)
+                        newValue = properties[i];
+                    else {
+                        Log.e(TAG, "Error: Remote Device Property out of range");
+                        break;
+                    }
                 }
 
                 propertyValues.put(name, newValue);
