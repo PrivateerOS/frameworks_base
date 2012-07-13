@@ -16,6 +16,24 @@
       "revId": "a233d3ffbdca5326dbba6003ec4ee16855ce18f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAHP3////s\u003d",
+        "filename": "media/jni/android_media_MediaCodec.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1002068
+      },
+      "writtenOn": "2012-07-13T19:02:27Z",
+      "side": 1,
+      "message": "Ok, will keep in mind for future patches. Thanks for having a look so quickly!",
+      "parentUuid": "AAAHOX///+E\u003d",
+      "revId": "a233d3ffbdca5326dbba6003ec4ee16855ce18f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
