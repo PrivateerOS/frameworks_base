@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAHwX///9E\u003d",
+        "filename": "libs/hwui/FontRenderer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 951,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2012-07-25T06:27:23Z",
+      "side": 1,
+      "message": "Please use if (mCacheLines.size() \u003d\u003d 0) and add { } around the return.",
+      "revId": "0dc6f0f3240a67445ccfffa0e46803d7ac443632",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
