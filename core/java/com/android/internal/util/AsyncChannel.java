@@ -202,6 +202,14 @@ public class AsyncChannel {
     }
 
     /**
+     * AsyncChannel constructor with source context and handler
+     */
+    public AsyncChannel(Context srcContext, Handler srcHandler) {
+        mSrcContext = srcContext;
+        mSrcMessenger = new Messenger(srcHandler);
+    }
+
+    /**
      * Connect handler to named package/class synchronously.
      *
      * @param srcContext is the context of the source

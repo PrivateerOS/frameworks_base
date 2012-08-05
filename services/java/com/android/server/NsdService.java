@@ -77,8 +77,6 @@ public class NsdService extends INsdManager.Stub {
     /* A map from unique id to client info */
     private SparseArray<ClientInfo> mIdToClientInfoMap= new SparseArray<ClientInfo>();
 
-    private AsyncChannel mReplyChannel = new AsyncChannel();
-
     private int INVALID_ID = 0;
     private int mUniqueId = 1;
 
@@ -108,6 +106,8 @@ public class NsdService extends INsdManager.Stub {
         private final DefaultState mDefaultState = new DefaultState();
         private final DisabledState mDisabledState = new DisabledState();
         private final EnabledState mEnabledState = new EnabledState();
+
+        private AsyncChannel mReplyChannel;
 
         @Override
         protected String getWhatToString(int what) {
@@ -146,6 +146,38 @@ public class NsdService extends INsdManager.Stub {
             }
             setLogRecSize(25);
             registerForNsdSetting();
+            mReplyChannel = new AsyncChannel(mContext, getHandler());
+        }
+
+        /* arg2 on the source message has an id that needs to be retained in replies
+         * see NsdManager for details */
+        private Message obtainMessage(Message srcMsg) {
+            Message msg = Message.obtain();
+            msg.arg2 = srcMsg.arg2;
+            return msg;
+        }
+
+        private void replyToMessage(Message msg, int what) {
+            if (msg.replyTo == null) return;
+            Message dstMsg = obtainMessage(msg);
+            dstMsg.what = what;
+            mReplyChannel.replyToMessage(msg, dstMsg);
+        }
+
+        private void replyToMessage(Message msg, int what, int arg1) {
+            if (msg.replyTo == null) return;
+            Message dstMsg = obtainMessage(msg);
+            dstMsg.what = what;
+            dstMsg.arg1 = arg1;
+            mReplyChannel.replyToMessage(msg, dstMsg);
+        }
+
+        private void replyToMessage(Message msg, int what, Object obj) {
+            if (msg.replyTo == null) return;
+            Message dstMsg = obtainMessage(msg);
+            dstMsg.what = what;
+            dstMsg.obj = obj;
+            mReplyChannel.replyToMessage(msg, dstMsg);
         }
 
         class DefaultState extends State {
@@ -763,37 +795,6 @@ public class NsdService extends INsdManager.Stub {
         }
 
         mNsdStateMachine.dump(fd, pw, args);
-    }
-
-    /* arg2 on the source message has an id that needs to be retained in replies
-     * see NsdManager for details */
-    private Message obtainMessage(Message srcMsg) {
-        Message msg = Message.obtain();
-        msg.arg2 = srcMsg.arg2;
-        return msg;
-    }
-
-    private void replyToMessage(Message msg, int what) {
-        if (msg.replyTo == null) return;
-        Message dstMsg = obtainMessage(msg);
-        dstMsg.what = what;
-        mReplyChannel.replyToMessage(msg, dstMsg);
-    }
-
-    private void replyToMessage(Message msg, int what, int arg1) {
-        if (msg.replyTo == null) return;
-        Message dstMsg = obtainMessage(msg);
-        dstMsg.what = what;
-        dstMsg.arg1 = arg1;
-        mReplyChannel.replyToMessage(msg, dstMsg);
-    }
-
-    private void replyToMessage(Message msg, int what, Object obj) {
-        if (msg.replyTo == null) return;
-        Message dstMsg = obtainMessage(msg);
-        dstMsg.what = what;
-        dstMsg.obj = obj;
-        mReplyChannel.replyToMessage(msg, dstMsg);
     }
 
     /* Information tracked per client */
