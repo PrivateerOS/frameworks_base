@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAHJX///b8\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 829,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-08-17T08:55:18Z",
+      "side": 1,
+      "message": "don\u0027t bother waiting for idle sync here, you can send the whole ACTION_DOWN / ACTION_POINTER_DOWN sequence all at once",
+      "revId": "a4aa9da2868664c0628c381df81df674a4cc6c85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAHJX///cI\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 839,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-08-17T08:55:18Z",
+      "side": 1,
+      "message": "To be consistent with the single-touch flavor of drag(), don\u0027t set touchMajor, touchMinor, toolMajor, toolMinor or orientation.  Let them remain 0 (the default value).",
+      "revId": "a4aa9da2868664c0628c381df81df674a4cc6c85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAHJX///cA\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 845,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-08-17T08:55:18Z",
+      "side": 1,
+      "message": "remove this, use the same event time as for the initial down on the assumption that the fingers all went down at exactly the same instant",
+      "revId": "a4aa9da2868664c0628c381df81df674a4cc6c85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAHJX///b0\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 849,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-08-17T08:55:18Z",
+      "side": 1,
+      "message": "should be \"n\" not \"points\" here, as each pointer goes down we keep adding points",
+      "revId": "a4aa9da2868664c0628c381df81df674a4cc6c85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAHJX///bg\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 873,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-08-17T08:55:18Z",
+      "side": 1,
+      "message": "Because of the way the pointerCoords array is ordered, you need to change this loop to go in reverse.  Fingers could of course be lifted in any order but if you change the order then you will need to change how the pointerCoords array contents are initialized to match what\u0027s going on as the pointers are removed.\n\nfor (int n \u003d points - 1; n \u003e 0; n--) {\n}",
+      "revId": "a4aa9da2868664c0628c381df81df674a4cc6c85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAHJX///bs\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 876,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-08-17T08:55:18Z",
+      "side": 1,
+      "message": "should be \"n\", not \"points\"",
+      "revId": "a4aa9da2868664c0628c381df81df674a4cc6c85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAHJX///bw\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 879,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-08-17T08:55:18Z",
+      "side": 1,
+      "message": "remove this wait for idle sync, same reason as above",
+      "revId": "a4aa9da2868664c0628c381df81df674a4cc6c85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAHJX///bk\u003d",
+        "filename": "test-runner/src/android/test/TouchUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 882,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-08-17T08:55:18Z",
+      "side": 1,
+      "message": "remove this, use the same event time for all UP events, same reason as above",
+      "revId": "a4aa9da2868664c0628c381df81df674a4cc6c85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
