@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAIk3///6Q\u003d",
+        "filename": "services/input/InputReader.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2710,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-08-17T09:12:41Z",
+      "side": 1,
+      "message": "ahhh",
+      "revId": "fdaf9410a6a64a4e853ea336b7631dd76a2999ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAIk3///6I\u003d",
+        "filename": "services/input/InputReader.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-08-17T09:12:41Z",
+      "side": 1,
+      "message": "TOUCH_AFFINE_TRANSFORMATION",
+      "revId": "fdaf9410a6a64a4e853ea336b7631dd76a2999ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAIk3///6E\u003d",
+        "filename": "services/java/com/android/server/input/InputManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-08-17T09:12:41Z",
+      "side": 1,
+      "message": "I don\u0027t see any arguments here besides the pointer so this method shouldn\u0027t be called setX.  Perhaps reloadX.",
+      "revId": "fdaf9410a6a64a4e853ea336b7631dd76a2999ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
