@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAIwn///60\u003d",
+        "filename": "media/java/android/media/MediaScanner.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 904,
+      "author": {
+        "id": 1004957
+      },
+      "writtenOn": "2012-08-21T16:38:23Z",
+      "side": 1,
+      "message": "Why do we need to do this for audio files?",
+      "revId": "7ab9ecb26e46e37f1a966cae80ecc47b2b0aa158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
