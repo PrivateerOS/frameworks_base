@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAI2H//+AU\u003d",
+        "filename": "services/java/com/android/server/usb/UsbDeviceManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2012-08-24T16:51:02Z",
+      "side": 1,
+      "message": "100 columns",
+      "revId": "e8ec737fdebc10b211545e8572a766671bd4ae5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
