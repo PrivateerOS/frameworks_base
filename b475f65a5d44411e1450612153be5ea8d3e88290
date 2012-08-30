@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAI1X///zQ\u003d",
+        "filename": "services/java/com/android/server/usb/UsbDeviceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 823,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2012-08-30T16:44:13Z",
+      "side": 1,
+      "message": "Argh, I missed that one earlier: this should have braces.",
+      "revId": "b475f65a5d44411e1450612153be5ea8d3e88290",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
