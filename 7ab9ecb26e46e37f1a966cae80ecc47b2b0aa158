@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAI5H//+ZA\u003d",
+        "filename": "media/java/android/media/MediaScanner.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 904,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2012-09-07T15:42:41Z",
+      "side": 1,
+      "message": "Because of Album Art.",
+      "parentUuid": "AAAIwn///60\u003d",
+      "revId": "7ab9ecb26e46e37f1a966cae80ecc47b2b0aa158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAIw3///6g\u003d",
         "filename": "media/java/android/media/MediaScanner.java",
         "patchSetId": 1
@@ -48,6 +66,24 @@
       "side": 1,
       "message": "Oops I misread this. Now I am wondering the same thing as Marco.",
       "parentUuid": "AAAIw3///6g\u003d",
+      "revId": "7ab9ecb26e46e37f1a966cae80ecc47b2b0aa158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI5H//+Y4\u003d",
+        "filename": "media/java/android/media/MediaScanner.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 966,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2012-09-07T15:42:41Z",
+      "side": 1,
+      "message": "The thumbnails are only created if DATA field exists. (Check update method of MediaProvider, where this check is explicit. Also, this seems a bit strange, as MediaProvider uses DATA field to check if the request came from MediaScanner and this is not a very safe way for that, it looks more like merely a convenience.)",
+      "parentUuid": "AAAIwn///6I\u003d",
       "revId": "7ab9ecb26e46e37f1a966cae80ecc47b2b0aa158",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
