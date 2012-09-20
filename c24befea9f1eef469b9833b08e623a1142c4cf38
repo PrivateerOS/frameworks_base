@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAJPX///nE\u003d",
+        "filename": "core/java/android/app/ContextImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 643,
+      "author": {
+        "id": 1005146
+      },
+      "writtenOn": "2012-09-20T21:31:20Z",
+      "side": 1,
+      "message": "Actually, without this change I was finding that shared_prefs was still 0775 (IIRC).  This is an admittedly lazy change to make the logic the same as is used for databases, files, and cache.  I didn\u0027t dig in to find out exactly why it was getting 0775 in the absence of setting them explicitly.  In my experimentation with umask via JNI, I was finding that the process umask is already 0077, so I can\u0027t yet explain it.",
+      "parentUuid": "AAAJQH//+R4\u003d",
+      "revId": "c24befea9f1eef469b9833b08e623a1142c4cf38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAJQH//+R0\u003d",
         "filename": "core/java/android/app/ContextImpl.java",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2012-09-20T20:55:15Z",
       "side": 1,
       "message": "Would things break if we made the permissions only FileUtils.S_IRWXU?\n\n(here and below)\n\nalternatively, perhaps the permissions should be:\n\nFileUtils.S_IRWXU|FileUtils.S_IXGRP|FileUtils.S_IXOTH\n\n(i.e., 711 vs your 701)",
+      "revId": "c24befea9f1eef469b9833b08e623a1142c4cf38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAJPX///m8\u003d",
+        "filename": "core/java/android/app/ContextImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1005146
+      },
+      "writtenOn": "2012-09-20T21:31:20Z",
+      "side": 1,
+      "message": "My assumption was that removing S_IXOTH might do bad things with the WORLD_READABLE|WRITEABLE mode that the user can optionally pass.  It\u0027s paranoia at this point, as I didn\u0027t follow the logic all the way through to see if it matters.\n\nI didn\u0027t want to leave any group perms at all, as a statement that group permissions are completely irrelevant in an Android Context.",
+      "parentUuid": "AAAJQH//+R0\u003d",
       "revId": "c24befea9f1eef469b9833b08e623a1142c4cf38",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
