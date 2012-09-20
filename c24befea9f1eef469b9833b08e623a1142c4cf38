@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAJQH//+R4\u003d",
+        "filename": "core/java/android/app/ContextImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 643,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2012-09-20T20:55:15Z",
+      "side": 1,
+      "message": "Perhaps we should keep the preferences directory 700?  I\u0027m not sure why we\u0027d want to relax these permissions.",
+      "revId": "c24befea9f1eef469b9833b08e623a1142c4cf38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAJQH//+R0\u003d",
+        "filename": "core/java/android/app/ContextImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2012-09-20T20:55:15Z",
+      "side": 1,
+      "message": "Would things break if we made the permissions only FileUtils.S_IRWXU?\n\n(here and below)\n\nalternatively, perhaps the permissions should be:\n\nFileUtils.S_IRWXU|FileUtils.S_IXGRP|FileUtils.S_IXOTH\n\n(i.e., 711 vs your 701)",
+      "revId": "c24befea9f1eef469b9833b08e623a1142c4cf38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
