@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "AAAJZX///i0\u003d",
+        "filename": "core/java/android/app/ContextImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 643,
+      "author": {
+        "id": 1005146
+      },
+      "writtenOn": "2012-09-26T23:09:08Z",
+      "side": 1,
+      "message": "I did some digging, and found that SharedPreferencesImpl.createFileOutputStream() is responsible for creating the shared_prefs folder, so I\u0027ll add that file to the patch and remove the new code here.\n\nI think you\u0027re correct that this can be 0700.",
+      "parentUuid": "AAAJPX///nE\u003d",
+      "revId": "c24befea9f1eef469b9833b08e623a1142c4cf38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAJQH//+R0\u003d",
         "filename": "core/java/android/app/ContextImpl.java",
         "patchSetId": 1
@@ -66,6 +84,24 @@
       "side": 1,
       "message": "My assumption was that removing S_IXOTH might do bad things with the WORLD_READABLE|WRITEABLE mode that the user can optionally pass.  It\u0027s paranoia at this point, as I didn\u0027t follow the logic all the way through to see if it matters.\n\nI didn\u0027t want to leave any group perms at all, as a statement that group permissions are completely irrelevant in an Android Context.",
       "parentUuid": "AAAJQH//+R0\u003d",
+      "revId": "c24befea9f1eef469b9833b08e623a1142c4cf38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAJZX///io\u003d",
+        "filename": "core/java/android/app/ContextImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1005146
+      },
+      "writtenOn": "2012-09-26T23:09:08Z",
+      "side": 1,
+      "message": "After brushing up on my knowledge of file perms, I do think we need to maintain S_IXOTH, because WORLD_READABLE|WRITEABLE won\u0027t work without it.\n\nIt doesn\u0027t really matter whether we maintain FileUtils.S_IXGRP, because all \"group\" members are also part of \"other\".",
+      "parentUuid": "AAAJPX///m8\u003d",
       "revId": "c24befea9f1eef469b9833b08e623a1142c4cf38",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
