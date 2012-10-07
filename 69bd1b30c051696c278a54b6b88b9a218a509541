@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAJ/H///4U\u003d",
+        "filename": "test-runner/src/android/test/AndroidTestRunner.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2012-10-07T17:47:16Z",
+      "side": 1,
+      "message": "import junit.framework.AssertionFailedError;",
+      "revId": "69bd1b30c051696c278a54b6b88b9a218a509541",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
