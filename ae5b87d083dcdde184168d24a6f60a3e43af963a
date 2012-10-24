@@ -16,6 +16,24 @@
       "revId": "ae5b87d083dcdde184168d24a6f60a3e43af963a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAKvn///+w\u003d",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/policy/NetworkController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1083,
+      "author": {
+        "id": 1014554
+      },
+      "writtenOn": "2012-10-24T00:21:59Z",
+      "side": 1,
+      "message": "Sorry, my misunderstood. This code is extracted from condition that totally disconnected. This is reasonable.",
+      "parentUuid": "AAAKvn////E\u003d",
+      "revId": "ae5b87d083dcdde184168d24a6f60a3e43af963a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
