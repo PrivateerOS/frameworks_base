@@ -478,8 +478,6 @@ static jobject android_drm_DrmManagerClient_processDrmInfo(
             env->SetByteArrayRegion(
                 dataArray, 0, length, (jbyte*) pDrmInfoStatus->drmBuffer->data);
 
-            delete [] pDrmInfoStatus->drmBuffer->data;
-            delete pDrmInfoStatus->drmBuffer; pDrmInfoStatus->drmBuffer = NULL;
         }
         jclass clazz = env->FindClass("android/drm/ProcessedData");
         jmethodID constructorId
@@ -566,7 +564,6 @@ static jobject android_drm_DrmManagerClient_acquireDrmInfo(
                     keyString.get(), valueString.get());
             }
         }
-        delete [] pDrmInfo->getData().data;
     }
 
     delete pDrmInfo; pDrmInfo = NULL;
@@ -644,9 +641,6 @@ static jobject GetConvertedStatus(JNIEnv* env, DrmConvertedStatus* pDrmConverted
             dataArray = env->NewByteArray(length);
             env->SetByteArrayRegion(
                 dataArray, 0, length, (jbyte*) pDrmConvertedStatus->convertedData->data);
-
-            delete [] pDrmConvertedStatus->convertedData->data;
-            delete pDrmConvertedStatus->convertedData; pDrmConvertedStatus->convertedData = NULL;
         }
         jmethodID constructorId = env->GetMethodID(localRef, "<init>", "(I[BI)V");
         drmConvertedStatus
