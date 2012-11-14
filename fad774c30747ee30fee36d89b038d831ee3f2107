@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAALjH///TI\u003d",
+        "filename": "media/java/android/media/MediaScanner.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 921,
+      "author": {
+        "id": 1001525
+      },
+      "writtenOn": "2012-11-14T21:36:30Z",
+      "side": 1,
+      "message": "the update path in MediaProvider for audio files does reprocess the file for album art unless the album name changed to something that didn\u0027t exist before (in other words, if you had a file from an album \"Foo\", without album art, and then you replace it with a file that does have album art, no new album art will be generated as part of the update), so if you really want to fix this, you\u0027ll probably need to change MediaProvider as well.",
+      "revId": "fad774c30747ee30fee36d89b038d831ee3f2107",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAALjH///Qw\u003d",
+        "filename": "media/java/android/media/MediaScanner.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 983,
+      "author": {
+        "id": 1001525
+      },
+      "writtenOn": "2012-11-14T21:36:30Z",
+      "side": 1,
+      "message": "I\u0027m still concerned about leaving the data column in here. The comment above still applies I think. It seems the MediaProvider should just be using a different check to see if the request came from MediaScanner, possibly something involving Binder.getCallingPid (since provider and scanner run in the same process)",
+      "revId": "fad774c30747ee30fee36d89b038d831ee3f2107",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
