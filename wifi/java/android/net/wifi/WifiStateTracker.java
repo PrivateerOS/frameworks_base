@@ -97,7 +97,6 @@ public class WifiStateTracker implements NetworkStateTracker {
      * TODO: do away with return value after making MobileDataStateTracker async
      */
     public boolean teardown() {
-        mTeardownRequested.set(true);
         mWifiManager.stopWifi();
         return true;
     }
@@ -106,7 +105,6 @@ public class WifiStateTracker implements NetworkStateTracker {
      * Re-enable connectivity to a network after a {@link #teardown()}.
      */
     public boolean reconnect() {
-        mTeardownRequested.set(false);
         mWifiManager.startWifi();
         return true;
     }
