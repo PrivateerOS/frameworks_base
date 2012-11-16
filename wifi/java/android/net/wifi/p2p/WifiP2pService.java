@@ -1355,13 +1355,17 @@ public class WifiP2pService extends IWifiP2pManager.Stub {
                         // invocation was succeeded.
                         // wait P2P_GROUP_STARTED_EVENT.
                         break;
-                    } else if (status == P2pStatus.UNKNOWN_P2P_GROUP) {
-                        // target device has already removed the credential.
-                        // So, remove this credential accordingly.
-                        int netId = mSavedPeerConfig.netId;
-                        if (netId >= 0) {
-                            if (DBG) logd("Remove unknown client from the list");
-                            removeClientFromList(netId, mSavedPeerConfig.deviceAddress, true);
+                    } else if (status == P2pStatus.UNKNOWN_P2P_GROUP ||
+                            status == P2pStatus.INFORMATION_IS_CURRENTLY_UNAVAILABLE) {
+
+                        if (status == P2pStatus.UNKNOWN_P2P_GROUP) {
+                            // target device has already removed the credential.
+                            // So, remove this credential accordingly.
+                            int netId = mSavedPeerConfig.netId;
+                            if (netId >= 0) {
+                                if (DBG) logd("Remove unknown client from the list");
+                                removeClientFromList(netId, mSavedPeerConfig.deviceAddress, true);
+                            }
                         }
 
                         // invocation is failed or deferred. Try another way to connect.
