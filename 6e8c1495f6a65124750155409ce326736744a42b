@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAALvn///z8\u003d",
+        "filename": "core/java/com/android/internal/app/ResolverActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1014554
+      },
+      "writtenOn": "2012-11-21T14:37:30Z",
+      "side": 0,
+      "message": "moved to local variable in rebuildList",
+      "revId": "6e8c1495f6a65124750155409ce326736744a42b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

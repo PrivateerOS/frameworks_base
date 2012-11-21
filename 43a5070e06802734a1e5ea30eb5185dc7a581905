@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAALvn///0M\u003d",
+        "filename": "core/java/com/android/internal/app/ResolverActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1014554
+      },
+      "writtenOn": "2012-11-21T14:37:30Z",
+      "side": 1,
+      "message": "remove chance for NPE",
+      "revId": "43a5070e06802734a1e5ea30eb5185dc7a581905",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAALvn///0I\u003d",
+        "filename": "core/java/com/android/internal/app/ResolverActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1014554
+      },
+      "writtenOn": "2012-11-21T14:37:30Z",
+      "side": 1,
+      "message": "remove redundant call for mList.size().",
+      "revId": "43a5070e06802734a1e5ea30eb5185dc7a581905",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAALvn///0A\u003d",
+        "filename": "core/java/com/android/internal/app/ResolverActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 435,
+      "author": {
+        "id": 1014554
+      },
+      "writtenOn": "2012-11-21T14:37:30Z",
+      "side": 1,
+      "message": "clear mList.",
+      "revId": "43a5070e06802734a1e5ea30eb5185dc7a581905",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
