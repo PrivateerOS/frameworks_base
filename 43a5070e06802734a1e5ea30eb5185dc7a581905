@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "MOog.l7o",
+        "filename": "core/java/com/android/internal/app/ResolverActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1003263
+      },
+      "writtenOn": "2012-11-29T19:41:32Z",
+      "side": 1,
+      "message": "You could also make mList final in this case",
+      "parentUuid": "AAALvn///0M\u003d",
+      "revId": "43a5070e06802734a1e5ea30eb5185dc7a581905",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAALvn///0I\u003d",
         "filename": "core/java/com/android/internal/app/ResolverActivity.java",
         "patchSetId": 1
