@@ -78,6 +78,7 @@ import android.os.Process;
 import android.os.RemoteCallback;
 import android.os.RemoteException;
 import android.os.ServiceManager;
+import android.os.StrictMode;
 import android.os.SystemClock;
 import android.os.SystemProperties;
 import android.os.UserHandle;
@@ -424,11 +425,17 @@ public class SyncManager {
             new BroadcastReceiver() {
                 @Override
                 public void onReceive(Context context, Intent intent) {
-                    Log.w(TAG, "Writing sync state before shutdown...");
-                    getSyncStorageEngine().writeAllState();
+                    final StrictMode.ThreadPolicy savedPolicy =
+                            StrictMode.allowThreadDiskWrites();
+                    try {
+                        Log.w(TAG, "Writing sync state before shutdown...");
+                        getSyncStorageEngine().writeAllState();
 
-                    mLogger.log(getJobStats());
-                    mLogger.log("Shutting down.");
+                        mLogger.log(getJobStats());
+                        mLogger.log("Shutting down.");
+                    } finally {
+                        StrictMode.setThreadPolicy(savedPolicy);
+                    }
                 }
             };
 
