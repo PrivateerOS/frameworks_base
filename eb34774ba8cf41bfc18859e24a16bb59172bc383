@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "NFmKMdzg",
+        "filename": "drm/java/android/drm/DrmUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1006668
+      },
+      "writtenOn": "2012-12-20T21:28:28Z",
+      "side": 1,
+      "message": "This patch introduces two changes:\n1. it does not insert the key/value pair if value is an empty string after trimming\n2. this does not allow value string to have space characters at the beginning or end.\n\nThese two could lead to regressions. To me, it is the responsibility of the plugin(s) which should not add these spaces if the spaces are not desirable.",
+      "revId": "eb34774ba8cf41bfc18859e24a16bb59172bc383",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
