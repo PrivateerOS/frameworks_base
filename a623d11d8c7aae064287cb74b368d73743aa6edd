@@ -16,6 +16,24 @@
       "revId": "a623d11d8c7aae064287cb74b368d73743aa6edd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "NYiAbqn0",
+        "filename": "core/java/android/net/http/SslCertificate.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2012-12-28T17:37:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "NLzbMlrY",
+      "revId": "a623d11d8c7aae064287cb74b368d73743aa6edd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
