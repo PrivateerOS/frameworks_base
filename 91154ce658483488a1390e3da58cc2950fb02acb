@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "NuYkU2Us",
+        "filename": "core/tests/coretests/src/android/net/http/SslCertificateTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2013-01-04T23:30:20Z",
+      "side": 1,
+      "message": "Do you mean to use getSubjectDN? getSubjectX500Principal is much more clearly defined.",
+      "revId": "91154ce658483488a1390e3da58cc2950fb02acb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
