@@ -16,6 +16,24 @@
       "revId": "91154ce658483488a1390e3da58cc2950fb02acb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "NtJHnHgk",
+        "filename": "core/tests/coretests/src/android/net/http/SslCertificateTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2013-01-04T23:39:20Z",
+      "side": 1,
+      "message": "getSubjectDN just returns getSubjectX500Principal... Honestly I just based this on the other test case, but even with the extra info, this seems fine for my purposes. or do you mean because I could request a specific RFC format? I thought about that, but was worried there can still be variable formatting by provider, which is why I backed off from exact string matching anyway. the main point is the below test that Posta CA 1 is what we get.",
+      "parentUuid": "NuYkU2Us",
+      "revId": "91154ce658483488a1390e3da58cc2950fb02acb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
