@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "N9nUm2rk",
+        "filename": "media/java/android/media/AudioService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 943,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2013-01-09T16:43:24Z",
+      "side": 1,
+      "message": "it is better to test if old and new index are different before doing anything as it also prevents setting the mode to NORMAL every time the volume is changed.\nWe can add a test at line 934:\nif (index !\u003d oldindex) {\n :\n}",
+      "revId": "ebef5f5561e1da328e3e43ce5d7e8bfab000d670",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
