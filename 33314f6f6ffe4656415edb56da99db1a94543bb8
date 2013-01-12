@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "OI78it6M",
+        "filename": "media/java/android/media/AudioService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 935,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2013-01-12T02:05:03Z",
+      "side": 1,
+      "message": "sorry but the style is \"if (oldIndex !\u003d index)\" not \"if ( oldIndex !\u003d index)\"",
+      "revId": "33314f6f6ffe4656415edb56da99db1a94543bb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
