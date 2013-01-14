@@ -26,11 +26,11 @@ public abstract class CellInfo implements Parcelable {
 
     // Type fields for parceling
     /** @hide */
-    protected static final int TYPE_GSM = 1;
+    public static final int TYPE_GSM = 1;
     /** @hide */
-    protected static final int TYPE_CDMA = 2;
+    public static final int TYPE_CDMA = 2;
     /** @hide */
-    protected static final int TYPE_LTE = 3;
+    public static final int TYPE_LTE = 3;
 
     // Type to distinguish where time stamp gets recorded.
 
