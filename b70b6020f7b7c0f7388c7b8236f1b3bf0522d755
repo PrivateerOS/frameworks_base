@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "OVu.DfQw",
+        "filename": "core/res/res/drawable/scrubber_control_selector_holo.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1018371
+      },
+      "writtenOn": "2013-01-16T11:35:09Z",
+      "side": 1,
+      "message": "I think \u0027scrubber_control_pressed_holo\u0027 is better than \u0027scrubber_control_focused_holo\u0027.",
+      "revId": "b70b6020f7b7c0f7388c7b8236f1b3bf0522d755",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
