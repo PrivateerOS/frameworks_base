@@ -16,6 +16,24 @@
       "revId": "eb34774ba8cf41bfc18859e24a16bb59172bc383",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "OnxdYzYM",
+        "filename": "drm/java/android/drm/DrmUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1004910
+      },
+      "writtenOn": "2013-01-22T14:53:44Z",
+      "side": 1,
+      "message": "Perphaps we looked on this from the wrong angle. We tried to tidy up the ugly code which is converting a string with only a space to an empty string. Perphaps we should see why the ugly code is there instead and change the logic so that code isn\u0027t needed anymore.",
+      "parentUuid": "NFmKMdzg",
+      "revId": "eb34774ba8cf41bfc18859e24a16bb59172bc383",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
