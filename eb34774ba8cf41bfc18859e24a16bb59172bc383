@@ -34,6 +34,24 @@
       "revId": "eb34774ba8cf41bfc18859e24a16bb59172bc383",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "OvUJDCq8",
+        "filename": "drm/java/android/drm/DrmUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1006668
+      },
+      "writtenOn": "2013-01-23T23:43:44Z",
+      "side": 1,
+      "message": "agree. basically, I think this patch is not needed.",
+      "parentUuid": "OnxdYzYM",
+      "revId": "eb34774ba8cf41bfc18859e24a16bb59172bc383",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
