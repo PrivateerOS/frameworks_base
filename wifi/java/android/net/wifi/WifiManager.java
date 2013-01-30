@@ -2001,4 +2001,13 @@ public class WifiManager {
             super.finalize();
         }
     }
+
+    /**
+     * release the channel to avoid memory leak
+     */
+    public void release() {
+        if (mAsyncChannel != null) {
+            mAsyncChannel.disconnect();
+        }
+    }
 }

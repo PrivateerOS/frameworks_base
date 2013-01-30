@@ -234,6 +234,7 @@ public class WifiService extends IWifiManager.Stub {
      */
     private class AsyncServiceHandler extends Handler {
 
+        private AsyncChannel ac = null;
         AsyncServiceHandler(android.os.Looper looper) {
             super(looper);
         }
@@ -256,11 +257,22 @@ public class WifiService extends IWifiManager.Stub {
                     } else {
                         if (DBG) Slog.d(TAG, "Client connection lost with reason: " + msg.arg1);
                     }
+
+                    /*Close the channel to avoid memory leak in clients*/
+                    if (ac != null) {
+                        if (DBG) Slog.d(TAG, "Close channel: " + ac);
+                        mClients.remove(ac);
+                        ac.disconnected();
+                        ac = null;
+                    } else {
+                        if (DBG) Slog.d(TAG, "Close channel: NULL");
+                    }
+
                     mClients.remove((AsyncChannel) msg.obj);
                     break;
                 }
                 case AsyncChannel.CMD_CHANNEL_FULL_CONNECTION: {
-                    AsyncChannel ac = new AsyncChannel();
+                    ac = new AsyncChannel();
                     ac.connect(mContext, this, msg.replyTo);
                     break;
                 }
