@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "QPWsDFVY",
+        "filename": "core/java/android/inputmethodservice/InputMethodService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1110,
+      "author": {
+        "id": 1003530
+      },
+      "writtenOn": "2013-02-27T07:59:14Z",
+      "side": 1,
+      "message": "This seems to be risky. The availability of the hard keyboard may be changed when the display rotates (e.g. Droid), and in that case, the software keyboard should be hidden.\nThe fix should be implemented just in InputMethodManagerSerivce.java.",
+      "revId": "916c2d930ced78775e8c6bc6b04a3dd5160b432e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
