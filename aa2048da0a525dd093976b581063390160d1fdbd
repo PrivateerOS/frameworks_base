@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "QPQvGIe0",
+        "filename": "services/java/com/android/server/InputMethodManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1496,
+      "author": {
+        "id": 1003530
+      },
+      "writtenOn": "2013-02-27T09:47:39Z",
+      "side": 1,
+      "message": "If the software keyboard is not shown but the hardware keyboard is connected and active, the IME switch icon should be shown to turn on/off the hardware keyboard. That\u0027s why IME_ACTIVE is referred here.",
+      "revId": "aa2048da0a525dd093976b581063390160d1fdbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
