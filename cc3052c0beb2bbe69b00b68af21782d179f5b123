@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "QahgcZSg",
+        "filename": "services/java/com/android/server/InputMethodManagerService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1498,
+      "author": {
+        "id": 1003530
+      },
+      "writtenOn": "2013-02-28T06:46:56Z",
+      "side": 1,
+      "message": "Needs 8 more spaces to indent correctly.",
+      "revId": "cc3052c0beb2bbe69b00b68af21782d179f5b123",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
