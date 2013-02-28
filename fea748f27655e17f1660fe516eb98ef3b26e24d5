@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "QavhBcRc",
+        "filename": "services/java/com/android/server/InputMethodManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1498,
+      "author": {
+        "id": 1003530
+      },
+      "writtenOn": "2013-02-28T05:10:46Z",
+      "side": 1,
+      "message": ": ((vis \u0026 (InputMethodService.IME_ACTIVE | InputMethodService.IME_VISIBLE)) !\u003d 0);",
+      "revId": "fea748f27655e17f1660fe516eb98ef3b26e24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
