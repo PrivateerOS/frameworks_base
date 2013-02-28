@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "QargMWfM",
+        "filename": "services/java/com/android/server/InputMethodManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1497,
+      "author": {
+        "id": 1003530
+      },
+      "writtenOn": "2013-02-28T07:02:03Z",
+      "side": 1,
+      "message": "This line doesn\u0027t need to be indented.\n\n final boolean iconVisibility \u003d ((vis \u0026 (InputMethodService.IME_ACTIVE)) !\u003d 0)\n         \u0026\u0026 (mWindowManagerService.isHardKeyboardAvailable()\n                 || (vis \u0026 (InputMethodService.IME_VISIBLE)) !\u003d 0);",
+      "revId": "c27f06184bea08911e5e8cd048aef4ee18800938",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
