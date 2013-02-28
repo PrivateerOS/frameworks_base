@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "QaribebM",
+        "filename": "services/java/com/android/server/InputMethodManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1496,
+      "author": {
+        "id": 1003530
+      },
+      "writtenOn": "2013-02-28T03:25:02Z",
+      "side": 1,
+      "message": "- Use \"mWindowManagerService.isHardKeyboardAvailable()\" instead.\n\n- Do not exceed 100 chars in one line.",
+      "revId": "77816832a201f0d26ba011d2ed95e8d6ea90a47a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "QatioLcs",
+        "filename": "services/java/com/android/server/InputMethodManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1497,
+      "author": {
+        "id": 1003530
+      },
+      "writtenOn": "2013-02-28T03:25:02Z",
+      "side": 1,
+      "message": "- Do not exceed 100 chars in one line.\n\n- (vis \u0026 (InputMethodService.IME_ACTIVE | InputMethodService.IME_VISIBLE)) !\u003d 0",
+      "revId": "77816832a201f0d26ba011d2ed95e8d6ea90a47a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
