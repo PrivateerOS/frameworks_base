@@ -16,6 +16,24 @@
       "revId": "d91760f2d887ed698f359b25c16273880fde0665",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "QfMYJIuI",
+        "filename": "core/jni/com_android_internal_os_ZygoteInit.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2013-03-01T00:56:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "QfKblBgs",
+      "revId": "d91760f2d887ed698f359b25c16273880fde0665",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
