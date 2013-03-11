@@ -4109,4 +4109,9 @@
         <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> selected</item>
         <item quantity="other"><xliff:g id="count" example="3">%1$d</xliff:g> selected</item>
     </plurals>
+
+    <string name="mmcc_imsi_unknown_in_hlr">SIM not provisioned MM #2</string>
+    <string name="mmcc_illegal_ms">SIM not allowed MM #3</string>
+    <string name="mmcc_illegal_me">Phone not allowed MM #6</string>
+    <string name="mmcc_authentication_reject">SIM not allowed</string>
 </resources>
