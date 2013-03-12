@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "RgWQaxIk",
+        "filename": "wifi/java/android/net/wifi/p2p/WifiP2pDeviceList.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1003344
+      },
+      "writtenOn": "2013-03-12T16:07:24Z",
+      "side": 1,
+      "message": "Please remove these static variables - they are not needed.",
+      "revId": "1869f0817cd9468f546c6051920c939dc123988f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "RgUQXwF8",
+        "filename": "wifi/java/android/net/wifi/p2p/WifiP2pDeviceList.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1003344
+      },
+      "writtenOn": "2013-03-12T16:07:24Z",
+      "side": 1,
+      "message": "remove these",
+      "revId": "1869f0817cd9468f546c6051920c939dc123988f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "RgefyVig",
+        "filename": "wifi/java/android/net/wifi/p2p/WifiP2pService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 988,
+      "author": {
+        "id": 1003344
+      },
+      "writtenOn": "2013-03-12T16:07:24Z",
+      "side": 1,
+      "message": "Remove these.\n\nHere is how I think this should be handled.  Lets create a \"DEFAULT\" WPS type in WpsInfo. so, basically it would be WpsInfo.DEFAULT (in addition to the already existing PBC, DISPLAY, KEYPAD \u0026 LABEL)\n\nIn the WifiP2pSettings, let us just do new WifiP2pConfig() and not assign a WPS type. In the constructor of WifiP2pConfig(), let us assigne the wps type to DEFAULT.\n\nIn the framework code here, you should only change the wps.setup if it is chosen as DEFAULT. Basically, we do not want to over-ride the selection of WPS if somebody has already chosen it.",
+      "revId": "1869f0817cd9468f546c6051920c939dc123988f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
