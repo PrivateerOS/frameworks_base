@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "RrhTqNJk",
+        "filename": "wifi/java/android/net/wifi/p2p/WifiP2pDeviceList.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1003344
+      },
+      "writtenOn": "2013-03-14T16:39:12Z",
+      "side": 1,
+      "message": "Lets remove these variables entirely. they dont make much sense as part of WifiP2pDeviceList.",
+      "revId": "f5a287642f955684db878f2a2e1e71dd56a0463e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "RrtQUvMI",
+        "filename": "wifi/java/android/net/wifi/p2p/WifiP2pDeviceList.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1003344
+      },
+      "writtenOn": "2013-03-14T16:39:12Z",
+      "side": 1,
+      "message": "Here, lets just update wpsConfigMethodsSupported and return",
+      "revId": "f5a287642f955684db878f2a2e1e71dd56a0463e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "RrvQZuPc",
+        "filename": "wifi/java/android/net/wifi/p2p/WifiP2pService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 990,
+      "author": {
+        "id": 1003344
+      },
+      "writtenOn": "2013-03-14T16:39:12Z",
+      "side": 1,
+      "message": "In here, you should instead fetch the device and check for wpsPbcSupported, wpsKeypadSupported etc.,",
+      "revId": "f5a287642f955684db878f2a2e1e71dd56a0463e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
