@@ -101,6 +101,24 @@
       "revId": "06bfd05451d6cfdc86fd31010dad2404d617e149",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ScPi4iWE",
+        "filename": "packages/InputDevices/res/raw/keyboard_layout_english_us_intl.kcm",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1017523
+      },
+      "writtenOn": "2013-03-24T17:41:03Z",
+      "side": 1,
+      "message": "US international layout has this additional key to US standard layout. This additional key has a different keycode but both this key and the regular backslash key have the same key printing and behavior.",
+      "parentUuid": "Sbv2LG6A",
+      "revId": "06bfd05451d6cfdc86fd31010dad2404d617e149",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
