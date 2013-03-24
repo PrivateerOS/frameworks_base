@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "Sbj12c.o",
+        "filename": "packages/InputDevices/res/raw/keyboard_layout_brazilian.kcm",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2013-03-24T02:48:25Z",
+      "side": 1,
+      "message": "2013",
+      "revId": "06bfd05451d6cfdc86fd31010dad2404d617e149",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "Sbn2A64A",
+        "filename": "packages/InputDevices/res/raw/keyboard_layout_brazilian.kcm",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2013-03-24T02:48:25Z",
+      "side": 1,
+      "message": "ralt: \u0027/\u0027",
+      "revId": "06bfd05451d6cfdc86fd31010dad2404d617e149",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "Sbp2E55U",
+        "filename": "packages/InputDevices/res/raw/keyboard_layout_brazilian.kcm",
+        "patchSetId": 1
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2013-03-24T02:48:25Z",
+      "side": 1,
+      "message": "ralt: \u0027?\u0027",
+      "revId": "06bfd05451d6cfdc86fd31010dad2404d617e149",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "Sbl17L9E",
+        "filename": "packages/InputDevices/res/raw/keyboard_layout_brazilian.kcm",
+        "patchSetId": 1
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2013-03-24T02:48:25Z",
+      "side": 1,
+      "message": "ralt: \u0027\\u20A2\u0027",
+      "revId": "06bfd05451d6cfdc86fd31010dad2404d617e149",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "Sbr2Bo4Q",
+        "filename": "packages/InputDevices/res/raw/keyboard_layout_english_us_intl.kcm",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2013-03-24T02:48:25Z",
+      "side": 1,
+      "message": "2013",
+      "revId": "06bfd05451d6cfdc86fd31010dad2404d617e149",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "Sbv2LG6A",
+        "filename": "packages/InputDevices/res/raw/keyboard_layout_english_us_intl.kcm",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2013-03-24T02:48:25Z",
+      "side": 1,
+      "message": "Is this necessary? I assume that the keyboard would generate the actual backslash key, as defined above.",
+      "revId": "06bfd05451d6cfdc86fd31010dad2404d617e149",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
