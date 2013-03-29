@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "SwUfrAuI",
+        "filename": "packages/InputDevices/res/values/strings.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2013-03-29T21:11:41Z",
+      "side": 1,
+      "message": "\"International style\"",
+      "revId": "dca84d765e73259825ae1ed527290caf9ed53496",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
