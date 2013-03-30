@@ -16,6 +16,24 @@
       "revId": "dca84d765e73259825ae1ed527290caf9ed53496",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "Sz3OJoNo",
+        "filename": "packages/InputDevices/res/values/strings.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1017523
+      },
+      "writtenOn": "2013-03-30T18:16:03Z",
+      "side": 1,
+      "message": "Before submitting the patch I put International style. But I noticed that while International style can be displayed completely on a Nexus 7, the string is a little bit too long for the screen size of the Nexus S.",
+      "parentUuid": "SwUfrAuI",
+      "revId": "dca84d765e73259825ae1ed527290caf9ed53496",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
