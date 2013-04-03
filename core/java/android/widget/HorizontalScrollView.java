@@ -133,6 +133,18 @@ public class HorizontalScrollView extends FrameLayout {
      */
     private static final int INVALID_POINTER = -1;
 
+    /**
+     * Layout change listener for child view to adjust focusability
+     * so that scroll view take focus only when content will scroll.
+     */
+    private final OnLayoutChangeListener mLayoutChangeListener = new OnLayoutChangeListener() {
+        @Override
+        public void onLayoutChange(View v, int left, int top, int right, int bottom,
+                int oldLeft, int oldTop, int oldRight, int oldBottom) {
+            setFocusable(canScroll());
+        }
+    };
+
     public HorizontalScrollView(Context context) {
         this(context, null);
     }
@@ -194,7 +206,6 @@ public class HorizontalScrollView extends FrameLayout {
 
     private void initScrollView() {
         mScroller = new OverScroller(getContext());
-        setFocusable(true);
         setDescendantFocusability(FOCUS_AFTER_DESCENDANTS);
         setWillNotDraw(false);
         final ViewConfiguration configuration = ViewConfiguration.get(mContext);
@@ -212,6 +223,8 @@ public class HorizontalScrollView extends FrameLayout {
         }
 
         super.addView(child);
+
+        child.addOnLayoutChangeListener(mLayoutChangeListener);
     }
 
     @Override
@@ -221,6 +234,8 @@ public class HorizontalScrollView extends FrameLayout {
         }
 
         super.addView(child, index);
+
+        child.addOnLayoutChangeListener(mLayoutChangeListener);
     }
 
     @Override
@@ -230,6 +245,8 @@ public class HorizontalScrollView extends FrameLayout {
         }
 
         super.addView(child, params);
+
+        child.addOnLayoutChangeListener(mLayoutChangeListener);
     }
 
     @Override
@@ -239,6 +256,50 @@ public class HorizontalScrollView extends FrameLayout {
         }
 
         super.addView(child, index, params);
+
+        child.addOnLayoutChangeListener(mLayoutChangeListener);
+    }
+
+    @Override
+    public void removeView(View view) {
+        super.removeView(view);
+
+        view.removeOnLayoutChangeListener(mLayoutChangeListener);
+    }
+
+    @Override
+    public void removeViewInLayout(View view) {
+        super.removeViewInLayout(view);
+
+        view.removeOnLayoutChangeListener(mLayoutChangeListener);
+    }
+
+    @Override
+    public void removeViewsInLayout(int start, int count) {
+        super.removeViewsInLayout(start, count);
+
+        for (int i = start; i < start + count; i++) {
+            final View child = getChildAt(i);
+            if (child != null) child.removeOnLayoutChangeListener(mLayoutChangeListener);
+        }
+    }
+
+    @Override
+    public void removeViewAt(int index) {
+        super.removeViewAt(index);
+
+        final View child = getChildAt(index);
+        if (child != null) child.removeOnLayoutChangeListener(mLayoutChangeListener);
+    }
+
+    @Override
+    public void removeViews(int start, int count) {
+        super.removeViews(start, count);
+
+        for (int i = start; i < start + count; i++) {
+            final View child = getChildAt(i);
+            if (child != null) child.removeOnLayoutChangeListener(mLayoutChangeListener);
+        }
     }
 
     /**
@@ -741,7 +802,7 @@ public class HorizontalScrollView extends FrameLayout {
         } else {
             super.scrollTo(scrollX, scrollY);
         }
-        
+
         awakenScrollBars();
     }
 
