@@ -2024,10 +2024,16 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
                     dr.mDrawableEnd = null;
                     if (dr.mDrawableBottom != null) dr.mDrawableBottom.setCallback(null);
                     dr.mDrawableBottom = null;
+                    if (dr.mDrawableLeft != null) dr.mDrawableLeft.setCallback(null);
+                    dr.mDrawableLeft = null;
+                    if (dr.mDrawableRight != null) dr.mDrawableRight.setCallback(null);
+                    dr.mDrawableRight = null;
                     dr.mDrawableSizeStart = dr.mDrawableHeightStart = 0;
                     dr.mDrawableSizeEnd = dr.mDrawableHeightEnd = 0;
                     dr.mDrawableSizeTop = dr.mDrawableWidthTop = 0;
                     dr.mDrawableSizeBottom = dr.mDrawableWidthBottom = 0;
+                    dr.mDrawableSizeLeft = dr.mDrawableHeightLeft = 0;
+                    dr.mDrawableSizeRight = dr.mDrawableHeightRight = 0;
                 }
             }
         } else {
@@ -2099,6 +2105,8 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
             } else {
                 dr.mDrawableSizeBottom = dr.mDrawableWidthBottom = 0;
             }
+
+            resetResolvedDrawables();
         }
 
         resolveDrawables();
