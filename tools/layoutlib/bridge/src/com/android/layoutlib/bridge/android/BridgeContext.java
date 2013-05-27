@@ -1342,6 +1342,12 @@ public final class BridgeContext extends Context {
     }
 
     @Override
+    public boolean isReceiverRegistered(BroadcastReceiver arg0) {
+        return false;
+
+    }
+    
+    @Override
     public void unregisterReceiver(BroadcastReceiver arg0) {
         // pass
 

@@ -610,6 +610,31 @@ public final class LoadedApk {
         }
     }
 
+    public boolean isReceiverRegistered (Context context, BroadcastReceiver r)
+    {
+    	synchronized (mReceivers) {
+            
+    		if (context == null) {
+                throw new IllegalStateException("Checking for Receiver " + r
+                        + " from Context that is no longer in use: " + context);
+            }
+    		
+    		HashMap<BroadcastReceiver, LoadedApk.ReceiverDispatcher> map = mReceivers.get(context);
+            LoadedApk.ReceiverDispatcher rd = null;
+            if (map != null) {
+                rd = map.get(r);
+                if (rd != null) {
+                    return true;
+                }
+            }
+            
+            // Receiver not present in registered map. 
+            return false;
+            
+           }
+    }
+    
+    
     public IIntentReceiver forgetReceiverDispatcher(Context context,
             BroadcastReceiver r) {
         synchronized (mReceivers) {
