@@ -1524,6 +1524,20 @@ public abstract class Context {
             UserHandle user, IntentFilter filter, String broadcastPermission,
             Handler scheduler);
 
+	/**
+	 * Check if a BroadcastReceiver is already registered or not.
+	 * 
+	 * @param receiver
+	 *            The BroadcastReceiver to be checked for registration.
+	 * @return true if already registered else false.
+	 * 
+	 * @see #registerReceiver(BroadcastReceiver, IntentFilter, String, Handler
+     * @see #sendBroadcast
+     * @see #unregisterReceiver
+	 */
+    public abstract boolean isReceiverRegistered (BroadcastReceiver receiver);
+    
+    
     /**
      * Unregister a previously registered BroadcastReceiver.  <em>All</em>
      * filters that have been registered for this BroadcastReceiver will be

@@ -1334,6 +1334,12 @@ class ContextImpl extends Context {
     }
 
     @Override
+    public boolean isReceiverRegistered (BroadcastReceiver receiver)
+    {
+    	return mPackageInfo.isReceiverRegistered (getOuterContext(), receiver);
+    }
+    
+    @Override
     public void unregisterReceiver(BroadcastReceiver receiver) {
         if (mPackageInfo != null) {
             IIntentReceiver rd = mPackageInfo.forgetReceiverDispatcher(

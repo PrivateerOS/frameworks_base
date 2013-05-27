@@ -378,6 +378,11 @@ public class MockContext extends Context {
     }
 
     @Override
+    public boolean isReceiverRegistered (BroadcastReceiver receiver){
+    	throw new UnsupportedOperationException();
+    }
+    
+    @Override
     public void unregisterReceiver(BroadcastReceiver receiver) {
         throw new UnsupportedOperationException();
     }

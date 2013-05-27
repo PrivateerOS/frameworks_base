@@ -441,6 +441,12 @@ public class ContextWrapper extends Context {
     }
 
     @Override
+    public boolean isReceiverRegistered (BroadcastReceiver receiver)
+    {
+    	return mBase.isReceiverRegistered(receiver);
+    }
+    
+    @Override
     public void unregisterReceiver(BroadcastReceiver receiver) {
         mBase.unregisterReceiver(receiver);
     }
