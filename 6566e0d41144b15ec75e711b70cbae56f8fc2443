@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2ab2555c_11d02c48",
+        "filename": "core/java/android/net/SSLCertificateSocketFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2013-06-26T17:02:22Z",
+      "side": 1,
+      "message": "rename this method to \"toLengthPrefixedProtocolList\" or similar, perhaps ? The name is a bit confusing in this context.",
+      "revId": "6566e0d41144b15ec75e711b70cbae56f8fc2443",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
