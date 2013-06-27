@@ -52,6 +52,24 @@
       "revId": "100d7290264338c6536739abd59879aaaa812537",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ea891da9_a247402f",
+        "filename": "core/java/android/net/SSLCertificateSocketFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2013-06-27T08:35:29Z",
+      "side": 1,
+      "message": "Yes, I think that is the plan.",
+      "parentUuid": "8a46e140_ecf76b0d",
+      "revId": "100d7290264338c6536739abd59879aaaa812537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
