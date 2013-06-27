@@ -16,6 +16,24 @@
       "revId": "100d7290264338c6536739abd59879aaaa812537",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ea891da9_623ff88d",
+        "filename": "core/java/android/net/SSLCertificateSocketFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2013-06-27T08:10:51Z",
+      "side": 1,
+      "message": "I assume just because APIs start out hidden until they are reviewed. I assume okhttp could start out using the reflection style pattern to access?",
+      "parentUuid": "8a46e140_aced6345",
+      "revId": "100d7290264338c6536739abd59879aaaa812537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
