@@ -34,6 +34,24 @@
       "revId": "100d7290264338c6536739abd59879aaaa812537",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8a46e140_ecf76b0d",
+        "filename": "core/java/android/net/SSLCertificateSocketFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2013-06-27T08:14:35Z",
+      "side": 1,
+      "message": "It could, but by definition APLN (and NPN) are useful as a general SDK API. They can be used to negotiate custom protocols that the framework doesn\u0027t support. \n\nIt\u0027s fine to start off as hidden, but hopefully we can make this public before the next major release.",
+      "parentUuid": "ea891da9_623ff88d",
+      "revId": "100d7290264338c6536739abd59879aaaa812537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
