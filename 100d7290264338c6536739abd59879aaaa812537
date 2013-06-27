@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8a46e140_aced6345",
+        "filename": "core/java/android/net/SSLCertificateSocketFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2013-06-27T07:57:06Z",
+      "side": 1,
+      "message": "Why is this a hidden API whereas setNpnProtocol / getNpnSelectedProtocol  are public ?",
+      "revId": "100d7290264338c6536739abd59879aaaa812537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
