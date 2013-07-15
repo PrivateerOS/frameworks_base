@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "27b2905c_062aa852",
+        "filename": "core/java/android/accounts/AccountManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1356,
+      "author": {
+        "id": 1015544
+      },
+      "writtenOn": "2013-07-15T18:00:33Z",
+      "side": 1,
+      "message": "If I understand this: the goal is to not call the listener after it is removed ? \n\nWouldn\u0027t be cleaner/more efficient to just add a check here,\n\n if (mAccountsUpdatedListeners.get(listener)) !\u003d null) ?",
+      "revId": "2f70b3276e6c6ab338395f6d03ba9fc1f8c35f57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27b2905c_66b2941e",
+        "filename": "core/java/android/accounts/AccountManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2010,
+      "author": {
+        "id": 1015544
+      },
+      "writtenOn": "2013-07-15T18:00:33Z",
+      "side": 1,
+      "message": "I think the style is to use {} even for one line ifs.",
+      "revId": "2f70b3276e6c6ab338395f6d03ba9fc1f8c35f57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
