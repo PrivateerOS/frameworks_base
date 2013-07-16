@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "8746dc40_0cacb77a",
+        "filename": "core/java/android/accounts/AccountManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1356,
+      "author": {
+        "id": 1017042
+      },
+      "writtenOn": "2013-07-16T12:24:02Z",
+      "side": 1,
+      "message": "Yes, you are right. I\u0027ll bring new patch set with your suggestion.",
+      "parentUuid": "27b2905c_062aa852",
+      "revId": "2f70b3276e6c6ab338395f6d03ba9fc1f8c35f57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "27b2905c_66b2941e",
         "filename": "core/java/android/accounts/AccountManager.java",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2013-07-15T18:00:33Z",
       "side": 1,
       "message": "I think the style is to use {} even for one line ifs.",
+      "revId": "2f70b3276e6c6ab338395f6d03ba9fc1f8c35f57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8746dc40_2ca9736b",
+        "filename": "core/java/android/accounts/AccountManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2010,
+      "author": {
+        "id": 1017042
+      },
+      "writtenOn": "2013-07-16T12:24:02Z",
+      "side": 1,
+      "message": "I\u0027ll fix it in the next patch set",
+      "parentUuid": "27b2905c_66b2941e",
       "revId": "2f70b3276e6c6ab338395f6d03ba9fc1f8c35f57",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
