@@ -288,11 +288,11 @@ public class RecentTasksLoader implements View.OnTouchListener {
         }
 
         if (mTaskLoader != null) {
-            mTaskLoader.cancel(false);
+            mTaskLoader.cancel(true);
             mTaskLoader = null;
         }
         if (mThumbnailLoader != null) {
-            mThumbnailLoader.cancel(false);
+            mThumbnailLoader.cancel(true);
             mThumbnailLoader = null;
         }
         mLoadedTasks = null;
@@ -434,6 +434,7 @@ public class RecentTasksLoader implements View.OnTouchListener {
                 // of items. Then, we update with the rest of the items
                 final int origPri = Process.getThreadPriority(Process.myTid());
                 Process.setThreadPriority(Process.THREAD_PRIORITY_BACKGROUND);
+
                 final PackageManager pm = mContext.getPackageManager();
                 final ActivityManager am = (ActivityManager)
                 mContext.getSystemService(Context.ACTIVITY_SERVICE);
@@ -480,6 +481,7 @@ public class RecentTasksLoader implements View.OnTouchListener {
                                 tasksWaitingForThumbnails.put(item);
                                 break;
                             } catch (InterruptedException e) {
+                                return null;
                             }
                         }
                         tasks.add(item);
@@ -506,6 +508,7 @@ public class RecentTasksLoader implements View.OnTouchListener {
                         tasksWaitingForThumbnails.put(new TaskDescription());
                         break;
                     } catch (InterruptedException e) {
+                        return null;
                     }
                 }
 
@@ -550,6 +553,7 @@ public class RecentTasksLoader implements View.OnTouchListener {
                         try {
                             td = tasksWaitingForThumbnails.take();
                         } catch (InterruptedException e) {
+                            return null;
                         }
                     }
                     if (td.isNull()) { // end sentinel
