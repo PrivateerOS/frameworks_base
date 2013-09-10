@@ -136,9 +136,10 @@ public class UsbHostManager {
                                 maxPacketSize, interval);
                     }
 
-                    // don't allow if any interfaces are blacklisted
+                    // Hide blacklisted interface
                     if (isBlackListed(interfaceClass, interfaceSubclass, interfaceProtocol)) {
-                        return;
+                        interfaceClass = UsbConstants.USB_CLASS_VENDOR_SPEC;
+                        interfaceSubclass = UsbConstants.USB_SUBCLASS_VENDOR_SPEC;
                     }
                     interfaces[intf] = new UsbInterface(interfaceId, interfaceClass,
                             interfaceSubclass, interfaceProtocol, endpoints);
