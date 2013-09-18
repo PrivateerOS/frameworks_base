@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a404c302_dcc44d88",
+        "filename": "policy/src/com/android/internal/policy/impl/PhoneWindowManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4706,
+      "author": {
+        "id": 1010292
+      },
+      "writtenOn": "2013-09-18T07:46:52Z",
+      "side": 1,
+      "message": "AFAICT, this flag is required as we\u0027re interested in the metadata bundle.",
+      "revId": "460c480c45548c91645f9f23f4067e35a78058d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
