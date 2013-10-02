@@ -957,8 +957,9 @@ resource ID so you can reference it from your tab-swapping code. Alternatively, 
 will fill the activity layout (excluding the action bar), then your activity doesn't need a layout
 at all (you don't even need to call {@link android.app.Activity#setContentView
 setContentView()}). Instead, you can place each fragment in the default root {@link
-android.view.ViewGroup}, which you can refer to with the {@code android.R.id.content} ID (you can
-see this ID used in the sample code below, during fragment transactions).</p>
+android.view.ViewGroup}, which you can refer to with either the {@code android.R.id.content} ID
+on recent runtimes (starting with API level 14) or with the {@code R.id.action_bar_activity_content}
+ID otherwise (you can see the proper ID used in the sample code below, during fragment transactions).</p>
 
 <p>Once you determine where the fragments appear in the layout, the basic procedure to add tabs
 is:</p>
@@ -1004,6 +1005,14 @@ public static class TabListener&lt;T extends Fragment> implements ActionBar.TabL
         mClass = clz;
     }
 
+    private int getRootContentViewGroupCompat() {
+        if (version >= Build.VERSION_CODES.ICE_CREAM_SANDWICH) {
+            return android.R.id.content;
+        } else {
+            return R.id.action_bar_activity_content;
+        }
+    }
+
     /* The following are each of the {@link android.app.ActionBar.TabListener} callbacks */
 
     public void onTabSelected(Tab tab, FragmentTransaction ft) {
@@ -1011,7 +1020,7 @@ public static class TabListener&lt;T extends Fragment> implements ActionBar.TabL
         if (mFragment == null) {
             // If not, instantiate and add it to the activity
             mFragment = Fragment.instantiate(mActivity, mClass.getName());
-            ft.add(android.R.id.content, mFragment, mTag);
+            ft.add(getRootContentViewGroupCompat(), mFragment, mTag);
         } else {
             // If it exists, simply attach it in order to show it
             ft.attach(mFragment);
@@ -1038,8 +1047,8 @@ You also <strong>cannot</strong> add these fragment transactions to the back sta
 
 <p>In this example, the listener simply attaches ({@link android.app.FragmentTransaction#attach
 attach()}) a fragment to the activity layout&mdash;or if not instantiated, creates the fragment and
-adds ({@link android.app.FragmentTransaction#add add()}) it to the layout (as a child of the {@code
-android.R.id.content} view group)&mdash;when the respective tab is selected, and detaches ({@link
+adds ({@link android.app.FragmentTransaction#add add()}) it to the layout (as a child of the
+root view group)&mdash;when the respective tab is selected, and detaches ({@link
 android.app.FragmentTransaction#detach detach()}) it when the tab is unselected.</p>
 
 <p>The {@link android.app.ActionBar.TabListener} implementation is the bulk of the work. All that
@@ -1057,7 +1066,7 @@ titles actually indicate the current view.</p>
 protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
     // Notice that setContentView() is not used, because we use the root
-    // android.R.id.content as the container for each fragment
+    // view group as the container for each fragment
 
     // setup action bar for tabs
     ActionBar actionBar = getActionBar();
