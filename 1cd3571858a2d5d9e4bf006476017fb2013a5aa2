@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e1194dc0_fb2973fb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1005480
+      },
+      "writtenOn": "2013-10-07T16:30:18Z",
+      "side": 1,
+      "message": "This needs a better explanation, because 302-720 is not the same as 302-370.",
+      "revId": "1cd3571858a2d5d9e4bf006476017fb2013a5aa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
