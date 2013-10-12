@@ -158,6 +158,7 @@ public class ClipboardService extends IClipboard.Stub {
                     callingPackage) != AppOpsManager.MODE_ALLOWED) {
                 return;
             }
+            clip.setPackageName(callingPackage);
             checkDataOwnerLocked(clip, Binder.getCallingUid());
             clearActiveOwnersLocked();
             PerUserClipboard clipboard = getClipboard();

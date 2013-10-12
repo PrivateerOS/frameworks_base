@@ -163,6 +163,8 @@ public class ClipData implements Parcelable {
 
     final ArrayList<Item> mItems;
 
+    String mPackage;
+
     /**
      * Description of a single item in a ClippedData.
      *
@@ -623,6 +625,7 @@ public class ClipData implements Parcelable {
             throw new NullPointerException("item is null");
         }
         mIcon = null;
+        mPackage = null;
         mItems = new ArrayList<Item>();
         mItems.add(item);
     }
@@ -639,6 +642,7 @@ public class ClipData implements Parcelable {
             throw new NullPointerException("item is null");
         }
         mIcon = null;
+        mPackage = null;
         mItems = new ArrayList<Item>();
         mItems.add(item);
     }
@@ -652,6 +656,7 @@ public class ClipData implements Parcelable {
     public ClipData(ClipData other) {
         mClipDescription = other.mClipDescription;
         mIcon = other.mIcon;
+        mPackage = other.mPackage;
         mItems = new ArrayList<Item>(other.mItems);
     }
 
@@ -792,6 +797,25 @@ public class ClipData implements Parcelable {
     }
 
     /**
+     * Returns the package name of the application that this clipping
+     * originates from.
+     *
+     * @return package name
+     */
+    public String getPackageName() {
+        return mPackage;
+    }
+
+    /**
+     * Sets the originating package name for this clipping.
+     *
+     * @hide
+     */
+    public void setPackageName(String name) {
+        mPackage = name;
+    }
+
+    /**
      * Prepare this {@link ClipData} to leave an app process.
      *
      * @hide
@@ -882,6 +906,12 @@ public class ClipData implements Parcelable {
                 dest.writeInt(0);
             }
         }
+        if (mPackage != null) {
+            dest.writeInt(1);
+            dest.writeString(mPackage);
+        } else {
+            dest.writeInt(0);
+        }
     }
 
     ClipData(Parcel in) {
@@ -899,6 +929,11 @@ public class ClipData implements Parcelable {
             Intent intent = in.readInt() != 0 ? Intent.CREATOR.createFromParcel(in) : null;
             Uri uri = in.readInt() != 0 ? Uri.CREATOR.createFromParcel(in) : null;
             mItems.add(new Item(text, htmlText, intent, uri));
+        }
+        if (in.readInt() != 0) {
+            mPackage = in.readString();
+        } else {
+            mPackage = null;
         }
     }
 
