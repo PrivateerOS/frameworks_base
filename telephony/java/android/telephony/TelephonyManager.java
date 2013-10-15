@@ -127,44 +127,25 @@ public class TelephonyManager {
 
     /**
      * The Phone app sends this intent when a user opts to respond-via-message during an incoming
-     * call. By default, the device's default SMS app consumes this message and sends a text message
-     * to the caller. A third party app can also provide this functionality by consuming this Intent
-     * with a {@link android.app.Service} and sending the message using its own messaging system.
-     * <p>The intent contains a URI (available from {@link android.content.Intent#getData})
-     * describing the recipient, using either the {@code sms:}, {@code smsto:}, {@code mms:},
-     * or {@code mmsto:} URI schema. Each of these URI schema carry the recipient information the
-     * same way: the path part of the URI contains the recipient's phone number or a comma-separated
-     * set of phone numbers if there are multiple recipients. For example, {@code
-     * smsto:2065551234}.</p>
-     *
-     * <p>The intent may also contain extras for the message text (in {@link
-     * android.content.Intent#EXTRA_TEXT}) and a message subject
-     * (in {@link android.content.Intent#EXTRA_SUBJECT}).</p>
-     *
+     * call. By default, the MMS app consumes this message and sends a text message to the caller. A
+     * third party app can provide this functionality in lieu of MMS app by consuming this Intent
+     * and sending the message using their own messaging system.  The intent contains a URI
+     * describing the recipient, and an EXTRA containing the message itself.
      * <p class="note"><strong>Note:</strong>
-     * The intent-filter that consumes this Intent needs to be in a {@link android.app.Service}
-     * that requires the
+     * The intent-filter which consumes this Intent needs to be in a service which requires the
      * permission {@link android.Manifest.permission#SEND_RESPOND_VIA_MESSAGE}.</p>
-     * <p>For example, the service that receives this intent can be declared in the manifest file
-     * with an intent filter like this:</p>
-     * <pre>
-     * &lt;!-- Service that delivers SMS messages received from the phone "quick response" -->
-     * &lt;service android:name=".HeadlessSmsSendService"
-     *          android:permission="android.permission.SEND_RESPOND_VIA_MESSAGE"
-     *          android:exported="true" >
-     *   &lt;intent-filter>
-     *     &lt;action android:name="android.intent.action.RESPOND_VIA_MESSAGE" />
-     *     &lt;category android:name="android.intent.category.DEFAULT" />
-     *     &lt;data android:scheme="sms" />
-     *     &lt;data android:scheme="smsto" />
-     *     &lt;data android:scheme="mms" />
-     *     &lt;data android:scheme="mmsto" />
-     *   &lt;/intent-filter>
-     * &lt;/service></pre>
+     *
+     * <p>
+     * {@link android.content.Intent#getData} is a URI describing the recipient of the message.
+     * <p>
+     * The {@link android.content.Intent#EXTRA_TEXT} extra contains the message
+     * to send.
      * <p>
      * Output: nothing.
      */
     @SdkConstant(SdkConstantType.ACTIVITY_INTENT_ACTION)
+    public static final String ACTION_RESPOND_VIA_MESSAGE =
+            "android.intent.action.RESPOND_VIA_MESSAGE";
     public static final String ACTION_RESPOND_VIA_MESSAGE =
             "android.intent.action.RESPOND_VIA_MESSAGE";
 
@@ -330,7 +311,7 @@ public class TelephonyManager {
      */
     public List<NeighboringCellInfo> getNeighboringCellInfo() {
         try {
-            return getITelephony().getNeighboringCellInfo(mContext.getOpPackageName());
+            return getITelephony().getNeighboringCellInfo(mContext.getBasePackageName());
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -1423,20 +1404,40 @@ public class TelephonyManager {
     }
 
     /**
-     * Returns the MMS user agent.
+     * Returns a List of ApnSettings specific for the APN type
+     * of usage
+     *
+     * @param  type identify the type of the APN to retrieve
+     *
+     * @return List of ApnSettings or null if info unavailable.
+     * <p>Requires Permission: {@link android.Manifest.permission#READ_APN_SETTINGS}
      */
-    public String getMmsUserAgent() {
-        if (mContext == null) return null;
-        return mContext.getResources().getString(
-                com.android.internal.R.string.config_mms_user_agent);
+    public List<ApnSettings> getApnsForType(String type) {
+        try {
+            return getSubscriberInfo().getApnsForType(type);
+        } catch (RemoteException ex) {
+            return null;
+        } catch (NullPointerException ex) {
+            return null;
+        }
     }
 
     /**
-     * Returns the MMS user agent profile URL.
+     * Returns a List of ApnSettings for specific MCC and MNC
+     *
+     * @param mcc the mcc of the APN to retrieve
+     * @param mnc the mnc of the APN to retrieve
+     *
+     * @return List of ApnSettings or null if info unavailable.
+     * <p>Requires Permission: {@link android.Manifest.permission#READ_APN_SETTINGS}
      */
-    public String getMmsUAProfUrl() {
-        if (mContext == null) return null;
-        return mContext.getResources().getString(
-                com.android.internal.R.string.config_mms_user_agent_profile_url);
+    public List<ApnSettings> getApns(String mcc, String mnc) {
+        try {
+            return getSubscriberInfo().getApns(mcc, mnc);
+        } catch (RemoteException ex) {
+            return null;
+        } catch (NullPointerException ex) {
+            return null;
+        }
     }
 }
