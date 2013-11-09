@@ -87,9 +87,6 @@ public class NetworkController extends BroadcastReceiver {
     boolean mDataActive;
     int mMobileActivityIconId; // overlay arrows for data direction
     int mLastSignalLevel;
-    boolean mShowPhoneRSSIForData = false;
-    boolean mShowAtLeastThreeGees = false;
-    boolean mAlwaysShowCdmaRssi = false;
 
     String mContentDescriptionPhoneSignal;
     String mContentDescriptionWifi;
@@ -196,11 +193,6 @@ public class NetworkController extends BroadcastReceiver {
         ConnectivityManager cm = (ConnectivityManager)mContext.getSystemService(
                 Context.CONNECTIVITY_SERVICE);
         mHasMobileDataFeature = cm.isNetworkSupported(ConnectivityManager.TYPE_MOBILE);
-
-        mShowPhoneRSSIForData = res.getBoolean(R.bool.config_showPhoneRSSIForData);
-        mShowAtLeastThreeGees = res.getBoolean(R.bool.config_showMin3G);
-        mAlwaysShowCdmaRssi = res.getBoolean(
-                com.android.internal.R.bool.config_alwaysUseCdmaRssi);
 
         // set up the default wifi icon, used when no radios have ever appeared
         updateWifiIcons();
@@ -333,19 +325,23 @@ public class NetworkController extends BroadcastReceiver {
                 mContentDescriptionWifi);
 
         if (mIsWimaxEnabled && mWimaxConnected) {
+            boolean alwaysShowCdmaRssi = mContext.getResources().getBoolean(
+                    com.android.internal.R.bool.config_alwaysUseCdmaRssi);
             // wimax is special
             cluster.setMobileDataIndicators(
                     true,
-                    mAlwaysShowCdmaRssi ? mPhoneSignalIconId : mWimaxIconId,
+                    alwaysShowCdmaRssi ? mPhoneSignalIconId : mWimaxIconId,
                     mMobileActivityIconId,
                     mDataTypeIconId,
                     mContentDescriptionWimax,
                     mContentDescriptionDataType);
         } else {
+            boolean showPhoneRSSIForData = mContext.getResources().getBoolean(
+                    R.bool.config_showPhoneRSSIForData);
             // normal mobile data
             cluster.setMobileDataIndicators(
                     mHasMobileDataFeature,
-                    mShowPhoneRSSIForData ? mPhoneSignalIconId : mDataSignalIconId,
+                    showPhoneRSSIForData ? mPhoneSignalIconId : mDataSignalIconId,
                     mMobileActivityIconId,
                     mDataTypeIconId,
                     mContentDescriptionPhoneSignal,
@@ -554,9 +550,11 @@ public class NetworkController extends BroadcastReceiver {
             } else {
                 int iconLevel;
                 int[] iconList;
-                if (isCdma() && mAlwaysShowCdmaRssi) {
+                boolean alwaysShowCdmaRssi = mContext.getResources().getBoolean(
+                        com.android.internal.R.bool.config_alwaysUseCdmaRssi);
+                if (isCdma() && alwaysShowCdmaRssi) {
                     mLastSignalLevel = iconLevel = mSignalStrength.getCdmaLevel();
-                    if(DEBUG) Slog.d(TAG, "mAlwaysShowCdmaRssi=" + mAlwaysShowCdmaRssi
+                    if(DEBUG) Log.d(TAG, "alwaysShowCdmaRssi=" + alwaysShowCdmaRssi
                             + " set to cdmaLevel=" + mSignalStrength.getCdmaLevel()
                             + " instead of level=" + mSignalStrength.getLevel());
                 } else {
@@ -596,9 +594,10 @@ public class NetworkController extends BroadcastReceiver {
             mContentDescriptionDataType = mContext.getString(
                     R.string.accessibility_data_connection_4g);
         } else {
+            boolean showAtLeastThreeGees = mContext.getResources().getBoolean(R.bool.config_showMin3G);
             switch (mDataNetType) {
                 case TelephonyManager.NETWORK_TYPE_UNKNOWN:
-                    if (!mShowAtLeastThreeGees) {
+                    if (!showAtLeastThreeGees) {
                         mDataIconList = TelephonyIcons.DATA_G[mInetCondition];
                         mDataTypeIconId = 0;
                         mQSDataTypeIconId = 0;
@@ -609,7 +608,7 @@ public class NetworkController extends BroadcastReceiver {
                         // fall through
                     }
                 case TelephonyManager.NETWORK_TYPE_EDGE:
-                    if (!mShowAtLeastThreeGees) {
+                    if (!showAtLeastThreeGees) {
                         mDataIconList = TelephonyIcons.DATA_E[mInetCondition];
                         mDataTypeIconId = R.drawable.stat_sys_data_connected_e;
                         mQSDataTypeIconId = R.drawable.ic_qs_signal_e;
@@ -645,7 +644,7 @@ public class NetworkController extends BroadcastReceiver {
                     }
                     break;
                 case TelephonyManager.NETWORK_TYPE_CDMA:
-                    if (!mShowAtLeastThreeGees) {
+                    if (!showAtLeastThreeGees) {
                         // display 1xRTT for IS95A/B
                         mDataIconList = TelephonyIcons.DATA_1X[mInetCondition];
                         mDataTypeIconId = R.drawable.stat_sys_data_connected_1x;
@@ -657,7 +656,7 @@ public class NetworkController extends BroadcastReceiver {
                         // fall through
                     }
                 case TelephonyManager.NETWORK_TYPE_1xRTT:
-                    if (!mShowAtLeastThreeGees) {
+                    if (!showAtLeastThreeGees) {
                         mDataIconList = TelephonyIcons.DATA_1X[mInetCondition];
                         mDataTypeIconId = R.drawable.stat_sys_data_connected_1x;
                         mQSDataTypeIconId = R.drawable.ic_qs_signal_1x;
@@ -694,7 +693,7 @@ public class NetworkController extends BroadcastReceiver {
                     }
                     break;
                 default:
-                    if (!mShowAtLeastThreeGees) {
+                    if (!showAtLeastThreeGees) {
                         mDataIconList = TelephonyIcons.DATA_G[mInetCondition];
                         mDataTypeIconId = R.drawable.stat_sys_data_connected_g;
                         mQSDataTypeIconId = R.drawable.ic_qs_signal_g;
