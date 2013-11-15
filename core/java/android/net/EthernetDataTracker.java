@@ -179,9 +179,6 @@ public class EthernetDataTracker implements NetworkStateTracker {
                 mLinkProperties = dhcpResults.linkProperties;
 
                 mNetworkInfo.setIsAvailable(true);
-                mNetworkInfo.setDetailedState(DetailedState.CONNECTED, null, mHwAddr);
-                Message msg = mCsHandler.obtainMessage(EVENT_STATE_CHANGED, mNetworkInfo);
-                msg.sendToTarget();
             }
         });
         dhcpThread.start();
@@ -272,6 +269,9 @@ public class EthernetDataTracker implements NetworkStateTracker {
             mTeardownRequested.set(false);
             runDhcp();
         }
+        mNetworkInfo.setDetailedState(DetailedState.CONNECTED, null, mHwAddr);
+        Message msg = mCsHandler.obtainMessage(EVENT_STATE_CHANGED, mNetworkInfo);
+        msg.sendToTarget();
         return mLinkUp;
     }
 
