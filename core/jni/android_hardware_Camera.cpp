@@ -291,6 +291,8 @@ void JNICameraContext::postData(int32_t msgType, const sp<IMemory>& dataPtr,
     switch (dataMsgType) {
         case CAMERA_MSG_VIDEO_FRAME:
             // should never happen
+            // actually, it happeded little chance on start/stop recorder
+            mCamera->releaseRecordingFrame(dataPtr);
             break;
 
         // For backward-compatibility purpose, if there is no callback
