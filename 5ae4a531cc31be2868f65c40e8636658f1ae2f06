@@ -16,6 +16,24 @@
       "revId": "5ae4a531cc31be2868f65c40e8636658f1ae2f06",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1e78816e_9ce62d99",
+        "filename": "services/tests/servicestests/src/com/android/server/NetworkManagementServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2013-11-26T06:51:56Z",
+      "side": 1,
+      "message": "I agree it would be nice, but I wasn\u0027t able to find a good way of saying \"wait 100ms and then ensure nothing was called\". The test still ensures that all these cases fail, because the explicit verifyNoMoreInteractions at the end ensures that no interactions are seen other than the ones we explicitly expect.",
+      "parentUuid": "5ed03988_be1be657",
+      "revId": "5ae4a531cc31be2868f65c40e8636658f1ae2f06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
