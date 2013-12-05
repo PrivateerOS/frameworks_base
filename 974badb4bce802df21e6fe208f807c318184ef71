@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "832b3ac2_4cc1ef3a",
+        "filename": "services/java/com/android/server/pm/SELinuxMMAC.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2013-12-05T20:10:55Z",
+      "side": 1,
+      "message": "private final",
+      "revId": "974badb4bce802df21e6fe208f807c318184ef71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "632006df_0887e78b",
+        "filename": "services/java/com/android/server/pm/SELinuxMMAC.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2013-12-05T20:10:55Z",
+      "side": 1,
+      "message": "While you\u0027re here, can you please fix this mispelling: \"execption\"?",
+      "revId": "974badb4bce802df21e6fe208f807c318184ef71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "832b3ac2_eccf0363",
+        "filename": "services/java/com/android/server/pm/SELinuxMMAC.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2013-12-05T20:10:55Z",
+      "side": 1,
+      "message": "same mispelling here.",
+      "revId": "974badb4bce802df21e6fe208f807c318184ef71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4325c2ed_ea424754",
+        "filename": "services/java/com/android/server/pm/SELinuxMMAC.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2013-12-05T20:10:55Z",
+      "side": 1,
+      "message": "who uses this return value?",
+      "revId": "974badb4bce802df21e6fe208f807c318184ef71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "03d10a3f_44c69882",
+        "filename": "services/java/com/android/server/pm/SELinuxMMAC.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2013-12-05T20:10:55Z",
+      "side": 1,
+      "message": "Simplify to\n\nreturn (sDefaultSeinfo !\u003d null);",
+      "revId": "974badb4bce802df21e6fe208f807c318184ef71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
