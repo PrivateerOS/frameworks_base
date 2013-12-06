@@ -16,6 +16,24 @@
       "revId": "17d5c1b18132e82abb1b828dcc39ca17cff35dd3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c34d3211_a1053aa2",
+        "filename": "core/java/android/os/storage/StorageVolume.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1037023
+      },
+      "writtenOn": "2013-12-06T20:20:50Z",
+      "side": 1,
+      "message": "Yes, the ID is 32 bit, but Integer.parseInt only handles 31 bits because it is signed.  Parsing as long and casting the result produces the same value as previously returned prior to this patch.",
+      "parentUuid": "c34d3211_21e5aac0",
+      "revId": "17d5c1b18132e82abb1b828dcc39ca17cff35dd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
