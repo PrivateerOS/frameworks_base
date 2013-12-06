@@ -70,6 +70,24 @@
     },
     {
       "key": {
+        "uuid": "e3295620_945c042f",
+        "filename": "services/java/com/android/server/pm/SELinuxMMAC.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1013157
+      },
+      "writtenOn": "2013-12-06T13:09:27Z",
+      "side": 1,
+      "message": "In the code that you guys have, nothing actually uses that return value. It\u0027s of value for function calls used in testing and for extensions that we maintain on our own branches. If this is of concern the pkg.applicationInfo.seinfo value can simply be checked for our stuff when this function returns to achieve a similar result without a boolean returning.",
+      "parentUuid": "4325c2ed_ea424754",
+      "revId": "974badb4bce802df21e6fe208f807c318184ef71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "03d10a3f_44c69882",
         "filename": "services/java/com/android/server/pm/SELinuxMMAC.java",
         "patchSetId": 1
