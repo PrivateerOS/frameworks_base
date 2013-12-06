@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c34d3211_21e5aac0",
+        "filename": "core/java/android/os/storage/StorageVolume.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2013-12-06T20:16:05Z",
+      "side": 1,
+      "message": "My understanding was that FAT volume IDs are 32 bit; did you run into an example with a larger volume ID?\n\nShould we pass the long through to all users in MediaStore, instead of truncating?",
+      "revId": "17d5c1b18132e82abb1b828dcc39ca17cff35dd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
