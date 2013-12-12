@@ -419,8 +419,8 @@ public class MainActivity extends FragmentActivity {
         if (accountManager.addAccountExplicitly(newAccount, null, null))) {
             /*
              * If you don't set android:syncable="true" in
-             * in your &lt;provider&gt; element in the manifest,
-             * then call context.setIsSyncable(account, AUTHORITY, 1)
+             * in your &lt;provider&gt; element in the manifest, then call
+             * context.getContentResolver().setIsSyncable(account, AUTHORITY, 1)
              * here.
              */
         } else {
