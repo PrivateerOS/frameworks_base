@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d1b3107_002c2c29",
+        "filename": "core/java/android/os/Debug.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 679,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-01-14T01:40:58Z",
+      "side": 1,
+      "message": "so I was forgetting this is public API. some thoughts:\n\nshould this have a different name? like startSampling? because it isn\u0027t tracing exactly.\n\nalso does TRACE_COUNT_ALLOCS make sense when sampling? maybe having one general purpose API is easier for implementation, but having a public API with potentially growing numbers of contradictory options is bad.\n\nalso, I\u0027d update the other startMethodTracing javadoc to reference this as an alternative.",
+      "range": {
+        "startLine": 679,
+        "startChar": 23,
+        "endLine": 679,
+        "endChar": 41
+      },
+      "revId": "c7e8904972034963ebcc7a3cbb51d8bf7beb10cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
