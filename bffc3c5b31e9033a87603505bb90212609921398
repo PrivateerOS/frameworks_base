@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4deed135_eed82f61",
+        "filename": "core/java/android/os/Debug.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 636,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-01-15T19:02:40Z",
+      "side": 1,
+      "message": "If {@code traceName} is null,",
+      "range": {
+        "startLine": 636,
+        "startChar": 7,
+        "endLine": 636,
+        "endChar": 35
+      },
+      "revId": "bffc3c5b31e9033a87603505bb90212609921398",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "edaa25eb_cfd8c161",
+        "filename": "core/java/android/os/Debug.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 645,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-01-15T19:02:40Z",
+      "side": 1,
+      "message": "remove rename",
+      "range": {
+        "startLine": 645,
+        "startChar": 8,
+        "endLine": 645,
+        "endChar": 36
+      },
+      "revId": "bffc3c5b31e9033a87603505bb90212609921398",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "edaa25eb_2fbea5e6",
+        "filename": "core/java/android/os/Debug.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 646,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-01-15T19:02:40Z",
+      "side": 1,
+      "message": "null check, not isEmpty",
+      "range": {
+        "startLine": 646,
+        "startChar": 12,
+        "endLine": 646,
+        "endChar": 30
+      },
+      "revId": "bffc3c5b31e9033a87603505bb90212609921398",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4deed135_ceb28b17",
+        "filename": "core/java/android/os/Debug.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 679,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-01-15T19:02:40Z",
+      "side": 1,
+      "message": "pull duplicated code into static private helper function?",
+      "range": {
+        "startLine": 673,
+        "startChar": 0,
+        "endLine": 679,
+        "endChar": 58
+      },
+      "revId": "bffc3c5b31e9033a87603505bb90212609921398",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
