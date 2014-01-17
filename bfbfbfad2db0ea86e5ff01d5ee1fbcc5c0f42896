@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d23f98e_eb86654d",
+        "filename": "wifi/java/android/net/wifi/WifiStateMachine.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2299,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2014-01-17T02:13:08Z",
+      "side": 1,
+      "message": "This ends up calling wifi_close_supplicant_connection in hardware/libhardware_legacy/wifi/wifi.c . That will wait up to 5 seconds if killSupplicant was not able to kill the supplicant. Have you ever seen this happen?",
+      "range": {
+        "startLine": 2299,
+        "startChar": 8,
+        "endLine": 2299,
+        "endChar": 19
+      },
+      "revId": "bfbfbfad2db0ea86e5ff01d5ee1fbcc5c0f42896",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
