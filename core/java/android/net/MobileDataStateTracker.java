@@ -376,7 +376,7 @@ public class MobileDataStateTracker extends BaseNetworkStateTracker {
         if (MSimTelephonyManager.getDefault().isMultiSimEnabled()) {
             if (mMSimPhoneService == null || forceRefresh) {
                 mMSimPhoneService = ITelephonyMSim.Stub.asInterface(
-                        ServiceManager.getService("phone_msim"));
+                        ServiceManager.getService("phone"));
             }
             return;
         }

@@ -115,7 +115,7 @@ public class MSimKeyguardSimPukView extends KeyguardSimPukView {
                     + " mPin = " + mPin + " mSubscription = " + mSubscription);
             try {
                 final int[] result = ITelephonyMSim.Stub.asInterface(ServiceManager.checkService
-                        ("phone_msim")).supplyPukReportResult(mPuk, mPin, mSubscription);
+                        ("phone")).supplyPukReportResult(mPuk, mPin, mSubscription);
                 Log.v(TAG, "supplyPukReportResult returned: " + result[0] + " " + result[1]);
                 post(new Runnable() {
                     public void run() {

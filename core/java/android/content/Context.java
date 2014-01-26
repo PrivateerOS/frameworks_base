@@ -2270,7 +2270,7 @@ public abstract class Context {
      * @see android.telephony.MSimTelephonyManager
      * @hide
      */
-    public static final String MSIM_TELEPHONY_SERVICE = "phone_msim";
+    public static final String MSIM_TELEPHONY_SERVICE = "phone";
 
     /**
      * Use with {@link #getSystemService} to retrieve a

@@ -163,7 +163,7 @@ public class MSimKeyguardSimPinView extends KeyguardSimPinView {
                 if (DEBUG) Log.d(TAG, "MSimCheckSimPin:run(), mPin = " + mPin
                         + " mSubscription = " + mSubscription);
                 final int[] result = ITelephonyMSim.Stub.asInterface(ServiceManager
-                        .checkService("phone_msim")).supplyPinReportResult(mPin, mSubscription);
+                        .checkService("phone")).supplyPinReportResult(mPin, mSubscription);
                 Log.v(TAG, "supplyPinReportResult returned: " + result[0] + " " + result[1]);
                 post(new Runnable() {
                     public void run() {

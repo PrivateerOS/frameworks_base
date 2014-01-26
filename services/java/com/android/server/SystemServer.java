@@ -155,7 +155,7 @@ class ServerThread {
         CommonTimeManagementService commonTimeMgmtService = null;
         InputManagerService inputManager = null;
         TelephonyRegistry telephonyRegistry = null;
-        MSimTelephonyRegistry msimTelephonyRegistry = null;
+        TelephonyRegistry msimTelephonyRegistry = null;
         ConsumerIrService consumerIr = null;
 
         // Create a handler thread just for the window manager to enjoy.
@@ -218,11 +218,11 @@ class ServerThread {
             telephonyRegistry = new TelephonyRegistry(context);
             ServiceManager.addService("telephony.registry", telephonyRegistry);
 
-            if (android.telephony.MSimTelephonyManager.getDefault().isMultiSimEnabled()) {
+        /*    if (android.telephony.MSimTelephonyManager.getDefault().isMultiSimEnabled()) {
                 Slog.i(TAG, "MSimTelephony Registry");
-                msimTelephonyRegistry = new MSimTelephonyRegistry(context);
+                msimTelephonyRegistry = new TelephonyRegistry(context);
                 ServiceManager.addService("telephony.msim.registry", msimTelephonyRegistry);
-            }
+            }*/
 
             Slog.i(TAG, "Scheduling Policy");
             ServiceManager.addService("scheduling_policy", new SchedulingPolicyService());
@@ -934,7 +934,7 @@ class ServerThread {
         final AssetAtlasService atlasF = atlas;
         final InputManagerService inputManagerF = inputManager;
         final TelephonyRegistry telephonyRegistryF = telephonyRegistry;
-        final MSimTelephonyRegistry msimTelephonyRegistryF = msimTelephonyRegistry;
+        final TelephonyRegistry msimTelephonyRegistryF = msimTelephonyRegistry;
         final PrintManagerService printManagerF = printManager;
         final MediaRouterService mediaRouterF = mediaRouter;
 

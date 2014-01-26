@@ -420,7 +420,7 @@ public final class ShutdownThread extends Thread {
                     radioOff = true;
                     if (MSimTelephonyManager.getDefault().isMultiSimEnabled()) {
                         final ITelephonyMSim mphone = ITelephonyMSim.Stub.asInterface(
-                                ServiceManager.checkService("phone_msim"));
+                                ServiceManager.checkService("phone"));
                         if (mphone != null) {
                             //radio off indication should be sent for both subscriptions
                             //in case of DSDS.
@@ -464,7 +464,7 @@ public final class ShutdownThread extends Thread {
                             boolean subRadioOff = true;
                             if (MSimTelephonyManager.getDefault().isMultiSimEnabled()) {
                                 final ITelephonyMSim mphone = ITelephonyMSim.Stub.asInterface(
-                                        ServiceManager.checkService("phone_msim"));
+                                        ServiceManager.checkService("phone"));
                                 for (int i = 0; i < MSimTelephonyManager.getDefault().
                                         getPhoneCount(); i++) {
                                     subRadioOff = subRadioOff && !mphone.isRadioOn(i);
