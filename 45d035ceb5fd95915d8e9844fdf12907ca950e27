@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f2e2061a_ac88a35d",
+        "filename": "core/jni/android_opengl_GLES20.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1000483
+      },
+      "writtenOn": "2014-01-31T18:23:00Z",
+      "side": 1,
+      "message": "What\u0027s the frameworks/native CL for the code that generates this file?",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 46
+      },
+      "revId": "45d035ceb5fd95915d8e9844fdf12907ca950e27",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
