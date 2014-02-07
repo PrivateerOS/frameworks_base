@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f2468641_2f240590",
+        "filename": "core/jni/android_os_Debug.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 826,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2014-02-07T18:26:40Z",
+      "side": 1,
+      "message": "%p isn\u0027t necessarily a drop-in replacement for %08x, the formatting may differ.  Does ours always show leading zeros?  Does it prepend 0x?\n\nThis may be important for certain debug output that is processed by tools.",
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "123a3aa9_30af0678",
+        "filename": "core/jni/android_text_AndroidCharacter.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2014-02-07T18:26:40Z",
+      "side": 1,
+      "message": "Line too long.",
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "123a3aa9_90843afb",
+        "filename": "core/jni/android_text_AndroidCharacter.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2014-02-07T18:26:40Z",
+      "side": 1,
+      "message": "I don\u0027t see that this is necessary since the conversion will happen automatically.  All that really matters is that the function\u0027s result type is declared jint rather than int.",
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
