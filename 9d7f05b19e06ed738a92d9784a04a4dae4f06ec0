@@ -1,0 +1,242 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0f94d1fd_5d3b7bb0",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0f94d1fd_7d40b725",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f97d503_3e21c983",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 648,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f97d503_de254590",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 728,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f97d503_fe228185",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 785,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "Probably want to remove this line. We should add comments explaining why there is possibly an extra copy here. Tim has the details, but it has to do with formats that are not part of our public API. In those cases, we convert them to ARGB_8888 first, and then use that to work with RS. http://developer.android.com/reference/android/graphics/Bitmap.html has a bit more info.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f97d503_9e2fbd6c",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 810,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This should likely be a 3D copy in the future. I just think it is an oversight that we don\u0027t have many uses today for 3D Allocations.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0f94d1fd_1d35f3ba",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 896,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f8d4df2_40214e82",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 960,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f8d4df2_e0250290",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 992,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f97d503_be2cf977",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f8d4df2_0023468b",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1227,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f8d4df2_a02ffa6b",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1261,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f8d4df2_c02c7e79",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1560,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f97d503_5e3b75b0",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1590,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-09T21:34:52Z",
+      "side": 1,
+      "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
