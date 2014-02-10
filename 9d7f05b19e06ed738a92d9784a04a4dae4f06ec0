@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2f97d503_bef399b9",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0f94d1fd_5d3b7bb0",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0f94d1fd_7d40b725",
         "filename": "rs/java/android/renderscript/Allocation.java",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2014-02-09T21:34:52Z",
       "side": 1,
       "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f8d4df2_603b32b1",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0f94d1fd_7d40b725",
       "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "6f8d4df2_8040b626",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 648,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f97d503_3e21c983",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2f97d503_de254590",
         "filename": "rs/java/android/renderscript/Allocation.java",
         "patchSetId": 2
@@ -64,6 +118,24 @@
       "writtenOn": "2014-02-09T21:34:52Z",
       "side": 1,
       "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0f94d1fd_dd4eab56",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 728,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f97d503_de254590",
       "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "2f97d503_5eb615e3",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 785,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f97d503_fe228185",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2f97d503_9e2fbd6c",
         "filename": "rs/java/android/renderscript/Allocation.java",
         "patchSetId": 2
@@ -98,6 +188,24 @@
       "writtenOn": "2014-02-09T21:34:52Z",
       "side": 1,
       "message": "This should likely be a 3D copy in the future. I just think it is an oversight that we don\u0027t have many uses today for 3D Allocations.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f97d503_7ebbd1c7",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 810,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f97d503_9e2fbd6c",
       "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "6f8d4df2_20352abb",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 896,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0f94d1fd_1d35f3ba",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6f8d4df2_40214e82",
         "filename": "rs/java/android/renderscript/Allocation.java",
         "patchSetId": 2
@@ -132,6 +258,24 @@
       "writtenOn": "2014-02-09T21:34:52Z",
       "side": 1,
       "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f8d4df2_403aaeaa",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 960,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f8d4df2_40214e82",
       "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -155,6 +299,24 @@
     },
     {
       "key": {
+        "uuid": "6f8d4df2_e04e6256",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 992,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f8d4df2_e0250290",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2f97d503_be2cf977",
         "filename": "rs/java/android/renderscript/Allocation.java",
         "patchSetId": 2
@@ -166,6 +328,24 @@
       "writtenOn": "2014-02-09T21:34:52Z",
       "side": 1,
       "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f8d4df2_004ca65b",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f97d503_be2cf977",
       "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -189,6 +369,24 @@
     },
     {
       "key": {
+        "uuid": "0f94d1fd_fd4b6743",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1227,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f8d4df2_0023468b",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6f8d4df2_a02ffa6b",
         "filename": "rs/java/android/renderscript/Allocation.java",
         "patchSetId": 2
@@ -206,6 +404,24 @@
     },
     {
       "key": {
+        "uuid": "0f94d1fd_9d482349",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1261,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f8d4df2_a02ffa6b",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6f8d4df2_c02c7e79",
         "filename": "rs/java/android/renderscript/Allocation.java",
         "patchSetId": 2
@@ -217,6 +433,24 @@
       "writtenOn": "2014-02-09T21:34:52Z",
       "side": 1,
       "message": "This needs to be marked @hide, since we can\u0027t officially add new APIs to AOSP.",
+      "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f97d503_1ec08d3b",
+        "filename": "rs/java/android/renderscript/Allocation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1560,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-02-10T00:36:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f8d4df2_c02c7e79",
       "revId": "9d7f05b19e06ed738a92d9784a04a4dae4f06ec0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
