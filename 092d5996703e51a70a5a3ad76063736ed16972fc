@@ -130,6 +130,24 @@
     },
     {
       "key": {
+        "uuid": "4f3ec9eb_dfc47b2e",
+        "filename": "core/jni/com_google_android_gles_jni_GLImpl.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1037066
+      },
+      "writtenOn": "2014-02-11T14:52:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f3ec9eb_1f170332",
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4f3ec9eb_3f3be7b1",
         "filename": "libs/androidfw/BackupHelpers.cpp",
         "patchSetId": 2
@@ -147,6 +165,24 @@
         "endLine": 571,
         "endChar": 53
       },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4f3ec9eb_3ff80763",
+        "filename": "libs/androidfw/BackupHelpers.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 571,
+      "author": {
+        "id": 1037066
+      },
+      "writtenOn": "2014-02-11T14:52:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f3ec9eb_3f3be7b1",
       "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -176,6 +212,24 @@
     },
     {
       "key": {
+        "uuid": "0f405174_5d087bf2",
+        "filename": "libs/androidfw/BackupHelpers.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 1037066
+      },
+      "writtenOn": "2014-02-11T14:52:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0fabf157_e522d685",
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4f3ec9eb_3fe007ea",
         "filename": "libs/androidfw/BackupHelpers.cpp",
         "patchSetId": 2
@@ -193,6 +247,24 @@
         "endLine": 1197,
         "endChar": 24
       },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0fabf157_e5c65656",
+        "filename": "libs/androidfw/BackupHelpers.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1197,
+      "author": {
+        "id": 1037066
+      },
+      "writtenOn": "2014-02-11T14:52:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f3ec9eb_3fe007ea",
       "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -222,6 +294,24 @@
     },
     {
       "key": {
+        "uuid": "0fabf157_a5d05e0a",
+        "filename": "libs/androidfw/BackupHelpers.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1232,
+      "author": {
+        "id": 1037066
+      },
+      "writtenOn": "2014-02-11T14:52:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0f405174_3db5affd",
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0fabf157_e54bb643",
         "filename": "libs/androidfw/BackupHelpers.cpp",
         "patchSetId": 2
@@ -245,6 +335,24 @@
     },
     {
       "key": {
+        "uuid": "4f3ec9eb_1ffd4353",
+        "filename": "libs/androidfw/BackupHelpers.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1234,
+      "author": {
+        "id": 1037066
+      },
+      "writtenOn": "2014-02-11T14:52:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0fabf157_e54bb643",
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0fabf157_65e586f9",
         "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
         "patchSetId": 2
@@ -262,6 +370,24 @@
         "endLine": 35,
         "endChar": 7
       },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4f3ec9eb_3f3da7f4",
+        "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1037066
+      },
+      "writtenOn": "2014-02-11T14:52:36Z",
+      "side": 1,
+      "message": "As integer values are passed to the read_thread and write_thread, casting back to int is safe. However we need the (uintptr_t) step to avoid warning: cast to pointer from integer of different size [-Wint-to-pointer-cast] on ARM64.",
+      "parentUuid": "0fabf157_65e586f9",
       "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -308,6 +434,24 @@
         "endLine": 139,
         "endChar": 73
       },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0f405174_fd722726",
+        "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1037066
+      },
+      "writtenOn": "2014-02-11T14:52:36Z",
+      "side": 1,
+      "message": "Without the cast, we get a warning: cast to pointer from integer of different size [-Wint-to-pointer-cast] on ARM64.",
+      "parentUuid": "4f3ec9eb_ffddff32",
       "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
