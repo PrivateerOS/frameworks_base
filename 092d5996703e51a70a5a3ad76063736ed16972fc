@@ -412,6 +412,24 @@
     },
     {
       "key": {
+        "uuid": "4f3ec9eb_ff2a1fa3",
+        "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-02-11T15:05:07Z",
+      "side": 1,
+      "message": "That warning is legitimate, but the fix doesn\u0027t really address the warning (since we\u0027ll lose 32 bits of information anyway). As you say, this works because this method is called with \"int\" values only.\n\nThis begs the question: Why doesn\u0027t this function take an int argument ? What\u0027s the point of \"void*\" ? Generality ? Misguided API design ?",
+      "parentUuid": "0fabf157_c51ebac0",
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0fabf157_05ea92c8",
         "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
         "patchSetId": 2
