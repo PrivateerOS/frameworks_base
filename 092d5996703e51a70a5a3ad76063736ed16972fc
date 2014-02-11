@@ -104,6 +104,213 @@
       "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4f3ec9eb_1f170332",
+        "filename": "core/jni/com_google_android_gles_jni_GLImpl.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2014-02-11T11:37:26Z",
+      "side": 1,
+      "message": "The cast to uintptr_t seems redundant, why not just reinterpret_cast\u003cvoid *\u003e?",
+      "range": {
+        "startLine": 132,
+        "startChar": 25,
+        "endLine": 132,
+        "endChar": 34
+      },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4f3ec9eb_3f3be7b1",
+        "filename": "libs/androidfw/BackupHelpers.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 571,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2014-02-11T11:37:26Z",
+      "side": 1,
+      "message": "Use \"unsigned long\" instead?",
+      "range": {
+        "startLine": 571,
+        "startChar": 36,
+        "endLine": 571,
+        "endChar": 53
+      },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0fabf157_e522d685",
+        "filename": "libs/androidfw/BackupHelpers.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2014-02-11T11:37:26Z",
+      "side": 1,
+      "message": "Ditto",
+      "range": {
+        "startLine": 572,
+        "startChar": 36,
+        "endLine": 572,
+        "endChar": 53
+      },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4f3ec9eb_3fe007ea",
+        "filename": "libs/androidfw/BackupHelpers.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1197,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2014-02-11T11:37:26Z",
+      "side": 1,
+      "message": "This returns size_t so bufSize should also be size_t. Unless of course there is some reason that the supplied string\u0027s length will always fit in an int. If there is then that should be explained in the documentation for this method and even then it should still be checked explicitly here.",
+      "range": {
+        "startLine": 1197,
+        "startChar": 18,
+        "endLine": 1197,
+        "endChar": 24
+      },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0f405174_3db5affd",
+        "filename": "libs/androidfw/BackupHelpers.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1232,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2014-02-11T11:37:26Z",
+      "side": 1,
+      "message": "Casting to (int) is not necessary if bufSize was size_t as explained above.",
+      "range": {
+        "startLine": 1232,
+        "startChar": 9,
+        "endLine": 1232,
+        "endChar": 12
+      },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0fabf157_e54bb643",
+        "filename": "libs/androidfw/BackupHelpers.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1234,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2014-02-11T11:37:26Z",
+      "side": 1,
+      "message": "Ditto. Plus, the formatting %08x would be wrong for size_t.",
+      "range": {
+        "startLine": 1234,
+        "startChar": 17,
+        "endLine": 1234,
+        "endChar": 20
+      },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0fabf157_65e586f9",
+        "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2014-02-11T11:37:26Z",
+      "side": 1,
+      "message": "NO quite sure what endpoint is used for but casting a pointer to an integer is dangerous and potentially lossy in a 64 bit platform.",
+      "range": {
+        "startLine": 35,
+        "startChar": 4,
+        "endLine": 35,
+        "endChar": 7
+      },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0fabf157_05ea92c8",
+        "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2014-02-11T11:37:26Z",
+      "side": 1,
+      "message": "Ditto",
+      "range": {
+        "startLine": 55,
+        "startChar": 4,
+        "endLine": 55,
+        "endChar": 7
+      },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4f3ec9eb_ffddff32",
+        "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2014-02-11T11:37:26Z",
+      "side": 1,
+      "message": "Casting to uintptr_t seems unnecessary, here and in the following lines.",
+      "range": {
+        "startLine": 139,
+        "startChar": 64,
+        "endLine": 139,
+        "endChar": 73
+      },
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
