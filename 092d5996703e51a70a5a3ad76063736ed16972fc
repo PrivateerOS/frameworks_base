@@ -394,6 +394,24 @@
     },
     {
       "key": {
+        "uuid": "0fabf157_c51ebac0",
+        "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1037066
+      },
+      "writtenOn": "2014-02-11T14:57:40Z",
+      "side": 1,
+      "message": "The warning mentioned in the previous comment is wrong. Sorry for that. \n\nWe get an error: cast from pointer to integer of different size [-Werror\u003dpointer-to-int-cast] if we don\u0027t use (int)(uintptr_t) on ARM64.",
+      "parentUuid": "4f3ec9eb_3f3da7f4",
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0fabf157_05ea92c8",
         "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
         "patchSetId": 2
