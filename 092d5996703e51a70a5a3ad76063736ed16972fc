@@ -448,6 +448,24 @@
     },
     {
       "key": {
+        "uuid": "4f3ec9eb_82e45c4e",
+        "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-02-11T15:17:37Z",
+      "side": 1,
+      "message": "Fair enough.",
+      "parentUuid": "0f405174_9d1b23cf",
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0fabf157_05ea92c8",
         "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
         "patchSetId": 2
