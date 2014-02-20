@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0f75b176_3bca7fe2",
+        "filename": "services/jni/com_android_server_AlarmManagerService.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1000205
+      },
+      "writtenOn": "2014-02-20T23:28:24Z",
+      "side": 1,
+      "message": "/dev/rtc0 may not be the correct rtc. Some of the devices we shipped had two rtc drivers, one that survives sleep and another one that survives reset.",
+      "revId": "2770bde35f4750ad05fdedb892e4cac0ff7393e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
