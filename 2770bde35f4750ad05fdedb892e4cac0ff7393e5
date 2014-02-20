@@ -16,6 +16,24 @@
       "revId": "2770bde35f4750ad05fdedb892e4cac0ff7393e5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cf6e39b0_b6d786df",
+        "filename": "services/jni/com_android_server_AlarmManagerService.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1015340
+      },
+      "writtenOn": "2014-02-20T23:33:44Z",
+      "side": 1,
+      "message": "Will fix in a separate patch, since this is just moving around existing code.",
+      "parentUuid": "0f75b176_3bca7fe2",
+      "revId": "2770bde35f4750ad05fdedb892e4cac0ff7393e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
