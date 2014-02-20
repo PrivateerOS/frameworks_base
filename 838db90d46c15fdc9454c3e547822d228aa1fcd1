@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ef15bdf4_6e2d3372",
+        "filename": "core/java/android/widget/ProgressBar.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1218,
+      "author": {
+        "id": 1003338
+      },
+      "writtenOn": "2014-02-20T17:43:57Z",
+      "side": 1,
+      "message": "Or the simpler:\n\n\nif (mRefreshProgressRunnable !\u003d null) {\n    removeCallbacks(mRefreshProgressRunnable);\n    mRefreshIsPosted \u003d false;\n}",
+      "range": {
+        "startLine": 1213,
+        "startChar": 8,
+        "endLine": 1218,
+        "endChar": 9
+      },
+      "revId": "838db90d46c15fdc9454c3e547822d228aa1fcd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
