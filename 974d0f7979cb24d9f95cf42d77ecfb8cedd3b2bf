@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4f8a499e_bf6bd7c4",
+        "filename": "libs/androidfw/ResourceTypes.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-02-20T10:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f646d9a_91d2be9e",
+      "range": {
+        "startLine": 113,
+        "startChar": 29,
+        "endLine": 113,
+        "endChar": 30
+      },
+      "revId": "974d0f7979cb24d9f95cf42d77ecfb8cedd3b2bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "af81054e_5bcd4ff8",
         "filename": "libs/androidfw/ResourceTypes.cpp",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2014-02-19T15:22:19Z",
       "side": 1,
       "message": "same here",
+      "range": {
+        "startLine": 117,
+        "startChar": 20,
+        "endLine": 117,
+        "endChar": 30
+      },
+      "revId": "974d0f7979cb24d9f95cf42d77ecfb8cedd3b2bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "efaa1deb_ac6623fd",
+        "filename": "libs/androidfw/ResourceTypes.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-02-20T10:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af81054e_5bcd4ff8",
       "range": {
         "startLine": 117,
         "startChar": 20,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "4f8a499e_df609be3",
+        "filename": "libs/androidfw/ResourceTypes.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3255,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-02-20T10:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af81054e_3bc40bd3",
+      "range": {
+        "startLine": 3255,
+        "startChar": 23,
+        "endLine": 3255,
+        "endChar": 28
+      },
+      "revId": "974d0f7979cb24d9f95cf42d77ecfb8cedd3b2bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "af81054e_9b8f37a4",
         "filename": "libs/androidfw/ResourceTypes.cpp",
         "patchSetId": 1
@@ -82,6 +154,30 @@
       "writtenOn": "2014-02-19T15:22:19Z",
       "side": 1,
       "message": "the %d format could be changed to %zu and the cast to int removed",
+      "range": {
+        "startLine": 3747,
+        "startChar": 57,
+        "endLine": 3747,
+        "endChar": 58
+      },
+      "revId": "974d0f7979cb24d9f95cf42d77ecfb8cedd3b2bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4f8a499e_ff655ff0",
+        "filename": "libs/androidfw/ResourceTypes.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3747,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-02-20T10:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af81054e_9b8f37a4",
       "range": {
         "startLine": 3747,
         "startChar": 57,
