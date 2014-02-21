@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "6f5e2dff_41a10821",
+        "filename": "core/java/android/os/SystemClock.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000322
+      },
+      "writtenOn": "2014-02-21T00:13:01Z",
+      "side": 1,
+      "message": "Move the duplicate \"return false\" invocations outside the catches to the bottom of the method; if we get to that point we\u0027re committed to returning false anyway and it makes the shape of the flow clearer.",
+      "range": {
+        "startLine": 153,
+        "startChar": 12,
+        "endLine": 153,
+        "endChar": 25
+      },
+      "revId": "2770bde35f4750ad05fdedb892e4cac0ff7393e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0f75b176_3bca7fe2",
         "filename": "services/jni/com_android_server_AlarmManagerService.cpp",
         "patchSetId": 1
