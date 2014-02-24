@@ -39,6 +39,8 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.HashSet;
+import java.util.Iterator;
 import java.util.Objects;
 
 public final class ProcessStats implements Parcelable {
@@ -981,49 +983,65 @@ public final class ProcessStats implements Parcelable {
         resetCommon();
         long now = SystemClock.uptimeMillis();
         ArrayMap<String, SparseArray<ProcessState>> procMap = mProcesses.getMap();
-        for (int ip=procMap.size()-1; ip>=0; ip--) {
-            SparseArray<ProcessState> uids = procMap.valueAt(ip);
-            for (int iu=uids.size()-1; iu>=0; iu--) {
-                ProcessState ps = uids.valueAt(iu);
-                if (ps.isInUse()) {
-                    uids.valueAt(iu).resetSafely(now);
-                } else {
-                    uids.valueAt(iu).makeDead();
-                    uids.removeAt(iu);
-                }
-            }
-            if (uids.size() <= 0) {
-                procMap.removeAt(ip);
-            }
-        }
-        ArrayMap<String, SparseArray<PackageState>> pkgMap = mPackages.getMap();
-        for (int ip=pkgMap.size()-1; ip>=0; ip--) {
-            SparseArray<PackageState> uids = pkgMap.valueAt(ip);
-            for (int iu=uids.size()-1; iu>=0; iu--) {
-                PackageState pkgState = uids.valueAt(iu);
-                for (int iproc=pkgState.mProcesses.size()-1; iproc>=0; iproc--) {
-                    ProcessState ps = pkgState.mProcesses.valueAt(iproc);
-                    if (ps.isInUse() || ps.mCommonProcess.isInUse()) {
-                        pkgState.mProcesses.valueAt(iproc).resetSafely(now);
+        HashSet<ProcessState> deadSet = new HashSet<ProcessState>();
+        HashSet<ProcessState> aliveSet = new HashSet<ProcessState>();
+        try {
+            for (int ip=procMap.size()-1; ip>=0; ip--) {
+                SparseArray<ProcessState> uids = procMap.valueAt(ip);
+                for (int iu=uids.size()-1; iu>=0; iu--) {
+                    ProcessState ps = uids.valueAt(iu);
+                    ps.resetSafely(now);
+                    if (ps.isInUse()) {
+                        aliveSet.add(ps);
                     } else {
-                        pkgState.mProcesses.valueAt(iproc).makeDead();
-                        pkgState.mProcesses.removeAt(iproc);
+                        deadSet.add(ps);
+                        uids.removeAt(iu);
                     }
                 }
-                for (int isvc=pkgState.mServices.size()-1; isvc>=0; isvc--) {
-                    ServiceState ss = pkgState.mServices.valueAt(isvc);
-                    if (ss.isInUse()) {
-                        pkgState.mServices.valueAt(isvc).resetSafely(now);
-                    } else {
-                        pkgState.mServices.removeAt(isvc);
-                    }
-                }
-                if (pkgState.mProcesses.size() <= 0 && pkgState.mServices.size() <= 0) {
-                    uids.removeAt(iu);
+                if (uids.size() <= 0) {
+                    procMap.removeAt(ip);
                 }
             }
-            if (uids.size() <= 0) {
-                pkgMap.removeAt(ip);
+            ArrayMap<String, SparseArray<PackageState>> pkgMap = mPackages.getMap();
+            for (int ip=pkgMap.size()-1; ip>=0; ip--) {
+                SparseArray<PackageState> uids = pkgMap.valueAt(ip);
+                for (int iu=uids.size()-1; iu>=0; iu--) {
+                    PackageState pkgState = uids.valueAt(iu);
+                    for (int iproc=pkgState.mProcesses.size()-1; iproc>=0; iproc--) {
+                        ProcessState ps = pkgState.mProcesses.valueAt(iproc);
+                        ps.resetSafely(now);
+                        if (ps.isInUse() || ps.mCommonProcess.isInUse()) {
+                            deadSet.remove(ps);
+                            aliveSet.add(ps);
+                            deadSet.remove(ps.mCommonProcess);
+                            aliveSet.add(ps.mCommonProcess);
+                        } else {
+                            if (!aliveSet.contains(ps)) {
+                                deadSet.add(ps);
+                            }
+                            pkgState.mProcesses.removeAt(iproc);
+                        }
+                    }
+                    for (int isvc=pkgState.mServices.size()-1; isvc>=0; isvc--) {
+                        ServiceState ss = pkgState.mServices.valueAt(isvc);
+                        if (ss.isInUse() || ss.mRestarting) {
+                            pkgState.mServices.valueAt(isvc).resetSafely(now);
+                        } else {
+                            pkgState.mServices.removeAt(isvc);
+                        }
+                    }
+                    if (pkgState.mProcesses.size() <= 0 && pkgState.mServices.size() <= 0) {
+                        uids.removeAt(iu);
+                    }
+                }
+                if (uids.size() <= 0) {
+                    pkgMap.removeAt(ip);
+                }
+            }
+        } finally {
+            Iterator<ProcessState> itr = deadSet.iterator();
+            while(itr.hasNext()) {
+                itr.next().makeDead();
             }
         }
         mStartTime = now;
