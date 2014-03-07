@@ -40,6 +40,7 @@ interface ITelephonyRegistry {
     void notifyCallForwardingChanged(boolean cfi);
     void notifyCallForwardingChangedUsingSub(in long subscription, boolean cfi);
     void notifyDataActivity(int state);
+    void notifyDataActivityUsingSub(in long subscription, int state);
     void notifyDataConnection(int state, boolean isDataConnectivityPossible,
             String reason, String apn, String apnType, in LinkProperties linkProperties,
             in LinkCapabilities linkCapabilities, int networkType, boolean roaming);

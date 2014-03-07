@@ -33,6 +33,7 @@ import android.os.RemoteException;
 import android.os.UserHandle;
 import android.telephony.CellLocation;
 import android.telephony.TelephonyManager;
+import android.telephony.SubscriptionManager;
 import android.telephony.PhoneStateListener;
 import android.telephony.ServiceState;
 import android.telephony.SignalStrength;
@@ -110,25 +111,25 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
 
     private boolean[] mCallForwarding;
 
-    private int mDataActivity = TelephonyManager.DATA_ACTIVITY_NONE;
+    private int[] mDataActivity;
 
-    private int mDataConnectionState = TelephonyManager.DATA_UNKNOWN;
+    private int[] mDataConnectionState;
 
-    private boolean mDataConnectionPossible = false;
+    private boolean[] mDataConnectionPossible;
 
-    private String mDataConnectionReason = "";
+    private String[] mDataConnectionReason;
 
-    private String mDataConnectionApn = "";
+    private String[] mDataConnectionApn;
 
     private ArrayList<String> mConnectedApns;
 
-    private LinkProperties mDataConnectionLinkProperties;
+    private LinkProperties[] mDataConnectionLinkProperties;
 
-    private LinkCapabilities mDataConnectionLinkCapabilities;
+    private LinkCapabilities[] mDataConnectionLinkCapabilities;
 
     private Bundle[] mCellLocation;
 
-    private int mDataConnectionNetworkType;
+    private int[] mDataConnectionNetworkType;
 
     private int mOtaspMode = ServiceStateTracker.OTASP_UNKNOWN;
 
@@ -224,20 +225,33 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
 
         int numPhones = TelephonyManager.getDefault().getPhoneCount();
         mCallState = new int[numPhones];
+        mDataActivity = new int[numPhones];
+        mDataConnectionState = new int[numPhones];
+        mDataConnectionNetworkType = new int[numPhones];
         mCallIncomingNumber = new String[numPhones];
         mServiceState = new ServiceState[numPhones];
         mSignalStrength = new SignalStrength[numPhones];
         mMessageWaiting = new boolean[numPhones];
+        mDataConnectionPossible = new boolean[numPhones];
+        mDataConnectionReason = new String[numPhones];
+        mDataConnectionApn = new String[numPhones];
         mCallForwarding = new boolean[numPhones];
         mCellLocation = new Bundle[numPhones];
+        mDataConnectionLinkProperties = new LinkProperties[numPhones];
+        mDataConnectionLinkCapabilities = new LinkCapabilities[numPhones];
         mCellInfo = new ArrayList<List<CellInfo>>();
         for (int i = 0; i < numPhones; i++) {
             mCallState[i] =  TelephonyManager.CALL_STATE_IDLE;
+            mDataActivity[i] = TelephonyManager.DATA_ACTIVITY_NONE;
+            mDataConnectionState[i] = TelephonyManager.DATA_UNKNOWN;
             mCallIncomingNumber[i] =  "";
             mServiceState[i] =  new ServiceState();
             mSignalStrength[i] =  new SignalStrength();
             mMessageWaiting[i] =  false;
             mCallForwarding[i] =  false;
+            mDataConnectionPossible[i] = false;
+            mDataConnectionReason[i] =  "";
+            mDataConnectionApn[i] =  "";
             mCellLocation[i] = new Bundle();
             mCellInfo.add(i, null);
         }
@@ -309,20 +323,21 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
                     mRecords.add(r);
                     if (DBG) Slog.i(TAG, "listen: add new record=" + r);
                 }
+                int phoneId = SubscriptionManager.getPhoneId(subscription);
                 int send = events & (events ^ r.events);
                 r.events = events;
                 if (notifyNow) {
                     if ((events & PhoneStateListener.LISTEN_SERVICE_STATE) != 0) {
                         try {
                             r.callback.onServiceStateChanged(
-                                    new ServiceState(mServiceState[(int)subscription]));
+                                    new ServiceState(mServiceState[phoneId]));
                         } catch (RemoteException ex) {
                             remove(r.binder);
                         }
                     }
                     if ((events & PhoneStateListener.LISTEN_SIGNAL_STRENGTH) != 0) {
                         try {
-                            int gsmSignalStrength = mSignalStrength[(int)subscription]
+                            int gsmSignalStrength = mSignalStrength[phoneId]
                                     .getGsmSignalStrength();
                             r.callback.onSignalStrengthChanged((gsmSignalStrength == 99 ? -1
                                     : gsmSignalStrength));
@@ -333,7 +348,7 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
                     if ((events & PhoneStateListener.LISTEN_MESSAGE_WAITING_INDICATOR) != 0) {
                         try {
                             r.callback.onMessageWaitingIndicatorChanged(
-                                    mMessageWaiting[(int)subscription]);
+                                    mMessageWaiting[phoneId]);
                         } catch (RemoteException ex) {
                             remove(r.binder);
                         }
@@ -341,7 +356,7 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
                     if ((events & PhoneStateListener.LISTEN_CALL_FORWARDING_INDICATOR) != 0) {
                         try {
                             r.callback.onCallForwardingIndicatorChanged(
-                                    mCallForwarding[(int)subscription]);
+                                    mCallForwarding[phoneId]);
                         } catch (RemoteException ex) {
                             remove(r.binder);
                         }
@@ -349,39 +364,39 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
                     if (validateEventsAndUserLocked(r, PhoneStateListener.LISTEN_CELL_LOCATION)) {
                         try {
                             if (DBG_LOC) Slog.d(TAG, "listen: mCellLocation = "
-                                    + mCellLocation[(int)subscription]);
+                                    + mCellLocation[phoneId]);
                             r.callback.onCellLocationChanged(
-                                    new Bundle(mCellLocation[(int)subscription]));
+                                    new Bundle(mCellLocation[phoneId]));
                         } catch (RemoteException ex) {
                             remove(r.binder);
                         }
                     }
                     if ((events & PhoneStateListener.LISTEN_CALL_STATE) != 0) {
                         try {
-                            r.callback.onCallStateChanged(mCallState[(int)subscription],
-                                     mCallIncomingNumber[(int)subscription]);
+                            r.callback.onCallStateChanged(mCallState[phoneId],
+                                     mCallIncomingNumber[phoneId]);
                         } catch (RemoteException ex) {
                             remove(r.binder);
                         }
                     }
                     if ((events & PhoneStateListener.LISTEN_DATA_CONNECTION_STATE) != 0) {
                         try {
-                            r.callback.onDataConnectionStateChanged(mDataConnectionState,
-                                mDataConnectionNetworkType);
+                            r.callback.onDataConnectionStateChanged(mDataConnectionState[phoneId],
+                                mDataConnectionNetworkType[phoneId]);
                         } catch (RemoteException ex) {
                             remove(r.binder);
                         }
                     }
                     if ((events & PhoneStateListener.LISTEN_DATA_ACTIVITY) != 0) {
                         try {
-                            r.callback.onDataActivity(mDataActivity);
+                            r.callback.onDataActivity(mDataActivity[phoneId]);
                         } catch (RemoteException ex) {
                             remove(r.binder);
                         }
                     }
                     if ((events & PhoneStateListener.LISTEN_SIGNAL_STRENGTHS) != 0) {
                         try {
-                            r.callback.onSignalStrengthsChanged(mSignalStrength[(int)subscription]);
+                            r.callback.onSignalStrengthsChanged(mSignalStrength[phoneId]);
                         } catch (RemoteException ex) {
                             remove(r.binder);
                         }
@@ -395,9 +410,9 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
                     }
                     if (validateEventsAndUserLocked(r, PhoneStateListener.LISTEN_CELL_INFO)) {
                         try {
-                            if (DBG_LOC) Slog.d(TAG, "listen: mCellInfo[" + subscription + "] = "
-                                    + mCellInfo.get((int)subscription));
-                            r.callback.onCellInfoChanged(mCellInfo.get((int)subscription));
+                            if (DBG_LOC) Slog.d(TAG, "listen: mCellInfo[" + phoneId + "] = "
+                                    + mCellInfo.get(phoneId));
+                            r.callback.onCellInfoChanged(mCellInfo.get(phoneId));
                         } catch (RemoteException ex) {
                             remove(r.binder);
                         }
@@ -461,8 +476,9 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
             return;
         }
         synchronized (mRecords) {
-            mCallState[(int)subscription] = state;
-            mCallIncomingNumber[(int)subscription] = incomingNumber;
+            int phoneId = SubscriptionManager.getPhoneId(subscription);
+            mCallState[phoneId] = state;
+            mCallIncomingNumber[phoneId] = incomingNumber;
             for (Record r : mRecords) {
                 if (((r.events & PhoneStateListener.LISTEN_CALL_STATE) != 0) &&
                     (r.subscription == subscription) && (r.isLegacyApp == false)) {
@@ -488,7 +504,8 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
         }
         Slog.i(TAG, "notifyServiceState: " + state);
         synchronized (mRecords) {
-            mServiceState[(int)subscription] = state;
+            int phoneId = SubscriptionManager.getPhoneId(subscription);
+            mServiceState[phoneId] = state;
             for (Record r : mRecords) {
                 if (((r.events & PhoneStateListener.LISTEN_SERVICE_STATE) != 0) &&
                         (r.subscription == subscription)) {
@@ -513,7 +530,8 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
             return;
         }
         synchronized (mRecords) {
-            mSignalStrength[(int)subscription] = signalStrength;
+            int phoneId = SubscriptionManager.getPhoneId(subscription);
+            mSignalStrength[phoneId] = signalStrength;
             for (Record r : mRecords) {
                 if (((r.events & PhoneStateListener.LISTEN_SIGNAL_STRENGTHS) != 0) &&
                     (r.subscription == subscription)){
@@ -549,7 +567,8 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
         }
 
         synchronized (mRecords) {
-            mCellInfo.set((int)subscription, cellInfo);
+            int phoneId = SubscriptionManager.getPhoneId(subscription);
+            mCellInfo.set(phoneId, cellInfo);
             for (Record r : mRecords) {
                 if (validateEventsAndUserLocked(r, PhoneStateListener.LISTEN_CELL_INFO)
                         && r.subscription == subscription) {
@@ -576,7 +595,8 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
             return;
         }
         synchronized (mRecords) {
-            mMessageWaiting[(int)subscription] = mwi;
+            int phoneId = SubscriptionManager.getPhoneId(subscription);
+            mMessageWaiting[phoneId] = mwi;
             for (Record r : mRecords) {
                 if (((r.events & PhoneStateListener.LISTEN_MESSAGE_WAITING_INDICATOR) != 0) &&
                     (r.subscription == subscription)) {
@@ -600,7 +620,8 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
             return;
         }
         synchronized (mRecords) {
-            mCallForwarding[(int)subscription] = cfi;
+            int phoneId = SubscriptionManager.getPhoneId(subscription);
+            mCallForwarding[phoneId] = cfi;
             for (Record r : mRecords) {
                 if (((r.events & PhoneStateListener.LISTEN_CALL_FORWARDING_INDICATOR) != 0) &&
                     (r.subscription == subscription)) {
@@ -616,11 +637,16 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
     }
 
     public void notifyDataActivity(int state) {
+        notifyDataActivityUsingSub(mDefaultSubscription, state);
+    }
+
+    public void notifyDataActivityUsingSub(long subscription, int state) {
         if (!checkNotifyPermission("notifyDataActivity()" )) {
             return;
         }
         synchronized (mRecords) {
-            mDataActivity = state;
+            int phoneId = SubscriptionManager.getPhoneId(subscription);
+            mDataActivity[phoneId] = state;
             for (Record r : mRecords) {
                 if ((r.events & PhoneStateListener.LISTEN_DATA_ACTIVITY) != 0) {
                     try {
@@ -656,19 +682,20 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
                 + " mRecords.size()=" + mRecords.size() + " mRecords=" + mRecords);
         }
         synchronized (mRecords) {
+            int phoneId = SubscriptionManager.getPhoneId(subscription);
             boolean modified = false;
             if (state == TelephonyManager.DATA_CONNECTED) {
                 if (!mConnectedApns.contains(apnType)) {
                     mConnectedApns.add(apnType);
-                    if (mDataConnectionState != state) {
-                        mDataConnectionState = state;
+                    if (mDataConnectionState[phoneId] != state) {
+                        mDataConnectionState[phoneId] = state;
                         modified = true;
                     }
                 }
             } else {
                 if (mConnectedApns.remove(apnType)) {
                     if (mConnectedApns.isEmpty()) {
-                        mDataConnectionState = state;
+                        mDataConnectionState[phoneId] = state;
                         modified = true;
                     } else {
                         // leave mDataConnectionState as is and
@@ -676,19 +703,19 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
                     }
                 }
             }
-            mDataConnectionPossible = isDataConnectivityPossible;
-            mDataConnectionReason = reason;
-            mDataConnectionLinkProperties = linkProperties;
-            mDataConnectionLinkCapabilities = linkCapabilities;
-            if (mDataConnectionNetworkType != networkType) {
-                mDataConnectionNetworkType = networkType;
+            mDataConnectionPossible[phoneId] = isDataConnectivityPossible;
+            mDataConnectionReason[phoneId] = reason;
+            mDataConnectionLinkProperties[phoneId] = linkProperties;
+            mDataConnectionLinkCapabilities[phoneId] = linkCapabilities;
+            if (mDataConnectionNetworkType[phoneId] != networkType) {
+                mDataConnectionNetworkType[phoneId] = networkType;
                 // need to tell registered listeners about the new network type
                 modified = true;
             }
             if (modified) {
                 if (DBG) {
-                    Slog.d(TAG, "onDataConnectionStateChanged(" + mDataConnectionState
-                        + ", " + mDataConnectionNetworkType + ")");
+                    Slog.d(TAG, "onDataConnectionStateChanged(" + mDataConnectionState[phoneId]
+                        + ", " + mDataConnectionNetworkType[phoneId] + ")");
                 }
                 for (Record r : mRecords) {
                     if (((r.events & PhoneStateListener.LISTEN_DATA_CONNECTION_STATE) != 0) &&
@@ -696,8 +723,8 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
                         try {
                             Slog.d(TAG,"Notify data connection state changed on sub: " +
                                     subscription);
-                            r.callback.onDataConnectionStateChanged(mDataConnectionState,
-                                    mDataConnectionNetworkType);
+                            r.callback.onDataConnectionStateChanged(mDataConnectionState[phoneId],
+                                    mDataConnectionNetworkType[phoneId]);
                         } catch (RemoteException ex) {
                             mRemoveList.add(r.binder);
                         }
@@ -762,7 +789,8 @@ class TelephonyRegistry extends ITelephonyRegistry.Stub {
             return;
         }
         synchronized (mRecords) {
-            mCellLocation[(int)subscription] = cellLocation;
+            int phoneId = SubscriptionManager.getPhoneId(subscription);
+            mCellLocation[phoneId] = cellLocation;
             for (Record r : mRecords) {
                 if (validateEventsAndUserLocked(r, PhoneStateListener.LISTEN_CELL_LOCATION)
                         && r.subscription == subscription) {
