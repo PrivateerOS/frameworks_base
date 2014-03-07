@@ -416,7 +416,11 @@ class QuickSettings {
             public void refreshView(QuickSettingsTileView view, State state) {
                 WifiState wifiState = (WifiState) state;
                 ImageView iv = (ImageView) view.findViewById(R.id.image);
-                iv.setImageResource(wifiState.iconId);
+                if (wifiState.iconId != 0) {
+                    iv.setImageResource(wifiState.iconId);
+                } else {
+                    iv.setImageBitmap(wifiState.wifiBitmap);
+                }
                 setActivity(view, wifiState);
                 TextView tv = (TextView) view.findViewById(R.id.text);
                 tv.setText(wifiState.label);
@@ -451,14 +455,8 @@ class QuickSettings {
                     ImageView iov = (ImageView) view.findViewById(R.id.rssi_overlay_image);
                     TextView tv = (TextView) view.findViewById(R.id.rssi_textview);
                     // Force refresh
-                    iv.setImageDrawable(null);
-                    iv.setImageResource(rssiState.signalIconId);
-
-                    if (rssiState.dataTypeIconId > 0) {
-                        iov.setImageResource(rssiState.dataTypeIconId);
-                    } else {
-                        iov.setImageDrawable(null);
-                    }
+                    iv.setImageBitmap(rssiState.signalBitmap);
+                    iov.setImageBitmap(rssiState.dataTypeBitmap);
                     setActivity(view, rssiState);
 
                     tv.setText(state.label);

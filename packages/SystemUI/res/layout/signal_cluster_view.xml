@@ -18,7 +18,7 @@
 */
 -->
 
-<com.android.systemui.statusbar.SignalClusterView
+<com.android.systemui.signal.statusbar.SignalClusterView
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_height="match_parent"
     android:layout_width="wrap_content"
@@ -31,7 +31,7 @@
         android:layout_width="wrap_content"
         android:layout_marginEnd="-6dp"
         >
-        <ImageView
+        <com.android.systemui.statusbar.signal.WifiSignalImageView
             android:id="@+id/wifi_signal"
             android:layout_height="wrap_content"
             android:layout_width="wrap_content"
@@ -76,21 +76,26 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             >
-            <ImageView
+            <com.android.systemui.statusbar.signal.SignalImageView
                 android:id="@+id/mobile_signal"
                 android:layout_height="wrap_content"
                 android:layout_width="wrap_content"
                 />
-            <ImageView
+            <com.android.systemui.statusbar.signal.DataTypeImageView
                 android:id="@+id/mobile_type"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                />
+            <com.android.systemui.statusbar.signal.RoamingImageView
+                android:id="@+id/mobile_roaming"
                 android:layout_height="wrap_content"
                 android:layout_width="wrap_content"
                 />
         </FrameLayout>
     </FrameLayout>
-    <ImageView
+    <com.android.systemui.statusbar.signal.AirPlaneModeImageView
         android:id="@+id/airplane"
         android:layout_height="wrap_content"
         android:layout_width="wrap_content"
         />
-</com.android.systemui.statusbar.SignalClusterView>
+</com.android.systemui.signal.statusbar.SignalClusterView>
