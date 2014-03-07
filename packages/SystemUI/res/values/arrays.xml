@@ -60,4 +60,110 @@
         <item>157</item><item>334</item>
         <item>0</item>  <item>334</item>
     </array>
+    <!--Thresholds for CDMA dBm in status bar-->
+    <integer-array name="config_cdmaDbmThresholds">
+        <item>-75</item>   <!-- SIGNAL_STRENGTH_GREAT -->
+        <item>-85</item>   <!-- SIGNAL_STRENGTH_GOOD -->
+        <item>-95</item>   <!-- SIGNAL_STRENGTH_MODERATE -->
+        <item>-100</item>  <!-- SIGNAL_STRENGTH_POOR -->
+    </integer-array>
+
+    <!--Thresholds for CDMA Ecio in status bar-->
+    <integer-array name="config_cdmaEcioThresholds">
+        <item>-90</item>   <!-- SIGNAL_STRENGTH_GREAT -->
+        <item>-110</item>  <!-- SIGNAL_STRENGTH_GOOD -->
+        <item>-130</item>  <!-- SIGNAL_STRENGTH_MODERATE -->
+        <item>-150</item>  <!-- SIGNAL_STRENGTH_POOR -->
+    </integer-array>
+
+    <!--Thresholds for EVDO Dbm in status bar-->
+    <integer-array name="config_evdoDbmThresholds">
+        <item>-65</item>   <!-- SIGNAL_STRENGTH_GREAT -->
+        <item>-75</item>   <!-- SIGNAL_STRENGTH_GOOD -->
+        <item>-90</item>   <!-- SIGNAL_STRENGTH_MODERATE -->
+        <item>-105</item>  <!-- SIGNAL_STRENGTH_POOR -->
+    </integer-array>
+
+    <!--Thresholds for EVDO Snr in status bar-->
+    <integer-array name="config_evdoSnrThresholds">
+        <item>7</item>     <!-- SIGNAL_STRENGTH_GREAT -->
+        <item>5</item>     <!-- SIGNAL_STRENGTH_GOOD -->
+        <item>3</item>     <!-- SIGNAL_STRENGTH_MODERATE -->
+        <item>1</item>     <!-- SIGNAL_STRENGTH_POOR -->
+    </integer-array>
+
+    <!--Thresholds for LTE Rsrp in status bar-->
+    <integer-array name="config_lteRsrpThresholds">
+        <item>-85</item>   <!-- SIGNAL_STRENGTH_GREAT -->
+        <item>-95</item>   <!-- SIGNAL_STRENGTH_GOOD -->
+        <item>-105</item>  <!-- SIGNAL_STRENGTH_MODERATE -->
+        <item>-115</item>  <!-- SIGNAL_STRENGTH_POOR -->
+    </integer-array>
+
+    <!--Thresholds for LTE Rssnr in status bar-->
+    <integer-array name="config_lteRssnrThresholds">
+        <item>130</item>   <!-- SIGNAL_STRENGTH_GREAT -->
+        <item>45</item>    <!-- SIGNAL_STRENGTH_GOOD -->
+        <item>15</item>    <!-- SIGNAL_STRENGTH_MODERATE -->
+        <item>-30</item>   <!-- SIGNAL_STRENGTH_POOR -->
+    </integer-array>
+
+    <!--Thresholds for LTE Rssi in status bar-->
+    <integer-array name="config_lteRssiThresholds">
+        <item>12</item>    <!-- SIGNAL_STRENGTH_GREAT -->
+        <item>8</item>     <!-- SIGNAL_STRENGTH_GOOD -->
+        <item>5</item>     <!-- SIGNAL_STRENGTH_MODERATE -->
+        <item>0</item>     <!-- SIGNAL_STRENGTH_POOR -->
+    </integer-array>
+
+    <!--Thresholds for GSM Asu in status bar-->
+    <integer-array name="config_gsmAsuThresholds">
+        <item>12</item>    <!-- SIGNAL_STRENGTH_GREAT -->
+        <item>8</item>     <!-- SIGNAL_STRENGTH_GOOD -->
+        <item>5</item>     <!-- SIGNAL_STRENGTH_MODERATE -->
+        <item>3</item>     <!-- SIGNAL_STRENGTH_POOR -->
+    </integer-array>
+
+    <!--Thresholds for TDSCDMA Dbm in status bar-->
+    <integer-array name="config_tdscdmaDbmThresholds">
+        <item>-49</item>   <!-- SIGNAL_STRENGTH_GREAT -->
+        <item>-73</item>   <!-- SIGNAL_STRENGTH_GOOD -->
+        <item>-97</item>   <!-- SIGNAL_STRENGTH_MODERATE -->
+        <item>-120</item>  <!-- SIGNAL_STRENGTH_POOR -->
+    </integer-array>
+
+    <string-array translatable="true" name="data_type_content_description">
+        <item>@string/accessibility_data_connection_gprs</item>
+        <item>@string/accessibility_data_connection_gprs</item>
+        <item>@string/accessibility_data_connection_edge</item>
+        <item>@string/accessibility_data_connection_3g</item>
+        <item>@string/accessibility_data_connection_cdma</item>
+        <item>@string/accessibility_data_connection_3g</item>
+        <item>@string/accessibility_data_connection_3g</item>
+        <item>@string/accessibility_data_connection_cdma</item>
+        <item>@string/accessibility_data_connection_3g</item>
+        <item>@string/accessibility_data_connection_3g</item>
+        <item>@string/accessibility_data_connection_3g</item>
+        <item>@string/accessibility_data_connection_gprs</item>
+        <item>@string/accessibility_data_connection_3g</item>
+        <item>@string/accessibility_data_connection_4g</item>
+        <item>@string/accessibility_data_connection_3g</item>
+        <item>@string/accessibility_data_connection_3g</item>
+    </string-array>
+
+    <string-array translatable="true" name="phone_signal_content_description">
+        <item>@string/accessibility_no_phone</item>
+        <item>@string/accessibility_phone_one_bar</item>
+        <item>@string/accessibility_phone_two_bars</item>
+        <item>@string/accessibility_phone_three_bars</item>
+        <item>@string/accessibility_phone_signal_full</item>
+    </string-array>
+
+    <string-array translatable="true" name="wifi_content_description">
+        <item>@string/accessibility_no_wifi</item>
+        <item>@string/accessibility_wifi_one_bar</item>
+        <item>@string/accessibility_wifi_two_bars</item>
+        <item>@string/accessibility_wifi_three_bars</item>
+        <item>@string/accessibility_wifi_signal_full</item>
+    </string-array>
 </resources>

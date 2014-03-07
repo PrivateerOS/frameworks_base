@@ -47,5 +47,16 @@
         <enum name="horizontal" value="0" />
         <enum name="vertical" value="1" />
     </attr>
+
+    <declare-styleable name="DataConnectivityState">
+        <attr name="state_connected" format="boolean" />
+        <attr name="state_roaming" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="SignalStrengthLevel">
+        <attr name="level_gsm" format="boolean" />
+        <attr name="level_cdma" format="boolean" />
+        <attr name="level_lte" format="boolean" />
+    </declare-styleable>
 </resources>
 

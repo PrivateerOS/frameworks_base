@@ -26,6 +26,7 @@ import android.content.IntentFilter;
 import android.content.pm.PackageManager;
 import android.content.res.Resources;
 import android.database.ContentObserver;
+import android.graphics.Bitmap;
 import android.graphics.drawable.Drawable;
 import android.media.MediaRouter;
 import android.media.MediaRouter.RouteInfo;
@@ -76,13 +77,14 @@ class QuickSettingsModel implements BluetoothStateChangeCallback,
         boolean activityOut;
     }
     static class RSSIState extends ActivityState {
-        int signalIconId;
+        Bitmap signalBitmap;
         String signalContentDescription;
-        int dataTypeIconId;
+        Bitmap dataTypeBitmap;
         String dataContentDescription;
     }
     static class WifiState extends ActivityState {
         String signalContentDescription;
+        Bitmap wifiBitmap;
         boolean connected;
     }
     static class UserState extends State {
@@ -470,20 +472,20 @@ class QuickSettingsModel implements BluetoothStateChangeCallback,
     }
     // NetworkSignalChanged callback
     @Override
-    public void onWifiSignalChanged(boolean enabled, int wifiSignalIconId,
+    public void onWifiSignalChanged(boolean enabled, Bitmap wifiBitmap,
             boolean activityIn, boolean activityOut,
             String wifiSignalContentDescription, String enabledDesc) {
         // TODO: If view is in awaiting state, disable
         Resources r = mContext.getResources();
 
-        boolean wifiConnected = enabled && (wifiSignalIconId > 0) && (enabledDesc != null);
-        boolean wifiNotConnected = (wifiSignalIconId > 0) && (enabledDesc == null);
+        boolean wifiConnected = enabled && (wifiBitmap != null) && (enabledDesc != null);
+        boolean wifiNotConnected = (wifiBitmap != null) && (enabledDesc == null);
         mWifiState.enabled = enabled;
         mWifiState.connected = wifiConnected;
         mWifiState.activityIn = enabled && activityIn;
         mWifiState.activityOut = enabled && activityOut;
         if (wifiConnected) {
-            mWifiState.iconId = wifiSignalIconId;
+            mWifiState.wifiBitmap = wifiBitmap;
             mWifiState.label = removeDoubleQuotes(enabledDesc);
             mWifiState.signalContentDescription = wifiSignalContentDescription;
         } else if (wifiNotConnected) {
@@ -511,25 +513,23 @@ class QuickSettingsModel implements BluetoothStateChangeCallback,
     // NetworkSignalChanged callback
     @Override
     public void onMobileDataSignalChanged(
-            boolean enabled, int mobileSignalIconId, String signalContentDescription,
-            int dataTypeIconId, boolean activityIn, boolean activityOut,
+            boolean enabled, Bitmap mobileSignalBitmap, String signalContentDescription,
+            Bitmap dataTypeBitmap, boolean activityIn, boolean activityOut,
             String dataContentDescription,String enabledDesc) {
         if (deviceHasMobileData()) {
             // TODO: If view is in awaiting state, disable
             Resources r = mContext.getResources();
-            mRSSIState.signalIconId = enabled && (mobileSignalIconId > 0)
-                    ? mobileSignalIconId
-                    : R.drawable.ic_qs_signal_no_signal;
-            mRSSIState.signalContentDescription = enabled && (mobileSignalIconId > 0)
+            mRSSIState.signalBitmap = enabled ? mobileSignalBitmap : null;
+            mRSSIState.signalContentDescription = enabled && (mobileSignalBitmap != null)
                     ? signalContentDescription
                     : r.getString(R.string.accessibility_no_signal);
-            mRSSIState.dataTypeIconId = enabled && (dataTypeIconId > 0) && !mWifiState.enabled
-                    ? dataTypeIconId
-                    : 0;
+            mRSSIState.dataTypeBitmap = enabled && (dataTypeBitmap != null) && !mWifiState.enabled
+                    ? dataTypeBitmap
+                    : null;
             mRSSIState.activityIn = enabled && activityIn;
             mRSSIState.activityOut = enabled && activityOut;
-            mRSSIState.dataContentDescription = enabled && (dataTypeIconId > 0) && !mWifiState.enabled
-                    ? dataContentDescription
+            mRSSIState.dataContentDescription = enabled && (dataTypeBitmap != null)
+                    && !mWifiState.enabled ? dataContentDescription
                     : r.getString(R.string.accessibility_no_data);
             mRSSIState.label = enabled
                     ? removeTrailingPeriod(enabledDesc)

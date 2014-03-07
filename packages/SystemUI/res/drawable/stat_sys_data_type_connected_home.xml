@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2014 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<level-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:maxLevel="1" android:drawable="@drawable/stat_sys_data_fully_connected_g"/>
+    <item android:maxLevel="2" android:drawable="@drawable/stat_sys_data_fully_connected_e"/>
+    <item android:maxLevel="3" android:drawable="@drawable/stat_sys_data_fully_connected_3g"/>
+    <item android:maxLevel="4" android:drawable="@drawable/stat_sys_data_fully_connected_1x"/>
+    <item android:maxLevel="5" android:drawable="@drawable/stat_sys_data_fully_connected_3g"/>
+    <item android:maxLevel="6" android:drawable="@drawable/stat_sys_data_fully_connected_3g"/>
+    <item android:maxLevel="7" android:drawable="@drawable/stat_sys_data_fully_connected_1x"/>
+    <item android:maxLevel="8" android:drawable="@drawable/stat_sys_data_fully_connected_h"/>
+    <item android:maxLevel="9" android:drawable="@drawable/stat_sys_data_fully_connected_h"/>
+    <item android:maxLevel="10" android:drawable="@drawable/stat_sys_data_fully_connected_h"/>
+    <item android:maxLevel="11" android:drawable="@drawable/stat_sys_data_fully_connected_h"/>
+    <item android:maxLevel="12" android:drawable="@drawable/stat_sys_data_fully_connected_3g"/>
+    <item android:maxLevel="13" android:drawable="@drawable/stat_sys_data_fully_connected_lte"/>
+    <item android:maxLevel="14" android:drawable="@drawable/stat_sys_data_fully_connected_3g"/>
+    <item android:maxLevel="15" android:drawable="@drawable/stat_sys_data_fully_connected_h_plus"/>
+    <item android:maxLevel="16" android:drawable="@drawable/stat_sys_data_fully_connected_g"/>
+    <item android:maxLevel="17" android:drawable="@drawable/stat_sys_data_fully_connected_3g"/>
+    <item android:maxLevel="18" android:drawable="@drawable/stat_sys_data_fully_connected_dc"/>
+</level-list>
