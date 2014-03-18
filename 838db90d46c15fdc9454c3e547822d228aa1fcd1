@@ -22,6 +22,30 @@
       "revId": "838db90d46c15fdc9454c3e547822d228aa1fcd1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dcdfd954_2d9a6411",
+        "filename": "core/java/android/widget/ProgressBar.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1218,
+      "author": {
+        "id": 1018229
+      },
+      "writtenOn": "2014-03-18T08:07:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ef15bdf4_6e2d3372",
+      "range": {
+        "startLine": 1213,
+        "startChar": 8,
+        "endLine": 1218,
+        "endChar": 9
+      },
+      "revId": "838db90d46c15fdc9454c3e547822d228aa1fcd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
