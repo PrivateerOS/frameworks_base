@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "99157331_b9af5f0e",
+        "filename": "core/jni/android_text_format_Time.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1032276
+      },
+      "writtenOn": "2014-03-26T14:51:28Z",
+      "side": 1,
+      "message": "nit: trailing space characters. About a dozen more visible in this file, audit all please.\n\n:s/  *$//",
+      "range": {
+        "startLine": 166,
+        "startChar": 1,
+        "endLine": 166,
+        "endChar": 4
+      },
+      "revId": "dce98e15dd073b7bc04699b6fc37e1898a19a2e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
