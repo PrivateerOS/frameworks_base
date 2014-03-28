@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f94bcf71_07b718ba",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1120,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-03-28T19:30:24Z",
+      "side": 1,
+      "message": "comment? looking at the old code, something like:\n\n// When set, all subsequent apps will be launched in safe mode.",
+      "range": {
+        "startLine": 1120,
+        "startChar": 4,
+        "endLine": 1120,
+        "endChar": 37
+      },
+      "revId": "340d8b0948f82b657a7e20cae96ce4a9d93b0405",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
