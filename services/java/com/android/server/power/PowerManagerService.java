@@ -1870,7 +1870,6 @@ public final class PowerManagerService extends IPowerManager.Stub
 
         synchronized (mLock) {
             if (!mBootCompleted) {
-                Slog.i(TAG, "Boot animation finished.");
                 handleBootCompletedLocked();
             }
         }
