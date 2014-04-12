@@ -699,11 +699,13 @@ public class Process {
      * already open, does nothing.  May block and retry.
      */
     private static ZygoteState openZygoteSocketIfNeeded(String abi) throws ZygoteStartFailedEx {
+        Log.e(LOG_TAG, "openZygoteSocketIfNeeded: " + abi);
         if (primaryZygoteState == null || primaryZygoteState.isClosed()) {
             primaryZygoteState = ZygoteState.connect(ZYGOTE_SOCKET, getNumTries(primaryZygoteState));
         }
 
         if (primaryZygoteState.matches(abi)) {
+            Log.e(LOG_TAG, "openZygoteSocketIfNeeded: " + abi);
             return primaryZygoteState;
         }
 

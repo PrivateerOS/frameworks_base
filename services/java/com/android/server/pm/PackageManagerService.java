@@ -1214,7 +1214,17 @@ public class PackageManagerService extends IPackageManager.Stub {
                     try {
                         if (dalvik.system.DexFile.isDexOptNeededInternal(lib, null, false)) {
                             alreadyDexOpted.add(lib);
-                            mInstaller.dexopt(lib, Process.SYSTEM_UID, true);
+
+                            // TODO: This isn't going to work. These "shared libraries"
+                            // are not native code, they're java libraries (ex. "javax.obex" ->
+                            // system@framework@javax.obex.jar@classes.dex). We'll need both 32
+                            // and 64 bit versions of these files. We should either change the
+                            // directory structure to /data/dalvik-cache/lib32/ or add stuff to
+                            // the filename.
+                            //
+                            // Changing the directory structure has the useful property that it's
+                            // easy to fiddle around with the class path to make it work.
+                            mInstaller.dexopt(lib, Process.SYSTEM_UID, true, "arm");
                             didDexOpt = true;
                         }
                     } catch (FileNotFoundException e) {
@@ -1247,7 +1257,7 @@ public class PackageManagerService extends IPackageManager.Stub {
                 for (int i=0; i<frameworkFiles.length; i++) {
                     File libPath = new File(frameworkDir, frameworkFiles[i]);
                     String path = libPath.getPath();
-                    // Skip the file if we alrady did it.
+                    // Skip the file if we already did it.
                     if (alreadyDexOpted.contains(path)) {
                         continue;
                     }
@@ -1257,7 +1267,10 @@ public class PackageManagerService extends IPackageManager.Stub {
                     }
                     try {
                         if (dalvik.system.DexFile.isDexOptNeededInternal(path, null, false)) {
-                            mInstaller.dexopt(path, Process.SYSTEM_UID, true);
+                            // TODO: These commands should use the most preferred abi (i.e
+                            // ro.product.cpu.abilist[0], which is either 32 or 64 bit. This
+                            // is being fudged here because 64 bit is still somewhat unstable.
+                            mInstaller.dexopt(path, Process.SYSTEM_UID, true, "arm");
                             didDexOpt = true;
                         }
                     } catch (FileNotFoundException e) {
@@ -4005,8 +4018,20 @@ public class PackageManagerService extends IPackageManager.Stub {
                     } else {
                         Log.i(TAG, "Running dexopt on: " + pkg.applicationInfo.packageName);
                         final int sharedGid = UserHandle.getSharedAppGid(pkg.applicationInfo.uid);
+
+                        // TODO: Fix default based on ro.cpu.abilist[0].
+                        String abi = "arm";
+                        if (pkg.applicationInfo.requiredCpuAbi != null) {
+                            abi = pkg.applicationInfo.requiredCpuAbi;
+                        } else {
+                            Log.w(TAG, "Package " + pkg.applicationInfo.packageName + " had no ABI preference.");
+                        }
+                        // TODO: Make this consistent across the platform.
+                        if (abi.equals("arm64-v8a")) {
+                            abi = "arm64";
+                        }
                         ret = mInstaller.dexopt(path, sharedGid, !isForwardLocked(pkg),
-                                                pkg.packageName);
+                                                pkg.packageName, abi);
                         pkg.mDidDexOpt = true;
                         performed = true;
                     }
