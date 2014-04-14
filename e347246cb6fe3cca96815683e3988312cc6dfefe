@@ -22,6 +22,30 @@
       "revId": "e347246cb6fe3cca96815683e3988312cc6dfefe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "39f3a71c_8717cca0",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-04-14T15:52:03Z",
+      "side": 1,
+      "message": "But that won\u0027t work :( waitpid( ) might return ECHILD if there are no children to wait for (after reaping one or more children in the loop above).\n\nWith a single zygote, we\u0027d never hit that condition because the system_server would always be around. With the dual zygote stack it\u0027s quite possible.\n\nI\u0027ll tweak this a bit.",
+      "parentUuid": "39f3a71c_c7df14bd",
+      "range": {
+        "startLine": 119,
+        "startChar": 23,
+        "endLine": 119,
+        "endChar": 24
+      },
+      "revId": "e347246cb6fe3cca96815683e3988312cc6dfefe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
