@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "59ee9b35_08046ba9",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1040300
+      },
+      "writtenOn": "2014-04-14T14:24:46Z",
+      "side": 1,
+      "message": "I\u0027m not sure this is correct - if waitpid returns \"0\" then there will be no errno set (according to man, returning \"0\" means the child hasn\u0027t yet changed state, not that there was an error).  What was the intention here?",
+      "range": {
+        "startLine": 121,
+        "startChar": 17,
+        "endLine": 121,
+        "endChar": 20
+      },
+      "revId": "486b834f9257606ff27e4285fa18a1623832aeb6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
