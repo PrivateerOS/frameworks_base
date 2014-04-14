@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "39f3a71c_c7df14bd",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1040300
+      },
+      "writtenOn": "2014-04-14T15:25:54Z",
+      "side": 1,
+      "message": "I would do:\nif (pid \u003c 0) {\n  ...\n} else if (num_reaped \u003d\u003d 0) {\n  ...\n}\n\nOtherwise we might miss a waitpid error if it occurs after a child was successfully reaped.",
+      "range": {
+        "startLine": 119,
+        "startChar": 23,
+        "endLine": 119,
+        "endChar": 24
+      },
+      "revId": "e347246cb6fe3cca96815683e3988312cc6dfefe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
