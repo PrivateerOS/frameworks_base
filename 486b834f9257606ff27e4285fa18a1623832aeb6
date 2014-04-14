@@ -22,6 +22,30 @@
       "revId": "486b834f9257606ff27e4285fa18a1623832aeb6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f9c3cfc8_a4b12279",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-04-14T14:35:48Z",
+      "side": 1,
+      "message": "Well, if we receive a SIGCHLD there has to be at least one child to reap.\n\nThough you\u0027re right that there should probably be a separate error message in the case where we received a SIGCHLD but no children changed state.",
+      "parentUuid": "59ee9b35_08046ba9",
+      "range": {
+        "startLine": 121,
+        "startChar": 17,
+        "endLine": 121,
+        "endChar": 20
+      },
+      "revId": "486b834f9257606ff27e4285fa18a1623832aeb6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
