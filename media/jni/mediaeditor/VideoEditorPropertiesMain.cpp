@@ -108,7 +108,7 @@ jobject videoEditProp_getProperties(
             "videoEditProp_getProperties()");
 
     // Add a text marker (the condition must always be true).
-    ADD_TEXT_MARKER_FUN(NULL != pEnv)
+    ADD_TEXT_MARKER_FUN(0x1 != reinterpret_cast<size_t>(pEnv))
 
     // Initialize the classes.
     videoEditPropClass_init(&initialized, (JNIEnv*)pEnv);
@@ -193,7 +193,7 @@ jobject videoEditProp_getProperties(
             if (gotten)
             {
                 // Add a code marker (the condition must always be true).
-                ADD_CODE_MARKER_FUN(NULL != pClipProperties)
+                ADD_CODE_MARKER_FUN(0x1 != reinterpret_cast<size_t>(pClipProperties))
 
                 // Log the API call.
                 VIDEOEDIT_LOG_API(
@@ -317,7 +317,7 @@ jobject videoEditProp_getProperties(
     pFile = M4OSA_NULL;
 
     // Add a text marker (the condition must always be true).
-    ADD_TEXT_MARKER_FUN(NULL != pEnv)
+    ADD_TEXT_MARKER_FUN(1 != reinterpret_cast<size_t>(pEnv))
 
     // Return the Properties object.
     return(properties);

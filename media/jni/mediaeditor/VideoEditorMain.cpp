@@ -438,7 +438,7 @@ static void jniPreviewProgressCallback (void* cookie, M4OSA_UInt32 msgType,
                                     M4VS, (M4OSA_Char*)"videoEdito JNI overlayFile");
             if (pContext->mOverlayFileName != NULL) {
                 strncpy (pContext->mOverlayFileName,
-                    (const char*)pContext->pEditSettings->\
+                    (const char*)pContext->pEditSettings->
                     Effects[overlayEffectIndex].xVSS.pFramingFilePath, overlayFileNameLen);
                 //Change the name to png file
                 extPos = strstr(pContext->mOverlayFileName, ".rgb");
@@ -1561,7 +1561,7 @@ videoEditor_populateSettings(
     M4OSA_Char* pTempChar = M4OSA_NULL;
 
     // Add a code marker (the condition must always be true).
-    ADD_CODE_MARKER_FUN(NULL != pEnv)
+    ADD_CODE_MARKER_FUN(1 != reinterpret_cast<size_t>(pEnv))
 
     // Validate the settings parameter.
     videoEditJava_checkAndThrowIllegalArgumentException(&needToBeLoaded, pEnv,
@@ -2198,7 +2198,7 @@ static jint videoEditor_getPixels(
 
 
     // Add a text marker (the condition must always be true).
-    ADD_TEXT_MARKER_FUN(NULL != env)
+    ADD_TEXT_MARKER_FUN(1 != reinterpret_cast<size_t>(env))
 
     const char *pString = env->GetStringUTFChars(path, NULL);
     if (pString == M4OSA_NULL) {
@@ -2538,7 +2538,7 @@ videoEditor_init(
     VIDEOEDIT_LOG_API(ANDROID_LOG_INFO, "VIDEO_EDITOR", "videoEditor_init()");
 
     // Add a text marker (the condition must always be true).
-    ADD_TEXT_MARKER_FUN(NULL != pEnv)
+    ADD_TEXT_MARKER_FUN(0x1 != reinterpret_cast<size_t>(pEnv))
 
     // Get the context.
     pContext = (ManualEditContext*)videoEditClasses_getContext(&initialized, pEnv, thiz);
@@ -2949,7 +2949,7 @@ videoEditor_loadSettings(
     VIDEOEDIT_LOG_API(ANDROID_LOG_INFO, "VIDEO_EDITOR", "videoEditor_loadSettings()");
 
     // Add a code marker (the condition must always be true).
-    ADD_CODE_MARKER_FUN(NULL != pEnv)
+    ADD_CODE_MARKER_FUN(0x1 != reinterpret_cast<size_t>(pEnv))
 
     // Get the context.
     pContext = (ManualEditContext*)videoEditClasses_getContext(&needToBeLoaded,
@@ -3124,7 +3124,7 @@ videoEditor_release(
     VIDEOEDIT_LOG_API(ANDROID_LOG_INFO, "VIDEO_EDITOR", "videoEditor_release()");
 
     // Add a text marker (the condition must always be true).
-    ADD_TEXT_MARKER_FUN(NULL != pEnv)
+    ADD_TEXT_MARKER_FUN(0x1 != reinterpret_cast<size_t>(pEnv))
 
     // Get the context.
     pContext = (ManualEditContext*)videoEditClasses_getContext(&released, pEnv, thiz);
@@ -3634,13 +3634,13 @@ jint JNI_OnLoad(
     VIDEOEDIT_LOG_FUNCTION(ANDROID_LOG_INFO, "VIDEO_EDITOR", "JNI_OnLoad()");
 
     // Add a text marker (the condition must always be true).
-    ADD_TEXT_MARKER_FUN(NULL != pVm)
+    ADD_TEXT_MARKER_FUN(0x1 != reinterpret_cast<size_t>(pVm))
 
     // Check the JNI version.
     if (pVm->GetEnv(&pEnv, JNI_VERSION_1_4) == JNI_OK)
     {
         // Add a code marker (the condition must always be true).
-        ADD_CODE_MARKER_FUN(NULL != pEnv)
+        ADD_CODE_MARKER_FUN(0x1 != reinterpret_cast<size_t>(pEnv))
 
         // Register the manual edit JNI methods.
         if (videoEditor_registerManualEditMethods((JNIEnv*)pEnv) == 0)
