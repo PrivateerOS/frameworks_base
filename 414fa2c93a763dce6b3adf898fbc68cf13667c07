@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c51d3f5e_7a72d1f9",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1045,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-04-17T08:08:13Z",
+      "side": 1,
+      "message": "I believe this is only other use of JNI_ABORT in the file where the held objects are written to. Every other one is just passing data from Java -\u003e Script.",
+      "revId": "414fa2c93a763dce6b3adf898fbc68cf13667c07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
