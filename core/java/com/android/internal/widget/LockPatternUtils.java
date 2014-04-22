@@ -782,6 +782,10 @@ public class LockPatternUtils {
         }
 
         final int patternSize = pattern.size();
+        if (patternSize == 0) {
+            return null;
+        }
+
         byte[] res = new byte[patternSize];
         for (int i = 0; i < patternSize; i++) {
             LockPatternView.Cell cell = pattern.get(i);
