@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6aec607a_6ad44bd0",
+        "filename": "core/java/android/content/pm/PackageParser.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3539,
+      "author": {
+        "id": 1000322
+      },
+      "writtenOn": "2014-04-30T19:55:36Z",
+      "side": 1,
+      "message": "Trailing ws",
+      "revId": "49fc52612cf93a14db0dd5c6cea55bd30fefc26e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6aec607a_aa8253ea",
+        "filename": "services/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4066,
+      "author": {
+        "id": 1000322
+      },
+      "writtenOn": "2014-04-30T19:55:36Z",
+      "side": 1,
+      "message": "trailing ws",
+      "range": {
+        "startLine": 4066,
+        "startChar": 14,
+        "endLine": 4066,
+        "endChar": 15
+      },
+      "revId": "49fc52612cf93a14db0dd5c6cea55bd30fefc26e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6aec607a_ea0dfbc5",
+        "filename": "services/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9218,
+      "author": {
+        "id": 1000322
+      },
+      "writtenOn": "2014-04-30T19:55:36Z",
+      "side": 1,
+      "message": "Hmm.  What are the implications of making this method now always pretend to succeed?  What happens if the movedex() fails, you rmdex() the new path, but are pretending that the move succeeded?",
+      "range": {
+        "startLine": 9218,
+        "startChar": 16,
+        "endLine": 9218,
+        "endChar": 30
+      },
+      "revId": "49fc52612cf93a14db0dd5c6cea55bd30fefc26e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
