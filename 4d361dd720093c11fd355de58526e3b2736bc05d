@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "6a346007_159eb6dc",
+        "filename": "services/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-05-06T21:29:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6a346007_0fc1840f",
+      "range": {
+        "startLine": 31,
+        "startChar": 14,
+        "endLine": 31,
+        "endChar": 24
+      },
+      "revId": "4d361dd720093c11fd355de58526e3b2736bc05d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8aba749a_cce9edcc",
         "filename": "services/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 4
@@ -71,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "8aba749a_b2465285",
+        "filename": "services/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 722,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-05-06T21:29:22Z",
+      "side": 1,
+      "message": "not in this class, I did see it in other services.",
+      "parentUuid": "8aba749a_cce9edcc",
+      "range": {
+        "startLine": 722,
+        "startChar": 12,
+        "endLine": 722,
+        "endChar": 57
+      },
+      "revId": "4d361dd720093c11fd355de58526e3b2736bc05d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6a346007_cffe7c17",
         "filename": "services/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 4
@@ -82,6 +130,30 @@
       "writtenOn": "2014-05-06T18:37:55Z",
       "side": 1,
       "message": "Hmm, this seems like it would write a lot. Could we move this up a level after the multiple calls to performDexOpt?",
+      "range": {
+        "startLine": 4177,
+        "startChar": 12,
+        "endLine": 4177,
+        "endChar": 34
+      },
+      "revId": "4d361dd720093c11fd355de58526e3b2736bc05d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2a3ee8ea_7c2bb00a",
+        "filename": "services/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4177,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-05-06T21:29:22Z",
+      "side": 1,
+      "message": "the write() call internally will decide if it should delay. by default it will only do it every 30 minutes.",
+      "parentUuid": "6a346007_cffe7c17",
       "range": {
         "startLine": 4177,
         "startChar": 12,
