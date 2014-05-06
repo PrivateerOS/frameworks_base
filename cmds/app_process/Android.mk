@@ -15,9 +15,13 @@ LOCAL_SHARED_LIBRARIES := \
 
 LOCAL_MODULE:= app_process
 LOCAL_MULTILIB := both
-LOCAL_MODULE_STEM_32 := app_process
+LOCAL_MODULE_STEM_32 := app_process32
 LOCAL_MODULE_STEM_64 := app_process64
 include $(BUILD_EXECUTABLE)
+
+# only create symlink for 64bit target.
+# for 32 bit target keep the old behavior.
+include  $(BUILD_SYSTEM)/executable_prefer_symlink.mk
 
 # Build a variant of app_process binary linked with ASan runtime.
 # ARM-only at the moment.
