@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6a346007_b1a395a2",
+        "filename": "core/java/android/database/CursorWindow.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1023049
+      },
+      "writtenOn": "2014-05-07T10:19:46Z",
+      "side": 1,
+      "message": "As we used the runtime overlay feature for framework res. And we found the overlay res couldn\u0027t be enable when the phone first boot after flash if the res used in the system services.\n\nAnd after checking the code, I found the root cause is the CursorWindow will init the static member to use the system resource, so it will try to create the idmap for framework res. But the zygote will drop root perms while running static initializers when preload the classes. Then it will lead to permission denied when create the idmap caused current gid is “UNPRIVILEGED_GID” and uid is “UNPRIVILEGED_UID” which defined by zygote. As the result, all the system service will use the error asset to load the resource but not the resource which contains the runtime overlay asset.",
+      "revId": "3e8555b2e132ec2721044f5e9d148f3489c57746",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
