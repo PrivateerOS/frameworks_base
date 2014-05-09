@@ -234,7 +234,6 @@ public class EthernetDataTracker extends BaseNetworkStateTracker {
                     NetworkUtils.stopDhcp(mIface);
 
                     reconnect();
-                    break;
                 }
             }
         } catch (RemoteException e) {
