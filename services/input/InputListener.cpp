@@ -21,8 +21,66 @@
 #include "InputListener.h"
 
 #include <cutils/log.h>
+#include <dlfcn.h>
 
 namespace android {
+
+// --- Event Processing ---
+
+typedef int (*EventProcessingInit)();
+typedef int (*EventProcessingFini)();
+typedef bool (*EventProcessing)(nsecs_t eventTime, int32_t deviceId,
+                                uint32_t source, uint32_t policyFlags,
+                                int32_t action, int32_t flags,
+                                int32_t metaState, int32_t buttonState,
+                                int32_t edgeFlags, int32_t displayId,
+                                uint32_t pointerCount,
+                                PointerProperties* pointerProperties,
+                                PointerCoords* pointerCoords,
+                                float xPrecision, float yPrecision,
+                                nsecs_t downTime);
+static void* event_processing_handle = NULL;
+EventProcessing event_processing = NULL;
+
+/*  Initializes event processing module. */
+static void event_processing_init_impl() {
+    const char* so_name = "/vendor/lib/libeventprocessing.so";
+    event_processing_handle = event_processing_handle ?
+            event_processing_handle : dlopen(so_name, RTLD_LAZY);
+    if (event_processing_handle == NULL) {
+        ALOGE("Missing module %s required for event processing: %s",
+              so_name, dlerror());
+        return;
+    }
+    // Initialize event processing in the loaded module.
+    EventProcessingInit initialize = reinterpret_cast<EventProcessingInit>(
+            dlsym(event_processing_handle, "event_processing_initialize"));
+    if (initialize == NULL) {
+        ALOGE("Initialization routine is not found in %s\n", so_name);
+        dlclose(event_processing_handle);
+        return;
+    }
+    if (initialize() == -1) {
+        dlclose(event_processing_handle);
+        return;
+    }
+
+    event_processing = reinterpret_cast<EventProcessing>(
+            dlsym(event_processing_handle, "event_processing"));
+    if (event_processing == NULL) {
+        ALOGE("dlsym(\"event_processing\") failed");
+    }
+}
+
+static void event_processing_fini_impl() {
+    if (event_processing_handle != NULL) {
+        EventProcessingFini finalize = reinterpret_cast<EventProcessingFini>(
+                dlsym(event_processing_handle, "event_processing_finalize"));
+        if (finalize != NULL) {
+            finalize();
+        }
+    }
+}
 
 // --- NotifyConfigurationChangedArgs ---
 
@@ -138,6 +196,7 @@ void NotifyDeviceResetArgs::notify(const sp<InputListenerInterface>& listener) c
 
 QueuedInputListener::QueuedInputListener(const sp<InputListenerInterface>& innerListener) :
         mInnerListener(innerListener) {
+    event_processing_init_impl();
 }
 
 QueuedInputListener::~QueuedInputListener() {
@@ -145,6 +204,7 @@ QueuedInputListener::~QueuedInputListener() {
     for (size_t i = 0; i < count; i++) {
         delete mArgsQueue[i];
     }
+    event_processing_fini_impl();
 }
 
 void QueuedInputListener::notifyConfigurationChanged(
@@ -157,7 +217,22 @@ void QueuedInputListener::notifyKey(const NotifyKeyArgs* args) {
 }
 
 void QueuedInputListener::notifyMotion(const NotifyMotionArgs* args) {
-    mArgsQueue.push(new NotifyMotionArgs(*args));
+    if (event_processing == NULL) {
+        mArgsQueue.push(new NotifyMotionArgs(*args));
+    } else {
+        NotifyMotionArgs* new_args = new NotifyMotionArgs(*args);
+        if (event_processing(new_args->eventTime, new_args->deviceId,
+                             new_args->source, new_args->policyFlags,
+                             new_args->action, new_args->flags,
+                             new_args->metaState, new_args->buttonState,
+                             new_args->edgeFlags, new_args->displayId,
+                             new_args->pointerCount,
+                             new_args->pointerProperties,
+                             new_args->pointerCoords, new_args->xPrecision,
+                             new_args->yPrecision, new_args->downTime)) {
+            mArgsQueue.push(new_args);
+        }
+    }
 }
 
 void QueuedInputListener::notifySwitch(const NotifySwitchArgs* args) {
