@@ -26,6 +26,7 @@ LOCAL_PACKAGE_NAME := PacProcessor
 LOCAL_CERTIFICATE := platform
 
 LOCAL_JNI_SHARED_LIBRARIES := libjni_pacprocessor
+LOCAL_MULTILIB := 32
 
 include $(BUILD_PACKAGE)
 
