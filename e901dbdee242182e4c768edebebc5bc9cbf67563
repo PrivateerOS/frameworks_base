@@ -16,6 +16,24 @@
       "revId": "e901dbdee242182e4c768edebebc5bc9cbf67563",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2a58a819_b840386c",
+        "filename": "core/java/android/ddm/DdmHandleHello.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1029223
+      },
+      "writtenOn": "2014-05-22T12:32:19Z",
+      "side": 1,
+      "message": "Just wanted to guard against that in any case.",
+      "parentUuid": "2a58a819_58282ce9",
+      "revId": "e901dbdee242182e4c768edebebc5bc9cbf67563",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
