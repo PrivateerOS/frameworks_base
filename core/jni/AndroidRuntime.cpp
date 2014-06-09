@@ -871,6 +871,16 @@ int AndroidRuntime::startVm(JavaVM** pJavaVM, JNIEnv** pEnv)
             opt.optionString = profile_top_k_change_threshold;
             mOptions.add(opt);
         }
+
+        // Type of profile data. 0: method signature only (default), 1: method signature with dex pc
+        property_get("dalvik.vm.profiler.type", propBuf, "0");
+        if (propBuf[0] == '0') {
+            opt.optionString = "-Xprofile-type:method";
+            mOptions.add(opt);
+        } else if (propBuf[0] == '1') {
+            opt.optionString = "-Xprofile-type:dexpc";
+            mOptions.add(opt);
+        }
     }
 
     initArgs.version = JNI_VERSION_1_4;
