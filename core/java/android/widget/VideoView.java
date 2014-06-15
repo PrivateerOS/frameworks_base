@@ -412,6 +412,7 @@ public class VideoView extends SurfaceView
             } else {
                 mCanPause = mCanSeekBack = mCanSeekForward = true;
             }
+            data.recycleParcel();
 
             if (mOnPreparedListener != null) {
                 mOnPreparedListener.onPrepared(mMediaPlayer);
