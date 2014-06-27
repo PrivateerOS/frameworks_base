@@ -10757,6 +10757,11 @@ public class View implements Drawable.Callback, KeyEvent.Callback,
 
         if (isHorizontalScrollBarEnabled() || isVerticalScrollBarEnabled()) {
 
+            // not start fadeOut animation if no scrollBar need to be drawn
+            if (!scrollCache.scrollBar.needDraw()) {
+                return false;
+            }
+
             if (invalidate) {
                 // Invalidate to show the scrollbars
                 postInvalidateOnAnimation();
