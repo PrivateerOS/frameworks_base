@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e474097d_0acd67f8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1004277
+      },
+      "writtenOn": "2014-07-08T00:34:59Z",
+      "side": 1,
+      "message": "\"Bug: nnnn\" should go in last paragraph with \"Change-Id:\" etc.",
+      "range": {
+        "startLine": 12,
+        "startChar": 13,
+        "endLine": 12,
+        "endChar": 13
+      },
+      "revId": "a484f59d233f74dda8b43e1c8833c3d67f898dee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e474097d_2ab22384",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1004277
+      },
+      "writtenOn": "2014-07-08T00:34:59Z",
+      "side": 1,
+      "message": "Signed-off-by is a Linux kernel convention, probably also OK to put here unless others object.",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 52
+      },
+      "revId": "a484f59d233f74dda8b43e1c8833c3d67f898dee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
