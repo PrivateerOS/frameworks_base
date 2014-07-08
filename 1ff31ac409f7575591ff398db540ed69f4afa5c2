@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e4224989_e59696c3",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-07-08T22:05:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2431c1d1_2ab23feb",
+      "range": {
+        "startLine": 440,
+        "startChar": 30,
+        "endLine": 440,
+        "endChar": 33
+      },
+      "revId": "1ff31ac409f7575591ff398db540ed69f4afa5c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "442cf57a_aefac353",
         "filename": "core/jni/AndroidRuntime.cpp",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2014-07-08T18:46:02Z",
       "side": 1,
       "message": "\"is\"?",
+      "range": {
+        "startLine": 472,
+        "startChar": 67,
+        "endLine": 472,
+        "endChar": 69
+      },
+      "revId": "1ff31ac409f7575591ff398db540ed69f4afa5c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a4c051c0_d81d19f8",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-07-08T22:05:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "442cf57a_aefac353",
       "range": {
         "startLine": 472,
         "startChar": 67,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "e43969b5_221334ed",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 686,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-07-08T22:05:19Z",
+      "side": 1,
+      "message": "fixed the whole file",
+      "parentUuid": "2431c1d1_ca936344",
+      "range": {
+        "startLine": 686,
+        "startChar": 100,
+        "endLine": 686,
+        "endChar": 118
+      },
+      "revId": "1ff31ac409f7575591ff398db540ed69f4afa5c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2431c1d1_4a88530e",
         "filename": "core/jni/AndroidRuntime.cpp",
         "patchSetId": 1
@@ -82,6 +154,30 @@
       "writtenOn": "2014-07-08T18:46:02Z",
       "side": 1,
       "message": "Should we get all libart stuff together, seeing as we don\u0027t seem to have profiler stuff for Dalvik. Maybe just put the locale code above below?\n\nBTW, is the conditional still necessary, actually?",
+      "range": {
+        "startLine": 810,
+        "startChar": 4,
+        "endLine": 810,
+        "endChar": 17
+      },
+      "revId": "1ff31ac409f7575591ff398db540ed69f4afa5c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4224989_88aa57a7",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 810,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-07-08T22:05:19Z",
+      "side": 1,
+      "message": "I\u0027m doing dalvik removal later separately.",
+      "parentUuid": "2431c1d1_4a88530e",
       "range": {
         "startLine": 810,
         "startChar": 4,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "e4224989_a8af13b6",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 845,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-07-08T22:05:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e474097d_c1c1956a",
+      "range": {
+        "startLine": 845,
+        "startChar": 100,
+        "endLine": 845,
+        "endChar": 126
+      },
+      "revId": "1ff31ac409f7575591ff398db540ed69f4afa5c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2431c1d1_0a7e5b36",
         "filename": "core/jni/AndroidRuntime.cpp",
         "patchSetId": 1
@@ -128,6 +248,30 @@
       "writtenOn": "2014-07-08T18:46:02Z",
       "side": 1,
       "message": "Long line.",
+      "range": {
+        "startLine": 851,
+        "startChar": 100,
+        "endLine": 851,
+        "endChar": 116
+      },
+      "revId": "1ff31ac409f7575591ff398db540ed69f4afa5c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a4c051c0_b8e65d7b",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 851,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2014-07-08T22:05:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2431c1d1_0a7e5b36",
       "range": {
         "startLine": 851,
         "startChar": 100,
