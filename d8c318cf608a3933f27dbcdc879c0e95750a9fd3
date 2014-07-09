@@ -331,6 +331,30 @@
       "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a46e91ae_d07a3dfe",
+        "filename": "core/java/com/android/internal/inputmethod/InputMethodUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2014-07-09T14:29:19Z",
+      "side": 1,
+      "message": "Oh, right. I somehow overlooked getLanguage()s. Sorry for the fuss. The new condition looks OK to me.",
+      "parentUuid": "043d9d9e_bdf2ebbc",
+      "range": {
+        "startLine": 288,
+        "startChar": 15,
+        "endLine": 288,
+        "endChar": 62
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
