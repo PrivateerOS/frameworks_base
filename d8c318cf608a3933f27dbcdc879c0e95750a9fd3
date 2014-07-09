@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "84642dc9_e963e121",
+        "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2014-07-09T14:03:54Z",
+      "side": 1,
+      "message": "Oh, I see. Yes, it can\u0027t be changed.",
+      "parentUuid": "043d9d9e_fde2b33d",
+      "range": {
+        "startLine": 331,
+        "startChar": 18,
+        "endLine": 331,
+        "endChar": 27
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6469f9a1_aef56b68",
         "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
         "patchSetId": 2
@@ -96,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "84642dc9_294eb9a4",
+        "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2014-07-09T14:03:54Z",
+      "side": 1,
+      "message": "I\u0027m not a big fan of \"StructuredLocale\" though. How about getLocaleClass()?",
+      "parentUuid": "c498e5f7_76ec10de",
+      "range": {
+        "startLine": 340,
+        "startChar": 18,
+        "endLine": 340,
+        "endChar": 37
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "84642dc9_099735c1",
         "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
         "patchSetId": 2
@@ -107,6 +155,30 @@
       "writtenOn": "2014-07-09T11:43:37Z",
       "side": 1,
       "message": "Should this be forLocale() because this method doesn\u0027t return a String?",
+      "range": {
+        "startLine": 526,
+        "startChar": 26,
+        "endLine": 526,
+        "endChar": 38
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a46e91ae_10c75524",
+        "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 526,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2014-07-09T14:03:54Z",
+      "side": 1,
+      "message": "As this is class is not the Locale class, I think it\u0027s not obvious that forLocaleXXX() of this class returns a Locale. I think the original method name constructLocaleFromString() was OK. Can you revert to the original method name?",
+      "parentUuid": "84642dc9_099735c1",
       "range": {
         "startLine": 526,
         "startChar": 26,
@@ -154,6 +226,30 @@
       "side": 1,
       "message": "What is the subtle behaviour you want ? I can rewrite the check as you suggest.",
       "parentUuid": "a46e91ae_b00221d5",
+      "range": {
+        "startLine": 288,
+        "startChar": 15,
+        "endLine": 288,
+        "endChar": 62
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a46e91ae_708329b5",
+        "filename": "core/java/com/android/internal/inputmethod/InputMethodUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2014-07-09T14:03:54Z",
+      "side": 1,
+      "message": "The original if-condition returns true with, for instance, systemLocale\u003d\"en_US\" and locale\u003d\"en\". But, with the new condition, it\u0027d return false that is not acceptable here.",
+      "parentUuid": "445eb5fe_d2232443",
       "range": {
         "startLine": 288,
         "startChar": 15,
