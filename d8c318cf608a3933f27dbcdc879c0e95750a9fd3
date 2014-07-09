@@ -144,6 +144,30 @@
     },
     {
       "key": {
+        "uuid": "c498e5f7_b6913801",
+        "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-07-09T14:08:40Z",
+      "side": 1,
+      "message": "Sounds fine.",
+      "parentUuid": "84642dc9_294eb9a4",
+      "range": {
+        "startLine": 340,
+        "startChar": 18,
+        "endLine": 340,
+        "endChar": 37
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "84642dc9_099735c1",
         "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
         "patchSetId": 2
@@ -179,6 +203,30 @@
       "side": 1,
       "message": "As this is class is not the Locale class, I think it\u0027s not obvious that forLocaleXXX() of this class returns a Locale. I think the original method name constructLocaleFromString() was OK. Can you revert to the original method name?",
       "parentUuid": "84642dc9_099735c1",
+      "range": {
+        "startLine": 526,
+        "startChar": 26,
+        "endLine": 526,
+        "endChar": 38
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "043d9d9e_9ded2fe2",
+        "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 526,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-07-09T14:08:40Z",
+      "side": 1,
+      "message": "you\u0027re right. I\u0027m not sure why I changed this to begin with.",
+      "parentUuid": "a46e91ae_10c75524",
       "range": {
         "startLine": 526,
         "startChar": 26,
@@ -250,6 +298,30 @@
       "side": 1,
       "message": "The original if-condition returns true with, for instance, systemLocale\u003d\"en_US\" and locale\u003d\"en\". But, with the new condition, it\u0027d return false that is not acceptable here.",
       "parentUuid": "445eb5fe_d2232443",
+      "range": {
+        "startLine": 288,
+        "startChar": 15,
+        "endLine": 288,
+        "endChar": 62
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "043d9d9e_bdf2ebbc",
+        "filename": "core/java/com/android/internal/inputmethod/InputMethodUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-07-09T14:08:40Z",
+      "side": 1,
+      "message": "I don\u0027t see how it returns false : that condition becomes\n\n\"en\".equals(\"en\") \u0026\u0026 \"en-US\".startsWith(\"en\") which will still be true.\n\nWhat I\u0027m trying to do is prevent that test from spuriously passing for 3 letter language codes, for example systemLocale \u003d\u003d \"fil\" (filipino) and locale \u003d\u003d \"fi\" (finish).",
+      "parentUuid": "a46e91ae_708329b5",
       "range": {
         "startLine": 288,
         "startChar": 15,
