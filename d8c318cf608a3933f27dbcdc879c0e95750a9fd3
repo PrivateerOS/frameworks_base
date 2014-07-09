@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "043d9d9e_fde2b33d",
+        "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-07-09T11:47:52Z",
+      "side": 1,
+      "message": "I can\u0027t change this. It\u0027s public API.",
+      "parentUuid": "a46e91ae_900525e1",
+      "range": {
+        "startLine": 331,
+        "startChar": 18,
+        "endLine": 331,
+        "endChar": 27
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6469f9a1_aef56b68",
         "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2014-07-09T11:43:37Z",
       "side": 1,
       "message": ".. and this should be getLocale().",
+      "range": {
+        "startLine": 340,
+        "startChar": 18,
+        "endLine": 340,
+        "endChar": 37
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c498e5f7_76ec10de",
+        "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-07-09T11:47:52Z",
+      "side": 1,
+      "message": "As above.",
+      "parentUuid": "6469f9a1_aef56b68",
       "range": {
         "startLine": 340,
         "startChar": 18,
@@ -82,6 +130,30 @@
       "writtenOn": "2014-07-09T11:43:37Z",
       "side": 1,
       "message": "Looks like the change of the line 298 breaks the behavior mentioned in this comment. This logic is subtle, but pretty important to have IMF work correctly. Can you make sure this CL preserves the current behavior?",
+      "range": {
+        "startLine": 288,
+        "startChar": 15,
+        "endLine": 288,
+        "endChar": 62
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "445eb5fe_d2232443",
+        "filename": "core/java/com/android/internal/inputmethod/InputMethodUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-07-09T11:47:52Z",
+      "side": 1,
+      "message": "What is the subtle behaviour you want ? I can rewrite the check as you suggest.",
+      "parentUuid": "a46e91ae_b00221d5",
       "range": {
         "startLine": 288,
         "startChar": 15,
