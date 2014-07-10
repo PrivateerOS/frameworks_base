@@ -168,6 +168,30 @@
     },
     {
       "key": {
+        "uuid": "993578d4_526394e5",
+        "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-07-10T07:48:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c498e5f7_b6913801",
+      "range": {
+        "startLine": 340,
+        "startChar": 18,
+        "endLine": 340,
+        "endChar": 37
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "84642dc9_099735c1",
         "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
         "patchSetId": 2
@@ -227,6 +251,30 @@
       "side": 1,
       "message": "you\u0027re right. I\u0027m not sure why I changed this to begin with.",
       "parentUuid": "a46e91ae_10c75524",
+      "range": {
+        "startLine": 526,
+        "startChar": 26,
+        "endLine": 526,
+        "endChar": 38
+      },
+      "revId": "d8c318cf608a3933f27dbcdc879c0e95750a9fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "993578d4_125d0c26",
+        "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 526,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-07-10T07:48:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "043d9d9e_9ded2fe2",
       "range": {
         "startLine": 526,
         "startChar": 26,
