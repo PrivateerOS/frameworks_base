@@ -9310,6 +9310,8 @@ public class WindowManagerService extends IWindowManager.Stub
                 win.mOrientationChanging = false;
                 win.mLastFreezeDuration = (int)(SystemClock.elapsedRealtime()
                         - mDisplayFreezeTime);
+                Slog.w(TAG, "Failed to report 'resized' to the client of " + win + ", removing this window.");
+                mPendingRemove.add(win);
             }
             mResizingWindows.remove(i);
         }
