@@ -2,6 +2,40 @@
   "comments": [
     {
       "key": {
+        "uuid": "d9e8d0cd_51ff9ecc",
+        "filename": "core/jni/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1048188
+      },
+      "writtenOn": "2014-07-15T21:06:23Z",
+      "side": 1,
+      "message": "This change is going away...",
+      "revId": "b60fd974c5fda2033509f521d4ba5f0c9e3bc3c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99cbb865_378daa27",
+        "filename": "core/jni/android_app_NativeActivity.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1048188
+      },
+      "writtenOn": "2014-07-15T21:06:23Z",
+      "side": 1,
+      "message": "Changes to this file superseded by 101107",
+      "revId": "b60fd974c5fda2033509f521d4ba5f0c9e3bc3c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f9dbd436_2012c4c0",
         "filename": "services/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 3
@@ -13,6 +47,24 @@
       "writtenOn": "2014-07-15T18:10:18Z",
       "side": 1,
       "message": "I thought we discussed that no PackageManager hooks were required for the initial version, correct?",
+      "revId": "b60fd974c5fda2033509f521d4ba5f0c9e3bc3c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d9e8d0cd_51d87e8f",
+        "filename": "services/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5139,
+      "author": {
+        "id": 1048188
+      },
+      "writtenOn": "2014-07-15T21:06:23Z",
+      "side": 1,
+      "message": "Yes, we are working on the new design proposal.  It looks like we will be able to remove the hooks from this file.",
+      "parentUuid": "f9dbd436_2012c4c0",
       "revId": "b60fd974c5fda2033509f521d4ba5f0c9e3bc3c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
