@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f9dbd436_2012c4c0",
+        "filename": "services/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5139,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2014-07-15T18:10:18Z",
+      "side": 1,
+      "message": "I thought we discussed that no PackageManager hooks were required for the initial version, correct?",
+      "revId": "b60fd974c5fda2033509f521d4ba5f0c9e3bc3c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
