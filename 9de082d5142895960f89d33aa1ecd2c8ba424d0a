@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "763a93c6_e523de08",
+        "filename": "core/java/com/android/internal/widget/LockPatternUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 787,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2014-07-30T23:25:42Z",
+      "side": 1,
+      "message": "I\u0027d prefer adding it to the first statement:\n\nif (pattern \u003d\u003d null || pattern.size() \u003d 0) {\n    return null;\n}",
+      "range": {
+        "startLine": 785,
+        "startChar": 8,
+        "endLine": 787,
+        "endChar": 9
+      },
+      "revId": "9de082d5142895960f89d33aa1ecd2c8ba424d0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
