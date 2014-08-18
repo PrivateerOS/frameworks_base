@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f3f77545_e0d87c03",
+        "filename": "core/jni/com_android_internal_content_NativeBridgeHelper.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1010118
+      },
+      "writtenOn": "2014-08-18T18:42:19Z",
+      "side": 1,
+      "message": "where are ABI ints described? They sound fantastically brittle.",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 79
+      },
+      "revId": "04d4a92636334164fb3bd6b8b1ed57ffcbd84073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
