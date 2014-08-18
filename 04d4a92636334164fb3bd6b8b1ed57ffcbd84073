@@ -22,6 +22,30 @@
       "revId": "04d4a92636334164fb3bd6b8b1ed57ffcbd84073",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "13fb2935_e1e3e0a9",
+        "filename": "core/jni/com_android_internal_content_NativeBridgeHelper.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-08-18T19:36:08Z",
+      "side": 1,
+      "message": "Yeah.\n\nIn other places where they\u0027re used in the PM, the function receives an array of String[] containing a set of ABIs and returns an index into that array. Without that, it seems a bit odd. \n\nWell, not just odd - it plain won\u0027t work because the ABI selection functions get passed different lists of ABIs, even on the same device.",
+      "parentUuid": "f3f77545_e0d87c03",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 79
+      },
+      "revId": "04d4a92636334164fb3bd6b8b1ed57ffcbd84073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
