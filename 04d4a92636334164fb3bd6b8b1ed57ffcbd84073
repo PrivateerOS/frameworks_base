@@ -46,6 +46,30 @@
       "revId": "04d4a92636334164fb3bd6b8b1ed57ffcbd84073",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "933559d4_ec0aa7b3",
+        "filename": "core/jni/com_android_internal_content_NativeBridgeHelper.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1048188
+      },
+      "writtenOn": "2014-08-19T07:04:34Z",
+      "side": 1,
+      "message": "See NativeLibraryHelper.java.  Search for method findSupportedAbi.  That file is also modified in this CL.",
+      "parentUuid": "f3f77545_e0d87c03",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 79
+      },
+      "revId": "04d4a92636334164fb3bd6b8b1ed57ffcbd84073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
