@@ -2211,7 +2211,7 @@ final class ActivityStack {
             ActivityRecord next = topRunningActivityLocked(null);
             if (next != r) {
                 final TaskRecord task = r.task;
-                if (r.frontOfTask && task == topTask() && task.mOnTopOfHome) {
+                if (r.frontOfTask && task.mOnTopOfHome) {
                     mStackSupervisor.moveHomeToTop();
                 }
             }
