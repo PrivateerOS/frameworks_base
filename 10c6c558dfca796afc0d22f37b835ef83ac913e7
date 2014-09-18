@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "10479fed_85d7e182",
+        "filename": "libs/hwui/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-18T07:52:40Z",
+      "side": 1,
+      "message": "Are these mismatches in the skia headers or is it fw/base that uses struct vs. class? If it is in fw/base, let\u0027s just clean it up here. I think of turning off warnings as a last resort, if we can\u0027t actually fix the underlying code (i.e. requires extensive changes to a third-party project that we can\u0027t upstream/rebase easily). Anything not in external deserves at least an attempt to make the code better.",
+      "revId": "10c6c558dfca796afc0d22f37b835ef83ac913e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10479fed_a5abfd0a",
+        "filename": "libs/hwui/OpenGLRenderer.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 2244,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-18T07:52:40Z",
+      "side": 1,
+      "message": "ColorTextureVertex* vertex \u003d meshVector.editArray();\n\nThen you can delete the following line, since \"mesh\" is unused.",
+      "revId": "10c6c558dfca796afc0d22f37b835ef83ac913e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
