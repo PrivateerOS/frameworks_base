@@ -957,6 +957,7 @@ class TouchExplorer implements EventStreamTransformation {
      */
     private void sendMotionEvent(MotionEvent prototype, int action, int pointerIdBits,
             int policyFlags) {
+        try {
         prototype.setAction(action);
 
         MotionEvent event = null;
@@ -1000,6 +1001,10 @@ class TouchExplorer implements EventStreamTransformation {
 
         if (event != prototype) {
             event.recycle();
+        }
+        } catch (Exception e) {
+            // do nothing
+            Slog.w(LOG_TAG, "sendMotionEvent(action:" + action + ", pointerIdBits:" + pointerIdBits + ") : " + e.getMessage());
         }
     }
 
