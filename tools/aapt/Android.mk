@@ -67,6 +67,7 @@ else
 endif
 
 LOCAL_MODULE := aapt
+LOCAL_ADDRESS_SANITIZER := true
 
 include $(BUILD_HOST_EXECUTABLE)
 
