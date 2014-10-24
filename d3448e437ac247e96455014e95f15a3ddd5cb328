@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "956b82dc_4b15e530",
+        "filename": "libs/hwui/OpenGLRenderer.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 2242,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-10-24T22:59:41Z",
+      "side": 1,
+      "message": "Do we need this TODO now? What does unique_ptr improve in this case? We need to allocate storage as well, so a local variable is preferable.",
+      "range": {
+        "startLine": 2242,
+        "startChar": 43,
+        "endLine": 2242,
+        "endChar": 45
+      },
+      "revId": "d3448e437ac247e96455014e95f15a3ddd5cb328",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
