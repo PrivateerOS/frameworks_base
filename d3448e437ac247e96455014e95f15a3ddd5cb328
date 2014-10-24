@@ -22,6 +22,30 @@
       "revId": "d3448e437ac247e96455014e95f15a3ddd5cb328",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d5d6dada_973c6cb7",
+        "filename": "libs/hwui/OpenGLRenderer.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 2242,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2014-10-24T23:09:22Z",
+      "side": 1,
+      "message": "I copied this part of change from Google internal master.\nI hope this will be easier to merge in case this one is pushed into AOSP before L release source.",
+      "parentUuid": "956b82dc_4b15e530",
+      "range": {
+        "startLine": 2242,
+        "startChar": 43,
+        "endLine": 2242,
+        "endChar": 45
+      },
+      "revId": "d3448e437ac247e96455014e95f15a3ddd5cb328",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
