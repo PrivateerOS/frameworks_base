@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "5594aafe_b7b5f8f4",
+        "filename": "libs/hwui/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2014-10-24T22:49:19Z",
+      "side": 1,
+      "message": "Agree, cleaned up the mismatched tags in patch set 5.",
+      "parentUuid": "10479fed_85d7e182",
+      "revId": "10c6c558dfca796afc0d22f37b835ef83ac913e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "10479fed_a5abfd0a",
         "filename": "libs/hwui/OpenGLRenderer.cpp",
         "patchSetId": 4
@@ -30,6 +48,24 @@
       "writtenOn": "2014-09-18T07:52:40Z",
       "side": 1,
       "message": "ColorTextureVertex* vertex \u003d meshVector.editArray();\n\nThen you can delete the following line, since \"mesh\" is unused.",
+      "revId": "10c6c558dfca796afc0d22f37b835ef83ac913e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "75244ea4_e0f4eb68",
+        "filename": "libs/hwui/OpenGLRenderer.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 2244,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2014-10-24T22:49:19Z",
+      "side": 1,
+      "message": "mesh is still used at L2332.\nWe cannot change much here, but this could be completed replaced by L release.",
+      "parentUuid": "10479fed_a5abfd0a",
       "revId": "10c6c558dfca796afc0d22f37b835ef83ac913e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
