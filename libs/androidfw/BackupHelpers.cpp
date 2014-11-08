@@ -555,7 +555,11 @@ int write_tarfile(const String8& packageName, const String8& domain,
     snprintf(buf + 124, 12, "%011llo", (isdir) ? 0LL : s.st_size);
 
     // [ 136 :  12 ] last mod time as a UTC time_t
+#if !defined(__mips__)
     snprintf(buf + 136, 12, "%0lo", s.st_mtime);
+#else
+    snprintf(buf + 136, 12, "%0o", s.st_mtime);
+#endif
 
     // [ 156 :   1 ] link/file type
     uint8_t type;
