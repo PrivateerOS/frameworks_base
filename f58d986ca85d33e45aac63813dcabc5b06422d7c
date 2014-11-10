@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a4c838a_ab448a11",
+        "filename": "tools/aidl/aidl.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-11-10T23:37:45Z",
+      "side": 1,
+      "message": "comments should be indented like code.\n\n(also, this isn\u0027t strictly true. the Mac has file systems that are case sensitive, and Linux has file systems that aren\u0027t. i\u0027d be tempted to just say nothing. this really doesn\u0027t mean anything other than \"aidl assumes case-insensitivity on Mac OS and Windows\", which isn\u0027t very informative.)",
+      "revId": "f58d986ca85d33e45aac63813dcabc5b06422d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
