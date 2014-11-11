@@ -42,11 +42,25 @@ once you download them.</p>
 
 <dl>
   <dt>SDK Tools</dt>
-  <dd><strong>Required.</strong> Your new SDK installation already has the latest version. Make sure
-you keep this up to date.</dd>
+  <dd>
+  <strong>Required.</strong> Your new SDK installation already has the latest version. Make sure
+  you keep this up to date.
+  <p>This package contains tools needed when creating Android apps, like the
+  emulator, ddms and SDK manager itself. You can find these tools in the <code>tools</code>
+  directory within the SDK.</p>
+  </dd>
   <dt>SDK Platform-tools</dt>
   <dd><strong>Required.</strong> You must install this package when you install the SDK for
-the first time.</dd>
+  the first time.
+  <p>Contains tools for interacting with devices, like adb or fastboot. You can find these tools in
+  the <code>platform-tools</code> directory within the SDK.</p>
+  </dd>
+  <dt>SDK Build-tools</dt>
+  <dd><strong>Required.</strong> Make sure you keep this up to date.
+  <p>Contains tools for compiling and building apps, like <code>dx</code>. Most likely you don't need
+  to use these tools directly, instead build your apps using
+  <a href="{@docRoot}tools/sdk/eclipse-adt.html">ADT Plugin</a> or Android Studio or Gradle.
+  </dd>
   <dt>SDK Platform</dt>
   <dd><strong>Required.</strong>You must download <em>at least one platform</em> into your
 environment so you're able to compile your application. In order to provide the best user experience
@@ -60,13 +74,20 @@ version in order to use new features when running on devices with the latest ver
  your app, it's unlikely you have a device for every version of Android your app supports. It's
 a good practice to download system images for all versions of Android your app supports and test
 your app running on them with the <a href="{@docRoot}tools/devices/emulator.html">Android emulator</a>.</dd>
-  <dt>Android Support</dt>
-  <dd>Recommended. Includes a static library that allows you to use some of the latest
+  <dt>Android Support Library</dt>
+  <dd>Recommended if you use Eclipe. Includes a static library that allows you to use some of the latest
 Android APIs (such as <a href="{@docRoot}guide/components/fragments.html">fragments</a>,
 plus others not included in the framework at all) on devices running
 a platform version as old as Android 1.6. All of the activity templates available when creating
 a new project with the <a href="{@docRoot}tools/sdk/eclipse-adt.html">ADT Plugin</a>
 require this. For more information, read <a
+href="{@docRoot}tools/support-library/index.html">Support Library</a>.</dd>
+  <dt>Android Support Repository</dt>
+  <dd>Recommended if you use Android Studio. Includes a static library that allows you to use some of the latest
+Android APIs (such as <a href="{@docRoot}guide/components/fragments.html">fragments</a>,
+plus others not included in the framework at all) on devices running
+a platform version as old as Android 1.6. All of the activity templates available when creating
+a new project with Android Studio require this. For more information, read <a
 href="{@docRoot}tools/support-library/index.html">Support Library</a>.</dd>
   <dt>SDK Samples</dt>
   <dd>Recommended. The samples give you source code that you can use to learn about
@@ -74,6 +95,11 @@ Android, load as a project and run, or reuse in your own app. Note that multiple
 samples packages are available &mdash; one for each Android platform version. When
 you are choosing a samples package to download, select the one whose API Level
 matches the API Level of the Android platform that you plan to use.</dd>
+  <dt>Google Web Driver</dt>
+  <dd>Web Driver implementation for the old Android browser. See
+  <a href="https://code.google.com/p/selenium/wiki/AndroidDriver?ts=1318649352&updated=AndroidDriver#Using_the_Android_Test_Framework">
+  here</a> for details. If you want to run Web Driver tests on Chrome for Android, see
+  <a href="https://sites.google.com/a/chromium.org/chromedriver/getting-started/getting-started---android">here</a>.</dd>
 </dl>
 
 <p class="note"><strong>Tip:</strong> For easy access to the SDK tools from a command line, add the
