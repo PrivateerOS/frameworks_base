@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1a55ffac_636422bf",
+        "filename": "core/java/android/widget/DateTimeView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-11-18T19:20:48Z",
+      "side": 1,
+      "message": "wonder if UI would prefer this to be getBest*(\"yMMMd\")?",
+      "revId": "775eca105c34f0b3c2a305ad881ce0353b2f1618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
