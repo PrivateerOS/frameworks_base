@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf586542_f73a6ae9",
+        "filename": "packages/SystemUI/src/com/android/systemui/DessertCase.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2014-11-21T22:04:35Z",
+      "side": 1,
+      "message": "Don\u0027t implement Runnable directly, please declare a new field for it.\n\nprivate final Runnable mStartRunnable \u003d ...",
+      "revId": "36f1735a32a629a290d8dde0efe3e94973f8d053",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7f97cd02_1215dc2d",
+        "filename": "packages/SystemUI/src/com/android/systemui/DessertCaseDream.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2014-11-21T22:04:35Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "36f1735a32a629a290d8dde0efe3e94973f8d053",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
