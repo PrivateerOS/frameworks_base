@@ -588,7 +588,10 @@ $(gen): $(aidl_files) | $(AIDL)
 # TODO: deal with com/google/android/googleapps
 packages_to_document := \
 	android \
-	javax/microedition/khronos
+	javax/microedition/khronos \
+	org/apache/http/conn \
+	org/apache/http/params
+
 
 # Search through the base framework dirs for these packages.
 # The result will be relative to frameworks/base.
@@ -609,7 +612,6 @@ include libcore/Docs.mk
 include external/junit/Common.mk
 
 non_base_dirs := \
-	../../external/apache-http/src/org/apache/http \
 	../opt/telephony/src/java/android/provider \
 	../opt/telephony/src/java/android/telephony \
 	../opt/telephony/src/java/android/telephony/gsm \
@@ -632,11 +634,14 @@ html_dirs := \
 	$(FRAMEWORKS_BASE_SUBDIRS) \
 	$(non_base_dirs)
 
+apache_http_to_document := $(call all-java-files-under, ../../external/apache-http)
+
 # Common sources for doc check and api check
 common_src_files := \
 	$(call find-other-html-files, $(html_dirs)) \
 	$(addprefix ../../libcore/, $(libcore_to_document)) \
-	$(addprefix ../../external/junit/, $(junit_to_document))
+	$(addprefix ../../external/junit/, $(junit_to_document)) \
+	$(addprefix ../../external/apache-http/, $(apache_http_to_document))
 
 # These are relative to frameworks/base
 framework_docs_LOCAL_SRC_FILES := \
@@ -661,6 +666,7 @@ framework_docs_LOCAL_INTERMEDIATE_SOURCES := \
 	$(framework_res_source_path)/com/android/internal/R.java
 
 framework_docs_LOCAL_API_CHECK_JAVA_LIBRARIES := \
+	apachehttp \
 	core-libart \
 	conscrypt \
 	bouncycastle \
@@ -684,6 +690,13 @@ framework_docs_LOCAL_DROIDDOC_HTML_DIR := docs/html
 framework_docs_LOCAL_DROIDDOC_OPTIONS := \
     -knowntags ./frameworks/base/docs/knowntags.txt \
     -hidePackage com.android.org.conscrypt \
+    -hidePackage com.android.internal.http.multipart \
+    -hidePackage org.apache.commons.codec \
+    -hidePackage org.apache.commons.codec.binary \
+    -hidePackage org.apache.commons.codec.language \
+    -hidePackage org.apache.commons.codec.net \
+    -hidePackage org.apache.commons.logging \
+    -hidePackage org.apache.commons.logging.impl \
     -since $(SRC_API_DIR)/1.xml 1 \
     -since $(SRC_API_DIR)/2.xml 2 \
     -since $(SRC_API_DIR)/3.xml 3 \
@@ -990,13 +1003,8 @@ include $(BUILD_DROIDDOC)
 # Build ext.jar
 # ============================================================
 
-# NOTICE notes for non-obvious sections
-# apache-http - covered by the Apache Commons section.
-
-
 ext_dirs := \
 	../../external/nist-sip/java \
-	../../external/apache-http/src \
 	../../external/tagsoup/src \
 	../../external/libphonenumber/java/src
 
@@ -1012,6 +1020,7 @@ LOCAL_SRC_FILES := $(ext_src_files)
 
 LOCAL_NO_STANDARD_LIBRARIES := true
 LOCAL_JAVA_LIBRARIES := core-libart
+LOCAL_STATIC_JAVA_LIBRARIES := apachehttp
 LOCAL_JAVA_RESOURCE_DIRS := $(ext_res_dirs)
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE := ext
