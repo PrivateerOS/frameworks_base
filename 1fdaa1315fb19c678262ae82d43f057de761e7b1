@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1f633129_f9022f2e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-11-27T13:26:16Z",
+      "side": 1,
+      "message": "add a \"bug : \u003curl\u003e\" line in the commit message",
+      "revId": "1fdaa1315fb19c678262ae82d43f057de761e7b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f633129_59f403e8",
+        "filename": "media/java/android/media/MediaPlayer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2499,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-11-27T13:26:16Z",
+      "side": 1,
+      "message": "private final Object...",
+      "revId": "1fdaa1315fb19c678262ae82d43f057de761e7b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
