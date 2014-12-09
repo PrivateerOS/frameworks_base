@@ -4144,9 +4144,17 @@ public final class ActivityThread {
             try {
                 Debug.dumpHprofData(dhd.path, dhd.fd.getFileDescriptor());
             } catch (IOException e) {
+
                 Slog.w(TAG, "Managed heap dump failed on path " + dhd.path
                         + " -- can the process access this path?");
-            } finally {
+            } catch (RuntimeException e) {
+			    // Throw exception for non-system process for notifying unable dump reason to do error handle.
+				ActivityThread am = currentActivityThread();
+                if (am == null || !am.mSystemThread) {
+                    throw new RuntimeException("Unable to dump heap on path " + dhd.path
+                        + ": " + e.toString(), e);
+                }
+			} finally {
                 try {
                     dhd.fd.close();
                 } catch (IOException e) {
