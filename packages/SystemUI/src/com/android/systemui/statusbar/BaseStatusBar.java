@@ -443,6 +443,7 @@ public abstract class BaseStatusBar extends SystemUI implements
             if (DEBUG) Log.d(TAG, "onListenerConnected");
             final StatusBarNotification[] notifications = getActiveNotifications();
             final RankingMap currentRanking = getCurrentRanking();
+            if (notifications == null) return;
             mHandler.post(new Runnable() {
                 @Override
                 public void run() {
