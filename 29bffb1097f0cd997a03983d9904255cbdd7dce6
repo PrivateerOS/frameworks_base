@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a1a3ecb1_d00f1c9f",
+        "filename": "services/core/java/com/android/server/wm/WindowManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 8800,
+      "author": {
+        "id": 1057059
+      },
+      "writtenOn": "2014-12-18T16:01:21Z",
+      "side": 1,
+      "message": "Please add parenthesis () around this for better clarity",
+      "range": {
+        "startLine": 8799,
+        "startChar": 28,
+        "endLine": 8800,
+        "endChar": 61
+      },
+      "revId": "29bffb1097f0cd997a03983d9904255cbdd7dce6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
