@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a12ccc7b_c8ec4f1e",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 12184,
+      "author": {
+        "id": 1013810
+      },
+      "writtenOn": "2014-12-29T02:33:49Z",
+      "side": 1,
+      "message": "I\u0027d prefer that the writeToParcel() explicitly handle the null by writing an int prior to writing the crashInfo. Write a 0 to indicate null or a 1 to indicate that the crashInfo follows. Similarly readFromParcel() must be modified to handle the int.",
+      "range": {
+        "startLine": 12184,
+        "startChar": 0,
+        "endLine": 12184,
+        "endChar": 1
+      },
+      "revId": "14bd335ed3ec02e6c0d965f56d64e396b161fb46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
