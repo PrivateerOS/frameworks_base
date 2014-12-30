@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "011d984d_e9de7120",
+        "filename": "core/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-12-30T17:17:42Z",
+      "side": 0,
+      "message": "grr.",
+      "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eee79192_45129cc5",
+        "filename": "core/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-12-30T17:17:42Z",
+      "side": 0,
+      "message": "you shouldn\u0027t need this any more either.",
+      "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ceec8d7c_e19f66f1",
+        "filename": "core/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-12-30T17:17:42Z",
+      "side": 0,
+      "message": "or this.",
+      "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ceec8d7c_c1ac622d",
+        "filename": "core/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-12-30T17:17:42Z",
+      "side": 0,
+      "message": "i _think_ we did this?",
+      "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "011d984d_29c1693e",
+        "filename": "core/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-12-30T17:17:42Z",
+      "side": 0,
+      "message": "TODO: don\u0027t include the entire fucking world!",
+      "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
