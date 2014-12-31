@@ -156,6 +156,23 @@
       "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "011d984d_1dfce342",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-12-31T17:01:35Z",
+      "side": 0,
+      "message": "facepalm",
+      "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
