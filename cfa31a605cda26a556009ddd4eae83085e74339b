@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "c180e07b_caa9b796",
+        "filename": "core/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-12-31T10:06:27Z",
+      "side": 0,
+      "message": "Removed with a tiny code change. This was bogus.",
+      "parentUuid": "011d984d_e9de7120",
+      "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eee79192_45129cc5",
         "filename": "core/jni/Android.mk",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2014-12-30T17:17:42Z",
       "side": 0,
       "message": "you shouldn\u0027t need this any more either.",
+      "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c180e07b_8ab7aff5",
+        "filename": "core/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-12-31T10:06:27Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "eee79192_45129cc5",
       "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "c180e07b_aaa473bf",
+        "filename": "core/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-12-31T10:06:27Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "ceec8d7c_e19f66f1",
+      "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ceec8d7c_c1ac622d",
         "filename": "core/jni/Android.mk",
         "patchSetId": 1
@@ -64,6 +118,24 @@
       "writtenOn": "2014-12-30T17:17:42Z",
       "side": 0,
       "message": "i _think_ we did this?",
+      "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a185ac8b_06bb9e66",
+        "filename": "core/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-12-31T10:06:27Z",
+      "side": 0,
+      "message": "Apparently not, freetype doesn\u0027t export any headers.",
+      "parentUuid": "ceec8d7c_c1ac622d",
       "revId": "cfa31a605cda26a556009ddd4eae83085e74339b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
