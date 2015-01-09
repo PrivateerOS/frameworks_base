@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2eb529f8_9ccd2598",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6402,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2015-01-09T10:44:17Z",
+      "side": 1,
+      "message": "do we still need this adjustment ?\n\ni was thinking of just getting rid of this method anyway. all it\u0027s doing is encouraging people to make bad choices. this is meant for system shared user apps only, and i don\u0027t think it\u0027s unreasonable to expect them to all support the preferred device ABI (64 or 32 bit as the case might be).",
+      "revId": "d50ab0de0ea01b3c265e264d07e3e5b86effa5b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
