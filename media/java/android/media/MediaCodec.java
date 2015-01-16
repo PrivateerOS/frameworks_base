@@ -18,6 +18,7 @@ package android.media;
 
 import android.graphics.ImageFormat;
 import android.graphics.Rect;
+import android.media.AudioTrack;
 import android.media.Image;
 import android.media.Image.Plane;
 import android.media.MediaCodecInfo;
@@ -545,6 +546,32 @@ final public class MediaCodec {
     public void configure(
             MediaFormat format,
             Surface surface, MediaCrypto crypto, int flags) {
+        configure(format, surface, null, crypto, flags);
+    }
+
+    /**
+     * Configures a component.
+     *
+     * @param format The format of the input data (decoder) or the desired
+     *               format of the output data (encoder).
+     * @param surface Specify a surface on which to render the output of this
+     *                decoder.
+     * @param audioTrack Specify an audio track on which to render the output of this
+     *                decoder.
+     * @param crypto  Specify a crypto object to facilitate secure decryption
+     *                of the media data.
+     * @param flags   Specify {@link #CONFIGURE_FLAG_ENCODE} to configure the
+     *                component as an encoder.
+     * @throws IllegalArgumentException if the format is unacceptable (e.g. missing a mandatory key),
+     * or the flags are not set properly
+     * (e.g. missing {@link #CONFIGURE_FLAG_ENCODE} for an encoder).
+     * @throws IllegalStateException if not in the Initialized state.
+     *
+     * @hide
+     */
+    public void configure(
+            MediaFormat format,
+            Surface surface, AudioTrack audioTrack, MediaCrypto crypto, int flags) {
         Map<String, Object> formatMap = format.getMap();
 
         String[] keys = null;
@@ -574,14 +601,14 @@ final public class MediaCodec {
             }
         }
 
-        native_configure(keys, values, surface, crypto, flags);
+        native_configure(keys, values, surface, audioTrack, crypto, flags);
     }
 
     private native final void native_setCallback(Callback cb);
 
     private native final void native_configure(
             String[] keys, Object[] values,
-            Surface surface, MediaCrypto crypto, int flags);
+            Surface surface, AudioTrack audioTrack, MediaCrypto crypto, int flags);
 
     /**
      * Requests a Surface to use as the input to an encoder, in place of input buffers.  This

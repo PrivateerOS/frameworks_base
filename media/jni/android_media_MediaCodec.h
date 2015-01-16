@@ -30,6 +30,7 @@ struct ABuffer;
 struct ALooper;
 struct AMessage;
 struct AString;
+struct AudioTrack;
 struct ICrypto;
 struct IGraphicBufferProducer;
 struct MediaCodec;
@@ -50,6 +51,7 @@ struct JMediaCodec : public AHandler {
     status_t configure(
             const sp<AMessage> &format,
             const sp<IGraphicBufferProducer> &bufferProducer,
+            const sp<AudioTrack> &audioTrack,
             const sp<ICrypto> &crypto,
             int flags);
 

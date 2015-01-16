@@ -24,6 +24,7 @@
 #include "android_media_Utils.h"
 #include "android_runtime/AndroidRuntime.h"
 #include "android_runtime/android_view_Surface.h"
+#include "android_runtime/android_media_AudioTrack.h"
 #include "jni.h"
 #include "JNIHelp.h"
 
@@ -31,6 +32,7 @@
 
 #include <gui/Surface.h>
 
+#include <media/AudioTrack.h>
 #include <media/ICrypto.h>
 #include <media/stagefright/MediaCodec.h>
 #include <media/stagefright/foundation/ABuffer.h>
@@ -227,6 +229,7 @@ status_t JMediaCodec::setCallback(jobject cb) {
 status_t JMediaCodec::configure(
         const sp<AMessage> &format,
         const sp<IGraphicBufferProducer> &bufferProducer,
+        const sp<AudioTrack> &audioTrack,
         const sp<ICrypto> &crypto,
         int flags) {
     sp<Surface> client;
@@ -237,7 +240,7 @@ status_t JMediaCodec::configure(
         mSurfaceTextureClient.clear();
     }
 
-    return mCodec->configure(format, mSurfaceTextureClient, crypto, flags);
+    return mCodec->configure(format, mSurfaceTextureClient, audioTrack, crypto, flags);
 }
 
 status_t JMediaCodec::createInputSurface(
@@ -821,6 +824,7 @@ static void android_media_MediaCodec_native_configure(
         jobject thiz,
         jobjectArray keys, jobjectArray values,
         jobject jsurface,
+        jobject jaudioTrack,
         jobject jcrypto,
         jint flags) {
     sp<JMediaCodec> codec = getMediaCodec(env, thiz);
@@ -852,12 +856,17 @@ static void android_media_MediaCodec_native_configure(
         }
     }
 
+    sp<AudioTrack> track;
+    if (jaudioTrack != NULL) {
+        track = android_media_AudioTrack_getAudioTrack(env, jaudioTrack);
+    }
+
     sp<ICrypto> crypto;
     if (jcrypto != NULL) {
         crypto = JCrypto::GetCrypto(env, jcrypto);
     }
 
-    err = codec->configure(format, bufferProducer, crypto, flags);
+    err = codec->configure(format, bufferProducer, track, crypto, flags);
 
     throwExceptionAsNecessary(env, err);
 }
@@ -1510,7 +1519,7 @@ static JNINativeMethod gMethods[] = {
 
     { "native_configure",
       "([Ljava/lang/String;[Ljava/lang/Object;Landroid/view/Surface;"
-      "Landroid/media/MediaCrypto;I)V",
+      "Landroid/media/AudioTrack;Landroid/media/MediaCrypto;I)V",
       (void *)android_media_MediaCodec_native_configure },
 
     { "createInputSurface", "()Landroid/view/Surface;",
