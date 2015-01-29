@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5743d780_641e7e60",
+        "filename": "core/tests/coretests/src/android/net/StaticIpConfigurationTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2015-01-29T16:25:18Z",
+      "side": 1,
+      "message": "ah, here it is.",
+      "revId": "0053a981cfd6071ea67a72cc9a5478a8da222b36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
