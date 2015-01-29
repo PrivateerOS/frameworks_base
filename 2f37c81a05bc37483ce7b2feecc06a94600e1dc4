@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "37402375_7d30d7e5",
+        "filename": "core/tests/coretests/src/android/net/StaticIpConfigurationTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2015-01-29T02:17:31Z",
+      "side": 1,
+      "message": "Rather than testing specific hashCode values, for each hashCode you might just:\n\n    [a]  check it\u0027s non-zero (zero should be non-trivial to create, and we\u0027d want to know if the hashing algorithm changes and emits zero)\n    [b]  check it isn\u0027t in a set of previously seen hashCodes\n    [c]  add it to the set of previously seen hashcodes",
+      "range": {
+        "startLine": 111,
+        "startChar": 36,
+        "endLine": 111,
+        "endChar": 44
+      },
+      "revId": "2f37c81a05bc37483ce7b2feecc06a94600e1dc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
