@@ -22,6 +22,30 @@
       "revId": "2f37c81a05bc37483ce7b2feecc06a94600e1dc4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9c3f34b5_93e9fe84",
+        "filename": "core/tests/coretests/src/android/net/StaticIpConfigurationTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2015-02-04T08:30:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37402375_7d30d7e5",
+      "range": {
+        "startLine": 111,
+        "startChar": 36,
+        "endLine": 111,
+        "endChar": 44
+      },
+      "revId": "2f37c81a05bc37483ce7b2feecc06a94600e1dc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
