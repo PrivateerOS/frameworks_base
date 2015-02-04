@@ -883,7 +883,7 @@ public class WifiP2pManager {
      * @return Channel instance that is necessary for performing any further p2p operations
      */
     public Channel initialize(Context srcContext, Looper srcLooper, ChannelListener listener) {
-        return initalizeChannel(srcContext, srcLooper, listener, getMessenger());
+        return initializeChannel(srcContext, srcLooper, listener, getMessenger());
     }
 
     /**
@@ -892,10 +892,10 @@ public class WifiP2pManager {
      */
     public Channel initializeInternal(Context srcContext, Looper srcLooper,
                                       ChannelListener listener) {
-        return initalizeChannel(srcContext, srcLooper, listener, getP2pStateMachineMessenger());
+        return initializeChannel(srcContext, srcLooper, listener, getP2pStateMachineMessenger());
     }
 
-    private Channel initalizeChannel(Context srcContext, Looper srcLooper, ChannelListener listener,
+    private Channel initializeChannel(Context srcContext, Looper srcLooper, ChannelListener listener,
                                      Messenger messenger) {
         if (messenger == null) return null;
 
