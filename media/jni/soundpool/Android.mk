@@ -2,9 +2,7 @@ LOCAL_PATH:= $(call my-dir)
 include $(CLEAR_VARS)
 
 LOCAL_SRC_FILES:= \
-    android_media_SoundPool_SoundPoolImpl.cpp \
-    SoundPool.cpp \
-    SoundPoolThread.cpp
+    android_media_SoundPool_SoundPoolImpl.cpp
 
 LOCAL_SHARED_LIBRARIES := \
     liblog \
@@ -12,9 +10,7 @@ LOCAL_SHARED_LIBRARIES := \
     libutils \
     libandroid_runtime \
     libnativehelper \
-    libmedia \
-    libmediandk \
-    libbinder
+    libmedia
 
 LOCAL_MODULE:= libsoundpool
 
