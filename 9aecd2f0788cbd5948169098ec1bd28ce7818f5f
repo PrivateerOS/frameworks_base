@@ -45,6 +45,54 @@
       "revId": "9aecd2f0788cbd5948169098ec1bd28ce7818f5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36190931_b5c32091",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1052243
+      },
+      "writtenOn": "2015-02-12T14:25:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "561cbd1e_96b6ec08",
+      "range": {
+        "startLine": 371,
+        "startChar": 4,
+        "endLine": 371,
+        "endChar": 10
+      },
+      "revId": "9aecd2f0788cbd5948169098ec1bd28ce7818f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36190931_f5cd98ba",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1052243
+      },
+      "writtenOn": "2015-02-12T14:25:56Z",
+      "side": 1,
+      "message": "I don\u0027t know. I guess only DDM packets won\u0027t be handled. JDWP should still work but I don\u0027t know how those are related.",
+      "parentUuid": "9602b5b9_9810d54b",
+      "range": {
+        "startLine": 371,
+        "startChar": 32,
+        "endLine": 371,
+        "endChar": 55
+      },
+      "revId": "9aecd2f0788cbd5948169098ec1bd28ce7818f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
