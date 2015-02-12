@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "561cbd1e_16465c44",
+        "filename": "core/java/com/android/internal/os/ZygoteInit.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 560,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2015-02-12T14:52:28Z",
+      "side": 1,
+      "message": "enableDdms would be less vague than \"enableDebuggingFeatures\".",
+      "revId": "59c4c7efd77b7fe119f20af758775b9b0410d981",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
