@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "561cbd1e_96b6ec08",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2015-02-12T14:19:31Z",
+      "side": 1,
+      "message": "Why public? Package would do it?",
+      "range": {
+        "startLine": 371,
+        "startChar": 4,
+        "endLine": 371,
+        "endChar": 10
+      },
+      "revId": "9aecd2f0788cbd5948169098ec1bd28ce7818f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9602b5b9_9810d54b",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2015-02-12T14:19:31Z",
+      "side": 1,
+      "message": "Without this call, would debugging work at all, or would it be completely disabled?\n\nJust wondering if this is \"enableDebuggingFeatures\" or \"enableDebugger\".",
+      "range": {
+        "startLine": 371,
+        "startChar": 32,
+        "endLine": 371,
+        "endChar": 55
+      },
+      "revId": "9aecd2f0788cbd5948169098ec1bd28ce7818f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
