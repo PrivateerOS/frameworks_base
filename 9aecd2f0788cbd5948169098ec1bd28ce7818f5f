@@ -93,6 +93,30 @@
       "revId": "9aecd2f0788cbd5948169098ec1bd28ce7818f5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "76bc6132_8fc875ac",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2015-02-12T16:35:14Z",
+      "side": 1,
+      "message": "yeah, DDM packets are JDWP packets that are not meant for the debugger. each side just takes its messages.",
+      "parentUuid": "36190931_f5cd98ba",
+      "range": {
+        "startLine": 371,
+        "startChar": 32,
+        "endLine": 371,
+        "endChar": 55
+      },
+      "revId": "9aecd2f0788cbd5948169098ec1bd28ce7818f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
