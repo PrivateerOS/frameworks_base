@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6b6b98dd_f7d3805d",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2015-02-13T10:41:04Z",
+      "side": 1,
+      "message": "Fix the comment?",
+      "range": {
+        "startLine": 369,
+        "startChar": 14,
+        "endLine": 369,
+        "endChar": 23
+      },
+      "revId": "763a905dfd83b51540c7fcbf95b05b720bed001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
