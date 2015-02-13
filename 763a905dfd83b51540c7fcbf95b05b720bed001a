@@ -22,6 +22,30 @@
       "revId": "763a905dfd83b51540c7fcbf95b05b720bed001a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "56267d9d_c60fe2d8",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1052243
+      },
+      "writtenOn": "2015-02-13T13:33:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6b6b98dd_f7d3805d",
+      "range": {
+        "startLine": 369,
+        "startChar": 14,
+        "endLine": 369,
+        "endChar": 23
+      },
+      "revId": "763a905dfd83b51540c7fcbf95b05b720bed001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
