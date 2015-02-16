@@ -30,6 +30,7 @@ import java.util.HashSet;
 import java.util.IllegalFormatException;
 import java.util.List;
 import java.util.Locale;
+import java.util.Objects;
 
 /**
  * This class is used to specify meta information of a subtype contained in an input method editor
@@ -70,7 +71,8 @@ public final class InputMethodSubtype implements Parcelable {
     private final int mSubtypeIconResId;
     private final int mSubtypeNameResId;
     private final int mSubtypeId;
-    private final String mSubtypeLocale;
+    private final String mSubtypeLocaleStringForCompatibility;
+    private final Locale mSubtypeLocale;
     private final String mSubtypeMode;
     private final String mSubtypeExtraValue;
     private volatile HashMap<String, String> mExtraValueHashMapCache;
@@ -162,10 +164,12 @@ public final class InputMethodSubtype implements Parcelable {
          * @param subtypeLocale is the locale supported by this subtype.
          */
         public InputMethodSubtypeBuilder setSubtypeLocale(String subtypeLocale) {
-            mSubtypeLocale = subtypeLocale == null ? "" : subtypeLocale;
+            mSubtypeLocaleStringForCompatibility = subtypeLocale == null ? "" : subtypeLocale;
+            mSubtypeLocale = constructLocaleFromString(subtypeLocale);
             return this;
         }
-        private String mSubtypeLocale = "";
+        private String mSubtypeLocaleStringForCompatibility;
+        private Locale mSubtypeLocale;
 
         /**
          * @param subtypeMode is the mode supported by this subtype.
@@ -194,13 +198,15 @@ public final class InputMethodSubtype implements Parcelable {
         }
      }
 
-     private static InputMethodSubtypeBuilder getBuilder(int nameId, int iconId, String locale,
-             String mode, String extraValue, boolean isAuxiliary,
-             boolean overridesImplicitlyEnabledSubtype, int id, boolean isAsciiCapable) {
+     private static InputMethodSubtypeBuilder getBuilder(int nameId, int iconId,
+             String localeStringForCompatibility, String mode, String extraValue,
+             boolean isAuxiliary, boolean overridesImplicitlyEnabledSubtype, int id,
+             boolean isAsciiCapable) {
          final InputMethodSubtypeBuilder builder = new InputMethodSubtypeBuilder();
          builder.mSubtypeNameResId = nameId;
          builder.mSubtypeIconResId = iconId;
-         builder.mSubtypeLocale = locale;
+         builder.mSubtypeLocaleStringForCompatibility = localeStringForCompatibility;
+         builder.mSubtypeLocale = constructLocaleFromString(localeStringForCompatibility);
          builder.mSubtypeMode = mode;
          builder.mSubtypeExtraValue = extraValue;
          builder.mIsAuxiliary = isAuxiliary;
@@ -267,6 +273,7 @@ public final class InputMethodSubtype implements Parcelable {
     private InputMethodSubtype(InputMethodSubtypeBuilder builder) {
         mSubtypeNameResId = builder.mSubtypeNameResId;
         mSubtypeIconResId = builder.mSubtypeIconResId;
+        mSubtypeLocaleStringForCompatibility = builder.mSubtypeLocaleStringForCompatibility;
         mSubtypeLocale = builder.mSubtypeLocale;
         mSubtypeMode = builder.mSubtypeMode;
         mSubtypeExtraValue = builder.mSubtypeExtraValue;
@@ -276,17 +283,18 @@ public final class InputMethodSubtype implements Parcelable {
         mIsAsciiCapable = builder.mIsAsciiCapable;
         // If hashCode() of this subtype is 0 and you want to specify it as an id of this subtype,
         // just specify 0 as this subtype's id. Then, this subtype's id is treated as 0.
-        mSubtypeHashCode = mSubtypeId != 0 ? mSubtypeId : hashCodeInternal(mSubtypeLocale,
-                mSubtypeMode, mSubtypeExtraValue, mIsAuxiliary, mOverridesImplicitlyEnabledSubtype,
-                mIsAsciiCapable);
+        mSubtypeHashCode = mSubtypeId != 0 ? mSubtypeId : hashCodeInternal(
+                mSubtypeLocaleStringForCompatibility, mSubtypeMode, mSubtypeExtraValue,
+                mIsAuxiliary, mOverridesImplicitlyEnabledSubtype, mIsAsciiCapable);
     }
 
     InputMethodSubtype(Parcel source) {
         String s;
         mSubtypeNameResId = source.readInt();
         mSubtypeIconResId = source.readInt();
-        s = source.readString();
-        mSubtypeLocale = s != null ? s : "";
+        mSubtypeLocaleStringForCompatibility = source.readString();
+        Object locale = source.readSerializable();
+        mSubtypeLocale = (locale instanceof Locale) ? (Locale) locale : null;
         s = source.readString();
         mSubtypeMode = s != null ? s : "";
         s = source.readString();
@@ -317,6 +325,15 @@ public final class InputMethodSubtype implements Parcelable {
      * to the constructor.
      */
     public String getLocale() {
+        return mSubtypeLocaleStringForCompatibility;
+    }
+
+    /**
+     * @return the locale of the subtype, as a {@code java.util.Locale}.
+     *
+     * @hide.
+     */
+    public Locale getLocaleClass() {
         return mSubtypeLocale;
     }
 
@@ -379,8 +396,7 @@ public final class InputMethodSubtype implements Parcelable {
      */
     public CharSequence getDisplayName(
             Context context, String packageName, ApplicationInfo appInfo) {
-        final Locale locale = constructLocaleFromString(mSubtypeLocale);
-        final String localeStr = locale != null ? locale.getDisplayName() : mSubtypeLocale;
+        final String localeStr = mSubtypeLocale.getDisplayName();
         if (mSubtypeNameResId == 0) {
             return localeStr;
         }
@@ -460,13 +476,14 @@ public final class InputMethodSubtype implements Parcelable {
                 return (subtype.hashCode() == hashCode());
             }
             return (subtype.hashCode() == hashCode())
-                && (subtype.getLocale().equals(getLocale()))
-                && (subtype.getMode().equals(getMode()))
-                && (subtype.getExtraValue().equals(getExtraValue()))
-                && (subtype.isAuxiliary() == isAuxiliary())
-                && (subtype.overridesImplicitlyEnabledSubtype()
-                        == overridesImplicitlyEnabledSubtype())
-                && (subtype.isAsciiCapable() == isAsciiCapable());
+                    && Objects.equals(subtype.getLocale(), getLocale())
+                    && Objects.equals(subtype.getLocaleClass(), getLocaleClass())
+                    && Objects.equals(subtype.getMode(), getMode())
+                    && Objects.equals(subtype.getExtraValue(), getExtraValue())
+                    && (subtype.isAuxiliary() == isAuxiliary())
+                    && (subtype.overridesImplicitlyEnabledSubtype()
+                            == overridesImplicitlyEnabledSubtype())
+                    && (subtype.isAsciiCapable() == isAsciiCapable());
         }
         return false;
     }
@@ -480,7 +497,8 @@ public final class InputMethodSubtype implements Parcelable {
     public void writeToParcel(Parcel dest, int parcelableFlags) {
         dest.writeInt(mSubtypeNameResId);
         dest.writeInt(mSubtypeIconResId);
-        dest.writeString(mSubtypeLocale);
+        dest.writeString(mSubtypeLocaleStringForCompatibility);
+        dest.writeSerializable(mSubtypeLocale);
         dest.writeString(mSubtypeMode);
         dest.writeString(mSubtypeExtraValue);
         dest.writeInt(mIsAuxiliary ? 1 : 0);
@@ -504,19 +522,14 @@ public final class InputMethodSubtype implements Parcelable {
     };
 
     private static Locale constructLocaleFromString(String localeStr) {
-        if (TextUtils.isEmpty(localeStr))
-            return null;
-        String[] localeParams = localeStr.split("_", 3);
-        // The length of localeStr is guaranteed to always return a 1 <= value <= 3
-        // because localeStr is not empty.
-        if (localeParams.length == 1) {
-            return new Locale(localeParams[0]);
-        } else if (localeParams.length == 2) {
-            return new Locale(localeParams[0], localeParams[1]);
-        } else if (localeParams.length == 3) {
-            return new Locale(localeParams[0], localeParams[1], localeParams[2]);
+        // NOTE: This trivial "_" to "-" is only guaranteed to work for
+        // the kind of locales the IME currently supports. For other cases, we
+        // need to add a setSubtypeLocale(Locale) method.
+        if (localeStr != null) {
+            return Locale.forLanguageTag(localeStr.replace('_', '-'));
         }
-        return null;
+
+        return Locale.forLanguageTag("und");
     }
 
     private static int hashCodeInternal(String locale, String mode, String extraValue,
