@@ -450,6 +450,8 @@ public class DrawableContainer extends Drawable implements Drawable.Callback {
                     // Color filter always overrides tint.
                     d.setColorFilter(mDrawableContainerState.mColorFilter);
                 } else {
+                    d.clearColorFilter();
+                    
                     if (mDrawableContainerState.mHasTintList) {
                         d.setTintList(mDrawableContainerState.mTintList);
                     }
