@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "42787b6f_d698848e",
+        "filename": "services/core/java/com/android/server/updates/SELinuxPolicyInstallReceiver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1010111
+      },
+      "writtenOn": "2015-02-27T18:48:47Z",
+      "side": 1,
+      "message": "Note that there is the potential that if we crash after the above rename and before the next one, /data/security/current will be missing and the system will just load the policy files from / (the rootfs) rather than here.  But we know at least that will always boot since it was the original boot policy for the firmware.  I don\u0027t see a way around that without renameat2() RENAME_EXCHANGE support in the kernel and a JNI binding for it.",
+      "revId": "5393f07fae4d9f92dfd0f03ca297e81aaeb1b314",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
