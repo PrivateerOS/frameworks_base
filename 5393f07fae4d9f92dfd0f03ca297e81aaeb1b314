@@ -16,6 +16,29 @@
       "revId": "5393f07fae4d9f92dfd0f03ca297e81aaeb1b314",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "423ddb9d_4ef15398",
+        "filename": "services/core/java/com/android/server/updates/SELinuxPolicyInstallReceiver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1020966
+      },
+      "writtenOn": "2015-02-27T19:26:16Z",
+      "side": 1,
+      "message": "If this fails, should we try to move the backup back to current (provided the first rename passed)?",
+      "range": {
+        "startLine": 113,
+        "startChar": 11,
+        "endLine": 113,
+        "endChar": 17
+      },
+      "revId": "5393f07fae4d9f92dfd0f03ca297e81aaeb1b314",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
