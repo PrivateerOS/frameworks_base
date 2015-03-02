@@ -22,6 +22,30 @@
       "revId": "e9dc17233f25483298186b0521874bf962e3f10e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "32303a12_22ebcefb",
+        "filename": "services/core/java/com/android/server/updates/SELinuxPolicyInstallReceiver.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1010111
+      },
+      "writtenOn": "2015-03-02T17:40:23Z",
+      "side": 1,
+      "message": "Can\u0027t speak to intent since we didn\u0027t write SELinuxPolicyInstallReceiver originally.  At present, unpackBundle() unpacks the policy files from the content blob created by install(), so to change the code flow as you suggest would at least require changing unpackBundle() to instead operate directly on the content byte array rather than the saved file.  However, I agree that it would be better if an error during unpackBundle() or applyUpdate() prevented updating the version/blob so that the same update could be retried.  That said, I don\u0027t know how the apps that send these intents check for success/failure and whether or not they even check or retry; it seems the only mechanism available presently is to read the event log.",
+      "parentUuid": "d2defef5_0fb38503",
+      "range": {
+        "startLine": 125,
+        "startChar": 19,
+        "endLine": 125,
+        "endChar": 30
+      },
+      "revId": "e9dc17233f25483298186b0521874bf962e3f10e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
