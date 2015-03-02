@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d2defef5_0fb38503",
+        "filename": "services/core/java/com/android/server/updates/SELinuxPolicyInstallReceiver.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2015-03-02T11:44:20Z",
+      "side": 1,
+      "message": "As an aside, I\u0027m wondering if doing these steps \"after install\" is intentional or not. This is not directly related to this fix (which is good, IMO), but in the same area...\n\nIf I understand correctly, the current impl means that the install() will have updated the installed version and the \"content blob\", but the subsequent postInstall() could fail. Since the version / blob are updated, it cannot be fixed (although subsequent updates will be attempted).\n\nWhat would the retry behavior be if the unpackBundle() and applyUpdate() were to be applied in install() _before_ the version / blob are updated?\n\ne.g.\nImagine postInstall() was changed to something like:\n\nprotected void install(byte[] content, int version) throws IOException {\n  unpackBundle();\n  applyUpdate();\n  super.install(content, version);\n}\n\n\nIt means that a failed unpack / apply could (would?) be retried, which I think is a positive change over what we have today.\n\nIn the failure case, would it need to throw an exception or just not perform the final version / blob update? I assume exception.\n\nWould it then be retried automatically, does anybody know?\n\nI\u0027m mostly asking because I am interested for a new updater I\u0027m proposing that will work in a very similar way to SELinux and so I would like to know the answer.",
+      "range": {
+        "startLine": 125,
+        "startChar": 19,
+        "endLine": 125,
+        "endChar": 30
+      },
+      "revId": "e9dc17233f25483298186b0521874bf962e3f10e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
