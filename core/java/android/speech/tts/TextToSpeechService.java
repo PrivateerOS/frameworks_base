@@ -1333,7 +1333,7 @@ public abstract class TextToSpeechService extends Service {
         public void setCallback(IBinder caller, ITextToSpeechCallback cb) {
             synchronized (mCallerToCallback) {
                 ITextToSpeechCallback old;
-                if (cb != null) {
+                if (caller != null && cb != null) {
                     register(cb, caller);
                     old = mCallerToCallback.put(caller, cb);
                 } else {
