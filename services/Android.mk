@@ -33,6 +33,9 @@ services := \
 # The convention is to name each service module 'services.$(module_name)'
 LOCAL_STATIC_JAVA_LIBRARIES := $(addprefix services.,$(services))
 
+# Build only 64-bit odex file in 64-bit build.
+LOCAL_MULTILIB := first
+
 include $(BUILD_JAVA_LIBRARY)
 
 # native library
@@ -64,4 +67,3 @@ else
 # modules.
 include $(patsubst %,$(LOCAL_PATH)/%/Android.mk,$(services))
 endif
-
