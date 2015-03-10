@@ -30,8 +30,11 @@ LOCAL_MODULE:= libjnigraphics
 
 LOCAL_CFLAGS += -Wall -Werror -Wunused -Wunreachable-code
 
+ifneq ($(TARGET_ARCH),$(filter $(TARGET_ARCH),mips mips64))
 # TODO: This is to work around b/19059885. Remove after root cause is fixed
+# MIPS doesn't support GNU hash style.
 LOCAL_LDFLAGS := -Wl,--hash-style=both
+endif
 
 include $(BUILD_SHARED_LIBRARY)
 
