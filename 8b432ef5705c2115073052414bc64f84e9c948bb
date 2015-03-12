@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "414a3e43_922c3c1d",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1684,
+      "author": {
+        "id": 1032276
+      },
+      "writtenOn": "2015-03-12T20:28:38Z",
+      "side": 1,
+      "message": "system/core \u003cooops\u003e",
+      "range": {
+        "startLine": 1684,
+        "startChar": 34,
+        "endLine": 1684,
+        "endChar": 35
+      },
+      "revId": "8b432ef5705c2115073052414bc64f84e9c948bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
