@@ -22,6 +22,30 @@
       "revId": "007cfa73b867a57458af415bc683bc56358a8049",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "468414cc_22c52e8c",
+        "filename": "core/java/android/view/WindowManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1983,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2015-03-16T03:10:18Z",
+      "side": 1,
+      "message": "That\u0027s not the same. Insets.NONE has everything with value 0. isEmpty just checks that the area is empty, not that left \u003d 0, etc.",
+      "parentUuid": "864c4c8c_440e2e6c",
+      "range": {
+        "startLine": 1982,
+        "startChar": 16,
+        "endLine": 1983,
+        "endChar": 45
+      },
+      "revId": "007cfa73b867a57458af415bc683bc56358a8049",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
