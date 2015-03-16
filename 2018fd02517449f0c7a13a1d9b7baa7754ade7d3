@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "41331ed7_7e1f99db",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1683,
+      "author": {
+        "id": 1026058
+      },
+      "writtenOn": "2015-03-16T17:25:22Z",
+      "side": 1,
+      "message": "The following format represents how data is stored in packages.list, not packages.xml.",
+      "range": {
+        "startLine": 1682,
+        "startChar": 22,
+        "endLine": 1683,
+        "endChar": 41
+      },
+      "revId": "2018fd02517449f0c7a13a1d9b7baa7754ade7d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
