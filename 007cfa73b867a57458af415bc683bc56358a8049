@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "864c4c8c_440e2e6c",
+        "filename": "core/java/android/view/WindowManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1983,
+      "author": {
+        "id": 1057059
+      },
+      "writtenOn": "2015-03-16T03:08:33Z",
+      "side": 1,
+      "message": "Can we use !surefaceInsets.isEmpty() instead?",
+      "range": {
+        "startLine": 1982,
+        "startChar": 16,
+        "endLine": 1983,
+        "endChar": 45
+      },
+      "revId": "007cfa73b867a57458af415bc683bc56358a8049",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
