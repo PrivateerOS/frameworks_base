@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "66bd98c9_3ce830aa",
+        "filename": "core/java/android/hardware/location/GeofenceHardwareImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1060144
+      },
+      "writtenOn": "2015-03-17T21:44:07Z",
+      "side": 1,
+      "message": "Do we still need String.format if there is no formatting params any more?",
+      "revId": "1414a6291dd2cb70f32106cdd272764537d8dfcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
