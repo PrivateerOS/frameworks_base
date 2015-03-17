@@ -16,6 +16,24 @@
       "revId": "1414a6291dd2cb70f32106cdd272764537d8dfcd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66bd98c9_bc0c40f0",
+        "filename": "core/java/android/hardware/location/GeofenceHardwareImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2015-03-17T21:57:12Z",
+      "side": 1,
+      "message": "Actually, that\u0027s a good point, and should be fixed in a follow-up. Do you want to do it, or should I? I don\u0027t think it\u0027s high-priority, though. Considering that this could would have thrown an exception if it was ever executed, it seems this is cold code.",
+      "parentUuid": "66bd98c9_3ce830aa",
+      "revId": "1414a6291dd2cb70f32106cdd272764537d8dfcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
