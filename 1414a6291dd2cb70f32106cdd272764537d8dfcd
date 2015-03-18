@@ -34,6 +34,24 @@
       "revId": "1414a6291dd2cb70f32106cdd272764537d8dfcd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "26b800d4_bc944dc0",
+        "filename": "core/java/android/hardware/location/GeofenceHardwareImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2015-03-18T09:27:32Z",
+      "side": 1,
+      "message": "sorry i didn\u0027t catch that..",
+      "parentUuid": "66bd98c9_bc0c40f0",
+      "revId": "1414a6291dd2cb70f32106cdd272764537d8dfcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
