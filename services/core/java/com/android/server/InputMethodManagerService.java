@@ -2644,7 +2644,7 @@ public class InputMethodManagerService extends IInputMethodManager.Stub
 
             // --------------------------------------------------------------
             case MSG_HARD_KEYBOARD_SWITCH_CHANGED:
-                mHardKeyboardListener.handleHardKeyboardStatusChange(msg.arg1 == 1);
+                mHardKeyboardListener.handleHardKeyboardStatusChange(msg.obj.equals(1));
                 return true;
         }
         return false;
