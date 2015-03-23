@@ -22,6 +22,30 @@
       "revId": "a4e5adf955ad7dfde3081fa8307b2d1bf562473f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "267f204e_41f3d2eb",
+        "filename": "rs/java/android/renderscript/RenderScript.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1410,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-03-23T19:58:14Z",
+      "side": 1,
+      "message": "will have to be a separate change for the API update",
+      "parentUuid": "c6a1e40d_1f2aeca9",
+      "range": {
+        "startLine": 1410,
+        "startChar": 5,
+        "endLine": 1410,
+        "endChar": 12
+      },
+      "revId": "a4e5adf955ad7dfde3081fa8307b2d1bf562473f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
