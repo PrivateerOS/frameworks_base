@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "86160cff_be9bf64b",
+        "filename": "core/java/android/widget/Editor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1015625
+      },
+      "writtenOn": "2015-03-23T18:25:54Z",
+      "side": 1,
+      "message": "Is the fundamental problem that removeCallbacks() call is not preventing the Handler from being called? Looking into why this may be.",
+      "range": {
+        "startLine": 268,
+        "startChar": 8,
+        "endLine": 268,
+        "endChar": 20
+      },
+      "revId": "15547a20e77a919a57c4085e0131c7fbe582b41e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a69cf0d8_db34f510",
+        "filename": "core/java/android/widget/Editor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 1015625
+      },
+      "writtenOn": "2015-03-23T18:25:54Z",
+      "side": 1,
+      "message": "This method doesn\u0027t seem to be used in other classes, not sure why moving to package visbility.",
+      "range": {
+        "startLine": 555,
+        "startChar": 4,
+        "endLine": 555,
+        "endChar": 8
+      },
+      "revId": "15547a20e77a919a57c4085e0131c7fbe582b41e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "86160cff_3b9ff8ad",
+        "filename": "core/java/android/widget/Editor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 964,
+      "author": {
+        "id": 1015625
+      },
+      "writtenOn": "2015-03-23T18:25:54Z",
+      "side": 1,
+      "message": "This seems to be the crux of the problem; the current semantics of resumeBlink is to turn blink on if there already was a blink, but in this case we might want to create a new blink (same for other calls to resumeBlink).",
+      "range": {
+        "startLine": 964,
+        "startChar": 12,
+        "endLine": 964,
+        "endChar": 23
+      },
+      "revId": "15547a20e77a919a57c4085e0131c7fbe582b41e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
