@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a69cf0d8_be38f74f",
+        "filename": "rs/java/android/renderscript/RenderScript.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1413,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-03-23T18:46:41Z",
+      "side": 1,
+      "message": "these docs should be on the non-@hide API call, otherwise they\u0027ll just disappear because the API is @hide",
+      "revId": "dc4d5346c173c4fd651869000bd00b7a9825b38a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
