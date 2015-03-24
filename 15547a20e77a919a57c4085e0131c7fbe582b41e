@@ -68,6 +68,30 @@
       "revId": "15547a20e77a919a57c4085e0131c7fbe582b41e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e656e8ec_eff04163",
+        "filename": "core/java/android/widget/Editor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 964,
+      "author": {
+        "id": 1065739
+      },
+      "writtenOn": "2015-03-24T02:52:19Z",
+      "side": 1,
+      "message": "I replaced makeBlink() with resumeBlink() because I want to make the blink state consistent with the mCancelled variable.\nI thought this could avoid further problems.\nNow I can see it is not a good fix.\nI have read the internal patch so I think we can use that one.\nThank you for your carefully review.",
+      "parentUuid": "86160cff_3b9ff8ad",
+      "range": {
+        "startLine": 964,
+        "startChar": 12,
+        "endLine": 964,
+        "endChar": 23
+      },
+      "revId": "15547a20e77a919a57c4085e0131c7fbe582b41e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
