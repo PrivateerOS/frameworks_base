@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "43d246e8_39635a8a",
+        "filename": "core/java/android/view/ViewDebug.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1009,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2015-03-28T01:39:31Z",
+      "side": 1,
+      "message": "this was for:\n\ncommit 99562fbbb40c72722468e5dc8c84b3e28494a20f\nAuthor: Alan Viverette \u003calanv@google.com\u003e\nDate:   Tue Oct 14 14:48:52 2014 -0700\n\n    Check type resolution on declared methods and fields in ViewDebug\n    \n    BUG: 17375269\n    Change-Id: I8a74dfab1a1cf11b4240afb011d2729beea307c5\n\nwhich unfortunately was about making this tolerant to missing types for fields",
+      "revId": "0f64e5f882ac755d7f421b2533f3b890f90affe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
