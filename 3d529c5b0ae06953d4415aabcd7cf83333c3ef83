@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "43308612_d67104de",
+        "filename": "core/java/android/view/ViewDebug.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1013,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2015-03-28T04:49:57Z",
+      "side": 1,
+      "message": "it might be nice to unit test this with one of the missing class run-tests",
+      "range": {
+        "startLine": 1012,
+        "startChar": 0,
+        "endLine": 1013,
+        "endChar": 97
+      },
+      "revId": "3d529c5b0ae06953d4415aabcd7cf83333c3ef83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
