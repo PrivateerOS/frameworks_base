@@ -16,6 +16,24 @@
       "revId": "0f64e5f882ac755d7f421b2533f3b890f90affe3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "63a3ca80_626ed380",
+        "filename": "core/java/android/view/ViewDebug.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1009,
+      "author": {
+        "id": 1015378
+      },
+      "writtenOn": "2015-03-28T01:56:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "43d246e8_39635a8a",
+      "revId": "0f64e5f882ac755d7f421b2533f3b890f90affe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
