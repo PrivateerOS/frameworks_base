@@ -22,6 +22,30 @@
       "revId": "3d529c5b0ae06953d4415aabcd7cf83333c3ef83",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "63a3ca80_457de12f",
+        "filename": "core/java/android/view/ViewDebug.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1013,
+      "author": {
+        "id": 1015378
+      },
+      "writtenOn": "2015-03-29T21:04:27Z",
+      "side": 1,
+      "message": "I\u0027ll try to add a test in a separate CL.",
+      "parentUuid": "43308612_d67104de",
+      "range": {
+        "startLine": 1012,
+        "startChar": 0,
+        "endLine": 1013,
+        "endChar": 97
+      },
+      "revId": "3d529c5b0ae06953d4415aabcd7cf83333c3ef83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
