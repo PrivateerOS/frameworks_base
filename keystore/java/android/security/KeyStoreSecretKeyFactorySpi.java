@@ -23,6 +23,7 @@ import java.security.InvalidKeyException;
 import java.security.spec.InvalidKeySpecException;
 import java.security.spec.KeySpec;
 import java.util.Collections;
+import java.util.Date;
 import java.util.Set;
 
 import javax.crypto.SecretKey;
@@ -120,15 +121,31 @@ public class KeyStoreSecretKeyFactorySpi extends SecretKeyFactorySpi {
 //                getInts(keyCharacteristics, KeymasterDefs.KM_TAG_USER_AUTH_ID));
 //        Set<Integer> teeBackedUserAuthenticators = new HashSet<Integer>(
 //                keyCharacteristics.hwEnforced.getInts(KeymasterDefs.KM_TAG_USER_AUTH_ID));
+        Date keyValidityStart =
+                KeymasterUtils.getDate(keyCharacteristics, KeymasterDefs.KM_TAG_ACTIVE_DATETIME);
+        if ((keyValidityStart != null)
+                && (keyValidityStart.getTime() <= KeyStoreKeyGeneratorSpi.DISTANT_PAST_MILLIS)) {
+            keyValidityStart = null;
+        }
+        Date keyValidityForOriginationEnd = KeymasterUtils.getDate(keyCharacteristics,
+                KeymasterDefs.KM_TAG_ORIGINATION_EXPIRE_DATETIME);
+        if ((keyValidityForOriginationEnd != null) && (keyValidityForOriginationEnd.getTime()
+                >= KeyStoreKeyGeneratorSpi.DISTANT_FUTURE_MILLIS)) {
+            keyValidityForOriginationEnd = null;
+        }
+        Date keyValidityForConsumptionEnd = KeymasterUtils.getDate(keyCharacteristics,
+                KeymasterDefs.KM_TAG_USAGE_EXPIRE_DATETIME);
+        if ((keyValidityForConsumptionEnd != null) && (keyValidityForConsumptionEnd.getTime()
+                >= KeyStoreKeyGeneratorSpi.DISTANT_FUTURE_MILLIS)) {
+            keyValidityForConsumptionEnd = null;
+        }
 
         return new KeyStoreKeySpec(entryAlias,
                 origin,
                 keySize,
-                KeymasterUtils.getDate(keyCharacteristics, KeymasterDefs.KM_TAG_ACTIVE_DATETIME),
-                KeymasterUtils.getDate(keyCharacteristics,
-                        KeymasterDefs.KM_TAG_ORIGINATION_EXPIRE_DATETIME),
-                KeymasterUtils.getDate(keyCharacteristics,
-                        KeymasterDefs.KM_TAG_USAGE_EXPIRE_DATETIME),
+                keyValidityStart,
+                keyValidityForOriginationEnd,
+                keyValidityForConsumptionEnd,
                 purposes,
                 algorithm,
                 padding,
