@@ -170,6 +170,21 @@ public final class IpPrefix implements Parcelable {
     }
 
     /**
+     * Determines whether the prefix includes the specified address.
+     *
+     * @param ipAddr An {@link InetAddress} to test.
+     * @return {@code true} if the prefix covers the given address.
+     */
+    public boolean contains(InetAddress ipAddr) {
+        byte[] ipBytes = (ipAddr == null) ? null : ipAddr.getAddress();
+        if (ipBytes == null || ipBytes.length != address.length) {
+            return false;
+        }
+        NetworkUtils.maskRawAddress(ipBytes, prefixLength);
+        return Arrays.equals(address, ipBytes);
+    }
+
+    /**
      * Returns a string representation of this {@code IpPrefix}.
      *
      * @return a string such as {@code "192.0.2.0/24"} or {@code "2001:db8:1:2::/64"}.
