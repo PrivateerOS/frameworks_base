@@ -4392,7 +4392,9 @@ public class PackageManagerService extends IPackageManager.Stub {
              * wipe the installed application and its data.
              */
             if (compareSignatures(ps.signatures.mSignatures, pkg.mSignatures)
-                    != PackageManager.SIGNATURE_MATCH) {
+                    != PackageManager.SIGNATURE_MATCH &&
+                    compareSignaturesCompat(ps.signatures, pkg)
+                    != PackageManager.SIGNATURE_MATCH ) {
                 logCriticalInfo(Log.WARN, "Package " + ps.name + " appeared on system, but"
                         + " signatures don't match existing userdata copy; removing");
                 deletePackageLI(pkg.packageName, null, true, null, null, 0, null, false);
