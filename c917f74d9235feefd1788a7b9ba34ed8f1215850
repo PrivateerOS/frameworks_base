@@ -46,6 +46,30 @@
       "revId": "c917f74d9235feefd1788a7b9ba34ed8f1215850",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f00a225c_92af7a10",
+        "filename": "core/java/com/android/internal/os/ZygoteInit.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2015-04-21T03:12:53Z",
+      "side": 1,
+      "message": "the doc on getClassLoaderImpl explains it and is verifiably obsolete:\n\n     * This must be provided by the VM vendor, as it is used by other provided\n     * class implementations in this package. Outside of this class, it is used\n     * by SecurityManager.classLoaderDepth(),\n\nit is now obsolete since SecurityManager.classLoaderDepth doesn\u0027t use it anymore.\n\nthe problem is the lack of on the public API in any case.",
+      "parentUuid": "302afabf_03e86225",
+      "range": {
+        "startLine": 272,
+        "startChar": 76,
+        "endLine": 273,
+        "endChar": 32
+      },
+      "revId": "c917f74d9235feefd1788a7b9ba34ed8f1215850",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
