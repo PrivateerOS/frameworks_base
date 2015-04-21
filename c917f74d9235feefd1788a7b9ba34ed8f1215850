@@ -70,6 +70,30 @@
       "revId": "c917f74d9235feefd1788a7b9ba34ed8f1215850",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "302afabf_a367d64e",
+        "filename": "core/java/com/android/internal/os/ZygoteInit.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2015-04-21T03:13:51Z",
+      "side": 1,
+      "message": "That\u0027s what I mean, it seems super-deprecated... :-)",
+      "parentUuid": "f00a225c_92af7a10",
+      "range": {
+        "startLine": 272,
+        "startChar": 76,
+        "endLine": 273,
+        "endChar": 32
+      },
+      "revId": "c917f74d9235feefd1788a7b9ba34ed8f1215850",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
