@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f0f222e5_24eba8f4",
+        "filename": "libs/hwui/OpenGLRenderer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1010334
+      },
+      "writtenOn": "2015-04-27T18:17:17Z",
+      "side": 1,
+      "message": "the opaque flag on a window signifies that drawing content will fill the window, and a clear is not required.\n\nIf you\u0027re seeing an app not fill its window while opaque, that\u0027s generally either a problem in the View system or the app.",
+      "revId": "757d6728d2a75ae3f4f3311a09fc0cd2c672ce65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
