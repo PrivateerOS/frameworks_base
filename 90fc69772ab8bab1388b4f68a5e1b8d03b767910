@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d078be71_10d2fc03",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T21:30:15Z",
+      "side": 1,
+      "message": "NO! This doesn\u0027t work because if the VM does not make a copy, you will break the Java objects up above.",
+      "revId": "90fc69772ab8bab1388b4f68a5e1b8d03b767910",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d078be71_b0e948b3",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 468,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T21:30:15Z",
+      "side": 1,
+      "message": "Can\u0027t compact like this.",
+      "revId": "90fc69772ab8bab1388b4f68a5e1b8d03b767910",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d078be71_10a4bc83",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 483,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T21:30:15Z",
+      "side": 1,
+      "message": "If this is actually moving, just have the caller of the goto return 0 in that spot instead.",
+      "revId": "90fc69772ab8bab1388b4f68a5e1b8d03b767910",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f06142bc_26050814",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 537,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T21:30:15Z",
+      "side": 1,
+      "message": "Same comment about just having the goto exit do a return 0 instead.",
+      "revId": "90fc69772ab8bab1388b4f68a5e1b8d03b767910",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
