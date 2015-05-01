@@ -99,6 +99,24 @@
       "revId": "1b16350169d77ab37597facf1693f1b891b753b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "105fb6fa_7beb1bf3",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1857,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T18:12:42Z",
+      "side": 1,
+      "message": "You can\u0027t remove the release calls. The VM needs to know when it is safe to potentially move those arrays again (i.e. you are finished doing native work on them). Just because they are read-only doesn\u0027t mean it is safe to skip the release (based on my reading of the JNI docs).",
+      "parentUuid": "d078be71_39f1abe1",
+      "revId": "1b16350169d77ab37597facf1693f1b891b753b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
