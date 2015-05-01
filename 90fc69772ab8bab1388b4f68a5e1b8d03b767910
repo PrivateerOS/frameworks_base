@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "f06142bc_86b094bc",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-05-01T21:41:02Z",
+      "side": 1,
+      "message": "Yeah, I realized this as well. Reverted this part.",
+      "parentUuid": "d078be71_10d2fc03",
+      "revId": "90fc69772ab8bab1388b4f68a5e1b8d03b767910",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d078be71_b0e948b3",
         "filename": "rs/jni/android_renderscript_RenderScript.cpp",
         "patchSetId": 8
