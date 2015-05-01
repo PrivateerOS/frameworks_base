@@ -1,0 +1,256 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "100336c0_41b3e87a",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "Please add a constant for maximum kernel arguments (256, even though that is also absurd).",
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01c3e21_dc42456d",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "This is definitely wrong.",
+      "range": {
+        "startLine": 352,
+        "startChar": 28,
+        "endLine": 352,
+        "endChar": 29
+      },
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b017cafa_aa0f3367",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "Please let\u0027s switch away from asserts here. Assertions actually are disabled on Android, which is why there wasn\u0027t even a nice compiler warning for your mis-assignment above. These checks should all be legitimate if statements with an appropriate ALOGE + return 0 for the failure.",
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b017cafa_ca0a6f59",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "Let\u0027s just make a shared length at this point. This way, it is obvious that all of these things are equivalent even further down in the code.",
+      "range": {
+        "startLine": 355,
+        "startChar": 6,
+        "endLine": 355,
+        "endChar": 21
+      },
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01c3e21_bc430974",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "closure",
+      "range": {
+        "startLine": 356,
+        "startChar": 46,
+        "endLine": 356,
+        "endChar": 54
+      },
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01c3e21_7c52113a",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "Shared length",
+      "range": {
+        "startLine": 361,
+        "startChar": 57,
+        "endLine": 361,
+        "endChar": 72
+      },
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "100336c0_41680869",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "Can we just use the same \"length\" parameter. I worry about their automated analysis triggering again because even though you compared these things as equal up above, they are distinct now.",
+      "range": {
+        "startLine": 370,
+        "startChar": 61,
+        "endLine": 370,
+        "endChar": 74
+      },
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b017cafa_6aeb5bf3",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 380,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "Same comment about just using a shared \"length\" (for dep).",
+      "range": {
+        "startLine": 380,
+        "startChar": 45,
+        "endLine": 380,
+        "endChar": 63
+      },
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "100336c0_81622085",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 390,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "Shared length please (for deps) please.",
+      "range": {
+        "startLine": 390,
+        "startChar": 57,
+        "endLine": 390,
+        "endChar": 75
+      },
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "100336c0_615f0cc1",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "Use if + failure return. Also switch to a common \"length\" parameter after this statement.",
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01c3e21_5c4f5592",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "closure",
+      "range": {
+        "startLine": 424,
+        "startChar": 46,
+        "endLine": 424,
+        "endChar": 54
+      },
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01c3e21_fcb8e1da",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1829,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T04:31:04Z",
+      "side": 1,
+      "message": "Can you validate this alloca as well? We can limit it to 256 arguments.",
+      "revId": "b7c62a32198b460a5b7cb14ba05f1348a9b68c45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
