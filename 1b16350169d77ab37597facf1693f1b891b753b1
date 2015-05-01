@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f0d30294_078d9603",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-05-01T16:26:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d01c3e21_1c295d84",
+      "range": {
+        "startLine": 445,
+        "startChar": 46,
+        "endLine": 445,
+        "endChar": 54
+      },
+      "revId": "1b16350169d77ab37597facf1693f1b891b753b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "100336c0_e1f83cfa",
         "filename": "rs/jni/android_renderscript_RenderScript.cpp",
         "patchSetId": 2
@@ -36,6 +60,24 @@
       "writtenOn": "2015-05-01T05:29:48Z",
       "side": 1,
       "message": "This has to release ains as well (just like the usual exit path). We haven\u0027t called Get* on the other arrays, however, so that part is unnecessary. It would also be good if we can mark the context dead/invalid at this point. I don\u0027t see a convenient way to do that at the moment, but it would be good to add in a later CL.",
+      "revId": "1b16350169d77ab37597facf1693f1b891b753b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0c50acf_a8ae1397",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1857,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-05-01T16:26:03Z",
+      "side": 1,
+      "message": "Released ains.\nIn general we lack a way to notify Java of any exceptions in ForEach -- another example being the black patch bug we saw. I will file a separate bug for that.",
+      "parentUuid": "100336c0_e1f83cfa",
       "revId": "1b16350169d77ab37597facf1693f1b891b753b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
