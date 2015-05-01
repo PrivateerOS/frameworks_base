@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d078be71_0a172b44",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 431,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T20:34:53Z",
+      "side": 1,
+      "message": "This should really be jsizes to be consistent with our other variables.",
+      "range": {
+        "startLine": 431,
+        "startChar": 50,
+        "endLine": 431,
+        "endChar": 55
+      },
+      "revId": "e96b45afc0a1861971f206bdc1ebcdcbaa1706f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d078be71_ea110f51",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T20:34:53Z",
+      "side": 1,
+      "message": "This should really be jsizes to be consistent with our other variables.",
+      "range": {
+        "startLine": 494,
+        "startChar": 50,
+        "endLine": 494,
+        "endChar": 55
+      },
+      "revId": "e96b45afc0a1861971f206bdc1ebcdcbaa1706f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f06142bc_60d1a87b",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 1890,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-01T20:34:53Z",
+      "side": 1,
+      "message": "We really should check that in_ptr is not nullptr (which we do in some places in this file, but not others). Let\u0027s clean that up in a separate CL after this though. We should not be calling any Release methods if we didn\u0027t actually Get that particular array.",
+      "revId": "e96b45afc0a1861971f206bdc1ebcdcbaa1706f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
