@@ -81,6 +81,24 @@
       "revId": "1b16350169d77ab37597facf1693f1b891b753b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d078be71_39f1abe1",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1857,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-05-01T18:08:09Z",
+      "side": 1,
+      "message": "Releasing those JNI pointers is actually unnecessary, since all pointers are read-only and not a copy.\nI removed all ReleaseXXXArrayElements() calls in nScriptForEach.",
+      "parentUuid": "b0c50acf_a8ae1397",
+      "revId": "1b16350169d77ab37597facf1693f1b891b753b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
