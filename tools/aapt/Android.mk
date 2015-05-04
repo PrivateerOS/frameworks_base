@@ -70,6 +70,9 @@ aaptHostStaticLibs := \
 aaptCFlags := -DAAPT_VERSION=\"$(BUILD_NUMBER)\"
 aaptCFlags += -Wall -Werror
 
+# Images.cpp: variable 'fp' might be clobbered by 'longjmp' or 'vfork' [-Werror=clobbered]
+aaptCFlags += -Wno-error=clobbered
+
 ifeq ($(HOST_OS),linux)
     aaptHostLdLibs += -lrt -ldl -lpthread
 endif
