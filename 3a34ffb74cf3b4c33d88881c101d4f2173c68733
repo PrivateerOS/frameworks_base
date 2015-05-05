@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f06142bc_40365f93",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1057059
+      },
+      "writtenOn": "2015-05-05T21:06:04Z",
+      "side": 1,
+      "message": "assigning",
+      "range": {
+        "startLine": 10,
+        "startChar": 48,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "3a34ffb74cf3b4c33d88881c101d4f2173c68733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d078be71_167bd175",
+        "filename": "services/core/java/com/android/server/wm/WindowStateAnimator.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1057059
+      },
+      "writtenOn": "2015-05-05T21:06:04Z",
+      "side": 1,
+      "message": "Is this comment needed? it implies we are only saving the parent state due to keyguard animation.",
+      "range": {
+        "startLine": 317,
+        "startChar": 48,
+        "endLine": 317,
+        "endChar": 89
+      },
+      "revId": "3a34ffb74cf3b4c33d88881c101d4f2173c68733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
