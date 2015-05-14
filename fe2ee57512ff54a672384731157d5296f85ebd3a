@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8dc2ad55_3a6bd9a0",
+        "filename": "services/core/java/com/android/server/am/ProviderMap.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1023586
+      },
+      "writtenOn": "2015-05-14T08:18:01Z",
+      "side": 1,
+      "message": "Not sure if only change this condition will be simpler and better:\nif (userId \u003d\u003d UserHandle.USER_ALL || userId \u003d\u003d UserHandle.USER_OWNER) {",
+      "range": {
+        "startLine": 210,
+        "startChar": 8,
+        "endLine": 210,
+        "endChar": 27
+      },
+      "revId": "fe2ee57512ff54a672384731157d5296f85ebd3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
