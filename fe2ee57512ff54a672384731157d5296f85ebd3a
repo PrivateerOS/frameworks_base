@@ -22,6 +22,30 @@
       "revId": "fe2ee57512ff54a672384731157d5296f85ebd3a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6dbd79c9_5cf5f1ff",
+        "filename": "services/core/java/com/android/server/am/ProviderMap.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1057059
+      },
+      "writtenOn": "2015-05-15T02:05:56Z",
+      "side": 1,
+      "message": "Agreed that would be better.",
+      "parentUuid": "8dc2ad55_3a6bd9a0",
+      "range": {
+        "startLine": 210,
+        "startChar": 8,
+        "endLine": 210,
+        "endChar": 27
+      },
+      "revId": "fe2ee57512ff54a672384731157d5296f85ebd3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
