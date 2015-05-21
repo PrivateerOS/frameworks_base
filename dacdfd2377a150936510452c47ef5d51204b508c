@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d031dc0_02fa8bef",
+        "filename": "packages/SystemUI/src/com/android/systemui/keyguard/KeyguardViewMediator.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1038763
+      },
+      "writtenOn": "2015-05-21T23:39:49Z",
+      "side": 1,
+      "message": "nit: we usually don\u0027t use final for local variables unless it is needed by an inner class",
+      "revId": "dacdfd2377a150936510452c47ef5d51204b508c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cda1050e_ae8c578c",
+        "filename": "packages/SystemUI/src/com/android/systemui/keyguard/KeyguardViewMediator.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 940,
+      "author": {
+        "id": 1038763
+      },
+      "writtenOn": "2015-05-21T23:39:49Z",
+      "side": 1,
+      "message": "same",
+      "revId": "dacdfd2377a150936510452c47ef5d51204b508c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cda1050e_8e919ba4",
+        "filename": "packages/SystemUI/src/com/android/systemui/keyguard/KeyguardViewMediator.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1545,
+      "author": {
+        "id": 1038763
+      },
+      "writtenOn": "2015-05-21T23:39:49Z",
+      "side": 1,
+      "message": "same",
+      "revId": "dacdfd2377a150936510452c47ef5d51204b508c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
