@@ -19,6 +19,29 @@
     },
     {
       "key": {
+        "uuid": "cda1050e_31b60acc",
+        "filename": "packages/SystemUI/src/com/android/systemui/keyguard/KeyguardViewMediator.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2015-05-21T23:57:53Z",
+      "side": 1,
+      "message": "It makes sense to call this unconditionally. Please change to:\n\nsetShowingLocked(!shouldWaitForProvisioning() \u0026\u0026 !mLockPatternUtils.isLockScreenDisabled());\nupdateInputRestrictedLocked()",
+      "range": {
+        "startLine": 548,
+        "startChar": 8,
+        "endLine": 550,
+        "endChar": 9
+      },
+      "revId": "dacdfd2377a150936510452c47ef5d51204b508c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cda1050e_ae8c578c",
         "filename": "packages/SystemUI/src/com/android/systemui/keyguard/KeyguardViewMediator.java",
         "patchSetId": 2
