@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d470d3e_efa59d2a",
+        "filename": "core/jni/android_util_Log.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1013030
+      },
+      "writtenOn": "2015-05-28T09:40:13Z",
+      "side": 1,
+      "message": "Is ANDROID_LOG_INFO the default log level for all tags? If so should this even be a param here?",
+      "range": {
+        "startLine": 45,
+        "startChar": 49,
+        "endLine": 45,
+        "endChar": 65
+      },
+      "revId": "1f9e3e93e1e86620858c97e4af8b32e2738f47c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
