@@ -22,6 +22,30 @@
       "revId": "1f9e3e93e1e86620858c97e4af8b32e2738f47c4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6d1bb95b_7260a67e",
+        "filename": "core/jni/android_util_Log.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1032276
+      },
+      "writtenOn": "2015-06-08T16:47:43Z",
+      "side": 1,
+      "message": "The same interface __android_log_is_loggable() can be used downstream in logd with ANDROID_LOG_VERBOSE (default for logger, less strict, more inert, except when property is specified). The advantage of this interface is that it can be optimized through caching to take 70ns rather than always around 500ns in order to resolve the filter.\n\nSee:\n\nhttps://android-review.googlesource.com/#/c/110204\nhttps://android-review.googlesource.com/#/c/142808\n\n(it would help if I had some review muscle on these two as well ;-), especially since one of these is where the 70ns improvement noted above happens).",
+      "parentUuid": "8d470d3e_efa59d2a",
+      "range": {
+        "startLine": 45,
+        "startChar": 49,
+        "endLine": 45,
+        "endChar": 65
+      },
+      "revId": "1f9e3e93e1e86620858c97e4af8b32e2738f47c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
