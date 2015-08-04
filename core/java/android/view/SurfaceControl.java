@@ -43,6 +43,8 @@ public class SurfaceControl {
     private static native void nativeScreenshot(IBinder displayToken, Surface consumer,
             Rect sourceCrop, int width, int height, int minLayer, int maxLayer,
             boolean allLayers, boolean useIdentityTransform);
+    private static native boolean nativeSetCaptureDisabled(IBinder displayToken,
+            int userId, boolean disabled);
 
     private static native void nativeOpenTransaction();
     private static native void nativeCloseTransaction();
@@ -738,5 +740,11 @@ public class SurfaceControl {
         }
         nativeScreenshot(display, consumer, sourceCrop, width, height,
                 minLayer, maxLayer, allLayers, useIdentityTransform);
+    }
+
+    public static boolean setScreenCaptureDisabled(int userId, boolean disabled) {
+        IBinder displayToken = SurfaceControl.getBuiltInDisplay(
+                SurfaceControl.BUILT_IN_DISPLAY_ID_MAIN);
+        return nativeSetCaptureDisabled(displayToken, userId, disabled);
     }
 }

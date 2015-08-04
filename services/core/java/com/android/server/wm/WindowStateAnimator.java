@@ -793,7 +793,7 @@ class WindowStateAnimator {
             }
 
             if (mService.isScreenCaptureDisabledLocked(UserHandle.getUserId(mWin.mOwnerUid))) {
-                flags |= SurfaceControl.SECURE;
+                Slog.i(TAG, "It's not good to update the secure here, we have changed the logic.");
             }
 
             int width;

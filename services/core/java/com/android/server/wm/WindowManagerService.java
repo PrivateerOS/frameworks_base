@@ -2607,7 +2607,9 @@ public class WindowManagerService extends IWindowManager.Stub
         }
 
         synchronized(mWindowMap) {
-            mScreenCaptureDisabled.put(userId, disabled);
+            if (SurfaceControl.setScreenCaptureDisabled(userId, disabled)) {
+                mScreenCaptureDisabled.put(userId, disabled);
+            }
         }
     }
 

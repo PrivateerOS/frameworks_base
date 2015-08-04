@@ -213,6 +213,15 @@ static void nativeScreenshot(JNIEnv* env, jclass clazz, jobject displayTokenObj,
     }
 }
 
+static bool nativeSetCaptureDisabled(JNIEnv* env, jclass clazz, jobject display,
+        int userId, bool disabled) {
+    sp<IBinder> displayToken = ibinderForJavaObject(env, display);
+    if (displayToken != NULL) {
+        return ScreenshotClient::updateCaptureDisabled(displayToken, userId, disabled);
+    }
+    return false;
+}
+
 static void nativeOpenTransaction(JNIEnv* env, jclass clazz) {
     SurfaceComposerClient::openGlobalTransaction();
 }
@@ -589,6 +598,8 @@ static JNINativeMethod sSurfaceControlMethods[] = {
             (void*)nativeScreenshotBitmap },
     {"nativeScreenshot", "(Landroid/os/IBinder;Landroid/view/Surface;Landroid/graphics/Rect;IIIIZZ)V",
             (void*)nativeScreenshot },
+    {"nativeSetCaptureDisabled", "(Landroid/os/IBinder;IZ)Z",
+            (void*)nativeSetCaptureDisabled},
     {"nativeOpenTransaction", "()V",
             (void*)nativeOpenTransaction },
     {"nativeCloseTransaction", "()V",
