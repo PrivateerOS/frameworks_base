@@ -413,7 +413,8 @@ static pid_t ForkAndSpecializeCommon(JNIEnv* env, uid_t uid, gid_t gid, jintArra
                                      jint mount_external,
                                      jstring java_se_info, jstring java_se_name,
                                      bool is_system_server, jintArray fdsToClose,
-                                     jstring instructionSet, jstring dataDir) {
+                                     jstring instructionSet, jstring dataDir,
+                                     jboolean java_isPrivApp) {
   SetSigChldHandler();
 
   pid_t pid = fork();
@@ -527,10 +528,12 @@ static pid_t ForkAndSpecializeCommon(JNIEnv* env, uid_t uid, gid_t gid, jintArra
           RuntimeAbort(env);
         }
     }
-    rc = selinux_android_setcontext(uid, is_system_server, se_info_c_str, se_name_c_str);
+
+    bool isPrivApp = (java_isPrivApp == JNI_TRUE) ? true : false;
+    rc = selinux_android_setcontext(uid, is_system_server, se_info_c_str, se_name_c_str, isPrivApp);
     if (rc == -1) {
-      ALOGE("selinux_android_setcontext(%d, %d, \"%s\", \"%s\") failed", uid,
-            is_system_server, se_info_c_str, se_name_c_str);
+      ALOGE("selinux_android_setcontext(%d, %d, \"%s\", \"%s\" %d) failed", uid,
+            is_system_server, se_info_c_str, se_name_c_str, isPrivApp);
       RuntimeAbort(env);
     }
 
@@ -567,7 +570,8 @@ static jint com_android_internal_os_Zygote_nativeForkAndSpecialize(
         JNIEnv* env, jclass, jint uid, jint gid, jintArray gids,
         jint debug_flags, jobjectArray rlimits,
         jint mount_external, jstring se_info, jstring se_name,
-        jintArray fdsToClose, jstring instructionSet, jstring appDataDir) {
+        jintArray fdsToClose, jstring instructionSet, jstring appDataDir,
+        jboolean isPrivApp) {
     // Grant CAP_WAKE_ALARM to the Bluetooth process.
     jlong capabilities = 0;
     if (uid == AID_BLUETOOTH) {
@@ -576,7 +580,7 @@ static jint com_android_internal_os_Zygote_nativeForkAndSpecialize(
 
     return ForkAndSpecializeCommon(env, uid, gid, gids, debug_flags,
             rlimits, capabilities, capabilities, mount_external, se_info,
-            se_name, false, fdsToClose, instructionSet, appDataDir);
+            se_name, false, fdsToClose, instructionSet, appDataDir, isPrivApp);
 }
 
 static jint com_android_internal_os_Zygote_nativeForkSystemServer(
@@ -587,7 +591,7 @@ static jint com_android_internal_os_Zygote_nativeForkSystemServer(
                                       debug_flags, rlimits,
                                       permittedCapabilities, effectiveCapabilities,
                                       MOUNT_EXTERNAL_NONE, NULL, NULL, true, NULL,
-                                      NULL, NULL);
+                                      NULL, NULL, JNI_FALSE);
   if (pid > 0) {
       // The zygote process checks whether the child process has died or not.
       ALOGI("System server process %d has been created", pid);
@@ -606,7 +610,7 @@ static jint com_android_internal_os_Zygote_nativeForkSystemServer(
 
 static const JNINativeMethod gMethods[] = {
     { "nativeForkAndSpecialize",
-      "(II[II[[IILjava/lang/String;Ljava/lang/String;[ILjava/lang/String;Ljava/lang/String;)I",
+      "(II[II[[IILjava/lang/String;Ljava/lang/String;[ILjava/lang/String;Ljava/lang/String;Z)I",
       (void *) com_android_internal_os_Zygote_nativeForkAndSpecialize },
     { "nativeForkSystemServer", "(II[II[[IJJ)I",
       (void *) com_android_internal_os_Zygote_nativeForkSystemServer }

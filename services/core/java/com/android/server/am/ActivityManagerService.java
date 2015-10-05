@@ -3054,7 +3054,8 @@ public final class ActivityManagerService extends ActivityManagerNative
             Process.ProcessStartResult startResult = Process.start(entryPoint,
                     app.processName, uid, uid, gids, debugFlags, mountExternal,
                     app.info.targetSdkVersion, app.info.seinfo, requiredAbi, instructionSet,
-                    app.info.dataDir, entryPointArgs);
+                    app.info.dataDir, app.info.isPrivilegedApp(), entryPointArgs);
+
             checkTime(startTime, "startProcess: returned from zygote!");
 
             if (app.isolated) {

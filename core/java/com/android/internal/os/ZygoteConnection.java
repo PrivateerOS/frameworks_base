@@ -225,7 +225,7 @@ class ZygoteConnection {
             pid = Zygote.forkAndSpecialize(parsedArgs.uid, parsedArgs.gid, parsedArgs.gids,
                     parsedArgs.debugFlags, rlimits, parsedArgs.mountExternal, parsedArgs.seInfo,
                     parsedArgs.niceName, fdsToClose, parsedArgs.instructionSet,
-                    parsedArgs.appDataDir);
+                    parsedArgs.appDataDir, parsedArgs.isPrivApp);
         } catch (ErrnoException ex) {
             logAndPrintError(newStderr, "Exception creating pipe", ex);
         } catch (IllegalArgumentException ex) {
@@ -372,6 +372,11 @@ class ZygoteConnection {
          * not be reliable in the case of process-sharing apps.
          */
         String appDataDir;
+
+         /**
+         * Set to true if privileged app
+         */
+        boolean isPrivApp;
 
         /**
          * Constructs instance and parses args
@@ -527,6 +532,12 @@ class ZygoteConnection {
                     instructionSet = arg.substring(arg.indexOf('=') + 1);
                 } else if (arg.startsWith("--app-data-dir=")) {
                     appDataDir = arg.substring(arg.indexOf('=') + 1);
+                } else if (arg.startsWith("--is-priv-app")) {
+                    if (isPrivApp) {
+                        throw new IllegalArgumentException(
+                                "Duplicate arg specified");
+                    }
+                    isPrivApp = true;
                 } else {
                     break;
                 }
