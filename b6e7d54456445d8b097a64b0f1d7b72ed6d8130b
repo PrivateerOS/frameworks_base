@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cb90200c_c2d5643e",
+        "filename": "core/java/android/os/Process.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2015-10-05T20:54:34Z",
+      "side": 1,
+      "message": "spaces instead of tabs.",
+      "revId": "b6e7d54456445d8b097a64b0f1d7b72ed6d8130b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ab976c01_c47c9278",
+        "filename": "core/java/android/os/Process.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2015-10-05T20:54:34Z",
+      "side": 1,
+      "message": "tabs",
+      "revId": "b6e7d54456445d8b097a64b0f1d7b72ed6d8130b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ab804cc5_190e6fb6",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2015-10-05T20:54:34Z",
+      "side": 1,
+      "message": "tabs",
+      "revId": "b6e7d54456445d8b097a64b0f1d7b72ed6d8130b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
