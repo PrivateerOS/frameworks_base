@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dfb462b2_14b4f109",
+        "filename": "services/core/java/com/android/server/AssetAtlasService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1040058
+      },
+      "writtenOn": "2015-10-14T20:38:07Z",
+      "side": 1,
+      "message": "I think you can take the minimal boot time out as a separate CL . And let this one focusing on fix exception. \n\nChanging the timing here arbitrary doesn\u0027t seems like a very attractive change.",
+      "range": {
+        "startLine": 421,
+        "startChar": 20,
+        "endLine": 421,
+        "endChar": 27
+      },
+      "revId": "fc8ee9a6510b91ff3b443538d4a13de5f77508c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3fa3be81_fb710a5c",
+        "filename": "services/core/java/com/android/server/AssetAtlasService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 425,
+      "author": {
+        "id": 1040058
+      },
+      "writtenOn": "2015-10-14T20:38:07Z",
+      "side": 1,
+      "message": "Can you elaborate on what is causing the ConcurrentModificationException ?\n\nAssuming everything is done correctly, this await should be waiting for all the work are done.\nSo after this call, there should not be any more results write from the ComputeWorker.",
+      "range": {
+        "startLine": 425,
+        "startChar": 16,
+        "endLine": 425,
+        "endChar": 28
+      },
+      "revId": "fc8ee9a6510b91ff3b443538d4a13de5f77508c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
