@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b6da7ea7_fd30cf97",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-10T20:41:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "56cb02e2_da26b5a6",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16ac2a06_f59aaa92",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-11-10T19:36:21Z",
       "side": 1,
       "message": "Drop \"release\".",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6a6b626_b477861f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-10T20:41:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16ac2a06_f59aaa92",
       "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "96d1fa8e_d12696a6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-10T20:41:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7689e6a7_65baa28d",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "96d1fa8e_11330e39",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
@@ -64,6 +118,24 @@
       "writtenOn": "2015-11-10T19:36:21Z",
       "side": 1,
       "message": "Line length limit reached",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "369daed4_16614215",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-10T20:41:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "96d1fa8e_11330e39",
       "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "369daed4_36643e25",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-10T20:41:29Z",
+      "side": 1,
+      "message": "No that\u0027s not quite right. Developers wont be changing their prod config either way (they\u0027d just have to add overridePins\u003dtrue to all the debug-override anchors). Its because the purpose of these CA\u0027s is for connecting to testing/development backends that will obviously not be pinned.",
+      "parentUuid": "16c50ace_2d3195c8",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f6a6b626_b471467e",
         "filename": "core/java/android/security/net/config/XmlConfigSource.java",
         "patchSetId": 1
@@ -104,6 +194,24 @@
     },
     {
       "key": {
+        "uuid": "16c50ace_edcc9db6",
+        "filename": "core/java/android/security/net/config/XmlConfigSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-10T20:41:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f6a6b626_b471467e",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "96d1fa8e_d16e9607",
         "filename": "core/java/android/security/net/config/XmlConfigSource.java",
         "patchSetId": 1
@@ -115,6 +223,24 @@
       "writtenOn": "2015-11-10T19:36:21Z",
       "side": 1,
       "message": "Suggestion: extract configType \u003d\u003d ... into boolean defaultOverridesPins local variable for readability.",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6d7f27c_b3a96abd",
+        "filename": "core/java/android/security/net/config/XmlConfigSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-10T20:41:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "96d1fa8e_d16e9607",
       "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
