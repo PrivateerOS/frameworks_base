@@ -1,0 +1,123 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "56cb02e2_da26b5a6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-10T19:36:21Z",
+      "side": 1,
+      "message": "are to only be used -\u003e are only used (more precise). Otherwise it might be interpreted as thought it\u0027s up to the developer to not use these configs in non-debug builds.",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16ac2a06_f59aaa92",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-10T19:36:21Z",
+      "side": 1,
+      "message": "Drop \"release\".",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7689e6a7_65baa28d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-10T19:36:21Z",
+      "side": 1,
+      "message": "a no-op -\u003e ignored.",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "96d1fa8e_11330e39",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-10T19:36:21Z",
+      "side": 1,
+      "message": "Line length limit reached",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16c50ace_2d3195c8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-10T19:36:21Z",
+      "side": 1,
+      "message": "I think the reasoning is a bit wrong here. The reason they override pins by default is that we don\u0027t want the developer to change their prod config (base-config/domain-config) which may be using pinning.",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6a6b626_b471467e",
+        "filename": "core/java/android/security/net/config/XmlConfigSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-10T19:36:21Z",
+      "side": 1,
+      "message": "1. Make final and move up to the section above.\n2. Rename to mDebugBuild.",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "96d1fa8e_d16e9607",
+        "filename": "core/java/android/security/net/config/XmlConfigSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-10T19:36:21Z",
+      "side": 1,
+      "message": "Suggestion: extract configType \u003d\u003d ... into boolean defaultOverridesPins local variable for readability.",
+      "revId": "4feb0d849edcaf3431550a9be48bbc4ea143818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
