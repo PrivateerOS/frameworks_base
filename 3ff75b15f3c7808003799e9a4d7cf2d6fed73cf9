@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "16c50ace_3931d3c8",
+        "filename": "core/java/android/accounts/ChooseTypeAndAccountActivity.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1001986
+      },
+      "writtenOn": "2015-11-11T18:49:12Z",
+      "side": 1,
+      "message": "I suggest an ensureAccountsQueried() method and use it in the 3 places.",
+      "revId": "3ff75b15f3c7808003799e9a4d7cf2d6fed73cf9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
