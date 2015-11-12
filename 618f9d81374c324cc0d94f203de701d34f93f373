@@ -16,6 +16,24 @@
       "revId": "618f9d81374c324cc0d94f203de701d34f93f373",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "368beea4_3d826f26",
+        "filename": "core/java/android/accounts/AccountManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1858,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2015-11-12T12:52:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b25eb9e_f6df2027",
+      "revId": "618f9d81374c324cc0d94f203de701d34f93f373",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
