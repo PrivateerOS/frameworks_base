@@ -22,6 +22,30 @@
       "revId": "0a4e884d1e425515a0e1916bfec35b69325a156f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "76d4867d_db87bcf2",
+        "filename": "services/core/java/com/android/server/location/GpsLocationProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1949,
+      "author": {
+        "id": 1080077
+      },
+      "writtenOn": "2015-11-16T22:28:14Z",
+      "side": 1,
+      "message": "Yes, it could potentially call the api multiple times in order to provide all the available / registered cell information to the GPS. SUPL/GPS may use the 1st one available (if the radio technology/data is compatible with the CellInfo item in SUPL), or another one from the list. It\u0027s not going to be a long list anyway, on most platforms with a single cellular radio we can register to one cell only, so one element. I suppose we could have a list of 2 in case of dual Sim dual active.",
+      "parentUuid": "5b25eb9e_ccf0088c",
+      "range": {
+        "startLine": 1949,
+        "startChar": 0,
+        "endLine": 1949,
+        "endChar": 44
+      },
+      "revId": "0a4e884d1e425515a0e1916bfec35b69325a156f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
