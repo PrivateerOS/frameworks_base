@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "db11db43_e00d16be",
+        "filename": "core/java/android/accounts/ChooseTypeAndAccountActivity.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2015-11-17T16:24:54Z",
+      "side": 1,
+      "message": "This time mAccounts won\u0027t be overwritten for saved instance case as it was before.",
+      "revId": "9d471fa153adbe96fd42c810e0a7ad8d1cd96cdf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
