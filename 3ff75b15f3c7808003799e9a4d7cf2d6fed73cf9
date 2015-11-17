@@ -16,6 +16,24 @@
       "revId": "3ff75b15f3c7808003799e9a4d7cf2d6fed73cf9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b8e83ee_06103e66",
+        "filename": "core/java/android/accounts/ChooseTypeAndAccountActivity.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2015-11-17T16:23:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16c50ace_3931d3c8",
+      "revId": "3ff75b15f3c7808003799e9a4d7cf2d6fed73cf9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
