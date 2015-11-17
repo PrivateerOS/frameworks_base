@@ -70,6 +70,30 @@
       "revId": "0a4e884d1e425515a0e1916bfec35b69325a156f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b3453db_5daefc59",
+        "filename": "services/core/java/com/android/server/location/GpsLocationProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1949,
+      "author": {
+        "id": 1080077
+      },
+      "writtenOn": "2015-11-17T01:14:40Z",
+      "side": 1,
+      "message": "Actually there is a break to exit the loop when a registered cell has been processed. (I did the patch a few months ago so I had to refresh my memory ) Will upload a new patch shortly with the break easier to read and without the return (so we continue until there is no other cell, or a correct one has been provided to the gps)\nIn this approach we use the first good cell info, and then exit.",
+      "parentUuid": "5b2a4b7b_9f1d7cf6",
+      "range": {
+        "startLine": 1949,
+        "startChar": 0,
+        "endLine": 1949,
+        "endChar": 44
+      },
+      "revId": "0a4e884d1e425515a0e1916bfec35b69325a156f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
