@@ -94,6 +94,30 @@
       "revId": "0a4e884d1e425515a0e1916bfec35b69325a156f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b25eb9e_42fb9fa1",
+        "filename": "services/core/java/com/android/server/location/GpsLocationProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1949,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2015-11-17T01:37:32Z",
+      "side": 1,
+      "message": "eek.  yeah - the formatting appear off and I didn\u0027t notice the scoping on the break.  First seems ok for now - no worse than we did before.",
+      "parentUuid": "1b3453db_5daefc59",
+      "range": {
+        "startLine": 1949,
+        "startChar": 0,
+        "endLine": 1949,
+        "endChar": 44
+      },
+      "revId": "0a4e884d1e425515a0e1916bfec35b69325a156f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
