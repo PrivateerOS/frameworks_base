@@ -118,6 +118,30 @@
       "revId": "0a4e884d1e425515a0e1916bfec35b69325a156f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "76d4867d_16780b10",
+        "filename": "services/core/java/com/android/server/location/GpsLocationProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1949,
+      "author": {
+        "id": 1080077
+      },
+      "writtenOn": "2015-11-17T02:03:19Z",
+      "side": 1,
+      "message": "Note that before, when device is attached to LTE, type is set to AGPS_REF_LOCATION_TYPE_GSM_CELLID and the gps uses a wrong CellInfo",
+      "parentUuid": "5b25eb9e_42fb9fa1",
+      "range": {
+        "startLine": 1949,
+        "startChar": 0,
+        "endLine": 1949,
+        "endChar": 44
+      },
+      "revId": "0a4e884d1e425515a0e1916bfec35b69325a156f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
