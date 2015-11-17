@@ -46,6 +46,30 @@
       "revId": "0a4e884d1e425515a0e1916bfec35b69325a156f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b2a4b7b_9f1d7cf6",
+        "filename": "services/core/java/com/android/server/location/GpsLocationProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1949,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2015-11-17T00:38:17Z",
+      "side": 1,
+      "message": "That\u0027s a pretty radical change in the use of the API.  Unless the receiver timestamps calls they have no way to know the last 2 calls all referred to a single location and they will likely just use the last call.\n\nIf we want to send a cluster of cell info we should change the set_ref_location_cellid to accept an array of param-sets.\nIf we want them to only act on a cell info, we should decide which one to use and only call them once.",
+      "parentUuid": "76d4867d_db87bcf2",
+      "range": {
+        "startLine": 1949,
+        "startChar": 0,
+        "endLine": 1949,
+        "endChar": 44
+      },
+      "revId": "0a4e884d1e425515a0e1916bfec35b69325a156f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
