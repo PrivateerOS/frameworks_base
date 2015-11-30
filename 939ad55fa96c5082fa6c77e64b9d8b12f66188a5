@@ -1,0 +1,157 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bbe987fc_b4458e2a",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "Suggestion: ... based on a directory where certificates are stored as individual files named after a hash of their SubjectName for more efficient lookups.",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b0923b2_8be4b1d0",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "* Looks like this can be private -- it\u0027s not used by subclasses.\n* Rename to mCertDir or mDir. The class doesn\u0027t care whether these are CAs or not. These are just certs... If the class does care, then reflect that in its name.",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b0923b2_ebfe8d5b",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "Simpler: I don\u0027t think there\u0027s a need to cache this factory. You can create it in getCertificates which will do that just once anyway.",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3bd59733_7013ae76",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "Style:\n* No need to explicitly assign null.\n* Add an empty line to separate final from non-final fields.",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb1267d6_2c3efbb6",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "I don\u0027t think this check is guaranteed to return true iff the DER-encoded form of the two keys is the same. There\u0027s nothing in the contract of PublicKey or its parent Key that says how PublicKey.equals should work. For example, it some providers may implement it such that their keys can be equal only to their own keys.\n\nI suggest explicitly checking:\n1. Whether the two references are the same, and, if not,\n2. Whether getFormat and getEncoded are the same between the two instances.",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1be45325_6f2bcd5f",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "Style: No need for public in interface declarations. All interface methods are public.",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1be45325_2f25c588",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "* Drop true -- this expression can be empty just fine.\n* It might be better to reorder isCaRemoved and file exists checks. This will make it easier to see the loop\u0027s termination condition.\n* Use index \u003e\u003d 0 as the termination expression. In theory, this could overflow...",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb1267d6_0c6697fc",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "I suggest renaming this into isCertMarkedAsRemoved for clarity.",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fbde9f59_0e09eb06",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "caFile -\u003e certFile or, better yet, file",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
