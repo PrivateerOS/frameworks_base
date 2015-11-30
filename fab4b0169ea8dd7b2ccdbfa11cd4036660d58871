@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "bb1267d6_4c812f21",
+        "filename": "core/java/android/security/net/config/KeyStoreCertificateSource.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-30T22:59:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7bf38fea_b2e11e53",
+      "revId": "fab4b0169ea8dd7b2ccdbfa11cd4036660d58871",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7bf38fea_d2c5c2b2",
         "filename": "core/java/android/security/net/config/ResourceCertificateSource.java",
         "patchSetId": 2
@@ -64,6 +82,24 @@
       "writtenOn": "2015-11-30T22:16:29Z",
       "side": 1,
       "message": "Wrap ensureInitialized and obtaining the reference to TrustedCertificateIndex into synchronized (mLock) to ensure visibility of latest value of mIndex.\n\nI\u0027d suggest doing the same for consistency in getCertificates, although that\u0027s not strictly required there.",
+      "revId": "fab4b0169ea8dd7b2ccdbfa11cd4036660d58871",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b0923b2_4eafe7a1",
+        "filename": "core/java/android/security/net/config/ResourceCertificateSource.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-30T22:59:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9b0923b2_2b5385ed",
       "revId": "fab4b0169ea8dd7b2ccdbfa11cd4036660d58871",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
