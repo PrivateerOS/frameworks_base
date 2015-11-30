@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "3bd59733_10ac6af1",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-30T22:59:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bbe987fc_b4458e2a",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9b0923b2_8be4b1d0",
         "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-11-30T22:16:29Z",
       "side": 1,
       "message": "* Looks like this can be private -- it\u0027s not used by subclasses.\n* Rename to mCertDir or mDir. The class doesn\u0027t care whether these are CAs or not. These are just certs... If the class does care, then reflect that in its name.",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b0923b2_6b3a9d76",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-30T22:59:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9b0923b2_8be4b1d0",
       "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "db0f1bb0_d02a5425",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-30T22:59:16Z",
+      "side": 1,
+      "message": "Its used in readCertificate which is used from getCertificates and from findBySubjectAndPublicKey.",
+      "parentUuid": "9b0923b2_ebfe8d5b",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3bd59733_7013ae76",
         "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
         "patchSetId": 1
@@ -64,6 +118,24 @@
       "writtenOn": "2015-11-30T22:16:29Z",
       "side": 1,
       "message": "Style:\n* No need to explicitly assign null.\n* Add an empty line to separate final from non-final fields.",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1be45325_32f4087e",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-30T22:59:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3bd59733_7013ae76",
       "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "9b0923b2_eb256d57",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-30T22:59:16Z",
+      "side": 1,
+      "message": "This is how conscrypt does the lookup in TrustedCertificateIndex, I don\u0027t want to make it inconsistent.",
+      "parentUuid": "bb1267d6_2c3efbb6",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1be45325_6f2bcd5f",
         "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
         "patchSetId": 1
@@ -98,6 +188,24 @@
       "writtenOn": "2015-11-30T22:16:29Z",
       "side": 1,
       "message": "Style: No need for public in interface declarations. All interface methods are public.",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db0f1bb0_703a8876",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-30T22:59:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1be45325_6f2bcd5f",
       "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "bbe987fc_b70eb07a",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-30T22:59:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1be45325_2f25c588",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bb1267d6_0c6697fc",
         "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
         "patchSetId": 1
@@ -138,6 +264,24 @@
     },
     {
       "key": {
+        "uuid": "1be45325_52e794d2",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-30T22:59:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bb1267d6_0c6697fc",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fbde9f59_0e09eb06",
         "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
         "patchSetId": 1
@@ -149,6 +293,24 @@
       "writtenOn": "2015-11-30T22:16:29Z",
       "side": 1,
       "message": "caFile -\u003e certFile or, better yet, file",
+      "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fbde9f59_d144a44f",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-11-30T22:59:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fbde9f59_0e09eb06",
       "revId": "939ad55fa96c5082fa6c77e64b9d8b12f66188a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
