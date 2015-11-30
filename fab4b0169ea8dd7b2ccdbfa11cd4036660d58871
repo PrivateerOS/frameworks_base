@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7bf38fea_b2e11e53",
+        "filename": "core/java/android/security/net/config/KeyStoreCertificateSource.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "You need to wrap ensureInitialized and obtaining a reference to TrustedCertificateIndex into synchronized (mLock). Without it, it\u0027s not guaranteed that you\u0027ll see an up-to-date reference to mIndex. For example, the memory model permits this code to see mCertificates !\u003d null an mIndex \u003d\u003d null. The reason is that your code doesn\u0027t require reading the very latest value of mIndex. The compiler is permitted to re-order synchronized (mLock) { if (mCertificates !\u003d null) return; } and reading mIndex.\n\nFor consistency, I\u0027d suggest doing the same in getCertificates although it\u0027s not strictly required there.",
+      "revId": "fab4b0169ea8dd7b2ccdbfa11cd4036660d58871",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7bf38fea_d2c5c2b2",
+        "filename": "core/java/android/security/net/config/ResourceCertificateSource.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "Style: Insert empty line to separate final and non-final fields.",
+      "revId": "fab4b0169ea8dd7b2ccdbfa11cd4036660d58871",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7bf38fea_12ac6af1",
+        "filename": "core/java/android/security/net/config/ResourceCertificateSource.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "@Override missing",
+      "revId": "fab4b0169ea8dd7b2ccdbfa11cd4036660d58871",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b0923b2_2b5385ed",
+        "filename": "core/java/android/security/net/config/ResourceCertificateSource.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T22:16:29Z",
+      "side": 1,
+      "message": "Wrap ensureInitialized and obtaining the reference to TrustedCertificateIndex into synchronized (mLock) to ensure visibility of latest value of mIndex.\n\nI\u0027d suggest doing the same for consistency in getCertificates, although that\u0027s not strictly required there.",
+      "revId": "fab4b0169ea8dd7b2ccdbfa11cd4036660d58871",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
