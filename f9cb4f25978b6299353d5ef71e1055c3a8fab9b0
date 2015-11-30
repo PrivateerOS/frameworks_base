@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bb1267d6_cf44f14f",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T23:56:37Z",
+      "side": 1,
+      "message": "This method doesn\u0027t appear to check that the resulting cert\u0027s subject equals the provided subject. There could be multiple certs with the same \"old hash\" but with different subject names.",
+      "revId": "f9cb4f25978b6299353d5ef71e1055c3a8fab9b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9bf043de_96772c1e",
+        "filename": "core/java/android/security/net/config/KeyStoreCertificateSource.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T23:56:37Z",
+      "side": 1,
+      "message": "No need to synchronize past obtaining the TrustedCertificateIndex reference. There\u0027s no reason not to let multiple findySubjectAndPublicKey run concurrently.",
+      "revId": "f9cb4f25978b6299353d5ef71e1055c3a8fab9b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db0f1bb0_739e12d6",
+        "filename": "core/java/android/security/net/config/ResourceCertificateSource.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-11-30T23:56:37Z",
+      "side": 1,
+      "message": "No need to synchronize past obtaining a TrustedCertificateIndex reference.",
+      "revId": "f9cb4f25978b6299353d5ef71e1055c3a8fab9b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
