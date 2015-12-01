@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "db0f1bb0_de44a54f",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-12-01T01:42:56Z",
+      "side": 1,
+      "message": "Will this break something? X509_NAME_hash_old uses a particular encoding of the name. With this check, we might start rejecting variations on the name that would be accepted otherwise.",
+      "revId": "d3af9620817220d737fdb532c1ae1032bdd65e11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
