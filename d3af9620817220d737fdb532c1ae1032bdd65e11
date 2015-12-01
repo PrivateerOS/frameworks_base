@@ -34,6 +34,24 @@
       "revId": "d3af9620817220d737fdb532c1ae1032bdd65e11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbe987fc_7a6f0dd3",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-12-01T01:57:20Z",
+      "side": 1,
+      "message": "Cool. Also, it looks like X500Principal.equals is required to compare the canonical form of the name.",
+      "parentUuid": "9b0923b2_71096a71",
+      "revId": "d3af9620817220d737fdb532c1ae1032bdd65e11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
