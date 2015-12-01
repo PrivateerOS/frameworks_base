@@ -16,6 +16,24 @@
       "revId": "d3af9620817220d737fdb532c1ae1032bdd65e11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b0923b2_71096a71",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-12-01T01:53:28Z",
+      "side": 1,
+      "message": "I don\u0027t think so, for the most part those would be rejected by the provided CertSelector already.\n\nOtherwise if this method returned something with the wrong subject it would be incorrect for both findBySubjectAndPublicKey and findByIssuerAndSignature the usage of both of those is for chain building and returning a cert with the wrong subject would lead to a bad chain that would be rejected.",
+      "parentUuid": "db0f1bb0_de44a54f",
+      "revId": "d3af9620817220d737fdb532c1ae1032bdd65e11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
