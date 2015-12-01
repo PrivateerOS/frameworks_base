@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "7bf38fea_d57dacff",
+        "filename": "core/java/android/security/net/config/DirectoryCertificateSource.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1022895
+      },
+      "writtenOn": "2015-12-01T01:32:45Z",
+      "side": 1,
+      "message": "You\u0027re right, conscrypt doesn\u0027t do it either...",
+      "parentUuid": "bb1267d6_cf44f14f",
+      "revId": "f9cb4f25978b6299353d5ef71e1055c3a8fab9b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9bf043de_96772c1e",
         "filename": "core/java/android/security/net/config/KeyStoreCertificateSource.java",
         "patchSetId": 3
