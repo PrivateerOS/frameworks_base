@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fba69f26_545aa2ce",
+        "filename": "packages/PrintSpooler/src/com/android/printspooler/renderer/PdfManipulationService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1003338
+      },
+      "writtenOn": "2015-12-02T16:43:21Z",
+      "side": 1,
+      "message": "The two objects don\u0027t share state. Using a lock to prevent two objects not share common argument is strange. This has to be fixed on the client side which should not call the methods on the editor until the renderer is complete.\n\nPrintActivity#transformDocumentAndFinish should cancel rendering if such is in progress and once rendering is complete do the transform to drop the pages and finish. Can you please take a look at this?",
+      "range": {
+        "startLine": 59,
+        "startChar": 3,
+        "endLine": 59,
+        "endChar": 46
+      },
+      "revId": "d53642d5f65cefd2c2c7cf736192b5a3e28a358f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
