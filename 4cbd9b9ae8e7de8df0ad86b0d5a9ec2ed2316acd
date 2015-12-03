@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c0d568d0_11a72cd0",
+        "filename": "core/java/android/os/ApplicationSpecificException.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2015-12-03T21:21:40Z",
+      "side": 1,
+      "message": "Since these are often internal services, \"Application\" feels too narrow.  Do we have examples of the types of errors people want to send up?\n\nI\u0027m wondering if android.system.ErrnoException would fit the bill nicely here, if people are just passing across errnos from syscalls.",
+      "range": {
+        "startLine": 27,
+        "startChar": 13,
+        "endLine": 27,
+        "endChar": 41
+      },
+      "revId": "4cbd9b9ae8e7de8df0ad86b0d5a9ec2ed2316acd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
