@@ -22,6 +22,30 @@
       "revId": "71ae74d35ef0ca89ea4f3680cee993981f22e735",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "80561044_1a23993c",
+        "filename": "core/java/android/os/ServiceSpecificException.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1057759
+      },
+      "writtenOn": "2015-12-04T23:40:38Z",
+      "side": 1,
+      "message": "My bad.  I was trying to avoid the getter because minimal number methods etc etc.  Will follow style guide.",
+      "parentUuid": "207ba4af_5466ecd5",
+      "range": {
+        "startLine": 28,
+        "startChar": 21,
+        "endLine": 28,
+        "endChar": 31
+      },
+      "revId": "71ae74d35ef0ca89ea4f3680cee993981f22e735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
