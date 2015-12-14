@@ -22,6 +22,30 @@
       "revId": "21c5d92159438e2633b0fc26a6c10746058018c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4568aa02_15dff48a",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 821,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2015-12-14T16:46:50Z",
+      "side": 1,
+      "message": "Thanks for the pointer. Resource-only APKs don\u0027t matter but they are also harmless.\n\nIn any case there\u0027s no sense to pass them along. I will update the CL to include only the source code.",
+      "parentUuid": "0593126b_2b471956",
+      "range": {
+        "startLine": 821,
+        "startChar": 0,
+        "endLine": 821,
+        "endChar": 79
+      },
+      "revId": "21c5d92159438e2633b0fc26a6c10746058018c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
