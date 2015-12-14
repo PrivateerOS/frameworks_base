@@ -46,6 +46,30 @@
       "revId": "21c5d92159438e2633b0fc26a6c10746058018c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c5865a2d_e9e8b5d2",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 821,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2015-12-14T16:48:56Z",
+      "side": 1,
+      "message": "The only reason I mentioned is that dexopt wasn\u0027t happy about getting APKs without code.",
+      "parentUuid": "4568aa02_15dff48a",
+      "range": {
+        "startLine": 821,
+        "startChar": 0,
+        "endLine": 821,
+        "endChar": 79
+      },
+      "revId": "21c5d92159438e2633b0fc26a6c10746058018c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
