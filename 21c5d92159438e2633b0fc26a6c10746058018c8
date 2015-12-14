@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0593126b_2b471956",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 821,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2015-12-14T16:42:58Z",
+      "side": 1,
+      "message": "Are you sure you want to pass down resource-only APKs?  You might be interesting in using the logic here instead:\n\nPackageParser.Package.getAllCodePathsExcludingResourceOnly()",
+      "range": {
+        "startLine": 821,
+        "startChar": 0,
+        "endLine": 821,
+        "endChar": 79
+      },
+      "revId": "21c5d92159438e2633b0fc26a6c10746058018c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
