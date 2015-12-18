@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eae88b67_c257c2a9",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1717,
+      "author": {
+        "id": 1044446
+      },
+      "writtenOn": "2015-12-18T17:59:28Z",
+      "side": 1,
+      "message": "unused",
+      "range": {
+        "startLine": 1717,
+        "startChar": 29,
+        "endLine": 1717,
+        "endChar": 49
+      },
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8af54f3f_3f99e7f2",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4284,
+      "author": {
+        "id": 1044446
+      },
+      "writtenOn": "2015-12-18T17:59:28Z",
+      "side": 1,
+      "message": "identical to applyAssetsChangedToResources",
+      "range": {
+        "startLine": 4280,
+        "startChar": 0,
+        "endLine": 4284,
+        "endChar": 5
+      },
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "051cf250_0329ee67",
+        "filename": "core/java/android/app/ResourcesManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1044446
+      },
+      "writtenOn": "2015-12-18T17:59:28Z",
+      "side": 1,
+      "message": "Avoid foreach with ArrayMap. It is much more efficient to iterate through the values by index.",
+      "range": {
+        "startLine": 241,
+        "startChar": 39,
+        "endLine": 241,
+        "endChar": 59
+      },
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0acb1f3e_6beec1e0",
+        "filename": "core/java/android/app/ResourcesManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1044446
+      },
+      "writtenOn": "2015-12-18T17:59:28Z",
+      "side": 1,
+      "message": "line too long, wrap",
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "051cf250_2326ea98",
+        "filename": "core/java/android/content/pm/ApplicationInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1044446
+      },
+      "writtenOn": "2015-12-18T17:59:28Z",
+      "side": 1,
+      "message": "Was @hide, remove the API and replace usages.",
+      "range": {
+        "startLine": 527,
+        "startChar": 7,
+        "endLine": 527,
+        "endChar": 84
+      },
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "caebc761_613116de",
+        "filename": "core/java/android/content/res/Resources.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2136,
+      "author": {
+        "id": 1044446
+      },
+      "writtenOn": "2015-12-18T17:59:28Z",
+      "side": 1,
+      "message": "Create a flush() method on the cache classes and use that",
+      "range": {
+        "startLine": 2132,
+        "startChar": 0,
+        "endLine": 2136,
+        "endChar": 70
+      },
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0acb1f3e_ebd95148",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 1044446
+      },
+      "writtenOn": "2015-12-18T17:59:28Z",
+      "side": 1,
+      "message": "Not public, remove",
+      "range": {
+        "startLine": 326,
+        "startChar": 0,
+        "endLine": 326,
+        "endChar": 77
+      },
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
