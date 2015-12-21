@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4a7c37a4_f5d7f841",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1717,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2015-12-21T14:29:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eae88b67_c257c2a9",
+      "range": {
+        "startLine": 1717,
+        "startChar": 29,
+        "endLine": 1717,
+        "endChar": 49
+      },
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8af54f3f_3f99e7f2",
         "filename": "core/java/android/app/ActivityThread.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2015-12-18T17:59:28Z",
       "side": 1,
       "message": "identical to applyAssetsChangedToResources",
+      "range": {
+        "startLine": 4280,
+        "startChar": 0,
+        "endLine": 4284,
+        "endChar": 5
+      },
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6ac65b32_7179d2ce",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4284,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2015-12-21T14:29:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8af54f3f_3f99e7f2",
       "range": {
         "startLine": 4280,
         "startChar": 0,
@@ -88,6 +136,24 @@
     },
     {
       "key": {
+        "uuid": "2a7b83af_5476ec71",
+        "filename": "core/java/android/app/ResourcesManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2015-12-21T14:29:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0acb1f3e_6beec1e0",
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "051cf250_2326ea98",
         "filename": "core/java/android/content/pm/ApplicationInfo.java",
         "patchSetId": 1
@@ -111,6 +177,30 @@
     },
     {
       "key": {
+        "uuid": "6ac65b32_116e4e06",
+        "filename": "core/java/android/content/pm/ApplicationInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2015-12-21T14:29:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "051cf250_2326ea98",
+      "range": {
+        "startLine": 527,
+        "startChar": 7,
+        "endLine": 527,
+        "endChar": 84
+      },
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "caebc761_613116de",
         "filename": "core/java/android/content/res/Resources.java",
         "patchSetId": 1
@@ -122,6 +212,30 @@
       "writtenOn": "2015-12-18T17:59:28Z",
       "side": 1,
       "message": "Create a flush() method on the cache classes and use that",
+      "range": {
+        "startLine": 2132,
+        "startChar": 0,
+        "endLine": 2136,
+        "endChar": 70
+      },
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ead24be6_92923c79",
+        "filename": "core/java/android/content/res/Resources.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2136,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2015-12-21T14:29:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "caebc761_613116de",
       "range": {
         "startLine": 2132,
         "startChar": 0,
