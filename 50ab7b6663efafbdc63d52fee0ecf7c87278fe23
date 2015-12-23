@@ -119,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "aaaf738e_988a35d2",
+        "filename": "core/java/android/app/ResourcesManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2015-12-23T00:40:34Z",
+      "side": 1,
+      "message": "Done. (Even though for-each is not uncommon in this file and we saw no performance penalty.)",
+      "parentUuid": "051cf250_0329ee67",
+      "range": {
+        "startLine": 241,
+        "startChar": 39,
+        "endLine": 241,
+        "endChar": 59
+      },
+      "revId": "50ab7b6663efafbdc63d52fee0ecf7c87278fe23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0acb1f3e_6beec1e0",
         "filename": "core/java/android/app/ResourcesManager.java",
         "patchSetId": 1
