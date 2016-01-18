@@ -455,8 +455,13 @@ public final class Call {
          */
         public static final int PROPERTY_NETWORK_IDENTIFIED_EMERGENCY_CALL = 0x00000800;
 
+        /**
+         * Call is using high definition audio plus.
+         */
+        public static final int PROPERTY_HIGH_DEF_AUDIO_PLUS = 0x00001000;
+
         //******************************************************************************************
-        // Next PROPERTY value: 0x00001000
+        // Next PROPERTY value: 0x00002000
         //******************************************************************************************
 
         private final String mTelecomCallId;
@@ -624,6 +629,9 @@ public final class Call {
             }
             if (hasProperty(properties, PROPERTY_NETWORK_IDENTIFIED_EMERGENCY_CALL)) {
                 builder.append(" PROPERTY_NETWORK_IDENTIFIED_EMERGENCY_CALL");
+            }
+            if (hasProperty(properties, PROPERTY_HIGH_DEF_AUDIO_PLUS)) {
+                builder.append(" PROPERTY_HIGH_DEF_AUDIO_PLUS");
             }
             builder.append("]");
             return builder.toString();
