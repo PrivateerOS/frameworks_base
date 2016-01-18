@@ -341,6 +341,7 @@ static int wall_clock_rtc()
 
         if (rtc_is_hctosys(rtc_id)) {
             ALOGV("found wall clock RTC %u", rtc_id);
+            closedir(dir);
             return rtc_id;
         }
     }
@@ -349,7 +350,7 @@ static int wall_clock_rtc()
         ALOGW("no wall clock RTC found");
     else
         ALOGE("failed to enumerate RTCs: %s", strerror(errno));
-
+    closedir(dir);
     return -1;
 }
 
