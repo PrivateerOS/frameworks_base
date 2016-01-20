@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "27673e34_00d03c7b",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2124,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-01-20T00:45:22Z",
+      "side": 1,
+      "message": "Good catch!",
+      "revId": "26ef7a739b724452f93f850a1c268c42e439317b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c75ca266_b0c6fb99",
+        "filename": "rs/jni/android_renderscript_RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2209,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-01-20T00:45:22Z",
+      "side": 1,
+      "message": "Ugh, this file could really use some C++ cleanup.",
+      "revId": "26ef7a739b724452f93f850a1c268c42e439317b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
