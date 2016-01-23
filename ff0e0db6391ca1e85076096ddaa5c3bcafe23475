@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "54aa2254_0efdcfd0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1059933
+      },
+      "writtenOn": "2016-01-23T01:45:17Z",
+      "side": 1,
+      "message": "AGpsRefLocation",
+      "range": {
+        "startLine": 7,
+        "startChar": 28,
+        "endLine": 7,
+        "endChar": 43
+      },
+      "revId": "ff0e0db6391ca1e85076096ddaa5c3bcafe23475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b4b51eae_d7ac26af",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1059933
+      },
+      "writtenOn": "2016-01-23T01:45:17Z",
+      "side": 1,
+      "message": "typo: GpsLocationProvider",
+      "range": {
+        "startLine": 9,
+        "startChar": 7,
+        "endLine": 9,
+        "endChar": 26
+      },
+      "revId": "ff0e0db6391ca1e85076096ddaa5c3bcafe23475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "74af2662_af60390d",
         "filename": "services/core/java/com/android/server/location/GpsLocationProvider.java",
         "patchSetId": 3
