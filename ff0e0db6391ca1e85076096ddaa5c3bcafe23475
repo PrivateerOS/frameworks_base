@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "74af2662_af60390d",
+        "filename": "services/core/java/com/android/server/location/GpsLocationProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1954,
+      "author": {
+        "id": 1059933
+      },
+      "writtenOn": "2016-01-23T01:25:55Z",
+      "side": 1,
+      "message": "Indent 4 more spaces",
+      "range": {
+        "startLine": 1954,
+        "startChar": 24,
+        "endLine": 1954,
+        "endChar": 28
+      },
+      "revId": "ff0e0db6391ca1e85076096ddaa5c3bcafe23475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "34d04ee4_207f728b",
+        "filename": "services/core/java/com/android/server/location/GpsLocationProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1959,
+      "author": {
+        "id": 1059933
+      },
+      "writtenOn": "2016-01-23T01:25:55Z",
+      "side": 1,
+      "message": "Indent 4 more spaces",
+      "range": {
+        "startLine": 1959,
+        "startChar": 24,
+        "endLine": 1959,
+        "endChar": 28
+      },
+      "revId": "ff0e0db6391ca1e85076096ddaa5c3bcafe23475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b4b51eae_7c4d211f",
+        "filename": "services/core/java/com/android/server/location/GpsLocationProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1964,
+      "author": {
+        "id": 1059933
+      },
+      "writtenOn": "2016-01-23T01:25:55Z",
+      "side": 1,
+      "message": "Line length exceeds 100. Wrap the line.",
+      "range": {
+        "startLine": 1964,
+        "startChar": 94,
+        "endLine": 1964,
+        "endChar": 112
+      },
+      "revId": "ff0e0db6391ca1e85076096ddaa5c3bcafe23475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b4b51eae_5c213d46",
+        "filename": "services/core/jni/com_android_server_location_GpsLocationProvider.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 652,
+      "author": {
+        "id": 1059933
+      },
+      "writtenOn": "2016-01-23T01:25:55Z",
+      "side": 1,
+      "message": "We\u0027re not merging lac into tac. They\u0027re 2 separate fields. We understand that lac and tac will never be used at the same time, but merging them into one field may cause confusion.",
+      "range": {
+        "startLine": 652,
+        "startChar": 30,
+        "endLine": 652,
+        "endChar": 37
+      },
+      "revId": "ff0e0db6391ca1e85076096ddaa5c3bcafe23475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b4b51eae_1cfd05d1",
+        "filename": "services/core/jni/com_android_server_location_GpsLocationProvider.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1059933
+      },
+      "writtenOn": "2016-01-23T01:25:55Z",
+      "side": 1,
+      "message": "One space after each comma.",
+      "range": {
+        "startLine": 657,
+        "startChar": 64,
+        "endLine": 657,
+        "endChar": 86
+      },
+      "revId": "ff0e0db6391ca1e85076096ddaa5c3bcafe23475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
