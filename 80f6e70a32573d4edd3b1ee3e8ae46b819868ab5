@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d4b8d2d6_f685f9c3",
+        "filename": "services/core/java/com/android/server/location/GpsLocationProvider.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2217,
+      "author": {
+        "id": 1059933
+      },
+      "writtenOn": "2016-01-28T03:01:23Z",
+      "side": 1,
+      "message": "Please re-order the parameters as following:\n\ntype\nmcc\nmnc\nlac\ncid\ntac\npcid",
+      "range": {
+        "startLine": 2216,
+        "startChar": 60,
+        "endLine": 2217,
+        "endChar": 47
+      },
+      "revId": "80f6e70a32573d4edd3b1ee3e8ae46b819868ab5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "34c3ee5c_1a452b4a",
+        "filename": "services/core/jni/com_android_server_location_GpsLocationProvider.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 636,
+      "author": {
+        "id": 1059933
+      },
+      "writtenOn": "2016-01-28T03:01:23Z",
+      "side": 1,
+      "message": "Re-order the parameters as:\n\nPlease re-order the parameters as following:\n\ntype\nmcc\nmnc\nlac\ncid\ntac\npcid",
+      "range": {
+        "startLine": 635,
+        "startChar": 46,
+        "endLine": 636,
+        "endChar": 27
+      },
+      "revId": "80f6e70a32573d4edd3b1ee3e8ae46b819868ab5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
