@@ -17,7 +17,9 @@ package com.android.systemui.statusbar.policy;
 
 import android.content.Context;
 import android.content.Intent;
+import android.net.ConnectivityManager;
 import android.net.NetworkCapabilities;
+import android.net.NetworkInfo;
 import android.os.Looper;
 import android.telephony.PhoneStateListener;
 import android.telephony.ServiceState;
@@ -243,12 +245,18 @@ public class MobileSignalController extends SignalController<
                     && !mCurrentState.isEmergency, getQsCurrentIconId(), contentDescription);
             description = mCurrentState.isEmergency ? null : mCurrentState.networkName;
         }
+
+        boolean isWifiConnected = isWifiConnected();
         boolean activityIn = mCurrentState.dataConnected
                         && !mCurrentState.carrierNetworkChangeMode
-                        && mCurrentState.activityIn;
+                        && mCurrentState.activityIn
+                        && !mCurrentState.airplaneMode
+                        && !isWifiConnected;
         boolean activityOut = mCurrentState.dataConnected
                         && !mCurrentState.carrierNetworkChangeMode
-                        && mCurrentState.activityOut;
+                        && mCurrentState.activityOut
+                        && !mCurrentState.airplaneMode
+                        && !isWifiConnected;
         showDataIcon &= mCurrentState.isDefault
                 || mCurrentState.iconGroup == TelephonyIcons.ROAMING
                 || dataDisabled;
@@ -321,6 +329,18 @@ public class MobileSignalController extends SignalController<
             updateDataSim();
             notifyListenersIfNecessary();
         }
+    }
+
+    private boolean isWifiConnected() {
+        ConnectivityManager cm = (ConnectivityManager) mContext.getSystemService(
+                Context.CONNECTIVITY_SERVICE);
+        NetworkInfo info = cm.getActiveNetworkInfo();
+
+        if (info != null) {
+            return (info.getType() == ConnectivityManager.TYPE_WIFI) && info.isConnected();
+        }
+
+        return false;
     }
 
     private void updateDataSim() {
@@ -431,10 +451,15 @@ public class MobileSignalController extends SignalController<
 
     @VisibleForTesting
     void setActivity(int activity) {
+        boolean isWifiConnected = isWifiConnected();
         mCurrentState.activityIn = activity == TelephonyManager.DATA_ACTIVITY_INOUT
-                || activity == TelephonyManager.DATA_ACTIVITY_IN;
+                || activity == TelephonyManager.DATA_ACTIVITY_IN
+                && (!mCurrentState.airplaneMode
+                && !isWifiConnected);
         mCurrentState.activityOut = activity == TelephonyManager.DATA_ACTIVITY_INOUT
-                || activity == TelephonyManager.DATA_ACTIVITY_OUT;
+                || activity == TelephonyManager.DATA_ACTIVITY_OUT
+                && (!mCurrentState.airplaneMode
+                && !isWifiConnected);
         notifyListenersIfNecessary();
     }
 
