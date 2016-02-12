@@ -2492,4 +2492,13 @@
     <string-array translatable="false" name="config_defaultPinnerServiceFiles">
     </string-array>
 
+    <!-- If true, display 'No service' instead of 'Emergency calls only' on status bar.
+         The behavior is decided by 'config_forbid_ecall_only_when_sim_lock'. -->
+    <bool name="config_forbid_ecall_only">false</bool>
+
+    <!-- This config is only effective when 'config_forbid_ecall_only' is true.
+         If false, always replace 'Emergency calls only' with 'No service'.
+         If true, replace 'Emergency calls only' only when SIM is locked. -->
+    <bool name="config_forbid_ecall_only_when_sim_lock">false</bool>
+
 </resources>
