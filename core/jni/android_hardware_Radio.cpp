@@ -517,6 +517,8 @@ void JNIRadioCallback::onEvent(struct radio_event *event)
             }
             break;
         case RADIO_EVENT_ANTENNA:
+        case RADIO_EVENT_VOL_BUT_DOWN:
+        case RADIO_EVENT_VOL_BUT_UP:
         case RADIO_EVENT_TA:
         case RADIO_EVENT_CONTROL:
             jArg2 = event->on ? 1 : 0;

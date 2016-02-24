@@ -89,6 +89,8 @@ public class RadioModule extends RadioTuner {
     static final int EVENT_METADATA = 4;
     static final int EVENT_TA = 5;
     static final int EVENT_AF_SWITCH = 6;
+    static final int EVENT_VOL_BUTTON_DOWN = 7;
+    static final int EVENT_VOL_BUTTON_UP = 8;
     static final int EVENT_CONTROL = 100;
     static final int EVENT_SERVER_DIED = 101;
 
@@ -168,6 +170,16 @@ public class RadioModule extends RadioTuner {
                         case EVENT_TA:
                             if (callback != null) {
                                 callback.onTrafficAnnouncement(msg.arg2 == 1);
+                            }
+                            break;
+                        case EVENT_VOL_BUTTON_DOWN:
+                            if (callback != null) {
+                                callback.onButtonVolumeDownChanged(msg.arg2 == 1);
+                            }
+                            break;
+                        case EVENT_VOL_BUTTON_UP:
+                            if (callback != null) {
+                                callback.onButtonVolumeUpChanged(msg.arg2 == 1);
                             }
                             break;
                         case EVENT_CONTROL:

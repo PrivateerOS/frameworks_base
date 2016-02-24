@@ -285,6 +285,16 @@ public abstract class RadioTuner {
          */
         public void onAntennaState(boolean connected) {}
         /**
+         * @hide
+         * onButtonVolumeDownChanged() is called when the button down is pressed.
+         */
+        public void onButtonVolumeDownChanged(boolean pressed) {}
+        /**
+         * @hide
+         * onButtonVolumeUpChanged() is called when the button up is pressed.
+         */
+        public void onButtonVolumeUpChanged(boolean pressed) {}
+        /**
          * onControlChanged() is called when the client loses or gains control of the radio tuner.
          * The control is always granted after a successful call to
          * {@link RadioManager#openTuner(int, RadioManager.BandConfig, boolean, Callback, Handler)}.
