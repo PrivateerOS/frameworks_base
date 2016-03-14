@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f7723d90_b43140a3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1065473
+      },
+      "writtenOn": "2016-03-14T11:56:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7723d90_749c08e0",
+      "range": {
+        "startLine": 18,
+        "startChar": 2,
+        "endLine": 18,
+        "endChar": 9
+      },
+      "revId": "756a206de4efe58af26cd020dc2b7b36c731c388",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f7723d90_9467e4b7",
         "filename": "core/java/android/app/ActivityManager.java",
         "patchSetId": 1
@@ -60,6 +84,30 @@
       "side": 1,
       "message": "It shouldn\u0027t be the same",
       "parentUuid": "f7723d90_9467e4b7",
+      "range": {
+        "startLine": 217,
+        "startChar": 0,
+        "endLine": 224,
+        "endChar": 63
+      },
+      "revId": "756a206de4efe58af26cd020dc2b7b36c731c388",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7723d90_d436bc97",
+        "filename": "core/java/android/app/ActivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1065473
+      },
+      "writtenOn": "2016-03-14T11:56:17Z",
+      "side": 1,
+      "message": "Done - good catch, thanks!\nThe numbering seems to differ in AOSP and internal, but it still do not conflict.",
+      "parentUuid": "f7723d90_3479b056",
       "range": {
         "startLine": 217,
         "startChar": 0,
