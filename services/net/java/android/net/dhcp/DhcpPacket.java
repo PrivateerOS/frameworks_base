@@ -263,6 +263,12 @@ public abstract class DhcpPacket {
     protected byte[] mClientId;
 
     /**
+     * DHCP Optional Type: DHCP Captive-Portal API URL (RFC 7710)
+     */
+    protected static final byte DHCP_CAPTIVE_PORTAL_API_URL = (byte) 160;
+    protected String mCaptivePortalApiUrl;
+
+    /**
      * DHCP zero-length option code: pad
      */
     protected static final byte DHCP_OPTION_PAD = 0x00;
@@ -811,6 +817,7 @@ public abstract class DhcpPacket {
         String message = null;
         String vendorId = null;
         String vendorInfo = null;
+        String captivePortalApiUrl = null;
         byte[] expectedParams = null;
         String hostName = null;
         String domainName = null;
@@ -1072,6 +1079,11 @@ public abstract class DhcpPacket {
                             // Embedded nulls are safe as this does not get passed to netd.
                             vendorInfo = readAsciiString(packet, optionLen, true);
                             break;
+                        case DHCP_CAPTIVE_PORTAL_API_URL:
+                            expectedLen = optionLen;
+                            // The value is a URI and should not have any embedded nulls.
+                            captivePortalApiUrl = readAsciiString(packet, optionLen, false);
+                            break;
                         default:
                             // ignore any other parameters
                             for (int i = 0; i < optionLen; i++) {
@@ -1162,6 +1174,7 @@ public abstract class DhcpPacket {
         newPacket.mT2 = T2;
         newPacket.mVendorId = vendorId;
         newPacket.mVendorInfo = vendorInfo;
+        newPacket.mCaptivePortalApiUrl = captivePortalApiUrl;
         return newPacket;
     }
 
@@ -1221,6 +1234,7 @@ public abstract class DhcpPacket {
         results.vendorInfo = mVendorInfo;
         results.leaseDuration = (mLeaseTime != null) ? mLeaseTime : INFINITE_LEASE;
         results.mtu = (mMtu != null && MIN_MTU <= mMtu && mMtu <= MAX_MTU) ? mMtu : 0;
+        results.captivePortalApiUrl = mCaptivePortalApiUrl;
 
         return results;
     }

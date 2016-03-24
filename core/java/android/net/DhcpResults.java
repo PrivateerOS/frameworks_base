@@ -48,6 +48,9 @@ public class DhcpResults extends StaticIpConfiguration {
     @UnsupportedAppUsage
     public int mtu;
 
+    /** Captive-portal API URL option (from RFC 7710). */
+    public String captivePortalApiUrl;
+
     @UnsupportedAppUsage
     public DhcpResults() {
         super();
@@ -69,6 +72,7 @@ public class DhcpResults extends StaticIpConfiguration {
             vendorInfo = source.vendorInfo;
             leaseDuration = source.leaseDuration;
             mtu = source.mtu;
+            captivePortalApiUrl = source.captivePortalApiUrl;
         }
     }
 
@@ -99,6 +103,9 @@ public class DhcpResults extends StaticIpConfiguration {
         str.append(" Vendor info ").append(vendorInfo);
         str.append(" lease ").append(leaseDuration).append(" seconds");
         if (mtu != 0) str.append(" MTU ").append(mtu);
+        if (!TextUtils.isEmpty(captivePortalApiUrl)) {
+            str.append(" capport API URL ").append(captivePortalApiUrl);
+        }
 
         return str.toString();
     }
