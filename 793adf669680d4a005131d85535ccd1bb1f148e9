@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3174e57a_b8be95d6",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1744,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2016-03-30T17:00:36Z",
+      "side": 1,
+      "message": "private",
+      "range": {
+        "startLine": 1744,
+        "startChar": 4,
+        "endLine": 1744,
+        "endChar": 8
+      },
+      "revId": "793adf669680d4a005131d85535ccd1bb1f148e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3174e57a_58b10109",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1752,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2016-03-30T17:00:36Z",
+      "side": 1,
+      "message": "private?",
+      "range": {
+        "startLine": 1752,
+        "startChar": 4,
+        "endLine": 1752,
+        "endChar": 8
+      },
+      "revId": "793adf669680d4a005131d85535ccd1bb1f148e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
