@@ -1157,9 +1157,16 @@ static void
 android_mtp_MtpDatabase_finalize(JNIEnv *env, jobject thiz)
 {
     MyMtpDatabase* database = (MyMtpDatabase *)env->GetLongField(thiz, field_context);
-    database->cleanup(env);
     delete database;
     env->SetLongField(thiz, field_context, 0);
+    checkAndClearExceptionFromCallback(env, __FUNCTION__);
+}
+
+static void
+android_mtp_MtpDatabase_cleanup(JNIEnv *env, jobject thiz)
+{
+    MyMtpDatabase* database = (MyMtpDatabase *)env->GetLongField(thiz, field_context);
+    database->cleanup(env);
     checkAndClearExceptionFromCallback(env, __FUNCTION__);
 }
 
@@ -1176,6 +1183,7 @@ android_mtp_MtpPropertyGroup_format_date_time(JNIEnv *env, jobject /*thiz*/, jlo
 static const JNINativeMethod gMtpDatabaseMethods[] = {
     {"native_setup",            "()V",  (void *)android_mtp_MtpDatabase_setup},
     {"native_finalize",         "()V",  (void *)android_mtp_MtpDatabase_finalize},
+    {"native_cleanup",         "()V",  (void *)android_mtp_MtpDatabase_cleanup},
 };
 
 static const JNINativeMethod gMtpPropertyGroupMethods[] = {
