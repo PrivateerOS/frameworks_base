@@ -1815,6 +1815,30 @@ i
         <enum name="KEYCODE_MEDIA_STEP_FORWARD" value="274" />
         <enum name="KEYCODE_MEDIA_STEP_BACKWARD" value="275" />
         <enum name="KEYCODE_SOFT_SLEEP" value="276" />
+        <enum name="KEYCODE_USER_FUNCTION_1" value="280" />
+        <enum name="KEYCODE_USER_FUNCTION_2" value="281" />
+        <enum name="KEYCODE_USER_FUNCTION_3" value="282" />
+        <enum name="KEYCODE_USER_FUNCTION_4" value="283" />
+        <enum name="KEYCODE_SIM_SWITCH" value="284" />
+        <enum name="KEYCODE_ROTATION" value="285" />
+        <enum name="KEYCODE_MESSAGE" value="286" />
+        <enum name="KEYCODE_ACCESSORY_CAMERA" value="287" />
+        <enum name="KEYCODE_VR_OK" value="288" />
+        <enum name="KEYCODE_VR_BACK" value="289" />
+        <enum name="KEYCODE_CAMERA_MODE_APERTURE" value="290" />
+        <enum name="KEYCODE_CAMERA_MODE_AUTO" value="291" />
+        <enum name="KEYCODE_CAMERA_MODE_CAMCORDER" value="292" />
+        <enum name="KEYCODE_CAMERA_MODE_MANUAL" value="293" />
+        <enum name="KEYCODE_CAMERA_MODE_PROGRAM" value="294" />
+        <enum name="KEYCODE_CAMERA_MODE_SHUTTER" value="295" />
+        <enum name="KEYCODE_CAMERA_SCENE_1" value="296" />
+        <enum name="KEYCODE_CAMERA_SCENE_2" value="297" />
+        <enum name="KEYCODE_CAMERA_SCENE_3" value="298" />
+        <enum name="KEYCODE_CAMERA_SCENE_CUSTOM" value="299" />
+        <enum name="KEYCODE_CAMERA_CONTROL_NEXT" value="300" />
+        <enum name="KEYCODE_CAMERA_CONTROL_PREVIOUS" value="301" />
+        <enum name="KEYCODE_CAMERA_RECORD" value="302" />
+        <enum name="KEYCODE_CAMERA_POWER" value="303" />
     </attr>
 
     <!-- ***************************************************************** -->
