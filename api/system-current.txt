@@ -41443,6 +41443,20 @@ package android.view {
     field public static final int KEYCODE_CALENDAR = 208; // 0xd0
     field public static final int KEYCODE_CALL = 5; // 0x5
     field public static final int KEYCODE_CAMERA = 27; // 0x1b
+    field public static final int KEYCODE_CAMERA_MODE_APERTURE_PRIORITY = 287; // 0x11f
+    field public static final int KEYCODE_CAMERA_MODE_AUTO = 288; // 0x120
+    field public static final int KEYCODE_CAMERA_MODE_CAMCORDER = 289; // 0x121
+    field public static final int KEYCODE_CAMERA_MODE_CUSTOM = 299; // 0x12b
+    field public static final int KEYCODE_CAMERA_MODE_MANUAL = 290; // 0x122
+    field public static final int KEYCODE_CAMERA_MODE_MULTIVIEW = 294; // 0x126
+    field public static final int KEYCODE_CAMERA_MODE_PANORAMA = 296; // 0x128
+    field public static final int KEYCODE_CAMERA_MODE_POPOUT = 293; // 0x125
+    field public static final int KEYCODE_CAMERA_MODE_PROGRAM = 291; // 0x123
+    field public static final int KEYCODE_CAMERA_MODE_SHUTTER_PRIORITY = 292; // 0x124
+    field public static final int KEYCODE_CAMERA_MODE_SLOWMOTION = 297; // 0x129
+    field public static final int KEYCODE_CAMERA_MODE_SNAP = 295; // 0x127
+    field public static final int KEYCODE_CAMERA_MODE_TIMELAPSE = 298; // 0x12a
+    field public static final int KEYCODE_CAMERA_TOGGLE = 286; // 0x11e
     field public static final int KEYCODE_CAPS_LOCK = 115; // 0x73
     field public static final int KEYCODE_CAPTIONS = 175; // 0xaf
     field public static final int KEYCODE_CHANNEL_DOWN = 167; // 0xa7
@@ -41481,6 +41495,7 @@ package android.view {
     field public static final int KEYCODE_F7 = 137; // 0x89
     field public static final int KEYCODE_F8 = 138; // 0x8a
     field public static final int KEYCODE_F9 = 139; // 0x8b
+    field public static final int KEYCODE_FLOATING_APP = 281; // 0x119
     field public static final int KEYCODE_FOCUS = 80; // 0x50
     field public static final int KEYCODE_FORWARD = 125; // 0x7d
     field public static final int KEYCODE_FORWARD_DEL = 112; // 0x70
@@ -41523,7 +41538,9 @@ package android.view {
     field public static final int KEYCODE_MEDIA_STEP_FORWARD = 274; // 0x112
     field public static final int KEYCODE_MEDIA_STOP = 86; // 0x56
     field public static final int KEYCODE_MEDIA_TOP_MENU = 226; // 0xe2
+    field public static final int KEYCODE_MEMO = 280; // 0x118
     field public static final int KEYCODE_MENU = 82; // 0x52
+    field public static final int KEYCODE_MESSAGING = 285; // 0x11d
     field public static final int KEYCODE_META_LEFT = 117; // 0x75
     field public static final int KEYCODE_META_RIGHT = 118; // 0x76
     field public static final int KEYCODE_MINUS = 69; // 0x45
@@ -41578,6 +41595,7 @@ package android.view {
     field public static final int KEYCODE_R = 46; // 0x2e
     field public static final int KEYCODE_RIGHT_BRACKET = 72; // 0x48
     field public static final int KEYCODE_RO = 217; // 0xd9
+    field public static final int KEYCODE_ROTATION = 284; // 0x11c
     field public static final int KEYCODE_S = 47; // 0x2f
     field public static final int KEYCODE_SCROLL_LOCK = 116; // 0x74
     field public static final int KEYCODE_SEARCH = 84; // 0x54
@@ -41585,6 +41603,7 @@ package android.view {
     field public static final int KEYCODE_SETTINGS = 176; // 0xb0
     field public static final int KEYCODE_SHIFT_LEFT = 59; // 0x3b
     field public static final int KEYCODE_SHIFT_RIGHT = 60; // 0x3c
+    field public static final int KEYCODE_SIM_SWITCH = 283; // 0x11b
     field public static final int KEYCODE_SLASH = 76; // 0x4c
     field public static final int KEYCODE_SLEEP = 223; // 0xdf
     field public static final int KEYCODE_SOFT_LEFT = 1; // 0x1
@@ -41631,6 +41650,7 @@ package android.view {
     field public static final int KEYCODE_TV_ZOOM_MODE = 255; // 0xff
     field public static final int KEYCODE_U = 49; // 0x31
     field public static final int KEYCODE_UNKNOWN = 0; // 0x0
+    field public static final int KEYCODE_USER_DEFINE = 282; // 0x11a
     field public static final int KEYCODE_V = 50; // 0x32
     field public static final int KEYCODE_VOICE_ASSIST = 231; // 0xe7
     field public static final int KEYCODE_VOLUME_DOWN = 25; // 0x19
