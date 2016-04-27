@@ -684,7 +684,18 @@ final class Settings {
                         if (dis.signatures.mSignatures != null) {
                             p.signatures.mSignatures = dis.signatures.mSignatures.clone();
                         }
-                        p.appId = dis.appId;
+                        // If disabled sys package has sharedUser while updated version doesn't
+                        // then we should assign a new userId to prevent a userId points to a
+                        // PackageSetting and a SharedUserSetting at the same time.
+                        if (dis.sharedUser != null) {
+                            p.appId = newUserIdLPw(p);
+                            PackageManagerService.reportSettingsProblem(Log.INFO,
+                                    "Package " + name + " should be assigned a new uid: " + p.appId);
+                        } else {
+                            p.appId = dis.appId;
+                            // Add new setting to list of user ids
+                            addUserIdLPw(p.appId, p, name);
+                        }
                         // Clone permissions
                         p.getPermissionsState().copyFrom(dis.getPermissionsState());
                         // Clone component info
@@ -698,8 +709,6 @@ final class Settings {
                                         dis.getEnabledComponents(userId), userId);
                             }
                         }
-                        // Add new setting to list of user ids
-                        addUserIdLPw(p.appId, p, name);
                     } else {
                         // Assign new user id
                         p.appId = newUserIdLPw(p);
