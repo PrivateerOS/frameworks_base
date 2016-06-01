@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f9da3d34_9d2783b7",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/policy/ZenModeControllerImpl.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2016-06-01T22:43:24Z",
+      "side": 1,
+      "message": "Please revert this to the existing code. The lambdas each create a new anonymous class behind the scenes.",
+      "range": {
+        "startLine": 169,
+        "startChar": 0,
+        "endLine": 186,
+        "endChar": 59
+      },
+      "revId": "198b27b7cde4c73e328e748b530010c23d93d692",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
