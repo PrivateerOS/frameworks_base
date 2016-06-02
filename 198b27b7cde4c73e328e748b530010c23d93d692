@@ -22,6 +22,30 @@
       "revId": "198b27b7cde4c73e328e748b530010c23d93d692",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "597d09ec_889d776e",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/policy/ZenModeControllerImpl.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1073200
+      },
+      "writtenOn": "2016-06-02T00:29:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f9da3d34_9d2783b7",
+      "range": {
+        "startLine": 169,
+        "startChar": 0,
+        "endLine": 186,
+        "endChar": 59
+      },
+      "revId": "198b27b7cde4c73e328e748b530010c23d93d692",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
