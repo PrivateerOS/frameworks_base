@@ -1157,9 +1157,6 @@ public class Vpn {
         public void exit() {
             // We assume that everything is reset after stopping the daemons.
             interrupt();
-            for (LocalSocket socket : mSockets) {
-                IoUtils.closeQuietly(socket);
-            }
             agentDisconnect();
             try {
                 mContext.unregisterReceiver(mBroadcastReceiver);
@@ -1174,6 +1171,20 @@ public class Vpn {
                 Log.v(TAG, "Executing");
                 execute();
                 monitorDaemons();
+
+                for (LocalSocket socket : mSockets) {
+                    IoUtils.closeQuietly(socket);
+                }
+                // This sleep is necessary for racoon to successfully complete sending delete
+                // message to server.
+                try {
+                    Thread.sleep(50);
+                } catch (InterruptedException e) {}
+
+                for (String daemon : mDaemons) {
+                    SystemService.stop(daemon);
+                }
+                agentDisconnect();
             }
         }
 
@@ -1372,18 +1383,6 @@ public class Vpn {
                 Log.i(TAG, "Aborting", e);
                 updateState(DetailedState.FAILED, e.getMessage());
                 exit();
-            } finally {
-                // Kill the daemons if they fail to stop.
-                if (!initFinished) {
-                    for (String daemon : mDaemons) {
-                        SystemService.stop(daemon);
-                    }
-                }
-
-                // Do not leave an unstable state.
-                if (!initFinished || mNetworkInfo.getDetailedState() == DetailedState.CONNECTING) {
-                    agentDisconnect();
-                }
             }
         }
 
@@ -1407,12 +1406,6 @@ public class Vpn {
                 }
             } catch (InterruptedException e) {
                 Log.d(TAG, "interrupted during monitorDaemons(); stopping services");
-            } finally {
-                for (String daemon : mDaemons) {
-                    SystemService.stop(daemon);
-                }
-
-                agentDisconnect();
             }
         }
     }
