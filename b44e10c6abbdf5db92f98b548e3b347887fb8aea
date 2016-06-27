@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "205c9f35_70c1e6f1",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-06-27T22:22:34Z",
+      "side": 1,
+      "message": "seems that we haven\u0027t the gradle config here (aosp master) has not been updated yet:\nhttps://developer.android.com/guide/topics/renderscript/compute.html#access-rs-apis",
+      "range": {
+        "startLine": 295,
+        "startChar": 0,
+        "endLine": 303,
+        "endChar": 43
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
