@@ -142,6 +142,24 @@
     },
     {
       "key": {
+        "uuid": "bde99ad1_5f816fe0",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T21:26:39Z",
+      "side": 1,
+      "message": "I meant describing special argument \"context\" might be unnecessary here.\nI agree that special arguments x and y are necessary since we use them in the example. However, they are not really used in that invert example.",
+      "parentUuid": "5d2a5ec0_63d83efc",
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd24f2a5_99537fcb",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 1
@@ -247,6 +265,30 @@
     },
     {
       "key": {
+        "uuid": "bde99ad1_7fd8ebfb",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T21:26:39Z",
+      "side": 1,
+      "message": "Add \"Example:\" or \"For example,\" would definitely help. But you may end up with the word \"Example\" all over the place. Will  have to try and see how that would look.\n\nAn alternative is to setup the format upfront early in the document. But in that case, With the word \"Example\" labeling a blue-barred box still helps.",
+      "parentUuid": "5d2a5ec0_43c25af9",
+      "range": {
+        "startLine": 616,
+        "startChar": 3,
+        "endLine": 616,
+        "endChar": 16
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd6cf216_a5b248a3",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 1
@@ -282,6 +324,30 @@
       "side": 1,
       "message": "This is a different model for reduction kernels that has been discussed.  See https://docs.google.com/document/d/1OoM2EknRa5g8Q0iGnW8sNHN-ul37CTaV_KhzAcvGqLE/edit#heading\u003dh.pv60ryk7pvhe",
       "parentUuid": "fd6cf216_a5b248a3",
+      "range": {
+        "startLine": 622,
+        "startChar": 55,
+        "endLine": 623,
+        "endChar": 16
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bde99ad1_ffe31ba7",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 623,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T21:26:39Z",
+      "side": 1,
+      "message": "Without reading that doc, I wonder if it worths summarizing the rationale and repeat it here, because this would be a question readers will raise.",
+      "parentUuid": "5d2a5ec0_637cbe9c",
       "range": {
         "startLine": 622,
         "startChar": 55,
@@ -341,6 +407,30 @@
     },
     {
       "key": {
+        "uuid": "bde99ad1_7fc1cbef",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T21:26:39Z",
+      "side": 1,
+      "message": "Right, I obviously read that paragraph and had forgotten about it when I got here. A side effect of having all the examples between these paragraphs. But the time I got here, I have been through a few examples, and forgot about the context needed to introduce combine.\n\nYou may want to consider regrouping these texts and examples.",
+      "parentUuid": "5d2a5ec0_036222ee",
+      "range": {
+        "startLine": 641,
+        "startChar": 33,
+        "endLine": 641,
+        "endChar": 40
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd6cf216_65a4b01d",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 1
@@ -376,6 +466,30 @@
       "side": 1,
       "message": "You\u0027re right that this is confusing.  Maybe I can eliminate it completely -- the \"Writing a reduction kernel\" section discusses multiple inputs and the optional initializer function.  Perhaps I could do the following:\n- In the \"Writing\" discussion of the accumulator function, add a reference to the dotProduct example that has multiple inputs, and stress that the inputs need not be the same type.\n- At the bottom of the \"Writing\" section, summarize the fact that the types may be different, and point back to the findMinAndMax example (i.e., grab the text from line 687).\n\nWhat do you think?",
       "parentUuid": "fd6cf216_65a4b01d",
+      "range": {
+        "startLine": 677,
+        "startChar": 0,
+        "endLine": 695,
+        "endChar": 5
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bde99ad1_1ff1a735",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 695,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T21:26:39Z",
+      "side": 1,
+      "message": "Yes, removing this and folding the important points into related texts above.",
+      "parentUuid": "5d2a5ec0_83fbb214",
       "range": {
         "startLine": 677,
         "startChar": 0,
