@@ -2,6 +2,103 @@
   "comments": [
     {
       "key": {
+        "uuid": "fd6cf216_2586382c",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T00:02:47Z",
+      "side": 1,
+      "message": "This is not an attribute by the look. It looks like an undefined symbol, and in reality is a macro.\n\nThere is an unfilled gap from directly calling it an attribute.\n\nI would rather keep the original \"__attribute__((kernel))\" and avoid all the confusions.",
+      "range": {
+        "startLine": 116,
+        "startChar": 0,
+        "endLine": 116,
+        "endChar": 23
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd6cf216_45fa547c",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T00:02:47Z",
+      "side": 1,
+      "message": "You changed the description before this to be around the generic multiple-input case, but here the text goes back to talk about a single input.\n\nAlso, \"kernel body\" is an undefined term.",
+      "range": {
+        "startLine": 122,
+        "startChar": 37,
+        "endLine": 124,
+        "endChar": 76
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd24f2a5_799543ad",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T00:02:47Z",
+      "side": 1,
+      "message": "We may want an \u003cli\u003e here to clearly signal a transition from discussion of mapping kernels and reduction kernels to special kernel arguments.",
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd24f2a5_f95dd303",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T00:02:47Z",
+      "side": 1,
+      "message": "nit: This might be too much detail so early in the document.",
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd24f2a5_99537fcb",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T00:02:47Z",
+      "side": 1,
+      "message": "Another tradeoff to consider: support lib running on devices with API level lower than the target API level is always CPU-only.",
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "205c9f35_70c1e6f1",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 1
@@ -18,6 +115,121 @@
         "startChar": 0,
         "endLine": 303,
         "endChar": 43
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd6cf216_a5d9a8ff",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T00:02:47Z",
+      "side": 1,
+      "message": "I guess this is the cause of of the vertical blue bars on the the left, which I find distracting and unnecessary.",
+      "range": {
+        "startLine": 616,
+        "startChar": 3,
+        "endLine": 616,
+        "endChar": 16
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd6cf216_a5b248a3",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 623,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T00:02:47Z",
+      "side": 1,
+      "message": "If you set them to the value of one of the element from the input, and the index to the index of that element, you can keep the accumulator stable, without having to consider the \"equal\" case.\n\nI guess we would have to extend the current design of \"initializer\" to take inputs if we want to support this.",
+      "range": {
+        "startLine": 622,
+        "startChar": 55,
+        "endLine": 623,
+        "endChar": 16
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd6cf216_65531028",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T00:02:47Z",
+      "side": 1,
+      "message": "This implies there are multiple instances of accumulator running. May be we can be more upfront and clearer about that.",
+      "range": {
+        "startLine": 641,
+        "startChar": 33,
+        "endLine": 641,
+        "endChar": 40
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd6cf216_65a4b01d",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 695,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T00:02:47Z",
+      "side": 1,
+      "message": "I am not sure what we are trying to say here. Looks like a summary. May be we can directly say \"To summarize\", followed by the general points, and then followed by the two examples.",
+      "range": {
+        "startLine": 677,
+        "startChar": 0,
+        "endLine": 695,
+        "endChar": 5
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd6cf216_10fedc39",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T00:02:47Z",
+      "side": 1,
+      "message": "Implies there are more than one data item, without explicit explaining it first.",
+      "range": {
+        "startLine": 722,
+        "startChar": 7,
+        "endLine": 723,
+        "endChar": 45
       },
       "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
