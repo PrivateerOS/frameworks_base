@@ -331,6 +331,30 @@
     },
     {
       "key": {
+        "uuid": "bde99ad1_f01988cd",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-01T23:42:52Z",
+      "side": 1,
+      "message": "Added \u003cb\u003eExample: in front of these.  I hope that makes things clearer (and, as yangni mentioned offline, easier to skip over while reading).",
+      "parentUuid": "bde99ad1_22dd6a4f",
+      "range": {
+        "startLine": 616,
+        "startChar": 3,
+        "endLine": 616,
+        "endChar": 16
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd6cf216_a5b248a3",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 1
