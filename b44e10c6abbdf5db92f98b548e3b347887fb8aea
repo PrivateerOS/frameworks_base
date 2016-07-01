@@ -432,6 +432,126 @@
       "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5d2a5ec0_e3fa6e43",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T21:07:42Z",
+      "side": 1,
+      "message": "Not sure why this fact matters here. Sounds like an potential inefficiency. The call seems completely unnecessary.\n\nIn any case, this is an implementation detail. Why should a developer care?",
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bde99ad1_3c86712c",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 812,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T21:07:42Z",
+      "side": 1,
+      "message": "Per Style Guide: Second person is preferred. So, \"What can\u0027t you assume?\"\n\nAlso, that way, it is consistent with the text below.",
+      "range": {
+        "startLine": 812,
+        "startChar": 0,
+        "endLine": 812,
+        "endChar": 41
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bde99ad1_bcb281a3",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 838,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T21:07:42Z",
+      "side": 1,
+      "message": "What must you guarantee?",
+      "range": {
+        "startLine": 838,
+        "startChar": 19,
+        "endLine": 838,
+        "endChar": 40
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bde99ad1_bc8b61df",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 845,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T21:07:42Z",
+      "side": 1,
+      "message": "This is a forward reference. Better to avoid by restructuring the text and have this discussion after the rules have been introduced.",
+      "range": {
+        "startLine": 844,
+        "startChar": 3,
+        "endLine": 845,
+        "endChar": 20
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bde99ad1_7ccd59c5",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 867,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T21:07:42Z",
+      "side": 1,
+      "message": "Again, class note may be unnecessary.",
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bde99ad1_3c3e717f",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 874,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-01T21:07:42Z",
+      "side": 1,
+      "message": "You are implicitly making reference to the example above. It might be better to be more clear about that. Otherwise, INITVAL does not make sense.\n\nAlso it might help to repeat INITVAL definition here.",
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
