@@ -400,7 +400,10 @@ public class DreamService extends Service implements Window.Callback {
      * @see #setContentView(android.view.View, android.view.ViewGroup.LayoutParams)
      */
     public void setContentView(@LayoutRes int layoutResID) {
-        getWindow().setContentView(layoutResID);
+        Window w = getWindow();
+        if (w != null) {
+            w.setContentView(layoutResID);
+        }
     }
 
     /**
@@ -416,7 +419,10 @@ public class DreamService extends Service implements Window.Callback {
      * @see #setContentView(android.view.View, android.view.ViewGroup.LayoutParams)
      */
     public void setContentView(View view) {
-        getWindow().setContentView(view);
+        Window w = getWindow();
+        if (w != null) {
+            w.setContentView(view);
+        }
     }
 
     /**
@@ -436,7 +442,10 @@ public class DreamService extends Service implements Window.Callback {
      * @see #setContentView(int)
      */
     public void setContentView(View view, ViewGroup.LayoutParams params) {
-        getWindow().setContentView(view, params);
+        Window w = getWindow();
+        if (w != null) {
+            w.setContentView(view, params);
+        }
     }
 
     /**
@@ -448,7 +457,10 @@ public class DreamService extends Service implements Window.Callback {
      * @param params Layout parameters for the view.
      */
     public void addContentView(View view, ViewGroup.LayoutParams params) {
-        getWindow().addContentView(view, params);
+        Window w = getWindow();
+        if (w != null) {
+            w.addContentView(view, params);
+        }
     }
 
     /**
@@ -461,7 +473,12 @@ public class DreamService extends Service implements Window.Callback {
      */
     @Nullable
     public View findViewById(@IdRes int id) {
-        return getWindow().findViewById(id);
+        View ret = null;
+        Window w = getWindow();
+        if (w != null) {
+            ret = w.findViewById(id);
+        }
+        return ret;
     }
 
     /**
