@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "bd999afb_3c23514d",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 4
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-07T22:17:13Z",
+      "side": 1,
+      "message": "Per offline discussion, I\u0027ll use the phrase \"zero or more\" in place of \"some number of\".\n\nI prefer to retain \u003cstrong\u003e for now.",
+      "parentUuid": "bd7fda20_8c2e27ee",
+      "range": {
+        "startLine": 75,
+        "startChar": 4,
+        "endLine": 75,
+        "endChar": 63
+      },
+      "revId": "852b9f3b1291165e3fe9101f1dcd0a0e3210e364",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bd7fda20_2c4933a6",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2016-07-07T17:36:30Z",
       "side": 1,
       "message": "Forward reference. The term \"kernel\" is still undefined.",
+      "range": {
+        "startLine": 81,
+        "startChar": 0,
+        "endLine": 81,
+        "endChar": 7
+      },
+      "revId": "852b9f3b1291165e3fe9101f1dcd0a0e3210e364",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a11e841_7ac53970",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 4
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-07T22:17:13Z",
+      "side": 1,
+      "message": "Our first use of the term \"kernel\" is on line 53, and you\u0027re right that we never define it.  Perhaps we assume that anyone looking at RenderScript has at least some parallel compute background and knows what \"kernel\" means from that.  I\u0027ll make a try at a simple definition.",
+      "parentUuid": "bd7fda20_2c4933a6",
       "range": {
         "startLine": 81,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "bd999afb_5c201d3e",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 4
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-07T22:17:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd7fda20_ec9a4b86",
+      "range": {
+        "startLine": 120,
+        "startChar": 14,
+        "endLine": 120,
+        "endChar": 15
+      },
+      "revId": "852b9f3b1291165e3fe9101f1dcd0a0e3210e364",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bd7fda20_efcd5d40",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 4
@@ -82,6 +154,30 @@
       "writtenOn": "2016-07-07T17:36:30Z",
       "side": 1,
       "message": "Fonts and styles for Allocation and javaFutureType look quite different here. They are equivalent entities in this statement. Styles should match.",
+      "range": {
+        "startLine": 457,
+        "startChar": 33,
+        "endLine": 457,
+        "endChar": 47
+      },
+      "revId": "852b9f3b1291165e3fe9101f1dcd0a0e3210e364",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bd999afb_fceba9e4",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 4
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-07T22:17:13Z",
+      "side": 1,
+      "message": "Allocation is a concrete type (i.e., we actually have a class by this name).  javaFutureType is not -- that token stands in for the name of the actual type (e.g., result_int).  Hence the different styles.",
+      "parentUuid": "bd7fda20_efcd5d40",
       "range": {
         "startLine": 457,
         "startChar": 33,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "bd999afb_5cfbbdb1",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 4
+      },
+      "lineNbr": 460,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-07T22:17:13Z",
+      "side": 1,
+      "message": "There\u0027s actually no method \"copy()\".  There are a bunch of \"copy*To()\" methods (e.g., \"copy2DRangeTo()\" and \"copyTo()\").  So I think it would be misleading to say \"copy()\".  Maybe I shouldn\u0027t even mark \"copy\" as \u003ccode\u003e.",
+      "parentUuid": "bd7fda20_2ffb654a",
+      "range": {
+        "startLine": 460,
+        "startChar": 36,
+        "endLine": 460,
+        "endChar": 40
+      },
+      "revId": "852b9f3b1291165e3fe9101f1dcd0a0e3210e364",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bd7fda20_4f8fd1ed",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 4
@@ -128,6 +248,30 @@
       "writtenOn": "2016-07-07T17:36:30Z",
       "side": 1,
       "message": "copy() and get()",
+      "range": {
+        "startLine": 463,
+        "startChar": 10,
+        "endLine": 463,
+        "endChar": 14
+      },
+      "revId": "852b9f3b1291165e3fe9101f1dcd0a0e3210e364",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bd999afb_dcbd0dea",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 4
+      },
+      "lineNbr": 463,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-07T22:17:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd7fda20_4f8fd1ed",
       "range": {
         "startLine": 463,
         "startChar": 10,
