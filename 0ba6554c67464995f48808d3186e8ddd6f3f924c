@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "dd172efa_353710d0",
+        "filename": "packages/PrintSpooler/src/com/android/printspooler/renderer/PdfManipulationService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1091033
+      },
+      "writtenOn": "2016-07-07T08:36:33Z",
+      "side": 1,
+      "message": "yes, it could also be a bug of print activity, Async task are always used to open/close document there, honestly, I\u0027m not familiar with PrintSpooler as well, but from code, I believe it\u0027s much easier to fix in this file.",
+      "parentUuid": "9df776e1_c647443e",
+      "revId": "0ba6554c67464995f48808d3186e8ddd6f3f924c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1d0c66bf_aab88ff1",
         "filename": "packages/PrintSpooler/src/com/android/printspooler/renderer/PdfManipulationService.java",
         "patchSetId": 1
