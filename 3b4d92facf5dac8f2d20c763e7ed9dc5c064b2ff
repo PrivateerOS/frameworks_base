@@ -16,6 +16,24 @@
       "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a11e841_90646131",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-08T22:00:19Z",
+      "side": 1,
+      "message": "\"Using RenderScript\" is \u003ch2\u003e, so as a subsection of it \"Asynchronous\" should be \u003ch3\u003e, as I have it.\n\nI do prefer to call this out as a separate section.  That makes it stand out more and makes cross-references to it clearer.\n\nPer offline discussion, the flag for synchronous launch is RS_CONTEXT_SYNCHRONOUS. It appears that this is not a user flag -- rather it is forced internally under certain circumstances.  I\u0027ll tweak the text slightly to make it clearer that it\u0027s legal for an implementation to be synchronous.",
+      "parentUuid": "7a11e841_7af52e21",
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
