@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "7a11e841_c4869fc6",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-08T18:20:49Z",
+      "side": 1,
+      "message": "Addressed this in patch set 7.",
+      "parentUuid": "5d2a5ec0_83061271",
+      "range": {
+        "startLine": 122,
+        "startChar": 37,
+        "endLine": 124,
+        "endChar": 76
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd24f2a5_799543ad",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 1
