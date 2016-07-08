@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7a11e841_7af52e21",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-08T20:27:09Z",
+      "side": 1,
+      "message": "\u003ch4\u003e at best, as in the table of contents this is a subsection to \"Using RenderScript from Java Code\".\n\nI suggest remove the title all together, since there are only three short paragraphs here (4 sentences total). Does not seem to be a strong case for a separate subsection.\n\nIn that case, also merge the sentences into a single paragraph.\n\nAnother point to consider: although the default behavior is asynchronous launching, there seem to be a flag in the context to change that into synchronous launch by default.",
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
