@@ -2,6 +2,305 @@
   "comments": [
     {
       "key": {
+        "uuid": "7a11e841_75489f6d",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "I don\u0027t think we need this in the offset.",
+      "range": {
+        "startLine": 19,
+        "startChar": 8,
+        "endLine": 21,
+        "endChar": 13
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a11e841_955a133c",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "Same.",
+      "range": {
+        "startLine": 27,
+        "startChar": 26,
+        "endLine": 27,
+        "endChar": 59
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a11e841_1549631e",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "Probably can remove that word, it can be implied.",
+      "range": {
+        "startLine": 48,
+        "startChar": 0,
+        "endLine": 48,
+        "endChar": 15
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a11e841_7542df00",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "Remove \"all\" and \"DSPs\"",
+      "range": {
+        "startLine": 49,
+        "startChar": 12,
+        "endLine": 49,
+        "endChar": 16
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a11e841_5560fb88",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "Start at new sentence: \"This allows you...\"",
+      "range": {
+        "startLine": 49,
+        "startChar": 88,
+        "endLine": 49,
+        "endChar": 98
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a11e841_f56eef79",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "I\u0027d scratch these words too.",
+      "range": {
+        "startLine": 50,
+        "startChar": 65,
+        "endLine": 50,
+        "endChar": 84
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a11e841_b097655f",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "It\u0027s better to avoid parentheses around sentences, here and multiple places below.",
+      "range": {
+        "startLine": 124,
+        "startChar": 0,
+        "endLine": 124,
+        "endChar": 1
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_3442f031",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "This line is substantially the same as #132-133.  Remove or merge.",
+      "range": {
+        "startLine": 130,
+        "startChar": 0,
+        "endLine": 130,
+        "endChar": 90
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_744c6862",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "I\u0027d remove the parenthesis and probably separate in its own paragraph.  Maybe turn it positive, e.g. \"Starting with Android 6.0 (API level 23), a mapping kernel can directly take more than one input {@link android.renderscript.Allocation}. For prior versions, similar results can be achieved by [...]\"",
+      "range": {
+        "startLine": 142,
+        "startChar": 43,
+        "endLine": 142,
+        "endChar": 50
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a11e841_6b767ebf",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "I would prefer addIntAccum.",
+      "range": {
+        "startLine": 159,
+        "startChar": 12,
+        "endLine": 159,
+        "endChar": 19
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_f43fd8a2",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "The",
+      "range": {
+        "startLine": 163,
+        "startChar": 70,
+        "endLine": 163,
+        "endChar": 80
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_b43560c9",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "consists of one or more",
+      "range": {
+        "startLine": 163,
+        "startChar": 21,
+        "endLine": 163,
+        "endChar": 34
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_d43c5cb1",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "I found the multiple \", in this example\" to break a bit too much my reading flow.  This may read better \"(e.g. the accumulator function aiAccum\")\n\nSame thing for the multiple \"by default\".",
+      "range": {
+        "startLine": 166,
+        "startChar": 15,
+        "endLine": 167,
+        "endChar": 8
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7a11e841_7af52e21",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 8
@@ -31,6 +330,438 @@
       "side": 1,
       "message": "\"Using RenderScript\" is \u003ch2\u003e, so as a subsection of it \"Asynchronous\" should be \u003ch3\u003e, as I have it.\n\nI do prefer to call this out as a separate section.  That makes it stand out more and makes cross-references to it clearer.\n\nPer offline discussion, the flag for synchronous launch is RS_CONTEXT_SYNCHRONOUS. It appears that this is not a user flag -- rather it is forced internally under certain circumstances.  I\u0027ll tweak the text slightly to make it clearer that it\u0027s legal for an implementation to be synchronous.",
       "parentUuid": "7a11e841_7af52e21",
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_b4a72021",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "I think that this is an important section that needs to be expanded.  We can do it here and or I can take a stab at it later.  More details about the work queue and the implications are important.",
+      "parentUuid": "7a11e841_90646131",
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_94a4a41d",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "That had me scratching my head.  The paragraph above talks about \"applications\".  I think the following may flow better:\n\u003cli\u003eFinding the sum of all the cells.\u003c/li\u003e\n\u003cli\u003eFinding the minimum or maximum value of an allocation.\u003c/li\u003e\n\u003cli\u003e (same as before)",
+      "range": {
+        "startLine": 502,
+        "startChar": 2,
+        "endLine": 502,
+        "endChar": 83
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_d4ae1cf9",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "The example above shows a simple",
+      "range": {
+        "startLine": 510,
+        "startChar": 3,
+        "endLine": 510,
+        "endChar": 33
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_347dd052",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "advanced",
+      "range": {
+        "startLine": 511,
+        "startChar": 15,
+        "endLine": 511,
+        "endChar": 26
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_14eb7418",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 520,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "We should really have constants for infinity in RS.  Filed b/30052494.",
+      "range": {
+        "startLine": 516,
+        "startChar": 0,
+        "endLine": 520,
+        "endChar": 20
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_74774872",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 526,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "// A value and the location where it was found.",
+      "range": {
+        "startLine": 526,
+        "startChar": 7,
+        "endLine": 526,
+        "endChar": 8
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_d41d7c08",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 579,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "This example is way too long and will scare away readers from trying to understand Reduce kernels.  We need something a lot shorter.  I think we can do a few things:\n- Avoid infinity altogether by using an allocation of ulong.\n- While a bit less elegant, use just one structure, it\u0027s easier to follow.\n- Shorten the comments substantially.\n\nE.g.\n\n// This reduction kernel finds the location of the smallest and largest\n// values in an allocation of unsigned 64 bit integers.\n//\n// The two locations are returned in an int2 (minimum first, maximum last).\n#pragma rs reduce(findMinAndMax) \\\n  initializer(initializeAccumulator) \\\n  accumulator(processOneCell) \\\n  combiner(combineAccumulators) \\\n  outconverter(convertToInt2)\n\n// We use this structure to keep track of the best min and max we have\n// found so far.\n// The runtime likely creates multiple instances of this structure when\n// parallelizing the work.\ntypedef struct {\n  ulong min;\n  ulong max;\n  int indexOfMin;\n  int indexOfMax;\n} MinAndMax;\n\n// The runtime calls this function for each accumulator it creates.\nstatic void initializeAccumulator(MinAndMax *accum) {\n  accum-\u003emin \u003d 0;\n  accum-\u003emax \u003d 0xFFFFFFFFFFFFFFFF;\n  accum-\u003eindexOfMin \u003d -1;\n  accum-\u003eindexOfMax \u003d -1;\n}\n\n// Update our tracking structure if a new min or max has been found.\n// The runtime calls this function for each cell of the allocation.\nstatic void processOneCell(MinAndMax *accum, float in, int x) {\n  if (in \u003c\u003d accum-\u003emin) {\n    accum-\u003emin \u003d in;\n    accum-\u003eindexOfMin \u003d x;\n  }\n  if (in \u003e\u003d accum-\u003emax) {\n    accum-\u003emax \u003d in;\n    accum-\u003eindexOfMax \u003d x;\n  }\n}\n\n// Update the tracking structure \"accum\" if a better min or max is\n// found in the \"val\".\n// The runtime calls this function if it has used multiple accumulators\n// when processing the allocation.\nstatic void combineAccumulators(MinAndMax *accum, const MinAndMax *val) {\n  if (accum-\u003eindexOfMin \u003c 0) {\n    // The accumulator we\u0027re merging into has not been used after being\n    // initialized, just use the new value.  This is very unusual.\n    *accum \u003d val;\n    return;\n  }\n  // Keep the best min and max\n  if (val-\u003emin \u003c accum-\u003emin) {\n    accum-\u003emin \u003d val-\u003emin;\n    accum-\u003eIndexOfmin \u003d val-\u003eIndexOfMin;\n  }\n  if (val-\u003emax \u003c accum-\u003emax) {\n    accum-\u003emax \u003d val-\u003emax;\n    accum-\u003eIndexOfmax \u003d val-\u003eIndexOfMax;\n  }\n}\n\n// We returning the two locations to our calling Java program inside\n// an int2.  This creates the return value from our tracking structure.\nstatic void convertToInt2(int2 *result, const MinAndMax *val) {\n  result[0] \u003d val-\u003eindexOfMin;\n  result[1] \u003d val-\u003eindexOfMax;\n}",
+      "range": {
+        "startLine": 544,
+        "startChar": 0,
+        "endLine": 579,
+        "endChar": 65
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_34dcb051",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 639,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "Just \"accumulators\" ?",
+      "range": {
+        "startLine": 639,
+        "startChar": 39,
+        "endLine": 639,
+        "endChar": 50
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_14e1b407",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "Avoid (",
+      "range": {
+        "startLine": 640,
+        "startChar": 18,
+        "endLine": 640,
+        "endChar": 20
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_74e62821",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 656,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "0 and MAX_INT",
+      "range": {
+        "startLine": 655,
+        "startChar": 63,
+        "endLine": 656,
+        "endChar": 9
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_54eb2ce5",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 658,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "That\u0027s getting confusing.  Two level of parenthesis :-).  I would just skip it.",
+      "range": {
+        "startLine": 656,
+        "startChar": 71,
+        "endLine": 658,
+        "endChar": 11
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_94eca4fc",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "checks to see whether the value of an input Element is less than or equal the minimum value recorded in the accumulator data item.  If so, it updates the accumulator data item\naccordingly.  It does the same for the maximum.",
+      "range": {
+        "startLine": 670,
+        "startChar": 0,
+        "endLine": 673,
+        "endChar": 12
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_f4f998b8",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 681,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "This is an unusual case and somewhat confusing. I would use something like the following:\n\nIn the unlikely case where combining two accumulator data items is the same operation as accumulating a cell into an accumulator, the combiner function does not need to be specified; the accumulator function will be used.  This can happen only if the accumulator function has two arguments, none are \u003ca href\u003d\"#special-arguments\"\u003especial\narguments\u003c/a\u003e, and use accumulator data items that have the same data types as the cells of the allocation.",
+      "range": {
+        "startLine": 677,
+        "startChar": 84,
+        "endLine": 681,
+        "endChar": 69
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_34c5d071",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 706,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "This is a bit cumbersome.   How about \"The combined data items is the integer value we want to return.\"",
+      "range": {
+        "startLine": 705,
+        "startChar": 44,
+        "endLine": 706,
+        "endChar": 80
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_14ca547f",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 711,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "resulting from the combination of the",
+      "range": {
+        "startLine": 711,
+        "startChar": 15,
+        "endLine": 711,
+        "endChar": 68
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_54c4cc71",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 721,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "You can omit any of the other functions.",
+      "range": {
+        "startLine": 720,
+        "startChar": 10,
+        "endLine": 721,
+        "endChar": 14
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_b4d8c052",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 770,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": ", one",
+      "range": {
+        "startLine": 770,
+        "startChar": 75,
+        "endLine": 770,
+        "endChar": 82
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_94d5c41c",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 786,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "We don\u0027t need the double quotes in this sentence.",
+      "range": {
+        "startLine": 786,
+        "startChar": 40,
+        "endLine": 786,
+        "endChar": 41
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba660035_f4d23830",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 791,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-11T02:16:57Z",
+      "side": 1,
+      "message": "\"have\" since you have the word \"both\", I think.",
+      "range": {
+        "startLine": 791,
+        "startChar": 57,
+        "endLine": 791,
+        "endChar": 60
+      },
       "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
