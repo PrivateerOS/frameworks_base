@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5acfc472_5072115f",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "This section shows how to both write and use reduction kernels.  I\u0027m receptive to an alternative title if you can recommend a better one.  I don\u0027t like \"Reduction in Depth\" because that reads too much like \"Reducing Depth\" :-)",
+      "parentUuid": "5acfc472_86f707c4",
+      "range": {
+        "startLine": 486,
+        "startChar": 38,
+        "endLine": 486,
+        "endChar": 45
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_c6caef7e",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -71,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "5acfc472_900579bc",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "From the standpoint of writing parallel algorithms, reduction can be viewed as one (of many) primitives.",
+      "parentUuid": "5acfc472_e6bff3de",
+      "range": {
+        "startLine": 489,
+        "startChar": 24,
+        "endLine": 489,
+        "endChar": 33
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_26d9db55",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -82,6 +130,30 @@
       "writtenOn": "2016-07-14T05:32:06Z",
       "side": 1,
       "message": "This sounds a bit like defining reduction as the list below. But, really, the list is just some examples.",
+      "range": {
+        "startLine": 489,
+        "startChar": 77,
+        "endLine": 490,
+        "endChar": 9
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_1033299d",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "\"such as the following\" is meant to suggest examples.  Would it be better to say \"This is a useful primitive in parallel programming. For example, it can be used for the following:\"",
+      "parentUuid": "5acfc472_26d9db55",
       "range": {
         "startLine": 489,
         "startChar": 77,
@@ -117,6 +189,30 @@
     },
     {
       "key": {
+        "uuid": "5acfc472_30274d5b",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "There\u0027s an href.  Is more needed?",
+      "parentUuid": "5acfc472_86d0e728",
+      "range": {
+        "startLine": 503,
+        "startChar": 3,
+        "endLine": 503,
+        "endChar": 87
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_86a9c7a2",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -128,6 +224,30 @@
       "writtenOn": "2016-07-14T05:32:06Z",
       "side": 1,
       "message": "s/the kernel/a reduction kernel/",
+      "range": {
+        "startLine": 709,
+        "startChar": 52,
+        "endLine": 709,
+        "endChar": 62
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_30f02dce",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 709,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "Reworded.",
+      "parentUuid": "5acfc472_86a9c7a2",
       "range": {
         "startLine": 709,
         "startChar": 52,
@@ -163,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "5acfc472_90a9f9a2",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "Reworded.",
+      "parentUuid": "5acfc472_a9805c11",
+      "range": {
+        "startLine": 727,
+        "startChar": 71,
+        "endLine": 727,
+        "endChar": 82
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_6685a322",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -174,6 +318,30 @@
       "writtenOn": "2016-07-14T05:32:06Z",
       "side": 1,
       "message": "Java method",
+      "range": {
+        "startLine": 728,
+        "startChar": 10,
+        "endLine": 728,
+        "endChar": 16
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_b097dd5e",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 728,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "Reworded.",
+      "parentUuid": "5acfc472_6685a322",
       "range": {
         "startLine": 728,
         "startChar": 10,
@@ -209,6 +377,30 @@
     },
     {
       "key": {
+        "uuid": "5acfc472_0ba9388c",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 742,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5acfc472_49ba70ce",
+      "range": {
+        "startLine": 741,
+        "startChar": 50,
+        "endLine": 742,
+        "endChar": 38
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_69b734e6",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -220,6 +412,30 @@
       "writtenOn": "2016-07-14T05:32:06Z",
       "side": 1,
       "message": "This is repeating what is already described in the beginning of this section on the accumulator function.",
+      "range": {
+        "startLine": 750,
+        "startChar": 18,
+        "endLine": 752,
+        "endChar": 59
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_4bc34040",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 752,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "It\u0027s mentioned in a few places.  I think it\u0027s useful to include it here -- as much as possible, I want the \"in Depth\" section to be complete, whereas the other material is more introductory.",
+      "parentUuid": "5acfc472_69b734e6",
       "range": {
         "startLine": 750,
         "startChar": 18,
@@ -255,6 +471,30 @@
     },
     {
       "key": {
+        "uuid": "5acfc472_2befdcb9",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 765,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "Is it enough to just delete \"permitted to kernels\"?  I think that\u0027s redundant.",
+      "parentUuid": "5acfc472_a9fbfc7c",
+      "range": {
+        "startLine": 765,
+        "startChar": 48,
+        "endLine": 765,
+        "endChar": 68
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_c900406a",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -266,6 +506,24 @@
       "writtenOn": "2016-07-14T05:32:06Z",
       "side": 1,
       "message": "A complexity of the dot product example is that it may be implemented as a multiply forEach kernel taking two inputs followed by a simpler reduction kernel that adds the products up.",
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_8be628e1",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 767,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "True.  Do you think that makes it a bad example?",
+      "parentUuid": "5acfc472_c900406a",
       "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -318,6 +576,30 @@
     },
     {
       "key": {
+        "uuid": "ba58c0e6_248712c4",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 785,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "Added further explanation.",
+      "parentUuid": "5acfc472_e9f5048a",
+      "range": {
+        "startLine": 783,
+        "startChar": 39,
+        "endLine": 785,
+        "endChar": 37
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_29efecb9",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -329,6 +611,24 @@
       "writtenOn": "2016-07-14T05:32:06Z",
       "side": 1,
       "message": "Again, it helps if you can describe the behavior in text.",
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_cb2910e8",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 787,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5acfc472_29efecb9",
       "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -358,6 +658,30 @@
     },
     {
       "key": {
+        "uuid": "5acfc472_eb07b46d",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 794,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "This specifies the conditions under which the function is mandatory -- there\u0027s no contradiction here.\n\nI do not like the \"not needed unless\" phrasing, because you may want a combiner function even if one is not needed, if the default behavior is not what you want.\n\nI am open to other suggestions.",
+      "parentUuid": "5acfc472_e92ee4ed",
+      "range": {
+        "startLine": 794,
+        "startChar": 36,
+        "endLine": 794,
+        "endChar": 73
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_0934e83a",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -369,6 +693,30 @@
       "writtenOn": "2016-07-14T05:32:06Z",
       "side": 1,
       "message": "Repetitive.",
+      "range": {
+        "startLine": 801,
+        "startChar": 18,
+        "endLine": 803,
+        "endChar": 27
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_4b1ee0b6",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 803,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "Can you suggest an alternative?",
+      "parentUuid": "5acfc472_0934e83a",
       "range": {
         "startLine": 801,
         "startChar": 18,
@@ -427,6 +775,54 @@
     },
     {
       "key": {
+        "uuid": "5acfc472_4b67c038",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 809,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "I want to make it clear that the result data item contains garbage when the outconverter is called, which is why I picked the term \"initialize\".  Maybe that doesn\u0027t convey what I intend?",
+      "parentUuid": "5acfc472_893f1813",
+      "range": {
+        "startLine": 809,
+        "startChar": 47,
+        "endLine": 809,
+        "endChar": 60
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_6b7484e1",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 809,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "There\u0027s no caller, is there?",
+      "parentUuid": "5acfc472_2938cc2c",
+      "range": {
+        "startLine": 808,
+        "startChar": 59,
+        "endLine": 809,
+        "endChar": 27
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_c91200ae",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -438,6 +834,30 @@
       "writtenOn": "2016-07-14T05:32:06Z",
       "side": 1,
       "message": "Explain in text?",
+      "range": {
+        "startLine": 815,
+        "startChar": 26,
+        "endLine": 815,
+        "endChar": 35
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_8bfc6840",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 815,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5acfc472_c91200ae",
       "range": {
         "startLine": 815,
         "startChar": 26,
@@ -473,6 +893,30 @@
     },
     {
       "key": {
+        "uuid": "5acfc472_cbc83019",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 832,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "A sufficiently sneaky kernel could try to count them -- for example, using atomic addition to keep track of how often the initializer function is called, or trying to use a map to keep track of accumulator data item addresses.",
+      "parentUuid": "5acfc472_491ef0b6",
+      "range": {
+        "startLine": 832,
+        "startChar": 24,
+        "endLine": 832,
+        "endChar": 60
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_8918f8c7",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -484,6 +928,30 @@
       "writtenOn": "2016-07-14T05:32:06Z",
       "side": 1,
       "message": "Is there even a (sequential) order? Is it exposed?",
+      "range": {
+        "startLine": 836,
+        "startChar": 16,
+        "endLine": 836,
+        "endChar": 33
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_2b699cd3",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "If the kernel is executed single-threaded (for whatever reason), then there is a sequential order.\n\nWould it be useful to add some text pointing out that there can be parallel execution?",
+      "parentUuid": "5acfc472_8918f8c7",
       "range": {
         "startLine": 836,
         "startChar": 16,
@@ -513,6 +981,24 @@
     },
     {
       "key": {
+        "uuid": "5acfc472_4b2fc097",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "This cannot happen (lines 838, 843) unless there is a bug in the RenderScript implementation of reduction.",
+      "parentUuid": "5acfc472_4967d038",
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_697494e1",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -530,6 +1016,24 @@
     },
     {
       "key": {
+        "uuid": "5acfc472_ab276cbc",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 847,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "The combiner function can only combine two accumulators at a time, so it can be called multiple times.  For example, suppose there are three accumulators A, B, and C.  We might call combiner(\u0026A, \u0026B), then run the accumulator to get the remaining input Elements into C, then call combiner(\u0026A, \u0026C).",
+      "parentUuid": "5acfc472_697494e1",
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_c9cda040",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -541,6 +1045,30 @@
       "writtenOn": "2016-07-14T05:32:06Z",
       "side": 1,
       "message": "Unsaid here about the consequence of such guarantees are broken: compiler error, runtime error, undefined behavior, or non-deterministic results?",
+      "range": {
+        "startLine": 859,
+        "startChar": 24,
+        "endLine": 860,
+        "endChar": 16
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba58c0e6_a4fea201",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 860,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-14T21:43:42Z",
+      "side": 1,
+      "message": "Added further explanation.",
+      "parentUuid": "5acfc472_c9cda040",
       "range": {
         "startLine": 859,
         "startChar": 24,
