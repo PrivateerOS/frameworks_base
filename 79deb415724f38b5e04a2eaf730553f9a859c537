@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3ad1308d_25d9a9fd",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 10
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-15T20:27:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3a03f0c0_d8c1adf3",
+      "range": {
+        "startLine": 181,
+        "startChar": 46,
+        "endLine": 181,
+        "endChar": 49
+      },
+      "revId": "79deb415724f38b5e04a2eaf730553f9a859c537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3ad1308d_8884f724",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 10
@@ -53,6 +77,30 @@
       "writtenOn": "2016-07-15T18:37:45Z",
       "side": 1,
       "message": "Nougat",
+      "range": {
+        "startLine": 499,
+        "startChar": 14,
+        "endLine": 499,
+        "endChar": 17
+      },
+      "revId": "79deb415724f38b5e04a2eaf730553f9a859c537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_c5f08d6d",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 10
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-15T20:27:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3ad1308d_a8a8db8c",
       "range": {
         "startLine": 499,
         "startChar": 14,
