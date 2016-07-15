@@ -119,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "3ad1308d_85e4d543",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-15T20:27:14Z",
+      "side": 1,
+      "message": "Removed \"computationally intensive\".",
+      "parentUuid": "7a11e841_1549631e",
+      "range": {
+        "startLine": 48,
+        "startChar": 0,
+        "endLine": 48,
+        "endChar": 15
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7a11e841_7542df00",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 8
@@ -642,6 +666,24 @@
     },
     {
       "key": {
+        "uuid": "3ad1308d_6553a1cd",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-15T20:27:14Z",
+      "side": 1,
+      "message": "Filed http://b/30160343",
+      "parentUuid": "ba660035_b4a72021",
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ba660035_94a4a41d",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 8
@@ -700,6 +742,30 @@
       "writtenOn": "2016-07-11T02:16:57Z",
       "side": 1,
       "message": "The example above shows a simple",
+      "range": {
+        "startLine": 510,
+        "startChar": 3,
+        "endLine": 510,
+        "endChar": 33
+      },
+      "revId": "3b4d92facf5dac8f2d20c763e7ed9dc5c064b2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_45fe5db3",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 8
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-15T20:27:14Z",
+      "side": 1,
+      "message": "Reworded.",
+      "parentUuid": "ba660035_d4ae1cf9",
       "range": {
         "startLine": 510,
         "startChar": 3,
