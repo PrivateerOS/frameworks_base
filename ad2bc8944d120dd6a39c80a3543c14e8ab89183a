@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3ad1308d_f95d7863",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-07-15T22:49:45Z",
+      "side": 1,
+      "message": "It is a minor issue but do we also want to change it to \n    compileSdkVersion 23\n    buildToolsVersion \"23.0.3\"\nor even 24 (N)? (just to expose more features be default)",
+      "range": {
+        "startLine": 300,
+        "startChar": 0,
+        "endLine": 301,
+        "endChar": 30
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
