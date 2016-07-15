@@ -593,6 +593,30 @@
     },
     {
       "key": {
+        "uuid": "3ad1308d_e525d1b2",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-15T20:27:14Z",
+      "side": 1,
+      "message": "Added an href.",
+      "parentUuid": "bde99ad1_02f86eb2",
+      "range": {
+        "startLine": 641,
+        "startChar": 33,
+        "endLine": 641,
+        "endChar": 40
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd6cf216_65a4b01d",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 1
@@ -723,6 +747,30 @@
       "side": 1,
       "message": "Line 607.",
       "parentUuid": "fd6cf216_10fedc39",
+      "range": {
+        "startLine": 722,
+        "startChar": 7,
+        "endLine": 723,
+        "endChar": 45
+      },
+      "revId": "b44e10c6abbdf5db92f98b548e3b347887fb8aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_850e952c",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-15T20:27:14Z",
+      "side": 1,
+      "message": "Added href.",
+      "parentUuid": "5d2a5ec0_231da65e",
       "range": {
         "startLine": 722,
         "startChar": 7,
