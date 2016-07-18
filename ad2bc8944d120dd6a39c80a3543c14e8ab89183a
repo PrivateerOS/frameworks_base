@@ -46,6 +46,236 @@
       "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_4160038a",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 513,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-18T21:37:04Z",
+      "side": 1,
+      "message": "I still think using a long data type would clean this up.",
+      "range": {
+        "startLine": 508,
+        "startChar": 0,
+        "endLine": 513,
+        "endChar": 21
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_e41b05c3",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 849,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-18T21:37:04Z",
+      "side": 1,
+      "message": "Not true.  An implementation could re-use a buffer area.",
+      "range": {
+        "startLine": 849,
+        "startChar": 65,
+        "endLine": 849,
+        "endChar": 93
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_6480b5df",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 853,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-18T21:37:04Z",
+      "side": 1,
+      "message": ", although",
+      "range": {
+        "startLine": 853,
+        "startChar": 34,
+        "endLine": 853,
+        "endChar": 42
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_6448b56e",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1085,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-18T21:37:04Z",
+      "side": 1,
+      "message": "Use \u0026hellip; instead of ...\n\nThe dots will be tighter on the page and will more obviously not be actual code to copy \u0026 paste.",
+      "range": {
+        "startLine": 1085,
+        "startChar": 17,
+        "endLine": 1085,
+        "endChar": 23
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_842fa996",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1106,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-18T21:37:04Z",
+      "side": 1,
+      "message": "Do we want to specify which Java exception?",
+      "range": {
+        "startLine": 1106,
+        "startChar": 76,
+        "endLine": 1106,
+        "endChar": 85
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_2427ddbe",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1115,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-18T21:37:04Z",
+      "side": 1,
+      "message": "saves",
+      "range": {
+        "startLine": 1115,
+        "startChar": 2,
+        "endLine": 1115,
+        "endChar": 10
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_64f0b501",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1117,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-18T21:37:04Z",
+      "side": 1,
+      "message": "I would make that a separate sentence.",
+      "range": {
+        "startLine": 1116,
+        "startChar": 19,
+        "endLine": 1117,
+        "endChar": 31
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_24cfddc1",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1122,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-18T21:37:04Z",
+      "side": 1,
+      "message": "I suggest adding something like:\n\nIf your application will repeatedly call this kernel with identically sized arrays, allocating and caching allocations once can make a significant performance difference.",
+      "range": {
+        "startLine": 1122,
+        "startChar": 13,
+        "endLine": 1122,
+        "endChar": 16
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_a4274d58",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1167,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-18T21:37:04Z",
+      "side": 1,
+      "message": "I could not figure this sentence without going through the examples.  Perhaps something like this would help:\n\n\"If resultType is an array of type memberType, then javaFutureType is resultArray\u003ci\u003eCount\u003c/i\u003e_memberType, where \u003ci\u003eCount\u003c/i\u003e is the number of items in the array.",
+      "range": {
+        "startLine": 1167,
+        "startChar": 40,
+        "endLine": 1167,
+        "endChar": 53
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_84ede9f8",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1229,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-07-18T21:37:04Z",
+      "side": 1,
+      "message": "Is this consistent with the rest of our APIs?",
+      "range": {
+        "startLine": 1229,
+        "startChar": 48,
+        "endLine": 1229,
+        "endChar": 68
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
