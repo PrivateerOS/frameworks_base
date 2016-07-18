@@ -110,6 +110,29 @@
       "revId": "79deb415724f38b5e04a2eaf730553f9a859c537",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_6eb1cba0",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 10
+      },
+      "lineNbr": 742,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-18T03:50:44Z",
+      "side": 1,
+      "message": "Delete.",
+      "range": {
+        "startLine": 742,
+        "startChar": 18,
+        "endLine": 742,
+        "endChar": 49
+      },
+      "revId": "79deb415724f38b5e04a2eaf730553f9a859c537",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
