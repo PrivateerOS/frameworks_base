@@ -448,6 +448,30 @@
     },
     {
       "key": {
+        "uuid": "3ad1308d_2e8073ac",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 752,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-18T03:50:44Z",
+      "side": 1,
+      "message": "But the same description already was given in this \"In Depth\" section.",
+      "parentUuid": "5acfc472_4bc34040",
+      "range": {
+        "startLine": 750,
+        "startChar": 18,
+        "endLine": 752,
+        "endChar": 59
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_a9fbfc7c",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -717,6 +741,30 @@
       "side": 1,
       "message": "Can you suggest an alternative?",
       "parentUuid": "5acfc472_0934e83a",
+      "range": {
+        "startLine": 801,
+        "startChar": 18,
+        "endLine": 803,
+        "endChar": 27
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_2e2d1388",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 803,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-07-18T03:50:44Z",
+      "side": 1,
+      "message": "Delete, since the same description was already given in the beginning of this section.",
+      "parentUuid": "5acfc472_4b1ee0b6",
       "range": {
         "startLine": 801,
         "startChar": 18,
