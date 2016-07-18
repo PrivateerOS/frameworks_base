@@ -472,6 +472,30 @@
     },
     {
       "key": {
+        "uuid": "3ad1308d_8f7187f2",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 752,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T19:18:52Z",
+      "side": 1,
+      "message": "But not in the \"Writing a reduction kernel\" subsection.  I prefer to keep it.  The first instance is part of an example driven narrative presentation.  The second instance is part of a more formal specification.",
+      "parentUuid": "3ad1308d_2e8073ac",
+      "range": {
+        "startLine": 750,
+        "startChar": 18,
+        "endLine": 752,
+        "endChar": 59
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5acfc472_a9fbfc7c",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 9
@@ -507,6 +531,30 @@
       "side": 1,
       "message": "Is it enough to just delete \"permitted to kernels\"?  I think that\u0027s redundant.",
       "parentUuid": "5acfc472_a9fbfc7c",
+      "range": {
+        "startLine": 765,
+        "startChar": 48,
+        "endLine": 765,
+        "endChar": 68
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_2f597b78",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 765,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T19:18:52Z",
+      "side": 1,
+      "message": "Deleted (in a previous patch set).",
+      "parentUuid": "5acfc472_2befdcb9",
       "range": {
         "startLine": 765,
         "startChar": 48,
@@ -565,6 +613,30 @@
       "writtenOn": "2016-07-14T05:32:06Z",
       "side": 1,
       "message": "Again, this sounds repetitive.",
+      "range": {
+        "startLine": 772,
+        "startChar": 18,
+        "endLine": 775,
+        "endChar": 22
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_2feb3b80",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 775,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T19:18:52Z",
+      "side": 1,
+      "message": "Can you suggest alternative wording?  The \"After\" may look repetitive, but it is describing the relationship between the accumulator and combiner calls.  I don\u0027t think the \"it calls\" itself is repetitive.",
+      "parentUuid": "5acfc472_09d868f9",
       "range": {
         "startLine": 772,
         "startChar": 18,
@@ -765,6 +837,30 @@
       "side": 1,
       "message": "Delete, since the same description was already given in the beginning of this section.",
       "parentUuid": "5acfc472_4b1ee0b6",
+      "range": {
+        "startLine": 801,
+        "startChar": 18,
+        "endLine": 803,
+        "endChar": 27
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_8ffce73f",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 803,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T19:18:52Z",
+      "side": 1,
+      "message": "Comments at line 750 apply here.",
+      "parentUuid": "3ad1308d_2e2d1388",
       "range": {
         "startLine": 801,
         "startChar": 18,
@@ -1000,6 +1096,30 @@
       "side": 1,
       "message": "If the kernel is executed single-threaded (for whatever reason), then there is a sequential order.\n\nWould it be useful to add some text pointing out that there can be parallel execution?",
       "parentUuid": "5acfc472_8918f8c7",
+      "range": {
+        "startLine": 836,
+        "startChar": 16,
+        "endLine": 836,
+        "endChar": 33
+      },
+      "revId": "9dbad80ada8c01e2f21a14e1c41e26d3e3e7c63f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_ef99233b",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 9
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T19:18:52Z",
+      "side": 1,
+      "message": "Added such text in a previous patch set.",
+      "parentUuid": "5acfc472_2b699cd3",
       "range": {
         "startLine": 836,
         "startChar": 16,
