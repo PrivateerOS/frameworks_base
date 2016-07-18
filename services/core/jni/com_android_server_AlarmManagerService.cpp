@@ -37,10 +37,11 @@
 #include <errno.h>
 #include <unistd.h>
 #include <linux/ioctl.h>
-#include <linux/android_alarm.h>
 #include <linux/rtc.h>
 
 #include <memory>
+
+#include "android_alarm.h"
 
 namespace android {
 
