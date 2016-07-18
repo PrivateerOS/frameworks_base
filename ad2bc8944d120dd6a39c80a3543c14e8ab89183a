@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "0a5b3b40_67cdb262",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 513,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T23:45:19Z",
+      "side": 1,
+      "message": "Might be a good idea, for the reasons you\u0027ve mentioned.  Let me think about it.",
+      "parentUuid": "3ad1308d_4160038a",
+      "range": {
+        "startLine": 508,
+        "startChar": 0,
+        "endLine": 513,
+        "endChar": 21
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3ad1308d_e41b05c3",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 11
@@ -83,6 +107,30 @@
       "writtenOn": "2016-07-18T21:37:04Z",
       "side": 1,
       "message": "Not true.  An implementation could re-use a buffer area.",
+      "range": {
+        "startLine": 849,
+        "startChar": 65,
+        "endLine": 849,
+        "endChar": 93
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_5afaa811",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 849,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T23:45:19Z",
+      "side": 1,
+      "message": "There\u0027s a subtlety here depending on whether we\u0027re talking about a region of memory or the lifetime of an object (accumulator datum).  The lifetime of an accumulator datum ends when that datum is used as the \"source\" for a call to the combiner function.  I\u0027ll just remove the discussion of no reinitialization.",
+      "parentUuid": "3ad1308d_e41b05c3",
       "range": {
         "startLine": 849,
         "startChar": 65,
@@ -118,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "3ad1308d_5ac908b9",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 853,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T23:45:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3ad1308d_6480b5df",
+      "range": {
+        "startLine": 853,
+        "startChar": 34,
+        "endLine": 853,
+        "endChar": 42
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3ad1308d_6448b56e",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 11
@@ -129,6 +201,30 @@
       "writtenOn": "2016-07-18T21:37:04Z",
       "side": 1,
       "message": "Use \u0026hellip; instead of ...\n\nThe dots will be tighter on the page and will more obviously not be actual code to copy \u0026 paste.",
+      "range": {
+        "startLine": 1085,
+        "startChar": 17,
+        "endLine": 1085,
+        "endChar": 23
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_fa3c3c86",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1085,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T23:45:19Z",
+      "side": 1,
+      "message": "Replaced all ... instances.",
+      "parentUuid": "3ad1308d_6448b56e",
       "range": {
         "startLine": 1085,
         "startChar": 17,
@@ -164,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "3ad1308d_9a270059",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1106,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T23:45:19Z",
+      "side": 1,
+      "message": "We haven\u0027t identified exceptions on this page.  Filed http://b/30202196 to track this.",
+      "parentUuid": "3ad1308d_842fa996",
+      "range": {
+        "startLine": 1106,
+        "startChar": 76,
+        "endLine": 1106,
+        "endChar": 85
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3ad1308d_2427ddbe",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 11
@@ -175,6 +295,30 @@
       "writtenOn": "2016-07-18T21:37:04Z",
       "side": 1,
       "message": "saves",
+      "range": {
+        "startLine": 1115,
+        "startChar": 2,
+        "endLine": 1115,
+        "endChar": 10
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad1308d_1ac5d070",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1115,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T23:45:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3ad1308d_2427ddbe",
       "range": {
         "startLine": 1115,
         "startChar": 2,
@@ -210,6 +354,30 @@
     },
     {
       "key": {
+        "uuid": "3ad1308d_9ad9c058",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1117,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T23:45:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3ad1308d_64f0b501",
+      "range": {
+        "startLine": 1116,
+        "startChar": 19,
+        "endLine": 1117,
+        "endChar": 31
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3ad1308d_24cfddc1",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 11
@@ -221,6 +389,30 @@
       "writtenOn": "2016-07-18T21:37:04Z",
       "side": 1,
       "message": "I suggest adding something like:\n\nIf your application will repeatedly call this kernel with identically sized arrays, allocating and caching allocations once can make a significant performance difference.",
+      "range": {
+        "startLine": 1122,
+        "startChar": 13,
+        "endLine": 1122,
+        "endChar": 16
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aa306fe9_6c535b49",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1122,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T23:45:19Z",
+      "side": 1,
+      "message": "Added some similar text.",
+      "parentUuid": "3ad1308d_24cfddc1",
       "range": {
         "startLine": 1122,
         "startChar": 13,
@@ -256,6 +448,30 @@
     },
     {
       "key": {
+        "uuid": "6a6037e5_6a3a17f3",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1167,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T23:45:19Z",
+      "side": 1,
+      "message": "Reworded.",
+      "parentUuid": "3ad1308d_a4274d58",
+      "range": {
+        "startLine": 1167,
+        "startChar": 40,
+        "endLine": 1167,
+        "endChar": 53
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3ad1308d_84ede9f8",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 11
@@ -267,6 +483,30 @@
       "writtenOn": "2016-07-18T21:37:04Z",
       "side": 1,
       "message": "Is this consistent with the rest of our APIs?",
+      "range": {
+        "startLine": 1229,
+        "startChar": 48,
+        "endLine": 1229,
+        "endChar": 68
+      },
+      "revId": "ad2bc8944d120dd6a39c80a3543c14e8ab89183a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0a5b3b40_677ff212",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 11
+      },
+      "lineNbr": 1229,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-07-18T23:45:19Z",
+      "side": 1,
+      "message": "The only thing I know of to compare it against is the reflected set_*() methods for script globals, which do throw an exception on an unrepresentible value (e.g., when the Java method takes a long and the script global is of type ulong, and the Java method is passed a negative value).",
+      "parentUuid": "3ad1308d_84ede9f8",
       "range": {
         "startLine": 1229,
         "startChar": 48,
