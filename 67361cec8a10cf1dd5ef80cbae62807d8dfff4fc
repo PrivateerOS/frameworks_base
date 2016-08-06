@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b977f3bf_2f4432a3",
+        "filename": "libs/hwui/PathCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1030488
+      },
+      "writtenOn": "2016-08-06T01:38:48Z",
+      "side": 1,
+      "message": "The actual memory graphics driver allocated is different from implementation to implementation, it can be 4k, 8k, 16k or more.\nInclude the alignment in the calculated size of the texture will resolve this problem for sure. The difference of capping by count and calculating with alignment is: In most of use cases, max size will be trigger before reaching the max count, because the texture size can be small and big. In terms of calculating with alignment, every size is aligned, no matter it is big or small, with the same total texture cache budget, we cache less textures, means we have to tune the DEFAULT_PATH_CACHE_SIZE as well. So capping by count will not impact most of use cases, align the size will need to re-tune the max size based on the alignment size and use cases.\nBoth ways are looks good to me, I\u0027d like to here your advise.",
+      "parentUuid": "b977f3bf_9ad10dcb",
+      "range": {
+        "startLine": 157,
+        "startChar": 4,
+        "endLine": 157,
+        "endChar": 34
+      },
+      "revId": "67361cec8a10cf1dd5ef80cbae62807d8dfff4fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b977f3bf_fa5a8184",
         "filename": "libs/hwui/Properties.h",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2016-08-05T17:29:06Z",
       "side": 1,
       "message": "is there any way to query this at runtime instead?",
+      "range": {
+        "startLine": 202,
+        "startChar": 35,
+        "endLine": 203,
+        "endChar": 38
+      },
+      "revId": "67361cec8a10cf1dd5ef80cbae62807d8dfff4fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b977f3bf_140709ca",
+        "filename": "libs/hwui/Properties.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1030488
+      },
+      "writtenOn": "2016-08-06T01:38:48Z",
+      "side": 1,
+      "message": "In OpenGL ES, there is no interface to query this. It is supported in Vulkan.",
+      "parentUuid": "b977f3bf_fa5a8184",
       "range": {
         "startLine": 202,
         "startChar": 35,
