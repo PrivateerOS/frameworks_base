@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "b977f3bf_69d8e31f",
+        "filename": "libs/hwui/PathCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2016-08-08T16:51:27Z",
+      "side": 1,
+      "message": "Hm... I think it\u0027d be better for textures to in general know their \"real\" size, but that\u0027s a bigger change.\n\nWhat about just simplifying this and allowing a set cap on the size directly? Remove the bit about calculating the limit from alignment and just let the limit be set directly. 256 unique paths in the cache is a pretty generous global limit.",
+      "parentUuid": "b977f3bf_2f4432a3",
+      "range": {
+        "startLine": 157,
+        "startChar": 4,
+        "endLine": 157,
+        "endChar": 34
+      },
+      "revId": "67361cec8a10cf1dd5ef80cbae62807d8dfff4fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b977f3bf_fa5a8184",
         "filename": "libs/hwui/Properties.h",
         "patchSetId": 1
