@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c8b21311_9ce40536",
+        "filename": "services/core/java/com/android/server/display/ColorFade.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2016-08-24T13:00:34Z",
+      "side": 1,
+      "message": "nit: remove the else part of this statement",
+      "range": {
+        "startLine": 550,
+        "startChar": 12,
+        "endLine": 550,
+        "endChar": 16
+      },
+      "revId": "2f8de3502a714d3cc46b2de7809bac0c75706017",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
