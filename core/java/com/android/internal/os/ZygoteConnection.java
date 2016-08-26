@@ -672,7 +672,8 @@ class ZygoteConnection {
             throws ZygoteSecurityException {
         int peerUid = peer.getUid();
 
-        if (args.invokeWith != null && peerUid != 0) {
+        if (args.invokeWith != null && peerUid != 0 &&
+            (args.debugFlags & Zygote.DEBUG_ENABLE_DEBUGGER) == 0) {
             throw new ZygoteSecurityException("Peer is not permitted to specify "
                     + "an explicit invoke-with wrapper command");
         }
@@ -799,22 +800,10 @@ class ZygoteConnection {
                 }
             }
 
-            // Ensure that the pid reported by the wrapped process is either the
-            // child process that we forked, or a descendant of it.
-            if (innerPid > 0) {
-                int parentPid = innerPid;
-                while (parentPid > 0 && parentPid != pid) {
-                    parentPid = Process.getParentPid(parentPid);
-                }
-                if (parentPid > 0) {
-                    Log.i(TAG, "Wrapped process has pid " + innerPid);
-                    pid = innerPid;
-                    usingWrapper = true;
-                } else {
-                    Log.w(TAG, "Wrapped process reported a pid that is not a child of "
-                            + "the process that we forked: childPid=" + pid
-                            + " innerPid=" + innerPid);
-                }
+            if (innerPid > 0 && innerPid != pid) {
+                Log.i(TAG, "Wrapped process has pid " + innerPid);
+                pid = innerPid;
+                usingWrapper = true;
             }
         }
 
