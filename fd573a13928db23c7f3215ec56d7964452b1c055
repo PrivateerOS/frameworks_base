@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "962843c7_e74d558c",
+        "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardAbsKeyInputView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1022419
+      },
+      "writtenOn": "2016-09-07T14:31:53Z",
+      "side": 1,
+      "message": "When CountDownTimer with countDownInterval\u003d1000 gets onTick() with millisUntilFinished\u003d1900, it will not get onTick() with millisUntilFinished\u003d900. In this case, There will be around 2 seconds between onTick() and onFinish().\n\nThe coundDownInterval is changed to 200 msec in order to decrease the delay. There will be still 200 msec margin of error, but it\u0027s simple way to improve the accuracy.",
+      "parentUuid": "962843c7_6daf9135",
+      "range": {
+        "startLine": 184,
+        "startChar": 70,
+        "endLine": 184,
+        "endChar": 73
+      },
+      "revId": "fd573a13928db23c7f3215ec56d7964452b1c055",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "962843c7_cd9f9dfc",
         "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardPatternView.java",
         "patchSetId": 1
@@ -82,6 +106,30 @@
       "writtenOn": "2016-09-06T19:58:47Z",
       "side": 1,
       "message": "add inline the name of the parameter for better readability:\n\ntrue /* important */\n\nhere and everywhere else",
+      "range": {
+        "startLine": 298,
+        "startChar": 46,
+        "endLine": 298,
+        "endChar": 50
+      },
+      "revId": "fd573a13928db23c7f3215ec56d7964452b1c055",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "962843c7_676325e1",
+        "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardPatternView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1022419
+      },
+      "writtenOn": "2016-09-07T14:31:53Z",
+      "side": 1,
+      "message": "Thanks for the comment.\n\nI would like to confirm the expected behavior.\n\nDefault behavior is:\n\n- Default security message \"Draw your pattern\" is not displayed when user enters the lock screen with pattern.\n- Even after \"Try again in X seconds\" countdown is finished, \"Draw your pattern\" is not displayed.\n\nIs this your expected behavior? If yes, I need to change my patch because current patch changes the behavior like:\n\n- Default security message \"Draw your pattern\" is not displayed when user enters the lock screen.\n- After \"Try again in X seconds\" countdown is finished, \"Draw your pattern\" is displayed.",
+      "parentUuid": "962843c7_4d69eded",
       "range": {
         "startLine": 298,
         "startChar": 46,
