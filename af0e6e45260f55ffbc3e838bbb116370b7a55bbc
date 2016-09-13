@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8b9bba7b_fbe14ac0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2016-09-13T17:26:23Z",
+      "side": 1,
+      "message": "include Bug: \u003cissue number\u003e\nand\nTest: \u003cbrief testing description\u003e",
+      "revId": "af0e6e45260f55ffbc3e838bbb116370b7a55bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
