@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0bf50afe_9efc3d5b",
+        "filename": "services/core/java/com/android/server/am/AppErrors.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 756,
+      "author": {
+        "id": 1023708
+      },
+      "writtenOn": "2016-09-14T04:35:50Z",
+      "side": 1,
+      "message": "is it possible that app killed by kernel side? (ex: lowmemkiller)\nhow about use app.killed to check?",
+      "revId": "313177dccacaf5fefd2954d90c065e35e5b03253",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
