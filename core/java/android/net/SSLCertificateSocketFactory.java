@@ -85,7 +85,6 @@ public class SSLCertificateSocketFactory extends SSLSocketFactory {
     private SSLSocketFactory mSecureFactory = null;
     private TrustManager[] mTrustManagers = null;
     private KeyManager[] mKeyManagers = null;
-    private byte[] mNpnProtocols = null;
     private byte[] mAlpnProtocols = null;
     private PrivateKey mChannelIdPrivateKey = null;
 
@@ -258,23 +257,15 @@ public class SSLCertificateSocketFactory extends SSLSocketFactory {
     }
 
     /**
-     * Sets the <a href="http://technotes.googlecode.com/git/nextprotoneg.html">Next
-     * Protocol Negotiation (NPN)</a> protocols that this peer is interested in.
-     *
-     * <p>For servers this is the sequence of protocols to advertise as
-     * supported, in order of preference. This list is sent unencrypted to
-     * all clients that support NPN.
-     *
-     * <p>For clients this is a list of supported protocols to match against the
-     * server's list. If there is no protocol supported by both client and
-     * server then the first protocol in the client's list will be selected.
-     * The order of the client's protocols is otherwise insignificant.
+     * This method is deprecated and no longer does anything.
      *
      * @param npnProtocols a non-empty list of protocol byte arrays. All arrays
      *     must be non-empty and of length less than 256.
+     * @deprecated This method does nothing; see #setAlpnProtocols(byte[][]) as a
+     *     replacement.
      */
+    @Deprecated
     public void setNpnProtocols(byte[][] npnProtocols) {
-        this.mNpnProtocols = toLengthPrefixedList(npnProtocols);
     }
 
     /**
@@ -327,15 +318,15 @@ public class SSLCertificateSocketFactory extends SSLSocketFactory {
     }
 
     /**
-     * Returns the <a href="http://technotes.googlecode.com/git/nextprotoneg.html">Next
-     * Protocol Negotiation (NPN)</a> protocol selected by client and server, or
-     * null if no protocol was negotiated.
+     * This method is deprecated and always returns {@code null}.
      *
      * @param socket a socket created by this factory.
-     * @throws IllegalArgumentException if the socket was not created by this factory.
+     * @deprecated This method does nothing; see #getAlpnSelectedProtocol(Socket)
+     *     as a replacement.
      */
+    @Deprecated
     public byte[] getNpnSelectedProtocol(Socket socket) {
-        return castToOpenSSLSocket(socket).getNpnSelectedProtocol();
+        return null;
     }
 
     /**
@@ -435,7 +426,6 @@ public class SSLCertificateSocketFactory extends SSLSocketFactory {
     @Override
     public Socket createSocket(Socket k, String host, int port, boolean close) throws IOException {
         OpenSSLSocketImpl s = (OpenSSLSocketImpl) getDelegate().createSocket(k, host, port, close);
-        s.setNpnProtocols(mNpnProtocols);
         s.setAlpnProtocols(mAlpnProtocols);
         s.setHandshakeTimeout(mHandshakeTimeoutMillis);
         s.setChannelIdPrivateKey(mChannelIdPrivateKey);
@@ -456,7 +446,6 @@ public class SSLCertificateSocketFactory extends SSLSocketFactory {
     @Override
     public Socket createSocket() throws IOException {
         OpenSSLSocketImpl s = (OpenSSLSocketImpl) getDelegate().createSocket();
-        s.setNpnProtocols(mNpnProtocols);
         s.setAlpnProtocols(mAlpnProtocols);
         s.setHandshakeTimeout(mHandshakeTimeoutMillis);
         s.setChannelIdPrivateKey(mChannelIdPrivateKey);
@@ -475,7 +464,6 @@ public class SSLCertificateSocketFactory extends SSLSocketFactory {
             throws IOException {
         OpenSSLSocketImpl s = (OpenSSLSocketImpl) getDelegate().createSocket(
                 addr, port, localAddr, localPort);
-        s.setNpnProtocols(mNpnProtocols);
         s.setAlpnProtocols(mAlpnProtocols);
         s.setHandshakeTimeout(mHandshakeTimeoutMillis);
         s.setChannelIdPrivateKey(mChannelIdPrivateKey);
@@ -492,7 +480,6 @@ public class SSLCertificateSocketFactory extends SSLSocketFactory {
     @Override
     public Socket createSocket(InetAddress addr, int port) throws IOException {
         OpenSSLSocketImpl s = (OpenSSLSocketImpl) getDelegate().createSocket(addr, port);
-        s.setNpnProtocols(mNpnProtocols);
         s.setAlpnProtocols(mAlpnProtocols);
         s.setHandshakeTimeout(mHandshakeTimeoutMillis);
         s.setChannelIdPrivateKey(mChannelIdPrivateKey);
@@ -510,7 +497,6 @@ public class SSLCertificateSocketFactory extends SSLSocketFactory {
             throws IOException {
         OpenSSLSocketImpl s = (OpenSSLSocketImpl) getDelegate().createSocket(
                 host, port, localAddr, localPort);
-        s.setNpnProtocols(mNpnProtocols);
         s.setAlpnProtocols(mAlpnProtocols);
         s.setHandshakeTimeout(mHandshakeTimeoutMillis);
         s.setChannelIdPrivateKey(mChannelIdPrivateKey);
@@ -529,7 +515,6 @@ public class SSLCertificateSocketFactory extends SSLSocketFactory {
     @Override
     public Socket createSocket(String host, int port) throws IOException {
         OpenSSLSocketImpl s = (OpenSSLSocketImpl) getDelegate().createSocket(host, port);
-        s.setNpnProtocols(mNpnProtocols);
         s.setAlpnProtocols(mAlpnProtocols);
         s.setHandshakeTimeout(mHandshakeTimeoutMillis);
         s.setChannelIdPrivateKey(mChannelIdPrivateKey);
