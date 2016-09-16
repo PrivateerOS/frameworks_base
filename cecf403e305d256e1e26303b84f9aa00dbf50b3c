@@ -46,6 +46,30 @@
       "revId": "cecf403e305d256e1e26303b84f9aa00dbf50b3c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb1db24e_5c9c93ba",
+        "filename": "wifi/java/android/net/wifi/WifiScanner.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 815,
+      "author": {
+        "id": 1081395
+      },
+      "writtenOn": "2016-09-16T20:46:15Z",
+      "side": 1,
+      "message": "I think this is a little more sane.",
+      "parentUuid": "cb1db24e_eef2f0cb",
+      "range": {
+        "startLine": 815,
+        "startChar": 12,
+        "endLine": 815,
+        "endChar": 29
+      },
+      "revId": "cecf403e305d256e1e26303b84f9aa00dbf50b3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
