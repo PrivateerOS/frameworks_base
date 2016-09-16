@@ -22,6 +22,30 @@
       "revId": "9d9cf5b383f26c209b781dbca0723f69ff6913ba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb1db24e_ba2aee9f",
+        "filename": "services/core/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2016-09-16T14:59:01Z",
+      "side": 0,
+      "message": "yeah, that confused me too. there is a system/core/libsuspend, and they do use it (see below) but they get the headers for free because system/core/include/ pollutes everyone\u0027s include path, so whoever made this typo will never have noticed.",
+      "parentUuid": "708af7dc_61efb6b1",
+      "range": {
+        "startLine": 49,
+        "startChar": 20,
+        "endLine": 49,
+        "endChar": 30
+      },
+      "revId": "9d9cf5b383f26c209b781dbca0723f69ff6913ba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
