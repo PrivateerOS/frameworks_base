@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "708af7dc_61efb6b1",
+        "filename": "services/core/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2016-09-16T08:36:39Z",
+      "side": 0,
+      "message": "dafaq was this ? \"git log -S libsuspend\" shows nothing..",
+      "range": {
+        "startLine": 49,
+        "startChar": 20,
+        "endLine": 49,
+        "endChar": 30
+      },
+      "revId": "9d9cf5b383f26c209b781dbca0723f69ff6913ba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
