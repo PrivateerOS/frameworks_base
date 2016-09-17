@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "cb1db24e_906b4a87",
+        "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardAbsKeyInputView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1038763
+      },
+      "writtenOn": "2016-09-17T00:43:32Z",
+      "side": 1,
+      "message": "Ok, I think I understand now. Here is my suggestion:\n\nBecause the user probably doesn\u0027t care about fractional seconds, I\u0027d round (elapsedRealtimeDeadline - elapsedRealtime) up to the next full second using Math.ceil. Then, you can use 1000 for the ticking again I think.",
+      "parentUuid": "962843c7_e74d558c",
+      "range": {
+        "startLine": 184,
+        "startChar": 70,
+        "endLine": 184,
+        "endChar": 73
+      },
+      "revId": "fd573a13928db23c7f3215ec56d7964452b1c055",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "962843c7_cd9f9dfc",
         "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardPatternView.java",
         "patchSetId": 1
@@ -130,6 +154,30 @@
       "side": 1,
       "message": "Thanks for the comment.\n\nI would like to confirm the expected behavior.\n\nDefault behavior is:\n\n- Default security message \"Draw your pattern\" is not displayed when user enters the lock screen with pattern.\n- Even after \"Try again in X seconds\" countdown is finished, \"Draw your pattern\" is not displayed.\n\nIs this your expected behavior? If yes, I need to change my patch because current patch changes the behavior like:\n\n- Default security message \"Draw your pattern\" is not displayed when user enters the lock screen.\n- After \"Try again in X seconds\" countdown is finished, \"Draw your pattern\" is displayed.",
       "parentUuid": "962843c7_4d69eded",
+      "range": {
+        "startLine": 298,
+        "startChar": 46,
+        "endLine": 298,
+        "endChar": 50
+      },
+      "revId": "fd573a13928db23c7f3215ec56d7964452b1c055",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb1db24e_5088f258",
+        "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardPatternView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1038763
+      },
+      "writtenOn": "2016-09-17T00:43:32Z",
+      "side": 1,
+      "message": "I think your behavior is fine.",
+      "parentUuid": "962843c7_676325e1",
       "range": {
         "startLine": 298,
         "startChar": 46,
