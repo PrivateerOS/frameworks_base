@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "501ed3a6_8884770d",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/stack/NotificationStackScrollLayout.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2836,
+      "author": {
+        "id": 1094240
+      },
+      "writtenOn": "2016-09-20T23:43:18Z",
+      "side": 1,
+      "message": "CODE #1, mActivePointerId will not be initialized when this condition is true.",
+      "range": {
+        "startLine": 2836,
+        "startChar": 20,
+        "endLine": 2836,
+        "endChar": 60
+      },
+      "revId": "e8eade06f51c6b521da30dab813b8894bc90af78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
