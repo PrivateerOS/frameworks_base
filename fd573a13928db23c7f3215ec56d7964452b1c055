@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "501ed3a6_288e2be1",
+        "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardAbsKeyInputView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1022419
+      },
+      "writtenOn": "2016-09-21T14:48:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "962843c7_cd867dc0",
+      "range": {
+        "startLine": 89,
+        "startChar": 39,
+        "endLine": 89,
+        "endChar": 56
+      },
+      "revId": "fd573a13928db23c7f3215ec56d7964452b1c055",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "962843c7_6daf9135",
         "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardAbsKeyInputView.java",
         "patchSetId": 1
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "Ok, I think I understand now. Here is my suggestion:\n\nBecause the user probably doesn\u0027t care about fractional seconds, I\u0027d round (elapsedRealtimeDeadline - elapsedRealtime) up to the next full second using Math.ceil. Then, you can use 1000 for the ticking again I think.",
       "parentUuid": "962843c7_e74d558c",
+      "range": {
+        "startLine": 184,
+        "startChar": 70,
+        "endLine": 184,
+        "endChar": 73
+      },
+      "revId": "fd573a13928db23c7f3215ec56d7964452b1c055",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "501ed3a6_08936707",
+        "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardAbsKeyInputView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1022419
+      },
+      "writtenOn": "2016-09-21T14:48:52Z",
+      "side": 1,
+      "message": "Even if we create CoundDownTimer with millisInFuture\u003d30000 and countDownInterval\u003d1000, there will be up to 2 seconds between last onTick() and onFinish().\nI got following callbacks when I tried CountDownTimer(30000, 1000).\n\n// millisInFuture: 30000\n// countDownInterval: 1000\n\nonTick( millisUntilFinished \u003d 29955) // secondsRemaing \u003d 30\nonTick( millisUntilFinished \u003d 28954) // secondsRemaing \u003d 29\nonTick( millisUntilFinished \u003d 27954) // secondsRemaing \u003d 28\nonTick( millisUntilFinished \u003d 26953) // secondsRemaing \u003d 27\nonTick( millisUntilFinished \u003d 25950) // secondsRemaing \u003d 26\n  :\n  :\nonTick( millisUntilFinished \u003d 3925) // secondsRemaing \u003d 4\nonTick( millisUntilFinished \u003d 2924) // secondsRemaing \u003d 3\nonTick( millisUntilFinished \u003d 1922) // secondsRemaing \u003d 2\nonFinish() // reset the view\n\nStill we cannot get any callback for 1.922 seconds between last onTick() and onFinish(). As a result, \"Try again in 2 seconds\" is displayed for 1.922 seconds.\n\nDue to CoundDownTimer implementation, interval of onTick() is not accurate and we cannot make sure that onFinish() will come 1 second after last onTick().\nTherefore, I stop to rely on onFinish() for reset timing. Can you review my new patch set?\n\nNew patch set behaves like following:\n\n// millisInFuture: 32000\n// countDownInterval: 1000\n\nonTick( millisUntilFinished \u003d 31975) // secondsRemaing \u003d 30\nonTick( millisUntilFinished \u003d 30975) // secondsRemaing \u003d 29\nonTick( millisUntilFinished \u003d 29974) // secondsRemaing \u003d 28\nonTick( millisUntilFinished \u003d 28974) // secondsRemaing \u003d 27\nonTick( millisUntilFinished \u003d 27974) // secondsRemaing \u003d 26\n  :\n  :\nonTick( millisUntilFinished \u003d 4957) // secondsRemaing \u003d 3\nonTick( millisUntilFinished \u003d 3957) // secondsRemaing \u003d 2\nonTick( millisUntilFinished \u003d 2956) // secondsRemaing \u003d 1\nonTick( millisUntilFinished \u003d 1940) // reset the view",
+      "parentUuid": "cb1db24e_906b4a87",
       "range": {
         "startLine": 184,
         "startChar": 70,
@@ -178,6 +226,30 @@
       "side": 1,
       "message": "I think your behavior is fine.",
       "parentUuid": "962843c7_676325e1",
+      "range": {
+        "startLine": 298,
+        "startChar": 46,
+        "endLine": 298,
+        "endChar": 50
+      },
+      "revId": "fd573a13928db23c7f3215ec56d7964452b1c055",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "501ed3a6_489d5f0e",
+        "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardPatternView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1022419
+      },
+      "writtenOn": "2016-09-21T14:48:52Z",
+      "side": 1,
+      "message": "Thanks. I updated the commit message to address this behavior change.",
+      "parentUuid": "cb1db24e_5088f258",
       "range": {
         "startLine": 298,
         "startChar": 46,
