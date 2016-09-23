@@ -168,6 +168,30 @@
     },
     {
       "key": {
+        "uuid": "906ccb82_2a259fc9",
+        "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardAbsKeyInputView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1022419
+      },
+      "writtenOn": "2016-09-23T00:54:00Z",
+      "side": 1,
+      "message": "Here is a code of CountDownTimer:\nhttps://android.googlesource.com/platform/frameworks/base/+/master/core/java/android/os/CountDownTimer.java#128\n\n                if (millisLeft \u003c\u003d 0) {\n                    onFinish();\n                } else if (millisLeft \u003c mCountdownInterval) {\n                    // no tick, just delay until done\n                    sendMessageDelayed(obtainMessage(MSG), millisLeft);\n                } else {\n                    long lastTickStart \u003d SystemClock.elapsedRealtime();\n                    onTick(millisLeft);\n                    // take into account user\u0027s onTick taking time to execute\n                    long delay \u003d lastTickStart + mCountdownInterval - SystemClock.elapsedRealtime();\n                    // special case: user\u0027s onTick took more than interval to\n                    // complete, skip to next interval\n                    while (delay \u003c 0) delay +\u003d mCountdownInterval;\n                    sendMessageDelayed(obtainMessage(MSG), delay);\n                }\n\nAs I described in previous comment, I actually got following callbacks when I use 30000 for millisInFuture and 1000 for countDownInterval.\n\n onTick( millisUntilFinished \u003d 3925) // secondsRemaing \u003d 4\n onTick( millisUntilFinished \u003d 2924) // secondsRemaing \u003d 3\n onTick( millisUntilFinished \u003d 1922) // secondsRemaing \u003d 2\n onFinish() // reset the view\n\nAfter onTick( millisUntilFinished \u003d 1922), above code will be executed with millisLeft \u003d around 900. 900 is less than 1000 (countDownInterval). Code will enter following \u0027else if\u0027 clause and onTick() for 900 is skipped.\n\n                } else if (millisLeft \u003c mCountdownInterval) {\n                    // no tick, just delay until done\n                    sendMessageDelayed(obtainMessage(MSG), millisLeft);\n                }",
+      "parentUuid": "d0b2c310_4b6a3184",
+      "range": {
+        "startLine": 184,
+        "startChar": 70,
+        "endLine": 184,
+        "endChar": 73
+      },
+      "revId": "fd573a13928db23c7f3215ec56d7964452b1c055",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "962843c7_cd9f9dfc",
         "filename": "packages/Keyguard/src/com/android/keyguard/KeyguardPatternView.java",
         "patchSetId": 1
