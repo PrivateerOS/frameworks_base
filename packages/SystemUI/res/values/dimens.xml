@@ -836,4 +836,6 @@
     <!-- How far to inset the rounded edges -->
     <dimen name="stat_sys_mobile_signal_circle_inset">0.9dp</dimen>
 
+    <!-- The fixed end margin of wifi calling end margin -->
+    <dimen name="status_bar_wifi_calling_margin_end">4dp</dimen>
 </resources>
