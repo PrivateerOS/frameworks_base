@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9cff8a6b_52235416",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2016-10-12T11:24:00Z",
+      "side": 1,
+      "message": "I do wish this looked less magical...\n\nAh well.",
+      "range": {
+        "startLine": 419,
+        "startChar": 16,
+        "endLine": 419,
+        "endChar": 40
+      },
+      "revId": "8cf98db6c828a7a9b853b01f979f968f1a3db754",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
