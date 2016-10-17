@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5c6993e3_2080cbdb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1079868
+      },
+      "writtenOn": "2016-10-17T16:06:47Z",
+      "side": 1,
+      "message": "will update.",
+      "parentUuid": "5c6993e3_1185dc54",
+      "range": {
+        "startLine": 10,
+        "startChar": 34,
+        "endLine": 10,
+        "endChar": 35
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5c6993e3_d17e8486",
         "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2016-10-17T04:37:31Z",
       "side": 1,
       "message": "Why not assign them the initial values in their declaration?",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 21
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c6993e3_ac1057fe",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1079868
+      },
+      "writtenOn": "2016-10-17T16:06:47Z",
+      "side": 1,
+      "message": "They\u0027re getting assigned/added in the process of parsing the XML element.\n\nRefer to XMLParser#startElement, XMLParser#endElement, and XMLParser#characters for more info.  These three are callbacks invoked by the underlying XML parser org.xml.sax.SAXException when the parsing the XML string (https://cs.corp.google.com/android/libcore/luni/src/main/java/org/xml/sax/helpers/DefaultHandler.java?q\u003dDefaultHandler\u0026sq\u003dpackage:android\u0026l\u003d58).",
+      "parentUuid": "5c6993e3_d17e8486",
       "range": {
         "startLine": 39,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "5c6993e3_6ca8ff76",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1079868
+      },
+      "writtenOn": "2016-10-17T16:06:47Z",
+      "side": 1,
+      "message": "This is invoked by the XMLParser when the end tag for this element (XMLNode) is detected.",
+      "parentUuid": "5c6993e3_51ca74a9",
+      "range": {
+        "startLine": 52,
+        "startChar": 4,
+        "endLine": 52,
+        "endChar": 23
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5c6993e3_71bbf81d",
         "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
         "patchSetId": 3
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "5c6993e3_4cd09b08",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1079868
+      },
+      "writtenOn": "2016-10-17T16:06:47Z",
+      "side": 1,
+      "message": "will update.",
+      "parentUuid": "5c6993e3_71bbf81d",
+      "range": {
+        "startLine": 53,
+        "startChar": 29,
+        "endLine": 53,
+        "endChar": 30
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5c6993e3_f1ce28bb",
         "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
         "patchSetId": 3
@@ -105,6 +201,30 @@
       "writtenOn": "2016-10-17T04:37:31Z",
       "side": 1,
       "message": "getTag()?",
+      "range": {
+        "startLine": 84,
+        "startChar": 43,
+        "endLine": 84,
+        "endChar": 47
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c6993e3_40793f39",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1079868
+      },
+      "writtenOn": "2016-10-17T16:06:47Z",
+      "side": 1,
+      "message": "I think this is fine, refer to: http://stackoverflow.com/questions/1581478/why-can-i-access-my-private-variables-of-the-other-object-directly-in-my-equa\n\nWill update the below comparison mText to be consistent.",
+      "parentUuid": "5c6993e3_f1ce28bb",
       "range": {
         "startLine": 84,
         "startChar": 43,
