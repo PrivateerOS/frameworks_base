@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5c6993e3_1185dc54",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1086611
+      },
+      "writtenOn": "2016-10-17T04:37:31Z",
+      "side": 1,
+      "message": "Missing a \"be\".",
+      "range": {
+        "startLine": 10,
+        "startChar": 34,
+        "endLine": 10,
+        "endChar": 35
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c6993e3_d17e8486",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1086611
+      },
+      "writtenOn": "2016-10-17T04:37:31Z",
+      "side": 1,
+      "message": "Why not assign them the initial values in their declaration?",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 21
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c6993e3_51ca74a9",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1086611
+      },
+      "writtenOn": "2016-10-17T04:37:31Z",
+      "side": 1,
+      "message": "Not sure if I totally understand what this method is trying to achieve. Can we add some comments?",
+      "range": {
+        "startLine": 52,
+        "startChar": 4,
+        "endLine": 52,
+        "endChar": 23
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c6993e3_71bbf81d",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1086611
+      },
+      "writtenOn": "2016-10-17T04:37:31Z",
+      "side": 1,
+      "message": "Missing \"and\".",
+      "range": {
+        "startLine": 53,
+        "startChar": 29,
+        "endLine": 53,
+        "endChar": 30
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c6993e3_f1ce28bb",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1086611
+      },
+      "writtenOn": "2016-10-17T04:37:31Z",
+      "side": 1,
+      "message": "getTag()?",
+      "range": {
+        "startLine": 84,
+        "startChar": 43,
+        "endLine": 84,
+        "endChar": 47
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c6993e3_11ccfcc0",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1086611
+      },
+      "writtenOn": "2016-10-17T04:37:31Z",
+      "side": 1,
+      "message": "getChildren()?",
+      "range": {
+        "startLine": 86,
+        "startChar": 38,
+        "endLine": 86,
+        "endChar": 47
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
