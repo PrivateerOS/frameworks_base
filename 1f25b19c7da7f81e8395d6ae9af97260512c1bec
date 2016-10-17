@@ -261,6 +261,30 @@
     },
     {
       "key": {
+        "uuid": "5c6993e3_96f8fda8",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1086611
+      },
+      "writtenOn": "2016-10-17T18:29:50Z",
+      "side": 1,
+      "message": "Yes, it is per class access control. Not per instance. I\u0027m fine with it as long as we access mText, mChildren and mTag consistently.",
+      "parentUuid": "5c6993e3_40793f39",
+      "range": {
+        "startLine": 84,
+        "startChar": 43,
+        "endLine": 84,
+        "endChar": 47
+      },
+      "revId": "1f25b19c7da7f81e8395d6ae9af97260512c1bec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5c6993e3_11ccfcc0",
         "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
         "patchSetId": 3
