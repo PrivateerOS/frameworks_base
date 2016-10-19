@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dcf58392_ab3f8a1d",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLParser.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1094298
+      },
+      "writtenOn": "2016-10-19T20:31:55Z",
+      "side": 1,
+      "message": "Brace these, or fit them on one line.",
+      "range": {
+        "startLine": 84,
+        "startChar": 0,
+        "endLine": 89,
+        "endChar": 38
+      },
+      "revId": "00bf80c1871ce7495b327b14c9ab7ba3b78a3e03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dcf58392_0b34de3e",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLParser.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1094298
+      },
+      "writtenOn": "2016-10-19T20:31:55Z",
+      "side": 1,
+      "message": "Brace",
+      "range": {
+        "startLine": 94,
+        "startChar": 0,
+        "endLine": 96,
+        "endChar": 30
+      },
+      "revId": "00bf80c1871ce7495b327b14c9ab7ba3b78a3e03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
