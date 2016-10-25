@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0112549d_c4881e05",
+        "filename": "services/core/runtests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2016-10-25T02:01:17Z",
+      "side": 1,
+      "message": "\"lieu\"",
+      "range": {
+        "startLine": 69,
+        "startChar": 9,
+        "endLine": 69,
+        "endChar": 14
+      },
+      "revId": "619beffcbfae0f95d5e360439613c07245375c88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
