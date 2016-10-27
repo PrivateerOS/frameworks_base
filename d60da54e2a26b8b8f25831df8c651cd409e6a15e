@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4654620e_2c1d5789",
+        "filename": "services/usage/java/com/android/server/usage/UsageStatsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2016-10-27T21:47:53Z",
+      "side": 1,
+      "message": "Let\u0027s add @GuardedBy(\"mLock\").  (Right, Adam?)",
+      "revId": "d60da54e2a26b8b8f25831df8c651cd409e6a15e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
