@@ -258,9 +258,13 @@ final class HdmiCecLocalDevicePlayback extends HdmiCecLocalDevice {
     @ServiceThreadOnly
     protected void onStandby(boolean initiatedByCec, int standbyAction) {
         assertRunOnServiceThread();
-        if (!mService.isControlEnabled() || initiatedByCec || !mAutoTvOff) {
+        if (!mService.isControlEnabled() || initiatedByCec || !mAutoTvOff || !mIsActiveSource) {
+             Slog.d(TAG, "onStandby returning (initiatedByCec=" + initiatedByCec
+                    + ", mAutoTvOff=" + mAutoTvOff
+                    + ", mIsActiveSource=" + mIsActiveSource + ")");
             return;
         }
+        Slog.d(TAG, "Sending <Standby>");
         switch (standbyAction) {
             case HdmiControlService.STANDBY_SCREEN_OFF:
                 mService.sendCecCommand(
@@ -272,6 +276,7 @@ final class HdmiCecLocalDevicePlayback extends HdmiCecLocalDevice {
                         HdmiCecMessageBuilder.buildStandby(mAddress, Constants.ADDR_BROADCAST));
                 break;
         }
+        setActiveSource(false);
     }
 
     @Override
@@ -626,7 +631,6 @@ final class HdmiCecLocalDevicePlayback extends HdmiCecLocalDevice {
 
         // Do not send <Inactive Source> command as some TVs switch inputs improperly
         clearDeviceInfoList();
-        setActiveSource(false);
         checkIfPendingActionsCleared();
     }
 
