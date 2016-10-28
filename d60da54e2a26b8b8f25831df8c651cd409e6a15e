@@ -16,6 +16,24 @@
       "revId": "d60da54e2a26b8b8f25831df8c651cd409e6a15e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61ba3039_8eba2ea1",
+        "filename": "services/usage/java/com/android/server/usage/UsageStatsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1043034
+      },
+      "writtenOn": "2016-10-28T00:03:53Z",
+      "side": 1,
+      "message": "Yeah, that will help document the situation in case we end up manipulating the list of listeners elsewhere.",
+      "parentUuid": "4654620e_2c1d5789",
+      "revId": "d60da54e2a26b8b8f25831df8c651cd409e6a15e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
