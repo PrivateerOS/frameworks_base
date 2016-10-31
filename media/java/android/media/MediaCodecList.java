@@ -22,6 +22,7 @@ import android.media.MediaCodecInfo;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Map;
+import android.content.Context;
 
 /**
  * Allows you to enumerate available codecs, each specified as a {@link MediaCodecInfo} object,
@@ -158,6 +159,7 @@ final public class MediaCodecList {
 
     private MediaCodecInfo[] mCodecInfos;
 
+	private static Context mContext;
     /**
      * Create a list of media-codecs of a specific kind.
      * @param kind Either {@code REGULAR_CODECS} or {@code ALL_CODECS}.
@@ -169,8 +171,21 @@ final public class MediaCodecList {
         } else {
             mCodecInfos = sAllCodecInfos;
         }
+        mContext = null;
     }
+	public MediaCodecList(int kind, Context context) {
+        initCodecList();
+        if (kind == REGULAR_CODECS) {
+            mCodecInfos = sRegularCodecInfos;
+        } else {
+            mCodecInfos = sAllCodecInfos;
+        }
+        mContext = context;
+	}
 
+	public static Context getContext(){
+		return mContext;
+	}
     /**
      * Returns the list of {@link MediaCodecInfo} objects for the list
      * of media-codecs.

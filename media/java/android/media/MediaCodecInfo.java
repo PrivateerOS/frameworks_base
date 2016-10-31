@@ -33,6 +33,12 @@ import java.util.Set;
 import static android.media.Utils.intersectSortedDistinctRanges;
 import static android.media.Utils.sortDistinctRanges;
 
+import android.app.ActivityManager;
+import android.app.ActivityManager.MemoryInfo;
+import android.content.Context;
+import android.os.Build;
+import android.os.Debug;
+
 /**
  * Provides information about a given media codec available on the device. You can
  * iterate through all codecs available by querying {@link MediaCodecList}. For example,
@@ -128,6 +134,7 @@ public final class MediaCodecInfo {
     private static final Range<Integer> BITRATE_RANGE = Range.create(0, 500000000);
     private static final int DEFAULT_MAX_SUPPORTED_INSTANCES = 32;
     private static final int MAX_SUPPORTED_INSTANCES_LIMIT = 256;
+    private static final int ALTERNATE_MAX_SUPPORTED_INSTANCES = 20;
 
     // found stuff that is not supported by framework (=> this should not happen)
     private static final int ERROR_UNRECOGNIZED   = (1 << 0);
@@ -675,6 +682,20 @@ public final class MediaCodecInfo {
             return ret;
         }
 
+        public int getMaxInstance() {
+            final Context mContext = MediaCodecList.getContext();
+            if(mContext != null) {
+                final MemoryInfo mInfo = new MemoryInfo();
+                ((ActivityManager)mContext.getSystemService(Context.ACTIVITY_SERVICE)).getMemoryInfo(mInfo);
+
+                if (Build.CPU_ABI.equals("arm64-v8a") && (mInfo.totalMem) < 2000000000) {
+                    return ALTERNATE_MAX_SUPPORTED_INSTANCES; //  20.
+                } else {
+                    return DEFAULT_MAX_SUPPORTED_INSTANCES;
+                }
+            } else
+                return DEFAULT_MAX_SUPPORTED_INSTANCES;
+            }
         /* package private */ CodecCapabilities(
                 CodecProfileLevel[] profLevs, int[] colFmts,
                 boolean encoder, int flags,
@@ -710,8 +731,9 @@ public final class MediaCodecInfo {
             }
 
             final Map<String, Object> global = MediaCodecList.getGlobalSettings();
+            int max = getMaxInstance();
             mMaxSupportedInstances = Utils.parseIntSafely(
-                    global.get("max-concurrent-instances"), DEFAULT_MAX_SUPPORTED_INSTANCES);
+                global.get("max-concurrent-instances"), max);
 
             int maxInstances = Utils.parseIntSafely(
                     map.get("max-concurrent-instances"), mMaxSupportedInstances);
