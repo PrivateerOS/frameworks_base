@@ -216,10 +216,16 @@ static void JHwBinder_native_registerService(
     }
 
     const jchar *serviceName = env->GetStringCritical(serviceNameObj, NULL);
-
     if (serviceName == NULL) {
         return;  // XXX exception already pending?
     }
+
+    String8 serviceNameCopy(
+            reinterpret_cast<const char16_t *>(serviceName),
+            env->GetStringLength(serviceNameObj));
+
+    env->ReleaseStringCritical(serviceNameObj, serviceName);
+    serviceName = NULL;
 
     using android::hidl::manager::V1_0::IServiceManager;
 
@@ -231,14 +237,9 @@ static void JHwBinder_native_registerService(
     sp<hardware::IBinder> binder = JHwBinder::GetNativeContext(env, thiz);
 
     bool ok = hardware::defaultServiceManager()->add(
-                String8(String16(
-                          reinterpret_cast<const char16_t *>(serviceName),
-                          env->GetStringLength(serviceNameObj))).string(),
+                serviceNameCopy.string(),
                 binder,
                 kVersion);
-
-    env->ReleaseStringCritical(serviceNameObj, serviceName);
-    serviceName = NULL;
 
     if (ok) {
         LOG(INFO) << "Starting thread pool.";
@@ -273,6 +274,13 @@ static jobject JHwBinder_native_getService(
         return NULL;  // XXX exception already pending?
     }
 
+    String8 serviceNameCopy(
+            reinterpret_cast<const char16_t *>(serviceName),
+            env->GetStringLength(serviceNameObj));
+
+    env->ReleaseStringCritical(serviceNameObj, serviceName);
+    serviceName = NULL;
+
     using android::hidl::manager::V1_0::IServiceManager;
 
     const IServiceManager::Version kVersion {
@@ -280,24 +288,15 @@ static jobject JHwBinder_native_getService(
         .minor = static_cast<uint16_t>(versionMinor),
     };
 
-    LOG(INFO) << "looking for service '"
-              << String8(String16(
-                          reinterpret_cast<const char16_t *>(serviceName),
-                          env->GetStringLength(serviceNameObj))).string()
-              << "'";
+    LOG(INFO) << "looking for service '" << serviceNameCopy.string() << "'";
 
     sp<hardware::IBinder> service;
     hardware::defaultServiceManager()->get(
-            String8(String16(
-                      reinterpret_cast<const char16_t *>(serviceName),
-                      env->GetStringLength(serviceNameObj))).string(),
+            serviceNameCopy.string(),
             kVersion,
             [&service](sp<hardware::IBinder> out) {
                 service = out;
             });
-
-    env->ReleaseStringCritical(serviceNameObj, serviceName);
-    serviceName = NULL;
 
     if (service == NULL) {
         signalExceptionForError(env, NAME_NOT_FOUND);
