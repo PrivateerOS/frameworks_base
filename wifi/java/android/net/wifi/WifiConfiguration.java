@@ -1811,27 +1811,22 @@ public class WifiConfiguration implements Parcelable {
         mIpConfiguration.ipAssignment = ipAssignment;
     }
 
-    /** @hide */
     public IpConfiguration.ProxySettings getProxySettings() {
         return mIpConfiguration.proxySettings;
     }
 
-    /** @hide */
     public void setProxySettings(IpConfiguration.ProxySettings proxySettings) {
         mIpConfiguration.proxySettings = proxySettings;
     }
 
-    /** @hide */
     public ProxyInfo getHttpProxy() {
         return mIpConfiguration.httpProxy;
     }
 
-    /** @hide */
     public void setHttpProxy(ProxyInfo httpProxy) {
         mIpConfiguration.httpProxy = httpProxy;
     }
 
-    /** @hide */
     public void setProxy(ProxySettings settings, ProxyInfo proxy) {
         mIpConfiguration.proxySettings = settings;
         mIpConfiguration.httpProxy = proxy;
