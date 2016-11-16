@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7037600d_d9564249",
+        "filename": "wifi/java/android/net/wifi/ScanResult.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2016-11-16T00:15:25Z",
+      "side": 1,
+      "message": "Since these are not enums. name each of these constatnts with a |KEY_MGMT_| prefix. \nKEY_MGMT_AKM_NONE.",
+      "revId": "dd5bcc99278a29a1493f95c9e102b6cc4ece82e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
