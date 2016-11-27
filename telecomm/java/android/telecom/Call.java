@@ -423,8 +423,13 @@ public final class Call {
          */
         public static final int PROPERTY_ASSISTED_DIALING_USED = 0x00000200;
 
+        /**
+         * Indicates that the call is being made over LTE.
+         */
+        public static final int PROPERTY_LTE = 0x00000400;
+
         //******************************************************************************************
-        // Next PROPERTY value: 0x00000400
+        // Next PROPERTY value: 0x00000800
         //******************************************************************************************
 
         private final String mTelecomCallId;
@@ -586,6 +591,9 @@ public final class Call {
             }
             if(hasProperty(properties, PROPERTY_ASSISTED_DIALING_USED)) {
                 builder.append(" PROPERTY_ASSISTED_DIALING_USED");
+            }
+            if (hasProperty(properties, PROPERTY_LTE)) {
+                builder.append(" PROPERTY_LTE");
             }
             builder.append("]");
             return builder.toString();

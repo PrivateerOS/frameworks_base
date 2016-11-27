@@ -408,8 +408,14 @@ public abstract class Connection extends Conferenceable {
      */
     public static final int PROPERTY_ASSISTED_DIALING_USED = 1 << 9;
 
+    /**
+     * Indicates that the call is being made over LTE.
+     * @hide
+     */
+    public static final int PROPERTY_LTE = 1<<10;
+
     //**********************************************************************************************
-    // Next PROPERTY value: 1<<10
+    // Next PROPERTY value: 1<<11
     //**********************************************************************************************
 
     /**
@@ -487,6 +493,16 @@ public abstract class Connection extends Conferenceable {
      */
     public static final String EXTRA_ORIGINAL_CONNECTION_ID =
             "android.telecom.extra.ORIGINAL_CONNECTION_ID";
+
+    /**
+     * Boolean connection extra key on a {@link Connection} which determines whether
+     * status hints for VoLTE call is displayed.
+     * This extra represents value of
+     * {@link android.telephony.CarrierconfigManager#KEY_DISPLAY_VOLTE_STATUS_HINTS_BOOL}
+     * when current connection being made over LTE.
+     */
+    public static final String EXTRA_DISPLAY_VOLTE_STATUS_HINTS =
+            "android.telecom.extra.DISPLAY_VOLTE_STATUS_HINTS";
 
     /**
      * Connection event used to inform Telecom that it should play the on hold tone.  This is used
@@ -788,6 +804,10 @@ public abstract class Connection extends Conferenceable {
 
         if (can(properties, PROPERTY_HAS_CDMA_VOICE_PRIVACY)) {
             builder.append(isLong ? " PROPERTY_HAS_CDMA_VOICE_PRIVACY" : " priv");
+        }
+
+        if (can(properties, PROPERTY_LTE)) {
+            builder.append(isLong ? " PROPERTY_LTE" : " lte");
         }
 
         builder.append("]");

@@ -829,6 +829,14 @@ public class CarrierConfigManager {
             "display_hd_audio_property_bool";
 
     /**
+     * Determines whether volte status hints are displayed in the dialer UI.
+     * If {@code true} InCallUI displays volte status hints, {@code false} otherwise.
+     * @hide
+     */
+    public static final String KEY_DISPLAY_VOLTE_STATUS_HINTS_BOOL =
+            "display_volte_status_hints_bool";
+
+    /**
      * Determines whether IMS conference calls are supported by a carrier.  When {@code true},
      * IMS conference calling is supported, {@code false} otherwise.
      * @hide
@@ -1861,6 +1869,7 @@ public class CarrierConfigManager {
         sDefaults.putBoolean(KEY_IS_IMS_CONFERENCE_SIZE_ENFORCED_BOOL, false);
         sDefaults.putInt(KEY_IMS_CONFERENCE_SIZE_LIMIT_INT, 5);
         sDefaults.putBoolean(KEY_DISPLAY_HD_AUDIO_PROPERTY_BOOL, true);
+        sDefaults.putBoolean(KEY_DISPLAY_VOLTE_STATUS_HINTS_BOOL, false);
         sDefaults.putBoolean(KEY_EDITABLE_ENHANCED_4G_LTE_BOOL, true);
         sDefaults.putBoolean(KEY_HIDE_ENHANCED_4G_LTE_BOOL, false);
         sDefaults.putBoolean(KEY_ENHANCED_4G_LTE_ON_BY_DEFAULT_BOOL, true);
