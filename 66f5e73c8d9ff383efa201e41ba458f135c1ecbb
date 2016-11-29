@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "30288869_72397dea",
+        "filename": "services/core/java/com/android/server/pm/UserManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 552,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2016-11-29T19:54:53Z",
+      "side": 1,
+      "message": "This will be available in the next AOSP drop. But this should be already available to partners as part of August security bulletin.",
+      "range": {
+        "startLine": 550,
+        "startChar": 8,
+        "endLine": 552,
+        "endChar": 9
+      },
+      "revId": "66f5e73c8d9ff383efa201e41ba458f135c1ecbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30288869_9210b972",
+        "filename": "services/core/java/com/android/server/pm/UserManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 569,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2016-11-29T19:54:53Z",
+      "side": 1,
+      "message": "There\u0027s already a cherry-picked change waiting for approval: https://android-review.googlesource.com/#/c/307206/.",
+      "range": {
+        "startLine": 567,
+        "startChar": 8,
+        "endLine": 569,
+        "endChar": 9
+      },
+      "revId": "66f5e73c8d9ff383efa201e41ba458f135c1ecbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
