@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "30288869_f0c1d4ec",
+        "filename": "wifi/java/android/net/wifi/WifiConfiguration.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2071,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2016-11-30T22:06:30Z",
+      "side": 0,
+      "message": "You\u0027re not removing |numUserTriggeredJoinAttempts|, right?",
+      "range": {
+        "startLine": 2071,
+        "startChar": 23,
+        "endLine": 2071,
+        "endChar": 51
+      },
+      "revId": "6063357ae69f29c415591b173cf411f241f129c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
