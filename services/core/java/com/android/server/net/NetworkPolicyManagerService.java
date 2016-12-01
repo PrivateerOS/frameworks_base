@@ -118,6 +118,7 @@ import android.net.INetworkPolicyListener;
 import android.net.INetworkPolicyManager;
 import android.net.INetworkStatsService;
 import android.net.LinkProperties;
+import android.net.NetworkCapabilities;
 import android.net.NetworkIdentity;
 import android.net.NetworkInfo;
 import android.net.NetworkPolicy;
@@ -239,6 +240,8 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
     private static final int VERSION_SWITCH_APP_ID = 8;
     private static final int VERSION_ADDED_NETWORK_ID = 9;
     private static final int VERSION_SWITCH_UID = 10;
+    //TODO: bump this once we're ready to enable it.
+    private static final int VERSION_MOVED_METERED_WIFI_POLICIES = 11;
     private static final int VERSION_LATEST = VERSION_SWITCH_UID;
 
     @VisibleForTesting
@@ -538,6 +541,37 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
         return changed;
     }
 
+    private void updateMeteredWifiPolicies() {
+        if (VERSION_LATEST >= VERSION_MOVED_METERED_WIFI_POLICIES) {
+            WifiManager wifiManager =
+                    (WifiManager) mContext.getSystemService(Context.WIFI_SERVICE);
+            List<WifiConfiguration> configs =
+                    wifiManager.getConfiguredNetworks();
+
+            if (configs == null) {
+                return;
+            }
+            for (int i = 0; i < mNetworkPolicy.size(); i++) {
+                final NetworkPolicy policy = mNetworkPolicy.valueAt(i);
+
+                // Set WifiConfiguration.meteredOverride for existing user-marked
+                // metered Wi-Fi policies when metered=true && inferred=false
+                if (policy != null && policy.template != null
+                        && policy.metered && !policy.inferred) {
+                    if (configs != null) {
+                        for (int j = configs.size() - 1; i >= 0; i--) {
+                            WifiConfiguration config = configs.get(j);
+                            if (config.SSID.equals(policy.template.getNetworkId())) {
+                                config.meteredOverride = true;
+                                wifiManager.updateNetwork(config);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
     void updatePowerSaveTempWhitelistUL() {
         try {
             // Clear the states of the current whitelist
@@ -602,6 +636,8 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
                     // read policy from disk
                     readPolicyAL();
 
+                    updateMeteredWifiPolicies();
+
                     if (addDefaultRestrictBackgroundWhitelistUidsUL()) {
                         writePolicyAL();
                     }
@@ -663,15 +699,18 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
             mContext.registerReceiver(mSnoozeWarningReceiver, snoozeWarningFilter,
                     MANAGE_NETWORK_POLICY, mHandler);
 
-            // listen for configured wifi networks to be removed
-            final IntentFilter wifiConfigFilter =
-                    new IntentFilter(CONFIGURED_NETWORKS_CHANGED_ACTION);
-            mContext.registerReceiver(mWifiConfigReceiver, wifiConfigFilter, null, mHandler);
+            if (VERSION_LATEST < VERSION_MOVED_METERED_WIFI_POLICIES) {
+                // listen for configured wifi networks to be removed
+                final IntentFilter wifiConfigFilter =
+                        new IntentFilter(CONFIGURED_NETWORKS_CHANGED_ACTION);
+                mContext.registerReceiver(
+                        makeWifiConfigReceiver(), wifiConfigFilter, null, mHandler);
 
-            // listen for wifi state changes to catch metered hint
-            final IntentFilter wifiStateFilter = new IntentFilter(
-                    WifiManager.NETWORK_STATE_CHANGED_ACTION);
-            mContext.registerReceiver(mWifiStateReceiver, wifiStateFilter, null, mHandler);
+                // listen for wifi state changes to catch metered hint
+                final IntentFilter wifiStateFilter = new IntentFilter(
+                        WifiManager.NETWORK_STATE_CHANGED_ACTION);
+                mContext.registerReceiver(makeWifiStateReceiver(), wifiStateFilter, null, mHandler);
+            }
 
             mUsageStats.addAppIdleStateChangeListener(new AppIdleStateChangeListener());
         } finally {
@@ -849,69 +888,82 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
     /**
      * Receiver that watches for {@link WifiConfiguration} to be changed.
      */
-    final private BroadcastReceiver mWifiConfigReceiver = new BroadcastReceiver() {
-        @Override
-        public void onReceive(Context context, Intent intent) {
-            // on background handler thread, and verified CONNECTIVITY_INTERNAL
-            // permission above.
+    private BroadcastReceiver makeWifiConfigReceiver() {
+        return new BroadcastReceiver() {
+            @Override
+            public void onReceive(Context context, Intent intent) {
+                // on background handler thread, and verified CONNECTIVITY_INTERNAL
+                // permission above.
 
-            final int reason = intent.getIntExtra(EXTRA_CHANGE_REASON, CHANGE_REASON_ADDED);
-            if (reason == CHANGE_REASON_REMOVED) {
-                final WifiConfiguration config = intent.getParcelableExtra(
-                        EXTRA_WIFI_CONFIGURATION);
-                if (config.SSID != null) {
-                    final NetworkTemplate template = NetworkTemplate.buildTemplateWifi(config.SSID);
-                    synchronized (mUidRulesFirstLock) {
-                        synchronized (mNetworkPoliciesSecondLock) {
-                            if (mNetworkPolicy.containsKey(template)) {
-                                mNetworkPolicy.remove(template);
-                                writePolicyAL();
+                final int reason = intent.getIntExtra(EXTRA_CHANGE_REASON, CHANGE_REASON_ADDED);
+                if (reason == CHANGE_REASON_REMOVED) {
+                    final WifiConfiguration config = intent.getParcelableExtra(
+                            EXTRA_WIFI_CONFIGURATION);
+                    if (config.SSID != null) {
+                        final NetworkTemplate template = NetworkTemplate.buildTemplateWifi(config.SSID);
+                        synchronized (mUidRulesFirstLock) {
+                            synchronized (mNetworkPoliciesSecondLock) {
+                                if (mNetworkPolicy.containsKey(template)) {
+                                    mNetworkPolicy.remove(template);
+                                    writePolicyAL();
+                                }
                             }
                         }
                     }
                 }
             }
-        }
-    };
+        };
+    }
 
     /**
      * Receiver that watches {@link WifiInfo} state changes to infer metered
      * state. Ignores hints when policy is user-defined.
      */
-    final private BroadcastReceiver mWifiStateReceiver = new BroadcastReceiver() {
-        @Override
-        public void onReceive(Context context, Intent intent) {
-            // on background handler thread, and verified CONNECTIVITY_INTERNAL
-            // permission above.
+    private BroadcastReceiver makeWifiStateReceiver() {
+        return new BroadcastReceiver() {
+            @Override
+            public void onReceive(Context context, Intent intent) {
+                // on background handler thread, and verified CONNECTIVITY_INTERNAL
+                // permission above.
 
-            // ignore when not connected
-            final NetworkInfo netInfo = intent.getParcelableExtra(EXTRA_NETWORK_INFO);
-            if (!netInfo.isConnected()) return;
+                // ignore when not connected
+                final NetworkInfo netInfo = intent.getParcelableExtra(EXTRA_NETWORK_INFO);
+                if (!netInfo.isConnected()) return;
 
-            final WifiInfo info = intent.getParcelableExtra(EXTRA_WIFI_INFO);
-            final boolean meteredHint = info.getMeteredHint();
+                final WifiInfo info = intent.getParcelableExtra(EXTRA_WIFI_INFO);
+                final boolean meteredHint = info.getMeteredHint();
 
-            final NetworkTemplate template = NetworkTemplate.buildTemplateWifi(info.getSSID());
-            synchronized (mNetworkPoliciesSecondLock) {
-                NetworkPolicy policy = mNetworkPolicy.get(template);
-                if (policy == null && meteredHint) {
-                    // policy doesn't exist, and AP is hinting that it's
-                    // metered: create an inferred policy.
-                    policy = newWifiPolicy(template, meteredHint);
-                    addNetworkPolicyNL(policy);
+                final NetworkTemplate template = NetworkTemplate.buildTemplateWifi(info.getSSID());
+                synchronized (mNetworkPoliciesSecondLock) {
+                    NetworkPolicy policy = mNetworkPolicy.get(template);
+                    if (policy == null && meteredHint) {
+                        // policy doesn't exist, and AP is hinting that it's
+                        // metered: create an inferred policy.
+                        policy = newWifiPolicy(template, meteredHint);
+                        addNetworkPolicyNL(policy);
 
-                } else if (policy != null && policy.inferred) {
-                    // policy exists, and was inferred: update its current
-                    // metered state.
-                    policy.metered = meteredHint;
+                    } else if (policy != null && policy.inferred) {
+                        // policy exists, and was inferred: update its current
+                        // metered state.
+                        policy.metered = meteredHint;
 
-                    // since this is inferred for each wifi session, just update
-                    // rules without persisting.
-                    updateNetworkRulesNL();
+                        // since this is inferred for each wifi session, just update
+                        // rules without persisting.
+                        updateNetworkRulesNL();
+                    }
                 }
             }
-        }
-    };
+        };
+    }
+
+    @Override
+    public void onNetworkCapabilitiesChanged() {
+        mHandler.post(() -> {
+            synchronized (mNetworkPoliciesSecondLock) {
+                updateNetworkRulesNL();
+            }
+        });
+    }
 
     static NetworkPolicy newWifiPolicy(NetworkTemplate template, boolean metered) {
         return new NetworkPolicy(template, CYCLE_NONE, Time.TIMEZONE_UTC,
@@ -1267,14 +1319,31 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
         // First, generate identities of all connected networks so we can
         // quickly compare them against all defined policies below.
         final ArrayList<Pair<String, NetworkIdentity>> connIdents = new ArrayList<>(states.length);
-        final ArraySet<String> connIfaces = new ArraySet<String>(states.length);
+        final ArraySet<String> newMeteredIfaces = new ArraySet<String>(states.length);
         for (NetworkState state : states) {
             if (state.networkInfo != null && state.networkInfo.isConnected()) {
+                boolean metered = false;
+                if (VERSION_LATEST >= VERSION_MOVED_METERED_WIFI_POLICIES) {
+                    try {
+                        NetworkCapabilities capabilities =
+                                mConnManager.getNetworkCapabilities(state.network);
+                        if (capabilities != null && !capabilities.hasCapability(
+                                NetworkCapabilities.NET_CAPABILITY_NOT_METERED)) {
+                            metered = true;
+                        }
+                    } catch (RemoteException e) {
+                        // ignored; service lives in system_server
+                    }
+                }
+
                 final NetworkIdentity ident = NetworkIdentity.buildNetworkIdentity(mContext, state);
 
                 final String baseIface = state.linkProperties.getInterfaceName();
                 if (baseIface != null) {
                     connIdents.add(Pair.create(baseIface, ident));
+                    if (metered) {
+                        newMeteredIfaces.add(baseIface);
+                    }
                 }
 
                 // Stacked interfaces are considered to have same identity as
@@ -1284,6 +1353,9 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
                     final String stackedIface = stackedLink.getInterfaceName();
                     if (stackedIface != null) {
                         connIdents.add(Pair.create(stackedIface, ident));
+                        if (metered) {
+                            newMeteredIfaces.add(stackedIface);
+                        }
                     }
                 }
             }
@@ -1310,7 +1382,6 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
         }
 
         long lowestRule = Long.MAX_VALUE;
-        final ArraySet<String> newMeteredIfaces = new ArraySet<String>(states.length);
 
         // apply each policy that we found ifaces for; compute remaining data
         // based on current cycle and historical stats, and push to kernel.
@@ -1362,7 +1433,9 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
                     mHandler.obtainMessage(MSG_UPDATE_INTERFACE_QUOTA,
                             (int) (quotaBytes >> 32), (int) (quotaBytes & 0xFFFFFFFF), iface)
                             .sendToTarget();
-                    newMeteredIfaces.add(iface);
+                    if (VERSION_LATEST < VERSION_MOVED_METERED_WIFI_POLICIES) {
+                        newMeteredIfaces.add(iface);
+                    }
                 }
             }
 
@@ -1373,15 +1446,6 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
             if (hasLimit && policy.limitBytes < lowestRule) {
                 lowestRule = policy.limitBytes;
             }
-        }
-
-        for (int i = connIfaces.size()-1; i >= 0; i--) {
-            String iface = connIfaces.valueAt(i);
-            // long quotaBytes split up into two ints to fit in message
-            mHandler.obtainMessage(MSG_UPDATE_INTERFACE_QUOTA,
-                    (int) (Long.MAX_VALUE >> 32), (int) (Long.MAX_VALUE & 0xFFFFFFFF), iface)
-                    .sendToTarget();
-            newMeteredIfaces.add(iface);
         }
 
         mHandler.obtainMessage(MSG_ADVISE_PERSIST_THRESHOLD, lowestRule).sendToTarget();
@@ -1640,6 +1704,13 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
                 final NetworkPolicy policy = mNetworkPolicy.valueAt(i);
                 final NetworkTemplate template = policy.template;
                 if (!template.isPersistable()) continue;
+
+                // Skip Metered Wi-Fi network policies.
+                if (VERSION_LATEST >= VERSION_MOVED_METERED_WIFI_POLICIES
+                        && template.getMatchRule() == NetworkTemplate.MATCH_WIFI
+                        && policy.metered && policy.inferred) {
+                    continue;
+                }
 
                 out.startTag(null, TAG_NETWORK_POLICY);
                 writeIntAttribute(out, ATTR_NETWORK_TEMPLATE, template.getMatchRule());
