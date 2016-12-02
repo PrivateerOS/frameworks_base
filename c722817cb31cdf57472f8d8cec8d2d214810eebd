@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d159bc1_6fdf45c5",
+        "filename": "services/core/java/com/android/server/NetworkScoreService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1000691
+      },
+      "writtenOn": "2016-12-02T20:59:02Z",
+      "side": 1,
+      "message": "can you store and re-use this consumer?",
+      "revId": "c722817cb31cdf57472f8d8cec8d2d214810eebd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
