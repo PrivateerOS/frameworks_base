@@ -16,6 +16,24 @@
       "revId": "b08f6edc1ba77ddc12dccb1102f8d6e1c803e837",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad833f54_8ca4db8a",
+        "filename": "wifi/tests/src/android/net/wifi/WifiConfigurationTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1126614
+      },
+      "writtenOn": "2016-12-07T22:09:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad833f54_e1ca5006",
+      "revId": "b08f6edc1ba77ddc12dccb1102f8d6e1c803e837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
