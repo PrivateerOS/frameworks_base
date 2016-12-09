@@ -60,6 +60,8 @@ public class RenderScript {
 
     private Context mApplicationContext;
 
+    static boolean mIsSystemPackage;
+
     /*
      * We use a class initializer to allow the native code to cache some
      * field offsets.
@@ -1357,6 +1359,7 @@ public class RenderScript {
         mContextType = ContextType.NORMAL;
         if (ctx != null) {
             mApplicationContext = ctx.getApplicationContext();
+            mIsSystemPackage = "android".equals(ctx.getPackageName());
         }
         mRWLock = new ReentrantReadWriteLock();
         try {
@@ -1388,7 +1391,7 @@ public class RenderScript {
     static synchronized String getCachePath() {
         if (mCachePath == null) {
             final String CACHE_PATH = "com.android.renderscript.cache";
-            if (RenderScriptCacheDir.mCacheDir == null) {
+            if (RenderScriptCacheDir.mCacheDir == null && !mIsSystemPackage) {
                 throw new RSRuntimeException("RenderScript code cache directory uninitialized.");
             }
             File f = new File(RenderScriptCacheDir.mCacheDir, CACHE_PATH);
