@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "da6aeb2c_4a2a7791",
+        "filename": "services/core/java/com/android/server/am/NativeCrashListener.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1059554
+      },
+      "writtenOn": "2016-12-15T22:24:47Z",
+      "side": 1,
+      "message": "Given the number of symlink-chmod issues, it seems much safer to use a temporary umask than chmod for this.",
+      "range": {
+        "startLine": 123,
+        "startChar": 12,
+        "endLine": 123,
+        "endChar": 50
+      },
+      "revId": "d62c5fa13d274a62f28c518567532cbfb2863593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_ea4083a7",
+        "filename": "services/core/java/com/android/server/am/NativeCrashListener.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1059554
+      },
+      "writtenOn": "2016-12-15T22:24:47Z",
+      "side": 1,
+      "message": "Since any app can connect to this, we cannot trust any of the contents.\n\nThe PID from so_peercred should be used here.",
+      "range": {
+        "startLine": 211,
+        "startChar": 22,
+        "endLine": 211,
+        "endChar": 40
+      },
+      "revId": "d62c5fa13d274a62f28c518567532cbfb2863593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_aaa12b49",
+        "filename": "services/core/java/com/android/server/am/NativeCrashListener.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1059554
+      },
+      "writtenOn": "2016-12-15T22:24:47Z",
+      "side": 1,
+      "message": "This comment should be updated to reflect whatever happens now that debuggerd is gone",
+      "range": {
+        "startLine": 256,
+        "startChar": 20,
+        "endLine": 257,
+        "endChar": 41
+      },
+      "revId": "d62c5fa13d274a62f28c518567532cbfb2863593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
