@@ -1780,6 +1780,9 @@
   <java-symbol type="layout" name="app_error_dialog" />
   <java-symbol type="plurals" name="wifi_available" />
   <java-symbol type="plurals" name="wifi_available_detailed" />
+  <java-symbol type="string" name="wifi_wakeup_enabled_notification_title" />
+  <java-symbol type="string" name="wifi_wakeup_enabled_notification_context" />
+  <java-symbol type="string" name="wifi_wakeup_enabled_notification_open_settings" />
   <java-symbol type="string" name="accessibility_binding_label" />
   <java-symbol type="string" name="adb_active_notification_message" />
   <java-symbol type="string" name="adb_active_notification_title" />

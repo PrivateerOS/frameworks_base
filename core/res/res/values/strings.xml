@@ -2923,6 +2923,11 @@
         <item quantity="other">Open Wi-Fi networks available</item>
     </plurals>
 
+    <!-- A notification is shown when Wi-Fi Wakeup enables Wi-Fi. -->
+    <string name="wifi_wakeup_enabled_notification_title">Wi-Fi is on</string>
+    <string name="wifi_wakeup_enabled_notification_context">"You've been connected to the saved network, %1$s."</string>
+    <string name="wifi_wakeup_enabled_notification_open_settings">Saved Network Settings</string>
+
     <!-- A notification is shown when a wifi captive portal network is detected.  This is the notification's title. -->
     <string name="wifi_available_sign_in">Sign in to Wi-Fi network</string>
 
