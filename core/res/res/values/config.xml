@@ -155,6 +155,9 @@
          off features. -->
     <bool name="config_avoidGfxAccel">false</bool>
 
+    <!-- The maximum number of cached processes we will keep around before killing them. -->
+    <integer name="config_defaultMaxCachedApps">32</integer>
+
     <!-- Device configuration setting the minfree tunable in the lowmemorykiller in the kernel.
          A high value will cause the lowmemorykiller to fire earlier, keeping more memory
          in the file cache and preventing I/O thrashing, but allowing fewer processes to
