@@ -39,6 +39,20 @@ public abstract class HwBinder implements IHwBinder {
     public abstract void onTransact(
             int code, HwParcel request, HwParcel reply, int flags);
 
+    /**
+     * Local implementation is a no-op.
+     */
+    public boolean linkToDeath(DeathRecipient recipient, long cookie) {
+        return true;
+    }
+
+    /**
+     * Local implementation is a no-op.
+     */
+    public boolean unlinkToDeath(DeathRecipient recipient) {
+        return true;
+    }
+
     public native final void registerService(
             ArrayList<String> interfaceChain,
             String serviceName);
