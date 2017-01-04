@@ -944,10 +944,17 @@ public class StorageManager {
         try (final FileInputStream fis = new FileInputStream(path);
                 final BufferedReader reader = new BufferedReader(new InputStreamReader(fis));) {
             return Long.parseLong(reader.readLine());
-        } catch (Exception e) {
-            Slog.w(TAG, "Could not read " + path, e);
+        } catch (FileNotFoundException e) {
+            // This is expected since we are trying to parse from multiple paths.
+            Slog.i(TAG, "Path doesn't exist: " + path);
             return 0;
-        }
+        } catch (NumberFormatException e) {
+            Slog.w(TAG, "Could not parse " + path, e);
+            return 0;
+       } catch (Exception e) {
+            Slog.w(TAG, "Unknown exception while opening " + path, e);
+            return 0;
+       }
     }
 
     /** @removed */
