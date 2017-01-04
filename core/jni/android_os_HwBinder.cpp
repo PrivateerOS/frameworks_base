@@ -147,19 +147,14 @@ status_t JHwBinder::onTransact(
             flags);
 
     if (env->ExceptionCheck()) {
-        jthrowable excep = env->ExceptionOccurred();
-        env->ExceptionDescribe();
+        ScopedLocalRef<jthrowable> excep(env, env->ExceptionOccurred());
 
-        if (env->IsInstanceOf(excep, gErrorClass)) {
-            /* It's an error */
-            LOG(ERROR) << "Forcefully exiting";
-            exit(1);
-        } else {
+        if (!env->IsInstanceOf(excep.get(), gErrorClass)) {
+            // catch and clear exceptions that are not Errors.
+            env->ExceptionDescribe();
             env->ExceptionClear();
             LOG(ERROR) << "Uncaught exception!";
         }
-
-        env->DeleteLocalRef(excep);
     }
 
     status_t err = OK;
