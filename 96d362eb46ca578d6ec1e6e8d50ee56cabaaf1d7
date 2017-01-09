@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7b632e5_9aed9048",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1000322
+      },
+      "writtenOn": "2017-01-09T23:53:04Z",
+      "side": 1,
+      "message": "You do probably want to think about what should happen if you get an exception that *is* an instance of gErrorClass.  Is that actually recoverable?  Et cetera.",
+      "range": {
+        "startLine": 152,
+        "startChar": 0,
+        "endLine": 152,
+        "endChar": 59
+      },
+      "revId": "96d362eb46ca578d6ec1e6e8d50ee56cabaaf1d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
