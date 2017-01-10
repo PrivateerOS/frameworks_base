@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7b632e5_9710fec6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1081395
+      },
+      "writtenOn": "2017-01-10T18:16:35Z",
+      "side": 1,
+      "message": "will also need a bug number :)",
+      "revId": "d11fd00dbfbffc77d076e1c7d57263f1b2a3b4ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_17378e3f",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1183,
+      "author": {
+        "id": 1081395
+      },
+      "writtenOn": "2017-01-10T18:16:35Z",
+      "side": 1,
+      "message": "could we use Intent.ACTION_LOCKED_BOOT_COMPLETED to set the local variable?",
+      "range": {
+        "startLine": 1182,
+        "startChar": 11,
+        "endLine": 1183,
+        "endChar": 35
+      },
+      "revId": "d11fd00dbfbffc77d076e1c7d57263f1b2a3b4ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
