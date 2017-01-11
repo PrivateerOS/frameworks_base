@@ -22,6 +22,30 @@
       "revId": "bb39bdfeb98582043549325a3e57bc9fcdb3e2cb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7783da87_e6eeba95",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-01-11T04:25:53Z",
+      "side": 1,
+      "message": "android.net.ConnectivityMetricsLoggerTest:.....\nandroid.net.UidRangeTest:.....\nandroid.net.apf.ApfTest:...........\nandroid.net.dhcp.DhcpPacketTest:.....................\nandroid.net.netlink.NetlinkErrorMessageTest:.\nandroid.net.netlink.NetlinkSocketTest:..\nandroid.net.netlink.RtNetlinkNeighborMessageTest:....\nandroid.net.util.IpUtilsTest:..\nandroid.os.test.TestLooperTest:...........\ncom.android.server.ConnectivityServiceTest:..................................\ncom.android.server.connectivity.IpConnectivityEventBuilderTest:...........\ncom.android.server.connectivity.IpConnectivityMetricsTest:.....\ncom.android.server.connectivity.LingerMonitorTest:...............\ncom.android.server.connectivity.MetricsLoggerServiceTest:......\ncom.android.server.connectivity.NetdEventListenerServiceTest:.....\ncom.android.server.connectivity.TetheringTest:....\ncom.android.server.connectivity.VpnTest:.......\ncom.android.server.connectivity.tethering.TetherInterfaceStateMachineTest:............",
+      "parentUuid": "a3d9950f_76378820",
+      "range": {
+        "startLine": 13,
+        "startChar": 6,
+        "endLine": 13,
+        "endChar": 28
+      },
+      "revId": "bb39bdfeb98582043549325a3e57bc9fcdb3e2cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
