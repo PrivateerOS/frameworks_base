@@ -18216,33 +18216,6 @@ Slog.v(TAG, ":: stepped forward, applying functor at tag " + parser.getName());
         }
         sUserManager.systemReady();
 
-        // If we upgraded grant all default permissions before kicking off.
-        for (int userId : grantPermissionsUserIds) {
-            mDefaultPermissionPolicy.grantDefaultPermissions(userId);
-        }
-
-        // If we did not grant default permissions, we preload from this the
-        // default permission exceptions lazily to ensure we don't hit the
-        // disk on a new user creation.
-        if (grantPermissionsUserIds == EMPTY_INT_ARRAY) {
-            mDefaultPermissionPolicy.scheduleReadDefaultPermissionExceptions();
-        }
-
-        // Kick off any messages waiting for system ready
-        if (mPostSystemReadyMessages != null) {
-            for (Message msg : mPostSystemReadyMessages) {
-                msg.sendToTarget();
-            }
-            mPostSystemReadyMessages = null;
-        }
-
-        // Watch for external volumes that come and go over time
-        final StorageManager storage = mContext.getSystemService(StorageManager.class);
-        storage.registerListener(mStorageListener);
-
-        mInstallerService.systemReady();
-        mPackageDexOptimizer.systemReady();
-
         MountServiceInternal mountServiceInternal = LocalServices.getService(
                 MountServiceInternal.class);
         mountServiceInternal.addExternalStoragePolicy(
@@ -18269,6 +18242,33 @@ Slog.v(TAG, ":: stepped forward, applying functor at tag " + parser.getName());
                 return true;
             }
         });
+
+        // If we upgraded grant all default permissions before kicking off.
+        for (int userId : grantPermissionsUserIds) {
+            mDefaultPermissionPolicy.grantDefaultPermissions(userId);
+        }
+
+        // If we did not grant default permissions, we preload from this the
+        // default permission exceptions lazily to ensure we don't hit the
+        // disk on a new user creation.
+        if (grantPermissionsUserIds == EMPTY_INT_ARRAY) {
+            mDefaultPermissionPolicy.scheduleReadDefaultPermissionExceptions();
+        }
+
+        // Kick off any messages waiting for system ready
+        if (mPostSystemReadyMessages != null) {
+            for (Message msg : mPostSystemReadyMessages) {
+                msg.sendToTarget();
+            }
+            mPostSystemReadyMessages = null;
+        }
+
+        // Watch for external volumes that come and go over time
+        final StorageManager storage = mContext.getSystemService(StorageManager.class);
+        storage.registerListener(mStorageListener);
+
+        mInstallerService.systemReady();
+        mPackageDexOptimizer.systemReady();
 
         // Now that we're mostly running, clean up stale users and apps
         reconcileUsers(StorageManager.UUID_PRIVATE_INTERNAL);
