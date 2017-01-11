@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "7783da87_06c9de48",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-01-11T00:56:11Z",
+      "side": 1,
+      "message": "Sure.",
+      "parentUuid": "b7b632e5_9710fec6",
+      "revId": "d11fd00dbfbffc77d076e1c7d57263f1b2a3b4ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b7b632e5_17378e3f",
         "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
         "patchSetId": 2
@@ -30,6 +48,30 @@
       "writtenOn": "2017-01-10T18:16:35Z",
       "side": 1,
       "message": "could we use Intent.ACTION_LOCKED_BOOT_COMPLETED to set the local variable?",
+      "range": {
+        "startLine": 1182,
+        "startChar": 11,
+        "endLine": 1183,
+        "endChar": 35
+      },
+      "revId": "d11fd00dbfbffc77d076e1c7d57263f1b2a3b4ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7783da87_e6c31a2a",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1183,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-01-11T00:56:11Z",
+      "side": 1,
+      "message": "I don\u0027t think it\u0027s worth worrying about.  We don\u0027t need to set this if the user, for example, never enables tethering.\n\nHere, we just fetch it on first use and reuse it thereafter.",
+      "parentUuid": "b7b632e5_17378e3f",
       "range": {
         "startLine": 1182,
         "startChar": 11,
