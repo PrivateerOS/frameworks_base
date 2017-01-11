@@ -81,6 +81,30 @@
       "revId": "d11fd00dbfbffc77d076e1c7d57263f1b2a3b4ca",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_b665f020",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1183,
+      "author": {
+        "id": 1081395
+      },
+      "writtenOn": "2017-01-11T04:22:15Z",
+      "side": 1,
+      "message": "That is a good point.  I just find it kinda odd to read.",
+      "parentUuid": "7783da87_e6c31a2a",
+      "range": {
+        "startLine": 1182,
+        "startChar": 11,
+        "endLine": 1183,
+        "endChar": 35
+      },
+      "revId": "d11fd00dbfbffc77d076e1c7d57263f1b2a3b4ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
