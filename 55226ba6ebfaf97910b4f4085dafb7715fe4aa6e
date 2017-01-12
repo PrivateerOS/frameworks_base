@@ -46,6 +46,30 @@
       "revId": "55226ba6ebfaf97910b4f4085dafb7715fe4aa6e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_22c3f0eb",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1191,
+      "author": {
+        "id": 1081395
+      },
+      "writtenOn": "2017-01-12T01:59:15Z",
+      "side": 1,
+      "message": "yeah, it was just too easy though :)   I always still expect a cast or wrap or something indirect.",
+      "parentUuid": "7783da87_663b8af9",
+      "range": {
+        "startLine": 1190,
+        "startChar": 42,
+        "endLine": 1191,
+        "endChar": 63
+      },
+      "revId": "55226ba6ebfaf97910b4f4085dafb7715fe4aa6e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
