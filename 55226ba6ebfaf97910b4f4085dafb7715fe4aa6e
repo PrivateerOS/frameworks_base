@@ -22,6 +22,30 @@
       "revId": "55226ba6ebfaf97910b4f4085dafb7715fe4aa6e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7783da87_663b8af9",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1191,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-01-12T01:03:25Z",
+      "side": 1,
+      "message": "The Java 8 lambda stuff always makes me pause and think \"woah, cool\".",
+      "parentUuid": "a3d9950f_260c67f1",
+      "range": {
+        "startLine": 1190,
+        "startChar": 42,
+        "endLine": 1191,
+        "endChar": 63
+      },
+      "revId": "55226ba6ebfaf97910b4f4085dafb7715fe4aa6e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
