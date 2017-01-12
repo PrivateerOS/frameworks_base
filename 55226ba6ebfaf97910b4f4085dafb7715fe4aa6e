@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a3d9950f_260c67f1",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1191,
+      "author": {
+        "id": 1081395
+      },
+      "writtenOn": "2017-01-12T00:20:34Z",
+      "side": 1,
+      "message": "the inner class had me a little confused but quiche helped me out.  (turns out it is too easy and I was expecting it to be harder :) )",
+      "range": {
+        "startLine": 1190,
+        "startChar": 42,
+        "endLine": 1191,
+        "endChar": 63
+      },
+      "revId": "55226ba6ebfaf97910b4f4085dafb7715fe4aa6e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
