@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7783da87_29aeb564",
+        "filename": "core/tests/utiltests/src/com/android/internal/util/test/IdleableHandlerThreadTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-01-13T01:56:41Z",
+      "side": 1,
+      "message": "This is not strictly needed. Consider instantiating the handler directly in the test methods as local variable.",
+      "range": {
+        "startLine": 28,
+        "startChar": 1,
+        "endLine": 40,
+        "endChar": 5
+      },
+      "revId": "a57919e4a7342040ce1a5e19691ffe81544129df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7783da87_899c2144",
+        "filename": "core/tests/utiltests/src/com/android/internal/util/test/IdleableHandlerThreadTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-01-13T01:56:41Z",
+      "side": 1,
+      "message": "Can this be static ?",
+      "range": {
+        "startLine": 42,
+        "startChar": 4,
+        "endLine": 42,
+        "endChar": 16
+      },
+      "revId": "a57919e4a7342040ce1a5e19691ffe81544129df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7783da87_a9b9e5af",
+        "filename": "core/tests/utiltests/src/com/android/internal/util/test/IdleableHandlerThreadTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-01-13T01:56:41Z",
+      "side": 1,
+      "message": "Add \"Ms\" to the name or precise units in a comment.",
+      "range": {
+        "startLine": 61,
+        "startChar": 36,
+        "endLine": 61,
+        "endChar": 43
+      },
+      "revId": "a57919e4a7342040ce1a5e19691ffe81544129df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7783da87_29a5d588",
+        "filename": "core/tests/utiltests/src/com/android/internal/util/test/IdleableHandlerThreadTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-01-13T01:56:41Z",
+      "side": 1,
+      "message": "Please explicitly comment that this test is not reliable and should not be run on presubmit.",
+      "range": {
+        "startLine": 96,
+        "startChar": 0,
+        "endLine": 96,
+        "endChar": 61
+      },
+      "revId": "a57919e4a7342040ce1a5e19691ffe81544129df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7783da87_49abf953",
+        "filename": "tests/utils/testutils/java/com/android/internal/util/test/IdleableHandlerThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-01-13T01:56:41Z",
+      "side": 1,
+      "message": "It is not only about slowing the test. Using hopeful sleeps for doing async asserts is fundamentally racy.",
+      "range": {
+        "startLine": 28,
+        "startChar": 33,
+        "endLine": 28,
+        "endChar": 77
+      },
+      "revId": "a57919e4a7342040ce1a5e19691ffe81544129df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
