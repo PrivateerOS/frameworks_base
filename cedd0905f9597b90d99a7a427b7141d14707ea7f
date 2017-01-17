@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "434619f3_fd63e7bf",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1512,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-01-17T21:26:47Z",
+      "side": 1,
+      "message": "Should update the docs for placeCall and addNewIncomingCall.",
+      "range": {
+        "startLine": 1512,
+        "startChar": 15,
+        "endLine": 1512,
+        "endChar": 24
+      },
+      "revId": "cedd0905f9597b90d99a7a427b7141d14707ea7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
