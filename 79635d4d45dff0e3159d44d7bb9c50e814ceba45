@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_048cb689",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1221,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-01-18T21:46:57Z",
+      "side": 1,
+      "message": "the calling app",
+      "range": {
+        "startLine": 1221,
+        "startChar": 85,
+        "endLine": 1221,
+        "endChar": 86
+      },
+      "revId": "79635d4d45dff0e3159d44d7bb9c50e814ceba45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
