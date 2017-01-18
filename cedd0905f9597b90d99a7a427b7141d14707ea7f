@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a35c3506_41bae8cd",
+        "filename": "telecomm/java/android/telecom/ConnectionService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-01-18T20:46:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "03f8a1f9_db309327",
+      "range": {
+        "startLine": 77,
+        "startChar": 4,
+        "endLine": 77,
+        "endChar": 8
+      },
+      "revId": "cedd0905f9597b90d99a7a427b7141d14707ea7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "434619f3_fd63e7bf",
         "filename": "telecomm/java/android/telecom/TelecomManager.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2017-01-17T21:26:47Z",
       "side": 1,
       "message": "Should update the docs for placeCall and addNewIncomingCall.",
+      "range": {
+        "startLine": 1512,
+        "startChar": 15,
+        "endLine": 1512,
+        "endChar": 24
+      },
+      "revId": "cedd0905f9597b90d99a7a427b7141d14707ea7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a35c3506_a7503475",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1512,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-01-18T20:46:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "434619f3_fd63e7bf",
       "range": {
         "startLine": 1512,
         "startChar": 15,
