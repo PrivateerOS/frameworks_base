@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "48963609_fdab67c3",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3673,
+      "author": {
+        "id": 1045544
+      },
+      "writtenOn": "2017-01-19T22:54:18Z",
+      "side": 1,
+      "message": "The try{}catch{} block around the entire function is all for this one line.\n\nWhy not specifically check for the entry not being available:\n\n  byte[] profileTag \u003d mKeyStore.get(Credentials.LOCKDOWN_VPN);\n  if (profileTag \u003d\u003d null) {\n    Slog.d(TAG, \"Lockdown VPN configured but cannot be read from keystore\");\n    return false;\n  }\n  String profileName \u003d new String(profileTag);",
+      "range": {
+        "startLine": 3673,
+        "startChar": 16,
+        "endLine": 3673,
+        "endChar": 95
+      },
+      "revId": "f7eb736e96c93b0dc12ee8dcf025ca1ca59d4b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
