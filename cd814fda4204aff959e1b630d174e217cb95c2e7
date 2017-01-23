@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_cf7f9910",
+        "filename": "core/java/android/bluetooth/le/ScanResult.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1094328
+      },
+      "writtenOn": "2017-01-23T22:11:32Z",
+      "side": 1,
+      "message": "Does this mean that the stack will not do reassembly of data? This would require ALL the Apps to keep track of fragments and do re-assembly. It would be nice if the stack can take care of this for all the Apps.",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 4
+      },
+      "revId": "cd814fda4204aff959e1b630d174e217cb95c2e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
