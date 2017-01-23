@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "48963609_60c80c5a",
+        "filename": "core/java/android/bluetooth/le/ScanResult.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2017-01-23T22:52:59Z",
+      "side": 1,
+      "message": "I\u0027m wondering if re-assembly can cause significant delay in data reporting, but after one more Specification read it looks like it shouldn\u0027t be an issue.",
+      "parentUuid": "284ae270_cf7f9910",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 4
+      },
+      "revId": "cd814fda4204aff959e1b630d174e217cb95c2e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_f54ea2cf",
         "filename": "core/java/android/bluetooth/le/ScanResult.java",
         "patchSetId": 4
