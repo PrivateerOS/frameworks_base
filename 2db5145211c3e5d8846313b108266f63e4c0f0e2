@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d3d0d7ac_f0998612",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3302,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-01-25T23:51:17Z",
+      "side": 1,
+      "message": "reference to ISO 7816-4?  Indicate 00 for default behavior.",
+      "range": {
+        "startLine": 3302,
+        "startChar": 20,
+        "endLine": 3302,
+        "endChar": 28
+      },
+      "revId": "2db5145211c3e5d8846313b108266f63e4c0f0e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8271b145_fd634f7f",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3302,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-01-25T23:51:17Z",
+      "side": 1,
+      "message": "*",
+      "range": {
+        "startLine": 3302,
+        "startChar": 5,
+        "endLine": 3302,
+        "endChar": 6
+      },
+      "revId": "2db5145211c3e5d8846313b108266f63e4c0f0e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "643f2c5c_88d89e17",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3320,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-01-25T23:51:17Z",
+      "side": 1,
+      "message": "ditto - explain this a bit more",
+      "range": {
+        "startLine": 3320,
+        "startChar": 20,
+        "endLine": 3320,
+        "endChar": 29
+      },
+      "revId": "2db5145211c3e5d8846313b108266f63e4c0f0e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f102eab5_5c5a65b6",
+        "filename": "telephony/java/com/android/internal/telephony/ITelephony.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 568,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-01-25T23:51:17Z",
+      "side": 1,
+      "message": "ditto - explain the param",
+      "range": {
+        "startLine": 568,
+        "startChar": 20,
+        "endLine": 568,
+        "endChar": 29
+      },
+      "revId": "2db5145211c3e5d8846313b108266f63e4c0f0e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
