@@ -22,6 +22,29 @@
       "revId": "508519815ec505d2154f42b395fe940f0bbfe470",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3b7892f1_f92b4f4f",
+        "filename": "core/java/android/bluetooth/le/ScanSettings.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2017-01-25T11:31:24Z",
+      "side": 1,
+      "message": "Is there any good use-case where you would expect only 1M extended advertisements, or only LE_CODED ? If yes I\u0027ll add phy selection. Otherwise I think lower layers should pick it as follows:\n- if all scans are legacy, then you scan 1M only.\n- if any scan is non-legacy, then we use some pre-defined scan setting, like 50% for 1M, 50% for LE-Coded.",
+      "range": {
+        "startLine": 365,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 8
+      },
+      "revId": "508519815ec505d2154f42b395fe940f0bbfe470",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
