@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad17955b_e91f68fa",
+        "filename": "core/java/android/bluetooth/le/ScanSettings.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1094328
+      },
+      "writtenOn": "2017-01-25T00:30:26Z",
+      "side": 1,
+      "message": "The extended scan HCI API allows bitmask of 1M PHY (both legacy and extended) and Coded PHY as PHY options. It would be nice to have that exposed to the Apps as well.",
+      "range": {
+        "startLine": 365,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 8
+      },
+      "revId": "508519815ec505d2154f42b395fe940f0bbfe470",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
