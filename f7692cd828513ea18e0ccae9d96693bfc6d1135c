@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f24d4a99_0bd81591",
+        "filename": "telephony/java/com/android/internal/telephony/CallerInfoAsyncQuery.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-01-25T23:03:34Z",
+      "side": 1,
+      "message": "Should move the code for adding the listener up here and return immediately after, so that you don\u0027t double-send EVENT_END_OF_QUEUE here and on line 366.",
+      "range": {
+        "startLine": 308,
+        "startChar": 0,
+        "endLine": 308,
+        "endChar": 26
+      },
+      "revId": "f7692cd828513ea18e0ccae9d96693bfc6d1135c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1ad6d7f2_0b0fff3b",
+        "filename": "telephony/java/com/android/internal/telephony/CallerInfoAsyncQuery.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-01-25T23:03:34Z",
+      "side": 1,
+      "message": "\u003e100 chars",
+      "range": {
+        "startLine": 374,
+        "startChar": 97,
+        "endLine": 374,
+        "endChar": 109
+      },
+      "revId": "f7692cd828513ea18e0ccae9d96693bfc6d1135c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
