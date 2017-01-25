@@ -100,4 +100,17 @@ public class XMLNode {
                 TextUtils.equals(mText, that.mText) &&
                 mChildren.equals(that.mChildren);
     }
+
+    @Override
+    public int hashCode() {
+        int result = 17;
+        result = 31 * result + (mTag != null ? mTag.hashCode() : 0);
+        result = 31 * result + (mText != null ? mText.hashCode() : 0);
+        if (mChildren != null) {
+            for (XMLNode child : mChildren) {
+                result = 31 * result + child.hashCode();
+            }
+        }
+        return result;
+    }
 }

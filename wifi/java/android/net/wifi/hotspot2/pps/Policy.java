@@ -249,6 +249,16 @@ public final class Policy implements Parcelable {
                     && TextUtils.equals(mCountries, that.mCountries);
         }
 
+        @Override
+        public int hashCode() {
+            int result = 17;
+            result = 31 * result + (mFqdnExactMatch ? 1 : 0);
+            result = 31 * result + mPriority;
+            result = 31 * result + (mFqdn != null ? mFqdn.hashCode() : 0);
+            result = 31 * result + (mCountries != null ? mCountries.hashCode() : 0);
+            return result;
+        }
+
         /**
          * Validate RoamingParnter data.
          *
@@ -379,6 +389,23 @@ public final class Policy implements Parcelable {
                         : mPreferredRoamingPartnerList.equals(that.mPreferredRoamingPartnerList))
                 && (mPolicyUpdate == null ? that.mPolicyUpdate == null
                         : mPolicyUpdate.equals(that.mPolicyUpdate));
+    }
+
+    @Override
+    public int hashCode() {
+        int result = 17;
+        result = (int) (31 * result + mMinHomeDownlinkBandwidth);
+        result = (int) (31 * result + mMinHomeUplinkBandwidth);
+        result = (int) (31 * result + mMinRoamingDownlinkBandwidth);
+        result = (int) (31 * result + mMinRoamingUplinkBandwidth);
+        result = 31 * result + mMaximumBssLoadValue;
+        result = 31 * result + Arrays.hashCode(mExcludedSsidList);
+        result = 31 * result + (mRequiredProtoPortMap != null
+                ? mRequiredProtoPortMap.hashCode() : 0);
+        result = 31 * result + (mPreferredRoamingPartnerList != null
+                ? mPreferredRoamingPartnerList.hashCode() : 0);
+        result = 31 * result + (mPolicyUpdate != null ? mPolicyUpdate.hashCode() : 0);
+        return result;
     }
 
     /**

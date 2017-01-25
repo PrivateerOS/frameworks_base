@@ -322,6 +322,26 @@ public final class PasspointConfiguration implements Parcelable {
                 && mUsageLimitTimeLimitInMinutes == that.mUsageLimitTimeLimitInMinutes;
     }
 
+    @Override
+    public int hashCode() {
+        int result = 17;
+        result = 31 * result + (mHomeSp != null ? mHomeSp.hashCode() : 0);
+        result = 31 * result + (mCredential != null ? mCredential.hashCode() : 0);
+        result = 31 * result + (mPolicy != null ? mPolicy.hashCode() : 0);
+        result = 31 * result + (mSubscriptionUpdate != null ? mSubscriptionUpdate.hashCode() : 0);
+        result = 31 * result + (mTrustRootCertList != null ? mTrustRootCertList.hashCode() : 0);
+        result = 31 * result + mUpdateIdentifier;
+        result = 31 * result + mCredentialPriority;
+        result = 31 * result + (mSubscriptionType != null ? mSubscriptionType.hashCode() : 0);
+        result = (int) (31 * result + mSubscriptionCreationTimeInMs);
+        result = (int) (31 * result + mSubscriptionExpirationTimeInMs);
+        result = (int) (31 * result + mUsageLimitUsageTimePeriodInMinutes);
+        result = (int) (31 * result + mUsageLimitStartTimeInMs);
+        result = (int) (31 * result + mUsageLimitDataLimit);
+        result = (int) (31 * result + mUsageLimitTimeLimitInMinutes);
+        return result;
+    }
+
     /**
      * Validate the configuration data.
      *

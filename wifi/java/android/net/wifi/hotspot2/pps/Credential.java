@@ -267,6 +267,20 @@ public final class Credential implements Parcelable {
                     && TextUtils.equals(mNonEapInnerMethod, that.mNonEapInnerMethod);
         }
 
+        @Override
+        public int hashCode() {
+            int result = 17;
+            result = 31 * result + (mMachineManaged ? 1 : 0);
+            result = 31 * result + (mAbleToShare ? 1 : 0);
+            result = 31 * result + mEapType;
+            result = 31 * result + (mUsername != null ? mUsername.hashCode() : 0);
+            result = 31 * result + (mPassword != null ? mPassword.hashCode() : 0);
+            result = 31 * result + (mSoftTokenApp != null ? mSoftTokenApp.hashCode() : 0);
+            result = 31 * result + (mNonEapInnerMethod != null
+                    ? mNonEapInnerMethod.hashCode() : 0);
+            return result;
+        }
+
         /**
          * Validate the configuration data.
          *
@@ -418,6 +432,14 @@ public final class Credential implements Parcelable {
                     && Arrays.equals(mCertSha256Fingerprint, that.mCertSha256Fingerprint);
         }
 
+        @Override
+        public int hashCode() {
+            int result = 17;
+            result = 31 * result + (mCertType != null ? mCertType.hashCode() : 0);
+            result = 31 * result + Arrays.hashCode(mCertSha256Fingerprint);
+            return result;
+        }
+
         /**
          * Validate the configuration data.
          *
@@ -531,6 +553,14 @@ public final class Credential implements Parcelable {
             SimCredential that = (SimCredential) thatObject;
             return TextUtils.equals(mImsi, that.mImsi)
                     && mEapType == that.mEapType;
+        }
+
+        @Override
+        public int hashCode() {
+            int result = 17;
+            result = 31 * result + (mImsi != null ? mImsi.hashCode() : 0);
+            result = 31 * result + mEapType;
+            return result;
         }
 
         @Override
@@ -729,6 +759,29 @@ public final class Credential implements Parcelable {
                 && isX509CertificateEquals(mCaCertificate, that.mCaCertificate)
                 && isX509CertificatesEquals(mClientCertificateChain, that.mClientCertificateChain)
                 && isPrivateKeyEquals(mClientPrivateKey, that.mClientPrivateKey);
+    }
+
+    @Override
+    public int hashCode() {
+        int result = 17;
+        result = (int) (31 * result + mCreationTimeInMs);
+        result = (int) (31 * result + mExpirationTimeInMs);
+        result = 31 * result + (mCheckAAAServerCertStatus ? 1 : 0);
+        result = 31 * result + (mRealm != null ? mRealm.hashCode() : 0);
+        result = 31 * result + (mUserCredential != null ? mUserCredential.hashCode() : 0);
+        result = 31 * result + (mCertCredential != null ? mCertCredential.hashCode() : 0);
+        result = 31 * result + (mSimCredential != null ? mSimCredential.hashCode() : 0);
+        result = 31 * result + getX509CertificateHashCode(mCaCertificate);
+        if (mClientCertificateChain != null) {
+            for (X509Certificate cert : mClientCertificateChain) {
+                result = 31 * result + getX509CertificateHashCode(cert);
+            }
+        }
+        if (mClientPrivateKey != null) {
+            result = 31 * result + mClientPrivateKey.getAlgorithm().hashCode();
+            result = 31 * result + Arrays.hashCode(mClientPrivateKey.getEncoded());
+        }
+        return result;
     }
 
     /**
@@ -959,5 +1012,22 @@ public final class Credential implements Parcelable {
             }
         }
         return false;
+    }
+
+    /**
+     * Helper function for calculating the hash code for the given certificate.
+     *
+     * @param cert The certificate to calculate the hash code for
+     * @return int
+     */
+    private static int getX509CertificateHashCode(X509Certificate cert) {
+        if (cert == null) {
+            return 0;
+        }
+        try {
+            return Arrays.hashCode(cert.getEncoded());
+        } catch (CertificateEncodingException e) {
+            return 0;
+        }
     }
 }

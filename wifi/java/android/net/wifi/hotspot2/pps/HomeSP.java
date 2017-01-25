@@ -236,6 +236,20 @@ public final class HomeSP implements Parcelable {
                 && Arrays.equals(mRoamingConsortiumOIs, that.mRoamingConsortiumOIs);
     }
 
+    @Override
+    public int hashCode() {
+        int result = 17;
+        result = 31 * result + (mFqdn != null ? mFqdn.hashCode() : 0);
+        result = 31 * result + (mFriendlyName != null ? mFriendlyName.hashCode() : 0);
+        result = 31 * result + (mIconUrl != null ? mIconUrl.hashCode() : 0);
+        result = 31 * result + (mHomeNetworkIds != null ? mHomeNetworkIds.hashCode() : 0);
+        result = 31 * result + Arrays.hashCode(mMatchAllOIs);
+        result = 31 * result + Arrays.hashCode(mMatchAnyOIs);
+        result = 31 * result + Arrays.hashCode(mOtherHomePartners);
+        result = 31 * result + Arrays.hashCode(mRoamingConsortiumOIs);
+        return result;
+    }
+
     /**
      * Validate HomeSP data.
      *

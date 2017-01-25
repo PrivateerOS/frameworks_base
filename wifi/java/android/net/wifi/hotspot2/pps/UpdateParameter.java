@@ -241,6 +241,21 @@ public final class UpdateParameter implements Parcelable {
                         that.mTrustRootCertSha256Fingerprint);
     }
 
+    @Override
+    public int hashCode() {
+        int result = 17;
+        result = (int) (31 * result + mUpdateIntervalInMinutes);
+        result = 31 * result + (mUpdateMethod != null ? mUpdateMethod.hashCode() : 0);
+        result = 31 * result + (mRestriction != null ? mRestriction.hashCode() : 0);
+        result = 31 * result + (mServerUri != null ? mServerUri.hashCode() : 0);
+        result = 31 * result + (mUsername != null ? mUsername.hashCode() : 0);
+        result = 31 * result + (mBase64EncodedPassword != null
+                ? mBase64EncodedPassword.hashCode() : 0);
+        result = 31 * result + (mTrustRootCertUrl != null ? mTrustRootCertUrl.hashCode() : 0);
+        result = 31 * result + Arrays.hashCode(mTrustRootCertSha256Fingerprint);
+        return result;
+    }
+
     /**
      * Validate UpdateParameter data.
      *
