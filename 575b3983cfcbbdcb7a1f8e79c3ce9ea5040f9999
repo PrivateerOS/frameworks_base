@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5ca94e57_844225af",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/applications/ApplicationsState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 652,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-01-25T06:10:21Z",
+      "side": 1,
+      "message": "It is not obvious at first sight which bug this lock prevents.\n\nPlease add a comment that explain that without a lock on mEntriesMap, the background handler will mutate the fields of AppEntry used for sorting, which confuses the sort algorithm. I suggest:\n\n// Locking to ensure that the background handler does not mutate the size of AppEntries used for ordering while sorting.",
+      "range": {
+        "startLine": 652,
+        "startChar": 16,
+        "endLine": 652,
+        "endChar": 44
+      },
+      "revId": "575b3983cfcbbdcb7a1f8e79c3ce9ea5040f9999",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
