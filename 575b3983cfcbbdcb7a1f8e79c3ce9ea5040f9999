@@ -22,6 +22,29 @@
       "revId": "575b3983cfcbbdcb7a1f8e79c3ce9ea5040f9999",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b8696250_ea08ebc4",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/applications/ApplicationsState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 652,
+      "author": {
+        "id": 1081254
+      },
+      "writtenOn": "2017-01-25T07:01:55Z",
+      "side": 1,
+      "message": "Thanks for the comment, that\u0027s fine.\nI add your comment lines",
+      "range": {
+        "startLine": 652,
+        "startChar": 16,
+        "endLine": 652,
+        "endChar": 44
+      },
+      "revId": "575b3983cfcbbdcb7a1f8e79c3ce9ea5040f9999",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
