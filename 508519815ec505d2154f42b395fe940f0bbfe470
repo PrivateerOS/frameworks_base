@@ -45,6 +45,29 @@
       "revId": "508519815ec505d2154f42b395fe940f0bbfe470",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "be5c98e0_4af954ef",
+        "filename": "core/java/android/bluetooth/le/ScanSettings.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1094328
+      },
+      "writtenOn": "2017-01-25T19:32:11Z",
+      "side": 1,
+      "message": "This would largely depend on battery requirements of the peripheral device. Coded Phy advertisements consume more power than 1M-extended (for same number of octets in adv_data)\n\nIf you are battery constrained and the use case makes sense when you are close to central device, 1M-extended should be sufficient; no point in sending same adv on coded phy (eg: personal fitness tracker sync with phone)\n\nIf you are not battery constrained and longer range is important, you will only use Coded Phy; no point in sending the same adv on 1M-extended (eg: home applicances - whole house coverage - controlled by phone)\n\nIf you are battery constrained as well as require longer range, you might interlace your 1M-extended adv with coded phy. For eg: Use 1M-ext for 70% to save power and use 30% coded Phy for a longer range (of course with a latency hit).\n\nThe App that\u0027s developed for a given device would presumably know whether it should be looking at 1M-extended or coded Phy and can make the right choice.",
+      "range": {
+        "startLine": 365,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 8
+      },
+      "revId": "508519815ec505d2154f42b395fe940f0bbfe470",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
