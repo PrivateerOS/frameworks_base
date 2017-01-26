@@ -25,6 +25,29 @@
     },
     {
       "key": {
+        "uuid": "88bd95af_9b9d253c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1073753
+      },
+      "writtenOn": "2017-01-26T23:46:23Z",
+      "side": 1,
+      "message": "Done",
+      "range": {
+        "startLine": 9,
+        "startChar": 20,
+        "endLine": 9,
+        "endChar": 52
+      },
+      "revId": "2354731de29129aefd57721cca383649d9ffd92c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "49106be0_9b4d4a54",
         "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
         "patchSetId": 4
@@ -36,6 +59,29 @@
       "writtenOn": "2017-01-26T20:05:39Z",
       "side": 1,
       "message": "It would help if there is a Javadoc description of this method. As-is, it is not clear what the (meaning of) the return value is.",
+      "range": {
+        "startLine": 1187,
+        "startChar": 4,
+        "endLine": 1187,
+        "endChar": 34
+      },
+      "revId": "2354731de29129aefd57721cca383649d9ffd92c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5101ef9c_b18c8bf2",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1187,
+      "author": {
+        "id": 1073753
+      },
+      "writtenOn": "2017-01-26T23:46:23Z",
+      "side": 1,
+      "message": "Done",
       "range": {
         "startLine": 1187,
         "startChar": 4,
