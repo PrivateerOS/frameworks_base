@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ac5e58da_467921f6",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3302,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-01-26T22:57:06Z",
+      "side": 1,
+      "message": "@ \u003d\u003e *\n\nalso, paramter \u003d\u003e parameter",
+      "range": {
+        "startLine": 3302,
+        "startChar": 5,
+        "endLine": 3302,
+        "endChar": 6
+      },
+      "revId": "2cfbbf8256b2b5276310f8b54760379be59634de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
