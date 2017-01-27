@@ -68,6 +68,29 @@
       "revId": "508519815ec505d2154f42b395fe940f0bbfe470",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fa0ee271_6f25935f",
+        "filename": "core/java/android/bluetooth/le/ScanSettings.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2017-01-27T15:05:11Z",
+      "side": 1,
+      "message": "What you wrote makes perfect sense from advertiser point of view, but not for scanner.\n\nAssume you have smart fridges, and some are advertising on 1M, other on CODED channel. Having scan PHY settings might result in apps that will see only some of them.\n\nI would prefer scanning apps to focus on device features, like UUID or some specific data advertised, rather than channel used, this piece should be transparent in my opinion.\n\nAlso the power impact from scanner perspective shouldn\u0027t be as big as for advertiser.",
+      "range": {
+        "startLine": 365,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 8
+      },
+      "revId": "508519815ec505d2154f42b395fe940f0bbfe470",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
