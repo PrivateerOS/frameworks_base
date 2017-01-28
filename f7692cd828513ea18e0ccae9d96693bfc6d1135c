@@ -25,6 +25,29 @@
     },
     {
       "key": {
+        "uuid": "abddfc9a_db6e5426",
+        "filename": "telephony/java/com/android/internal/telephony/CallerInfoAsyncQuery.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1094313
+      },
+      "writtenOn": "2017-01-28T01:46:04Z",
+      "side": 1,
+      "message": "Double-sending EVENT_END_OF_QUEUE won\u0027t happen because EVENT_GET_GEO_DESCRIPTION is sent only after mCalledInfo is assigned. In other words, the null test in line 312 will be false and the second EVENT_END_OF_QUEUE won\u0027t be sent.",
+      "range": {
+        "startLine": 308,
+        "startChar": 0,
+        "endLine": 308,
+        "endChar": 26
+      },
+      "revId": "f7692cd828513ea18e0ccae9d96693bfc6d1135c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1ad6d7f2_0b0fff3b",
         "filename": "telephony/java/com/android/internal/telephony/CallerInfoAsyncQuery.java",
         "patchSetId": 2
@@ -36,6 +59,29 @@
       "writtenOn": "2017-01-25T23:03:34Z",
       "side": 1,
       "message": "\u003e100 chars",
+      "range": {
+        "startLine": 374,
+        "startChar": 97,
+        "endLine": 374,
+        "endChar": 109
+      },
+      "revId": "f7692cd828513ea18e0ccae9d96693bfc6d1135c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "20c93676_dec05097",
+        "filename": "telephony/java/com/android/internal/telephony/CallerInfoAsyncQuery.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1094313
+      },
+      "writtenOn": "2017-01-28T01:46:04Z",
+      "side": 1,
+      "message": "Done",
       "range": {
         "startLine": 374,
         "startChar": 97,
