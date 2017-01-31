@@ -184,15 +184,8 @@ public class CaptivePortalLaunchActivity extends Activity {
                         releaseNetworkRequest();
                         if (response == APP_RETURN_DISMISSED) {
                             // Upon success http response code, trigger re-evaluation
-                            CarrierActionUtils.applyCarrierAction(
-                                    CarrierActionUtils.CARRIER_ACTION_ENABLE_RADIO, intent,
-                                    getApplicationContext());
-                            CarrierActionUtils.applyCarrierAction(
-                                    CarrierActionUtils.CARRIER_ACTION_ENABLE_METERED_APNS, intent,
-                                    getApplicationContext());
-                            CarrierActionUtils.applyCarrierAction(
-                                    CarrierActionUtils.CARRIER_ACTION_CANCEL_ALL_NOTIFICATIONS,
-                                    intent, getApplicationContext());
+                            CarrierActionUtils.resetAllCarrierActions(getApplicationContext(),
+                                    intent);
                         }
                     }
                 }));

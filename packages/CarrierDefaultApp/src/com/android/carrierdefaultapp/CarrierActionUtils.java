@@ -75,6 +75,12 @@ public class CarrierActionUtils {
         }
     }
 
+    public static void resetAllCarrierActions(Context context, Intent intent) {
+        onEnableRadio(intent, context);
+        onEnableAllMeteredApns(intent, context);
+        onCancelAllNotifications(context);
+    }
+
     private static void onDisableAllMeteredApns(Intent intent, Context context) {
         int subId = intent.getIntExtra(PhoneConstants.SUBSCRIPTION_KEY,
                 SubscriptionManager.getDefaultVoiceSubscriptionId());
