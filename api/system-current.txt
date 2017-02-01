@@ -25399,6 +25399,7 @@ package android.net {
   public class ConnectivityManager {
     method public void addDefaultNetworkActiveListener(android.net.ConnectivityManager.OnNetworkActiveListener);
     method public boolean bindProcessToNetwork(android.net.Network);
+    method public void doesCarrierAllowTethering(int, android.net.ConnectivityManager.OnTetherProvisioningCheckedListener, android.os.Handler);
     method public android.net.Network getActiveNetwork();
     method public android.net.NetworkInfo getActiveNetworkInfo();
     method public deprecated android.net.NetworkInfo[] getAllNetworkInfo();
@@ -25460,6 +25461,9 @@ package android.net {
     field public static final int TETHERING_BLUETOOTH = 2; // 0x2
     field public static final int TETHERING_USB = 1; // 0x1
     field public static final int TETHERING_WIFI = 0; // 0x0
+    field public static final int TETHER_PROVISIONING_FAIL = 1; // 0x1
+    field public static final int TETHER_PROVISIONING_SUCCESS = 0; // 0x0
+    field public static final int TETHER_PROVISIONING_UNKNOWN = 2; // 0x2
     field public static final int TYPE_BLUETOOTH = 7; // 0x7
     field public static final int TYPE_DUMMY = 8; // 0x8
     field public static final int TYPE_ETHERNET = 9; // 0x9
@@ -25490,6 +25494,10 @@ package android.net {
     ctor public ConnectivityManager.OnStartTetheringCallback();
     method public void onTetheringFailed();
     method public void onTetheringStarted();
+  }
+
+  public static abstract interface ConnectivityManager.OnTetherProvisioningCheckedListener {
+    method public abstract void onTetherProvisioningChecked(int);
   }
 
   public final class ConnectivityMetricsEvent implements android.os.Parcelable {
