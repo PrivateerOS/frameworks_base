@@ -174,6 +174,23 @@ public final class HeadsetProfile implements LocalBluetoothProfile {
         }
     }
 
+    public boolean isInbandRingingEnable(BluetoothDevice device) {
+        if (mService == null) return false;
+        return mService.isInbandRingingEnabled(device);
+    }
+
+    public void setInbandRingingEnable(BluetoothDevice device, boolean enable) {
+        if (mService == null) return;
+        if (enable) {
+            if (!mService.isInbandRingingEnabled(device)) {
+                mService.enableInbandRinging(device);
+            }
+        } else {
+            mService.disableInbandRinging(device);
+        }
+    }
+
+
     public List<BluetoothDevice> getConnectedDevices() {
         if (mService == null) return new ArrayList<BluetoothDevice>(0);
         return mService.getDevicesMatchingConnectionStates(
