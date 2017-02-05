@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4e371f88_b9dc5932",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1043980
+      },
+      "writtenOn": "2017-02-05T17:39:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7b2515c0_b2af9f79",
+      "range": {
+        "startLine": 11,
+        "startChar": 28,
+        "endLine": 12,
+        "endChar": 28
+      },
+      "revId": "d2500914d6931c4ac0a8a6beaba499abf588c0d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cf4a65e2_4cdbae3b",
         "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDevice.java",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2017-02-03T21:45:47Z",
       "side": 1,
       "message": "move to separate CL",
+      "range": {
+        "startLine": 135,
+        "startChar": 25,
+        "endLine": 136,
+        "endChar": 32
+      },
+      "revId": "d2500914d6931c4ac0a8a6beaba499abf588c0d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a45add9b_dde11e72",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDevice.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1043980
+      },
+      "writtenOn": "2017-02-05T17:39:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cf4a65e2_4cdbae3b",
       "range": {
         "startLine": 135,
         "startChar": 25,
