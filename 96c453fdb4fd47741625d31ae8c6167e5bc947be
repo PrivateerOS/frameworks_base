@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cf1e26d8_092392b0",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2755,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-02-06T05:26:08Z",
+      "side": 1,
+      "message": "If I\u0027m reading this correctly, then the handler passed in to the API functions is being used only to determine which thread to run the callback function on, and the handler isn\u0027t actually involved.\n\nIs this equivalent to what would happen if the callback code posted a runnable to that handler?\n\nIIRC posting a runnable to a handler doesn\u0027t actually involve the handler at all, it just generically posts it to the message loop, so the answer is yes, the two are equivalent. But it would be good to check.",
+      "range": {
+        "startLine": 2755,
+        "startChar": 12,
+        "endLine": 2755,
+        "endChar": 38
+      },
+      "revId": "96c453fdb4fd47741625d31ae8c6167e5bc947be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0514bdec_485081d0",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3049,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-02-06T05:26:08Z",
+      "side": 1,
+      "message": "Shouldn\u0027t these be onUnavailable instead of unavailable?",
+      "range": {
+        "startLine": 3049,
+        "startChar": 30,
+        "endLine": 3049,
+        "endChar": 41
+      },
+      "revId": "96c453fdb4fd47741625d31ae8c6167e5bc947be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
