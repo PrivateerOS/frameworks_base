@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5fc961f2_f3b67cb1",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2755,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-02-06T05:59:26Z",
+      "side": 1,
+      "message": "Yes that\u0027s my reasoning too. Handler seems to be the expected input type for running callbacks across visible APIs.\n\nThere are probably some opportunities for simplifying a bit how the callbacks are run, but that\u0027s independent of the API (if indeed then expected way of specifying a thread resource is Handler) and can be done after/before.\n\nIn practice handleMessage should probably be an instance method on ConnectivityManager, closed over by a Runnable.",
+      "parentUuid": "cf1e26d8_092392b0",
+      "range": {
+        "startLine": 2755,
+        "startChar": 12,
+        "endLine": 2755,
+        "endChar": 38
+      },
+      "revId": "96c453fdb4fd47741625d31ae8c6167e5bc947be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0514bdec_485081d0",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2017-02-06T05:26:08Z",
       "side": 1,
       "message": "Shouldn\u0027t these be onUnavailable instead of unavailable?",
+      "range": {
+        "startLine": 3049,
+        "startChar": 30,
+        "endLine": 3049,
+        "endChar": 41
+      },
+      "revId": "96c453fdb4fd47741625d31ae8c6167e5bc947be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "38355a75_cde91e6f",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3049,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-02-06T05:59:26Z",
+      "side": 1,
+      "message": "Yes, Etan is fixing this in another patch. Will fix here.",
+      "parentUuid": "0514bdec_485081d0",
       "range": {
         "startLine": 3049,
         "startChar": 30,
