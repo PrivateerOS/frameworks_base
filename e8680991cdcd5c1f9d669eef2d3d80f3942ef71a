@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "332d3235_fce2344a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1099044
+      },
+      "writtenOn": "2017-02-09T21:47:43Z",
+      "side": 1,
+      "message": "maybe note that we don\u0027t plan to remove the method, so apps compiled to use it will still continue to run.",
+      "range": {
+        "startLine": 11,
+        "startChar": 5,
+        "endLine": 11,
+        "endChar": 6
+      },
+      "revId": "e8680991cdcd5c1f9d669eef2d3d80f3942ef71a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
