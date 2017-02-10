@@ -879,7 +879,6 @@ public class CarrierConfigManager {
      * <item>com.google.android.carrierAPK/.CarrierSignalReceiverB:
      * android.intent.action.CARRIER_SIGNAL_PCO_VALUE
      * </item>
-     * @hide
      */
     public static final String KEY_CARRIER_APP_WAKE_SIGNAL_CONFIG_STRING_ARRAY =
             "carrier_app_wake_signal_config";
@@ -898,7 +897,6 @@ public class CarrierConfigManager {
      * <item>com.google.android.carrierAPK/.CarrierSignalReceiverB:
      * android.intent.action.CARRIER_SIGNAL_REQUEST_NETWORK_FAILED
      * </item>
-     * @hide
      */
     public static final String KEY_CARRIER_APP_NO_WAKE_SIGNAL_CONFIG_STRING_ARRAY =
             "carrier_app_no_wake_signal_config";
