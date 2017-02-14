@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "af6cef5c_93b071d7",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3897,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2017-02-14T14:22:31Z",
+      "side": 1,
+      "message": "if size \u003d 1, then this get is out of bounds",
+      "revId": "1ba6968ec4d91007e6cbfddf3c9e2b483904a8a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
