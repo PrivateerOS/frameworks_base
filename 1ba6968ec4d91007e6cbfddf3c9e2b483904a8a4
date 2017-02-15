@@ -16,6 +16,24 @@
       "revId": "1ba6968ec4d91007e6cbfddf3c9e2b483904a8a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e3d7bc39_a5d8382a",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3897,
+      "author": {
+        "id": 1103638
+      },
+      "writtenOn": "2017-02-15T01:13:51Z",
+      "side": 1,
+      "message": "if size \u003d 1,  after while（i --\u003e 0）the value of i will become to 0, will not out of bounds.\n\nstep 1:\nsize \u003d1, i \u003d 1;\nstep 2:\ni --\u003e0\nstep 3:\ni \u003d 0\nstep 4:\nmServices.get(0)",
+      "parentUuid": "af6cef5c_93b071d7",
+      "revId": "1ba6968ec4d91007e6cbfddf3c9e2b483904a8a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
