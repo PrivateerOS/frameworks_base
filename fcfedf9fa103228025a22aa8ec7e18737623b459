@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1239a3e8_e9e825d1",
+        "filename": "core/java/android/bluetooth/le/ScanResult.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1094328
+      },
+      "writtenOn": "2017-02-17T01:37:47Z",
+      "side": 1,
+      "message": "Can we add addr_type as well? See b/33211020",
+      "range": {
+        "startLine": 90,
+        "startChar": 0,
+        "endLine": 90,
+        "endChar": 4
+      },
+      "revId": "fcfedf9fa103228025a22aa8ec7e18737623b459",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
