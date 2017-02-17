@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8adb024b_81bc8775",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 373,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-02-17T00:22:08Z",
+      "side": 1,
+      "message": "Should we also protect this with a permission or indicate that only system ImCallServices can do this? This looks like it should be something that normal InCallServices can\u0027t do.",
+      "range": {
+        "startLine": 373,
+        "startChar": 31,
+        "endLine": 373,
+        "endChar": 66
+      },
+      "revId": "24e18336178f1f166c873dda880c531babf3017b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
