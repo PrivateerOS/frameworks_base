@@ -628,7 +628,7 @@ public class ApfTest extends AndroidTestCase {
         @Override
         void maybeStartFilter() {
             mHardwareAddress = MOCK_MAC_ADDR;
-            installNewProgramLocked();
+            installNewProgramLocked(null);
 
             // Create two sockets, "readSocket" and "mWriteSocket" and connect them together.
             FileDescriptor readSocket = new FileDescriptor();
