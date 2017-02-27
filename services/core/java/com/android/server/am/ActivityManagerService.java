@@ -374,6 +374,7 @@ import com.android.server.SystemServiceManager;
 import com.android.server.ThreadPriorityBooster;
 import com.android.server.UserspaceRebootLogger;
 import com.android.server.Watchdog;
+import com.android.server.am.BinderTransaction.BinderProcsInfo;
 import com.android.server.am.LowMemDetector.MemFactor;
 import com.android.server.appop.AppOpsService;
 import com.android.server.compat.PlatformCompat;
@@ -4229,6 +4230,19 @@ public class ActivityManagerService extends IActivityManager.Stub
         }
 
         return didSomething;
+    }
+
+    /**
+     * Get binder transaction information that is started from specified pid.
+     *
+     * Recursively get pids that are called from specified pid. Binder transaction string for log
+     * is also gotten.
+     * @param aStartPid Starting pid of getting binder transaction information.
+     * @return Binder transaction information
+     */
+    public static BinderProcsInfo getBinderTransactionInfo(int aStartPid) {
+        BinderTransaction binderTransaction = new BinderTransaction();
+        return binderTransaction.getInfo(aStartPid);
     }
 
     @GuardedBy("this")
@@ -8244,6 +8258,34 @@ public class ActivityManagerService extends IActivityManager.Stub
             final ApplicationErrorReport.CrashInfo crashInfo,
             @Nullable Float loadingProgress, @Nullable IncrementalMetrics incrementalMetrics,
             @Nullable UUID errorId) {
+        addErrorToDropBox(eventType, process, processName, activityShortComponentName,
+                parentShortComponentName, parentProcess, subject, report, dataFile, crashInfo,
+                loadingProgress, incrementalMetrics, errorId, null);
+    }
+
+    /**
+     * Write a description of an error (crash, WTF, ANR) to the drop box.
+     * @param eventType to include in the drop box tag ("crash", "wtf", etc.)
+     * @param process which caused the error, null means the system server
+     * @param activityShortComponentName which triggered the error, null if unknown
+     * @param parentShortComponentName activity related to the error, null if unknown
+     * @param parentProcess parent process
+     * @param subject line related to the error, null if absent
+     * @param report in long form describing the error, null if absent
+     * @param dataFile text file to include in the report, null if none
+     * @param crashInfo giving an application stack trace, null if absent
+     * @param loadingProgress the loading progress of an installed package, range in [0, 1].
+     * @param incrementalMetrics metrics for apps installed on Incremental.
+     * @param errorId a unique id to append to the dropbox headers.
+     * @param extraStrings lines to include in the report, null if none
+     */
+    public void addErrorToDropBox(String eventType,
+            ProcessRecord process, String processName, String activityShortComponentName,
+            String parentShortComponentName, ProcessRecord parentProcess,
+            String subject, final String report, final File dataFile,
+            final ApplicationErrorReport.CrashInfo crashInfo,
+            @Nullable Float loadingProgress, @Nullable IncrementalMetrics incrementalMetrics,
+            @Nullable UUID errorId, ArrayList<String> extraStrings) {
         // NOTE -- this must never acquire the ActivityManagerService lock,
         // otherwise the watchdog may be prevented from resetting the system.
 
@@ -8320,6 +8362,15 @@ public class ActivityManagerService extends IActivityManager.Stub
             }
         }
         sb.append("\n");
+
+        // Add extra strings to report.
+        if (extraStrings != null && !extraStrings.isEmpty()) {
+            for (String line: extraStrings) {
+                sb.append(line);
+                sb.append("\n");
+            }
+            sb.append("\n");
+        }
 
         // Do the rest in a worker thread to avoid blocking the caller on I/O
         // (After this point, we shouldn't access AMS internal data structures.)

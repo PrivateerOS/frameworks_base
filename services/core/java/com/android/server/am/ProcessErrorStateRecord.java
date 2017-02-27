@@ -49,6 +49,7 @@ import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.os.ProcessCpuTracker;
 import com.android.internal.util.FrameworkStatsLog;
 import com.android.server.MemoryPressureUtil;
+import com.android.server.am.BinderTransaction.BinderProcsInfo;
 import com.android.server.wm.WindowProcessController;
 
 import java.io.File;
@@ -236,6 +237,9 @@ class ProcessErrorStateRecord {
         final boolean isSilentAnr;
         final int pid = mApp.getPid();
         final UUID errorId;
+
+        BinderProcsInfo binderProcsInfo = ActivityManagerService.getBinderTransactionInfo(pid);
+
         synchronized (mService) {
             // PowerManager.reboot() can block for a long time, so ignore ANRs while shutting down.
             if (mService.mAtmInternal.isShuttingDown()) {
@@ -291,23 +295,25 @@ class ProcessErrorStateRecord {
                 }
                 if (parentPid != pid) firstPids.add(parentPid);
 
-                if (MY_PID != pid && MY_PID != parentPid) firstPids.add(MY_PID);
+                // Dump PIDs which are connected with the ANR process by binder.
+                for (Integer javaPid : binderProcsInfo.javaPids) {
+                    if (!firstPids.contains(javaPid)) {
+                        firstPids.add(javaPid);
+                    }
+                }
+
+                // Add system_server process to lastPids if it is not included in firstPids.
+                if (!firstPids.contains(MY_PID)) {
+                    lastPids.put(MY_PID, Boolean.TRUE);
+                }
 
                 final int ppid = parentPid;
                 mService.mProcessList.forEachLruProcessesLOSP(false, r -> {
                     if (r != null && r.getThread() != null) {
                         int myPid = r.getPid();
-                        if (myPid > 0 && myPid != pid && myPid != ppid && myPid != MY_PID) {
-                            if (r.isPersistent()) {
-                                firstPids.add(myPid);
-                                if (DEBUG_ANR) Slog.i(TAG, "Adding persistent proc: " + r);
-                            } else if (r.mServices.isTreatedLikeActivity()) {
-                                firstPids.add(myPid);
-                                if (DEBUG_ANR) Slog.i(TAG, "Adding likely IME: " + r);
-                            } else {
-                                lastPids.put(myPid, Boolean.TRUE);
-                                if (DEBUG_ANR) Slog.i(TAG, "Adding ANR proc: " + r);
-                            }
+                        if (myPid > 0 && !firstPids.contains(myPid)) {
+                            lastPids.put(myPid, Boolean.TRUE);
+                            if (DEBUG_ANR) Slog.i(TAG, "Adding ANR proc: " + r);
                         }
                     }
                 });
@@ -478,7 +484,8 @@ class ProcessErrorStateRecord {
                 ? (ProcessRecord) parentProcess.mOwner : null;
         mService.addErrorToDropBox("anr", mApp, mApp.processName, activityShortComponentName,
                 parentShortComponentName, parentPr, null, report.toString(), tracesFile,
-                null, new Float(loadingProgress), incrementalMetrics, errorId);
+                null, new Float(loadingProgress), incrementalMetrics, errorId,
+                binderProcsInfo != null ? binderProcsInfo.rawInfo : null);
 
         if (mApp.getWindowProcessController().appNotResponding(info.toString(),
                 () -> {

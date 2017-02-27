@@ -45,6 +45,7 @@ import com.android.internal.os.ProcessCpuTracker;
 import com.android.internal.os.ZygoteConnectionConstants;
 import com.android.internal.util.FrameworkStatsLog;
 import com.android.server.am.ActivityManagerService;
+import com.android.server.am.BinderTransaction.BinderProcsInfo;
 import com.android.server.am.TraceErrorLogger;
 import com.android.server.wm.SurfaceAnimationThread;
 
@@ -686,6 +687,15 @@ public class Watchdog {
             // point in time when the Watchdog happens as possible.
             FrameworkStatsLog.write(FrameworkStatsLog.SYSTEM_SERVER_WATCHDOG_OCCURRED, subject);
 
+            // Dump PIDs which are connected with system_server process by binder.
+            final BinderProcsInfo binderProcsInfo =
+                    ActivityManagerService.getBinderTransactionInfo(Process.myPid());
+            for (Integer pid : binderProcsInfo.javaPids) {
+                if (!pids.contains(pid)) {
+                    pids.add(pid);
+                }
+            }
+
             long anrTime = SystemClock.uptimeMillis();
             StringBuilder report = new StringBuilder();
             report.append(MemoryPressureUtil.currentPsiState());
@@ -718,7 +728,7 @@ public class Watchdog {
                             mActivity.addErrorToDropBox(
                                     "watchdog", null, "system_server", null, null, null,
                                     null, report.toString(), stack, null, null, null,
-                                    errorId);
+                                    errorId, binderProcsInfo.rawInfo);
                         }
                     }
                 };
