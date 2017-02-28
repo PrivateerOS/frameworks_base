@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "a9a78e43_3e476406",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2017-02-28T23:20:15Z",
+      "side": 1,
+      "message": "sgtm. added to https://android-review.googlesource.com/346285 and referenced that file here.",
+      "parentUuid": "e5e60035_cf9a0ff7",
+      "range": {
+        "startLine": 171,
+        "startChar": 7,
+        "endLine": 171,
+        "endChar": 27
+      },
+      "revId": "3051dc0be8766a7d5e07fe689827b5e49542ff49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e818acbc_7daf706f",
         "filename": "core/java/android/os/UpdateEngine.java",
         "patchSetId": 2
@@ -60,6 +84,30 @@
       "writtenOn": "2017-02-28T02:33:13Z",
       "side": 1,
       "message": "Probably mention that to rollback a finished update (as opposed to in-progress) see resetStatus().",
+      "range": {
+        "startLine": 194,
+        "startChar": 64,
+        "endLine": 194,
+        "endChar": 65
+      },
+      "revId": "3051dc0be8766a7d5e07fe689827b5e49542ff49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5612170d_5a63a218",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2017-02-28T23:20:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e818acbc_7daf706f",
       "range": {
         "startLine": 194,
         "startChar": 64,
