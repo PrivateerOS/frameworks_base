@@ -147,6 +147,9 @@ class BluetoothManagerService extends IBluetoothManager.Stub {
     private boolean mQuietEnable = false;
     private boolean mEnable;
 
+    // continue shutdown flag for when we are waiting on ble apps to unregister themselves
+    private boolean mShouldContinueTurningOff = false;
+
     /**
      * Used for tracking apps that enabled / disabled Bluetooth.
      */
@@ -633,8 +636,28 @@ class BluetoothManagerService extends IBluetoothManager.Stub {
         }
         int appCount = mBleApps.size();
         if (DBG) Slog.d(TAG, appCount + " registered Ble Apps");
+        // [NOTE][MSB]: In all of my testing mEnable is always false at this point
         if (appCount == 0 && mEnable) {
             disableBleScanMode();
+        }
+        if (appCount == 0 && mShouldContinueTurningOff) {
+            // Reset flag
+            mShouldContinueTurningOff = false;
+            // [NOTE][MSB]: b/34707848
+            //  Issue: service teardown is never continued/completed
+            //  Solution: hold flag, and switch on flag
+            //  Info:
+            //          When the adapter is toggled off; when there are BLE apps registered, a
+            //      request is sent to unregister all of the BLE apps.  Upon unregister each app
+            //      will call through to this function via a callback.  When this gets called if
+            //      the ble app count is 0, we can disable everything.  I am keeping track of the
+            //      flag so that we know explicitly where we are coming from.
+            //
+            // Call stack:
+            //  - BluetoothAdapter#enableBLE/disableBLE
+            //  - updateBleAppCount(...)
+            // Lets resend now
+            sendBrEdrDownCallback();
         }
         return appCount;
     }
@@ -691,7 +714,17 @@ class BluetoothManagerService extends IBluetoothManager.Stub {
             return;
         }
 
-        if (isBleAppPresent() == false) {
+
+        if (isBleAppPresent()) {
+            // Need to stay at BLE ON. Disconnect all Gatt connections
+            try {
+                // FLAG NEED TO CONTINUE SHUTDOWN
+                mShouldContinueTurningOff = true;
+                mBluetoothGatt.unregAll();
+            } catch (RemoteException e) {
+                Slog.e(TAG, "Unable to disconnect all apps.", e);
+            }
+        } else {
             try {
                 mBluetoothLock.readLock().lock();
                 if (mBluetooth != null) mBluetooth.onBrEdrDown();
@@ -700,14 +733,8 @@ class BluetoothManagerService extends IBluetoothManager.Stub {
             } finally {
                 mBluetoothLock.readLock().unlock();
             }
-        } else {
-            // Need to stay at BLE ON. Disconnect all Gatt connections
-            try {
-                mBluetoothGatt.unregAll();
-            } catch (RemoteException e) {
-                Slog.e(TAG, "Unable to disconnect all apps.", e);
-            }
         }
+
     }
 
     public boolean enableNoAutoConnect(String packageName)
