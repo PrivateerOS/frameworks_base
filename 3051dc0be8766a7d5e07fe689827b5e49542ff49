@@ -45,6 +45,30 @@
       "revId": "3051dc0be8766a7d5e07fe689827b5e49542ff49",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4b8b9967_486b48da",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2017-02-28T02:10:16Z",
+      "side": 1,
+      "message": "For the first TODO: yes. A possible case is that someone has pushed a bad package that may brick devices. We really want to withdraw that push, but not necessarily having a new one yet...\n\nFor the second TODO, we reset the bootable flag, as well as the update_engine internal state (which must have been saying UpdateStatusConstants.UPDATED_NEED_REBOOT). So maybe we should mention both?",
+      "parentUuid": "add466c0_e641be3e",
+      "range": {
+        "startLine": 235,
+        "startChar": 0,
+        "endLine": 236,
+        "endChar": 121
+      },
+      "revId": "3051dc0be8766a7d5e07fe689827b5e49542ff49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
