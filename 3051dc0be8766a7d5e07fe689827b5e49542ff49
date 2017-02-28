@@ -25,6 +25,76 @@
     },
     {
       "key": {
+        "uuid": "e5e60035_cf9a0ff7",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2017-02-28T02:33:13Z",
+      "side": 1,
+      "message": "No, we made this up with tbao@ for Android phones to extend some optional functionality but maintain compatibility... so the canonical documentation can be here \u003d). Would it make more sense to place this in the .h/.cc side?\n\nCode parsing it is https://android.googlesource.com/platform/system/update_engine/+/master/update_attempter_android.cc#107\n\nThe current list of constants is:\n\n  kPayloadPropertyFileSize[] \u003d \"FILE_SIZE\";\n  kPayloadPropertyFileHash[] \u003d \"FILE_HASH\";\n  kPayloadPropertyMetadataSize[] \u003d \"METADATA_SIZE\";\n  kPayloadPropertyMetadataHash[] \u003d \"METADATA_HASH\";\n  kPayloadPropertyAuthorization[] \u003d \"AUTHORIZATION\";\n  kPayloadPropertyUserAgent[] \u003d \"USER_AGENT\";\n  kPayloadPropertyPowerwash[] \u003d \"POWERWASH\";\n  kPayloadPropertyNetworkId[] \u003d \"NETWORK_ID\";\n\nPOWERWASH\u003d1\nwill powerwash the device after update.\n\nNETWORK_ID\u003d1234\nwill tie all sockets to that network service\n\nUSER_AGENT\u003dHola mundo\nwill send that as the user agent\n\nAUTHORIZATION\u003dsometoken\nwill send that as the \"Authorization: \" HTTP header.",
+      "parentUuid": "3602acc2_5e3f5395",
+      "range": {
+        "startLine": 171,
+        "startChar": 7,
+        "endLine": 171,
+        "endChar": 27
+      },
+      "revId": "3051dc0be8766a7d5e07fe689827b5e49542ff49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e818acbc_7daf706f",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2017-02-28T02:33:13Z",
+      "side": 1,
+      "message": "Probably mention that to rollback a finished update (as opposed to in-progress) see resetStatus().",
+      "range": {
+        "startLine": 194,
+        "startChar": 64,
+        "endLine": 194,
+        "endChar": 65
+      },
+      "revId": "3051dc0be8766a7d5e07fe689827b5e49542ff49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a630908e_2e3fcac7",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2017-02-28T02:33:13Z",
+      "side": 1,
+      "message": "Historically this was called \"resetStatus()\" (back in early ChromeOS days) because it basically resets the status from UPDATED_NEED_REBOOT back to IDLE discarding the \"pending reboot\" update (and changing back the boot flags accordingly). It fails if the status is not UPDATED_NEED_REBOOT.\n\nThis is different from \"cancel()\" because calling cancel is more a \"cancel the update right now because I need my CPU but don\u0027t do anything if you are done with it\". You could check the Status to figure out whether you want to cancel the update or not but that would be racy and it turns out the two cases are used in different flows (update retired vs. network switch).",
+      "range": {
+        "startLine": 231,
+        "startChar": 7,
+        "endLine": 231,
+        "endChar": 32
+      },
+      "revId": "3051dc0be8766a7d5e07fe689827b5e49542ff49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "add466c0_e641be3e",
         "filename": "core/java/android/os/UpdateEngine.java",
         "patchSetId": 2
