@@ -46,6 +46,30 @@
       "revId": "24e18336178f1f166c873dda880c531babf3017b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "64a5cb63_2bcf0835",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 373,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-01T20:32:12Z",
+      "side": 1,
+      "message": "That\u0027s a good idea; I\u0027ll do that in my next round of work if that\u0027s okay.",
+      "parentUuid": "8adb024b_81bc8775",
+      "range": {
+        "startLine": 373,
+        "startChar": 31,
+        "endLine": 373,
+        "endChar": 66
+      },
+      "revId": "24e18336178f1f166c873dda880c531babf3017b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
