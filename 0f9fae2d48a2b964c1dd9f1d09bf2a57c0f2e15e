@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "d17aa6ec_6191a163",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2940,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-02T04:40:45Z",
+      "side": 1,
+      "message": "Could you add this to the method below too ?",
+      "range": {
+        "startLine": 2938,
+        "startChar": 93,
+        "endLine": 2940,
+        "endChar": 69
+      },
+      "revId": "0f9fae2d48a2b964c1dd9f1d09bf2a57c0f2e15e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "648c96a7_a70f4393",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 1
