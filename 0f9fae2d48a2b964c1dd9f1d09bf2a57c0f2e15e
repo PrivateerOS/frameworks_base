@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "648c96a7_a70f4393",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3047,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-02T04:35:25Z",
+      "side": 1,
+      "message": "Wouldn\u0027t it be clearer to recall requestNetwork(request, timeoutMs, networkCallback) ?",
+      "range": {
+        "startLine": 3043,
+        "startChar": 8,
+        "endLine": 3047,
+        "endChar": 93
+      },
+      "revId": "0f9fae2d48a2b964c1dd9f1d09bf2a57c0f2e15e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "307c9b6d_3038550b",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3083,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-02T04:35:25Z",
+      "side": 1,
+      "message": "Not in very wide use, but we also have Preconditions for this kind of validation: https://cs.corp.google.com/android/frameworks/base/core/java/com/android/internal/util/Preconditions.java?rcl\u003d9c47358b2c45e606b757fdab6024af8d76b0cea4\u0026l\u003d229",
+      "range": {
+        "startLine": 3081,
+        "startChar": 0,
+        "endLine": 3083,
+        "endChar": 9
+      },
+      "revId": "0f9fae2d48a2b964c1dd9f1d09bf2a57c0f2e15e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "685bee30_e6473469",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3110,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-02T04:35:25Z",
+      "side": 1,
+      "message": "I will unhide this method together with the other methods taking a Handler arg that I recently added.",
+      "range": {
+        "startLine": 3110,
+        "startChar": 7,
+        "endLine": 3110,
+        "endChar": 12
+      },
+      "revId": "0f9fae2d48a2b964c1dd9f1d09bf2a57c0f2e15e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
