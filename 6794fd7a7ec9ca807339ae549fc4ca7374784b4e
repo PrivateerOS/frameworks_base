@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d681621f_d539aadc",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3061,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-03-02T16:00:08Z",
+      "side": 1,
+      "message": "I find this sentence a little too long. Perhaps replace \"- though there is no error in unregistering\" with \". Unregistering a request that timed out is not an error.\"",
+      "range": {
+        "startLine": 3061,
+        "startChar": 74,
+        "endLine": 3061,
+        "endChar": 83
+      },
+      "revId": "6794fd7a7ec9ca807339ae549fc4ca7374784b4e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
