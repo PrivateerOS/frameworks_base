@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7a6c5fd6_9d5b6aa7",
+        "filename": "wifi/java/android/net/wifi/aware/DiscoverySession.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1081399
+      },
+      "writtenOn": "2017-03-07T23:12:26Z",
+      "side": 1,
+      "message": "Consider dropping the else, and just moving the remainder of the function up one level.\n\n(Functionally equivalent; I just find less nesting easier to read.)",
+      "range": {
+        "startLine": 349,
+        "startChar": 10,
+        "endLine": 349,
+        "endChar": 16
+      },
+      "revId": "fdceb6d9fded8ef7a7febddd3374420fbdaaf6cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
