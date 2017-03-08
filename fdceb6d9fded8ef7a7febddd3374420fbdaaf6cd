@@ -22,6 +22,30 @@
       "revId": "fdceb6d9fded8ef7a7febddd3374420fbdaaf6cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "53a83ae3_8839855b",
+        "filename": "wifi/java/android/net/wifi/aware/DiscoverySession.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2017-03-08T03:21:38Z",
+      "side": 1,
+      "message": "Totally agree with you (and it\u0027s my normal style - early termination - not sure why this file is screwed up). Updated throughout this file.",
+      "parentUuid": "7a6c5fd6_9d5b6aa7",
+      "range": {
+        "startLine": 349,
+        "startChar": 10,
+        "endLine": 349,
+        "endChar": 16
+      },
+      "revId": "fdceb6d9fded8ef7a7febddd3374420fbdaaf6cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
