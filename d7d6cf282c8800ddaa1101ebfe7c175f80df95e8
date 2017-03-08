@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d881cff4_3087ba5b",
+        "filename": "services/core/java/com/android/server/notification/ManagedServices.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 712,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-08T05:57:50Z",
+      "side": 1,
+      "message": "Could you put back this on the same line ? Thanks",
+      "range": {
+        "startLine": 711,
+        "startChar": 15,
+        "endLine": 712,
+        "endChar": 41
+      },
+      "revId": "d7d6cf282c8800ddaa1101ebfe7c175f80df95e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2373d120_a2c95c04",
+        "filename": "services/core/java/com/android/server/notification/ManagedServices.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-08T05:57:50Z",
+      "side": 1,
+      "message": "Just checking: should this only happen if unbind is successful ?\n\nIt looks like this should always happen after removeServiceLocked(i) returns (i.e this patch is correct). I just want to be sure.",
+      "range": {
+        "startLine": 723,
+        "startChar": 16,
+        "endLine": 723,
+        "endChar": 21
+      },
+      "revId": "d7d6cf282c8800ddaa1101ebfe7c175f80df95e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c9c8fdbf_6496375e",
+        "filename": "services/core/java/com/android/server/notification/ManagedServices.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 743,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-08T05:57:50Z",
+      "side": 1,
+      "message": "Consider: return removeServiceLocked(i) here, returning null at the end, and removing serviceInfo.",
+      "range": {
+        "startLine": 743,
+        "startChar": 20,
+        "endLine": 743,
+        "endChar": 57
+      },
+      "revId": "d7d6cf282c8800ddaa1101ebfe7c175f80df95e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66fcf6da_dc13ae0a",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3900,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-08T05:57:50Z",
+      "side": 1,
+      "message": "This is horrible.\n\nCould you change this to \"while (i-- \u003e 0)\"\n\nor the more readable:\n\nfor (int i \u003d mService.size() - 1; i \u003e\u003d 0; i--)",
+      "range": {
+        "startLine": 3900,
+        "startChar": 23,
+        "endLine": 3900,
+        "endChar": 30
+      },
+      "revId": "d7d6cf282c8800ddaa1101ebfe7c175f80df95e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
