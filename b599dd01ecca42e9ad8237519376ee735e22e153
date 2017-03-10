@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b3c420a7_74cd56ec",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3305,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2017-03-10T18:42:37Z",
+      "side": 1,
+      "message": "There are a number of apps that use this API. It should be deprecated and a new one added with p2.",
+      "revId": "b599dd01ecca42e9ad8237519376ee735e22e153",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
