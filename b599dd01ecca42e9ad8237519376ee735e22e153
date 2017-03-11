@@ -16,6 +16,24 @@
       "revId": "b599dd01ecca42e9ad8237519376ee735e22e153",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "03e1590b_2ef53514",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3305,
+      "author": {
+        "id": 1134734
+      },
+      "writtenOn": "2017-03-11T01:42:43Z",
+      "side": 1,
+      "message": "since the deprecated iccOpenLogicalChannel(String AID) calls a nonexisting function, is it fine if I simply call the new API with the default byte 0x00 value?\n\niccOpenLogicalChannel(getSubId(), AID, byte (0x00))",
+      "parentUuid": "b3c420a7_74cd56ec",
+      "revId": "b599dd01ecca42e9ad8237519376ee735e22e153",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
