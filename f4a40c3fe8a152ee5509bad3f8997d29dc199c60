@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3d5cdf73_eea9109a",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3471,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2017-03-12T20:51:58Z",
+      "side": 1,
+      "message": "this is ok as long as the behavior is going to be the same as earlier when API didn\u0027t have p2 as a parameter.",
+      "range": {
+        "startLine": 3471,
+        "startChar": 54,
+        "endLine": 3471,
+        "endChar": 65
+      },
+      "revId": "f4a40c3fe8a152ee5509bad3f8997d29dc199c60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
