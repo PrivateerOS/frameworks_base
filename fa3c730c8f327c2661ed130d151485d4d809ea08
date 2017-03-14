@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1e6c24f1_88abeb14",
+        "filename": "services/net/java/android/net/util/NetdService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-03-14T09:02:42Z",
+      "side": 1,
+      "message": "comment that INetd should never be cached outside of this interface?",
+      "revId": "fa3c730c8f327c2661ed130d151485d4d809ea08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
