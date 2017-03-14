@@ -16,6 +16,29 @@
       "revId": "fa3c730c8f327c2661ed130d151485d4d809ea08",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3f409b8b_99cf2e01",
+        "filename": "services/net/java/android/net/util/NetdService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-03-14T09:04:02Z",
+      "side": 1,
+      "message": "Should this live somewhere else, such as NetworkManagementService or IpManager?",
+      "range": {
+        "startLine": 97,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 5
+      },
+      "revId": "fa3c730c8f327c2661ed130d151485d4d809ea08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
