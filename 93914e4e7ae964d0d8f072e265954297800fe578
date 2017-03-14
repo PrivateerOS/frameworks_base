@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4df340c9_088ce67b",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-03-14T00:05:10Z",
+      "side": 1,
+      "message": "needs re-positioning based on the review comments of 351570",
+      "range": {
+        "startLine": 204,
+        "startChar": 5,
+        "endLine": 232,
+        "endChar": 84
+      },
+      "revId": "93914e4e7ae964d0d8f072e265954297800fe578",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
