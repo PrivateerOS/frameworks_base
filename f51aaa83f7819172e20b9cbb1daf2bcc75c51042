@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "d28cf247_b3e3f478",
+        "filename": "services/net/java/android/net/util/NetdService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-03-15T05:13:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4b56e97b_b0116fa8",
+      "revId": "f51aaa83f7819172e20b9cbb1daf2bcc75c51042",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8e2d8e7b_900dcbea",
         "filename": "services/net/java/android/net/util/NetdService.java",
         "patchSetId": 3
@@ -30,6 +48,24 @@
       "writtenOn": "2017-03-15T03:10:41Z",
       "side": 1,
       "message": "communicating?",
+      "revId": "f51aaa83f7819172e20b9cbb1daf2bcc75c51042",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d777b209_8fe06475",
+        "filename": "services/net/java/android/net/util/NetdService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-03-15T05:13:01Z",
+      "side": 1,
+      "message": "D\u0027oh-ne.",
+      "parentUuid": "8e2d8e7b_900dcbea",
       "revId": "f51aaa83f7819172e20b9cbb1daf2bcc75c51042",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
