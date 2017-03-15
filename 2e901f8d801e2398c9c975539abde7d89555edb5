@@ -2,6 +2,167 @@
   "comments": [
     {
       "key": {
+        "uuid": "2a9cddde_301419b3",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-15T21:52:19Z",
+      "side": 1,
+      "message": "ImsReasonInfo is CODE_LOCAL_ILLEGAL_ARGUMENT.  Should we keep the LOCAL part?",
+      "range": {
+        "startLine": 236,
+        "startChar": 28,
+        "endLine": 236,
+        "endChar": 44
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5d6bcd77_fc199dab",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-15T21:52:19Z",
+      "side": 1,
+      "message": "ImsReasonInfo is CODE_LOCAL_ILLEGAL_STATE.  Should we keep the LOCAL part?",
+      "range": {
+        "startLine": 238,
+        "startChar": 28,
+        "endLine": 238,
+        "endChar": 41
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0cf1f132_f226a608",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-15T21:52:19Z",
+      "side": 1,
+      "message": "Should we keep the LOCAL part (similar to ImsReasonInfo)?",
+      "range": {
+        "startLine": 240,
+        "startChar": 28,
+        "endLine": 240,
+        "endChar": 42
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b9bf2417_adb84a67",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-15T21:52:19Z",
+      "side": 1,
+      "message": "Should we keep the \"LOCAL\" prefix similar to in ImsReasonInfo?",
+      "range": {
+        "startLine": 244,
+        "startChar": 28,
+        "endLine": 244,
+        "endChar": 43
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "60d202fb_7cbcb223",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-15T21:52:19Z",
+      "side": 1,
+      "message": "I\u0027m curious, the ImsReasonInfo version of this (and some others) is LOCAL_CALL_EXCEEDED; does it make sense to call this one LOCAL_CALL_EXCEEDED as well? \n\nThis is especially confusing when you consider MAXIMUM_NUMBER_OF_CALLS_REACHED, which is used for multi-endpoint.\n\nSuggest: MAX_LOCAL_CALLS_EXCEEDED for this one?",
+      "range": {
+        "startLine": 264,
+        "startChar": 28,
+        "endLine": 264,
+        "endChar": 41
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7cef7f03_806dfd3d",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-15T21:52:19Z",
+      "side": 1,
+      "message": "We have \"non-precise\" versions of these; any reason we\u0027re adding the \"precise\" equivalent here?",
+      "range": {
+        "startLine": 401,
+        "startChar": 4,
+        "endLine": 411,
+        "endChar": 84
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ca99947_0ebdde7d",
+        "filename": "telephony/java/com/android/ims/ImsReasonInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-15T21:52:19Z",
+      "side": 1,
+      "message": "PreciseDisconnectCause uses NO_PENDING_CALL without the word local.\n\nSuggest for PreciseDisconnectCause: NO_PENDING_INCOMING_CALL \nSuggest for ImsReasonInfo: CODE_NO_PENDING_INCOMING_CALL",
+      "range": {
+        "startLine": 47,
+        "startChar": 28,
+        "endLine": 47,
+        "endChar": 54
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f94a4021_3a8f99bb",
         "filename": "telephony/java/com/android/ims/ImsReasonInfo.java",
         "patchSetId": 2
