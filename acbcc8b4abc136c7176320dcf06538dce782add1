@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9f529f15_181b21ee",
+        "filename": "services/net/java/android/net/util/NetdService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-03-15T05:45:46Z",
+      "side": 1,
+      "message": "True! Done.",
+      "parentUuid": "8404bbdb_a669edd1",
+      "range": {
+        "startLine": 86,
+        "startChar": 12,
+        "endLine": 86,
+        "endChar": 78
+      },
+      "revId": "acbcc8b4abc136c7176320dcf06538dce782add1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b14983dd_61983029",
         "filename": "services/net/java/android/net/util/NetdService.java",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2017-03-15T05:28:53Z",
       "side": 1,
       "message": "Shouldn\u0027t this maxTimeoutMs parameter apply to the total aggregated sleep time at the function level, not at the loop iteration level ?\n\nAt the moment if a positive maxTimeoutMs is specified, the loop still runs until a non-null INetd returns.\n\nAn alternative might be to manage maxTimeoutMs outside of the loop:\n\nif (maxTimeoutMs \u003d\u003d 0) {\n  return getInstance();\n} \n\nlong stop \u003d  SystemClock.elapsed() + maxTimeoutMs;\n(maxTimeoutMs \u003c 0) {\n  stop \u003d Long.MAX_VALUE;\n}\nwhile(SystemClock.elapsed() \u003c stop) {\n  .. same as before but without maxTimeousMs management\n}",
+      "range": {
+        "startLine": 87,
+        "startChar": 12,
+        "endLine": 87,
+        "endChar": 80
+      },
+      "revId": "acbcc8b4abc136c7176320dcf06538dce782add1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1dd062e6_8500c23d",
+        "filename": "services/net/java/android/net/util/NetdService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-03-15T05:45:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b14983dd_61983029",
       "range": {
         "startLine": 87,
         "startChar": 12,
