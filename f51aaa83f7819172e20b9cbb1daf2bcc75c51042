@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4b56e97b_b0116fa8",
+        "filename": "services/net/java/android/net/util/NetdService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-03-15T03:10:41Z",
+      "side": 1,
+      "message": "i is unused now. consider: while (true)",
+      "revId": "f51aaa83f7819172e20b9cbb1daf2bcc75c51042",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8e2d8e7b_900dcbea",
+        "filename": "services/net/java/android/net/util/NetdService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-03-15T03:10:41Z",
+      "side": 1,
+      "message": "communicating?",
+      "revId": "f51aaa83f7819172e20b9cbb1daf2bcc75c51042",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
