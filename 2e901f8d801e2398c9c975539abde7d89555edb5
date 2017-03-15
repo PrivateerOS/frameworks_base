@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "dd53f734_9710b1f1",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-03-15T23:52:39Z",
+      "side": 1,
+      "message": "We don\u0027t have a remote version so just ignored LOCAL. Let me know if you want to add it back",
+      "parentUuid": "2a9cddde_301419b3",
+      "range": {
+        "startLine": 236,
+        "startChar": 28,
+        "endLine": 236,
+        "endChar": 44
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5d6bcd77_fc199dab",
         "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
         "patchSetId": 2
@@ -117,6 +141,30 @@
     },
     {
       "key": {
+        "uuid": "3faa15d0_48ce8ea8",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-03-15T23:52:39Z",
+      "side": 1,
+      "message": "Ok, i will change it",
+      "parentUuid": "60d202fb_7cbcb223",
+      "range": {
+        "startLine": 264,
+        "startChar": 28,
+        "endLine": 264,
+        "endChar": 41
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7cef7f03_806dfd3d",
         "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
         "patchSetId": 2
@@ -128,6 +176,30 @@
       "writtenOn": "2017-03-15T21:52:19Z",
       "side": 1,
       "message": "We have \"non-precise\" versions of these; any reason we\u0027re adding the \"precise\" equivalent here?",
+      "range": {
+        "startLine": 401,
+        "startChar": 4,
+        "endLine": 411,
+        "endChar": 84
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "af9668da_f16a1cd0",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-03-15T23:52:39Z",
+      "side": 1,
+      "message": "I think precise is superset and should have all the causes.. Ex. NORMAL, BUSY, UNOBTAINABLE_NUMBER ... are present in both Precise and non-precise. Pls let me know what do you suggest?",
+      "parentUuid": "7cef7f03_806dfd3d",
       "range": {
         "startLine": 401,
         "startChar": 4,
