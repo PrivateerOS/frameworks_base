@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "90791d2a_421653b8",
+        "filename": "services/net/java/android/net/util/NetdService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-16T02:42:04Z",
+      "side": 1,
+      "message": "Where you wished Java had varargs min/max functions.",
+      "range": {
+        "startLine": 94,
+        "startChar": 12,
+        "endLine": 95,
+        "endChar": 55
+      },
+      "revId": "af39244a34f4449c12a5f925222c9bc8d8049320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
