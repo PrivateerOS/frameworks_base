@@ -235,6 +235,30 @@
     },
     {
       "key": {
+        "uuid": "5ae2fcd2_1cb52fc2",
+        "filename": "telephony/java/com/android/ims/ImsReasonInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-03-16T00:01:09Z",
+      "side": 1,
+      "message": "ok, hope this renaming will not cause any issues to 3rd apps who may be using it ?",
+      "parentUuid": "3ca99947_0ebdde7d",
+      "range": {
+        "startLine": 47,
+        "startChar": 28,
+        "endLine": 47,
+        "endChar": 54
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f94a4021_3a8f99bb",
         "filename": "telephony/java/com/android/ims/ImsReasonInfo.java",
         "patchSetId": 2
