@@ -212,6 +212,30 @@
     },
     {
       "key": {
+        "uuid": "81c045e5_0216c587",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-16T18:13:24Z",
+      "side": 1,
+      "message": "Hmm, true enough; we do remap from more specific reasons to the less specific ones.  I\u0027d say leave it as is then.",
+      "parentUuid": "af9668da_f16a1cd0",
+      "range": {
+        "startLine": 401,
+        "startChar": 4,
+        "endLine": 411,
+        "endChar": 84
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5578caea_28c720f1",
         "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
         "patchSetId": 2
@@ -282,6 +306,30 @@
       "side": 1,
       "message": "ok, hope this renaming will not cause any issues to 3rd apps who may be using it ?",
       "parentUuid": "3ca99947_0ebdde7d",
+      "range": {
+        "startLine": 47,
+        "startChar": 28,
+        "endLine": 47,
+        "endChar": 54
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e790399_feb99c8c",
+        "filename": "telephony/java/com/android/ims/ImsReasonInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-16T18:13:24Z",
+      "side": 1,
+      "message": "Its a private API, but I guess it could break the vendor code.  I guess just keep it the same; not sure if the precise code should include the word local or not; that was a general question I had.",
+      "parentUuid": "5ae2fcd2_1cb52fc2",
       "range": {
         "startLine": 47,
         "startChar": 28,
