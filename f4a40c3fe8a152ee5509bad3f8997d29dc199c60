@@ -22,6 +22,30 @@
       "revId": "f4a40c3fe8a152ee5509bad3f8997d29dc199c60",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e5d9a012_aee66750",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3471,
+      "author": {
+        "id": 1134734
+      },
+      "writtenOn": "2017-03-16T23:41:14Z",
+      "side": 1,
+      "message": "Checked with internally and sending the default value 0x00 is not correct as lower layers would determine the correct p2 value when the API did not have p2 as a parameter. Instead, support will be added QCRIL to ignore the p2 value if -1 is sent down. Changing the type to int in order to support the new value.",
+      "parentUuid": "3d5cdf73_eea9109a",
+      "range": {
+        "startLine": 3471,
+        "startChar": 54,
+        "endLine": 3471,
+        "endChar": 65
+      },
+      "revId": "f4a40c3fe8a152ee5509bad3f8997d29dc199c60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
