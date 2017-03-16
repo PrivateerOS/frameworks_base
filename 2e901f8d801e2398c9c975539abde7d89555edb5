@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "0a52afe5_8fe7e403",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-03-16T18:29:47Z",
+      "side": 1,
+      "message": "Adding the CODE_ prefix to keep it aligned with ImsReasonInfo",
+      "parentUuid": "dd53f734_9710b1f1",
+      "range": {
+        "startLine": 236,
+        "startChar": 28,
+        "endLine": 236,
+        "endChar": 44
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5d6bcd77_fc199dab",
         "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
         "patchSetId": 2
@@ -60,6 +84,30 @@
       "writtenOn": "2017-03-15T21:52:19Z",
       "side": 1,
       "message": "ImsReasonInfo is CODE_LOCAL_ILLEGAL_STATE.  Should we keep the LOCAL part?",
+      "range": {
+        "startLine": 238,
+        "startChar": 28,
+        "endLine": 238,
+        "endChar": 41
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ee27ac36_a5b54012",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-03-16T18:29:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5d6bcd77_fc199dab",
       "range": {
         "startLine": 238,
         "startChar": 28,
@@ -95,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "17f8129c_5dfba31d",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-03-16T18:29:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0cf1f132_f226a608",
+      "range": {
+        "startLine": 240,
+        "startChar": 28,
+        "endLine": 240,
+        "endChar": 42
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b9bf2417_adb84a67",
         "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
         "patchSetId": 2
@@ -106,6 +178,30 @@
       "writtenOn": "2017-03-15T21:52:19Z",
       "side": 1,
       "message": "Should we keep the \"LOCAL\" prefix similar to in ImsReasonInfo?",
+      "range": {
+        "startLine": 244,
+        "startChar": 28,
+        "endLine": 244,
+        "endChar": 43
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "03aaf3d6_9d382be5",
+        "filename": "telephony/java/android/telephony/PreciseDisconnectCause.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-03-16T18:29:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b9bf2417_adb84a67",
       "range": {
         "startLine": 244,
         "startChar": 28,
@@ -342,6 +438,30 @@
     },
     {
       "key": {
+        "uuid": "db7de134_f6c97ad5",
+        "filename": "telephony/java/com/android/ims/ImsReasonInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-03-16T18:29:47Z",
+      "side": 1,
+      "message": "Totally agree with you to keep CODE just to align.. I made the changes",
+      "parentUuid": "0e790399_feb99c8c",
+      "range": {
+        "startLine": 47,
+        "startChar": 28,
+        "endLine": 47,
+        "endChar": 54
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f94a4021_3a8f99bb",
         "filename": "telephony/java/com/android/ims/ImsReasonInfo.java",
         "patchSetId": 2
@@ -377,6 +497,30 @@
       "side": 1,
       "message": "Ok",
       "parentUuid": "f94a4021_3a8f99bb",
+      "range": {
+        "startLine": 365,
+        "startChar": 28,
+        "endLine": 365,
+        "endChar": 39
+      },
+      "revId": "2e901f8d801e2398c9c975539abde7d89555edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fdf8d9ff_a597b6dc",
+        "filename": "telephony/java/com/android/ims/ImsReasonInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-03-16T18:29:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a5f61afb_18b834ff",
       "range": {
         "startLine": 365,
         "startChar": 28,
