@@ -162,6 +162,7 @@ public abstract class KeyguardAbsKeyInputView extends LinearLayout
         if (matched) {
             mCallback.reportUnlockAttempt(userId, true, 0);
             if (dismissKeyguard) {
+                mLockPatternUtils.getLockoutAttemptDeadline(userId);
                 mDismissing = true;
                 mCallback.dismiss(true);
             }

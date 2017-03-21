@@ -275,6 +275,7 @@ public class KeyguardPatternView extends LinearLayout implements KeyguardSecurit
             if (matched) {
                 mCallback.reportUnlockAttempt(userId, true, 0);
                 if (dismissKeyguard) {
+                    mLockPatternUtils.getLockoutAttemptDeadline(userId);
                     mLockPatternView.setDisplayMode(LockPatternView.DisplayMode.Correct);
                     mCallback.dismiss(true);
                 }
