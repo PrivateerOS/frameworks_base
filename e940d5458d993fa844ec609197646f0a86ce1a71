@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7ce212ec_16a40a51",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2868,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-03-22T09:38:11Z",
+      "side": 0,
+      "message": "I think we should keep the originally intended 1:1 semantics.\n\nI think we just need to:\n\n    (a) on unregister:\n         - callback.networkRequest \u003d null (so it can be immediately reused)\n         - sCallbacks.put(request, null), to act as a tombstone\n\n    (b) subsequent callbacks that arrive for a tombstoned request are silently dropped\n\n    (c) when the release for a tombstoned request finally arrives, remove it from sCallbacks.\n\nI think if we just do that we get 1:1 (on which I feel we are right to insist) and we get immediately callback object reuse (which ought to be reasonable for apps to do).",
+      "range": {
+        "startLine": 2868,
+        "startChar": 16,
+        "endLine": 2868,
+        "endChar": 49
+      },
+      "revId": "e940d5458d993fa844ec609197646f0a86ce1a71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
