@@ -143,6 +143,14 @@ public class RuntimeInit {
         Thread.setDefaultUncaughtExceptionHandler(new KillApplicationHandler());
 
         /*
+         * Default the timezone property to GMT if not set.
+         */
+        String timezoneProperty =  SystemProperties.get("persist.sys.timezone");
+        if (timezoneProperty == null || timezoneProperty.isEmpty()) {
+            SystemProperties.set("persist.sys.timezone", "GMT");
+        }
+
+        /*
          * Install a TimezoneGetter subclass for ZoneInfo.db
          */
         TimezoneGetter.setInstance(new TimezoneGetter() {
