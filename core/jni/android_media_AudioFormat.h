@@ -33,6 +33,7 @@
 #define ENCODING_AAC_HE_V2      12
 #define ENCODING_IEC61937       13
 #define ENCODING_DOLBY_TRUEHD   14
+#define ENCODING_E_AC3_JOC      15
 
 #define ENCODING_INVALID    0
 #define ENCODING_DEFAULT    1
@@ -55,6 +56,8 @@ static inline audio_format_t audioFormatToNative(int audioFormat)
         return AUDIO_FORMAT_AC3;
     case ENCODING_E_AC3:
         return AUDIO_FORMAT_E_AC3;
+    case ENCODING_E_AC3_JOC:
+        return AUDIO_FORMAT_E_AC3_JOC;
     case ENCODING_DTS:
         return AUDIO_FORMAT_DTS;
     case ENCODING_DTS_HD:
@@ -98,6 +101,8 @@ static inline int audioFormatFromNative(audio_format_t nativeFormat)
         return ENCODING_AC3;
     case AUDIO_FORMAT_E_AC3:
         return ENCODING_E_AC3;
+    case AUDIO_FORMAT_E_AC3_JOC:
+        return ENCODING_E_AC3_JOC;
     case AUDIO_FORMAT_DTS:
         return ENCODING_DTS;
     case AUDIO_FORMAT_DTS_HD:
