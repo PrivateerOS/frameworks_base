@@ -20,7 +20,6 @@ import android.annotation.Nullable;
 import android.annotation.SdkConstant;
 import android.annotation.SdkConstant.SdkConstantType;
 import android.annotation.SystemApi;
-import android.bluetooth.BluetoothAdapter;
 import android.content.Context;
 import android.content.pm.ParceledListSlice;
 import android.net.ConnectivityManager;
@@ -45,10 +44,12 @@ import com.android.internal.util.AsyncChannel;
 import com.android.internal.util.Protocol;
 import com.android.server.net.NetworkPinner;
 
+import dalvik.system.CloseGuard;
+
 import java.net.InetAddress;
+import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.CountDownLatch;
-import java.util.Collections;
 
 /**
  * This class provides the primary API for managing all aspects of Wi-Fi
@@ -1751,6 +1752,73 @@ public class WifiManager {
     }
 
     /**
+     * Starts a local only hotspot that applications can use to share files between co-located
+     * devices connected to the created WiFi hotspot.  The network created by this method will not
+     * have Internet access.  The devices connected will be able to communicate amongst themselves.
+     *
+     * Each call to this method will register the caller for updates pertaining to their
+     * LocalOnlyHotspot request.  If the LocalOnlyHotspot request is successful, the caller will be
+     * notified via the LocalOnlyHotspotCallback.onStarted method.  This method will supply the
+     * requestor with a LocalOnlyHotspotReservation that contains a WifiConfiguration with the SSID,
+     * security type and credentials needed to connect to the hotspot.  Communicating this
+     * information is up to the application.  If the Local Only Hotspot cannot be created, the
+     * callback's onFailed method will be called.  This will be called if there is an underlying
+     * issue with starting the hotspot or if there is an incompatible operating mode.  For example,
+     * if the user is currently using Wifi Tethering to provide an upstream to another device,
+     * LocalOnlyHotspot will not start due to an incompatible mode.
+     *
+     * Internally, requests will be tracked to prevent the hotspot from being torn down while apps
+     * are still using it.  The application will call stopLocalOnlyHotspot when it is finished.  If
+     * the application was the final user of the hotspot, it will be torn down completely.
+     *
+     * Applications should be aware that the user may also stop the local only hotspot through the
+     * Settings UI, it is not guaranteed to stay up as long as there is a requesting application.
+     * The requestors will be notified of this case via the onStopped method in the callback.
+     * Applications should also be aware that this network will be shared with other applications.
+     * Applications are responsible for protecting their data on this network (e.g., TLS).
+     *
+     * @hide
+     */
+    public void startLocalOnlyHotspot(LocalOnlyHotspotCallback callback) {
+        try {
+            WifiConfiguration config = mService.startLocalOnlyHotspot();
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
+    /**
+     *  Stops a local only hotspot when there are no remaining applications using it.  This method
+     *  is used by WifiManager to release LocalOnlyHotspotReservations held by calling applications
+     *  and removes the internal tracking for the hotspot request.  When all requesting
+     *  applications are finished using the hotspot, it will be stopped and WiFi will return to the
+     *  previous operational mode.
+     *
+     *  This method should not be called by applications.
+     *
+     *  @hide
+     */
+    public void stopLocalOnlyHotspot() {
+        try {
+            mService.stopLocalOnlyHotspot();
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
+    /**
+     * Allow callers to watch LocalOnlyHotspot state changes.  The registered callers will receive
+     * the onStarted and onStopped callbacks.
+     *
+     * @param observer LocalOnlyHotspotObserver callback.
+     *
+     * @hide
+     */
+    public void watchLocalOnlyHotspot(LocalOnlyHotspotObserver observer) {
+        throw new UnsupportedOperationException("LocalOnlyHotspot is still in development");
+    }
+
+    /**
      * Gets the Wi-Fi enabled state.
      * @return One of {@link #WIFI_AP_STATE_DISABLED},
      *         {@link #WIFI_AP_STATE_DISABLING}, {@link #WIFI_AP_STATE_ENABLED},
@@ -2004,6 +2072,145 @@ public class WifiManager {
          * {@link #ERROR}, {@link #IN_PROGRESS} or {@link #BUSY}
          */
         public void onFailure(int reason);
+    }
+
+    /**
+     * LocalOnlyHotspotReservation that contains the WifiConfiguration for the active
+     * LocalOnlyHotspot and is AutoCloseable to clean up LocalOnlyHotspot requests.
+     *
+     * Applications requesting LocalOnlyHotspot for sharing will receive an instance of the
+     * LocalOnlyHotspotReservation in the LocalOnlyHotspotCallback.onStarted call.  This reservation
+     * contains the relevant WifiConfiguration and also implements AutoCloseable.  When an
+     * application is done with the LocalOnlyHotspot, they should call close().  If the
+     * LocalOnlyHotspot is stopped due to a user triggered mode change, applications will be
+     * notified via the onStopped callback.  In this case, the close() call is not needed.
+     *
+     * @hide
+     */
+    public class LocalOnlyHotspotReservation implements AutoCloseable {
+
+        private final CloseGuard mCloseGuard = CloseGuard.get();
+        private final WifiConfiguration mConfig;
+
+        public LocalOnlyHotspotReservation(WifiConfiguration config) {
+            mConfig = config;
+            mCloseGuard.open("close");
+        }
+
+        public WifiConfiguration getConfig() {
+            return mConfig;
+        }
+
+        @Override
+        public void close() {
+            try {
+                stopLocalOnlyHotspot();
+                mCloseGuard.close();
+            } catch (Exception e) {
+                Log.e(TAG, "Failed to stop Local Only Hotspot.");
+            }
+        }
+
+        @Override
+        protected void finalize() throws Throwable {
+            try {
+                if (mCloseGuard != null) {
+                    mCloseGuard.warnIfOpen();
+                }
+                close();
+            } finally {
+                super.finalize();
+            }
+        }
+    }
+
+    /**
+     * Interface for LocalOnlyHotspot callback
+     *
+     * @hide
+     */
+    public interface LocalOnlyHotspotCallback {
+        /** LocalOnlyHotspot start succeeded. */
+        void onStarted(LocalOnlyHotspotReservation reservation);
+
+        /**
+         * LocalOnlyHotspot stopped.
+         *
+         * The LocalOnlyHotspot can be disabled at any time by the user.  When this happens,
+         * applications will be notified that it was stopped.  Application requests will be cleaned
+         * up and LocalOnlyHotspotReservation.close() is not necessary.
+         */
+        void onStopped();
+
+        /**
+         * LocalOnlyHotspot failed to start.
+         *
+         * Applications can attempt to call startLocalOnlyHotspot again at a later time.
+         *
+         * @param reason The reason for failure could be one of
+         * {@link #ERROR_INCOMPATIBLE_MODE},
+         * {@link #ERROR_NO_CHANNEL}, or
+         * {@link #ERROR_GENERAL}.
+         */
+        void onFailed(int reason);
+    }
+
+    /**
+     * LocalOnlyHotspotSubscription that is an AutoCloseable object for tracking applications
+     * watching for LocalOnlyHotspot changes.
+     *
+     * @hide
+     */
+    public class LocalOnlyHotspotSubscription implements AutoCloseable {
+        private final CloseGuard mCloseGuard = CloseGuard.get();
+
+        public LocalOnlyHotspotSubscription() {
+            mCloseGuard.open("close");
+        }
+
+        @Override
+        public void close() {
+            try {
+                mCloseGuard.close();
+            } catch (Exception e) {
+                Log.e(TAG, "Failed to unregister LocalOnlyHotspotObserver.");
+            }
+        }
+
+        @Override
+        protected void finalize() throws Throwable {
+            try {
+                if (mCloseGuard != null) {
+                    mCloseGuard.warnIfOpen();
+                }
+                close();
+            } finally {
+                super.finalize();
+            }
+        }
+    }
+
+    /**
+     * Interface for LocalOnlyHotspot observer
+     *
+     * @hide
+     */
+    public interface LocalOnlyHotspotObserver {
+        /**
+         * Confirm registration for LocalOnlyHotspotChanges by returning a
+         * LocalOnlyHotspotSubscription.
+         */
+        void registered(LocalOnlyHotspotSubscription subscription);
+
+        /**
+         * LocalOnlyHotspot started with the supplied config.
+         */
+        void onStarted(WifiConfiguration config);
+
+        /**
+         * LocalOnlyHotspot stopped.
+         */
+        void onStopped();
     }
 
     // Ensure that multiple ServiceHandler threads do not interleave message dispatch.
