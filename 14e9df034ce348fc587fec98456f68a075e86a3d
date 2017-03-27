@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d1cf5d3a_afda397b",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 951,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-27T06:09:06Z",
+      "side": 1,
+      "message": "If you don\u0027t need the key, you can also call values() on the map which will give you a lazy Collection of all the values that you can iterate over.\n\nAlso since java8 there is a forEach method that you can use with a lambda (however not usable here because you can\u0027t break the forEach loop from within the lambda).",
+      "range": {
+        "startLine": 951,
+        "startChar": 20,
+        "endLine": 951,
+        "endChar": 30
+      },
+      "revId": "14e9df034ce348fc587fec98456f68a075e86a3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "67ad1e52_1664db63",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-27T06:09:06Z",
+      "side": 1,
+      "message": "Or, mNextSubnetId \u0026\u003d Short.MAX_VALUE; (i.e masking the sign byte).\n\nBranchless, but more obscure, so please don\u0027t do it :p\n\n\nReal suggestion though: consider having mNextSubmetId++ and this overflow check in the same statement:\n\nmActiveDownstreams.offer(new Downstream(downstream, mNextSubnetId));\nmNextSubnetId \u003d Math.max(0, mNextSubnetId + 1); // always positive",
+      "range": {
+        "startLine": 84,
+        "startChar": 12,
+        "endLine": 84,
+        "endChar": 52
+      },
+      "revId": "14e9df034ce348fc587fec98456f68a075e86a3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
