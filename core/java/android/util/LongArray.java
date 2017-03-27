@@ -17,6 +17,7 @@
 package android.util;
 
 import com.android.internal.util.ArrayUtils;
+import java.util.Arrays;
 import libcore.util.EmptyArray;
 
 /**
@@ -49,6 +50,42 @@ public class LongArray implements Cloneable {
         mSize = 0;
     }
 
+    private  LongArray(long[] array, int size) {
+        mValues = array;
+        mSize = size;
+        ensureCapacity(size);
+    }
+
+    /**
+     * Creates an LongArray wrapping the given primitive long array.
+     */
+    public static LongArray wrap(long[] array) {
+        return new LongArray(array, array.length);
+    }
+
+    /**
+     * Creates an LongArray from the given primitive long array, copying it.
+     */
+    public static LongArray fromArray(long[] array, int size) {
+        return wrap(Arrays.copyOf(array, size));
+    }
+
+    /**
+     * Changes the size of this LongArray. If the new size is smaller than the current size,
+     * the unused section of the current backing array is filled with 0s. If the new size is larger
+     * than backing array capacity, a new backing array is created from the current content of this
+     * LongArray padded with 0s.
+     */
+    public void resize(int newSize) {
+        // TODO throw on negative Size
+        int oldSize = mSize;
+        mSize = newSize;
+        ensureCapacity(mSize);
+        if (newSize < oldSize) {
+            Arrays.fill(mValues, newSize, oldSize, 0);
+        }
+    }
+
     /**
      * Appends the specified value to the end of this array.
      */
@@ -62,10 +99,7 @@ public class LongArray implements Cloneable {
      * @throws IndexOutOfBoundsException when index &lt; 0 || index &gt; size()
      */
     public void add(int index, long value) {
-        if (index < 0 || index > mSize) {
-            throw new IndexOutOfBoundsException();
-        }
-
+        checkBounds(index);
         ensureCapacity(1);
 
         if (mSize - index != 0) {
@@ -126,10 +160,16 @@ public class LongArray implements Cloneable {
      * Returns the value at the specified position in this array.
      */
     public long get(int index) {
-        if (index >= mSize) {
-            throw new ArrayIndexOutOfBoundsException(mSize, index);
-        }
+        checkBounds(index);
         return mValues[index];
+    }
+
+    /**
+     * Sets the value at the specified position in this array.
+     */
+    public void set(int index, long value) {
+        checkBounds(index);
+        mValues[index] = value;
     }
 
     /**
@@ -150,9 +190,7 @@ public class LongArray implements Cloneable {
      * Removes the value at the specified index from this array.
      */
     public void remove(int index) {
-        if (index >= mSize) {
-            throw new ArrayIndexOutOfBoundsException(mSize, index);
-        }
+        checkBounds(index);
         System.arraycopy(mValues, index + 1, mValues, index, mSize - index - 1);
         mSize--;
     }
@@ -162,5 +200,18 @@ public class LongArray implements Cloneable {
      */
     public int size() {
         return mSize;
+    }
+
+    /**
+     * Returns a new array with the contents of this LongArray.
+     */
+    public long[] toArray() {
+        return Arrays.copyOf(mValues, mSize);
+    }
+
+    private void checkBounds(int index) {
+        if (index < 0 || mSize <= index) {
+            throw new ArrayIndexOutOfBoundsException(mSize, index);
+        }
     }
 }

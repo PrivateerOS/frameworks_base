@@ -17,7 +17,6 @@
 package android.util;
 
 import com.android.internal.util.ArrayUtils;
-
 import java.util.Arrays;
 import libcore.util.EmptyArray;
 
@@ -51,6 +50,41 @@ public class IntArray implements Cloneable {
         mSize = 0;
     }
 
+    private  IntArray(int[] array, int size) {
+        mValues = array;
+        mSize = size;
+        ensureCapacity(size);
+    }
+
+    /**
+     * Creates an IntArray wrapping the given primitive int array.
+     */
+    public static IntArray wrap(int[] array) {
+        return new IntArray(array, array.length);
+    }
+
+    /**
+     * Creates an IntArray from the given primitive int array, copying it.
+     */
+    public static IntArray fromArray(int[] array, int size) {
+        return wrap(Arrays.copyOf(array, size));
+    }
+
+    /**
+     * Changes the size of this LongArray. If the new size is smaller than the current size,
+     * the unused section of the current backing array is filled with 0s. If the new size is larger
+     * than backing array capacity, a new backing array is created from the current content of this
+     * LongArray padded with 0s.
+     */
+    public void resize(int newSize) {
+        int oldSize = mSize;
+        mSize = newSize;
+        ensureCapacity(mSize);
+        if (newSize < oldSize) {
+            Arrays.fill(mValues, newSize, oldSize, 0);
+        }
+    }
+
     /**
      * Appends the specified value to the end of this array.
      */
@@ -64,10 +98,7 @@ public class IntArray implements Cloneable {
      * @throws IndexOutOfBoundsException when index &lt; 0 || index &gt; size()
      */
     public void add(int index, int value) {
-        if (index < 0 || index > mSize) {
-            throw new IndexOutOfBoundsException();
-        }
-
+        checkBounds(index);
         ensureCapacity(1);
 
         if (mSize - index != 0) {
@@ -141,10 +172,16 @@ public class IntArray implements Cloneable {
      * Returns the value at the specified position in this array.
      */
     public int get(int index) {
-        if (index >= mSize) {
-            throw new ArrayIndexOutOfBoundsException(mSize, index);
-        }
+        checkBounds(index);
         return mValues[index];
+    }
+
+    /**
+     * Sets the value at the specified position in this array.
+     */
+    public void set(int index, int value) {
+        checkBounds(index);
+        mValues[index] = value;
     }
 
     /**
@@ -165,9 +202,7 @@ public class IntArray implements Cloneable {
      * Removes the value at the specified index from this array.
      */
     public void remove(int index) {
-        if (index >= mSize) {
-            throw new ArrayIndexOutOfBoundsException(mSize, index);
-        }
+        checkBounds(index);
         System.arraycopy(mValues, index + 1, mValues, index, mSize - index - 1);
         mSize--;
     }
@@ -184,5 +219,11 @@ public class IntArray implements Cloneable {
      */
     public int[] toArray() {
         return Arrays.copyOf(mValues, mSize);
+    }
+
+    private void checkBounds(int index) {
+        if (index < 0 || mSize <= index) {
+            throw new ArrayIndexOutOfBoundsException(mSize, index);
+        }
     }
 }
