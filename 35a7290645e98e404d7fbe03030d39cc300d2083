@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "60ab0168_3992dfb5",
+        "filename": "core/java/android/os/HidlSupport.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1013030
+      },
+      "writtenOn": "2017-03-28T22:13:57Z",
+      "side": 1,
+      "message": "ok, but so in that case it\u0027s not undefined behavior, but \u0027throws UnsupportedOperation exception\u0027, right?",
+      "parentUuid": "52c38b99_c971732e",
+      "range": {
+        "startLine": 37,
+        "startChar": 11,
+        "endLine": 37,
+        "endChar": 81
+      },
+      "revId": "35a7290645e98e404d7fbe03030d39cc300d2083",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "93cffd49_08c1687c",
         "filename": "core/java/android/os/HidlSupport.java",
         "patchSetId": 3
