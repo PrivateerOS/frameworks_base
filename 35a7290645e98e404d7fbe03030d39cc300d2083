@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "52c38b99_c971732e",
+        "filename": "core/java/android/os/HidlSupport.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2017-03-28T21:50:26Z",
+      "side": 1,
+      "message": "Yeah; but for the sake of extensibility (like, say we support maps in HIDL in the future), I don\u0027t want deepEquals to silently fallback to .equals but rather throw out an error.",
+      "parentUuid": "02e4ee98_09fbe7a5",
+      "range": {
+        "startLine": 37,
+        "startChar": 11,
+        "endLine": 37,
+        "endChar": 81
+      },
+      "revId": "35a7290645e98e404d7fbe03030d39cc300d2083",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "93cffd49_08c1687c",
         "filename": "core/java/android/os/HidlSupport.java",
         "patchSetId": 3
@@ -64,6 +88,30 @@
         "startChar": 12,
         "endLine": 38,
         "endChar": 18
+      },
+      "revId": "35a7290645e98e404d7fbe03030d39cc300d2083",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb48b8c2_4d206ab6",
+        "filename": "core/java/android/os/HidlSupport.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2017-03-28T21:50:26Z",
+      "side": 1,
+      "message": "will do; this is lft.equals(right)",
+      "parentUuid": "93cffd49_08c1687c",
+      "range": {
+        "startLine": 38,
+        "startChar": 19,
+        "endLine": 38,
+        "endChar": 25
       },
       "revId": "35a7290645e98e404d7fbe03030d39cc300d2083",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
