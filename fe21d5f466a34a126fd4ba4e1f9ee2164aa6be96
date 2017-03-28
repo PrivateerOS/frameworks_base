@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e330102a_615a1b00",
+        "filename": "core/java/android/bluetooth/BluetoothGatt.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 781,
+      "author": {
+        "id": 1051163
+      },
+      "writtenOn": "2017-03-28T20:40:45Z",
+      "side": 1,
+      "message": "Whether",
+      "revId": "fe21d5f466a34a126fd4ba4e1f9ee2164aa6be96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
