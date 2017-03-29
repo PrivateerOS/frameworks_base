@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "be5cbb81_2c7bfb75",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 3468,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-29T22:42:35Z",
+      "side": 1,
+      "message": "What is an invalid p2 value?  \n\nI presume this old version \"allows the lower layers to determine the correct p2 value\"?  \n\nMaybe this comment should be:\nUsing this method, the lower layers will determine the p2 value, however \u003creason they\u0027d want to not do this\u003e.\n\nWhere \u003creason they\u0027d want to not do this\u003e is the reason why its not desirable for the lower layers to determine the p2 value.",
+      "range": {
+        "startLine": 3468,
+        "startChar": 7,
+        "endLine": 3468,
+        "endChar": 88
+      },
+      "revId": "aee463d26755eb3938f316aab70ba1650ee36675",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c976c149_5e6bf295",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 3485,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-29T22:42:35Z",
+      "side": 1,
+      "message": "When would the default value be used if the user is passing it in?",
+      "range": {
+        "startLine": 3485,
+        "startChar": 57,
+        "endLine": 3485,
+        "endChar": 75
+      },
+      "revId": "aee463d26755eb3938f316aab70ba1650ee36675",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
