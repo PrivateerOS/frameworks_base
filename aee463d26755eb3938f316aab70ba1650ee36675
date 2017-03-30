@@ -93,6 +93,30 @@
       "revId": "aee463d26755eb3938f316aab70ba1650ee36675",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "039ba4ab_63aa4a31",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 3485,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-03-30T01:27:47Z",
+      "side": 1,
+      "message": "Thanks for clarifying, however the user is passing in the value for P2, so I\u0027m unclear what it means that the default value is 0x00.",
+      "parentUuid": "dd30721f_41c2b45c",
+      "range": {
+        "startLine": 3485,
+        "startChar": 57,
+        "endLine": 3485,
+        "endChar": 75
+      },
+      "revId": "aee463d26755eb3938f316aab70ba1650ee36675",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
