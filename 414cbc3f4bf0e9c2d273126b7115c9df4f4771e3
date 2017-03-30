@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cc43b36f_3ab7ddac",
+        "filename": "core/java/android/net/NetworkSpecifier.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-03-30T00:16:39Z",
+      "side": 1,
+      "message": "should not. As discussed it is possible to extend that class.\n\nTo make it much harder to extend this by app, add a package private ctor. Apps won\u0027t be able to extend it outside of android.net, but because the class loaders are different, the things apps try to define will compile but will fail loading at run time.",
+      "range": {
+        "startLine": 22,
+        "startChar": 16,
+        "endLine": 22,
+        "endChar": 22
+      },
+      "revId": "414cbc3f4bf0e9c2d273126b7115c9df4f4771e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
