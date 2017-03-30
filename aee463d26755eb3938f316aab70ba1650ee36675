@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d15945d2_3746c5a8",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 3468,
+      "author": {
+        "id": 1134734
+      },
+      "writtenOn": "2017-03-30T00:52:00Z",
+      "side": 1,
+      "message": "I\u0027ve removed the sentence. Lower layers will ignore the p2 value if equal to -1. This is meant to support other apps currently using the old code.",
+      "parentUuid": "be5cbb81_2c7bfb75",
+      "range": {
+        "startLine": 3468,
+        "startChar": 7,
+        "endLine": 3468,
+        "endChar": 88
+      },
+      "revId": "aee463d26755eb3938f316aab70ba1650ee36675",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c976c149_5e6bf295",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 6
@@ -36,6 +60,30 @@
       "writtenOn": "2017-03-29T22:42:35Z",
       "side": 1,
       "message": "When would the default value be used if the user is passing it in?",
+      "range": {
+        "startLine": 3485,
+        "startChar": 57,
+        "endLine": 3485,
+        "endChar": 75
+      },
+      "revId": "aee463d26755eb3938f316aab70ba1650ee36675",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dd30721f_41c2b45c",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 3485,
+      "author": {
+        "id": 1134734
+      },
+      "writtenOn": "2017-03-30T00:52:00Z",
+      "side": 1,
+      "message": "Added this to support the earlier request: https://android-review.googlesource.com/#/c/328321/1/src/java/com/android/internal/telephony/CommandsInterface.java",
+      "parentUuid": "c976c149_5e6bf295",
       "range": {
         "startLine": 3485,
         "startChar": 57,
