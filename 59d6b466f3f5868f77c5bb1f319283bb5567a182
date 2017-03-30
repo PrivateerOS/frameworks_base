@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f9d8b1eb_ae6ae207",
+        "filename": "core/java/android/bluetooth/le/BluetoothLeAdvertiser.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1058798
+      },
+      "writtenOn": "2017-03-30T19:13:24Z",
+      "side": 1,
+      "message": "for",
+      "range": {
+        "startLine": 278,
+        "startChar": 85,
+        "endLine": 278,
+        "endChar": 89
+      },
+      "revId": "59d6b466f3f5868f77c5bb1f319283bb5567a182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1504cc58_a7d4c9be",
+        "filename": "core/java/android/bluetooth/le/BluetoothLeAdvertiser.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1058798
+      },
+      "writtenOn": "2017-03-30T19:13:24Z",
+      "side": 1,
+      "message": "added",
+      "range": {
+        "startLine": 278,
+        "startChar": 76,
+        "endLine": 278,
+        "endChar": 84
+      },
+      "revId": "59d6b466f3f5868f77c5bb1f319283bb5567a182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
