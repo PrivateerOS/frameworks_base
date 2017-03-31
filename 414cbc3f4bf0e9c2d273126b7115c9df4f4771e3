@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e831da5d_c6e972de",
+        "filename": "api/current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 24173,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2017-03-31T00:51:21Z",
+      "side": 1,
+      "message": "check PS3",
+      "parentUuid": "ddf905c6_13da70b0",
+      "range": {
+        "startLine": 24173,
+        "startChar": 4,
+        "endLine": 24173,
+        "endChar": 35
+      },
+      "revId": "414cbc3f4bf0e9c2d273126b7115c9df4f4771e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ab510225_29de6380",
         "filename": "api/current.txt",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2017-03-31T00:43:00Z",
       "side": 1,
       "message": "Is it useful to expose this method ?",
+      "range": {
+        "startLine": 24174,
+        "startChar": 4,
+        "endLine": 24174,
+        "endChar": 77
+      },
+      "revId": "414cbc3f4bf0e9c2d273126b7115c9df4f4771e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "26487304_715a1a72",
+        "filename": "api/current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 24174,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2017-03-31T00:51:21Z",
+      "side": 1,
+      "message": "same",
+      "parentUuid": "ab510225_29de6380",
       "range": {
         "startLine": 24174,
         "startChar": 4,
