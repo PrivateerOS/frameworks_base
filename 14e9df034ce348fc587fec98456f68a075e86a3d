@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5ec03c0b_42f23ce9",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 951,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-03-31T19:45:10Z",
+      "side": 1,
+      "message": "I\u0027ll run for office as a candidate with values().",
+      "parentUuid": "d1cf5d3a_afda397b",
+      "range": {
+        "startLine": 951,
+        "startChar": 20,
+        "endLine": 951,
+        "endChar": 30
+      },
+      "revId": "14e9df034ce348fc587fec98456f68a075e86a3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "67ad1e52_1664db63",
         "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2017-03-27T06:09:06Z",
       "side": 1,
       "message": "Or, mNextSubnetId \u0026\u003d Short.MAX_VALUE; (i.e masking the sign byte).\n\nBranchless, but more obscure, so please don\u0027t do it :p\n\n\nReal suggestion though: consider having mNextSubmetId++ and this overflow check in the same statement:\n\nmActiveDownstreams.offer(new Downstream(downstream, mNextSubnetId));\nmNextSubnetId \u003d Math.max(0, mNextSubnetId + 1); // always positive",
+      "range": {
+        "startLine": 84,
+        "startChar": 12,
+        "endLine": 84,
+        "endChar": 52
+      },
+      "revId": "14e9df034ce348fc587fec98456f68a075e86a3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dca8c13c_c9c13b32",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-03-31T19:45:10Z",
+      "side": 1,
+      "message": "Love it, thanks!",
+      "parentUuid": "67ad1e52_1664db63",
       "range": {
         "startLine": 84,
         "startChar": 12,
