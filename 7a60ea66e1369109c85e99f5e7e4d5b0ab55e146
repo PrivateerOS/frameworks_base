@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3379cdba_b73e0d2a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1099044
+      },
+      "writtenOn": "2017-03-31T15:17:15Z",
+      "side": 1,
+      "message": "switches",
+      "range": {
+        "startLine": 13,
+        "startChar": 17,
+        "endLine": 13,
+        "endChar": 25
+      },
+      "revId": "7a60ea66e1369109c85e99f5e7e4d5b0ab55e146",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
