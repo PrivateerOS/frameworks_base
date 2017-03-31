@@ -140,6 +140,30 @@
       "revId": "414cbc3f4bf0e9c2d273126b7115c9df4f4771e3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eead6dea_c9e381f5",
+        "filename": "core/java/android/net/NetworkSpecifier.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2017-03-31T00:52:21Z",
+      "side": 1,
+      "message": "Is a change required?",
+      "parentUuid": "1009d282_f43ad1c6",
+      "range": {
+        "startLine": 22,
+        "startChar": 16,
+        "endLine": 22,
+        "endChar": 22
+      },
+      "revId": "414cbc3f4bf0e9c2d273126b7115c9df4f4771e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
