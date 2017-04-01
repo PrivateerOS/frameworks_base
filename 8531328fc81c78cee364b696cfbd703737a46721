@@ -22,6 +22,30 @@
       "revId": "8531328fc81c78cee364b696cfbd703737a46721",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "92fa9af8_68cc3c4b",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 699,
+      "author": {
+        "id": 1043929
+      },
+      "writtenOn": "2017-04-01T21:42:38Z",
+      "side": 1,
+      "message": "Not really as apps could be for other carrier required features but not exactly a carrier app.",
+      "parentUuid": "9e781c2a_ff1871ea",
+      "range": {
+        "startLine": 699,
+        "startChar": 63,
+        "endLine": 699,
+        "endChar": 87
+      },
+      "revId": "8531328fc81c78cee364b696cfbd703737a46721",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
