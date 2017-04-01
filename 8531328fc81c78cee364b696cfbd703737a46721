@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9e781c2a_ff1871ea",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 699,
+      "author": {
+        "id": 1138358
+      },
+      "writtenOn": "2017-04-01T17:54:59Z",
+      "side": 1,
+      "message": "Perhaps enable_carrier_apps_string_array? Because it\u0027s intended for carrier apps",
+      "range": {
+        "startLine": 699,
+        "startChar": 63,
+        "endLine": 699,
+        "endChar": 87
+      },
+      "revId": "8531328fc81c78cee364b696cfbd703737a46721",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
