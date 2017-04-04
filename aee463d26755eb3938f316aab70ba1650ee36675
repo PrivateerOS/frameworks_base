@@ -141,6 +141,30 @@
       "revId": "aee463d26755eb3938f316aab70ba1650ee36675",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0c1b1de7_bb0db3ad",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 3485,
+      "author": {
+        "id": 1134734
+      },
+      "writtenOn": "2017-04-04T22:03:49Z",
+      "side": 1,
+      "message": "Now thinking on it, I believe we thought that originally, if the p2 value was not provided that 0x00 was used as the default value, which we now know is not correct. I\u0027ll remove \"Default value: 0x00\" from all the CLs.",
+      "parentUuid": "f4ced5e6_102351a6",
+      "range": {
+        "startLine": 3485,
+        "startChar": 57,
+        "endLine": 3485,
+        "endChar": 75
+      },
+      "revId": "aee463d26755eb3938f316aab70ba1650ee36675",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
