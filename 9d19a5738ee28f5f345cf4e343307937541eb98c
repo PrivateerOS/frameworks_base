@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "32852175_9640579a",
+        "filename": "core/java/android/net/NetworkSpecifier.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T14:15:10Z",
+      "side": 0,
+      "message": "Shouldn\u0027t this stay hidden? I don\u0027t think apps should be able to create NetworkSpecifier objects by themselves.",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 7
+      },
+      "revId": "9d19a5738ee28f5f345cf4e343307937541eb98c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
