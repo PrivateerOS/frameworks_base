@@ -22,6 +22,30 @@
       "revId": "9d19a5738ee28f5f345cf4e343307937541eb98c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b823318_05b2a909",
+        "filename": "core/java/android/net/NetworkSpecifier.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2017-04-05T21:22:07Z",
+      "side": 0,
+      "message": "I believe the issue was a result of having an uhidden concrete sub-class. I\u0027d investigate further - but this is moot since we\u0027re no longer going to do that.",
+      "parentUuid": "32852175_9640579a",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 7
+      },
+      "revId": "9d19a5738ee28f5f345cf4e343307937541eb98c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
