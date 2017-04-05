@@ -1,0 +1,234 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a09232c0_27d4db1a",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "Nit: if you\u0027re happy with uppercase labels, I think this will work too:\n\n    public enum Mode {\n        IDLE,\n        TETHERING,\n        LOCAL_HOTSPOT;\n    }\n\ntoString should work as documented in https://docs.oracle.com/javase/7/docs/api/java/lang/Enum.html#toString()",
+      "range": {
+        "startLine": 153,
+        "startChar": 0,
+        "endLine": 160,
+        "endChar": 5
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "946ec42a_f534d042",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 543,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "It\u0027s unfortunate that if a message to tether is already in the state machine\u0027s queue (but not if that message has already been processed!), this will do nothing. We should add a clear comment here to that effect, otherwise it will be very confusing.",
+      "range": {
+        "startLine": 542,
+        "startChar": 0,
+        "endLine": 543,
+        "endChar": 85
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c5fa61f_681cda24",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 945,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "Does this race with the state machine thread of ts? If so, what\u0027s the impact?",
+      "range": {
+        "startLine": 945,
+        "startChar": 20,
+        "endLine": 945,
+        "endChar": 60
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "83c5f810_bc04a527",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "Per in -person: explain that this is not a hashtable because it\u0027s ordered in arrival order.",
+      "range": {
+        "startLine": 66,
+        "startChar": 4,
+        "endLine": 66,
+        "endChar": 60
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27f4bc93_875d52ca",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "Note here that this only supports /48s.\n\nAlso consider making it explicit by making this modulo the size of the prefix. Or add a TODO.",
+      "range": {
+        "startLine": 83,
+        "startChar": 76,
+        "endLine": 83,
+        "endChar": 91
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6b66d976_fa9b1abd",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "This will add \u003cULA\u003e::/64 to the interface, i.e., pick an IID of ::. Don\u0027t you need to use getLocalDnsIpFor() here instead?",
+      "range": {
+        "startLine": 320,
+        "startChar": 42,
+        "endLine": 320,
+        "endChar": 62
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a73a18a0_71b207d7",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "Consider differentiating this method name from the one above.",
+      "range": {
+        "startLine": 340,
+        "startChar": 28,
+        "endLine": 340,
+        "endChar": 48
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b6070d3_8e4bc9dc",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringInterfaceServices.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "Suggest:\n\n    // Don\u0027t pick the subnet-router anycast address, since that\n    // might be assigned to the upstream as well.",
+      "range": {
+        "startLine": 292,
+        "startChar": 40,
+        "endLine": 292,
+        "endChar": 43
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "809d0621_345f9c0b",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/TetherInterfaceStateMachine.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "Is it feasible to require that all callers pass in a non-null mode? Insisting on this might ensure that no code is lurking in the shadows and calling this without a mode.",
+      "range": {
+        "startLine": 198,
+        "startChar": 28,
+        "endLine": 198,
+        "endChar": 49
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9937f68e_c0353b4d",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/TetherInterfaceStateMachine.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "Explicitly add a \"case CMD_TETHER_REQUESTED\" that does nothing?",
+      "range": {
+        "startLine": 297,
+        "startChar": 34,
+        "endLine": 297,
+        "endChar": 35
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

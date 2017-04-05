@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "4fc3560b_c99f1ff1",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "Nit: if you\u0027re OK with the strings being uppercase I think you don\u0027t need all this, you can just do:\n\n    public enum Mode { IDLE, TETHERING, LOCAL_ONLY_HOTSPOT };",
+      "range": {
+        "startLine": 153,
+        "startChar": 0,
+        "endLine": 160,
+        "endChar": 5
+      },
+      "revId": "14e9df034ce348fc587fec98456f68a075e86a3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2df242f9_efcecd9f",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-05T10:25:29Z",
+      "side": 1,
+      "message": "Nit: do you need this cast?",
+      "range": {
+        "startLine": 549,
+        "startChar": 70,
+        "endLine": 549,
+        "endChar": 79
+      },
+      "revId": "14e9df034ce348fc587fec98456f68a075e86a3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d1cf5d3a_afda397b",
         "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
         "patchSetId": 4
