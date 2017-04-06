@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7c0e4bc3_2a30a6e8",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a09232c0_27d4db1a",
+      "range": {
+        "startLine": 153,
+        "startChar": 0,
+        "endLine": 160,
+        "endChar": 5
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "946ec42a_f534d042",
         "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
         "patchSetId": 7
@@ -36,6 +60,30 @@
       "writtenOn": "2017-04-05T10:25:29Z",
       "side": 1,
       "message": "It\u0027s unfortunate that if a message to tether is already in the state machine\u0027s queue (but not if that message has already been processed!), this will do nothing. We should add a clear comment here to that effect, otherwise it will be very confusing.",
+      "range": {
+        "startLine": 542,
+        "startChar": 0,
+        "endLine": 543,
+        "endChar": 85
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7d4f33ba_7bcadbaa",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 543,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "Note attempted.",
+      "parentUuid": "946ec42a_f534d042",
       "range": {
         "startLine": 542,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "d1c60900_589280d7",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 945,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "The TISM and the master SM are on the same looper, so there\u0027s no locking concern here (the locking is because a newly arrived interface will have a TISM created for it on another thread, potentially).\n\nIt could race with a CMD_TETHER_{,UN}REQUESTED message not yet processed, yes.\n\nNot sure how to solve this simply.  I\u0027ve taken a note.",
+      "parentUuid": "3c5fa61f_681cda24",
+      "range": {
+        "startLine": 945,
+        "startChar": 20,
+        "endLine": 945,
+        "endChar": 60
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "83c5f810_bc04a527",
         "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
         "patchSetId": 7
@@ -82,6 +154,30 @@
       "writtenOn": "2017-04-05T10:25:29Z",
       "side": 1,
       "message": "Per in -person: explain that this is not a hashtable because it\u0027s ordered in arrival order.",
+      "range": {
+        "startLine": 66,
+        "startChar": 4,
+        "endLine": 66,
+        "endChar": 60
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0d4072ed_da92fe00",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "83c5f810_bc04a527",
       "range": {
         "startLine": 66,
         "startChar": 4,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "36922e94_0894d09e",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "Noted, both here and up in the Downstream inner class.",
+      "parentUuid": "27f4bc93_875d52ca",
+      "range": {
+        "startLine": 83,
+        "startChar": 76,
+        "endLine": 83,
+        "endChar": 91
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6b66d976_fa9b1abd",
         "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
         "patchSetId": 7
@@ -128,6 +248,30 @@
       "writtenOn": "2017-04-05T10:25:29Z",
       "side": 1,
       "message": "This will add \u003cULA\u003e::/64 to the interface, i.e., pick an IID of ::. Don\u0027t you need to use getLocalDnsIpFor() here instead?",
+      "range": {
+        "startLine": 320,
+        "startChar": 42,
+        "endLine": 320,
+        "endChar": 62
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c1f3ab5e_3778ca2b",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "No, this exact address is ignored by the interface services.  It\u0027s only used to extract the prefix.  The local DNS IP generation and assignment will be done in the interface services class.\n\nThis is because I did not create an intermediate representation class to hold IP config parameters, but recycled LinkProperties.  That was probably a bad choice.",
+      "parentUuid": "6b66d976_fa9b1abd",
       "range": {
         "startLine": 320,
         "startChar": 42,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "204a4551_a0ca0f63",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a73a18a0_71b207d7",
+      "range": {
+        "startLine": 340,
+        "startChar": 28,
+        "endLine": 340,
+        "endChar": 48
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2b6070d3_8e4bc9dc",
         "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringInterfaceServices.java",
         "patchSetId": 7
@@ -186,6 +354,30 @@
     },
     {
       "key": {
+        "uuid": "1ac7260e_2a4ea451",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringInterfaceServices.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b6070d3_8e4bc9dc",
+      "range": {
+        "startLine": 292,
+        "startChar": 40,
+        "endLine": 292,
+        "endChar": 43
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "809d0621_345f9c0b",
         "filename": "services/core/java/com/android/server/connectivity/tethering/TetherInterfaceStateMachine.java",
         "patchSetId": 7
@@ -197,6 +389,30 @@
       "writtenOn": "2017-04-05T10:25:29Z",
       "side": 1,
       "message": "Is it feasible to require that all callers pass in a non-null mode? Insisting on this might ensure that no code is lurking in the shadows and calling this without a mode.",
+      "range": {
+        "startLine": 198,
+        "startChar": 28,
+        "endLine": 198,
+        "endChar": 49
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "21c9327a_82acf25c",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/TetherInterfaceStateMachine.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "Sure, I just have to update this file\u0027s Test.",
+      "parentUuid": "809d0621_345f9c0b",
       "range": {
         "startLine": 198,
         "startChar": 28,
@@ -255,6 +471,30 @@
     },
     {
       "key": {
+        "uuid": "4838532e_4358a9f7",
+        "filename": "services/net/java/android/net/ip/RouterAdvertisementDaemon.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "That is the aim, yes.\n\nMoved. Reverted this section.",
+      "parentUuid": "c615324b_1e7559ae",
+      "range": {
+        "startLine": 238,
+        "startChar": 0,
+        "endLine": 239,
+        "endChar": 45
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a9aeae8f_d60371e9",
         "filename": "services/net/java/android/net/ip/RouterAdvertisementDaemon.java",
         "patchSetId": 7
@@ -266,6 +506,30 @@
       "writtenOn": "2017-04-05T13:09:00Z",
       "side": 1,
       "message": "Will this fit on one line?",
+      "range": {
+        "startLine": 246,
+        "startChar": 0,
+        "endLine": 248,
+        "endChar": 27
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bdd0a4cd_d04f8408",
+        "filename": "services/net/java/android/net/ip/RouterAdvertisementDaemon.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "No longer relevant (reverted this block).",
+      "parentUuid": "a9aeae8f_d60371e9",
       "range": {
         "startLine": 246,
         "startChar": 0,
@@ -301,6 +565,30 @@
     },
     {
       "key": {
+        "uuid": "55d1f232_438bc701",
+        "filename": "tests/net/java/com/android/server/connectivity/TetheringTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b180495_7474e0be",
+      "range": {
+        "startLine": 184,
+        "startChar": 16,
+        "endLine": 184,
+        "endChar": 34
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d879c501_a554671a",
         "filename": "tests/net/java/com/android/server/connectivity/TetheringTest.java",
         "patchSetId": 7
@@ -324,6 +612,30 @@
     },
     {
       "key": {
+        "uuid": "238596fc_ba455526",
+        "filename": "tests/net/java/com/android/server/connectivity/TetheringTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d879c501_a554671a",
+      "range": {
+        "startLine": 190,
+        "startChar": 39,
+        "endLine": 190,
+        "endChar": 45
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "14f2e695_2bcfc373",
         "filename": "tests/net/java/com/android/server/connectivity/TetheringTest.java",
         "patchSetId": 7
@@ -335,6 +647,30 @@
       "writtenOn": "2017-04-05T13:09:00Z",
       "side": 1,
       "message": "Would be good to have unit tests that check what happens if methods get called in the wrong order, e.g., if tethering is requested while local-only hotspot is running. Don\u0027t need to be in this CL.",
+      "range": {
+        "startLine": 313,
+        "startChar": 0,
+        "endLine": 313,
+        "endChar": 1
+      },
+      "revId": "0e3319d731167451a9d5671b889d452700cd4262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9a70b719_2b67a615",
+        "filename": "tests/net/java/com/android/server/connectivity/TetheringTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-06T10:25:43Z",
+      "side": 1,
+      "message": "Noted.",
+      "parentUuid": "14f2e695_2bcfc373",
       "range": {
         "startLine": 313,
         "startChar": 0,
