@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "41da8da8_5a694adb",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 947,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-07T15:06:41Z",
+      "side": 1,
+      "message": "Not for this CL, but perhaps a way to do this would be for each downstream to send a message to the master whenever it changes mode. Those messages would update a set of Mode objects that represent the master\u0027s idea of what mode each downstream was in at any given time. Then upstreamWanted can just check those mode objects.",
+      "range": {
+        "startLine": 947,
+        "startChar": 25,
+        "endLine": 947,
+        "endChar": 38
+      },
+      "revId": "36803faac58a03fcfbd390437ecba295b6d4eb47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dadafc60_167a534a",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 950,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-07T15:06:41Z",
+      "side": 1,
+      "message": "will",
+      "range": {
+        "startLine": 950,
+        "startChar": 65,
+        "endLine": 950,
+        "endChar": 69
+      },
+      "revId": "36803faac58a03fcfbd390437ecba295b6d4eb47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30a632a5_80c2708a",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 951,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-07T15:06:41Z",
+      "side": 1,
+      "message": "statemachine",
+      "range": {
+        "startLine": 951,
+        "startChar": 41,
+        "endLine": 951,
+        "endChar": 55
+      },
+      "revId": "36803faac58a03fcfbd390437ecba295b6d4eb47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1110d1ce_67be8ced",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1685,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-07T15:06:41Z",
+      "side": 1,
+      "message": "Does it make sense to print the value of upstreamWanted here, just in case a race causes this code to get stuck in a state where there is no upstream and nothing is looking for one?",
+      "range": {
+        "startLine": 1685,
+        "startChar": 8,
+        "endLine": 1685,
+        "endChar": 9
+      },
+      "revId": "36803faac58a03fcfbd390437ecba295b6d4eb47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d57e510d_bb2901e1",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-07T15:06:41Z",
+      "side": 1,
+      "message": "Is it possible that some DNAv6-capable hosts will see that the hotspot has the same SSID, MAC address and link-local address as they saw previously and assume their ULA addresses are valid, when in fact the prefix has changed and their addresses are not valid?\n\nIf we change MAC addresses every time we restart the hotspot, that\u0027s not an issue.\n\nIn any case, not something that needs to be addressed in this CL.",
+      "range": {
+        "startLine": 80,
+        "startChar": 29,
+        "endLine": 80,
+        "endChar": 54
+      },
+      "revId": "36803faac58a03fcfbd390437ecba295b6d4eb47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
