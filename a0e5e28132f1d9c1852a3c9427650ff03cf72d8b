@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "04161e8a_bca5d292",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-07T09:42:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5a995210_ffb2029c",
+      "range": {
+        "startLine": 540,
+        "startChar": 72,
+        "endLine": 540,
+        "endChar": 76
+      },
+      "revId": "a0e5e28132f1d9c1852a3c9427650ff03cf72d8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2ef59716_387244b1",
         "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
         "patchSetId": 8
@@ -36,6 +60,30 @@
       "writtenOn": "2017-04-07T09:24:58Z",
       "side": 1,
       "message": "Maybe also say that this is not harmful, because when the TISM processes such message, it will send us a message (which one?) and we will call upstreamWanted again?",
+      "range": {
+        "startLine": 948,
+        "startChar": 58,
+        "endLine": 948,
+        "endChar": 59
+      },
+      "revId": "a0e5e28132f1d9c1852a3c9427650ff03cf72d8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "60d616d7_cfbe0203",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 948,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-07T09:42:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ef59716_387244b1",
       "range": {
         "startLine": 948,
         "startChar": 58,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "85320360_3812846a",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-07T09:42:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "00f178a7_277d5c4d",
+      "range": {
+        "startLine": 328,
+        "startChar": 8,
+        "endLine": 328,
+        "endChar": 69
+      },
+      "revId": "a0e5e28132f1d9c1852a3c9427650ff03cf72d8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a30a1a3e_2d0253b2",
         "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringInterfaceServices.java",
         "patchSetId": 8
@@ -82,6 +154,30 @@
       "writtenOn": "2017-04-07T09:24:58Z",
       "side": 1,
       "message": "might",
+      "range": {
+        "startLine": 292,
+        "startChar": 68,
+        "endLine": 292,
+        "endChar": 72
+      },
+      "revId": "a0e5e28132f1d9c1852a3c9427650ff03cf72d8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b76723c_b539fce7",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringInterfaceServices.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-07T09:42:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a30a1a3e_2d0253b2",
       "range": {
         "startLine": 292,
         "startChar": 68,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "a7118a83_5a97e975",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/TetherInterfaceStateMachine.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-07T09:42:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7e1a0ae8_0fbfb25b",
+      "range": {
+        "startLine": 205,
+        "startChar": 0,
+        "endLine": 207,
+        "endChar": 30
+      },
+      "revId": "a0e5e28132f1d9c1852a3c9427650ff03cf72d8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d6f44ef4_e199e4fc",
         "filename": "services/core/java/com/android/server/connectivity/tethering/TetherInterfaceStateMachine.java",
         "patchSetId": 8
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "5f0951e6_f6386095",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/TetherInterfaceStateMachine.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-07T09:42:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6f44ef4_e199e4fc",
+      "range": {
+        "startLine": 313,
+        "startChar": 22,
+        "endLine": 313,
+        "endChar": 50
+      },
+      "revId": "a0e5e28132f1d9c1852a3c9427650ff03cf72d8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5147cea4_87e8a1b7",
         "filename": "services/net/java/android/net/ip/RouterAdvertisementDaemon.java",
         "patchSetId": 8
@@ -151,6 +295,30 @@
       "writtenOn": "2017-04-07T09:24:58Z",
       "side": 1,
       "message": "Instead of adding and then removing, why not just add the ones you want? Something like (warning, untested):\n\n    for (Inet6Address dns : dnses.keys()) {\n        if (!isULA(dns)) filteredDnses.add(dns);\n    }",
+      "range": {
+        "startLine": 547,
+        "startChar": 0,
+        "endLine": 548,
+        "endChar": 34
+      },
+      "revId": "a0e5e28132f1d9c1852a3c9427650ff03cf72d8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e78b2019_c02ae621",
+        "filename": "services/net/java/android/net/ip/RouterAdvertisementDaemon.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-07T09:42:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5147cea4_87e8a1b7",
       "range": {
         "startLine": 547,
         "startChar": 0,
