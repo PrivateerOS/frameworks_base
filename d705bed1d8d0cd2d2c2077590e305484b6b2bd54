@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9c8101c7_8c98b132",
+        "filename": "core/java/android/util/Log.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1013030
+      },
+      "writtenOn": "2017-04-10T21:22:46Z",
+      "side": 1,
+      "message": "since this is a public API, should we document that it could throw an exception on older API levels? Perhaps a question for android-api-council@",
+      "range": {
+        "startLine": 214,
+        "startChar": 0,
+        "endLine": 214,
+        "endChar": 64
+      },
+      "revId": "d705bed1d8d0cd2d2c2077590e305484b6b2bd54",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
