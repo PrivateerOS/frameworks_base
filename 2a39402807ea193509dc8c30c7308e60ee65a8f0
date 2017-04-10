@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "de39ef33_904e9dd0",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-10T10:10:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d1537eca_3a0f5f55",
+      "range": {
+        "startLine": 159,
+        "startChar": 26,
+        "endLine": 159,
+        "endChar": 32
+      },
+      "revId": "2a39402807ea193509dc8c30c7308e60ee65a8f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "863f9825_58696217",
         "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
         "patchSetId": 13
@@ -36,6 +60,30 @@
       "writtenOn": "2017-04-10T10:09:43Z",
       "side": 1,
       "message": "Consider Log.wtf since this is a programming error.",
+      "range": {
+        "startLine": 1769,
+        "startChar": 16,
+        "endLine": 1769,
+        "endChar": 21
+      },
+      "revId": "2a39402807ea193509dc8c30c7308e60ee65a8f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6816ee28_9f1f89fa",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1769,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-10T10:10:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "863f9825_58696217",
       "range": {
         "startLine": 1769,
         "startChar": 16,
