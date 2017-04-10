@@ -22,6 +22,30 @@
       "revId": "d705bed1d8d0cd2d2c2077590e305484b6b2bd54",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b2291dc_590bf542",
+        "filename": "core/java/android/util/Log.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1032276
+      },
+      "writtenOn": "2017-04-10T21:39:43Z",
+      "side": 1,
+      "message": "We need to assign the bug to the documentation folks once this is done. There is a _lot_ of public references to this exception and the tag limit.\n\nWould it be acceptable to keep this line, but add an \u0027(Nougat or earlier only)\u0027 to it?\n\nThere is the possibility a body of older code that truncates the tag before sending it to isLoggable to take advantage of the truncated match; that code will break now and never match.",
+      "parentUuid": "9c8101c7_8c98b132",
+      "range": {
+        "startLine": 214,
+        "startChar": 0,
+        "endLine": 214,
+        "endChar": 64
+      },
+      "revId": "d705bed1d8d0cd2d2c2077590e305484b6b2bd54",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
