@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2f6860d1_1499af03",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 852,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-10T08:18:31Z",
+      "side": 1,
+      "message": "Slog.wtf?",
+      "range": {
+        "startLine": 852,
+        "startChar": 16,
+        "endLine": 852,
+        "endChar": 28
+      },
+      "revId": "4d6409d014260979058f21e43230fc7ca6a2ce2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "418b6b63_18f43030",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1755,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-10T08:18:31Z",
+      "side": 1,
+      "message": "It seems strange that when a downstream starts up, we immediately realize that an upstream is required, but we only wait until the CMD_TETHER_MODE_REQUESTED is processed to do other bookkeeping?\n\nShould mUpstreamWantingIfaces be updated while processing CMD_TETHER_MODE_[UN]REQUESTED instead of here?\n\nI don\u0027t think this is harmful since everything is on the same thread, but it seems like it might be easier to read.",
+      "range": {
+        "startLine": 1755,
+        "startChar": 16,
+        "endLine": 1755,
+        "endChar": 50
+      },
+      "revId": "4d6409d014260979058f21e43230fc7ca6a2ce2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
