@@ -34,6 +34,24 @@
       "revId": "1a68ea2d8f8b57a58b6ae8f3b6fb1e504d31ef2e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "215bcd8f_8480e7ec",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-04-11T01:49:08Z",
+      "side": 1,
+      "message": "That makes much more sense. I\u0027m afraid I didn\u0027t read the change description carefully enough.",
+      "parentUuid": "b8e5d51d_779ae6c2",
+      "revId": "1a68ea2d8f8b57a58b6ae8f3b6fb1e504d31ef2e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
