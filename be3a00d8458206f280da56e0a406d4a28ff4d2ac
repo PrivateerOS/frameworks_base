@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7965e398_d200df63",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4569,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-11T00:06:03Z",
+      "side": 1,
+      "message": "Is it relevant to log the error ?",
+      "range": {
+        "startLine": 4569,
+        "startChar": 40,
+        "endLine": 4569,
+        "endChar": 42
+      },
+      "revId": "be3a00d8458206f280da56e0a406d4a28ff4d2ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
