@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "0e192be6_ed69b3dd",
+        "filename": "core/java/android/provider/Settings.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 8176,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-11T23:46:17Z",
+      "side": 1,
+      "message": "After verification, many other settings in this file seem to use \",\".\n\nI changed \",\" into \"|\".",
+      "parentUuid": "38aa00bf_0065005e",
+      "range": {
+        "startLine": 8176,
+        "startChar": 13,
+        "endLine": 8176,
+        "endChar": 28
+      },
+      "revId": "13628f11234735fc9a3d45f9ea68fa5dfbd5daa8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7a8b74be_2c2fd901",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 3
