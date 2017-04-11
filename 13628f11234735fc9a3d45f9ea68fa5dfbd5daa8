@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "1bf89f71_0f168e91",
+        "filename": "core/java/android/provider/Settings.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 8176,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-11T03:16:59Z",
+      "side": 1,
+      "message": "So this implies there can be no commas within one of these test URLs.  That seems fine, but I wonder if there\u0027s a separate way to have a String[] variable and push its contents such that there aren\u0027t delimiter issues.",
+      "range": {
+        "startLine": 8176,
+        "startChar": 13,
+        "endLine": 8176,
+        "endChar": 28
+      },
+      "revId": "13628f11234735fc9a3d45f9ea68fa5dfbd5daa8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7a8b74be_2c2fd901",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 3
