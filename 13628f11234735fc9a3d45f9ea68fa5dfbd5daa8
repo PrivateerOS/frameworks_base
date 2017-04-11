@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "38aa00bf_0065005e",
+        "filename": "core/java/android/provider/Settings.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 8176,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-11T05:02:36Z",
+      "side": 1,
+      "message": "Good point. After a quick search I found that ! $ \u0026 \u0027 ( ) * + , ; \u003d are all valid URI (not URL) characters.\n\nNow I don\u0027t like the comma anymore. Three solutions:\n\n- use a space character\n- prepend the delimiter at the beginning of the string, that way the code can detect the delimiter dynamically (but it s very easy to forget it when pushing values).\n- add yet-another settings for fetching the delimiter, and use \u0027,\u0027 or \u0027 \u0027 as default.",
+      "parentUuid": "1bf89f71_0f168e91",
+      "range": {
+        "startLine": 8176,
+        "startChar": 13,
+        "endLine": 8176,
+        "endChar": 28
+      },
+      "revId": "13628f11234735fc9a3d45f9ea68fa5dfbd5daa8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7a8b74be_2c2fd901",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 3
@@ -36,6 +60,24 @@
       "writtenOn": "2017-04-11T01:47:35Z",
       "side": 1,
       "message": "Does it make sense to keep getCaptivePortalFallbackUrl() at this point? If anything I would expect getCaptivePortalFallbackUrl() to be implemented in terms of getCaptivePortalFallbackUrls()",
+      "revId": "13628f11234735fc9a3d45f9ea68fa5dfbd5daa8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d07f720_c567e2d2",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 678,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-11T05:02:36Z",
+      "side": 1,
+      "message": "Folded into this new function. Even if needed later, it can be easily extracted again later anyway.",
+      "parentUuid": "7a8b74be_2c2fd901",
       "revId": "13628f11234735fc9a3d45f9ea68fa5dfbd5daa8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
