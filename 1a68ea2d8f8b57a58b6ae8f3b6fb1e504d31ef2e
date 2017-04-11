@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1b361bcc_841fc1ae",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-04-11T01:11:15Z",
+      "side": 1,
+      "message": "Is it possible to hide this caching inside of getCaptivePortalServerHttpsUrl() and friends? Something like:\n\nprivate static String getCaptivePortalServerHttpsUrl(Context context) {\n        if (mCaptivePortalHttpsUrl \u003d\u003d null) {\n            mCaptivePortalHttpsUrl \u003d getSetting(context, Settings.Global.CAPTIVE_PORTAL_HTTPS_URL, DEFAULT_HTTPS_URL);\n        }\n        return mCaptivePortalHttpsUrl;\n    }\n\n\nThere\u0027s only one call site today but I can easily see mistakes happening if more are added later. Encapsulation would also make the caching more obvious to future readers.",
+      "revId": "1a68ea2d8f8b57a58b6ae8f3b6fb1e504d31ef2e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
