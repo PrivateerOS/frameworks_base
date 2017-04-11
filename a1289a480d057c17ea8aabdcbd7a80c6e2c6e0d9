@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ced2e365_2591003d",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1086,
+      "author": {
+        "id": 1103638
+      },
+      "writtenOn": "2017-04-11T08:43:31Z",
+      "side": 1,
+      "message": "too long",
+      "range": {
+        "startLine": 1086,
+        "startChar": 79,
+        "endLine": 1086,
+        "endChar": 135
+      },
+      "revId": "a1289a480d057c17ea8aabdcbd7a80c6e2c6e0d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
