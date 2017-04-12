@@ -103,4 +103,6 @@ oneway interface IConnectionService {
 
     void handoverFailed(String callId, in ConnectionRequest request,
             int error, in Session.Info sessionInfo);
+
+    void addParticipantWithConference(String callId, String recipients);
 }
