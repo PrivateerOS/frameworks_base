@@ -18,10 +18,12 @@ package android.telecom;
 
 import android.annotation.NonNull;
 import android.content.ComponentName;
+import android.content.pm.PackageParser;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.os.Process;
 import android.os.UserHandle;
+import android.text.TextUtils;
 
 import java.util.Objects;
 
@@ -139,6 +141,49 @@ public final class PhoneAccountHandle implements Parcelable {
         mComponentName.writeToParcel(out, flags);
         out.writeString(mId);
         mUserHandle.writeToParcel(out, flags);
+    }
+
+    /**
+     * Returns a {@link String} which unambiguously describes this {@link PhoneAccountHandle}.  You
+     * can later recover the {@link PhoneAccountHandle} from this {@link String} using
+     * {@link #unflattenFromString(String)}.
+     * <p>
+     * Format: {@code packageName:className:id}
+     * <p>
+     * Where:
+     * <ul>
+     *     <li>packageName = {@link #getComponentName()}.{@link ComponentName#getPackageName()}</li>
+     *     <li>className = {@link #getComponentName()}.{@link ComponentName#getClassName()}</li>
+     *     <li>id = {@link #getId()}</li>
+     * </ul>
+     *
+     * @return
+     */
+    public String flattenToString() {
+        return getComponentName().getPackageName() + ":" + getComponentName().getClassName() + ":"
+                + getId();
+    }
+
+    /**
+     * Recovers a {@link PhoneAccountHandle} from a {@link String} which was previously created with
+     * {@link #flattenToString()}.
+     * <p>
+     * See {@link #flattenToString()} for the flattened string format.
+     *
+     * @param str the flattened {@link PhoneAccountHandle} {@link String}.
+     * @return a {@link PhoneAccountHandle} containing the {@link ComponentName} and ID that were
+     * encoded in <var>str</var>.
+     */
+    public static PhoneAccountHandle unflattenFromString(String str) {
+        if (TextUtils.isEmpty(str)) {
+            return null;
+        }
+        String[] parts = str.split("[:]");
+        if (parts.length != 3) {
+            return null;
+        }
+
+        return new PhoneAccountHandle(new ComponentName(parts[0], parts[1]), parts[2]);
     }
 
     private void checkParameters(ComponentName componentName, UserHandle userHandle) {

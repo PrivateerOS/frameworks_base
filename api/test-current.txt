@@ -37413,9 +37413,11 @@ package android.telecom {
     ctor public PhoneAccountHandle(android.content.ComponentName, java.lang.String);
     ctor public PhoneAccountHandle(android.content.ComponentName, java.lang.String, android.os.UserHandle);
     method public int describeContents();
+    method public java.lang.String flattenToString();
     method public android.content.ComponentName getComponentName();
     method public java.lang.String getId();
     method public android.os.UserHandle getUserHandle();
+    method public static android.telecom.PhoneAccountHandle unflattenFromString(java.lang.String);
     method public void writeToParcel(android.os.Parcel, int);
     field public static final android.os.Parcelable.Creator<android.telecom.PhoneAccountHandle> CREATOR;
   }
@@ -37642,6 +37644,24 @@ package android.telecom {
     method public int getWidth();
     method public void writeToParcel(android.os.Parcel, int);
     field public static final android.os.Parcelable.Creator<android.telecom.VideoProfile.CameraCapabilities> CREATOR;
+  }
+
+}
+
+package android.telecom.providers {
+
+  public class PhoneAccounts {
+    ctor public PhoneAccounts();
+    method public static android.content.ContentValues getContentValuesForPhoneAccount(android.telecom.PhoneAccount);
+    field public static final java.lang.String ACCOUNT = "account";
+    field public static final java.lang.String ADDRESS = "address";
+    field public static final java.lang.String CAPABILITIES = "capabilities";
+    field public static final android.net.Uri CONTENT_URI;
+    field public static final java.lang.String HANDLE = "handle";
+    field public static final java.lang.String IS_ENABLED = "is_enabled";
+    field public static final java.lang.String LABEL = "label";
+    field public static final java.lang.String SHORT_DESCRIPTION = "short_description";
+    field public static final java.lang.String SUBSCRIPTION_ADDRESS = "subscription_address";
   }
 
 }
