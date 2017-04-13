@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "68b2cd54_90ba53dd",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 707,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-13T07:21:40Z",
+      "side": 1,
+      "message": "This has a slightly funky name.  It\u0027s more like mNextFallbackUrlSeed or something.  I\u0027m not good at naming.",
+      "range": {
+        "startLine": 707,
+        "startChar": 8,
+        "endLine": 707,
+        "endChar": 24
+      },
+      "revId": "d49012117bee8dc8a3f56709e94535008f790bd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
