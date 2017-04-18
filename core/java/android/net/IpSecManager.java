@@ -260,12 +260,12 @@ public final class IpSecManager {
      * address associated with that transform will throw an IOException. In addition, if the
      * IpSecTransform is later deactivated, the socket will throw an IOException on any calls to
      * send() or receive() until the transform is removed from the socket by calling {@link
-     * #removeTransportModeTransform(Socket, IpSecTransform)};
+     * #removeTransportModeTransform(IpSecTransform, Socket)};
      *
-     * @param socket a stream socket
      * @param transform an {@link IpSecTransform}, which must be an active Transport Mode transform.
+     * @param socket a stream socket
      */
-    public void applyTransportModeTransform(Socket socket, IpSecTransform transform)
+    public void applyTransportModeTransform(IpSecTransform transform, Socket socket)
             throws IOException {
         applyTransportModeTransform(ParcelFileDescriptor.fromSocket(socket), transform);
     }
@@ -277,12 +277,12 @@ public final class IpSecManager {
      * address associated with that transform will throw an IOException. In addition, if the
      * IpSecTransform is later deactivated, the socket will throw an IOException on any calls to
      * send() or receive() until the transform is removed from the socket by calling {@link
-     * #removeTransportModeTransform(DatagramSocket, IpSecTransform)};
+     * #removeTransportModeTransform(IpSecTransform, DatagramSocket)};
      *
-     * @param socket a datagram socket
      * @param transform an {@link IpSecTransform}, which must be an active Transport Mode transform.
+     * @param socket a datagram socket
      */
-    public void applyTransportModeTransform(DatagramSocket socket, IpSecTransform transform)
+    public void applyTransportModeTransform(IpSecTransform transform, DatagramSocket socket)
             throws IOException {
         applyTransportModeTransform(ParcelFileDescriptor.fromDatagramSocket(socket), transform);
     }
@@ -303,12 +303,12 @@ public final class IpSecManager {
      * associated with that transform will throw an IOException. In addition, if the IpSecTransform
      * is later deactivated, the socket will throw an IOException on any calls to send() or
      * receive() until the transform is removed from the socket by calling {@link
-     * #removeTransportModeTransform(Socket, IpSecTransform)};
+     * #removeTransportModeTransform(IpSecTransform, FileDescriptor)};
      *
-     * @param socket a socket file descriptor
      * @param transform an {@link IpSecTransform}, which must be an active Transport Mode transform.
+     * @param socket a socket file descriptor
      */
-    public void applyTransportModeTransform(FileDescriptor socket, IpSecTransform transform)
+    public void applyTransportModeTransform(IpSecTransform transform, FileDescriptor socket)
             throws IOException {
         applyTransportModeTransform(new ParcelFileDescriptor(socket), transform);
     }
@@ -336,7 +336,7 @@ public final class IpSecManager {
      * @param socket a socket that previously had a transform applied to it.
      * @param transform the IPsec Transform that was previously applied to the given socket
      */
-    public void removeTransportModeTransform(Socket socket, IpSecTransform transform)
+    public void removeTransportModeTransform(IpSecTransform transform, Socket socket)
             throws IOException {
         removeTransportModeTransform(ParcelFileDescriptor.fromSocket(socket), transform);
     }
@@ -351,7 +351,7 @@ public final class IpSecManager {
      * @param socket a socket that previously had a transform applied to it.
      * @param transform the IPsec Transform that was previously applied to the given socket
      */
-    public void removeTransportModeTransform(DatagramSocket socket, IpSecTransform transform)
+    public void removeTransportModeTransform(IpSecTransform transform, DatagramSocket socket)
             throws IOException {
         removeTransportModeTransform(ParcelFileDescriptor.fromDatagramSocket(socket), transform);
     }
@@ -366,7 +366,7 @@ public final class IpSecManager {
      * @param socket a socket file descriptor that previously had a transform applied to it.
      * @param transform the IPsec Transform that was previously applied to the given socket
      */
-    public void removeTransportModeTransform(FileDescriptor socket, IpSecTransform transform)
+    public void removeTransportModeTransform(IpSecTransform transform, FileDescriptor socket)
             throws IOException {
         removeTransportModeTransform(new ParcelFileDescriptor(socket), transform);
     }
