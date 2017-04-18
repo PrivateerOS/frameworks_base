@@ -466,6 +466,25 @@ public final class BluetoothAdapter {
         "android.bluetooth.adapter.action.BLE_STATE_CHANGED";
 
     /**
+     * Broadcast Action: The notifys Bluetooth BD (mac) address
+     * updated event.
+     *
+     * @hide
+     */
+    public static final String ACTION_BT_BD_ADDR_CHANGED =
+        "android.bluetooth.adapter.action.BT_BD_ADDR_CHANGED";
+
+    /**
+     * Extra used by {@link #ACTION_BT_BD_ADDR_CHANGED}
+     *
+     * This extra represents the BD Address.
+    *
+    * @hide
+     */
+    public static final String EXTRA_BT_BD_ADDR =
+          "android.bluetooth.adapter.extra.BT_BD_ADDR";
+
+    /**
      * Broadcast Action: The notifys Bluetooth ACL connected event. This will be
      * by BLE Always on enabled application to know the ACL_CONNECTED event
      * when Bluetooth state in STATE_BLE_ON. This denotes GATT connection
