@@ -22,6 +22,30 @@
       "revId": "6e1766316def385889b398f806339a8e60e9bc30",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c30ccb2a_932e9a54",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1880,
+      "author": {
+        "id": 1102318
+      },
+      "writtenOn": "2017-04-19T04:09:14Z",
+      "side": 1,
+      "message": "Actually, it should not be null, since getOpPackageName() doesn\u0027t return NULL. I will change it.\nI think IllegalArgumentException would be better here.",
+      "parentUuid": "bf11160f_f4d0e986",
+      "range": {
+        "startLine": 1876,
+        "startChar": 0,
+        "endLine": 1880,
+        "endChar": 13
+      },
+      "revId": "6e1766316def385889b398f806339a8e60e9bc30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
