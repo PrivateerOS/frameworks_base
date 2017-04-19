@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf11160f_f4d0e986",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1880,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-19T03:57:11Z",
+      "side": 1,
+      "message": "Is it ever valid for callingPkg to be null? If not, then just make this code throw NullPointerException or IllegalArgumentException.",
+      "range": {
+        "startLine": 1876,
+        "startChar": 0,
+        "endLine": 1880,
+        "endChar": 13
+      },
+      "revId": "6e1766316def385889b398f806339a8e60e9bc30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
