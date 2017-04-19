@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1586ec6d_8d0d4857",
+        "filename": "libs/hwui/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2017-04-19T23:45:53Z",
+      "side": 1,
+      "message": "TODO can be removed. HWUI_COMPILE_SYMBOLS is obsolete/unused, we always -fvsibility\u003dhidden",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 39
+      },
+      "revId": "6f4ddca03b61f34fa196e2b3da2efaaafd051b33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1276ef50_cc35f67d",
+        "filename": "libs/hwui/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2017-04-19T23:45:53Z",
+      "side": 1,
+      "message": "TODO isn\u0027t needed. In internal master HWUI_NEW_OPS is already removed as a define, it\u0027s always enabled. This was a temporary N migration define.",
+      "range": {
+        "startLine": 44,
+        "startChar": 0,
+        "endLine": 44,
+        "endChar": 30
+      },
+      "revId": "6f4ddca03b61f34fa196e2b3da2efaaafd051b33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
