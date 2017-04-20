@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "93302e16_2f674b59",
+        "filename": "native/android/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-04-20T00:37:29Z",
+      "side": 1,
+      "message": "I assume this shouldn\u0027t be part of this change? (Or you need to remove these from the Android.mk)",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 92,
+        "endChar": 1
+      },
+      "revId": "ed7354cc642a9fc42bc79021aa0346417fc2831f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
