@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "efaa7c28_b0071826",
+        "filename": "libs/hwui/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-04-20T00:40:55Z",
+      "side": 1,
+      "message": "This is redundant with cc_benchmark",
+      "range": {
+        "startLine": 309,
+        "startChar": 0,
+        "endLine": 309,
+        "endChar": 41
+      },
+      "revId": "ed7354cc642a9fc42bc79021aa0346417fc2831f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "93302e16_2f674b59",
         "filename": "native/android/Android.bp",
         "patchSetId": 4
