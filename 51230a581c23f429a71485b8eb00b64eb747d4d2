@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6736f090_81ee7903",
+        "filename": "core/java/android/net/nsd/NsdManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 426,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-20T06:48:51Z",
+      "side": 1,
+      "message": "You might also consider trying:\n\n   (handler).removeMessages(RESOLVE_SERVICE_TIMEOUT, serviceInfo);\n\nto avoid dealing with duplicates.",
+      "range": {
+        "startLine": 426,
+        "startChar": 25,
+        "endLine": 426,
+        "endChar": 26
+      },
+      "revId": "51230a581c23f429a71485b8eb00b64eb747d4d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
