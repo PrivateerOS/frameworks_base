@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "1d4941b4_27e7e61d",
+        "filename": "core/java/android/net/nsd/NsdManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-20T15:08:29Z",
+      "side": 1,
+      "message": "Was there any rationale on picking this number? If so, add it here in a comment.",
+      "range": {
+        "startLine": 127,
+        "startChar": 4,
+        "endLine": 127,
+        "endChar": 64
+      },
+      "revId": "51230a581c23f429a71485b8eb00b64eb747d4d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "97110077_71e5776f",
+        "filename": "core/java/android/net/nsd/NsdManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-20T15:08:29Z",
+      "side": 1,
+      "message": "Why pick 101 if existing codes are small numbers?",
+      "range": {
+        "startLine": 305,
+        "startChar": 66,
+        "endLine": 305,
+        "endChar": 69
+      },
+      "revId": "51230a581c23f429a71485b8eb00b64eb747d4d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6736f090_81ee7903",
         "filename": "core/java/android/net/nsd/NsdManager.java",
         "patchSetId": 3
