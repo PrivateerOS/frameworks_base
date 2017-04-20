@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "10917080_22e9c7a4",
+        "filename": "tests/net/java/android/net/nsd/NsdManagerTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-20T06:25:15Z",
+      "side": 1,
+      "message": "What causes the thread to stop?\n\nYou might be able to use android.os.test.TestLooper and then call looper.dispatchAll() in the test.",
+      "range": {
+        "startLine": 165,
+        "startChar": 14,
+        "endLine": 165,
+        "endChar": 19
+      },
+      "revId": "50fdc713234261b0e48365cd558d29fcb4803296",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
