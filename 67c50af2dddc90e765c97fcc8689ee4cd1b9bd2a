@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0c021649_dd281e3e",
+        "filename": "core/java/android/net/nsd/NsdManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-04-20T01:13:00Z",
+      "side": 1,
+      "message": "is this if statement always true?",
+      "revId": "67c50af2dddc90e765c97fcc8689ee4cd1b9bd2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
