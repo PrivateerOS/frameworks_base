@@ -25,6 +25,10 @@ import android.os.RemoteException;
 import android.os.SystemProperties;
 import android.provider.Settings.Global;
 import android.util.Slog;
+import android.content.Context;
+import android.media.AudioSystem;
+import android.provider.Settings;
+
 
 import com.android.internal.app.LocalePicker;
 import com.android.internal.app.LocalePicker.LocaleInfo;
@@ -50,6 +54,7 @@ final class HdmiCecLocalDevicePlayback extends HdmiCecLocalDevice {
             SystemProperties.getBoolean(Constants.PROPERTY_SET_MENU_LANGUAGE, false);
 
     private boolean mIsActiveSource = false;
+    private static final String NRDP_EXTERNAL_SURROUND_SOUND_ENABLED = "nrdp_external_surround_sound_enabled";
 
     // Used to keep the device awake while it is the active source. For devices that
     // cannot wake up via CEC commands, this address the inconvenience of having to
@@ -159,6 +164,14 @@ final class HdmiCecLocalDevicePlayback extends HdmiCecLocalDevice {
         if (!connected) {
             getWakeLock().release();
         }
+
+        mService.getAudioManager().setWiredDeviceConnectionState(
+                AudioSystem.DEVICE_OUT_HDMI_ARC,
+                connected ? 1 : 0, "", "");
+
+        Context context = mService.getContext();
+            Settings.Global.putInt(context.getContentResolver(),
+                NRDP_EXTERNAL_SURROUND_SOUND_ENABLED, connected ? 1 : 0);
     }
 
     @Override
