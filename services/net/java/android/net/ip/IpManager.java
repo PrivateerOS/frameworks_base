@@ -611,16 +611,28 @@ public class IpManager extends StateMachine {
             return;
         }
 
+        // Thread-unsafe access to mApfFilter but just used for debugging.
+        final ApfFilter apfFilter = mApfFilter;
+        final ProvisioningConfiguration provisioningConfig = mConfiguration;
+
         IndentingPrintWriter pw = new IndentingPrintWriter(writer, "  ");
         pw.println(mTag + " APF dump:");
         pw.increaseIndent();
-        // Thread-unsafe access to mApfFilter but just used for debugging.
-        ApfFilter apfFilter = mApfFilter;
         if (apfFilter != null) {
             apfFilter.dump(pw);
         } else {
-            pw.println("No apf support");
+            if (provisioningConfig != null) {
+                pw.println("No active ApfFilter; provisioned capabilities: " + provisioningConfig.mApfCapabilities);
+            } else {
+                pw.println("N/A -- no ProvisioningConfiguration available");
+            }
         }
+        pw.decreaseIndent();
+
+        pw.println();
+        pw.println(mTag + " current ProvisioningConfiguration:");
+        pw.increaseIndent();
+        pw.println((provisioningConfig != null) ? provisioningConfig : "N/A");
         pw.decreaseIndent();
 
         pw.println();
