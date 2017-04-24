@@ -92,6 +92,68 @@ public class IpSecService extends IIpSecService.Stub {
     @GuardedBy("mLock")
     private final SparseArray<UdpSocketRecord> mUdpSocketRecords = new SparseArray<>();
 
+    /* Very simple counting class that looks much like a counting semaphore */
+    public static class ResourceTracker {
+        private final int mMax;
+        int mCurrent;
+
+        ResourceTracker(int max) {
+            mMax = max;
+            mCurrent = 0;
+        }
+
+        synchronized boolean isAvailable() {
+            return (mCurrent < mMax);
+        }
+
+        synchronized void take() {
+            if (!isAvailable()) {
+                Log.wtf(TAG, "Too many resources allocated!");
+            }
+            mCurrent++;
+        }
+
+        synchronized void give() {
+            if (mCurrent <= 0) {
+                Log.wtf(TAG, "We've released this resource too many times");
+            }
+            mCurrent--;
+        }
+    }
+
+    private static final class UserQuotaTracker {
+        public static final int MAX_NUM_SOCKETS = 2;
+        public static final int MAX_NUM_TRANSFORMS = 4;
+        public static final int MAX_NUM_SPIS = 8;
+
+        /* Record for one users's IpSecService-managed objects */
+        public static class UserRecord {
+            public final ResourceTracker socket;
+            public final ResourceTracker transform;
+            public final ResourceTracker spi;
+
+            UserRecord() {
+                socket = new ResourceTracker(MAX_NUM_SOCKETS);
+                transform = new ResourceTracker(MAX_NUM_TRANSFORMS);
+                spi = new ResourceTracker(MAX_NUM_SPIS);
+            }
+        }
+
+        private final SparseArray<UserRecord> mUserRecords = new SparseArray<>();
+
+        /* a never-fail getter so that we can populate the list of UIDs as-needed */
+        public synchronized UserRecord getUserRecord(int uid) {
+            UserRecord r = mUserRecords.get(uid);
+            if (r == null) {
+                r = new UserRecord();
+                mUserRecords.put(uid, r);
+            }
+            return r;
+        }
+    }
+
+    private static final UserQuotaTracker mUserQuotaTracker = new UserQuotaTracker();
+
     /**
      * The ManagedResource class provides a facility to cleanly and reliably release system
      * resources. It relies on two things: an IBinder that allows ManagedResource to automatically
@@ -167,6 +229,9 @@ public class IpSecService extends IIpSecService.Stub {
          * <p>Calls to this are always guarded by mLock
          */
         protected abstract void releaseResources() throws RemoteException;
+
+        /** Get the resource tracker for this resource */
+        protected abstract ResourceTracker getResourceTracker();
     };
 
     private final class TransformRecord extends ManagedResource {
@@ -188,7 +253,7 @@ public class IpSecService extends IIpSecService.Stub {
             for (int direction : DIRECTIONS) {
                 mSpis[direction].setLockedByTransform();
             }
-            ;
+
             if (mSocket != null) {
                 mSocket.addTransformLock();
             }
@@ -232,6 +297,11 @@ public class IpSecService extends IIpSecService.Stub {
 
             mConfig = null;
             mSpis = null;
+        }
+
+        @Override
+        protected ResourceTracker getResourceTracker() {
+            return mUserQuotaTracker.getUserRecord(this.uid).transform;
         }
     }
 
@@ -282,6 +352,11 @@ public class IpSecService extends IIpSecService.Stub {
             mSpi = IpSecManager.INVALID_SECURITY_PARAMETER_INDEX;
         }
 
+        @Override
+        protected ResourceTracker getResourceTracker() {
+            return mUserQuotaTracker.getUserRecord(this.uid).spi;
+        }
+
         public int getSpi() {
             checkOwnerOrSystemAndThrow();
             return mSpi;
@@ -322,6 +397,11 @@ public class IpSecService extends IIpSecService.Stub {
                 Log.e(TAG, "Failed to close UDP Encapsulation Socket " + mPort);
             }
             mSocket = null;
+        }
+
+        @Override
+        protected ResourceTracker getResourceTracker() {
+            return mUserQuotaTracker.getUserRecord(this.uid).socket;
         }
 
         public int getPort() {
@@ -413,8 +493,15 @@ public class IpSecService extends IIpSecService.Stub {
 
         int spi = IpSecManager.INVALID_SECURITY_PARAMETER_INDEX;
         String localAddress = "";
+
         try {
             synchronized (mLock) {
+                if (!mUserQuotaTracker.getUserRecord(Binder.getCallingUid()).spi.isAvailable()) {
+                    return new IpSecSpiResponse(
+                            IpSecManager.Status.RESOURCE_UNAVAILABLE,
+                            IpSecManager.INVALID_RESOURCE_ID,
+                            spi);
+                }
                 spi =
                         getNetdInstance()
                                 .ipSecAllocateSpi(
@@ -466,8 +553,8 @@ public class IpSecService extends IIpSecService.Stub {
     }
 
     /**
-     * This function finds and forcibly binds to a random system port, ensuring that the port
-     * cannot be unbound.
+     * This function finds and forcibly binds to a random system port, ensuring that the port cannot
+     * be unbound.
      *
      * <p>A socket cannot be un-bound from a port if it was bound to that port by number. To select
      * a random open port and then bind by number, this function creates a temp socket, binds to a
@@ -514,22 +601,32 @@ public class IpSecService extends IIpSecService.Stub {
         int resourceId = mNextResourceId.getAndIncrement();
         FileDescriptor sockFd = null;
         try {
-            sockFd = Os.socket(AF_INET, SOCK_DGRAM, IPPROTO_UDP);
-
-            if (port != 0) {
-                Log.v(TAG, "Binding to port " + port);
-                Os.bind(sockFd, INADDR_ANY, port);
-            } else {
-                bindToRandomPort(sockFd);
-            }
-            // This code is common to both the unspecified and specified port cases
-            Os.setsockoptInt(
-                    sockFd,
-                    OsConstants.IPPROTO_UDP,
-                    OsConstants.UDP_ENCAP,
-                    OsConstants.UDP_ENCAP_ESPINUDP);
-
             synchronized (mLock) {
+                if (!mUserQuotaTracker
+                        .getUserRecord(Binder.getCallingUid())
+                        .spi
+                        .isAvailable()) {
+                    return new IpSecUdpEncapResponse(
+                            IpSecManager.Status.RESOURCE_UNAVAILABLE,
+                            IpSecManager.INVALID_RESOURCE_ID,
+                            port,
+                            null);
+                }
+                sockFd = Os.socket(AF_INET, SOCK_DGRAM, IPPROTO_UDP);
+
+                if (port != 0) {
+                    Log.v(TAG, "Binding to port " + port);
+                    Os.bind(sockFd, INADDR_ANY, port);
+                } else {
+                    bindToRandomPort(sockFd);
+                }
+                // This code is common to both the unspecified and specified port cases
+                Os.setsockoptInt(
+                        sockFd,
+                        OsConstants.IPPROTO_UDP,
+                        OsConstants.UDP_ENCAP,
+                        OsConstants.UDP_ENCAP_ESPINUDP);
+
                 mUdpSocketRecords.put(
                         resourceId, new UdpSocketRecord(resourceId, binder, sockFd, port));
             }
@@ -587,6 +684,10 @@ public class IpSecService extends IIpSecService.Stub {
         int resourceId = mNextResourceId.getAndIncrement();
         // Synchronize the whole block here because we are using other ManagedResources
         synchronized (mLock) {
+            if (!mUserQuotaTracker.getUserRecord(Binder.getCallingUid()).spi.isAvailable()) {
+                return new IpSecTransformResponse(
+                        IpSecManager.Status.RESOURCE_UNAVAILABLE, IpSecManager.INVALID_RESOURCE_ID);
+            }
             SpiRecord[] spis = new SpiRecord[DIRECTIONS.length];
             // TODO: Basic input validation here since it's coming over the Binder
             int encapType, encapLocalPort = 0, encapRemotePort = 0;
