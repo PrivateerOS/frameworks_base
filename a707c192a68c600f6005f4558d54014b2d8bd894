@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "adfa4c1c_24ce5a10",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 624,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T13:10:02Z",
+      "side": 1,
+      "message": "you can use Object.toString() to manage null refs for you and fold both branches into something like:\n\npw.pringln(\"No active ApfFilter. Capabilities: \" + Objects.toString(provisioningConfig.mApfCapabilities);",
+      "range": {
+        "startLine": 624,
+        "startChar": 12,
+        "endLine": 624,
+        "endChar": 45
+      },
+      "revId": "a707c192a68c600f6005f4558d54014b2d8bd894",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3d5166fa_1e1bb0e5",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T13:10:02Z",
+      "side": 1,
+      "message": "line too long.",
+      "range": {
+        "startLine": 625,
+        "startChar": 100,
+        "endLine": 625,
+        "endChar": 116
+      },
+      "revId": "a707c192a68c600f6005f4558d54014b2d8bd894",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "752960d5_59698de9",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 635,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T13:10:02Z",
+      "side": 1,
+      "message": "Consider using Objects.toString().",
+      "range": {
+        "startLine": 635,
+        "startChar": 19,
+        "endLine": 635,
+        "endChar": 76
+      },
+      "revId": "a707c192a68c600f6005f4558d54014b2d8bd894",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
