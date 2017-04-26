@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "cd198240_09795469",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 624,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-26T07:00:56Z",
+      "side": 1,
+      "message": "I don\u0027t think I can do that because mApfCapabilities is a member of provisioningConfig and I\u0027d get an NPE (right?).",
+      "parentUuid": "adfa4c1c_24ce5a10",
+      "range": {
+        "startLine": 624,
+        "startChar": 12,
+        "endLine": 624,
+        "endChar": 45
+      },
+      "revId": "a707c192a68c600f6005f4558d54014b2d8bd894",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3d5166fa_1e1bb0e5",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "973781e5_6b8ab595",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-26T07:00:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3d5166fa_1e1bb0e5",
+      "range": {
+        "startLine": 625,
+        "startChar": 100,
+        "endLine": 625,
+        "endChar": 116
+      },
+      "revId": "a707c192a68c600f6005f4558d54014b2d8bd894",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "752960d5_59698de9",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 2
@@ -59,6 +107,30 @@
       "writtenOn": "2017-04-25T13:10:02Z",
       "side": 1,
       "message": "Consider using Objects.toString().",
+      "range": {
+        "startLine": 635,
+        "startChar": 19,
+        "endLine": 635,
+        "endChar": 76
+      },
+      "revId": "a707c192a68c600f6005f4558d54014b2d8bd894",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6c8c20aa_1b275104",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 635,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-26T07:00:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "752960d5_59698de9",
       "range": {
         "startLine": 635,
         "startChar": 19,
