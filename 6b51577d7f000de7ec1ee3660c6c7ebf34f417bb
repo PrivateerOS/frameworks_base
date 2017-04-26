@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e3b07445_18015911",
+        "filename": "services/core/java/com/android/server/lights/LightsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2017-04-26T17:47:47Z",
+      "side": 1,
+      "message": "nit: I\u0027d prefer this to be above line 136, in the same order of the if statement.",
+      "range": {
+        "startLine": 142,
+        "startChar": 16,
+        "endLine": 142,
+        "endChar": 28
+      },
+      "revId": "6b51577d7f000de7ec1ee3660c6c7ebf34f417bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
