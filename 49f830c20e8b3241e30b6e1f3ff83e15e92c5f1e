@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f0dbd4fd_f2b757f1",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-26T08:18:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6196eb4a_1962b7cf",
+      "range": {
+        "startLine": 624,
+        "startChar": 0,
+        "endLine": 627,
+        "endChar": 60
+      },
+      "revId": "49f830c20e8b3241e30b6e1f3ff83e15e92c5f1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "83bb6f4c_5c6cdff7",
         "filename": "services/net/java/android/net/util/ConnectivityPacketSummary.java",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2017-04-26T08:06:18Z",
       "side": 1,
       "message": "Any reason to make this change?",
+      "range": {
+        "startLine": 371,
+        "startChar": 0,
+        "endLine": 373,
+        "endChar": 63
+      },
+      "revId": "49f830c20e8b3241e30b6e1f3ff83e15e92c5f1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5e968ca6_6922ceb7",
+        "filename": "services/net/java/android/net/util/ConnectivityPacketSummary.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 373,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-26T08:18:59Z",
+      "side": 1,
+      "message": "I noticed some warnings go by about this in the build output, so wanted to fix it while it was recent in memory.",
+      "parentUuid": "83bb6f4c_5c6cdff7",
       "range": {
         "startLine": 371,
         "startChar": 0,
