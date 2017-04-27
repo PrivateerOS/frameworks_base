@@ -741,7 +741,7 @@ $(gen): PRIVATE_SRC_FILES := $(aidl_files)
 ALL_SDK_FILES += $(gen)
 $(gen): $(aidl_files) | $(AIDL)
 		@echo Aidl Preprocess: $@
-		$(hide) $(AIDL) --preprocess $@ $(PRIVATE_SRC_FILES)
+		$(hide) $(AIDL_ASAN_OPTIONS) $(AIDL) --preprocess $@ $(PRIVATE_SRC_FILES)
 
 # the documentation
 # ============================================================
