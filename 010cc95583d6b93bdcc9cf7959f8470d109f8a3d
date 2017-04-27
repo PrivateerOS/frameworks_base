@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "91c45b1e_3cff8ef0",
+        "filename": "core/java/android/bluetooth/le/AdvertisingSetParameters.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1051163
+      },
+      "writtenOn": "2017-04-27T12:30:21Z",
+      "side": 1,
+      "message": "advertisEment",
+      "range": {
+        "startLine": 259,
+        "startChar": 51,
+        "endLine": 259,
+        "endChar": 64
+      },
+      "revId": "010cc95583d6b93bdcc9cf7959f8470d109f8a3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f13e2f59_90adb550",
+        "filename": "core/java/android/bluetooth/le/AdvertisingSetParameters.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1051163
+      },
+      "writtenOn": "2017-04-27T12:30:21Z",
+      "side": 1,
+      "message": "advertisEment",
+      "range": {
+        "startLine": 271,
+        "startChar": 49,
+        "endLine": 271,
+        "endChar": 62
+      },
+      "revId": "010cc95583d6b93bdcc9cf7959f8470d109f8a3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
