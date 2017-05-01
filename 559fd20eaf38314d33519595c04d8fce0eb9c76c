@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c9576dd3_0d5e2807",
+        "filename": "services/core/java/com/android/server/lights/LightsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2017-05-01T10:50:41Z",
+      "side": 1,
+      "message": "nit: line length\n\nshould be \u003c 100 characters",
+      "revId": "559fd20eaf38314d33519595c04d8fce0eb9c76c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
