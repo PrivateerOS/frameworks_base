@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a35d89e0_36f2b449",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2017-05-03T22:36:34Z",
+      "side": 1,
+      "message": "Can you update the commit message as follows?  \"Merged-In\" is not always necessary but for this particular case we have already applied this CL into our internal master to see if it works.  Thus adding \"Merged-In\" for this particular case should help us to avoid possible merge troubles.\n\n  Fixes: 37648930\n  Change-Id: I3a2b964b34aa57267bd777305200a2bfdc66f65c\n  Merged-In: I3a2b964b34aa57267bd777305200a2bfdc66f65c\n  Signed-off-by: gaoshang \u003cgaoshang@xiaomi.com\u003e",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 45
+      },
+      "revId": "70ddbdd9894d0875df212fde20f981316b3e67c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
