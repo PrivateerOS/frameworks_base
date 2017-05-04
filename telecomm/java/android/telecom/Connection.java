@@ -526,6 +526,15 @@ public abstract class Connection extends Conferenceable {
     public static final String EVENT_CALL_MERGE_FAILED = "android.telecom.event.CALL_MERGE_FAILED";
 
     /**
+     * When there is Emergency redial if phone account changed then inform InCallService
+     * with new phone account, so that InCallUI gets updated.
+     * {@link #sendConnectionEvent(String, Bundle)}.
+     * @hide
+     */
+    public static final String EVENT_PHONE_ACCOUNT_CHANGED =
+            "android.telecom.event.PHONE_ACCOUNT_CHANGED";
+
+    /**
      * Connection event used to inform {@link InCallService}s when a call has been put on hold by
      * the remote party.
      * <p>
