@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fa582191_4543f6b6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2017-05-04T01:38:03Z",
+      "side": 1,
+      "message": "Can you remove this line?  (Once the \"Fixes:\" line will be auto-linked to this URL in a future update of the code review site then this line would become redundant)",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 0
+      },
+      "revId": "311c9a6eace7c1949a040bf45d1f4faa6b66c6f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
