@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b2b013c9_655e5107",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2017-05-04T02:11:38Z",
+      "side": 1,
+      "message": "Sorry, I should have been clear.  What I have requested were removing \"https://issuetracker.google.com/issues/37648930\" and keeping \"Fixes: 37648930\".\n\nSeems that you did the opposite thing.",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 0
+      },
+      "revId": "70bc89bc5b312fedf300b77320ce2192778f4667",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
