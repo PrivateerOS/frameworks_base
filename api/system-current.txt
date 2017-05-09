@@ -53017,6 +53017,14 @@ package com.android.internal.util {
     method public abstract boolean apply(T);
   }
 
+  public class Predicates {
+    method public static <T> com.android.internal.util.Predicate<T> and(com.android.internal.util.Predicate<? super T>...);
+    method public static <T> com.android.internal.util.Predicate<T> and(java.lang.Iterable<? extends com.android.internal.util.Predicate<? super T>>);
+    method public static <T> com.android.internal.util.Predicate<T> not(com.android.internal.util.Predicate<? super T>);
+    method public static <T> com.android.internal.util.Predicate<T> or(com.android.internal.util.Predicate<? super T>...);
+    method public static <T> com.android.internal.util.Predicate<T> or(java.lang.Iterable<? extends com.android.internal.util.Predicate<? super T>>);
+  }
+
 }
 
 package dalvik.annotation {
