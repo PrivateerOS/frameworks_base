@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "74f7f6b1_0afeee67",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2717,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-05-11T05:05:15Z",
+      "side": 1,
+      "message": "Optional: I think this name is a bit too similar to existing method names such as rethrowFromSystemServer. I don\u0027t have good suggestions though. Maybe convertServiceException?",
+      "range": {
+        "startLine": 2717,
+        "startChar": 36,
+        "endLine": 2717,
+        "endChar": 59
+      },
+      "revId": "79d416005c5466158189ca381d9a75c214730025",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
