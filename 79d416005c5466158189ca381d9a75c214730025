@@ -22,6 +22,30 @@
       "revId": "79d416005c5466158189ca381d9a75c214730025",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0659471_9957c436",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2717,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-05-11T05:17:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "74f7f6b1_0afeee67",
+      "range": {
+        "startLine": 2717,
+        "startChar": 36,
+        "endLine": 2717,
+        "endChar": 59
+      },
+      "revId": "79d416005c5466158189ca381d9a75c214730025",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
