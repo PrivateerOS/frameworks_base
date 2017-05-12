@@ -133,13 +133,13 @@ public final class CachedBluetoothDevice implements Comparable<CachedBluetoothDe
             if (profile instanceof MapProfile) {
                 profile.setPreferred(mDevice, true);
             } else if (!mProfiles.contains(profile)) {
-                mRemovedProfiles.remove(profile);
-                mProfiles.add(profile);
                 if (profile instanceof PanProfile &&
                         ((PanProfile) profile).isLocalRoleNap(mDevice)) {
                     // Device doesn't support NAP, so remove PanProfile on disconnect
                     mLocalNapRoleConnected = true;
                 }
+                mRemovedProfiles.remove(profile);
+                mProfiles.add(profile);
             }
         } else if (profile instanceof MapProfile &&
                 newProfileState == BluetoothProfile.STATE_DISCONNECTED) {
