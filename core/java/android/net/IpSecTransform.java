@@ -108,6 +108,10 @@ public final class IpSecTransform implements AutoCloseable {
                     .rethrowAsRuntimeException();
         }
 
+        if (ipSecSrv != null) {
+            return ipSecSrv;
+        }
+
         return IIpSecService.Stub.asInterface(b);
     }
 
@@ -298,6 +302,23 @@ public final class IpSecTransform implements AutoCloseable {
         }
     }
 
+
+    /**
+     * Injecting IpSecService
+     * @hide
+     */
+    private IIpSecService ipSecSrv;
+    /**
+     * setIpSecService injects an IIpSecService for testing purpose
+     *
+     * @param IIpSecService Injected IIpSecService
+     * @hide
+     */
+    public IpSecTransform setIpSecService(IIpSecService ipSecSrv) {
+        this.ipSecSrv = ipSecSrv;
+        return this;
+    }
+
     /**
      * Builder object to facilitate the creation of IpSecTransform objects.
      *
@@ -475,6 +496,18 @@ public final class IpSecTransform implements AutoCloseable {
             mConfig.remoteAddress = remoteAddress;
             mConfig.mode = MODE_TUNNEL;
             return new IpSecTransform(mContext, mConfig);
+        }
+
+        /** @hide */
+        public IpSecTransform buildTransportModeTransform(InetAddress remoteAddress,
+                                                          IIpSecService ipSecSrv)
+                throws IpSecManager.ResourceUnavailableException,
+                        IpSecManager.SpiUnavailableException, IOException {
+            //FIXME: argument validation here
+            //throw new IllegalArgumentException("Natt Keepalive requires UDP Encapsulation");
+            mConfig.mode = MODE_TRANSPORT;
+            mConfig.remoteAddress = remoteAddress;
+            return new IpSecTransform(mContext, mConfig).setIpSecService(ipSecSrv).activate();
         }
 
         /**
