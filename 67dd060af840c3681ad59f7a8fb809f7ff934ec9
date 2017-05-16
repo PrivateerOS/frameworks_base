@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a2209dc_c94da1df",
+        "filename": "services/net/java/android/net/util/SharedLog.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-05-16T00:22:42Z",
+      "side": 1,
+      "message": "for the current SharedLog instance, isn\u0027t mSubSystem the current system ? This is a bit confusing in the context of forSubSystem() where subsytem has a subsubsystem ?",
+      "range": {
+        "startLine": 46,
+        "startChar": 25,
+        "endLine": 46,
+        "endChar": 35
+      },
+      "revId": "67dd060af840c3681ad59f7a8fb809f7ff934ec9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "835e90d4_0d256159",
+        "filename": "services/net/java/android/net/util/SharedLog.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-05-16T00:22:42Z",
+      "side": 1,
+      "message": "What about an enum for categories ? toString() on enum will print the name as expected.",
+      "range": {
+        "startLine": 101,
+        "startChar": 31,
+        "endLine": 101,
+        "endChar": 46
+      },
+      "revId": "67dd060af840c3681ad59f7a8fb809f7ff934ec9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
