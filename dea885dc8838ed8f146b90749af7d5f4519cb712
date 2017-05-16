@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "bcb7440a_d257074c",
+        "filename": "tests/net/java/com/android/server/connectivity/tethering/TetheringConfigurationTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-05-16T06:15:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4033a9e2_a819126c",
+      "range": {
+        "startLine": 50,
+        "startChar": 34,
+        "endLine": 50,
+        "endChar": 55
+      },
+      "revId": "dea885dc8838ed8f146b90749af7d5f4519cb712",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5b5e7d5a_99971e08",
         "filename": "tests/net/java/com/android/server/connectivity/tethering/TetheringConfigurationTest.java",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2017-05-16T06:09:13Z",
       "side": 1,
       "message": "mHasTelephonyManager?",
+      "range": {
+        "startLine": 56,
+        "startChar": 20,
+        "endLine": 56,
+        "endChar": 41
+      },
+      "revId": "dea885dc8838ed8f146b90749af7d5f4519cb712",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "599d7a1c_91473aba",
+        "filename": "tests/net/java/com/android/server/connectivity/tethering/TetheringConfigurationTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-05-16T06:15:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b5e7d5a_99971e08",
       "range": {
         "startLine": 56,
         "startChar": 20,
