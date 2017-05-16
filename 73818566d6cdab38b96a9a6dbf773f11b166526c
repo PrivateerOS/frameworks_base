@@ -22,6 +22,30 @@
       "revId": "73818566d6cdab38b96a9a6dbf773f11b166526c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "96c80a15_b4b46fd4",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-05-16T07:55:18Z",
+      "side": 0,
+      "message": "Ack.  Note that in this care there are 2 different messages being logged, and now we always just log them to the internal log (we don\u0027t emit them), because better safe than sorry for now.",
+      "parentUuid": "2d4bf8b1_84150295",
+      "range": {
+        "startLine": 263,
+        "startChar": 12,
+        "endLine": 263,
+        "endChar": 16
+      },
+      "revId": "73818566d6cdab38b96a9a6dbf773f11b166526c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
