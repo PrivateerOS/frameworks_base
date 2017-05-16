@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1b5ecd80_7cbcf252",
+        "filename": "services/net/java/android/net/util/SharedLog.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-05-16T05:36:25Z",
+      "side": 1,
+      "message": "Attempting to clarify.  In a hierarchy of components that make up a system sharing a log (think: Tethering or IpManager) each component can either use the SharedLog passed to it or create a subcomponent tag.  This way we can, for example, distinguish wlan0.RaDaemon log messages from rndis0.RaDaemon message, and so on.\n\nI tried to make sure the unittest was indicative of how things would look.",
+      "parentUuid": "3a2209dc_c94da1df",
+      "range": {
+        "startLine": 46,
+        "startChar": 25,
+        "endLine": 46,
+        "endChar": 35
+      },
+      "revId": "67dd060af840c3681ad59f7a8fb809f7ff934ec9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "835e90d4_0d256159",
         "filename": "services/net/java/android/net/util/SharedLog.java",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2017-05-16T00:22:42Z",
       "side": 1,
       "message": "What about an enum for categories ? toString() on enum will print the name as expected.",
+      "range": {
+        "startLine": 101,
+        "startChar": 31,
+        "endLine": 101,
+        "endChar": 46
+      },
+      "revId": "67dd060af840c3681ad59f7a8fb809f7ff934ec9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df923ad5_4f116e8d",
+        "filename": "services/net/java/android/net/util/SharedLog.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-05-16T05:36:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "835e90d4_0d256159",
       "range": {
         "startLine": 101,
         "startChar": 31,
