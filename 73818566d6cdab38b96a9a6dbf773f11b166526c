@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2d4bf8b1_84150295",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/IPv6TetheringCoordinator.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-05-16T06:34:22Z",
+      "side": 0,
+      "message": "Consider adding to SharedLog the concept of a current logging level, a` la --stderrthreshold. If you do that, then these cn just turn into \"sharedLog.verbose(...)\"",
+      "range": {
+        "startLine": 263,
+        "startChar": 12,
+        "endLine": 263,
+        "endChar": 16
+      },
+      "revId": "73818566d6cdab38b96a9a6dbf773f11b166526c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
