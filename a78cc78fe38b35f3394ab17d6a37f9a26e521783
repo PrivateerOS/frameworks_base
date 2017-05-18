@@ -22,6 +22,30 @@
       "revId": "a78cc78fe38b35f3394ab17d6a37f9a26e521783",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "28fd23e1_3a6d6d97",
+        "filename": "services/net/java/android/net/util/SharedLog.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-05-18T00:52:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7c7e4828_57906c9e",
+      "range": {
+        "startLine": 122,
+        "startChar": 12,
+        "endLine": 122,
+        "endChar": 43
+      },
+      "revId": "a78cc78fe38b35f3394ab17d6a37f9a26e521783",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
