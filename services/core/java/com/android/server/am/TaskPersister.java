@@ -409,7 +409,7 @@ public class TaskPersister {
 
     List<TaskRecord> restoreTasksForUserLocked(final int userId) {
         final ArrayList<TaskRecord> tasks = new ArrayList<TaskRecord>();
-        ArraySet<Integer> recoveredTaskIds = new ArraySet<Integer>();
+        ArrayList<Integer> recoveredTaskIds = new ArrayList<Integer>();
 
         File userTasksDir = getUserTasksDir(userId);
 
@@ -515,7 +515,7 @@ public class TaskPersister {
         return tasks;
     }
 
-    private static void removeObsoleteFiles(ArraySet<Integer> persistentTaskIds, File[] files) {
+    private static void removeObsoleteFiles(ArrayList<Integer> persistentTaskIds, File[] files) {
         if (DEBUG) Slog.d(TAG, "removeObsoleteFiles: persistentTaskIds=" + persistentTaskIds +
                 " files=" + files);
         if (files == null) {
@@ -565,7 +565,7 @@ public class TaskPersister {
         }
     }
 
-    private void removeObsoleteFiles(ArraySet<Integer> persistentTaskIds) {
+    private void removeObsoleteFiles(ArrayList<Integer> persistentTaskIds) {
         int[] candidateUserIds;
         synchronized (mService) {
             // Remove only from directories of the users who have recents in memory synchronized
@@ -621,7 +621,7 @@ public class TaskPersister {
         @Override
         public void run() {
             Process.setThreadPriority(Process.THREAD_PRIORITY_BACKGROUND);
-            ArraySet<Integer> persistentTaskIds = new ArraySet<Integer>();
+            ArrayList<Integer> persistentTaskIds = new ArrayList<Integer>();
             while (true) {
                 // We can't lock mService while holding TaskPersister.this, but we don't want to
                 // call removeObsoleteFiles every time through the loop, only the last time before
