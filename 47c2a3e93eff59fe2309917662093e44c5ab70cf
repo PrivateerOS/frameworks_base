@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ea7df065_4703732d",
+        "filename": "telephony/java/android/telephony/mbms/ServiceInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-06-07T23:51:40Z",
+      "side": 1,
+      "message": "Can use Parcel#writeTypedList and Parcel#createdTypedArrayList instead",
+      "range": {
+        "startLine": 116,
+        "startChar": 7,
+        "endLine": 124,
+        "endChar": 9
+      },
+      "revId": "47c2a3e93eff59fe2309917662093e44c5ab70cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
