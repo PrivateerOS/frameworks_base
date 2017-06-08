@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c4538f71_33170390",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/DeviceInfoUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1043718
+      },
+      "writtenOn": "2017-06-08T20:37:31Z",
+      "side": 1,
+      "message": "Line length is max 100 characters",
+      "range": {
+        "startLine": 79,
+        "startChar": 0,
+        "endLine": 80,
+        "endChar": 157
+      },
+      "revId": "3b87eba656e399ce4f9cb8476eb361743d91b586",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
