@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "b2d558ff_5e439481",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1110928
+      },
+      "writtenOn": "2017-06-08T21:29:47Z",
+      "side": 1,
+      "message": "We should have test for this. Add to settingslib/tests/integ/ \nplease?",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 25
+      },
+      "revId": "3b87eba656e399ce4f9cb8476eb361743d91b586",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c4538f71_33170390",
         "filename": "packages/SettingsLib/src/com/android/settingslib/DeviceInfoUtils.java",
         "patchSetId": 1
