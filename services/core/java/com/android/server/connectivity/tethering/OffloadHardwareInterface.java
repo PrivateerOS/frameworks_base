@@ -110,12 +110,29 @@ public class OffloadHardwareInterface {
         mControlCallback = null;
     }
 
+    public boolean setLocalPrefixes(ArrayList<String> localPrefixes) {
+        final CbResults results = new CbResults();
+        try {
+            mOffloadControl.setLocalPrefixes(localPrefixes,
+                    (boolean success, String errMsg) -> {
+                        results.success = success;
+                        results.errMsg = errMsg;
+                    });
+        } catch (RemoteException e) {
+            mLog.e("failed to setLocalPrefixes: " + e);
+            return false;
+        }
+
+        if (!results.success) mLog.e("setLocalPrefixes failed: " + results.errMsg);
+        return results.success;
+    }
+
     public boolean setUpstreamParameters(
             String iface, String v4addr, String v4gateway, ArrayList<String> v6gws) {
-        iface = iface != null ? iface : NO_INTERFACE_NAME;
-        v4addr = v4addr != null ? v4addr : NO_IPV4_ADDRESS;
-        v4gateway = v4gateway != null ? v4gateway : NO_IPV4_GATEWAY;
-        v6gws = v6gws != null ? v6gws : new ArrayList<>();
+        iface = (iface != null) ? iface : NO_INTERFACE_NAME;
+        v4addr = (v4addr != null) ? v4addr : NO_IPV4_ADDRESS;
+        v4gateway = (v4gateway != null) ? v4gateway : NO_IPV4_GATEWAY;
+        v6gws = (v6gws != null) ? v6gws : new ArrayList<>();
 
         final CbResults results = new CbResults();
         try {
@@ -131,6 +148,40 @@ public class OffloadHardwareInterface {
         }
 
         if (!results.success) mLog.e("setUpstreamParameters failed: " + results.errMsg);
+        return results.success;
+    }
+
+    public boolean addDownstreamPrefix(String ifname, String prefix) {
+        final CbResults results = new CbResults();
+        try {
+            mOffloadControl.addDownstream(ifname, prefix,
+                    (boolean success, String errMsg) -> {
+                        results.success = success;
+                        results.errMsg = errMsg;
+                    });
+        } catch (RemoteException e) {
+            mLog.e("failed to addDownstream: " + e);
+            return false;
+        }
+
+        if (!results.success) mLog.e("addDownstream failed: " + results.errMsg);
+        return results.success;
+    }
+
+    public boolean removeDownstreamPrefix(String ifname, String prefix) {
+        final CbResults results = new CbResults();
+        try {
+            mOffloadControl.removeDownstream(ifname, prefix,
+                    (boolean success, String errMsg) -> {
+                        results.success = success;
+                        results.errMsg = errMsg;
+                    });
+        } catch (RemoteException e) {
+            mLog.e("failed to removeDownstream: " + e);
+            return false;
+        }
+
+        if (!results.success) mLog.e("removeDownstream failed: " + results.errMsg);
         return results.success;
     }
 
