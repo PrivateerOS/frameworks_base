@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b61d341e_59c83e80",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1295,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-06-12T13:20:01Z",
+      "side": 0,
+      "message": "Just checking: this function is still needed ?",
+      "range": {
+        "startLine": 1295,
+        "startChar": 58,
+        "endLine": 1295,
+        "endChar": 64
+      },
+      "revId": "4375f67ce3bece140ec1c088a7259ad313061b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
