@@ -22,6 +22,30 @@
       "revId": "4375f67ce3bece140ec1c088a7259ad313061b78",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4fd429fc_a69fe824",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1295,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-06-13T02:39:09Z",
+      "side": 0,
+      "message": "Apparently not.",
+      "parentUuid": "b61d341e_59c83e80",
+      "range": {
+        "startLine": 1295,
+        "startChar": 58,
+        "endLine": 1295,
+        "endChar": 64
+      },
+      "revId": "4375f67ce3bece140ec1c088a7259ad313061b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

@@ -22,6 +22,30 @@
       "revId": "8c21aba44e5fdfbde386c0a120365146020bc557",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d8f63a75_1e7ca153",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1285,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-06-13T02:39:09Z",
+      "side": 1,
+      "message": "This is guaranteed by the code flow, yes.  The only way iface can be non-null if is if ns !\u003d null \u0026\u0026 ns.linkProperties !\u003d null \u0026\u0026 we found an IPv4 default route.\n\nThis is all going to get refactored into UNM or obliterated (no more IPv4 default route requirement, grumble grumble).\n\nFor now, I collapsed the two if statements and de-indented the v4-default-finding block.\n\nHopefully that helps readability a wee bit.",
+      "parentUuid": "8c1ade71_73449c12",
+      "range": {
+        "startLine": 1285,
+        "startChar": 37,
+        "endLine": 1285,
+        "endChar": 40
+      },
+      "revId": "8c21aba44e5fdfbde386c0a120365146020bc557",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
