@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a3921d8f_df659b03",
+        "filename": "telephony/java/android/telephony/MbmsDownloadManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-06-23T23:46:19Z",
+      "side": 1,
+      "message": "Spoke offline.\nMethod name gets changed to get...ForService in later CL.\nThe mkdir here is needed because this gets called immediately after the app calls download, so there won\u0027t necessarily be any temp files present yet.",
+      "parentUuid": "7842b1f9_7043af06",
+      "range": {
+        "startLine": 515,
+        "startChar": 6,
+        "endLine": 517,
+        "endChar": 9
+      },
+      "revId": "87546a5051c2d617773e6a75b62488b08edb2a33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "7426a060_6f110066",
         "filename": "telephony/java/android/telephony/MbmsDownloadManager.java",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "e7f24d18_be79ff56",
+        "filename": "telephony/java/android/telephony/MbmsDownloadManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-06-23T23:46:19Z",
+      "side": 1,
+      "message": "Spoke offline.\nIs that kind of cleanup request in the API? I don\u0027t see it in the architecture doc",
+      "parentUuid": "7426a060_6f110066",
+      "range": {
+        "startLine": 518,
+        "startChar": 15,
+        "endLine": 518,
+        "endChar": 36
+      },
+      "revId": "87546a5051c2d617773e6a75b62488b08edb2a33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c825c915_251e32cc",
         "filename": "telephony/java/android/telephony/mbms/MbmsDownloadReceiver.java",
         "patchSetId": 2
@@ -59,6 +107,30 @@
       "writtenOn": "2017-06-23T18:49:24Z",
       "side": 1,
       "message": "log expected filename",
+      "range": {
+        "startLine": 103,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 97
+      },
+      "revId": "87546a5051c2d617773e6a75b62488b08edb2a33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ebf2f9b9_f771672c",
+        "filename": "telephony/java/android/telephony/mbms/MbmsDownloadReceiver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-06-23T23:46:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c825c915_251e32cc",
       "range": {
         "startLine": 103,
         "startChar": 0,
