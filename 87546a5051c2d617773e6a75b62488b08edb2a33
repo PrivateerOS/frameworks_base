@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7842b1f9_7043af06",
+        "filename": "telephony/java/android/telephony/MbmsDownloadManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-06-23T18:49:24Z",
+      "side": 1,
+      "message": "do this when getEmbmsTempFileDir...  is called?\n\nAlso, temp file doesn\u0027t change by request, so why is ForRequest needed?",
+      "range": {
+        "startLine": 515,
+        "startChar": 6,
+        "endLine": 517,
+        "endChar": 9
+      },
+      "revId": "87546a5051c2d617773e6a75b62488b08edb2a33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7426a060_6f110066",
+        "filename": "telephony/java/android/telephony/MbmsDownloadManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-06-23T18:49:24Z",
+      "side": 1,
+      "message": "I think we want these clustered under the serviceId.  MW will need to clean up services and we have to assume they will forget requests.  I\u0027d like to be able to delete all the token files for a service if it\u0027s not in the list of active services.\nServiceID.TOKEN_MIDFIX.requestHash\nServiceID.TEMPFILE_MIDFIX.tempIdx\n\nThen they can say cleanup all services except List\u003cServiceInfo\u003e and we delete temp files and tokens in one sweep.",
+      "range": {
+        "startLine": 518,
+        "startChar": 15,
+        "endLine": 518,
+        "endChar": 36
+      },
+      "revId": "87546a5051c2d617773e6a75b62488b08edb2a33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c825c915_251e32cc",
+        "filename": "telephony/java/android/telephony/mbms/MbmsDownloadReceiver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-06-23T18:49:24Z",
+      "side": 1,
+      "message": "log expected filename",
+      "range": {
+        "startLine": 103,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 97
+      },
+      "revId": "87546a5051c2d617773e6a75b62488b08edb2a33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
