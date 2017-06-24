@@ -26,18 +26,25 @@ import android.os.Handler;
 import android.os.Looper;
 import android.net.ConnectivityManager;
 import android.net.ConnectivityManager.NetworkCallback;
+import android.net.IpPrefix;
+import android.net.LinkAddress;
 import android.net.LinkProperties;
 import android.net.Network;
 import android.net.NetworkCapabilities;
 import android.net.NetworkRequest;
 import android.net.NetworkState;
+import android.net.util.NetworkConstants;
 import android.net.util.SharedLog;
 import android.util.Log;
 
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.util.StateMachine;
 
+import java.net.Inet4Address;
+import java.net.InetAddress;
 import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Set;
 
 
 /**
@@ -66,6 +73,11 @@ public class UpstreamNetworkMonitor {
     private static final boolean DBG = false;
     private static final boolean VDBG = false;
 
+    private static final String[] MINIMUM_LOCAL_PREFIXES_SET = {
+            "127.0.0.0/8", "127.0.0.1/32",
+            "::1/128", "fe80::/64",
+    };
+
     public static final int EVENT_ON_AVAILABLE      = 1;
     public static final int EVENT_ON_CAPABILITIES   = 2;
     public static final int EVENT_ON_LINKPROPERTIES = 3;
@@ -79,7 +91,8 @@ public class UpstreamNetworkMonitor {
     private final SharedLog mLog;
     private final StateMachine mTarget;
     private final Handler mHandler;
-    private final int mWhat;
+    private final int mUpstreamUpdateCode;
+    private final int mLocalPrefixesUpdateCode;
     private final HashMap<Network, NetworkState> mNetworkMap = new HashMap<>();
     private ConnectivityManager mCM;
     private NetworkCallback mListenAllCallback;
@@ -87,19 +100,24 @@ public class UpstreamNetworkMonitor {
     private NetworkCallback mMobileNetworkCallback;
     private boolean mDunRequired;
     private Network mCurrentDefault;
+    private Set<IpPrefix> mLastLocalPrefixes;
 
-    public UpstreamNetworkMonitor(Context ctx, StateMachine tgt, int what, SharedLog log) {
+    public UpstreamNetworkMonitor(Context ctx, StateMachine tgt, SharedLog log,
+            int upstreamUpdateCode, int localPrefixesUpdateCode) {
         mContext = ctx;
         mTarget = tgt;
         mHandler = mTarget.getHandler();
-        mWhat = what;
         mLog = log.forSubComponent(TAG);
+        mUpstreamUpdateCode = upstreamUpdateCode;
+        mLocalPrefixesUpdateCode = localPrefixesUpdateCode;
+        mLastLocalPrefixes = allLocalPrefixes(mNetworkMap);
     }
 
     @VisibleForTesting
     public UpstreamNetworkMonitor(
-            StateMachine tgt, int what, ConnectivityManager cm, SharedLog log) {
-        this(null, tgt, what, log);
+            ConnectivityManager cm, StateMachine tgt, SharedLog log,
+            int upstreamUpdateCode, int localPrefixesUpdateCode) {
+        this((Context) null, tgt, log, upstreamUpdateCode, localPrefixesUpdateCode);
         mCM = cm;
     }
 
@@ -207,6 +225,10 @@ public class UpstreamNetworkMonitor {
         }
 
         return typeStatePair.ns;
+    }
+
+    public Set<IpPrefix> getLocalPrefixes() {
+        return mLastLocalPrefixes;
     }
 
     private void handleAvailable(int callbackType, Network network) {
@@ -396,7 +418,7 @@ public class UpstreamNetworkMonitor {
     }
 
     private void notifyTarget(int which, NetworkState netstate) {
-        mTarget.sendMessage(mWhat, which, 0, netstate);
+        mTarget.sendMessage(mUpstreamUpdateCode, which, 0, netstate);
     }
 
     static private class TypeStatePair {
@@ -430,5 +452,29 @@ public class UpstreamNetworkMonitor {
         }
 
         return result;
+    }
+
+    static private Set<IpPrefix> allLocalPrefixes(HashMap<Network, NetworkState> networkMap) {
+        final HashSet<IpPrefix> allLocal = new HashSet<>();
+
+        // Add some important defaults.
+        for (String prefix : MINIMUM_LOCAL_PREFIXES_SET) {
+            allLocal.add(new IpPrefix(prefix));
+        }
+
+        for (NetworkState ns : networkMap.values()) {
+            if (ns.linkProperties == null) continue;
+
+            for (LinkAddress linkAddr : ns.linkProperties.getAllLinkAddresses()) {
+                // Add a prefix for each IP address (i.e. a /32 or a /128).
+                final InetAddress ip = linkAddr.getAddress();
+                allLocal.add(new IpPrefix(ip, NetworkConstants.prefixLengthForAddress(ip)));
+
+                // See if any of the LinkAddresses are formed from prefixes routed to the node.
+                final IpPrefix linkPrefix = new IpPrefix(ip, linkAddr.getPrefixLength());
+            }
+        }
+
+        return allLocal;
     }
 }

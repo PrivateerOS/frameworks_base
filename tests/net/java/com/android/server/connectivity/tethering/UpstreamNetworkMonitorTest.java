@@ -76,6 +76,7 @@ import java.util.Set;
 @SmallTest
 public class UpstreamNetworkMonitorTest {
     private static final int EVENT_UNM_UPDATE = 1;
+    private static final int EVENT_PFX_UPDATE = 2;
 
     @Mock private Context mContext;
     @Mock private IConnectivityManager mCS;
@@ -94,7 +95,8 @@ public class UpstreamNetworkMonitorTest {
 
         mCM = spy(new TestConnectivityManager(mContext, mCS));
         mSM = new TestStateMachine();
-        mUNM = new UpstreamNetworkMonitor(mSM, EVENT_UNM_UPDATE, (ConnectivityManager) mCM, mLog);
+        mUNM = new UpstreamNetworkMonitor(
+                (ConnectivityManager) mCM, mSM, mLog, EVENT_UNM_UPDATE, EVENT_PFX_UPDATE);
     }
 
     @After public void tearDown() throws Exception {
