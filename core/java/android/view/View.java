@@ -19589,7 +19589,7 @@ public class View implements Drawable.Callback, KeyEvent.Callback,
      * @param key The key identifying the tag
      * @param tag An Object to tag the view with
      *
-     * @throws IllegalArgumentException If they specified key is not valid
+     * @throws IllegalArgumentException If the specified key is not valid
      *
      * @see #setTag(Object)
      * @see #getTag(int)
