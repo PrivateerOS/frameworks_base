@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dce9a59d_fe4d9ec1",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3323,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-06-27T06:17:40Z",
+      "side": 1,
+      "message": "just curious: What does the name \"ts\" come from?",
+      "revId": "bf1d577cd59f8dbbc8f58598bc04e3149698bf47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
