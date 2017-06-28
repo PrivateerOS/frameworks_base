@@ -34,6 +34,24 @@
       "revId": "bf1d577cd59f8dbbc8f58598bc04e3149698bf47",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e71cc48e_6e599c0d",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3323,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-06-28T01:00:37Z",
+      "side": 1,
+      "message": "Ahh, just like x and xs in haskell. I will allow it:)",
+      "parentUuid": "51647668_055ff229",
+      "revId": "bf1d577cd59f8dbbc8f58598bc04e3149698bf47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
