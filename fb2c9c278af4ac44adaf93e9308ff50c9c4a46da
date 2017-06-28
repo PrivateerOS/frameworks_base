@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "62a238b6_0265d4d5",
+        "filename": "media/java/android/media/MediaFile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2017-06-28T11:55:11Z",
+      "side": 1,
+      "message": "this line will trigger a merge conflict when cherrypicking onto internal branches (conflicting internal change is ag/1241051) but I can resolve the merge conflict when it occurs.",
+      "range": {
+        "startLine": 197,
+        "startChar": 0,
+        "endLine": 197,
+        "endChar": 81
+      },
+      "revId": "fb2c9c278af4ac44adaf93e9308ff50c9c4a46da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
