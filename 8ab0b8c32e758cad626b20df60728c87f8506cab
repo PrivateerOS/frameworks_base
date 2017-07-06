@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "65716f94_c40211b6",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-07-06T13:29:40Z",
+      "side": 0,
+      "message": "Only interesting value to log is mIsRunning \u003d false, otherwise it is a no-op",
+      "range": {
+        "startLine": 245,
+        "startChar": 71,
+        "endLine": 245,
+        "endChar": 81
+      },
+      "revId": "8ab0b8c32e758cad626b20df60728c87f8506cab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a6c8bd15_c2c5d601",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-07-06T13:29:40Z",
+      "side": 0,
+      "message": "similarly only interesting value to log is mIsRunning \u003d true, otherwise it is a noop",
+      "range": {
+        "startLine": 265,
+        "startChar": 73,
+        "endLine": 265,
+        "endChar": 83
+      },
+      "revId": "8ab0b8c32e758cad626b20df60728c87f8506cab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
