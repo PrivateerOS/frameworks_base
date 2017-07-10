@@ -69,6 +69,7 @@ import android.net.wifi.WifiConfiguration.KeyMgmt;
 import android.os.BatteryStats;
 import android.os.Binder;
 import android.os.Handler;
+import android.os.IBinder;
 import android.os.INetworkActivityListener;
 import android.os.INetworkManagementService;
 import android.os.PowerManager;
@@ -125,10 +126,21 @@ import java.util.concurrent.CountDownLatch;
  */
 public class NetworkManagementService extends INetworkManagementService.Stub
         implements Watchdog.Monitor {
+
+    /**
+     * Helper class that encapsulates NetworkManagementService dependencies and makes them
+     * easier to mock in unit tests.
+     */
+    static class NetworkManagementServiceConfig {
+        public IBinder getService(String name) {
+            return ServiceManager.getService(name);
+        }
+    }
+
     private static final String TAG = "NetworkManagement";
     private static final boolean DBG = Log.isLoggable(TAG, Log.DEBUG);
     private static final String NETD_TAG = "NetdConnector";
-    private static final String NETD_SERVICE_NAME = "netd";
+    static final String NETD_SERVICE_NAME = "netd";
 
     private static final int MAX_UID_RANGES_PER_COMMAND = 10;
 
@@ -209,6 +221,8 @@ public class NetworkManagementService extends INetworkManagementService.Stub
 
     private final Handler mFgHandler;
     private final Handler mDaemonHandler;
+
+    private final NetworkManagementServiceConfig mConfig;
 
     private INetd mNetdService;
 
@@ -303,8 +317,9 @@ public class NetworkManagementService extends INetworkManagementService.Stub
      *
      * @param context  Binder context for this service
      */
-    private NetworkManagementService(Context context, String socket) {
+    private NetworkManagementService(Context context, String socket, NetworkManagementServiceConfig config) {
         mContext = context;
+        mConfig = config;
 
         // make sure this is on the same looper as our NativeDaemonConnector for sync purposes
         mFgHandler = new Handler(FgThread.get().getLooper());
@@ -331,9 +346,10 @@ public class NetworkManagementService extends INetworkManagementService.Stub
         }
     }
 
-    static NetworkManagementService create(Context context, String socket)
-            throws InterruptedException {
-        final NetworkManagementService service = new NetworkManagementService(context, socket);
+    static NetworkManagementService create(Context context, String socket,
+            NetworkManagementServiceConfig config) throws InterruptedException {
+        final NetworkManagementService service =
+                new NetworkManagementService(context, socket, config);
         final CountDownLatch connectedSignal = service.mConnectedSignal;
         if (DBG) Slog.d(TAG, "Creating NetworkManagementService");
         service.mThread.start();
@@ -345,7 +361,7 @@ public class NetworkManagementService extends INetworkManagementService.Stub
     }
 
     public static NetworkManagementService create(Context context) throws InterruptedException {
-        return create(context, NETD_SERVICE_NAME);
+        return create(context, NETD_SERVICE_NAME, new NetworkManagementServiceConfig());
     }
 
     public void systemReady() {
@@ -365,8 +381,8 @@ public class NetworkManagementService extends INetworkManagementService.Stub
             if (mBatteryStats != null) {
                 return mBatteryStats;
             }
-            mBatteryStats = IBatteryStats.Stub.asInterface(ServiceManager.getService(
-                    BatteryStats.SERVICE_NAME));
+            mBatteryStats =
+                    IBatteryStats.Stub.asInterface(mConfig.getService(BatteryStats.SERVICE_NAME));
             return mBatteryStats;
         }
     }
@@ -551,7 +567,7 @@ public class NetworkManagementService extends INetworkManagementService.Stub
     private void connectNativeNetdService() {
         boolean nativeServiceAvailable = false;
         try {
-            mNetdService = INetd.Stub.asInterface(ServiceManager.getService(NETD_SERVICE_NAME));
+            mNetdService = INetd.Stub.asInterface(mConfig.getService(NETD_SERVICE_NAME));
             nativeServiceAvailable = mNetdService.isAlive();
         } catch (RemoteException e) {}
         if (!nativeServiceAvailable) {
