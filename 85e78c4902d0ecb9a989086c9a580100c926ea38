@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3869b805_26889917",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-07-10T03:18:11Z",
+      "side": 1,
+      "message": "volatile?",
+      "range": {
+        "startLine": 74,
+        "startChar": 12,
+        "endLine": 74,
+        "endChar": 17
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "49360392_ea3f4b7c",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-07-10T03:18:11Z",
+      "side": 1,
+      "message": "Maybe simplify to \"has been started and has not yet stopped\".",
+      "range": {
+        "startLine": 100,
+        "startChar": 29,
+        "endLine": 101,
+        "endChar": 63
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3880c553_05a2ec4a",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-07-10T03:18:11Z",
+      "side": 1,
+      "message": "enterStartedState?",
+      "range": {
+        "startLine": 118,
+        "startChar": 17,
+        "endLine": 118,
+        "endChar": 32
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "faba9338_17f04ea1",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-07-10T03:18:11Z",
+      "side": 1,
+      "message": "enterIdleState?",
+      "range": {
+        "startLine": 127,
+        "startChar": 17,
+        "endLine": 127,
+        "endChar": 29
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9425b4a7_e12e7976",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-07-10T03:18:11Z",
+      "side": 1,
+      "message": "Should we only do this if mNMService.startClatd() succeeds? The previous code didn\u0027t do this, so if the intention of this CL is to introduce no functional changes, then this is fine as is.",
+      "range": {
+        "startLine": 159,
+        "startChar": 8,
+        "endLine": 159,
+        "endChar": 35
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7957cad4_12066cb9",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-07-10T03:18:11Z",
+      "side": 1,
+      "message": "Objects.equals?",
+      "range": {
+        "startLine": 287,
+        "startChar": 28,
+        "endLine": 287,
+        "endChar": 49
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
