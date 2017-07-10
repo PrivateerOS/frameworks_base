@@ -44,18 +44,52 @@ public final class TimeZoneRulesDataContract {
      *
      * <p>The URI can be queried using
      * {@link android.content.ContentProvider#query(Uri, String[], String, String[], String)};
-     * the result will be a cursor with a single row. If the {@link #COLUMN_OPERATION}
+     * the result will be a cursor with a single row. If the {@link Columns#OPERATION}
      * column is {@link #OPERATION_INSTALL} then see {@link #DATA_URI} for how to obtain the
      * binary data.
      */
     public static final Uri OPERATION_URI = Uri.withAppendedPath(AUTHORITY_URI, "operation");
 
     /**
-     * The {@code String} column of the {@link #OPERATION_URI} that provides an int specifying the
-     * type of operation to perform. See {@link #OPERATION_NO_OP}, {@link #OPERATION_UNINSTALL} and
-     * {@link #OPERATION_INSTALL}.
+     * The columns available via the time zone data content provider {@link #OPERATION_URI}.
      */
-    public static final String COLUMN_OPERATION = "operation";
+    public static final class Columns {
+
+        /**
+         * The {@code String} column of the {@link #OPERATION_URI} that provides an int specifying
+         * the type of operation to perform. See {@link #OPERATION_NO_OP},
+         * {@link #OPERATION_UNINSTALL} and {@link #OPERATION_INSTALL}.
+         */
+        public static final String OPERATION = "operation";
+
+        /**
+         * The {@code nullable int} column of the {@link #OPERATION_URI} that describes the major
+         * version of the distro to be installed.
+         * Only non-null if {@link #OPERATION} contains {@link #OPERATION_INSTALL}.
+         */
+        public static final String DISTRO_MAJOR_VERSION = "distro_major_version";
+
+        /**
+         * The {@code nullable int} column of the {@link #OPERATION_URI} that describes the minor
+         * version of the distro to be installed.
+         * Only non-null if {@link #OPERATION} contains {@link #OPERATION_INSTALL}.
+         */
+        public static final String DISTRO_MINOR_VERSION = "distro_minor_version";
+
+        /**
+         * The {@code nullable String} column of the {@link #OPERATION_URI} that describes the IANA
+         * rules version of the distro to be installed.
+         * Only non-null if {@link #OPERATION} contains {@link #OPERATION_INSTALL}.
+         */
+        public static final String RULES_VERSION = "rules_version";
+
+        /**
+         * The {@code nullable int} column of the {@link #OPERATION_URI} that describes the revision
+         * number of the distro to be installed.
+         * Only non-null if {@link #OPERATION} contains {@link #OPERATION_INSTALL}.
+         */
+        public static final String REVISION = "revision";
+    }
 
     /**
      * An operation type used when the time zone rules on device should be left as they are.
@@ -76,34 +110,6 @@ public final class TimeZoneRulesDataContract {
      * method.
      */
     public static final String OPERATION_INSTALL = "INSTALL";
-
-    /**
-     * The {@code nullable int} column of the {@link #OPERATION_URI} that describes the major
-     * version of the distro to be installed.
-     * Only non-null if {@link #COLUMN_OPERATION} contains {@link #OPERATION_INSTALL}.
-     */
-    public static final String COLUMN_DISTRO_MAJOR_VERSION = "distro_major_version";
-
-    /**
-     * The {@code nullable int} column of the {@link #OPERATION_URI} that describes the minor
-     * version of the distro to be installed.
-     * Only non-null if {@link #COLUMN_OPERATION} contains {@link #OPERATION_INSTALL}.
-     */
-    public static final String COLUMN_DISTRO_MINOR_VERSION = "distro_minor_version";
-
-    /**
-     * The {@code nullable String} column of the {@link #OPERATION_URI} that describes the IANA
-     * rules version of the distro to be installed.
-     * Only non-null if {@link #COLUMN_OPERATION} contains {@link #OPERATION_INSTALL}.
-     */
-    public static final String COLUMN_RULES_VERSION = "rules_version";
-
-    /**
-     * The {@code nullable int} column of the {@link #OPERATION_URI} that describes the revision
-     * number of the distro to be installed.
-     * Only non-null if {@link #COLUMN_OPERATION} contains {@link #OPERATION_INSTALL}.
-     */
-    public static final String COLUMN_REVISION = "revision";
 
     /**
      * The content:// style URI for obtaining time zone bundle data.
