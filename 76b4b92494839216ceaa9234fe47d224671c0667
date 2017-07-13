@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "84d24f61_10665399",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-07-13T16:41:12Z",
+      "side": 1,
+      "message": "\"kernel\" has a missing \u0027l\u0027. Also, please remove \"which\" after it.",
+      "range": {
+        "startLine": 10,
+        "startChar": 52,
+        "endLine": 10,
+        "endChar": 57
+      },
+      "revId": "76b4b92494839216ceaa9234fe47d224671c0667",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
