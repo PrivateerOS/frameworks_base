@@ -376,6 +376,8 @@ interface ITelephony {
 
     Bundle getCellLocation(String callingPkg);
 
+    String getNetworkCountryIsoForPhone(int phoneId);
+
     /**
      * Returns the neighboring cell information of the device.
      */
