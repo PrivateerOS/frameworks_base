@@ -4633,7 +4633,10 @@ public class StatusBar extends SystemUI implements DemoMode,
 
     // TODO: Figure out way to remove this.
     public NavigationBarView getNavigationBarView() {
-        return (NavigationBarView) mNavigationBar.getView();
+        if (mNavigationBar != null)
+            return (NavigationBarView) mNavigationBar.getView();
+        else
+            return null;
     }
 
     // ---------------------- DragDownHelper.OnDragDownListener ------------------------------------
