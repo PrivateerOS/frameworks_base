@@ -16,7 +16,10 @@
 
 package android.provider;
 
+import android.annotation.SystemApi;
+import android.app.timezone.RulesUpdaterContract;
 import android.net.Uri;
+import android.os.UserHandle;
 
 /**
  * A set of constants for implementing a time zone data content provider, which is used by the time
@@ -37,6 +40,16 @@ public final class TimeZoneRulesDataContract {
 
     /** A content:// style uri to the authority for the time zone data content provider */
     private static final Uri AUTHORITY_URI = Uri.parse("content://" + AUTHORITY);
+
+    /**
+     * Returns the user handle of the Android user that the time zone data app is expected to run
+     * as.
+     *
+     * @hide
+     */
+    public static UserHandle getTimeZoneDataUser() {
+        return RulesUpdaterContract.getTimeZoneUpdateUser();
+    }
 
     /**
      * Defines fields exposed through the {@link Operation#CONTENT_URI} for describing a time zone

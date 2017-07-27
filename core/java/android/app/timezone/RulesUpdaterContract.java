@@ -83,8 +83,15 @@ public final class RulesUpdaterContract {
         Intent intent = createUpdaterIntent(updaterAppPackageName);
         intent.putExtra(EXTRA_CHECK_TOKEN, checkTokenBytes);
         context.sendBroadcastAsUser(
-                intent,
-                UserHandle.of(UserHandle.myUserId()),
+                intent, getTimeZoneUpdateUser(),
                 RulesUpdaterContract.UPDATE_TIME_ZONE_RULES_PERMISSION);
+    }
+
+    /**
+     * Returns the user handle of the Android user that all time zone update apps / components are
+     * expected to run as.
+     */
+    public static UserHandle getTimeZoneUpdateUser() {
+        return UserHandle.SYSTEM;
     }
 }

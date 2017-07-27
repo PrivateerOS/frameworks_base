@@ -24,6 +24,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.os.PatternMatcher;
+import android.os.UserHandle;
 import android.util.Slog;
 
 /**
@@ -62,7 +63,9 @@ final class IntentHelperImpl implements IntentHelper {
         packageIntentFilter.addDataSchemeSpecificPart(
                 dataAppPackageName, PatternMatcher.PATTERN_LITERAL);
         Receiver packageUpdateReceiver = new Receiver(listener, true /* packageUpdated */);
-        mContext.registerReceiver(packageUpdateReceiver, packageIntentFilter);
+        mContext.registerReceiverAsUser(
+                packageUpdateReceiver, UserHandle.CURRENT, packageIntentFilter,
+                null /* broadcastPermission */, null /* default handler */);
 
         // TODO(nfuller): Add more exotic intents as needed. e.g.
         // packageIntentFilter.addAction(Intent.ACTION_PACKAGE_REMOVED);
