@@ -22,6 +22,30 @@
       "revId": "c8b1120e3d05935bbec0b8ecf27cdbace7ea7a34",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e80fb0af_b8a2f632",
+        "filename": "telephony/java/android/telephony/mbms/vendor/VendorIntents.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-08-02T23:09:31Z",
+      "side": 1,
+      "message": "renamed",
+      "parentUuid": "2e7fc8a5_9440a1b6",
+      "range": {
+        "startLine": 37,
+        "startChar": 13,
+        "endLine": 37,
+        "endChar": 26
+      },
+      "revId": "c8b1120e3d05935bbec0b8ecf27cdbace7ea7a34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
