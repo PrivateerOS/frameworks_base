@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2e7fc8a5_9440a1b6",
+        "filename": "telephony/java/android/telephony/mbms/vendor/VendorIntents.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-08-02T00:37:12Z",
+      "side": 1,
+      "message": "Hmm - if you\u0027re putting more than intents in here we probably should rename.  VendorUtils?  maybe a separate class and limit this to intents?",
+      "range": {
+        "startLine": 37,
+        "startChar": 13,
+        "endLine": 37,
+        "endChar": 26
+      },
+      "revId": "c8b1120e3d05935bbec0b8ecf27cdbace7ea7a34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
