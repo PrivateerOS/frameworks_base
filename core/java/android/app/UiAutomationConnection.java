@@ -43,6 +43,8 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.util.regex.Pattern;
+import java.util.regex.Matcher;
 
 /**
  * This is a remote object that is passed from the shell to an instrumentation
@@ -267,6 +269,35 @@ public final class UiAutomationConnection extends IUiAutomationConnection.Stub {
         }
     }
 
+    public String[] checkCommand(final String command) {
+        String testCommand[] = command.split(" ");
+        Matcher matcher = Pattern.compile("\"(.*) (.*)\"").matcher(command);
+        int nbPattern = 0;
+        while (matcher.find()) {
+            nbPattern++;
+        }
+
+        if (nbPattern > 0) {
+            String[] newCommand = new String[testCommand.length - nbPattern];
+            int i = 0;
+            int j = 0;
+            matcher.reset();
+            for (; i < (testCommand.length - 1); i++, j++) {
+                if (testCommand[i].startsWith("\"") && testCommand[i + 1].endsWith("\"")) {
+                    matcher.find();
+                    newCommand[j] = matcher.group().replace("\"", "");
+                    i++;
+                }
+                else {
+                    newCommand[j] = testCommand[i];
+                }
+            }
+            newCommand[j] = testCommand[i];
+            return newCommand;
+        }
+        return testCommand;
+    }
+
     @Override
     public void executeShellCommand(final String command, final ParcelFileDescriptor sink)
             throws RemoteException {
@@ -283,7 +314,8 @@ public final class UiAutomationConnection extends IUiAutomationConnection.Stub {
                 java.lang.Process process = null;
 
                 try {
-                    process = Runtime.getRuntime().exec(command);
+                    String[] newCommand = checkCommand(command);
+                    process = Runtime.getRuntime().exec(newCommand);
 
                     in = process.getInputStream();
                     out = new FileOutputStream(sink.getFileDescriptor());
