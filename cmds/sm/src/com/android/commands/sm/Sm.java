@@ -130,7 +130,12 @@ public final class Sm {
     }
 
     public void runHasAdoptable() {
-        System.out.println(SystemProperties.getBoolean(StorageManager.PROP_HAS_ADOPTABLE, false));
+        //HACK: Block adoptable storage when using FBE.
+        if (StorageManager.isFileEncryptedNativeOnly()) {
+            System.out.println(false);
+        } else {
+            System.out.println(SystemProperties.getBoolean(StorageManager.PROP_HAS_ADOPTABLE, false));
+        }
     }
 
     public void runGetPrimaryStorageUuid() throws RemoteException {
