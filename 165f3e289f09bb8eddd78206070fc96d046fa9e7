@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3d6ba881_ddba8cf3",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 482,
+      "author": {
+        "id": 1093143
+      },
+      "writtenOn": "2017-08-15T17:48:17Z",
+      "side": 1,
+      "message": "Seems legit. +1",
+      "range": {
+        "startLine": 478,
+        "startChar": 0,
+        "endLine": 482,
+        "endChar": 13
+      },
+      "revId": "165f3e289f09bb8eddd78206070fc96d046fa9e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
