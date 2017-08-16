@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "40711cff_bab9b48f",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1097,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-08-16T20:59:44Z",
+      "side": 1,
+      "message": "We could wait for routes to come in via netlink, but the reality is that the routing stuff doesn\u0027t get setup until NetworkAgent goes into connected, so no routes will actually get added to anything.  Hugo has a change to fix this which we should consider getting in (oag/459037).",
+      "parentUuid": "06e7601c_a4d1ed9f",
+      "range": {
+        "startLine": 1097,
+        "startChar": 40,
+        "endLine": 1097,
+        "endChar": 46
+      },
+      "revId": "0de7fba3fdb928359ea80c9451bc93a2696f6d9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "30435260_9c65bc4e",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 6
