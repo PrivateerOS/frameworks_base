@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1f248f69_f0a805f1",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-08-16T07:05:37Z",
+      "side": 1,
+      "message": "For this to match you also need to check that the routes have empty next hops.\n\nOtherwise, you\u0027ll treat \"2001:db8::/64 dev eth0\" the same as \"2001:db8::64 via fe80::1 dev eth0\".",
+      "range": {
+        "startLine": 486,
+        "startChar": 59,
+        "endLine": 486,
+        "endChar": 93
+      },
+      "revId": "0de7fba3fdb928359ea80c9451bc93a2696f6d9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d5e2f722_3dcc2d4e",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 916,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-08-16T07:05:37Z",
+      "side": 1,
+      "message": "Looks like you could remove this check if you made config.isProvisionedBy() always return false if it has no IP addresses. In which case you could simplify this code to:\n\n    return config !\u003d null \u0026\u0026 config.isProvisionedBy(...);",
+      "range": {
+        "startLine": 916,
+        "startChar": 30,
+        "endLine": 916,
+        "endChar": 58
+      },
+      "revId": "0de7fba3fdb928359ea80c9451bc93a2696f6d9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8a654a8e_7f1b9cef",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1097,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-08-16T07:05:37Z",
+      "side": 1,
+      "message": "Is there a reason we can\u0027t observe routes via netlink as well as IP addresses? If so, can you explain it here?\n\nIf we can\u0027t observe routes via netlink, then we won\u0027t be able to disconnect when a route disappears. We should probably note that here, too.\n\nIdeally we could get to a state where both IPv4 and IPv6 routes are always learned from netlink and never programmed specifically. We might want to add a TODO for that purpose.",
+      "range": {
+        "startLine": 1097,
+        "startChar": 40,
+        "endLine": 1097,
+        "endChar": 46
+      },
+      "revId": "0de7fba3fdb928359ea80c9451bc93a2696f6d9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30435260_9c65bc4e",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1266,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-08-16T07:05:37Z",
+      "side": 1,
+      "message": "Is there a reason we only support this for IPv6?",
+      "range": {
+        "startLine": 1266,
+        "startChar": 60,
+        "endLine": 1266,
+        "endChar": 79
+      },
+      "revId": "0de7fba3fdb928359ea80c9451bc93a2696f6d9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
