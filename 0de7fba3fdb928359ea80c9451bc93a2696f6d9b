@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4b2f0d64_1c5afc09",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-16T13:07:35Z",
+      "side": 1,
+      "message": "I don\u0027t quite follow what that means in term of RouteInfo. Are you saying that the RouteInfo seen should have no gateway destination and only an interface ?",
+      "parentUuid": "1f248f69_f0a805f1",
+      "range": {
+        "startLine": 486,
+        "startChar": 59,
+        "endLine": 486,
+        "endChar": 93
+      },
+      "revId": "0de7fba3fdb928359ea80c9451bc93a2696f6d9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d5e2f722_3dcc2d4e",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 6
@@ -36,6 +60,30 @@
       "writtenOn": "2017-08-16T07:05:37Z",
       "side": 1,
       "message": "Looks like you could remove this check if you made config.isProvisionedBy() always return false if it has no IP addresses. In which case you could simplify this code to:\n\n    return config !\u003d null \u0026\u0026 config.isProvisionedBy(...);",
+      "range": {
+        "startLine": 916,
+        "startChar": 30,
+        "endLine": 916,
+        "endChar": 58
+      },
+      "revId": "0de7fba3fdb928359ea80c9451bc93a2696f6d9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c813ee9f_02d5462d",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 916,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-16T13:07:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d5e2f722_3dcc2d4e",
       "range": {
         "startLine": 916,
         "startChar": 30,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "06e7601c_a4d1ed9f",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1097,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-16T13:07:35Z",
+      "side": 1,
+      "message": "\u003e Is there a reason we can\u0027t observe routes via netlink as well as IP addresses? If so, can you explain it here?\n\nYes we can, and that was what was trying to do my original experimental patch. But this made the whole change more complicated and required ConnectivityService changes.\n\nAfter discussing with Erik we decided to explicitly not check the routes, like the static ipv4 case.\n\n\n\u003e Ideally we could get to a state where both IPv4 and IPv6 routes are always learned from netlink and never programmed specifically. We might want to add a TODO for that purpose.\n\nYes we could do that, but this require a long look and refactor of the static ipv4 case.\n\nAdded TODO.",
+      "parentUuid": "8a654a8e_7f1b9cef",
+      "range": {
+        "startLine": 1097,
+        "startChar": 40,
+        "endLine": 1097,
+        "endChar": 46
+      },
+      "revId": "0de7fba3fdb928359ea80c9451bc93a2696f6d9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "30435260_9c65bc4e",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 6
@@ -82,6 +154,30 @@
       "writtenOn": "2017-08-16T07:05:37Z",
       "side": 1,
       "message": "Is there a reason we only support this for IPv6?",
+      "range": {
+        "startLine": 1266,
+        "startChar": 60,
+        "endLine": 1266,
+        "endChar": 79
+      },
+      "revId": "0de7fba3fdb928359ea80c9451bc93a2696f6d9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3484055c_79d32386",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1266,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-16T13:07:35Z",
+      "side": 1,
+      "message": "Too much refactor for supporting ipv4 and dealing with legacy StaticIpConfig. We agreed with Erik to do the support ipv4 in InitialConfiguration later, since this is not needed for lowpan.\n\nAdded TODO.",
+      "parentUuid": "30435260_9c65bc4e",
       "range": {
         "startLine": 1266,
         "startChar": 60,
