@@ -45,6 +45,30 @@
       "revId": "9346e0b37d51aeb275de8cdf2c96c107f2d86413",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a6da076c_f1eb109d",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 485,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-08-16T06:03:07Z",
+      "side": 1,
+      "message": "Never mind, these are member variables.",
+      "parentUuid": "cf2a3fa3_10703751",
+      "range": {
+        "startLine": 485,
+        "startChar": 39,
+        "endLine": 485,
+        "endChar": 62
+      },
+      "revId": "9346e0b37d51aeb275de8cdf2c96c107f2d86413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
