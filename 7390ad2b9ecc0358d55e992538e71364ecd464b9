@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "84d2912f_36eff078",
+        "filename": "telephony/java/android/telephony/MbmsDownloadManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-08-16T14:45:57Z",
+      "side": 1,
+      "message": "Seems a bit awkward.\nMaybe: the download results pertain to\n?\nBut I\u0027m probably just confusing it more.",
+      "range": {
+        "startLine": 84,
+        "startChar": 26,
+        "endLine": 84,
+        "endChar": 62
+      },
+      "revId": "7390ad2b9ecc0358d55e992538e71364ecd464b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8fc9cf0f_e27cc857",
+        "filename": "telephony/java/android/telephony/MbmsDownloadManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-08-16T14:45:57Z",
+      "side": 1,
+      "message": "which occurred",
+      "range": {
+        "startLine": 125,
+        "startChar": 77,
+        "endLine": 125,
+        "endChar": 85
+      },
+      "revId": "7390ad2b9ecc0358d55e992538e71364ecd464b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c3a17215_ee0ad7c5",
+        "filename": "telephony/java/android/telephony/MbmsDownloadManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-08-16T14:45:57Z",
+      "side": 1,
+      "message": "Indicates that the file is pending download?",
+      "range": {
+        "startLine": 149,
+        "startChar": 7,
+        "endLine": 149,
+        "endChar": 28
+      },
+      "revId": "7390ad2b9ecc0358d55e992538e71364ecd464b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7b5ea218_525d31d1",
+        "filename": "telephony/java/android/telephony/mbms/DownloadRequest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-08-16T14:45:57Z",
+      "side": 1,
+      "message": "I presume its commented out so that there is no immediate API impact at the moment",
+      "range": {
+        "startLine": 98,
+        "startChar": 8,
+        "endLine": 98,
+        "endChar": 20
+      },
+      "revId": "7390ad2b9ecc0358d55e992538e71364ecd464b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f55a0146_bcf9c985",
+        "filename": "telephony/java/android/telephony/mbms/FileInfo.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-08-16T14:45:57Z",
+      "side": 1,
+      "message": "Can {@link}",
+      "range": {
+        "startLine": 73,
+        "startChar": 19,
+        "endLine": 73,
+        "endChar": 22
+      },
+      "revId": "7390ad2b9ecc0358d55e992538e71364ecd464b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6c7a5e82_82e69e12",
+        "filename": "telephony/java/android/telephony/mbms/MbmsDownloadManagerCallback.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-08-16T14:45:57Z",
+      "side": 1,
+      "message": "Should declare the @throws on the other methods which throw for consistency.",
+      "range": {
+        "startLine": 36,
+        "startChar": 7,
+        "endLine": 36,
+        "endChar": 30
+      },
+      "revId": "7390ad2b9ecc0358d55e992538e71364ecd464b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
