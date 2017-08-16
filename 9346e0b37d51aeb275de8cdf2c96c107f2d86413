@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "169943e1_4d3e8919",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 473,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-08-16T06:02:25Z",
+      "side": 1,
+      "message": "\"interface\"",
+      "range": {
+        "startLine": 473,
+        "startChar": 11,
+        "endLine": 473,
+        "endChar": 20
+      },
+      "revId": "9346e0b37d51aeb275de8cdf2c96c107f2d86413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cf2a3fa3_10703751",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 485,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-08-16T06:02:25Z",
+      "side": 1,
+      "message": "Whence this variable?",
+      "range": {
+        "startLine": 485,
+        "startChar": 39,
+        "endLine": 485,
+        "endChar": 62
+      },
+      "revId": "9346e0b37d51aeb275de8cdf2c96c107f2d86413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
