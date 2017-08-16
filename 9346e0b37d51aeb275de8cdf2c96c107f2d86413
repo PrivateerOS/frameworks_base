@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c3efe622_c7ab7292",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 473,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-16T06:06:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "169943e1_4d3e8919",
+      "range": {
+        "startLine": 473,
+        "startChar": 11,
+        "endLine": 473,
+        "endChar": 20
+      },
+      "revId": "9346e0b37d51aeb275de8cdf2c96c107f2d86413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cf2a3fa3_10703751",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 5
@@ -60,6 +84,30 @@
       "side": 1,
       "message": "Never mind, these are member variables.",
       "parentUuid": "cf2a3fa3_10703751",
+      "range": {
+        "startLine": 485,
+        "startChar": 39,
+        "endLine": 485,
+        "endChar": 62
+      },
+      "revId": "9346e0b37d51aeb275de8cdf2c96c107f2d86413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "44b23591_902cfe90",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 485,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-16T06:06:46Z",
+      "side": 1,
+      "message": "Member variables that are package accessible. In that case the \"m\" prefix rule does not apply right ?",
+      "parentUuid": "a6da076c_f1eb109d",
       "range": {
         "startLine": 485,
         "startChar": 39,
