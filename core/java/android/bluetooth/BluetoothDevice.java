@@ -988,6 +988,10 @@ public final class BluetoothDevice implements Parcelable {
      * @hide
      */
     public boolean createBondOutOfBand(int transport, OobData oobData) {
+        if (sService == null) {
+            Log.e(TAG, "BT not enabled. Cannot create OOB to Remote Device");
+            return false;
+        }
         try {
             return sService.createBondOutOfBand(this, transport, oobData);
         } catch (RemoteException e) {Log.e(TAG, "", e);}
