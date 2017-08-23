@@ -2195,7 +2195,7 @@ public final class BluetoothAdapter {
         }
     }
 
-    final private IBluetoothManagerCallback mManagerCallback =
+    private final IBluetoothManagerCallback mManagerCallback =
             new IBluetoothManagerCallback.Stub() {
                 public void onBluetoothServiceUp(IBluetooth bluetoothService) {
                     if (DBG) Log.d(TAG, "onBluetoothServiceUp: " + bluetoothService);
@@ -2259,7 +2259,7 @@ public final class BluetoothAdapter {
      * @hide
      */
     public boolean enableNoAutoConnect() {
-        if (isEnabled() == true) {
+        if (isEnabled()) {
             if (DBG) Log.d(TAG, "enableNoAutoConnect(): BT already enabled!");
             return true;
         }
@@ -2309,7 +2309,8 @@ public final class BluetoothAdapter {
      * @hide
      */
     public interface BluetoothStateChangeCallback {
-        public void onBluetoothStateChange(boolean on);
+        /***/
+        void onBluetoothStateChange(boolean on);
     }
 
     /**
@@ -2380,7 +2381,7 @@ public final class BluetoothAdapter {
         return mManagerService;
     }
 
-    final private ArrayList<IBluetoothManagerCallback> mProxyServiceStateCallbacks =
+    private final ArrayList<IBluetoothManagerCallback> mProxyServiceStateCallbacks =
             new ArrayList<IBluetoothManagerCallback>();
 
     /*package*/ IBluetooth getBluetoothService(IBluetoothManagerCallback cb) {
@@ -2417,7 +2418,7 @@ public final class BluetoothAdapter {
          * @param scanRecord The content of the advertisement record offered by
          *                   the remote device.
          */
-        public void onLeScan(BluetoothDevice device, int rssi, byte[] scanRecord);
+        void onLeScan(BluetoothDevice device, int rssi, byte[] scanRecord);
     }
 
     /**

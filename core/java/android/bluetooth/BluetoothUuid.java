@@ -94,62 +94,63 @@ public final class BluetoothUuid {
             AudioSink, AudioSource, AdvAudioDist, HSP, Handsfree, AvrcpController, AvrcpTarget,
             ObexObjectPush, PANU, NAP, MAP, MNS, MAS, SAP};
 
+    /***/
     public static boolean isAudioSource(ParcelUuid uuid) {
         return uuid.equals(AudioSource);
     }
-
+    /***/
     public static boolean isAudioSink(ParcelUuid uuid) {
         return uuid.equals(AudioSink);
     }
-
+    /***/
     public static boolean isAdvAudioDist(ParcelUuid uuid) {
         return uuid.equals(AdvAudioDist);
     }
-
+    /***/
     public static boolean isHandsfree(ParcelUuid uuid) {
         return uuid.equals(Handsfree);
     }
-
+    /***/
     public static boolean isHeadset(ParcelUuid uuid) {
         return uuid.equals(HSP);
     }
-
+    /***/
     public static boolean isAvrcpController(ParcelUuid uuid) {
         return uuid.equals(AvrcpController);
     }
-
+    /***/
     public static boolean isAvrcpTarget(ParcelUuid uuid) {
         return uuid.equals(AvrcpTarget);
     }
-
+    /***/
     public static boolean isInputDevice(ParcelUuid uuid) {
         return uuid.equals(Hid);
     }
-
+    /***/
     public static boolean isPanu(ParcelUuid uuid) {
         return uuid.equals(PANU);
     }
-
+    /***/
     public static boolean isNap(ParcelUuid uuid) {
         return uuid.equals(NAP);
     }
-
+    /***/
     public static boolean isBnep(ParcelUuid uuid) {
         return uuid.equals(BNEP);
     }
-
+    /***/
     public static boolean isMap(ParcelUuid uuid) {
         return uuid.equals(MAP);
     }
-
+    /***/
     public static boolean isMns(ParcelUuid uuid) {
         return uuid.equals(MNS);
     }
-
+    /***/
     public static boolean isMas(ParcelUuid uuid) {
         return uuid.equals(MAS);
     }
-
+    /***/
     public static boolean isSap(ParcelUuid uuid) {
         return uuid.equals(SAP);
     }
@@ -184,11 +185,11 @@ public final class BluetoothUuid {
         if (uuidA == null && uuidB == null) return true;
 
         if (uuidA == null) {
-            return uuidB.length == 0 ? true : false;
+            return uuidB.length == 0;
         }
 
         if (uuidB == null) {
-            return uuidA.length == 0 ? true : false;
+            return uuidA.length == 0;
         }
 
         HashSet<ParcelUuid> uuidSet = new HashSet<ParcelUuid>(Arrays.asList(uuidA));
@@ -209,7 +210,7 @@ public final class BluetoothUuid {
         if (uuidA == null && uuidB == null) return true;
 
         if (uuidA == null) {
-            return uuidB.length == 0 ? true : false;
+            return uuidB.length == 0;
         }
 
         if (uuidB == null) return true;
@@ -248,8 +249,8 @@ public final class BluetoothUuid {
             throw new IllegalArgumentException("uuidBytes cannot be null");
         }
         int length = uuidBytes.length;
-        if (length != UUID_BYTES_16_BIT && length != UUID_BYTES_32_BIT &&
-                length != UUID_BYTES_128_BIT) {
+        if (length != UUID_BYTES_16_BIT && length != UUID_BYTES_32_BIT
+                && length != UUID_BYTES_128_BIT) {
             throw new IllegalArgumentException("uuidBytes length invalid - " + length);
         }
 
