@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "67a1ca18_98358399",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-24T05:52:19Z",
+      "side": 1,
+      "message": "Done for correctness, but removed in the next patch since it becomes unnecessary thanks to the handler approach.",
+      "parentUuid": "3869b805_26889917",
+      "range": {
+        "startLine": 74,
+        "startChar": 12,
+        "endLine": 74,
+        "endChar": 17
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "49360392_ea3f4b7c",
         "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2017-07-10T03:18:11Z",
       "side": 1,
       "message": "Maybe simplify to \"has been started and has not yet stopped\".",
+      "range": {
+        "startLine": 100,
+        "startChar": 29,
+        "endLine": 101,
+        "endChar": 63
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aebe39c7_4f95a30f",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-24T05:52:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "49360392_ea3f4b7c",
       "range": {
         "startLine": 100,
         "startChar": 29,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "dcad0a6c_68340f02",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-24T05:52:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3880c553_05a2ec4a",
+      "range": {
+        "startLine": 118,
+        "startChar": 17,
+        "endLine": 118,
+        "endChar": 32
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "faba9338_17f04ea1",
         "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
         "patchSetId": 5
@@ -82,6 +154,30 @@
       "writtenOn": "2017-07-10T03:18:11Z",
       "side": 1,
       "message": "enterIdleState?",
+      "range": {
+        "startLine": 127,
+        "startChar": 17,
+        "endLine": 127,
+        "endChar": 29
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3cef24b0_5822df24",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-24T05:52:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "faba9338_17f04ea1",
       "range": {
         "startLine": 127,
         "startChar": 17,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "1d98ba4f_87018f3c",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-24T05:52:19Z",
+      "side": 1,
+      "message": "Added TODO.\n\nAgreed we should probably move it below startClatd now that isRunning does not depend on baseIface being null or not.",
+      "parentUuid": "9425b4a7_e12e7976",
+      "range": {
+        "startLine": 159,
+        "startChar": 8,
+        "endLine": 159,
+        "endChar": 35
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7957cad4_12066cb9",
         "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
         "patchSetId": 5
@@ -128,6 +248,30 @@
       "writtenOn": "2017-07-10T03:18:11Z",
       "side": 1,
       "message": "Objects.equals?",
+      "range": {
+        "startLine": 287,
+        "startChar": 28,
+        "endLine": 287,
+        "endChar": 49
+      },
+      "revId": "85e78c4902d0ecb9a989086c9a580100c926ea38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "09c81747_20746628",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-24T05:52:19Z",
+      "side": 1,
+      "message": "Done here and elsewhere.",
+      "parentUuid": "7957cad4_12066cb9",
       "range": {
         "startLine": 287,
         "startChar": 28,
