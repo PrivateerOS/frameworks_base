@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "75fb2300_c6b521eb",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-25T06:38:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "14ccd2c8_1196e7f0",
+      "range": {
+        "startLine": 117,
+        "startChar": 17,
+        "endLine": 117,
+        "endChar": 34
+      },
+      "revId": "c4c569cf6eeed2a74a4746e258e53d41b969accf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "af4774e7_43a06ba2",
         "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
         "patchSetId": 9
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "47b9073d_18de9a9e",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-25T06:38:37Z",
+      "side": 1,
+      "message": "This second early return\n\nif (isRunning()) {\n    return;\n}\n\nis only preserved to stay close to the previous code. Is it eliminated in the next patch thanks to the threading clarification.",
+      "parentUuid": "af4774e7_43a06ba2",
+      "range": {
+        "startLine": 265,
+        "startChar": 0,
+        "endLine": 270,
+        "endChar": 9
+      },
+      "revId": "c4c569cf6eeed2a74a4746e258e53d41b969accf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5e0e08bf_34cb5b20",
         "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
         "patchSetId": 9
@@ -59,6 +107,30 @@
       "writtenOn": "2017-08-25T05:14:28Z",
       "side": 1,
       "message": "As above, you could do:\n\n\n    if (state !\u003d State.RUNNING || !Objects.equals(mIface, iface)) {\n        return;\n    }",
+      "range": {
+        "startLine": 287,
+        "startChar": 0,
+        "endLine": 292,
+        "endChar": 9
+      },
+      "revId": "c4c569cf6eeed2a74a4746e258e53d41b969accf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9610f51c_1ed4574c",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-25T06:38:37Z",
+      "side": 1,
+      "message": "Same reply: this is gone in the next patch, and is only here for closeness to the existing code.",
+      "parentUuid": "5e0e08bf_34cb5b20",
       "range": {
         "startLine": 287,
         "startChar": 0,
