@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "14ccd2c8_1196e7f0",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-08-25T05:14:28Z",
+      "side": 1,
+      "message": "Nit: the function name contains \"started\" but the state is called \"starting\". Might want to make these consistent. \n\n\"Started\" seems more correct, since on an IPv6-only network without a NAT64, we can stay in this state for the entire time the network is connected.",
+      "range": {
+        "startLine": 117,
+        "startChar": 17,
+        "endLine": 117,
+        "endChar": 34
+      },
+      "revId": "c4c569cf6eeed2a74a4746e258e53d41b969accf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "af4774e7_43a06ba2",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-08-25T05:14:28Z",
+      "side": 1,
+      "message": "You could optionally collapse these two ifs into:\n\n    if (state !\u003d State.STARTING || !up || !Objects.equals(mIface, iface))\n        return;\n    }",
+      "range": {
+        "startLine": 265,
+        "startChar": 0,
+        "endLine": 270,
+        "endChar": 9
+      },
+      "revId": "c4c569cf6eeed2a74a4746e258e53d41b969accf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5e0e08bf_34cb5b20",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-08-25T05:14:28Z",
+      "side": 1,
+      "message": "As above, you could do:\n\n\n    if (state !\u003d State.RUNNING || !Objects.equals(mIface, iface)) {\n        return;\n    }",
+      "range": {
+        "startLine": 287,
+        "startChar": 0,
+        "endLine": 292,
+        "endChar": 9
+      },
+      "revId": "c4c569cf6eeed2a74a4746e258e53d41b969accf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
