@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "125f2d43_362e1455",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-28T00:27:23Z",
+      "side": 1,
+      "message": "Actually I reverted that and instead changed the name of enterStartedState(), because otherwise it does not make sense with the next patch.",
+      "parentUuid": "75fb2300_c6b521eb",
+      "range": {
+        "startLine": 117,
+        "startChar": 17,
+        "endLine": 117,
+        "endChar": 34
+      },
+      "revId": "c4c569cf6eeed2a74a4746e258e53d41b969accf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "af4774e7_43a06ba2",
         "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
         "patchSetId": 9
