@@ -473,6 +473,29 @@ message NetworkStats {
   repeated Pair validation_states = 8;
 }
 
+// Represents statistics from NFLOG wakeup events due to ingress packets.
+// Since oc-mr1.
+// Next tag: 6.
+message WakeupStats {
+  // The time duration in seconds covered by these stats, for deriving
+  // exact wakeup rates.
+  optional int64 duration_sec = 1;
+
+  // The total number of ingress packets waking up the system.
+  optional int64 total_wakeups = 2;
+
+  // The total number of wakeup packets routed to a socket belonging to an
+  // application.
+  optional int64 application_wakeups = 3;
+
+  // The total number of wakeup packets routed to a socket belonging to the
+  // the system server or any other system process with uid 1000.
+  optional int64 frameworks_wakeups = 4;
+
+  // The total number of wakeup packets with no associated sockets.
+  optional int64 anonymous_wakeups = 5;
+}
+
 // Represents one of the IP connectivity event defined in this file.
 // Next tag: 20
 message IpConnectivityEvent {
@@ -547,6 +570,9 @@ message IpConnectivityEvent {
 
     // Network statistics.
     NetworkStats network_stats = 19;
+
+    // Ingress packet wakeup statistics.
+    WakeupStats wakeup_stats = 20;
   };
 };
 
