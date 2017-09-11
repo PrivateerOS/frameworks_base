@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dac3b040_d6dab021",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-09-11T13:09:50Z",
+      "side": 1,
+      "message": "If you want a network that can theoretically reach the Internet, you should also check for NET_CAPABILITY_INTERNET in the NetworkCapabilities.\n\nNET_CAPABILITY_INTERNET is a \"static\" capability that only says that the network has a chance to reach internet. The dynamic bits are NET_CAPABILITY_VALIDATED and absence of NET_CAPABILITY_CAPTIVE_PORTAL.\n\nNote that NET_CAPABILITY_VALIDATED alone is not enough, there are corner cases where a network without NET_CAPABILITY_INTERNET will be validated (for the purpose of selecting a system default network when there is absolutely nothing else).",
+      "range": {
+        "startLine": 7,
+        "startChar": 55,
+        "endLine": 7,
+        "endChar": 71
+      },
+      "revId": "e2abc8cef033b141d3869dc38f0bf98eeddb6377",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c12a61f7_06f3ae99",
+        "filename": "services/core/java/com/android/server/job/controllers/ConnectivityController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-09-11T13:09:50Z",
+      "side": 1,
+      "message": "Are you sure this is correct ? It looks to me like you want validated \u0026\u0026 no_portal. Shouldn\u0027t this negation ! be removed ?",
+      "range": {
+        "startLine": 114,
+        "startChar": 19,
+        "endLine": 114,
+        "endChar": 94
+      },
+      "revId": "e2abc8cef033b141d3869dc38f0bf98eeddb6377",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
