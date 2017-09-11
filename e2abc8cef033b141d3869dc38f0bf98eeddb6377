@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "502a5261_b5427325",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2017-09-11T16:14:13Z",
+      "side": 1,
+      "message": "I\u0027m not sure that NET_CAPABILITY_INTERNET should be used as this is the case where a network is set up without Internet access, but the \u0027NETWORK_TYPE_ANY\u0027 jobs should still run.  For example an email client connected to an internal mail server on a closed network should still sync regardless of whether there is access to the Internet or not.\n\nThe current behaviour was introduced in another commit (8bbe704) that intended to stop jobs running when the device was behind a captive portal, which this commit still achieves, but does not rely purely on NET_CAPABILITY_VALIDATED.",
+      "parentUuid": "dac3b040_d6dab021",
+      "range": {
+        "startLine": 7,
+        "startChar": 55,
+        "endLine": 7,
+        "endChar": 71
+      },
+      "revId": "e2abc8cef033b141d3869dc38f0bf98eeddb6377",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c12a61f7_06f3ae99",
         "filename": "services/core/java/com/android/server/job/controllers/ConnectivityController.java",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2017-09-11T13:09:50Z",
       "side": 1,
       "message": "Are you sure this is correct ? It looks to me like you want validated \u0026\u0026 no_portal. Shouldn\u0027t this negation ! be removed ?",
+      "range": {
+        "startLine": 114,
+        "startChar": 19,
+        "endLine": 114,
+        "endChar": 94
+      },
+      "revId": "e2abc8cef033b141d3869dc38f0bf98eeddb6377",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ac84d729_101aff7c",
+        "filename": "services/core/java/com/android/server/job/controllers/ConnectivityController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2017-09-11T16:14:13Z",
+      "side": 1,
+      "message": "The logic I was going for was:\n\n validated \u003d false when captive and !validated\n\nso this is correct.",
+      "parentUuid": "c12a61f7_06f3ae99",
       "range": {
         "startLine": 114,
         "startChar": 19,
