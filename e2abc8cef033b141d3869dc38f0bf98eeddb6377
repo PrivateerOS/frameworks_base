@@ -93,6 +93,30 @@
       "revId": "e2abc8cef033b141d3869dc38f0bf98eeddb6377",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1a050702_c452be40",
+        "filename": "services/core/java/com/android/server/job/controllers/ConnectivityController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1000322
+      },
+      "writtenOn": "2017-09-12T17:56:25Z",
+      "side": 1,
+      "message": "This looks like \u0027validated\u0027 will be false (and therefore \u0027connectionUsable\u0027 will be false) in normal connected situations.  If the network has validated (either ordinary cellular connections or internet-routed wifi), the network will have the NET_CAPABILITY_VALIDATED bit, so the\n\n  \u0026\u0026 !capabilities.hasCapability(VALIDATED)\n\nclause will evaluate to\n\n  \u0026\u0026 false\n\n...?",
+      "parentUuid": "ac84d729_101aff7c",
+      "range": {
+        "startLine": 114,
+        "startChar": 19,
+        "endLine": 114,
+        "endChar": 94
+      },
+      "revId": "e2abc8cef033b141d3869dc38f0bf98eeddb6377",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
