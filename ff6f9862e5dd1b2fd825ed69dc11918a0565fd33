@@ -1,0 +1,303 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6b62153e_3c44b103",
+        "filename": "telephony/java/android/telephony/mbms/DownloadRequest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 98,
+        "startChar": 8,
+        "endLine": 98,
+        "endChar": 10
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9dfcdfe1_66af722d",
+        "filename": "telephony/java/android/telephony/mbms/DownloadRequest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 167,
+        "startChar": 8,
+        "endLine": 167,
+        "endChar": 10
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a76619ab_62cce479",
+        "filename": "telephony/java/android/telephony/mbms/DownloadRequest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 294,
+        "startChar": 4,
+        "endLine": 294,
+        "endChar": 6
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "874cb53b_c7f2c878",
+        "filename": "telephony/java/android/telephony/mbms/FileInfo.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 50,
+        "startChar": 4,
+        "endLine": 50,
+        "endChar": 6
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d5708503_d027ebf0",
+        "filename": "telephony/java/android/telephony/mbms/MbmsDownloadReceiver.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 68,
+        "startChar": 4,
+        "endLine": 68,
+        "endChar": 6
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b06680f2_b3ddd9c8",
+        "filename": "telephony/java/android/telephony/mbms/MbmsDownloadReceiver.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 80,
+        "startChar": 4,
+        "endLine": 80,
+        "endChar": 6
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d7961e63_9c519105",
+        "filename": "telephony/java/android/telephony/mbms/MbmsDownloadReceiver.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 97,
+        "startChar": 4,
+        "endLine": 97,
+        "endChar": 6
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9e785f11_9be38d98",
+        "filename": "telephony/java/android/telephony/mbms/MbmsDownloadReceiver.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 105,
+        "startChar": 4,
+        "endLine": 105,
+        "endChar": 6
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e93ef727_1208d738",
+        "filename": "telephony/java/android/telephony/mbms/MbmsDownloadReceiver.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 115,
+        "startChar": 4,
+        "endLine": 115,
+        "endChar": 6
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5af6b319_13e58b67",
+        "filename": "telephony/java/android/telephony/mbms/MbmsException.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "Should this be @SystemApi now?",
+      "range": {
+        "startLine": 121,
+        "startChar": 4,
+        "endLine": 121,
+        "endChar": 40
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc0f7057_0747bb62",
+        "filename": "telephony/java/android/telephony/mbms/UriPathPair.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 2
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "33b382fc_61ef9be2",
+        "filename": "telephony/java/android/telephony/mbms/vendor/MbmsDownloadServiceBase.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 2
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a4eb89fe_5baf5dd6",
+        "filename": "telephony/java/android/telephony/mbms/vendor/VendorUtils.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-09-13T17:47:15Z",
+      "side": 1,
+      "message": "rm",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 2
+      },
+      "revId": "ff6f9862e5dd1b2fd825ed69dc11918a0565fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
