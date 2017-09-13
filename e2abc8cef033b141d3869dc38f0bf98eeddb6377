@@ -141,6 +141,30 @@
       "revId": "e2abc8cef033b141d3869dc38f0bf98eeddb6377",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4ceb9a32_be5a4638",
+        "filename": "services/core/java/com/android/server/job/controllers/ConnectivityController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2017-09-13T11:21:42Z",
+      "side": 1,
+      "message": "Ahh I see what you mean, though in this case I wouldn\u0027t get the logic I was interested in without the negation.\n\nSo to simplifying/expand the statement:\n\n capabilities.hasCapability(CAPTIVE_PORTAL)\n     \u0026\u0026 (capabilities.hasCapability(VALIDATED) \u003d\u003d false)\n\nwhich would be true, I then negate the result giving me the validated\u003dfalse in the case where it is a captive portal and not validated.\n\nSo the logical combinations would result in:\n\n !CAPTIVE_PORTAL and VALIDATED, validated \u003d true // Mobile data\n !CAPTIVE_PORTAL and !VALIDATED, validated \u003d true // WiFi only\n CAPTIVE_PORTAL and VALIDATED, validated \u003d true // Validated captive portal network\n CAPTIVE_PORTAL and !VALIDATED, validated \u003d false // Non-validated captive portal network\n\nI\u0027ll upload a version that is more readable.",
+      "parentUuid": "df192139_9a319b25",
+      "range": {
+        "startLine": 114,
+        "startChar": 19,
+        "endLine": 114,
+        "endChar": 94
+      },
+      "revId": "e2abc8cef033b141d3869dc38f0bf98eeddb6377",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
