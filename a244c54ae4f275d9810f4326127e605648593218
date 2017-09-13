@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "21c9b10b_edfab59f",
+        "filename": "api/current.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 18037,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-09-13T21:58:51Z",
+      "side": 1,
+      "message": "Ooops",
+      "range": {
+        "startLine": 18037,
+        "startChar": 2,
+        "endLine": 18037,
+        "endChar": 68
+      },
+      "revId": "a244c54ae4f275d9810f4326127e605648593218",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
