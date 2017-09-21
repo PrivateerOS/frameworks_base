@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f1257b21_d960e715",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4322,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-09-21T09:13:03Z",
+      "side": 1,
+      "message": "getNetworkForRequest?",
+      "range": {
+        "startLine": 4322,
+        "startChar": 29,
+        "endLine": 4322,
+        "endChar": 48
+      },
+      "revId": "3d1c47813df48f27d37d2547321b82e8e960f2b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4992087d_66b2c27f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4328,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-09-21T09:13:03Z",
+      "side": 1,
+      "message": "I find this name a bit confusing since this method doesn\u0027t really remove NetworkAgentInfo from anything, it removes the mapping from requestId to the NetworkAgentInfo that is satisfying it.\n\nPerhaps rename to unsetNetworkForRequest? clearNetworkForRequest?",
+      "range": {
+        "startLine": 4328,
+        "startChar": 17,
+        "endLine": 4328,
+        "endChar": 39
+      },
+      "revId": "3d1c47813df48f27d37d2547321b82e8e960f2b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3b77f161_dd282fef",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4334,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-09-21T09:13:03Z",
+      "side": 1,
+      "message": "setNetworkForRequest?",
+      "range": {
+        "startLine": 4334,
+        "startChar": 17,
+        "endLine": 4334,
+        "endChar": 36
+      },
+      "revId": "3d1c47813df48f27d37d2547321b82e8e960f2b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
