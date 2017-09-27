@@ -88,6 +88,7 @@ import android.os.Message;
 import android.os.Messenger;
 import android.os.ParcelFileDescriptor;
 import android.os.Parcelable;
+import android.os.PersistableBundle;
 import android.os.PowerManager;
 import android.os.Process;
 import android.os.RemoteException;
@@ -100,6 +101,7 @@ import android.os.UserManager;
 import android.provider.Settings;
 import android.security.Credentials;
 import android.security.KeyStore;
+import android.telephony.CarrierConfigManager;
 import android.telephony.TelephonyManager;
 import android.text.TextUtils;
 import android.util.LocalLog;
@@ -2998,7 +3000,16 @@ public class ConnectivityService extends IConnectivityManager.Stub
     // gservices could set the secure setting to 1 though to enable it on a build where it
     // had previously been turned off.
     private boolean isTetheringSupported() {
-        int defaultVal = encodeBool(!mSystemProperties.get("ro.tether.denied").equals("true"));
+        int defaultVal = 1;
+        // Check if CarrierConfig disables tethering
+        PersistableBundle carrierBundle = mTelephonyManager.getCarrierConfig();
+        if (carrierBundle != null) {
+            defaultVal = encodeBool(!carrierBundle.getBoolean(
+                    CarrierConfigManager.KEY_DISABLE_TETHERING_BOOL));
+        }
+        if (defaultVal == 1) {
+            defaultVal = encodeBool(!mSystemProperties.get("ro.tether.denied").equals("true"));
+        }
         boolean tetherSupported = toBool(Settings.Global.getInt(mContext.getContentResolver(),
                 Settings.Global.TETHER_SUPPORTED, defaultVal));
         boolean tetherEnabledInSettings = tetherSupported
