@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "88c2216f_0a66761d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-09-28T02:43:45Z",
+      "side": 1,
+      "message": "Merged-In: Ib5b17a7f68c1327f47fe1f54c0454c51f4226907",
+      "revId": "3a983de209ab58722a6be67e346644526c356738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
