@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "55f34f5f_1a3ca6a3",
+        "filename": "telephony/java/android/telephony/mbms/ServiceInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-09-29T17:43:56Z",
+      "side": 1,
+      "message": "Suggest: getNamedLocales\ngetNameLocales feels awkward.",
+      "range": {
+        "startLine": 144,
+        "startChar": 32,
+        "endLine": 144,
+        "endChar": 46
+      },
+      "revId": "32f51e8db1a2893c58632bdf634f8b0a34d8895d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
