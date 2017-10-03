@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "14a03440_37d5a274",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-10-03T12:45:11Z",
+      "side": 1,
+      "message": "don\u0027t forget to change this before submitting.",
+      "range": {
+        "startLine": 60,
+        "startChar": 33,
+        "endLine": 60,
+        "endChar": 44
+      },
+      "revId": "7710072b064a1c9669cd1d217d069e377418968c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f11eca58_66e30024",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-10-03T12:45:11Z",
+      "side": 1,
+      "message": "Just curious: why do you need to reset the position to the last correctly parsed thing ? It appears the buffer is not used further after that.",
+      "range": {
+        "startLine": 196,
+        "startChar": 16,
+        "endLine": 196,
+        "endChar": 46
+      },
+      "revId": "7710072b064a1c9669cd1d217d069e377418968c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "227279eb_c86c5a90",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-10-03T12:45:11Z",
+      "side": 1,
+      "message": "Can you use something (or add something) in BitUtils ?",
+      "range": {
+        "startLine": 203,
+        "startChar": 55,
+        "endLine": 203,
+        "endChar": 86
+      },
+      "revId": "7710072b064a1c9669cd1d217d069e377418968c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "52e2229d_b77560d1",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-10-03T12:45:11Z",
+      "side": 1,
+      "message": "Is this something we want to log as an error ? Or simply crash and fix ?",
+      "range": {
+        "startLine": 223,
+        "startChar": 8,
+        "endLine": 223,
+        "endChar": 34
+      },
+      "revId": "7710072b064a1c9669cd1d217d069e377418968c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5ca7597b_7c8f1928",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-10-03T12:45:11Z",
+      "side": 1,
+      "message": "Is it useful to allow mCallback to be null ?\n\nInstead we could have a static final Callback DEFAULT \u003d new Callback(); // doing nothing\n\nand remove these functions.",
+      "range": {
+        "startLine": 249,
+        "startChar": 4,
+        "endLine": 259,
+        "endChar": 5
+      },
+      "revId": "7710072b064a1c9669cd1d217d069e377418968c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
