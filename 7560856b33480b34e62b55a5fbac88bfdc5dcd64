@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c68384c0_87e0bc78",
+        "filename": "services/net/java/android/net/util/NetworkConstants.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2017-10-06T04:39:13Z",
+      "side": 1,
+      "message": "Done. Went with ECHO instead of PING as that\u0027s what the command is named, please let me know what you think.",
+      "parentUuid": "3e66a5c8_2eb3b1f0",
+      "range": {
+        "startLine": 119,
+        "startChar": 28,
+        "endLine": 119,
+        "endChar": 51
+      },
+      "revId": "7560856b33480b34e62b55a5fbac88bfdc5dcd64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4f88115c_ca6835fc",
         "filename": "services/net/java/android/net/util/NetworkConstants.java",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2017-10-06T04:33:48Z",
       "side": 1,
       "message": "Ditto, I think these are specific to ping.",
+      "range": {
+        "startLine": 120,
+        "startChar": 0,
+        "endLine": 121,
+        "endChar": 59
+      },
+      "revId": "7560856b33480b34e62b55a5fbac88bfdc5dcd64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bd31993f_e135e53b",
+        "filename": "services/net/java/android/net/util/NetworkConstants.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2017-10-06T04:39:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f88115c_ca6835fc",
       "range": {
         "startLine": 120,
         "startChar": 0,
