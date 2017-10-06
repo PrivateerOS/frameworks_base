@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3e66a5c8_2eb3b1f0",
+        "filename": "services/net/java/android/net/util/NetworkConstants.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-10-06T04:33:48Z",
+      "side": 1,
+      "message": "In the protocol this field is called \"identifier\". When support for ping was added to the kernel, they mapped it to the port because it had similar semantics.\n\nAlso, this field is specific to ping requests and replies (other types of packets.\n\nSo would suggest renaming to something like ICMP_PING_ID_OFFSET or the like.",
+      "range": {
+        "startLine": 119,
+        "startChar": 28,
+        "endLine": 119,
+        "endChar": 51
+      },
+      "revId": "7560856b33480b34e62b55a5fbac88bfdc5dcd64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4f88115c_ca6835fc",
+        "filename": "services/net/java/android/net/util/NetworkConstants.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-10-06T04:33:48Z",
+      "side": 1,
+      "message": "Ditto, I think these are specific to ping.",
+      "range": {
+        "startLine": 120,
+        "startChar": 0,
+        "endLine": 121,
+        "endChar": 59
+      },
+      "revId": "7560856b33480b34e62b55a5fbac88bfdc5dcd64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
