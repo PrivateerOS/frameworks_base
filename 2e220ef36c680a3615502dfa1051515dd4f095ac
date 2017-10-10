@@ -45,6 +45,30 @@
       "revId": "2e220ef36c680a3615502dfa1051515dd4f095ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bcd404c9_04fcde35",
+        "filename": "core/jni/eventlog_helper.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2017-10-10T14:54:54Z",
+      "side": 1,
+      "message": "It\u0027s not a leak right now. There\u0027s a break which goes to the cleanup at the end of the function.\n\nNote: I *did* change this code in a follow-up to exactly use unique_ptr and ScopedIntArrayRO/ScopedLocalRef. However, I wanted this change to be small. This is *exactly* the code from EventLog.cpp, just generalized.",
+      "parentUuid": "cdab153f_3d21badd",
+      "range": {
+        "startLine": 181,
+        "startChar": 0,
+        "endLine": 185,
+        "endChar": 17
+      },
+      "revId": "2e220ef36c680a3615502dfa1051515dd4f095ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
