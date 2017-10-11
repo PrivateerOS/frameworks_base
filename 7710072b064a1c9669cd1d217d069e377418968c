@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "ba07b647_87360bab",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-11T14:35:51Z",
+      "side": 1,
+      "message": "It is used: in the hexify() call to print the hexdump for debugging.",
+      "parentUuid": "f11eca58_66e30024",
+      "range": {
+        "startLine": 196,
+        "startChar": 16,
+        "endLine": 196,
+        "endChar": 46
+      },
+      "revId": "7710072b064a1c9669cd1d217d069e377418968c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "227279eb_c86c5a90",
         "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
         "patchSetId": 2
@@ -59,6 +83,30 @@
       "writtenOn": "2017-10-03T12:45:11Z",
       "side": 1,
       "message": "Can you use something (or add something) in BitUtils ?",
+      "range": {
+        "startLine": 203,
+        "startChar": 55,
+        "endLine": 203,
+        "endChar": 86
+      },
+      "revId": "7710072b064a1c9669cd1d217d069e377418968c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c1cb3122_b5c25a5a",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-11T14:35:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "227279eb_c86c5a90",
       "range": {
         "startLine": 203,
         "startChar": 55,
@@ -94,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "a90234e7_069eba20",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-11T14:35:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "52e2229d_b77560d1",
+      "range": {
+        "startLine": 223,
+        "startChar": 8,
+        "endLine": 223,
+        "endChar": 34
+      },
+      "revId": "7710072b064a1c9669cd1d217d069e377418968c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5ca7597b_7c8f1928",
         "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
         "patchSetId": 2
@@ -105,6 +177,30 @@
       "writtenOn": "2017-10-03T12:45:11Z",
       "side": 1,
       "message": "Is it useful to allow mCallback to be null ?\n\nInstead we could have a static final Callback DEFAULT \u003d new Callback(); // doing nothing\n\nand remove these functions.",
+      "range": {
+        "startLine": 249,
+        "startChar": 4,
+        "endLine": 259,
+        "endChar": 5
+      },
+      "revId": "7710072b064a1c9669cd1d217d069e377418968c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "78066750_37e7b1db",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-11T14:35:51Z",
+      "side": 1,
+      "message": "Good idea.  There really isn\u0027t any use for null callback.  I check for that in the constructor and create a default Callback if needed.",
+      "parentUuid": "5ca7597b_7c8f1928",
       "range": {
         "startLine": 249,
         "startChar": 4,
