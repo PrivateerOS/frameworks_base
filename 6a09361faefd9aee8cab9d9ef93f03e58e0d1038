@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cce17bf8_c1b82aa3",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/CarrierConfigChangeListener.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-10-17T04:43:05Z",
+      "side": 1,
+      "message": "Is there some code de-duplication that can occur with the SIM change listener? Perhaps a common super class? Seems like many of the features (generation number, starting and stopping) are in common.",
+      "range": {
+        "startLine": 43,
+        "startChar": 4,
+        "endLine": 43,
+        "endChar": 50
+      },
+      "revId": "6a09361faefd9aee8cab9d9ef93f03e58e0d1038",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
