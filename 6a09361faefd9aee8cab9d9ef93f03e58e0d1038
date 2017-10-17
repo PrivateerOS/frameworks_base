@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "42ba0884_ea3db669",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2017-10-17T08:24:50Z",
+      "side": 1,
+      "message": "Optional : go/avoidwe. In this case I would suggest \"the device has ... a config installed\" or something",
+      "range": {
+        "startLine": 402,
+        "startChar": 11,
+        "endLine": 402,
+        "endChar": 13
+      },
+      "revId": "6a09361faefd9aee8cab9d9ef93f03e58e0d1038",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cce17bf8_c1b82aa3",
         "filename": "services/core/java/com/android/server/connectivity/tethering/CarrierConfigChangeListener.java",
         "patchSetId": 1
@@ -19,6 +42,23 @@
         "endLine": 43,
         "endChar": 50
       },
+      "revId": "6a09361faefd9aee8cab9d9ef93f03e58e0d1038",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "51a2ba60_b41aaf57",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/CarrierConfigChangeListener.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2017-10-17T08:24:50Z",
+      "side": 1,
+      "message": "Suggest commenting that startListening and stopListening must be called on the same thread",
       "revId": "6a09361faefd9aee8cab9d9ef93f03e58e0d1038",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
