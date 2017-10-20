@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "11a8cd8f_4d335b30",
+        "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-10-20T13:45:36Z",
+      "side": 0,
+      "message": "was this necessary because the it was done concurrently to the ip manager handler thread ?",
+      "range": {
+        "startLine": 386,
+        "startChar": 35,
+        "endLine": 386,
+        "endChar": 46
+      },
+      "revId": "992f9e7e0b6d6a4c23d2740f80200c57259be73a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
