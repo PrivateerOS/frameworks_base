@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f90c61a2_67740be0",
+        "filename": "telephony/java/android/telephony/ims/ImsServiceProxy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-10-20T20:55:03Z",
+      "side": 1,
+      "message": "what\u0027s the difference between this and mStatusCallbacks?",
+      "range": {
+        "startLine": 69,
+        "startChar": 19,
+        "endLine": 69,
+        "endChar": 34
+      },
+      "revId": "f03394f8bfcbc9110e1b99f42013f16db497d630",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d4c64397_36a11108",
+        "filename": "telephony/java/android/telephony/ims/ImsServiceProxy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-10-20T20:55:03Z",
+      "side": 1,
+      "message": "Does this refer to implementations of IMS services?",
+      "range": {
+        "startLine": 79,
+        "startChar": 11,
+        "endLine": 79,
+        "endChar": 18
+      },
+      "revId": "f03394f8bfcbc9110e1b99f42013f16db497d630",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "98de62c7_98939bf8",
+        "filename": "telephony/java/android/telephony/ims/ImsServiceProxy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-10-20T20:55:03Z",
+      "side": 1,
+      "message": "If these are AIDL callbacks, should use \u003cT extends IInterface\u003e",
+      "range": {
+        "startLine": 87,
+        "startChar": 49,
+        "endLine": 87,
+        "endChar": 50
+      },
+      "revId": "f03394f8bfcbc9110e1b99f42013f16db497d630",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e6a2219b_cfbfa656",
+        "filename": "telephony/java/android/telephony/ims/ImsServiceProxy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-10-20T20:55:03Z",
+      "side": 1,
+      "message": "can potentially be called twice since it\u0027s outside the locked region",
+      "range": {
+        "startLine": 149,
+        "startChar": 12,
+        "endLine": 149,
+        "endChar": 62
+      },
+      "revId": "f03394f8bfcbc9110e1b99f42013f16db497d630",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "73ee64f5_5d86ef32",
+        "filename": "telephony/java/android/telephony/ims/ImsServiceProxy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-10-20T20:55:03Z",
+      "side": 1,
+      "message": "the word \"callback\" is used too often in different contexts -- clarify?",
+      "range": {
+        "startLine": 162,
+        "startChar": 53,
+        "endLine": 162,
+        "endChar": 61
+      },
+      "revId": "f03394f8bfcbc9110e1b99f42013f16db497d630",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
