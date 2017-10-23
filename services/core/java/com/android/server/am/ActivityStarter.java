@@ -2002,6 +2002,10 @@ class ActivityStarter {
             if (DEBUG_TASKS) Slog.d(TAG_TASKS, "Bring to front target: " + mTargetStack
                     + " from " + intentActivity);
             mTargetStack.moveToFront("intentActivityFound");
+            if (mTargetStack.isActivityTypeHome()) {
+                // Not moving a task to front. Reset the tracker.
+                mSupervisor.mActivityMetricsLogger.abortTransition();
+            }
         }
 
         mSupervisor.handleNonResizableTaskIfNeeded(intentActivity.getTask(),

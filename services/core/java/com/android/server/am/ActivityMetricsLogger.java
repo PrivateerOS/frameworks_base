@@ -485,6 +485,10 @@ class ActivityMetricsLogger {
         }
     }
 
+    void abortTransition() {
+        reset(true /* abort */);
+    }
+
     private boolean allWindowsDrawn() {
         for (int index = mWindowingModeTransitionInfo.size() - 1; index >= 0; index--) {
             if (!mWindowingModeTransitionInfo.valueAt(index).loggedWindowsDrawn) {
