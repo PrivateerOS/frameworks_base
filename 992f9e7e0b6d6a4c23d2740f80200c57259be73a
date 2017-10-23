@@ -22,6 +22,30 @@
       "revId": "992f9e7e0b6d6a4c23d2740f80200c57259be73a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "440d1c2b_269dcbba",
+        "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-23T11:24:46Z",
+      "side": 0,
+      "message": "Yeah, I was being silly.  I was trying to make sure we weren\u0027t bothering to probe if IpReachabilityMonitor was shutting down (either because its socket died or because something off-thread told it to stop).\n\nIn practice this might not have been possible because it\u0027s all coordinated through the IpClient StateMachine thread, but I failed to notice that.",
+      "parentUuid": "11a8cd8f_4d335b30",
+      "range": {
+        "startLine": 386,
+        "startChar": 35,
+        "endLine": 386,
+        "endChar": 46
+      },
+      "revId": "992f9e7e0b6d6a4c23d2740f80200c57259be73a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

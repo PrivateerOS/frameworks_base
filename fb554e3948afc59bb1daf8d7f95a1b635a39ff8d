@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "bdbc345b_b562a9c8",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-23T11:24:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "53f1c4dd_05da12be",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 42
+      },
+      "revId": "fb554e3948afc59bb1daf8d7f95a1b635a39ff8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "620e74d3_cbac8f4b",
         "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
         "patchSetId": 6
@@ -36,6 +60,30 @@
       "writtenOn": "2017-10-20T13:45:36Z",
       "side": 1,
       "message": "Isn\u0027t the code currently not going to trigger the callback unless both iface index and ip address filters match ? i.e isn\u0027t it a \"and\" all the time and not a \"or\" ?",
+      "range": {
+        "startLine": 52,
+        "startChar": 41,
+        "endLine": 53,
+        "endChar": 53
+      },
+      "revId": "fb554e3948afc59bb1daf8d7f95a1b635a39ff8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4c32725f_c27c8784",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-23T11:24:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "620e74d3_cbac8f4b",
       "range": {
         "startLine": 52,
         "startChar": 41,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "49cb5454_bab8a55f",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-23T11:24:46Z",
+      "side": 1,
+      "message": "High praise, thanks!",
+      "parentUuid": "9ea6b576_f3200e62",
+      "range": {
+        "startLine": 58,
+        "startChar": 13,
+        "endLine": 58,
+        "endChar": 30
+      },
+      "revId": "fb554e3948afc59bb1daf8d7f95a1b635a39ff8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "398a42e4_a922690b",
         "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
         "patchSetId": 6
@@ -82,6 +154,30 @@
       "writtenOn": "2017-10-20T13:45:36Z",
       "side": 1,
       "message": "Should this be set to false before merging ?",
+      "range": {
+        "startLine": 61,
+        "startChar": 33,
+        "endLine": 61,
+        "endChar": 45
+      },
+      "revId": "fb554e3948afc59bb1daf8d7f95a1b635a39ff8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e38296d4_30e715c6",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-23T11:24:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "398a42e4_a922690b",
       "range": {
         "startLine": 61,
         "startChar": 33,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "4b9e682e_e32cc9e2",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-23T11:24:46Z",
+      "side": 1,
+      "message": "Well, they are stored, and I\u0027m usually nervous about having things can accidentally be mutated.\n\nThey\u0027re currently stored up in IpReachabilityMonitor.\n\nLater on, I intend to add small neighbor cache for logging and tracking in TetherInterfaceStateMachine (IpServer) as well.",
+      "parentUuid": "bea4b2f4_c6c3c355",
+      "range": {
+        "startLine": 88,
+        "startChar": 8,
+        "endLine": 88,
+        "endChar": 13
+      },
+      "revId": "fb554e3948afc59bb1daf8d7f95a1b635a39ff8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "41bca8ef_546897f4",
         "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
         "patchSetId": 6
@@ -128,6 +248,30 @@
       "writtenOn": "2017-10-20T13:45:36Z",
       "side": 1,
       "message": "if this field can potentially be \u003e\u003d to 0x8000, I would unsigned-expand it to int directly to reduce the risk of bugs. WDYT ?",
+      "range": {
+        "startLine": 89,
+        "startChar": 20,
+        "endLine": 89,
+        "endChar": 27
+      },
+      "revId": "fb554e3948afc59bb1daf8d7f95a1b635a39ff8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cfe798c1_b721ca31",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-23T11:24:46Z",
+      "side": 1,
+      "message": "These neighbor messages can\u0027t really be in that range though.  They can just be one of:\n\n    public static final short RTM_NEWNEIGH       \u003d 28;\n    public static final short RTM_DELNEIGH       \u003d 29;\n    public static final short RTM_GETNEIGH       \u003d 30;",
+      "parentUuid": "41bca8ef_546897f4",
       "range": {
         "startLine": 89,
         "startChar": 20,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "90b0ce27_deb2b73e",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-23T11:24:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "13426acb_37b1d76a",
+      "range": {
+        "startLine": 128,
+        "startChar": 24,
+        "endLine": 128,
+        "endChar": 32
+      },
+      "revId": "fb554e3948afc59bb1daf8d7f95a1b635a39ff8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "82fa434a_c04e85d9",
         "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
         "patchSetId": 6
@@ -174,6 +342,30 @@
       "writtenOn": "2017-10-20T13:45:36Z",
       "side": 1,
       "message": "A trick I like:\n\nString delimiter \u003d \"\";\nfor (String s : coll) {\n  builder.append(delimiter).append(s);\n  delimiter \u003d \", \";\n}",
+      "range": {
+        "startLine": 245,
+        "startChar": 0,
+        "endLine": 250,
+        "endChar": 80
+      },
+      "revId": "fb554e3948afc59bb1daf8d7f95a1b635a39ff8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "948551bb_1a698899",
+        "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-23T11:24:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "82fa434a_c04e85d9",
       "range": {
         "startLine": 245,
         "startChar": 0,
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "95cbf7dc_2ceef0a0",
+        "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-23T11:24:46Z",
+      "side": 1,
+      "message": "Debugging.  Gone.",
+      "parentUuid": "44e02bdf_86cd7f13",
+      "range": {
+        "startLine": 303,
+        "startChar": 15,
+        "endLine": 303,
+        "endChar": 18
+      },
+      "revId": "fb554e3948afc59bb1daf8d7f95a1b635a39ff8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "29f47879_6ddacac3",
         "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
         "patchSetId": 6
@@ -220,6 +436,30 @@
       "writtenOn": "2017-10-20T13:45:36Z",
       "side": 1,
       "message": "what kind of alert ?",
+      "range": {
+        "startLine": 312,
+        "startChar": 24,
+        "endLine": 312,
+        "endChar": 29
+      },
+      "revId": "fb554e3948afc59bb1daf8d7f95a1b635a39ff8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da932483_384f3cb1",
+        "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-23T11:24:46Z",
+      "side": 1,
+      "message": "The sad-face-emoji kind.",
+      "parentUuid": "29f47879_6ddacac3",
       "range": {
         "startLine": 312,
         "startChar": 24,
