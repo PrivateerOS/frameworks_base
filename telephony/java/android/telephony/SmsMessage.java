@@ -625,6 +625,29 @@ public class SmsMessage {
     }
 
     /**
+     * Get an deliver PDU for a message with originator address
+     *
+     * @param scAddress Service Centre address.
+     * @param originatingAddress the address of the originator for the message
+     * @param message String representation of the message payload.
+     * @param date the timestamp of the message
+     * @param subId Subscription of the message
+     * @return byte stream for DeliverPdu. Returns null on encode error.
+     * @hide
+     */
+    public static byte[] getDeliverPdu(String scAddress,
+            String originatingAddress, String message, long date, int subId) {
+
+        if (useCdmaFormatForMoSms(subId)) {
+            return com.android.internal.telephony.cdma.SmsMessage.getCdmaDeliverPdu(
+                    scAddress, originatingAddress, message, date);
+        } else {
+            return com.android.internal.telephony.gsm.SmsMessage.getGsmDeliverPdu(
+                    scAddress, originatingAddress, message, date);
+        }
+    }
+
+    /**
      * Returns the address of the SMS service center that relayed this message
      * or null if there is none.
      */
