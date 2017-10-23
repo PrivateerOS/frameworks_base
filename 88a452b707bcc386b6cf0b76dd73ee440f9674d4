@@ -71,6 +71,29 @@
     },
     {
       "key": {
+        "uuid": "c1a31e69_f6cc483f",
+        "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-10-23T15:26:46Z",
+      "side": 1,
+      "message": "This method accesses internal data structures on the wrong thread with no locking. Consider DumpUtils.dumpAsync.",
+      "range": {
+        "startLine": 237,
+        "startChar": 0,
+        "endLine": 239,
+        "endChar": 5
+      },
+      "revId": "88a452b707bcc386b6cf0b76dd73ee440f9674d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bd4e347f_0c0988bb",
         "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
         "patchSetId": 7
