@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "262f62e3_471d4f3c",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-10-23T15:22:57Z",
+      "side": 1,
+      "message": "Might want to add a few comments on how this should be used. The class comment says you can register it to listen for events on a certain ifindex or IP address, but it doesn\u0027t say what the return values are, for example.",
+      "range": {
+        "startLine": 130,
+        "startChar": 24,
+        "endLine": 130,
+        "endChar": 45
+      },
+      "revId": "88a452b707bcc386b6cf0b76dd73ee440f9674d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4ec63ae1_2155a120",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-10-23T15:22:57Z",
+      "side": 1,
+      "message": "Do you use this?",
+      "range": {
+        "startLine": 142,
+        "startChar": 26,
+        "endLine": 142,
+        "endChar": 34
+      },
+      "revId": "88a452b707bcc386b6cf0b76dd73ee440f9674d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aecd450d_f5fe0892",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-10-23T15:22:57Z",
+      "side": 1,
+      "message": "BitUtils.uint32?",
+      "range": {
+        "startLine": 165,
+        "startChar": 27,
+        "endLine": 165,
+        "endChar": 67
+      },
+      "revId": "88a452b707bcc386b6cf0b76dd73ee440f9674d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bd4e347f_0c0988bb",
+        "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-10-23T15:22:57Z",
+      "side": 1,
+      "message": "It looks like the previous code looked for anything in state FAILED. Is this a change in behaviour? If so, what are the implications?\n\nOne thing that comes to mind is that perhaps transitioning from INCOMPLETE to FAILED will no longer cause a disconnect.\n\nIf that\u0027s the case, consider putting the behaviour change in another CL.",
+      "range": {
+        "startLine": 309,
+        "startChar": 0,
+        "endLine": 312,
+        "endChar": 9
+      },
+      "revId": "88a452b707bcc386b6cf0b76dd73ee440f9674d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
