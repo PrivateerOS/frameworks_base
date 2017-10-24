@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "df6f8107_25d6a993",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-10-24T17:30:05Z",
+      "side": 1,
+      "message": "nit: comment line length.",
+      "range": {
+        "startLine": 10,
+        "startChar": 66,
+        "endLine": 12,
+        "endChar": 81
+      },
+      "revId": "2f4d004115c2cd018e8545fd6db05ce2594b7a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba9e052a_a653c111",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-10-24T17:30:05Z",
+      "side": 1,
+      "message": "1) Bug number please?\n2) Ideally a unit test, or if not then are there verification steps for this?",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 11
+      },
+      "revId": "2f4d004115c2cd018e8545fd6db05ce2594b7a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "98df1a4a_686056e9",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 588,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-10-24T17:30:05Z",
+      "side": 1,
+      "message": "this should be refactored to reduce nesting:\n\nif (mLteRsrp !\u003d INVALID) { asuLevel...}\nelse if (mTdScdmaRscp !\u003d INVALID) {asuLevel}\nelse ...",
+      "range": {
+        "startLine": 580,
+        "startChar": 0,
+        "endLine": 588,
+        "endChar": 13
+      },
+      "revId": "2f4d004115c2cd018e8545fd6db05ce2594b7a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
