@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a6c1f896_aeeb5e53",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-24T11:12:12Z",
+      "side": 1,
+      "message": "I realized the filtering calls weren\u0027t really saving much work, so I\u0027ve just eliminated them and refactored IpReachabilityMonitor\u0027s Consumer instance.",
+      "parentUuid": "262f62e3_471d4f3c",
+      "range": {
+        "startLine": 130,
+        "startChar": 24,
+        "endLine": 130,
+        "endChar": 45
+      },
+      "revId": "88a452b707bcc386b6cf0b76dd73ee440f9674d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4ec63ae1_2155a120",
         "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
         "patchSetId": 7
@@ -36,6 +60,30 @@
       "writtenOn": "2017-10-23T15:22:57Z",
       "side": 1,
       "message": "Do you use this?",
+      "range": {
+        "startLine": 142,
+        "startChar": 26,
+        "endLine": 142,
+        "endChar": 34
+      },
+      "revId": "88a452b707bcc386b6cf0b76dd73ee440f9674d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9a089658_a074371d",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-24T11:12:12Z",
+      "side": 1,
+      "message": "Ah, no.  Just for the super class constructor and of no use to us here.  Gone.",
+      "parentUuid": "4ec63ae1_2155a120",
       "range": {
         "startLine": 142,
         "startChar": 26,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "a47e0c06_de970492",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-24T11:12:12Z",
+      "side": 1,
+      "message": "Indeed.",
+      "parentUuid": "aecd450d_f5fe0892",
+      "range": {
+        "startLine": 165,
+        "startChar": 27,
+        "endLine": 165,
+        "endChar": 67
+      },
+      "revId": "88a452b707bcc386b6cf0b76dd73ee440f9674d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c1a31e69_f6cc483f",
         "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
         "patchSetId": 7
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "6ee43668_0157d9ae",
+        "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-24T11:12:12Z",
+      "side": 1,
+      "message": "Eek!  Fixed.",
+      "parentUuid": "c1a31e69_f6cc483f",
+      "range": {
+        "startLine": 237,
+        "startChar": 0,
+        "endLine": 239,
+        "endChar": 5
+      },
+      "revId": "88a452b707bcc386b6cf0b76dd73ee440f9674d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bd4e347f_0c0988bb",
         "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
         "patchSetId": 7
@@ -105,6 +201,30 @@
       "writtenOn": "2017-10-23T15:22:57Z",
       "side": 1,
       "message": "It looks like the previous code looked for anything in state FAILED. Is this a change in behaviour? If so, what are the implications?\n\nOne thing that comes to mind is that perhaps transitioning from INCOMPLETE to FAILED will no longer cause a disconnect.\n\nIf that\u0027s the case, consider putting the behaviour change in another CL.",
+      "range": {
+        "startLine": 309,
+        "startChar": 0,
+        "endLine": 312,
+        "endChar": 9
+      },
+      "revId": "88a452b707bcc386b6cf0b76dd73ee440f9674d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "de78b98a_78428734",
+        "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-24T11:12:12Z",
+      "side": 1,
+      "message": "This is my fault.  I think I was trying to be clever and catch other scenarios (like RTM_DELNEIGH which we map to NUD_NONE).\n\nBut putting the old behaviour back is best before I go too far off into the weeds.",
+      "parentUuid": "bd4e347f_0c0988bb",
       "range": {
         "startLine": 309,
         "startChar": 0,
