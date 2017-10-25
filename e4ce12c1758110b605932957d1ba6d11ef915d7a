@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "dfb87c87_883d84fb",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2017-10-25T21:11:07Z",
+      "side": 1,
+      "message": "(Surprised we don\u0027t have a \u003d\u003d nullptr_t for this)",
+      "revId": "e4ce12c1758110b605932957d1ba6d11ef915d7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "28fe99a6_4129532c",
         "filename": "core/jni/android_os_HwBinder.cpp",
         "patchSetId": 2
@@ -52,6 +69,40 @@
       "revId": "e4ce12c1758110b605932957d1ba6d11ef915d7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a2be3cbd_a690e6ca",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2017-10-25T21:11:07Z",
+      "side": 1,
+      "message": "nit: explain in comments why this would fail, like above",
+      "revId": "e4ce12c1758110b605932957d1ba6d11ef915d7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "15d13943_01475a7a",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2017-10-25T21:11:07Z",
+      "side": 1,
+      "message": "nit: explain in comments why this would fail, like above",
+      "revId": "e4ce12c1758110b605932957d1ba6d11ef915d7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
