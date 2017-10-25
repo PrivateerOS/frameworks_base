@@ -16,6 +16,24 @@
       "revId": "e4ce12c1758110b605932957d1ba6d11ef915d7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "872e45b4_b473e627",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2017-10-25T21:06:47Z",
+      "side": 1,
+      "message": "I noticed, but simply kept the formulation of the log from before. Looks like it would require a change to ProcessState to return whether it was already started, I guess. I can change that in a follow-up, if you\u0027d like me to.",
+      "parentUuid": "28fe99a6_4129532c",
+      "revId": "e4ce12c1758110b605932957d1ba6d11ef915d7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
