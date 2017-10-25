@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "1ca3b6c1_8e182032",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2017-10-25T21:37:46Z",
+      "side": 1,
+      "message": "Yup, that one hasn\u0027t been C++11-ed fully, yet.",
+      "parentUuid": "dfb87c87_883d84fb",
+      "revId": "e4ce12c1758110b605932957d1ba6d11ef915d7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "28fe99a6_4129532c",
         "filename": "core/jni/android_os_HwBinder.cpp",
         "patchSetId": 2
@@ -89,6 +107,24 @@
     },
     {
       "key": {
+        "uuid": "ea63716a_79ce2086",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2017-10-25T21:37:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a2be3cbd_a690e6ca",
+      "revId": "e4ce12c1758110b605932957d1ba6d11ef915d7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "15d13943_01475a7a",
         "filename": "core/jni/android_os_HwBinder.cpp",
         "patchSetId": 2
@@ -103,6 +139,24 @@
       "revId": "e4ce12c1758110b605932957d1ba6d11ef915d7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "77ac1b80_834923bf",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2017-10-25T21:37:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "15d13943_01475a7a",
+      "revId": "e4ce12c1758110b605932957d1ba6d11ef915d7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
