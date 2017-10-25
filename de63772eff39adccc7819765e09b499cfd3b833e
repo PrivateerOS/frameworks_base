@@ -22,6 +22,30 @@
       "revId": "de63772eff39adccc7819765e09b499cfd3b833e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "483390e5_b1ef5591",
+        "filename": "services/net/java/android/net/util/VersionedBroadcastListener.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-25T11:29:08Z",
+      "side": 1,
+      "message": "I\u0027ll delete in a follow-up CL. I don\u0027t have a working AOSP device with which to test at the moment.  :-(",
+      "parentUuid": "a41f6258_0ea36507",
+      "range": {
+        "startLine": 64,
+        "startChar": 0,
+        "endLine": 66,
+        "endChar": 5
+      },
+      "revId": "de63772eff39adccc7819765e09b499cfd3b833e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
