@@ -89,6 +89,10 @@ public class KeyguardSimPinView extends KeyguardPinBasedInputView {
     public void resetState() {
         super.resetState();
         if (DEBUG) Log.v(TAG, "Resetting state");
+        showDefaultMessage();
+    }
+
+    private void showDefaultMessage() {
         KeyguardUpdateMonitor monitor = KeyguardUpdateMonitor.getInstance(mContext);
         mSubId = monitor.getNextSubIdForState(IccCardConstants.State.PIN_REQUIRED);
         if (SubscriptionManager.isValidSubscriptionId(mSubId)) {
