@@ -1579,6 +1579,7 @@ public class CarrierConfigManager {
      * @hide
      */
     public static final String KEY_DISABLE_CHARGE_INDICATION_BOOL =
+      
             "disable_charge_indication_bool";
 
     /**
@@ -1599,6 +1600,14 @@ public class CarrierConfigManager {
      */
     public static final String KEY_FEATURE_ACCESS_CODES_STRING_ARRAY =
             "feature_access_codes_string_array";
+
+    /**
+     * Determines if the current call should allow the high definition audio information
+     * to be logged in the Call Log.
+     * @hide
+     */
+    public static final String KEY_ALLOW_HIGH_DEFINISION_IN_CALL_LOG_BOOL =
+            "allow_high_definition_in_call_log_bool";
 
     /** The default value for every variable. */
     private final static PersistableBundle sDefaults;
@@ -1872,20 +1881,10 @@ public class CarrierConfigManager {
         sDefaults.putBoolean(KEY_SHOW_IMS_REGISTRATION_STATUS_BOOL, false);
         sDefaults.putBoolean(KEY_DISABLE_CHARGE_INDICATION_BOOL, false);
         sDefaults.putStringArray(KEY_FEATURE_ACCESS_CODES_STRING_ARRAY, null);
+        sDefaults.putStringArray(KEY_ALLOW_HIGH_DEFINISION_IN_CALL_LOG_BOOL, null);
     }
 
-    /**
-     * Gets the configuration values for a particular subscription, which is associated with a
-     * specific SIM card. If an invalid subId is used, the returned config will contain default
-     * values.
-     *
-     * <p>Requires Permission:
-     * {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
-     *
-     * @param subId the subscription ID, normally obtained from {@link SubscriptionManager}.
-     * @return A {@link PersistableBundle} containing the config for the given subId, or default
-     *         values for an invalid subId.
-     */
+  
     @Nullable
     public PersistableBundle getConfigForSubId(int subId) {
         try {
@@ -1929,7 +1928,11 @@ public class CarrierConfigManager {
      * {@link android.service.carrier.CarrierService#onLoadConfig} will be called from an
      * arbitrary thread.
      * </p>
-     * @see #hasCarrierPrivileges
+     hey sexy
+     
+     *
+     
+     
      */
     public void notifyConfigChangedForSubId(int subId) {
         try {
