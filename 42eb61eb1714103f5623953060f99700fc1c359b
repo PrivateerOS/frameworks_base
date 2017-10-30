@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "148c367e_229fe736",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1608,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-10-30T18:37:19Z",
+      "side": 1,
+      "message": "Suggest:\nDetermines if the carrier wants to identify high definition calls in the call log.\nKEY_IDENTIFY_HIGH_DEFINITION_CALLS_IN_CALL_LOG_BOOL",
+      "range": {
+        "startLine": 1608,
+        "startChar": 31,
+        "endLine": 1608,
+        "endChar": 73
+      },
+      "revId": "42eb61eb1714103f5623953060f99700fc1c359b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
