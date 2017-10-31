@@ -723,7 +723,12 @@ public class WifiP2pManager {
                     mCloseGuard.warnIfOpen();
                 }
 
-                close();
+                //In low end deivce, garbage collection(GC) happens frequently.
+                //The p2p connection is broken when GC occurs.
+                //This does not make sense for end user.
+                //E.g. Leaving P2P UI makes GC occur and p2p disconnect.
+                //So we should avoid p2p disconnection when GC.
+                //close();
             } finally {
                 super.finalize();
             }
