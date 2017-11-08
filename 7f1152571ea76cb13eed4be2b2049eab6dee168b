@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2cdea22e_9afe16ec",
+        "filename": "core/java/android/app/Notification.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2195,
+      "author": {
+        "id": 1059880
+      },
+      "writtenOn": "2017-11-08T18:35:58Z",
+      "side": 1,
+      "message": "mSize",
+      "revId": "7f1152571ea76cb13eed4be2b2049eab6dee168b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "32c607c4_0f5bcad7",
+        "filename": "core/java/android/app/Notification.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2196,
+      "author": {
+        "id": 1059880
+      },
+      "writtenOn": "2017-11-08T18:35:58Z",
+      "side": 1,
+      "message": "which will",
+      "revId": "7f1152571ea76cb13eed4be2b2049eab6dee168b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8ffd7ff6_b9180e8e",
+        "filename": "core/java/android/app/Notification.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2199,
+      "author": {
+        "id": 1059880
+      },
+      "writtenOn": "2017-11-08T18:35:58Z",
+      "side": 1,
+      "message": "is the marshalling happening on different threads?",
+      "revId": "7f1152571ea76cb13eed4be2b2049eab6dee168b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
