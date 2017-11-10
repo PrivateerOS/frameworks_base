@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "90405575_0fb83d87",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2017-11-10T18:40:42Z",
+      "side": 1,
+      "message": "Since all the AUTH algorithms technically do have a specified key length, they might need to be listed here?",
+      "range": {
+        "startLine": 56,
+        "startChar": 5,
+        "endLine": 56,
+        "endChar": 6
+      },
+      "revId": "2a9acf8638256bff9d26a2d47ddc31d5d065da47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b383f62c_5237da06",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2017-11-10T18:40:42Z",
+      "side": 1,
+      "message": "Would we want to make this more granular/explicit? Perhaps moving the throw to isValid(...) so we can distinguish unknown algorithms, invalid key lengths and invalid truncation lengths?\n\nMaking these more granular would also for us to write tests that check that the right checks are throwing execptions?",
+      "range": {
+        "startLine": 136,
+        "startChar": 47,
+        "endLine": 136,
+        "endChar": 84
+      },
+      "revId": "2a9acf8638256bff9d26a2d47ddc31d5d065da47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1e2f1270_cb5e61d9",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2017-11-10T18:40:42Z",
+      "side": 1,
+      "message": "maybe keyLen? or keyMatLen?",
+      "range": {
+        "startLine": 186,
+        "startChar": 52,
+        "endLine": 186,
+        "endChar": 55
+      },
+      "revId": "2a9acf8638256bff9d26a2d47ddc31d5d065da47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4a33a924_e05bffbc",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2017-11-10T18:40:42Z",
+      "side": 1,
+      "message": "Should we be checking truncation lengths as well?",
+      "range": {
+        "startLine": 203,
+        "startChar": 23,
+        "endLine": 203,
+        "endChar": 77
+      },
+      "revId": "2a9acf8638256bff9d26a2d47ddc31d5d065da47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1954d5f7_6c8ebbeb",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2017-11-10T18:40:42Z",
+      "side": 1,
+      "message": "Not specific for this CL, but just a thought - should we eventually check to make sure a dummy key (all 0s) is not used?",
+      "range": {
+        "startLine": 39,
+        "startChar": 8,
+        "endLine": 39,
+        "endChar": 45
+      },
+      "revId": "2a9acf8638256bff9d26a2d47ddc31d5d065da47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "96ad7743_3dce99e0",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2017-11-10T18:40:42Z",
+      "side": 1,
+      "message": "not checking truncation length here",
+      "range": {
+        "startLine": 86,
+        "startChar": 26,
+        "endLine": 86,
+        "endChar": 36
+      },
+      "revId": "2a9acf8638256bff9d26a2d47ddc31d5d065da47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e14ee369_7025ed4a",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2017-11-10T18:40:42Z",
+      "side": 1,
+      "message": "Perhaps a test for an invalid algorithm type would also be good?",
+      "range": {
+        "startLine": 89,
+        "startChar": 0,
+        "endLine": 90,
+        "endChar": 0
+      },
+      "revId": "2a9acf8638256bff9d26a2d47ddc31d5d065da47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
