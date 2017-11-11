@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2e1fca1d_85695446",
+        "filename": "core/java/android/hardware/camera2/impl/CameraDeviceImpl.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 934,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-11T05:11:20Z",
+      "side": 1,
+      "message": "Not totally right yet. This doesn\u0027t seem to create a copy but updating requestList in place now.",
+      "range": {
+        "startLine": 934,
+        "startChar": 0,
+        "endLine": 934,
+        "endChar": 104
+      },
+      "revId": "d367557c4643bd5a3b0a25c2b0abe07242385294",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
