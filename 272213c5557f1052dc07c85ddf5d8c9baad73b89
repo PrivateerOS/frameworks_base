@@ -1,0 +1,141 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6749a21c_5cf2dc0a",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-13T23:39:47Z",
+      "side": 1,
+      "message": "accessing mSurfaceSet without holding lock; OK if we stop changing it.",
+      "range": {
+        "startLine": 488,
+        "startChar": 8,
+        "endLine": 488,
+        "endChar": 19
+      },
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dec5d881_2d30bb11",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 504,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-13T23:39:47Z",
+      "side": 1,
+      "message": "if this is negative, is that OK?",
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "077dc012_41d61be0",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 505,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-13T23:39:47Z",
+      "side": 1,
+      "message": "what if this multiplication overflows int32?",
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "27bc04d1_c04735d7",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-13T23:39:47Z",
+      "side": 1,
+      "message": "accessing these without lock held. \n\nEither we make the class non-thread-safe and require users to have a lock, or we make it completely safe. Halfway will not really work, it\u0027s too messy to understand what\u0027s safe and what\u0027s not.",
+      "range": {
+        "startLine": 512,
+        "startChar": 8,
+        "endLine": 512,
+        "endChar": 23
+      },
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "04b841ef_4c11bdb5",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 529,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-13T23:39:47Z",
+      "side": 1,
+      "message": "why not just gate this on mSurfaceConverted? Write mSurfaceSet if false, write mEmptySurfaceSet if true.  Then don\u0027t need mSurfaceSetCache at all.",
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "387a353c_f36817d9",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 533,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-13T23:39:47Z",
+      "side": 1,
+      "message": "access without holding lock.",
+      "range": {
+        "startLine": 533,
+        "startChar": 26,
+        "endLine": 533,
+        "endChar": 41
+      },
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4a483740_1ea22d69",
+        "filename": "core/java/android/hardware/camera2/impl/CameraDeviceImpl.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 946,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-13T23:39:47Z",
+      "side": 1,
+      "message": "why do we need to clear the indices? A lot of extra work if a request is sent repeatedly.",
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
