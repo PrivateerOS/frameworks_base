@@ -99,6 +99,30 @@
       "revId": "e29a1d16e3d65e642afafe9919380de61a6ed88a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d244c70c_4b49f240",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-13T20:42:49Z",
+      "side": 1,
+      "message": "readIntArray probably won\u0027t work here since it\u0027s expecting the reader knows the array size up front.",
+      "parentUuid": "3e385549_ee9d3f82",
+      "range": {
+        "startLine": 491,
+        "startChar": 49,
+        "endLine": 491,
+        "endChar": 68
+      },
+      "revId": "e29a1d16e3d65e642afafe9919380de61a6ed88a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
