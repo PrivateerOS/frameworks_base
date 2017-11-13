@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "56af8f56_dc8664af",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-13T19:25:05Z",
+      "side": 1,
+      "message": "just a general note - we should avoid using HashSet or other set variants for containers that only hold a few items; can we just use a Surface[]?  Or a https://developer.android.com/reference/android/util/ArraySet.html if you really want a set?",
+      "revId": "e29a1d16e3d65e642afafe9919380de61a6ed88a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e48269b0_80569a9a",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-13T19:25:05Z",
+      "side": 1,
+      "message": "all of these are security boundary checks, so we have to be able to handle malicious parcels.  Any reason a Parcel.readIntArray or other existing primitives can\u0027t be used?",
+      "range": {
+        "startLine": 491,
+        "startChar": 49,
+        "endLine": 491,
+        "endChar": 68
+      },
+      "revId": "e29a1d16e3d65e642afafe9919380de61a6ed88a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
