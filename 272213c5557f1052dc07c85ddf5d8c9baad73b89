@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4c585e5d_64cda8e4",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-13T23:57:59Z",
+      "side": 1,
+      "message": "oops. I was under the impression this is part of object initialization so no concurrency. Do you expect we readFromParcel on a not-new object?",
+      "parentUuid": "6749a21c_5cf2dc0a",
+      "range": {
+        "startLine": 488,
+        "startChar": 8,
+        "endLine": 488,
+        "endChar": 19
+      },
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "dec5d881_2d30bb11",
         "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
         "patchSetId": 7
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "b299e7ff_3c94fecb",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 504,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-13T23:57:59Z",
+      "side": 1,
+      "message": "Will add error check.",
+      "parentUuid": "dec5d881_2d30bb11",
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "077dc012_41d61be0",
         "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
         "patchSetId": 7
@@ -53,6 +95,24 @@
       "writtenOn": "2017-11-13T23:39:47Z",
       "side": 1,
       "message": "what if this multiplication overflows int32?",
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e05f812b_30b0ad34",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 505,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-13T23:57:59Z",
+      "side": 1,
+      "message": "Will make this long",
+      "parentUuid": "077dc012_41d61be0",
       "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -82,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "696364ad_cbf81849",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-13T23:57:59Z",
+      "side": 1,
+      "message": "Alright, will add a lock to readFromParcel",
+      "parentUuid": "27bc04d1_c04735d7",
+      "range": {
+        "startLine": 512,
+        "startChar": 8,
+        "endLine": 512,
+        "endChar": 23
+      },
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "04b841ef_4c11bdb5",
         "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
         "patchSetId": 7
@@ -93,6 +177,24 @@
       "writtenOn": "2017-11-13T23:39:47Z",
       "side": 1,
       "message": "why not just gate this on mSurfaceConverted? Write mSurfaceSet if false, write mEmptySurfaceSet if true.  Then don\u0027t need mSurfaceSetCache at all.",
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f26f57d4_3ed46ecb",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 529,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-13T23:57:59Z",
+      "side": 1,
+      "message": "Let me look into that.",
+      "parentUuid": "04b841ef_4c11bdb5",
       "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -133,6 +235,24 @@
       "writtenOn": "2017-11-13T23:39:47Z",
       "side": 1,
       "message": "why do we need to clear the indices? A lot of extra work if a request is sent repeatedly.",
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f357b81d_ebb0c177",
+        "filename": "core/java/android/hardware/camera2/impl/CameraDeviceImpl.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 946,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-13T23:57:59Z",
+      "side": 1,
+      "message": "Stream configuration could change at runtime so the streamId/surfaceId might stale. I think this is better/safer than trying to detect configuration change.",
+      "parentUuid": "4a483740_1ea22d69",
       "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
