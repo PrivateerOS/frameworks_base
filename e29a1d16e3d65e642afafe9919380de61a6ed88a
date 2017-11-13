@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "d0844de7_e40ff0a2",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-13T19:26:40Z",
+      "side": 1,
+      "message": "also, why do we still need Surfaces here, instead of just IDs?  At the least, we need more comments about how this works so that it\u0027s used correctly; and we need to make sure it\u0027s secure against malicious use.",
+      "parentUuid": "56af8f56_dc8664af",
+      "revId": "e29a1d16e3d65e642afafe9919380de61a6ed88a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e48269b0_80569a9a",
         "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
         "patchSetId": 5
