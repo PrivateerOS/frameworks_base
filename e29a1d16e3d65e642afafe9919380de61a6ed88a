@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "c1c2788e_e2efd545",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-13T19:34:01Z",
+      "side": 1,
+      "message": "The public API does addSurface/removeSurface and while the Surface is being added, we don\u0027t know the stream ID/surface ID yet (since those are binded with CameraDevice and can subject to change)\n\nThe idea of this change is to only convert Surfaces to IDs during submitCaptureRequest and recover to Surface right after that.\n\nWill add more comments.",
+      "parentUuid": "d0844de7_e40ff0a2",
+      "revId": "e29a1d16e3d65e642afafe9919380de61a6ed88a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e48269b0_80569a9a",
         "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
         "patchSetId": 5
@@ -48,6 +66,30 @@
       "writtenOn": "2017-11-13T19:25:05Z",
       "side": 1,
       "message": "all of these are security boundary checks, so we have to be able to handle malicious parcels.  Any reason a Parcel.readIntArray or other existing primitives can\u0027t be used?",
+      "range": {
+        "startLine": 491,
+        "startChar": 49,
+        "endLine": 491,
+        "endChar": 68
+      },
+      "revId": "e29a1d16e3d65e642afafe9919380de61a6ed88a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3e385549_ee9d3f82",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-13T19:34:01Z",
+      "side": 1,
+      "message": "I can look into readIntArray.\nI didn\u0027t use that because I don\u0027t find a readIntArray alternative in C++ Parcel.h",
+      "parentUuid": "e48269b0_80569a9a",
       "range": {
         "startLine": 491,
         "startChar": 49,
