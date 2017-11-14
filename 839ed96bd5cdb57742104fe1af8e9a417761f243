@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "db8f2003_3abdb726",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-14T19:31:23Z",
+      "side": 1,
+      "message": "This doesn\u0027t prevent us from editing mSurface (as long as we don\u0027t change the reference), so I am not sure does this count as immutability.",
+      "range": {
+        "startLine": 206,
+        "startChar": 12,
+        "endLine": 206,
+        "endChar": 17
+      },
+      "revId": "839ed96bd5cdb57742104fe1af8e9a417761f243",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
