@@ -22,6 +22,30 @@
       "revId": "839ed96bd5cdb57742104fe1af8e9a417761f243",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27aae700_3ec994c0",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-14T21:08:41Z",
+      "side": 1,
+      "message": "nit: if making it final, I\u0027d recommend moving the initializer here as well, like on line 220.",
+      "parentUuid": "db8f2003_3abdb726",
+      "range": {
+        "startLine": 206,
+        "startChar": 12,
+        "endLine": 206,
+        "endChar": 17
+      },
+      "revId": "839ed96bd5cdb57742104fe1af8e9a417761f243",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
