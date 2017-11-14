@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "a8a19fbb_5188ae1e",
+        "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-14T00:07:25Z",
+      "side": 1,
+      "message": "we don\u0027t expect it under the normal flows, but it\u0027s also not prevented (by framework code, or people reflecting readFromParcel in apps).  So I\u0027m uncomfortable assuming it won\u0027t get called at some unexpected places in the future.",
+      "parentUuid": "4c585e5d_64cda8e4",
+      "range": {
+        "startLine": 488,
+        "startChar": 8,
+        "endLine": 488,
+        "endChar": 19
+      },
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "dec5d881_2d30bb11",
         "filename": "core/java/android/hardware/camera2/CaptureRequest.java",
         "patchSetId": 7
@@ -253,6 +277,24 @@
       "side": 1,
       "message": "Stream configuration could change at runtime so the streamId/surfaceId might stale. I think this is better/safer than trying to detect configuration change.",
       "parentUuid": "4a483740_1ea22d69",
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b03af690_d50607cc",
+        "filename": "core/java/android/hardware/camera2/impl/CameraDeviceImpl.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 946,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2017-11-14T00:07:25Z",
+      "side": 1,
+      "message": "You mean the same Surface would have a different streamId? Yeah, I suppose that can happen if you do create two new capture sessions, dropping the Surface for the middle one.  But I\u0027m uncomfortable with this kind of temporary modification of an immutable object.  \n\nI think I\u0027d prefer writeToParcel/readFromParcel to query the camera device for the mapping so that we don\u0027t ever have to save these fields. Messy in any case, I suppose.",
+      "parentUuid": "f357b81d_ebb0c177",
       "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
