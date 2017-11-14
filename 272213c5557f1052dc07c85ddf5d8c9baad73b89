@@ -298,6 +298,24 @@
       "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2ca1645d_80ca0c9d",
+        "filename": "core/java/android/hardware/camera2/impl/CameraDeviceImpl.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 946,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2017-11-14T00:13:29Z",
+      "side": 1,
+      "message": "Also don\u0027t forgot the surface ID can change dynamically.\n\nI know the temp modification is bad, but I feel letting capture request querying from camera device is even worse...\n(life cycle/dependencies etc...)",
+      "parentUuid": "b03af690_d50607cc",
+      "revId": "272213c5557f1052dc07c85ddf5d8c9baad73b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
