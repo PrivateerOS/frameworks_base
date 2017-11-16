@@ -458,6 +458,8 @@ public class Am extends BaseCommand {
             runSendTrimMemory();
         } else if (op.equals("get-current-user")) {
             runGetCurrentUser();
+        } else if (op.equals("supports-split-screen-multiwindow")) {
+            runSupportsSplitScreenMultiwindow();
         } else {
             showError("Error: unknown command '" + op + "'");
         }
@@ -2532,6 +2534,10 @@ public class Am extends BaseCommand {
         UserInfo currentUser = Preconditions.checkNotNull(mAm.getCurrentUser(),
                 "Current user not set");
         System.out.println(currentUser.id);
+    }
+
+    private void runSupportsSplitScreenMultiwindow() throws Exception {
+        System.out.println(ActivityManager.supportsMultiWindow());
     }
 
     /**
