@@ -32,6 +32,12 @@
 #include <utils/misc.h>
 #include <utils/Vector.h>
 
+#include "bpf/BpfNetworkStats.h"
+
+using android::bpf::parseBpfNetworkStatsDetail;
+using android::bpf::stats_line;
+using android::bpf::hasBpfSupport;
+
 namespace android {
 
 static jclass gStringClass;
@@ -51,17 +57,6 @@ static struct {
     jfieldID txPackets;
     jfieldID operations;
 } gNetworkStatsClassInfo;
-
-struct stats_line {
-    char iface[32];
-    int32_t uid;
-    int32_t set;
-    int32_t tag;
-    int64_t rxBytes;
-    int64_t rxPackets;
-    int64_t txBytes;
-    int64_t txPackets;
-};
 
 static jobjectArray get_string_array(JNIEnv* env, jobject obj, jfieldID field, int size, bool grow)
 {
@@ -96,32 +91,13 @@ static jlongArray get_long_array(JNIEnv* env, jobject obj, jfieldID field, int s
     return env->NewLongArray(size);
 }
 
-static int readNetworkStatsDetail(JNIEnv* env, jclass clazz, jobject stats,
-        jstring path, jint limitUid, jobjectArray limitIfacesObj, jint limitTag) {
-    ScopedUtfChars path8(env, path);
-    if (path8.c_str() == NULL) {
-        return -1;
-    }
+static int legacyParceNetworkStatsDetail(Vector<stats_line>* lines, Vector<String8> limitIfaces,
+                                         int limitTag, int limitUid, const char* path) {
 
-    FILE *fp = fopen(path8.c_str(), "r");
+    FILE *fp = fopen(path, "r");
     if (fp == NULL) {
         return -1;
     }
-
-    Vector<String8> limitIfaces;
-    if (limitIfacesObj != NULL && env->GetArrayLength(limitIfacesObj) > 0) {
-        int num = env->GetArrayLength(limitIfacesObj);
-        limitIfaces.setCapacity(num);
-        for (int i=0; i<num; i++) {
-            jstring string = (jstring)env->GetObjectArrayElement(limitIfacesObj, i);
-            ScopedUtfChars string8(env, string);
-            if (string8.c_str() != NULL) {
-                limitIfaces.add(String8(string8.c_str()));
-            }
-        }
-    }
-
-    Vector<stats_line> lines;
 
     int lastIdx = 1;
     int idx;
@@ -214,7 +190,7 @@ static int readNetworkStatsDetail(JNIEnv* env, jclass clazz, jobject stats,
                 //ALOGI("skipping due to uid: %s", buffer);
                 continue;
             }
-            lines.push_back(s);
+            lines->push_back(s);
         } else {
             //ALOGI("skipping due to bad remaining fields: %s", pos);
         }
@@ -224,8 +200,63 @@ static int readNetworkStatsDetail(JNIEnv* env, jclass clazz, jobject stats,
         ALOGE("Failed to close netstats file");
         return -1;
     }
+    return 0;
+}
+
+static int readNetworkStatsDetail(JNIEnv* env, jclass clazz, jobject stats,
+        jstring path, jint limitUid, jobjectArray limitIfacesObj, jint limitTag) {
+
+    ScopedUtfChars path8(env, path);
+    if (path8.c_str() == NULL) {
+        return -1;
+    }
+
+    Vector<String8> limitIfaces;
+    if (limitIfacesObj != NULL && env->GetArrayLength(limitIfacesObj) > 0) {
+        int num = env->GetArrayLength(limitIfacesObj);
+        limitIfaces.setCapacity(num);
+        for (int i=0; i<num; i++) {
+            jstring string = (jstring)env->GetObjectArrayElement(limitIfacesObj, i);
+            ScopedUtfChars string8(env, string);
+            if (string8.c_str() != NULL) {
+                limitIfaces.add(String8(string8.c_str()));
+            }
+        }
+    }
+    Vector<stats_line> lines;
+
+    if (legacyParceNetworkStatsDetail(&lines, limitIfaces, limitTag, limitUid, path8.c_str()) < 0)
+        return -1;
 
     int size = lines.size();
+
+    // This is currently used as a reference to compare the old module and new
+    // module difference when parsing the network stats detail.
+    // TODO: choose the currect module of parsing the stats instead of using
+    // both.
+    if (hasBpfSupport()) {
+        Vector<stats_line> testLines;
+        parseBpfNetworkStatsDetail(&testLines, limitIfaces, limitTag, limitUid);
+        ALOGI("bpf parsed content:");
+        int testsize = testLines.size();
+        for(size_t i = 0; i < testLines.size(); i++) {
+            ALOGI("iface: %s, uid: %" PRIu32 ", set: %" PRIu32 ", tag: %" PRIu32 ", rxBytes: %" PRId64
+                  ", rxPackets: %" PRId64 ", txBytes: %" PRId64 ",txPackets: %" PRId64 "",
+                  testLines[i].iface, testLines[i].uid, testLines[i].set, testLines[i].tag,
+                  testLines[i].rxBytes, testLines[i].rxPackets, testLines[i].txBytes,
+                  testLines[i].txPackets);
+        }
+        //Test purpose only
+        ALOGI("qtaguid parsed size: %d bpf parsed size: %d", size, testsize);
+        ALOGI("qtaguid parsed content:");
+        for(size_t i = 0; i < lines.size(); i++) {
+            ALOGI("iface: %s, uid: %" PRIu32 ", set: %" PRIu32 ", tag: %" PRIu32 ", rxBytes: %" PRId64
+                  ", rxPackets: %" PRId64 ", txBytes: %" PRId64 ", txPackets: %" PRId64 "",
+                  lines[i].iface, lines[i].uid, lines[i].set, lines[i].tag, lines[i].rxBytes,
+                  lines[i].rxPackets, lines[i].txBytes, lines[i].txPackets);
+        }
+    }
+
     bool grow = size > env->GetIntField(stats, gNetworkStatsClassInfo.capacity);
 
     ScopedLocalRef<jobjectArray> iface(env, get_string_array(env, stats,
