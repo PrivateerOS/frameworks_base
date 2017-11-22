@@ -217,7 +217,7 @@ public class Binder implements IBinder {
      * that is being processed.  This pid can be used with higher-level
      * system services to determine its identity and check permissions.
      * If the current thread is not currently executing an incoming transaction,
-     * then its own pid is returned.
+     * then its own pid is returned. This may return {@code 0} for oneway calls.
      */
     public static final native int getCallingPid();
 
