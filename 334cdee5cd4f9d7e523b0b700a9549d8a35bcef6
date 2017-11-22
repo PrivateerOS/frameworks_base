@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7a576bb7_c4ea78ff",
+        "filename": "telecomm/java/android/telecom/ConnectionService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1378,
+      "author": {
+        "id": 1061212
+      },
+      "writtenOn": "2017-11-22T22:58:17Z",
+      "side": 1,
+      "message": "ConnectionRequest already has an extra for IS_HANDOVER. I will use that.",
+      "parentUuid": "d60e3565_fa3e48c7",
+      "range": {
+        "startLine": 1378,
+        "startChar": 17,
+        "endLine": 1378,
+        "endChar": 82
+      },
+      "revId": "334cdee5cd4f9d7e523b0b700a9549d8a35bcef6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d1c11095_1933bd63",
         "filename": "telecomm/java/android/telecom/InCallService.java",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2017-11-22T22:47:59Z",
       "side": 1,
       "message": "Ooops. :)  MSG_ON_HANDOVER_FAILED?\n\nGuess that\u0027s what unit tests are for ;)",
+      "range": {
+        "startLine": 238,
+        "startChar": 35,
+        "endLine": 238,
+        "endChar": 64
+      },
+      "revId": "334cdee5cd4f9d7e523b0b700a9549d8a35bcef6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9a66237f_df97fcd7",
+        "filename": "telecomm/java/android/telecom/InCallService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1061212
+      },
+      "writtenOn": "2017-11-22T22:58:17Z",
+      "side": 1,
+      "message": "yes :)\nWill do it.",
+      "parentUuid": "d1c11095_1933bd63",
       "range": {
         "startLine": 238,
         "startChar": 35,
