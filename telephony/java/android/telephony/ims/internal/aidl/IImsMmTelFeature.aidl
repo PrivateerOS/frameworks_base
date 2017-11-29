@@ -18,6 +18,7 @@ package android.telephony.ims.internal.aidl;
 
 import android.os.Message;
 import android.telephony.ims.internal.aidl.IImsMmTelListener;
+import android.telephony.ims.internal.aidl.IImsSmsListener;
 import android.telephony.ims.internal.aidl.IImsCapabilityCallback;
 import android.telephony.ims.internal.aidl.IImsCallSessionListener;
 import android.telephony.ims.internal.feature.CapabilityChangeRequest;
@@ -34,19 +35,28 @@ import com.android.ims.internal.IImsUt;
  * {@hide}
  */
 interface IImsMmTelFeature {
-    void setListener(IImsMmTelListener l);
-    int getFeatureState();
-    ImsCallProfile createCallProfile(int callSessionType, int callType);
-    IImsCallSession createCallSession(in ImsCallProfile profile, IImsCallSessionListener listener);
+    int startSession(in PendingIntent incomingCallIntent, in IImsRegistrationListener listener);
+    void endSession(int sessionId);
+    boolean isConnected(int callSessionType, int callType);
+    boolean isOpened();
+    int getFeatureStatus();
+    void addRegistrationListener(in IImsRegistrationListener listener);
+    void removeRegistrationListener(in IImsRegistrationListener listener);
+    ImsCallProfile createCallProfile(int sessionId, int callSessionType, int callType);
+    IImsCallSession createCallSession(int sessionId, in ImsCallProfile profile,
+            IImsCallSessionListener listener);
+    IImsCallSession getPendingCallSession(int sessionId, String callId);
     IImsUt getUtInterface();
+    IImsConfig getConfigInterface();
+    void turnOnIms();
+    void turnOffIms();
     IImsEcbm getEcbmInterface();
-    void setUiTtyMode(int uiTtyMode, in Message onCompleteMessage);
+    void setUiTTYMode(int uiTtyMode, in Message onComplete);
     IImsMultiEndpoint getMultiEndpointInterface();
-    int queryCapabilityStatus();
-    oneway void addCapabilityCallback(IImsCapabilityCallback c);
-    oneway void removeCapabilityCallback(IImsCapabilityCallback c);
-    oneway void changeCapabilitiesConfiguration(in CapabilityChangeRequest request,
-            IImsCapabilityCallback c);
-    oneway void queryCapabilityConfiguration(int capability, int radioTech,
-            IImsCapabilityCallback c);
+    // SMS APIs
+    void setSmsListener(IImsSmsListener l);
+    void sendSms(in int format, in int messageRef, in boolean retry, in byte[] pdu);
+    void acknowledgeSms(in int messageRef, in int result);
+    void acknowledgeSmsReport(in int messageRef, in int result);
+    int getSmsFormat();
 }
