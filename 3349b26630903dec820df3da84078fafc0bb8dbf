@@ -22,6 +22,30 @@
       "revId": "3349b26630903dec820df3da84078fafc0bb8dbf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5f0f2c37_fc5df76c",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-12-05T02:13:57Z",
+      "side": 1,
+      "message": "I will assert that because we\u0027ve gone so far as to document these values in the public javadoc and that they are only used here in range-checks where their context is very clear, it would actually make the code less readable to create values like:\nAUTH_HMAC_MD5_LEN_MIN and CRYPT_AES_CBC_KEY_LENS \u003d new int[]{val1, val2, val3} because it disperses the information too much.\n\nOf course, as you mention, people are free to disagree, but I also prefer to leave these as \"magic\" numbers in this specific and narrow circumstance. Comment left here for posterity. :-)",
+      "parentUuid": "a8eee61b_8c7f74de",
+      "range": {
+        "startLine": 190,
+        "startChar": 24,
+        "endLine": 190,
+        "endChar": 41
+      },
+      "revId": "3349b26630903dec820df3da84078fafc0bb8dbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
