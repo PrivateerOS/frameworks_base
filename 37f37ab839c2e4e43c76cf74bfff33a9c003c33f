@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e974d8d1_a412fac2",
+        "filename": "core/java/android/bluetooth/BluetoothHidDevice.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 381,
+      "author": {
+        "id": 1220282
+      },
+      "writtenOn": "2017-12-06T19:47:34Z",
+      "side": 1,
+      "message": "I don\u0027t really like this.",
+      "range": {
+        "startLine": 372,
+        "startChar": 8,
+        "endLine": 381,
+        "endChar": 36
+      },
+      "revId": "37f37ab839c2e4e43c76cf74bfff33a9c003c33f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
