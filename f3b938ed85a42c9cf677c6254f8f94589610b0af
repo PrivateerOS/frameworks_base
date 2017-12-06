@@ -45,6 +45,54 @@
       "revId": "f3b938ed85a42c9cf677c6254f8f94589610b0af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c0754c46_d05b47f3",
+        "filename": "Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 1240761
+      },
+      "writtenOn": "2017-12-06T22:07:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "edf14b7f_6379edab",
+      "range": {
+        "startLine": 532,
+        "startChar": 0,
+        "endLine": 532,
+        "endChar": 1
+      },
+      "revId": "f3b938ed85a42c9cf677c6254f8f94589610b0af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fbdc62bc_a7e073b2",
+        "filename": "Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 1240761
+      },
+      "writtenOn": "2017-12-06T22:07:31Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "79fa4ffa_a11d4509",
+      "range": {
+        "startLine": 532,
+        "startChar": 0,
+        "endLine": 532,
+        "endChar": 53
+      },
+      "revId": "f3b938ed85a42c9cf677c6254f8f94589610b0af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
