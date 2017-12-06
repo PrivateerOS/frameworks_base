@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "6a31ec9e_ee6bcb86",
+        "filename": "Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 523,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2017-12-06T23:49:17Z",
+      "side": 1,
+      "message": "The file seems to always be called EventLogTags, can you leave it there and disambiguate the tag name?",
+      "parentUuid": "6056984b_7c6689bf",
+      "revId": "cdd78626f225f4e709ab3ca93bbb0dd8b5b23467",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b3c61646_c9c6b378",
         "filename": "core/java/com/android/server/BootReceiver.java",
         "patchSetId": 7
