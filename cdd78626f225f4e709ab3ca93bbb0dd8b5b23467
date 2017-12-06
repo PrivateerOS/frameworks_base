@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "d05e94d4_2df67729",
+        "filename": "Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 523,
+      "author": {
+        "id": 1240761
+      },
+      "writtenOn": "2017-12-06T23:59:38Z",
+      "side": 1,
+      "message": "The issue is PeformInitializeTask.java imports com.android.server.EventLogTags;, but it meant for the other file at /frameworks/base/services/core/java/com/android/server/EventLogTags.logtags. Unfortunately core/java/com/android/server/EventLogTags.logtags has the same class name as com.android.server.EventLogTags. Somehow core/java/com/android/server/EventLogTags.logtags gets included first, and PeformInitializeTask.java cannot find its tags in core/java/com/android/server/EventLogTags.logtags.\n\nGiven the package name is fixed, what can I do to avoid this conflict without changing the file name and its location?",
+      "parentUuid": "6a31ec9e_ee6bcb86",
+      "revId": "cdd78626f225f4e709ab3ca93bbb0dd8b5b23467",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b3c61646_c9c6b378",
         "filename": "core/java/com/android/server/BootReceiver.java",
         "patchSetId": 7
