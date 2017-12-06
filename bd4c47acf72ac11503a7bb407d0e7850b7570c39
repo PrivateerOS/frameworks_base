@@ -22,6 +22,30 @@
       "revId": "bd4c47acf72ac11503a7bb407d0e7850b7570c39",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "65e3d5a8_a0de1366",
+        "filename": "core/java/com/android/server/EventLogTags.logtags",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1240761
+      },
+      "writtenOn": "2017-12-06T21:57:53Z",
+      "side": 1,
+      "message": "Done.\n\n\"adb logcat -b events -v descriptive | grep dropbox_file_copy\" shows below,\n12-06 21:32:09.266  1142  4921 I dropbox_file_copy: [FileName\u003d/sys/fs/pstore/console-ramoops,Size\u003d-65536,Tag\u003dSYSTEM_LAST_KMSG],\nwhere the sign of Size is the same meaning as in BootReceiver: \"-\" means from tail.",
+      "parentUuid": "f9603f6a_3b9f1295",
+      "range": {
+        "startLine": 8,
+        "startChar": 37,
+        "endLine": 8,
+        "endChar": 38
+      },
+      "revId": "bd4c47acf72ac11503a7bb407d0e7850b7570c39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

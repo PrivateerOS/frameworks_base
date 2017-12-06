@@ -16,6 +16,24 @@
       "revId": "c727e1c3c45c6f7bf9268cad609cdcc2a5075b0a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e98be883_b17066a7",
+        "filename": "core/java/com/android/server/BootReceiver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1240761
+      },
+      "writtenOn": "2017-12-06T21:57:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bf67b3ab_c7970f3a",
+      "revId": "c727e1c3c45c6f7bf9268cad609cdcc2a5075b0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
