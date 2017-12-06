@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "6056984b_7c6689bf",
+        "filename": "Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 523,
+      "author": {
+        "id": 1240761
+      },
+      "writtenOn": "2017-12-06T23:46:22Z",
+      "side": 1,
+      "message": "Done. \n\nRealized the tag file name conflicts with another tag, which is also com.android.server.EventLogTags class, so adding directly here caused compilation error in the other module. \n\nTherefore, I changed the file name to DropboxLogTags.logtags.\n\nframeworks/base/services/backup/java/com/android/server/backup/internal/PerformInitializeTask.java:108: error: cannot find symbol\n                    EventLog.writeEvent(EventLogTags.BACKUP_TRANSPORT_FAILURE, \"(initialize)\");\n                                                    ^\n  symbol:   variable BACKUP_TRANSPORT_FAILURE\n  location: class EventLogTag",
+      "parentUuid": "52ef72aa_1a908e39",
+      "revId": "cdd78626f225f4e709ab3ca93bbb0dd8b5b23467",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b3c61646_c9c6b378",
         "filename": "core/java/com/android/server/BootReceiver.java",
         "patchSetId": 7
@@ -33,6 +51,24 @@
       "revId": "cdd78626f225f4e709ab3ca93bbb0dd8b5b23467",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aac99681_403e509e",
+        "filename": "core/java/com/android/server/BootReceiver.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1240761
+      },
+      "writtenOn": "2017-12-06T23:46:22Z",
+      "side": 1,
+      "message": "I didn\u0027t realize there\u0027s an auto generated tag. Thanks for pointing out. It works here.",
+      "parentUuid": "b3c61646_c9c6b378",
+      "revId": "cdd78626f225f4e709ab3ca93bbb0dd8b5b23467",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
