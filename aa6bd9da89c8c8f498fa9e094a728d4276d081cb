@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "78287dcc_79407717",
+        "filename": "services/net/java/android/net/ip/IpNeighborMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2017-12-06T09:54:14Z",
+      "side": 1,
+      "message": "Do we intend to add methods in here ? I get that this has the advantage of future extensibility if this class is ever publicly available to apps, but if this was an interface it would be a functional interface and implementing classes would be eligible for the lambda syntax, so if we are reasonably sure (which it looks to me like we are) that we probably won\u0027t add hooks to this and/or that this is not going to be public, then an interface would be easier for clients. It would not be a problem to have l.142 say\n\n  mConsumer \u003d (cb !\u003d null) ? cb : e -\u003e e;\n\nThis is even named .*Consumer$ like a functional interface. (Btw if we want to make this a functional interface the method should probably be named accept())",
+      "range": {
+        "startLine": 133,
+        "startChar": 20,
+        "endLine": 133,
+        "endChar": 39
+      },
+      "revId": "aa6bd9da89c8c8f498fa9e094a728d4276d081cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dfefefa7_fb801a3c",
+        "filename": "services/net/java/android/net/ip/IpReachabilityMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2017-12-06T09:54:14Z",
+      "side": 1,
+      "message": "Wording : suggest making this \"accessing an instance of this class\"",
+      "range": {
+        "startLine": 134,
+        "startChar": 13,
+        "endLine": 134,
+        "endChar": 17
+      },
+      "revId": "aa6bd9da89c8c8f498fa9e094a728d4276d081cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "572344b2_3c1af044",
+        "filename": "services/net/java/android/net/netlink/NetlinkSocket.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2017-12-06T09:54:14Z",
+      "side": 1,
+      "message": "On its own the change in this file looks pretty dangerous to me. We used to have a class that nicely encapsulates the descriptor, implements Closeable (and thus can be used in try-with-resources) and has the methods to manage what it\u0027s meant to do. Now we also have the option of creating a bare filedescriptor with no management whatsoever, and you\u0027re already copying some code in here (like the closing code) to IpNeighborMonitor.\n\nI understand you need the fd to pass to PacketReader, but maybe there are better ways to design this : either have PacketReader understand a broader class of objects, or (probably both simpler and cleaner, as PacketReader does not really look like it should know about this) make this a utility class with only static utility methods to work on an fd in the way that is intended here ?",
+      "range": {
+        "startLine": 96,
+        "startChar": 33,
+        "endLine": 96,
+        "endChar": 44
+      },
+      "revId": "aa6bd9da89c8c8f498fa9e094a728d4276d081cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
