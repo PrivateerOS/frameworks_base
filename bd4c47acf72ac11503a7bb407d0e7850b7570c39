@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f9603f6a_3b9f1295",
+        "filename": "core/java/com/android/server/EventLogTags.logtags",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1032276
+      },
+      "writtenOn": "2017-12-06T21:36:00Z",
+      "side": 1,
+      "message": "no spaces between fieldnames.\n\nDo check the events with logcat -v descriptive",
+      "range": {
+        "startLine": 8,
+        "startChar": 37,
+        "endLine": 8,
+        "endChar": 38
+      },
+      "revId": "bd4c47acf72ac11503a7bb407d0e7850b7570c39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
