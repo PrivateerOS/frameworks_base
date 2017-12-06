@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "03acac5d_77341334",
+        "filename": "core/java/android/text/method/LinkMovementMethod.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2017-12-06T22:07:16Z",
+      "side": 1,
+      "message": "empty space between functions",
+      "revId": "c18f727aa54e9089b8d2ecdb1d5417d9ef2a4a6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb234ab0_c63e7376",
+        "filename": "core/java/android/text/method/LinkMovementMethod.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2017-12-06T22:07:16Z",
+      "side": 1,
+      "message": "passing Layout itself made sense here.",
+      "range": {
+        "startLine": 233,
+        "startChar": 45,
+        "endLine": 233,
+        "endChar": 51
+      },
+      "revId": "c18f727aa54e9089b8d2ecdb1d5417d9ef2a4a6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6bed363b_e9d2c1da",
+        "filename": "core/java/android/text/method/LinkMovementMethod.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2017-12-06T22:07:16Z",
+      "side": 1,
+      "message": "the same problem will happen for 0th line if the vertical position is higher than top of 0th line. this handles only one case.",
+      "revId": "c18f727aa54e9089b8d2ecdb1d5417d9ef2a4a6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "994d3347_e285403f",
+        "filename": "core/java/android/text/method/LinkMovementMethod.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2017-12-06T22:07:16Z",
+      "side": 1,
+      "message": "not sure what you are trying to accomplish here. this is a dup code from getLineForVertical\nI am not sure why you did not use layout.getLineForVertical",
+      "range": {
+        "startLine": 240,
+        "startChar": 7,
+        "endLine": 246,
+        "endChar": 9
+      },
+      "revId": "c18f727aa54e9089b8d2ecdb1d5417d9ef2a4a6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
