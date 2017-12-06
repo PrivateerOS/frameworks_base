@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "23a0dd77_1e2fc98a",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/LocalBluetoothProfileManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1076123
+      },
+      "writtenOn": "2017-12-06T19:07:49Z",
+      "side": 1,
+      "message": "frameworks/base/packages/SettingsLib/src/com/android/settingslib/bluetooth/LocalBluetoothProfileManager.java:148: error: cannot find symbol\n             BluetoothPbap.PBAP_STATE_CHANGED_ACTION);\n                          ^\n  symbol:   variable PBAP_STATE_CHANGED_ACTION\n  location: class BluetoothPbap\n1 error",
+      "range": {
+        "startLine": 129,
+        "startChar": 0,
+        "endLine": 130,
+        "endChar": 54
+      },
+      "revId": "9e6440e6c5ad2f26638805a58cb4d569a97d4b74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
