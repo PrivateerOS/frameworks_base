@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a260bfc8_750b27fe",
+        "filename": "core/java/android/service/euicc/OperatorId.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2017-12-07T23:52:17Z",
+      "side": 1,
+      "message": "Add this function.",
+      "range": {
+        "startLine": 156,
+        "startChar": 4,
+        "endLine": 156,
+        "endChar": 52
+      },
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bce62bfd_0264a356",
+        "filename": "core/tests/coretests/src/android/service/euicc/EuiccProfileInfoTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2017-12-07T23:52:17Z",
+      "side": 1,
+      "message": "I created service/euicc/ folder for this test. Is this the correct path? EuiccProfileInfo seems not visible to this class.",
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
