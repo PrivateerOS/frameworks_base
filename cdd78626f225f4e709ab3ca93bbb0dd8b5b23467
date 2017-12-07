@@ -73,6 +73,24 @@
     },
     {
       "key": {
+        "uuid": "2f7da16b_7b36a1e4",
+        "filename": "Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 523,
+      "author": {
+        "id": 1240761
+      },
+      "writtenOn": "2017-12-07T00:01:11Z",
+      "side": 1,
+      "message": "The conflict caused 47 compilation errors from code in //frameworks/base/services/backup/java/com/android/server/ who is trying to refer to frameworks/base/services/core/java/com/android/server/EventLogTags.logtags but get core/java/com/android/server/EventLogTags.logtags instead.",
+      "parentUuid": "d05e94d4_2df67729",
+      "revId": "cdd78626f225f4e709ab3ca93bbb0dd8b5b23467",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b3c61646_c9c6b378",
         "filename": "core/java/com/android/server/BootReceiver.java",
         "patchSetId": 7
