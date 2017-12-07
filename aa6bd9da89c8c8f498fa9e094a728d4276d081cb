@@ -140,6 +140,30 @@
       "revId": "aa6bd9da89c8c8f498fa9e094a728d4276d081cb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52cd879b_d98bcd41",
+        "filename": "services/net/java/android/net/netlink/NetlinkSocket.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2017-12-07T03:59:14Z",
+      "side": 1,
+      "message": "Nnnnnno I actually think the new patchset is much worse. Patchset 9 gives clients a way to create the file descriptor the same way this class does, but at least the file descriptor does not escape ; clients can\u0027t mess with the internals of the NetlinkSocket. The drawbacks I see to this patch is the code duplication I foresee it causing, and the fact that the forProtocol(int) method does not look at home in NetlinkSocket, and would probably belong better in a utility class providing methods to use fds the way NetlinkSocket does.\n\nBut in patchset 10, the fd escapes to anyone who has a reference to the NetlinkSocket (and forces you to create a NetlinkSocket to get it) and lets anyone depend on its internals and mess with them. The only advantage I can see to doing it like patchset 10 does, which is to enable callers to use try-with-resources thanks to NetlinkSocket being closeable, isn\u0027t even used in IpNeighborMonitor... and for good reason, as it would close the fd you\u0027re getting out of it, defeating the purpose.\n\nAfter thinking a bit more about it I now think probably patchset 9 is fine, though it could maybe be improved by just cutting out the forProtocol method to a utility class. If we need more methods from this class so clients can work with the file descriptors we can move them later ; as for the ones you\u0027re using, unless our own terminology is something we want to enforce as much as possible, I don\u0027t think it\u0027s much better to say NetlinkSocket#bind and NetlinkSocket#connectToKernel than to say new NetlinkSocketAddress and then Os#bind. Sure the former looks nicer, but anyone reading this code kind of already needs to be familiar with the Os family of methods so abstracting them behind a different API they don\u0027t necessarily know is not much better, even if the API is easier to understand.",
+      "parentUuid": "486345ec_e617ebaa",
+      "range": {
+        "startLine": 96,
+        "startChar": 33,
+        "endLine": 96,
+        "endChar": 44
+      },
+      "revId": "aa6bd9da89c8c8f498fa9e094a728d4276d081cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
