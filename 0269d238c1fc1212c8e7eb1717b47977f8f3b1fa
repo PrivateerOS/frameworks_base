@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "261b0c6c_53763674",
+        "filename": "core/java/android/omapi/Channel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T22:57:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "50ddd5af_cd9d42aa",
+      "range": {
+        "startLine": 41,
+        "startChar": 38,
+        "endLine": 41,
+        "endChar": 64
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6d2e49f0_ed757aaa",
         "filename": "core/java/android/omapi/Channel.java",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "611906d4_bb40d246",
+        "filename": "core/java/android/omapi/Channel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T22:57:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6d2e49f0_ed757aaa",
+      "range": {
+        "startLine": 182,
+        "startChar": 0,
+        "endLine": 182,
+        "endChar": 9
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "549ac0a0_2a4c0778",
         "filename": "core/java/android/omapi/ISmartcardService.aidl",
         "patchSetId": 1
@@ -59,6 +107,30 @@
       "writtenOn": "2017-12-08T18:27:26Z",
       "side": 1,
       "message": "ISecureElementService\n\nAnd all the aidl interfaces should be hidden. Only SEService should be using this interface.",
+      "range": {
+        "startLine": 32,
+        "startChar": 10,
+        "endLine": 32,
+        "endChar": 27
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "569ad22d_97339847",
+        "filename": "core/java/android/omapi/ISmartcardService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T22:57:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "549ac0a0_2a4c0778",
       "range": {
         "startLine": 32,
         "startChar": 10,
@@ -117,6 +189,30 @@
     },
     {
       "key": {
+        "uuid": "fd4ae034_eb781ed3",
+        "filename": "core/java/android/omapi/Reader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T22:57:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d5f20f25_39c49485",
+      "range": {
+        "startLine": 42,
+        "startChar": 37,
+        "endLine": 42,
+        "endChar": 65
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ff093e6e_58c3f09f",
         "filename": "core/java/android/omapi/Reader.java",
         "patchSetId": 1
@@ -128,6 +224,30 @@
       "writtenOn": "2017-12-08T18:20:25Z",
       "side": 1,
       "message": "Wouldn\u0027t it be easier to send the mReader in the contructor itself?",
+      "range": {
+        "startLine": 47,
+        "startChar": 4,
+        "endLine": 47,
+        "endChar": 44
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6ade1dcb_8bc3656a",
+        "filename": "core/java/android/omapi/Reader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T22:57:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ff093e6e_58c3f09f",
       "range": {
         "startLine": 47,
         "startChar": 4,
@@ -186,6 +306,30 @@
     },
     {
       "key": {
+        "uuid": "cd9632b6_bef33329",
+        "filename": "core/java/android/omapi/SEService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T22:57:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6d120b18_42617b92",
+      "range": {
+        "startLine": 47,
+        "startChar": 32,
+        "endLine": 47,
+        "endChar": 43
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "458e1776_e586eb04",
         "filename": "core/java/android/omapi/SEService.java",
         "patchSetId": 1
@@ -197,6 +341,30 @@
       "writtenOn": "2017-12-08T18:20:25Z",
       "side": 1,
       "message": "This should be com.android.secureelement",
+      "range": {
+        "startLine": 138,
+        "startChar": 28,
+        "endLine": 139,
+        "endChar": 60
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "54c051e0_fcaa94f0",
+        "filename": "core/java/android/omapi/SEService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T22:57:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "458e1776_e586eb04",
       "range": {
         "startLine": 138,
         "startChar": 28,
@@ -232,6 +400,30 @@
     },
     {
       "key": {
+        "uuid": "04044082_3fc2f554",
+        "filename": "core/java/android/omapi/SEService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T22:57:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "74a4f99b_be6ff091",
+      "range": {
+        "startLine": 199,
+        "startChar": 9,
+        "endLine": 206,
+        "endChar": 21
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "35034e16_18a5c468",
         "filename": "core/java/android/omapi/SEService.java",
         "patchSetId": 1
@@ -243,6 +435,30 @@
       "writtenOn": "2017-12-08T18:20:25Z",
       "side": 1,
       "message": "Shouldn\u0027t this be 3.2?",
+      "range": {
+        "startLine": 226,
+        "startChar": 13,
+        "endLine": 226,
+        "endChar": 21
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "799fb06f_7229cb95",
+        "filename": "core/java/android/omapi/SEService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T22:57:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "35034e16_18a5c468",
       "range": {
         "startLine": 226,
         "startChar": 13,
@@ -278,6 +494,30 @@
     },
     {
       "key": {
+        "uuid": "50c9923d_eec0a144",
+        "filename": "core/java/android/omapi/Session.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T22:57:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "672ca1a9_acd1dc46",
+      "range": {
+        "startLine": 45,
+        "startChar": 38,
+        "endLine": 45,
+        "endChar": 64
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0cf7a21c_ae08e2ed",
         "filename": "core/java/android/omapi/Session.java",
         "patchSetId": 1
@@ -289,6 +529,30 @@
       "writtenOn": "2017-12-08T18:20:25Z",
       "side": 1,
       "message": "OMAPI 3.2 doesn\u0027t have any documentation for handle. Is this still needed?",
+      "range": {
+        "startLine": 54,
+        "startChar": 0,
+        "endLine": 62,
+        "endChar": 5
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36f433e9_3ac2264b",
+        "filename": "core/java/android/omapi/Session.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T22:57:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0cf7a21c_ae08e2ed",
       "range": {
         "startLine": 54,
         "startChar": 0,
