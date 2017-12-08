@@ -2,6 +2,86 @@
   "comments": [
     {
       "key": {
+        "uuid": "2315181c_75a35ec4",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2017-12-08T19:06:55Z",
+      "side": 1,
+      "message": "I\u0027m not sure this comment is relevant here, as opposed to wherever it is that the EuiccProfileInfo instance is actually built. Since this is just a Builder class, I don\u0027t see how it has any influence over how the values passed to it are determined.",
+      "range": {
+        "startLine": 111,
+        "startChar": 69,
+        "endLine": 112,
+        "endChar": 100
+      },
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d16a346e_a8810b1d",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2017-12-08T19:06:55Z",
+      "side": 1,
+      "message": "This isn\u0027t true AFAICT.",
+      "range": {
+        "startLine": 140,
+        "startChar": 40,
+        "endLine": 141,
+        "endChar": 73
+      },
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6c2188bc_e68bf119",
+        "filename": "core/java/android/service/euicc/OperatorId.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2017-12-08T19:06:55Z",
+      "side": 1,
+      "message": "Can we use https://cs.corp.google.com/android/frameworks/base/core/java/android/service/carrier/CarrierIdentifier.java instead?",
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "879b147b_277e483e",
+        "filename": "core/java/android/service/euicc/OperatorId.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2017-12-08T19:06:55Z",
+      "side": 1,
+      "message": "@hide with TODO to make system API? or are we really ready to start making these APIS public?",
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a260bfc8_750b27fe",
         "filename": "core/java/android/service/euicc/OperatorId.java",
         "patchSetId": 1
@@ -36,6 +116,24 @@
       "writtenOn": "2017-12-07T23:52:17Z",
       "side": 1,
       "message": "I created service/euicc/ folder for this test. Is this the correct path? EuiccProfileInfo seems not visible to this class.",
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "94448057_85497cff",
+        "filename": "core/tests/coretests/src/android/service/euicc/EuiccProfileInfoTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2017-12-08T19:06:55Z",
+      "side": 1,
+      "message": "Seems right to me... what\u0027s the compiler error?",
+      "parentUuid": "bce62bfd_0264a356",
       "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true

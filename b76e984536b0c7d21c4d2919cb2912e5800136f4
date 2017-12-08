@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "87040d36_1f062677",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2017-12-08T19:06:55Z",
+      "side": 0,
+      "message": "looks like this constructor which was previously public no longer exists, so this seems like a breaking change. You may need to keep this around until the LPA can be updated.",
+      "range": {
+        "startLine": 57,
+        "startChar": 11,
+        "endLine": 57,
+        "endChar": 27
+      },
+      "revId": "b76e984536b0c7d21c4d2919cb2912e5800136f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f97b26b6_c0219b71",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2017-12-08T19:06:55Z",
+      "side": 0,
+      "message": "can you reorder the methods in the order they were in before so the deltas are easier to see?",
+      "revId": "b76e984536b0c7d21c4d2919cb2912e5800136f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
