@@ -48,6 +48,29 @@
     },
     {
       "key": {
+        "uuid": "549ac0a0_2a4c0778",
+        "filename": "core/java/android/omapi/ISmartcardService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-08T18:27:26Z",
+      "side": 1,
+      "message": "ISecureElementService\n\nAnd all the aidl interfaces should be hidden. Only SEService should be using this interface.",
+      "range": {
+        "startLine": 32,
+        "startChar": 10,
+        "endLine": 32,
+        "endChar": 27
+      },
+      "revId": "0269d238c1fc1212c8e7eb1717b47977f8f3b1fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "52622811_c5cd5c43",
         "filename": "core/java/android/omapi/ISmartcardServiceChannel.aidl",
         "patchSetId": 1
