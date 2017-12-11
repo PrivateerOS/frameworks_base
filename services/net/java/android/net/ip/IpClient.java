@@ -163,10 +163,10 @@ public class IpClient extends StateMachine {
     // TODO: Find an lighter weight approach.
     private class LoggingCallbackWrapper extends Callback {
         private static final String PREFIX = "INVOKE ";
-        private Callback mCallback;
+        private final Callback mCallback;
 
         public LoggingCallbackWrapper(Callback callback) {
-            mCallback = callback;
+            mCallback = (callback != null) ? callback : new Callback();
         }
 
         private void log(String msg) {
@@ -1282,7 +1282,11 @@ public class IpClient extends StateMachine {
         public void enter() {
             stopAllIP();
 
+            final boolean startProvisioningWasCalled = (mConfiguration != null);
             resetLinkProperties();
+            if (startProvisioningWasCalled) {
+                mCallback.onLinkPropertiesChange(new LinkProperties(mLinkProperties));
+            }
             if (mStartTimeMillis > 0) {
                 recordMetric(IpManagerEvent.COMPLETE_LIFECYCLE);
                 mStartTimeMillis = 0;
