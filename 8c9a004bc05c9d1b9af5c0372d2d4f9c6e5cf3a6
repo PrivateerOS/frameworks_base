@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "57caf52b_d0d630fd",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2017-12-13T03:30:54Z",
+      "side": 1,
+      "message": "Removed.",
+      "parentUuid": "2315181c_75a35ec4",
+      "range": {
+        "startLine": 111,
+        "startChar": 69,
+        "endLine": 112,
+        "endChar": 100
+      },
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d16a346e_a8810b1d",
         "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "e92a1a57_d93ceeae",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2017-12-13T03:30:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d16a346e_a8810b1d",
+      "range": {
+        "startLine": 140,
+        "startChar": 40,
+        "endLine": 141,
+        "endChar": 73
+      },
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6c2188bc_e68bf119",
         "filename": "core/java/android/service/euicc/OperatorId.java",
         "patchSetId": 1
@@ -59,6 +107,24 @@
       "writtenOn": "2017-12-08T19:06:55Z",
       "side": 1,
       "message": "Can we use https://cs.corp.google.com/android/frameworks/base/core/java/android/service/carrier/CarrierIdentifier.java instead?",
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "65205e26_3f2b28a7",
+        "filename": "core/java/android/service/euicc/OperatorId.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2017-12-13T03:30:54Z",
+      "side": 1,
+      "message": "We need mcc and mnc in String, and gid in byte[]. CarrierIdentifier has all these variables in String, and also contains spn and Imsi that we don\u0027t need. The only shared part is mcc and mnc, so I thing it may not worth to extend from that class.",
+      "parentUuid": "6c2188bc_e68bf119",
       "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -82,6 +148,24 @@
     },
     {
       "key": {
+        "uuid": "419c00c1_f50c8709",
+        "filename": "core/java/android/service/euicc/OperatorId.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2017-12-13T03:30:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "879b147b_277e483e",
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a260bfc8_750b27fe",
         "filename": "core/java/android/service/euicc/OperatorId.java",
         "patchSetId": 1
@@ -93,6 +177,30 @@
       "writtenOn": "2017-12-07T23:52:17Z",
       "side": 1,
       "message": "Add this function.",
+      "range": {
+        "startLine": 156,
+        "startChar": 4,
+        "endLine": 156,
+        "endChar": 52
+      },
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8415daf0_21aea87f",
+        "filename": "core/java/android/service/euicc/OperatorId.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2017-12-13T03:30:54Z",
+      "side": 1,
+      "message": "Will use IccUtils when that CL is in.",
+      "parentUuid": "a260bfc8_750b27fe",
       "range": {
         "startLine": 156,
         "startChar": 4,
@@ -134,6 +242,24 @@
       "side": 1,
       "message": "Seems right to me... what\u0027s the compiler error?",
       "parentUuid": "bce62bfd_0264a356",
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e1f4937_8889c802",
+        "filename": "core/tests/coretests/src/android/service/euicc/EuiccProfileInfoTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2017-12-13T03:30:54Z",
+      "side": 1,
+      "message": "Fixed... Ignore here.",
+      "parentUuid": "94448057_85497cff",
       "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true

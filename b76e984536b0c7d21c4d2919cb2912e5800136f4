@@ -39,6 +39,48 @@
       "revId": "b76e984536b0c7d21c4d2919cb2912e5800136f4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c15f55ab_949a67b5",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2017-12-13T03:30:54Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "87040d36_1f062677",
+      "range": {
+        "startLine": 57,
+        "startChar": 11,
+        "endLine": 57,
+        "endChar": 27
+      },
+      "revId": "b76e984536b0c7d21c4d2919cb2912e5800136f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0da9d037_efef36cb",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2017-12-13T03:30:54Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "f97b26b6_c0219b71",
+      "revId": "b76e984536b0c7d21c4d2919cb2912e5800136f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
