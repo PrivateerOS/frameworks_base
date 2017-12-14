@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8bc639d9_de14a240",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2017-12-14T01:56:01Z",
+      "side": 1,
+      "message": "I think you mean \"when\", not \"until\", since once the LPA is updated we\u0027ll remove this, whereas until implies we\u0027re somehow removing it until the LPA is updated. You can also mark it @Deprecated to be clear it\u0027s on the way out.",
+      "revId": "87f3b2d220c1fb9f3dfef1306e774334ce38c2dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b00b9bee_3a4aa66a",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2017-12-14T01:56:01Z",
+      "side": 1,
+      "message": "Move this to the builder\u0027s set method so it fails faster, unless there are other callers of this constructor to worry about",
+      "range": {
+        "startLine": 292,
+        "startChar": 0,
+        "endLine": 294,
+        "endChar": 9
+      },
+      "revId": "87f3b2d220c1fb9f3dfef1306e774334ce38c2dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

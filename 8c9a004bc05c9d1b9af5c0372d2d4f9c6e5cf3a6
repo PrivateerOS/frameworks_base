@@ -131,6 +131,24 @@
     },
     {
       "key": {
+        "uuid": "925d4458_c29fd161",
+        "filename": "core/java/android/service/euicc/OperatorId.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2017-12-14T01:56:01Z",
+      "side": 1,
+      "message": "That feels like an unfortunate reason not to share the code. You could just provide a get method which converts back to byte[], and the presence of extra fields you don\u0027t need doesn\u0027t seem like it should impact things?",
+      "parentUuid": "65205e26_3f2b28a7",
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "879b147b_277e483e",
         "filename": "core/java/android/service/euicc/OperatorId.java",
         "patchSetId": 1
