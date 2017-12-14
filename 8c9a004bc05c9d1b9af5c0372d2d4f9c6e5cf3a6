@@ -149,6 +149,24 @@
     },
     {
       "key": {
+        "uuid": "0dbecfa2_3565ccc8",
+        "filename": "core/java/android/service/euicc/OperatorId.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2017-12-14T04:52:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "925d4458_c29fd161",
+      "revId": "8c9a004bc05c9d1b9af5c0372d2d4f9c6e5cf3a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "879b147b_277e483e",
         "filename": "core/java/android/service/euicc/OperatorId.java",
         "patchSetId": 1
