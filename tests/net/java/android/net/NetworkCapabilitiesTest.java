@@ -23,6 +23,7 @@ import static android.net.NetworkCapabilities.NET_CAPABILITY_EIMS;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_INTERNET;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_NOT_METERED;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_NOT_RESTRICTED;
+import static android.net.NetworkCapabilities.NET_CAPABILITY_OEM_PAID;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_VALIDATED;
 import static android.net.NetworkCapabilities.RESTRICTED_CAPABILITIES;
 import static android.net.NetworkCapabilities.TRANSPORT_CELLULAR;
@@ -271,5 +272,21 @@ public class NetworkCapabilitiesTest {
         p.unmarshall(marshalledData, 0, marshalledData.length);
         p.setDataPosition(0);
         assertEquals(NetworkCapabilities.CREATOR.createFromParcel(p), netCap);
+
+    public void testOemPaid() {
+        NetworkCapabilities nc = new NetworkCapabilities();
+        nc.addCapability(NET_CAPABILITY_INTERNET);
+
+        NetworkCapabilities request = new NetworkCapabilities();
+        // Network has Internet capability, but we do not explicitly ask for Internet in the
+        // request and network capabilities should be satisfied.
+        assertTrue(request.satisfiedByNetworkCapabilities(nc));
+
+        // Now we adding capability that must be explicitly specified in the request.
+        nc.addCapability(NET_CAPABILITY_OEM_PAID);
+        assertFalse(request.satisfiedByNetworkCapabilities(nc));  // OEM_PAID wasn't requested
+
+        request.addCapability(NET_CAPABILITY_OEM_PAID);  // Now explicitly requesting it.
+        assertTrue(request.satisfiedByNetworkCapabilities(nc));
     }
 }
