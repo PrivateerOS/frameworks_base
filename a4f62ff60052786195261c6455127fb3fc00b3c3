@@ -25,6 +25,53 @@
     },
     {
       "key": {
+        "uuid": "c240474c_56dae783",
+        "filename": "telephony/java/android/telephony/INetworkService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-12-21T19:28:20Z",
+      "side": 1,
+      "message": "Nits on the naming... we should be moving these interfaces to\n\nCS and PS... we already don\u0027t get VOICE_REG for IWLAN in today\u0027s implementation...",
+      "range": {
+        "startLine": 24,
+        "startChar": 9,
+        "endLine": 24,
+        "endChar": 34
+      },
+      "revId": "a4f62ff60052786195261c6455127fb3fc00b3c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "57dc9446_ae2118f1",
+        "filename": "telephony/java/android/telephony/INetworkService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-12-21T19:28:20Z",
+      "side": 1,
+      "message": "Obv the AIDL is hidden, but I\u0027d prefer to keep the pernicious virus of service-specific code out of the data layer. We already know the future, and this doesn\u0027t exist.\n\nA cleaner refactor would be to have a single INetworkService interface, and to register for VOICE and DATA separately. That way when you get a callback you know what it\u0027s for. This will make it a lot easier in SST to factor these two things out later. Otherwise we\u0027re stuck polling both until we make yet another interface change here.",
+      "parentUuid": "7f316854_82113552",
+      "range": {
+        "startLine": 24,
+        "startChar": 9,
+        "endLine": 24,
+        "endChar": 34
+      },
+      "revId": "a4f62ff60052786195261c6455127fb3fc00b3c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc4cf0f1_b6484de7",
         "filename": "telephony/java/android/telephony/INetworkServiceCallback.aidl",
         "patchSetId": 1
@@ -36,6 +83,30 @@
       "writtenOn": "2017-12-21T19:11:48Z",
       "side": 1,
       "message": "Upon receiving this indication, framework will invoke get voice registration and get data registration. This is to compromise with the existing polling model (SST.pollState)\n\nIdeally we should provide the API like onDataRegistrationStateChanged(DataRegistrationState state), but this will require some refactoring on SST, Radio HIDL, and QC RIL for the existing cellular support. (Or the workaround might be adding another layer to cache the state)",
+      "range": {
+        "startLine": 30,
+        "startChar": 9,
+        "endLine": 30,
+        "endChar": 32
+      },
+      "revId": "a4f62ff60052786195261c6455127fb3fc00b3c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d2cbe5ca_954cac78",
+        "filename": "telephony/java/android/telephony/INetworkServiceCallback.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-12-21T19:28:20Z",
+      "side": 1,
+      "message": "Well... what we could do with minimal work is to register the same callback for two INetworkService \"services\", and then always poll both. I don\u0027t think the APIs need to enshrine \"Voice\" and \"Data\" as services. To wit, SMS support exists on both CS and PS (often simultaneously) has no SMS registration state, though it\u0027s entirely valid to be registered for ONLY SMS service.\n\nThe changes we\u0027re proposing to the registration state change structure should fix this. see go/android-ims-modem-api section \"Configuration Management\".",
+      "parentUuid": "fc4cf0f1_b6484de7",
       "range": {
         "startLine": 30,
         "startChar": 9,
