@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d3437531_fa781039",
+        "filename": "core/java/android/se/omapi/Session.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-22T18:58:49Z",
+      "side": 1,
+      "message": "It should be throwing an IOException at this point?\n\nIllegalStateException() is thrown by the underlying implementation when applicable.",
+      "range": {
+        "startLine": 218,
+        "startChar": 15,
+        "endLine": 218,
+        "endChar": 64
+      },
+      "revId": "1afa457747b3f3a3338f2f4d8e525e5cef45966b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "674f9f1e_8e98dbb2",
+        "filename": "core/java/android/se/omapi/Session.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2017-12-22T18:58:49Z",
+      "side": 1,
+      "message": "It should be throwing an IOException at this point?\n\nIllegalStateException() is thrown by the underlying implementation when applicable.",
+      "range": {
+        "startLine": 328,
+        "startChar": 13,
+        "endLine": 328,
+        "endChar": 64
+      },
+      "revId": "1afa457747b3f3a3338f2f4d8e525e5cef45966b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
