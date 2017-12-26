@@ -18099,7 +18099,9 @@ public class PackageManagerService extends IPackageManager.Stub
             }
             // Add back the old system package
             try {
-                scanPackageTracedLI(deletedPackage, policyFlags, SCAN_UPDATE_SIGNATURE, 0, user);
+                // Dex files are stripped from pre-odexed apks, so don't enforce
+                scanPackageTracedLI(deletedPackage, policyFlags & ~PackageParser.PARSE_ENFORCE_CODE,
+                        SCAN_UPDATE_SIGNATURE, 0, user);
             } catch (PackageManagerException e) {
                 Slog.e(TAG, "Failed to restore original package: " + e.getMessage());
             }
