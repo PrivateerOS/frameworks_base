@@ -22,6 +22,30 @@
       "revId": "761f74b6eff9dc46a4e7b6150fbae0f6a8038792",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f1cfb301_a125cf07",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1135107
+      },
+      "writtenOn": "2018-01-02T17:57:16Z",
+      "side": 1,
+      "message": "HIDL multi-variable returns is a specialized use case that triggered my change, but fetching objects out of lambdas is generic.\n\nMutable\u003cE\u003e is a missing part of Mutable* (MutableInt, MutableBoolean etc) class set. I understand android.util is not the perfect place for Mutable* classes, but having part of them in one place (android.util) and the rest somewhere else is even more awkward.\n\nI guess the best thing would be to move all these classes into a separate package, but we can\u0027t due to compatibility, can we?",
+      "parentUuid": "d416c0bd_093827d5",
+      "range": {
+        "startLine": 9,
+        "startChar": 15,
+        "endLine": 10,
+        "endChar": 39
+      },
+      "revId": "761f74b6eff9dc46a4e7b6150fbae0f6a8038792",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
