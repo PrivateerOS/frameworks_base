@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d416c0bd_093827d5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2018-01-02T17:49:40Z",
+      "side": 1,
+      "message": "That seems like a rather specialized use case. How about you create a more specialized (to this use case) class in that area of the code, rather than in android.util? This would probably lead to stronger types, easier to understand and more maintainable code.\n\nandroid.util.Mutable* is a very weak type because it is so general, and the fact that it is in android.util has led to problems in recent history because it makes it harder to manage dependencies (android.util is a empirically dumping ground of random unrelated classes, so everything depends on it).",
+      "range": {
+        "startLine": 9,
+        "startChar": 15,
+        "endLine": 10,
+        "endChar": 39
+      },
+      "revId": "761f74b6eff9dc46a4e7b6150fbae0f6a8038792",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
