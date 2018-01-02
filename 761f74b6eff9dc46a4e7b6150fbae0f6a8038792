@@ -46,6 +46,30 @@
       "revId": "761f74b6eff9dc46a4e7b6150fbae0f6a8038792",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "622bea5d_20e38a80",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2018-01-02T18:08:00Z",
+      "side": 1,
+      "message": "Correct, we can\u0027t move those classes due to API compatibility.\n\nCan you point me to some concrete CLs where you think Mutable would be useful for \"fetching objects out of lambdas\", so I can suggest any better approaches for the concrete use case that I could think of?",
+      "parentUuid": "f1cfb301_a125cf07",
+      "range": {
+        "startLine": 9,
+        "startChar": 15,
+        "endLine": 10,
+        "endChar": 39
+      },
+      "revId": "761f74b6eff9dc46a4e7b6150fbae0f6a8038792",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
