@@ -205,6 +205,59 @@ public class CarrierConfigManager {
     public static final String KEY_WORLD_PHONE_BOOL = "world_phone_bool";
 
     /**
+     * Integer array where the carrier can configure which network modes that should be visible in
+     * the preferred network type dialog. If null, the default options will be shown in the dialog.
+     *
+     * Example:
+     * <int-array name="network_mode_visible_options_int_array" num="4">
+     *     <item value="2" /> <!-- "WCDMA only" -->
+     *     <item value="1" /> <!-- "GSM only" -->
+     *     <item value="0" /> <!-- "GSM/WCDMA preferred" -->
+     *     <item value="10"/> <!-- "GSM/WCDMA/LTE" -->
+     * </int-array>
+     *
+     * Available options are:
+     * 1  = GSM/WCDMA preferred
+     * 2  = GSM only
+     * 3  = WCDMA only
+     * 4  = GSM/WCDMA auto
+     * 5  = CDMA/EvDo auto
+     * 6  = CDMA w/o EvDo
+     * 7  = EvDo only
+     * 8  = CDMA/EvDo/GSM/WCDMA
+     * 9  = CDMA + LTE/EvDo
+     * 10 = GSM/WCDMA/LTE
+     * 11 = Global
+     * 12 = LTE
+     * 13 = LTE / WCDMA
+     * 14 = TDSCDMA only
+     * 15 = TDSCDMA/WCDMA
+     * 16 = LTE/TDSCDMA
+     * 17 = TDSCDMA/GSM
+     * 18 = LTE/TDSCDMA/GSM
+     * 19 = TDSCDMA/GSM/WCDMA
+     * 20 = LTE/TDSCDMA/WCDMA
+     * 21 = LTE/TDSCDMA/GSM/WCDMA
+     * 22 = TDSCDMA/CDMA/EVDO/GSM/WCDMA
+     * 23 = LTE/TDSCDMA/CDMA/EVDO/GSM/WCDMA
+     * 24 = NR only
+     * 25 = NR/LTE
+     * 26 = NR/LTE/CDMA/EvDo
+     * 27 = NR/LTE/GSM/WCDMA
+     * 28 = NR/LTE/CDMA/EvDo/GSM/WCDMA
+     * 29 = NR/LTE/WCDMA
+     * 30 = NR/LTE/TDSCDMA
+     * 31 = NR/LTE/TDSCDMA/GSM
+     * 32 = NR/LTE/TDSCDMA/WCDMA
+     * 33 = NR/LTE/TDSCDMA/GSM/WCDMA
+     * 34 = NR/LTE/TDSCDMA/CDMA/EvDo/GSM/WCDMA
+     *
+     * @hide
+     */
+    public static final String KEY_NETWORK_MODE_VISIBLE_OPTIONS_INT_ARRAY =
+            "network_mode_visible_options_int_array";
+
+    /**
      * Flag to require or skip entitlement checks.
      * If true, entitlement checks will be executed if device has been configured for it,
      * If false, entitlement checks will be skipped.
@@ -3287,6 +3340,7 @@ public class CarrierConfigManager {
         sDefaults.putBoolean(KEY_VOICEMAIL_NOTIFICATION_PERSISTENT_BOOL, false);
         sDefaults.putBoolean(KEY_VOICE_PRIVACY_DISABLE_UI_BOOL, false);
         sDefaults.putBoolean(KEY_WORLD_PHONE_BOOL, false);
+        sDefaults.putIntArray(KEY_NETWORK_MODE_VISIBLE_OPTIONS_INT_ARRAY, null);
         sDefaults.putBoolean(KEY_REQUIRE_ENTITLEMENT_CHECKS_BOOL, true);
         sDefaults.putBoolean(KEY_RESTART_RADIO_ON_PDP_FAIL_REGULAR_DEACTIVATION_BOOL, false);
         sDefaults.putIntArray(KEY_RADIO_RESTART_FAILURE_CAUSES_INT_ARRAY, new int[]{});
