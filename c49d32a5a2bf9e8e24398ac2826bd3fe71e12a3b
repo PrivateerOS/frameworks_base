@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "618579f3_515a213a",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8121,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:12:16Z",
+      "side": 1,
+      "message": "can database id be 0?",
+      "range": {
+        "startLine": 8121,
+        "startChar": 77,
+        "endLine": 8121,
+        "endChar": 78
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9ee4734_955e961c",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8138,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:12:16Z",
+      "side": 1,
+      "message": "must",
+      "range": {
+        "startLine": 8138,
+        "startChar": 79,
+        "endLine": 8138,
+        "endChar": 85
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "43d6d8a0_27d12854",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8147,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:12:16Z",
+      "side": 1,
+      "message": "can just be boolean",
+      "range": {
+        "startLine": 8147,
+        "startChar": 11,
+        "endLine": 8147,
+        "endChar": 14
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "78a7c567_e3d327be",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8201,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:12:16Z",
+      "side": 1,
+      "message": "will be ignored.",
+      "range": {
+        "startLine": 8201,
+        "startChar": 68,
+        "endLine": 8201,
+        "endChar": 81
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c83c2ada_2058723b",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8207,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:12:16Z",
+      "side": 1,
+      "message": "there is not return value",
+      "range": {
+        "startLine": 8207,
+        "startChar": 5,
+        "endLine": 8207,
+        "endChar": 13
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e1323be_65f6b2ea",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8217,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:12:16Z",
+      "side": 1,
+      "message": "add isOverrideApnEnabled",
+      "range": {
+        "startLine": 8217,
+        "startChar": 5,
+        "endLine": 8217,
+        "endChar": 0
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
