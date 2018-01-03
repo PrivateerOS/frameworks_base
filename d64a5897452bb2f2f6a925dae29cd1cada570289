@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "eea87ca3_71d73c71",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 8114,
+      "author": {
+        "id": 1247187
+      },
+      "writtenOn": "2018-01-03T15:28:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "757c60c7_d90e9af9",
+      "range": {
+        "startLine": 8114,
+        "startChar": 33,
+        "endLine": 8114,
+        "endChar": 40
+      },
+      "revId": "d64a5897452bb2f2f6a925dae29cd1cada570289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ecd4f748_3fa695fd",
         "filename": "core/java/android/app/admin/DevicePolicyManager.java",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "d64a5897452bb2f2f6a925dae29cd1cada570289",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5db6548_311a8315",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 8115,
+      "author": {
+        "id": 1247187
+      },
+      "writtenOn": "2018-01-03T15:28:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ecd4f748_3fa695fd",
+      "range": {
+        "startLine": 8115,
+        "startChar": 7,
+        "endLine": 8115,
+        "endChar": 98
+      },
+      "revId": "d64a5897452bb2f2f6a925dae29cd1cada570289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "db3c3af2_5ef0d70b",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 8118,
+      "author": {
+        "id": 1247187
+      },
+      "writtenOn": "2018-01-03T15:28:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3c86e42b_59997ff1",
+      "range": {
+        "startLine": 8118,
+        "startChar": 20,
+        "endLine": 8118,
+        "endChar": 25
+      },
+      "revId": "d64a5897452bb2f2f6a925dae29cd1cada570289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "08b092ed_97ba5709",
         "filename": "core/java/android/app/admin/DevicePolicyManager.java",
         "patchSetId": 4
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "e2d2db85_d82ddc52",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 8119,
+      "author": {
+        "id": 1247187
+      },
+      "writtenOn": "2018-01-03T15:28:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "08b092ed_97ba5709",
+      "range": {
+        "startLine": 8119,
+        "startChar": 28,
+        "endLine": 8119,
+        "endChar": 29
+      },
+      "revId": "d64a5897452bb2f2f6a925dae29cd1cada570289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "776c7619_ce0bbd9c",
         "filename": "core/java/android/app/admin/DevicePolicyManager.java",
         "patchSetId": 4
@@ -114,6 +210,30 @@
       "revId": "d64a5897452bb2f2f6a925dae29cd1cada570289",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "11712ed4_43bc540a",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 8121,
+      "author": {
+        "id": 1247187
+      },
+      "writtenOn": "2018-01-03T15:28:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "776c7619_ce0bbd9c",
+      "range": {
+        "startLine": 8121,
+        "startChar": 16,
+        "endLine": 8121,
+        "endChar": 77
+      },
+      "revId": "d64a5897452bb2f2f6a925dae29cd1cada570289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +283,54 @@
     },
     {
       "key": {
+        "uuid": "f8d2a075_b3378264",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 8143,
+      "author": {
+        "id": 1247187
+      },
+      "writtenOn": "2018-01-03T15:28:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "478f64d6_3c51cda1",
+      "range": {
+        "startLine": 8143,
+        "startChar": 49,
+        "endLine": 8143,
+        "endChar": 50
+      },
+      "revId": "d64a5897452bb2f2f6a925dae29cd1cada570289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4766f4e3_ac7e89cc",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 8143,
+      "author": {
+        "id": 1247187
+      },
+      "writtenOn": "2018-01-03T15:28:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1c55bd29_97195a80",
+      "range": {
+        "startLine": 8143,
+        "startChar": 19,
+        "endLine": 8143,
+        "endChar": 21
+      },
+      "revId": "d64a5897452bb2f2f6a925dae29cd1cada570289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d88635da_fd54f267",
         "filename": "core/java/android/app/admin/DevicePolicyManager.java",
         "patchSetId": 4
@@ -183,6 +351,30 @@
       "revId": "d64a5897452bb2f2f6a925dae29cd1cada570289",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "81cbde34_e989f5b3",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 8205,
+      "author": {
+        "id": 1247187
+      },
+      "writtenOn": "2018-01-03T15:28:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d88635da_fd54f267",
+      "range": {
+        "startLine": 8205,
+        "startChar": 22,
+        "endLine": 8205,
+        "endChar": 29
+      },
+      "revId": "d64a5897452bb2f2f6a925dae29cd1cada570289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
