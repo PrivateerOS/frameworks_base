@@ -137,6 +137,213 @@
       "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "477319ba_0c4c1702",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11192,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:22:19Z",
+      "side": 1,
+      "message": "check pathSegment size first",
+      "range": {
+        "startLine": 11192,
+        "startChar": 60,
+        "endLine": 11192,
+        "endChar": 75
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c7956b6f_c7967ce6",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11194,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:22:19Z",
+      "side": 1,
+      "message": "log the eception?",
+      "range": {
+        "startLine": 11194,
+        "startChar": 49,
+        "endLine": 11194,
+        "endChar": 0
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "068c35e4_2bce34ed",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11198,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:22:19Z",
+      "side": 1,
+      "message": "unnecessary",
+      "range": {
+        "startLine": 11197,
+        "startChar": 10,
+        "endLine": 11198,
+        "endChar": 21
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "832efe5b_c1dcc744",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11212,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:22:19Z",
+      "side": 1,
+      "message": "if (apnSetting.getId() !\u003d 0) {",
+      "range": {
+        "startLine": 11210,
+        "startChar": 38,
+        "endLine": 11212,
+        "endChar": 16
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f39047d_22cf651d",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11228,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:22:19Z",
+      "side": 1,
+      "message": "0 or -1 check?",
+      "range": {
+        "startLine": 11228,
+        "startChar": 69,
+        "endLine": 11228,
+        "endChar": 74
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a2082bc9_32442d8a",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11246,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:22:19Z",
+      "side": 1,
+      "message": "can just do:\n\nwhile (cursor.moveToNext()) {\n  ApnSetting apn \u003d ApnSetting.makeApnSetting(cursor);\n  if (apn !\u003d null) {\n    apnList.add(apn);\n  }\n}",
+      "range": {
+        "startLine": 11246,
+        "startChar": 35,
+        "endLine": 11246,
+        "endChar": 0
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db798ba2_9df590ac",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11260,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:22:19Z",
+      "side": 1,
+      "message": "delete",
+      "range": {
+        "startLine": 11260,
+        "startChar": 8,
+        "endLine": 11260,
+        "endChar": 80
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "698ff4b0_d8ac1c1b",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11264,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:22:19Z",
+      "side": 1,
+      "message": "private static final and move to top",
+      "range": {
+        "startLine": 11264,
+        "startChar": 8,
+        "endLine": 11264,
+        "endChar": 47
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a66800dc_85ee2051",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11267,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:22:19Z",
+      "side": 1,
+      "message": "mInjector.wihtCleanCallingIdentity",
+      "range": {
+        "startLine": 11267,
+        "startChar": 57,
+        "endLine": 11267,
+        "endChar": 0
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "54476c39_ea8bdfbc",
+        "filename": "telephony/java/android/telephony/data/DataProfile.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-03T19:22:19Z",
+      "side": 0,
+      "message": "revert",
+      "revId": "0e655017e49bf19fe3db579e8342c3dd897fa3af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
