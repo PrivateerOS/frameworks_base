@@ -1,0 +1,95 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "71263701_11135593",
+        "filename": "core/java/android/service/carrier/CarrierIdentifier.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2018-01-04T20:30:24Z",
+      "side": 1,
+      "message": "seems like this can be resolved now",
+      "revId": "f1fdf602865586919c683bb07cf4133b00c3fa36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3f36da25_e5697fbe",
+        "filename": "core/java/android/service/carrier/CarrierIdentifier.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2018-01-04T20:30:24Z",
+      "side": 1,
+      "message": "can these be final? (at least the new fields, if not the old ones...)",
+      "revId": "f1fdf602865586919c683bb07cf4133b00c3fa36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7ae67b37_3be3c69a",
+        "filename": "core/java/android/service/carrier/CarrierIdentifier.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2018-01-04T20:30:24Z",
+      "side": 1,
+      "message": "do these new methods need to be public or can they be @hide and/or @SystemApi?",
+      "revId": "f1fdf602865586919c683bb07cf4133b00c3fa36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ab2dfff3_3887198e",
+        "filename": "core/java/android/service/carrier/CarrierIdentifier.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2018-01-04T20:30:24Z",
+      "side": 1,
+      "message": "it seems confusing that these fields are set independently of gid1/gid2 and thus one may be set and not the other, given that they\u0027re just alternate formats of the same thing. It also leads to weird semantics for things like equals/hashCode.\n\nPersonally I\u0027d suggest you pick one representation and store only that, and calculate the different format at runtime as requested/needed, assuming the conversion is relatively quick.\n\nOr can you just leave this unchanged and convert the string to bytes in the caller?",
+      "revId": "f1fdf602865586919c683bb07cf4133b00c3fa36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "176077f0_6b374bed",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2018-01-04T20:30:24Z",
+      "side": 1,
+      "message": "this isn\u0027t symmetric with the above function which reads from the parcel. Seems like code would crash if this were null and you tried to unparcel. (Consider adding a unit test for this case?)\n\nThe standard pattern for this is to write a bit for isNull, IIRC.",
+      "range": {
+        "startLine": 179,
+        "startChar": 0,
+        "endLine": 181,
+        "endChar": 9
+      },
+      "revId": "f1fdf602865586919c683bb07cf4133b00c3fa36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
