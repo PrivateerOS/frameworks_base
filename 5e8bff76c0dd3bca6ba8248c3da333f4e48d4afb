@@ -22,6 +22,30 @@
       "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a286ef77_f764077c",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-01-04T17:04:40Z",
+      "side": 1,
+      "message": "I just left it as what it was, to not change semantics.\n\nOne could argue that to be robust wrt/ successful load + unsuccessful load + time change + detect change, this should be reset to null+0, but then this shouldn\u0027t be part of this CL.\n\nThe more interesting case is whether mMap should be reset if thrown !\u003d null, as existing editors work directly on the field. That\u0027s an interesting corner case, and it wasn\u0027t clear to me what a commit should do at that point. A null would trigger an NPE, which might be OK?",
+      "parentUuid": "bd33cf8d_e31cd40f",
+      "range": {
+        "startLine": 176,
+        "startChar": 24,
+        "endLine": 176,
+        "endChar": 47
+      },
+      "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
