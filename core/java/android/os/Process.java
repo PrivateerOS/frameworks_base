@@ -104,6 +104,12 @@ public class Process {
     public static final int NFC_UID = 1027;
 
     /**
+     * Defines the UID/GID for the Secure Element service process.
+     * @hide
+     */
+    public static final int SE_UID = 1066;
+
+    /**
      * Defines the UID/GID for the Bluetooth service process.
      * @hide
      */
