@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "5967c512_bf14385b",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8121,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-04T16:40:05Z",
+      "side": 1,
+      "message": "OK",
+      "parentUuid": "fcdf07f2_5ea6b3b0",
+      "range": {
+        "startLine": 8121,
+        "startChar": 77,
+        "endLine": 8121,
+        "endChar": 78
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c9ee4734_955e961c",
         "filename": "core/java/android/app/admin/DevicePolicyManager.java",
         "patchSetId": 12
@@ -281,6 +305,30 @@
       "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2eff4706_8c08102f",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8217,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-04T16:40:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1524920b_1198b677",
+      "range": {
+        "startLine": 8217,
+        "startChar": 5,
+        "endLine": 8217,
+        "endChar": 0
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -519,6 +567,30 @@
     },
     {
       "key": {
+        "uuid": "f9d67631_703e6368",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11228,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-04T16:40:05Z",
+      "side": 1,
+      "message": "I guess so, as long as it won\u0027t crash",
+      "parentUuid": "0a6d63d4_2202cf97",
+      "range": {
+        "startLine": 11228,
+        "startChar": 69,
+        "endLine": 11228,
+        "endChar": 74
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a2082bc9_32442d8a",
         "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
         "patchSetId": 12
@@ -704,6 +776,30 @@
       "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9ee59f18_cc60d386",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11267,
+      "author": {
+        "id": 1061229
+      },
+      "writtenOn": "2018-01-04T16:40:05Z",
+      "side": 1,
+      "message": "OK",
+      "parentUuid": "3e38c550_974994de",
+      "range": {
+        "startLine": 11267,
+        "startChar": 57,
+        "endLine": 11267,
+        "endChar": 0
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
