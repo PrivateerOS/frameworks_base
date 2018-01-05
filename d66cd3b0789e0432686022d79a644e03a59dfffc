@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b8739f2f_93cf7f1e",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-05T23:11:52Z",
+      "side": 1,
+      "message": "although each registration state knows which transport (cellular or iwlan) it binds to, in ServiceState they are stored in a list. For example, reg1: {WWAN, PS}, reg2: {WWAN, CS}, reg3: {WLAN, PS}",
+      "parentUuid": "e636a621_0708e460",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 37
+      },
+      "revId": "d66cd3b0789e0432686022d79a644e03a59dfffc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e894a2bf_a660dc04",
         "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2018-01-05T19:18:03Z",
       "side": 1,
       "message": "Does this need to be a List\u003cInteger\u003e or would an int[] do?",
+      "range": {
+        "startLine": 108,
+        "startChar": 18,
+        "endLine": 108,
+        "endChar": 32
+      },
+      "revId": "d66cd3b0789e0432686022d79a644e03a59dfffc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b843c89_6d121930",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-05T23:11:52Z",
+      "side": 1,
+      "message": "API council like collection instead of array. Although this is not public, we do have a \u0027get\u0027 System API that can simply return this list.",
+      "parentUuid": "e894a2bf_a660dc04",
       "range": {
         "startLine": 108,
         "startChar": 18,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "aae87cdb_e26c6d70",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-05T23:11:52Z",
+      "side": 1,
+      "message": "good point.",
+      "parentUuid": "ad1e3664_3023974f",
+      "range": {
+        "startLine": 164,
+        "startChar": 57,
+        "endLine": 164,
+        "endChar": 75
+      },
+      "revId": "d66cd3b0789e0432686022d79a644e03a59dfffc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3b646a56_c42aa6f2",
         "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
         "patchSetId": 4
@@ -88,6 +160,24 @@
     },
     {
       "key": {
+        "uuid": "d601825b_5f734217",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-05T23:11:52Z",
+      "side": 1,
+      "message": "Sorry this is not polished yet as I would like to see if you guys are okay with the interface. Will upload a fix later.",
+      "parentUuid": "3b646a56_c42aa6f2",
+      "revId": "d66cd3b0789e0432686022d79a644e03a59dfffc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3f8757b3_e936c45e",
         "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
         "patchSetId": 4
@@ -99,6 +189,30 @@
       "writtenOn": "2018-01-05T19:18:03Z",
       "side": 1,
       "message": "If you override equals, you also must override hashCode().",
+      "range": {
+        "startLine": 196,
+        "startChar": 19,
+        "endLine": 196,
+        "endChar": 25
+      },
+      "revId": "d66cd3b0789e0432686022d79a644e03a59dfffc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0c65cc44_fd17d436",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-05T23:11:52Z",
+      "side": 1,
+      "message": "Sorry this is not polished yet as I would like to see if you guys are okay with the interface. Will upload a fix later.",
+      "parentUuid": "3f8757b3_e936c45e",
       "range": {
         "startLine": 196,
         "startChar": 19,
