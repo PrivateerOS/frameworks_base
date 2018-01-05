@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e636a621_0708e460",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-05T19:18:03Z",
+      "side": 1,
+      "message": "maybe I forgot, but why do we need this?",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 37
+      },
+      "revId": "d66cd3b0789e0432686022d79a644e03a59dfffc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e894a2bf_a660dc04",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-05T19:18:03Z",
+      "side": 1,
+      "message": "Does this need to be a List\u003cInteger\u003e or would an int[] do?",
+      "range": {
+        "startLine": 108,
+        "startChar": 18,
+        "endLine": 108,
+        "endChar": 32
+      },
+      "revId": "d66cd3b0789e0432686022d79a644e03a59dfffc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad1e3664_3023974f",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-05T19:18:03Z",
+      "side": 1,
+      "message": "if you don\u0027t want this to mutate then you need to return a copyOf(). Otherwise you\u0027re just handing a final reference to a mutable object.",
+      "range": {
+        "startLine": 164,
+        "startChar": 57,
+        "endLine": 164,
+        "endChar": 75
+      },
+      "revId": "d66cd3b0789e0432686022d79a644e03a59dfffc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3b646a56_c42aa6f2",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-05T19:18:03Z",
+      "side": 1,
+      "message": "NBD but clearly there is a lot more info in the registration state that we\u0027d like to capture.",
+      "revId": "d66cd3b0789e0432686022d79a644e03a59dfffc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3f8757b3_e936c45e",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-05T19:18:03Z",
+      "side": 1,
+      "message": "If you override equals, you also must override hashCode().",
+      "range": {
+        "startLine": 196,
+        "startChar": 19,
+        "endLine": 196,
+        "endChar": 25
+      },
+      "revId": "d66cd3b0789e0432686022d79a644e03a59dfffc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
