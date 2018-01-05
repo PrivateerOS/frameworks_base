@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "ba02e292_1f95e838",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2018-01-05T21:54:08Z",
+      "side": 1,
+      "message": "I think one of us is missing something. AFAICT, the collapsed version (one try with two catch clauses) is equivalent to the nested version unless the first catch clause throws. And that can\u0027t happen here.",
+      "parentUuid": "28afb659_7b86abb3",
+      "range": {
+        "startLine": 146,
+        "startChar": 8,
+        "endLine": 147,
+        "endChar": 17
+      },
+      "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "9d176a25_9894bc52",
         "filename": "core/java/android/app/SharedPreferencesImpl.java",
         "patchSetId": 1
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "My guess: for the very first instance of creating SharedPreferences. At that point there is no file, so the stat will fail. You *want* a new map, then.",
       "parentUuid": "9d176a25_9894bc52",
+      "range": {
+        "startLine": 162,
+        "startChar": 16,
+        "endLine": 162,
+        "endChar": 28
+      },
+      "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "99de0401_4de04bb5",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2018-01-05T21:54:08Z",
+      "side": 1,
+      "message": "Looks like an excellent guess to me. Do you mind adding a comment along the lines of \"couldn\u0027t stat file; treat as empty\"?",
+      "parentUuid": "aa1a0815_70294eb3",
       "range": {
         "startLine": 162,
         "startChar": 16,
@@ -179,6 +227,30 @@
       "side": 1,
       "message": "Setting it to a new map may make sense wrt/ the missing file. If the file exists but is erroneous, you\u0027d get an IOException or something similar, which would trigger the \"thrown !\u003d null\" path.\n\nSetting to null when \"thrown !\u003d null\" wouldhave the slightly weird effect of commit() throwing an NPE (unless I add a null check there). That\u0027s why I was trying to avoid it.\n\nIt would also mean losing previous state in the case of I/O error, which may be unintentional. But it\u0027s not clear to me.",
       "parentUuid": "0231413f_05e5e46e",
+      "range": {
+        "startLine": 176,
+        "startChar": 24,
+        "endLine": 176,
+        "endChar": 47
+      },
+      "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1cc6685c_c91f2f48",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2018-01-05T21:54:08Z",
+      "side": 1,
+      "message": "I understand better now. Seems OK as is.",
+      "parentUuid": "30da03a8_41604e9c",
       "range": {
         "startLine": 176,
         "startChar": 24,
