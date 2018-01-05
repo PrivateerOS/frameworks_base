@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "e5ee889f_8ac1c5cb",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2018-01-05T20:15:50Z",
+      "side": 1,
+      "message": "According to the JLS, catch clauses are considered left to right. So I think it\u0027s fine to collapse these.",
+      "range": {
+        "startLine": 146,
+        "startChar": 8,
+        "endLine": 147,
+        "endChar": 17
+      },
+      "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9d176a25_9894bc52",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2018-01-05T20:15:50Z",
+      "side": 1,
+      "message": "Looks rather odd. Any ideas why? If so, a meaningful comment would greatly improve the code.",
+      "range": {
+        "startLine": 162,
+        "startChar": 16,
+        "endLine": 162,
+        "endChar": 28
+      },
+      "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bd33cf8d_e31cd40f",
         "filename": "core/java/android/app/SharedPreferencesImpl.java",
         "patchSetId": 1
@@ -37,6 +83,30 @@
       "side": 1,
       "message": "I just left it as what it was, to not change semantics.\n\nOne could argue that to be robust wrt/ successful load + unsuccessful load + time change + detect change, this should be reset to null+0, but then this shouldn\u0027t be part of this CL.\n\nThe more interesting case is whether mMap should be reset if thrown !\u003d null, as existing editors work directly on the field. That\u0027s an interesting corner case, and it wasn\u0027t clear to me what a commit should do at that point. A null would trigger an NPE, which might be OK?",
       "parentUuid": "bd33cf8d_e31cd40f",
+      "range": {
+        "startLine": 176,
+        "startChar": 24,
+        "endLine": 176,
+        "endChar": 47
+      },
+      "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0231413f_05e5e46e",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2018-01-05T20:15:50Z",
+      "side": 1,
+      "message": "I\u0027m not sure I fully understand the flow here. But setting mMap to null does seem safer than setting it to empty. We presumably don\u0027t want to lose the SharedPreferences in case of an oom error or the like?",
+      "parentUuid": "a286ef77_f764077c",
       "range": {
         "startLine": 176,
         "startChar": 24,
