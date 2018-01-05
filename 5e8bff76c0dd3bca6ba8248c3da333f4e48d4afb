@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "208d21fd_ab41b011",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-01-05T22:02:29Z",
+      "side": 1,
+      "message": "Ah, sorry, I associated collapse with \"catch clauses,\" not try-catch statements as you\u0027d want. The former implies reducing the set of catch blocks in my reading. :-)",
+      "parentUuid": "ba02e292_1f95e838",
+      "range": {
+        "startLine": 146,
+        "startChar": 8,
+        "endLine": 147,
+        "endChar": 17
+      },
+      "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "9d176a25_9894bc52",
         "filename": "core/java/android/app/SharedPreferencesImpl.java",
         "patchSetId": 1
