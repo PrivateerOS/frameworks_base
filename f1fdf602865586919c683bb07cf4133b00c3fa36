@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "11378859_264cd81e",
+        "filename": "core/java/android/service/carrier/CarrierIdentifier.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2018-01-06T01:29:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "71263701_11135593",
+      "revId": "f1fdf602865586919c683bb07cf4133b00c3fa36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3f36da25_e5697fbe",
         "filename": "core/java/android/service/carrier/CarrierIdentifier.java",
         "patchSetId": 4
@@ -30,6 +48,24 @@
       "writtenOn": "2018-01-04T20:30:24Z",
       "side": 1,
       "message": "can these be final? (at least the new fields, if not the old ones...)",
+      "revId": "f1fdf602865586919c683bb07cf4133b00c3fa36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6c0a7ea6_125c016b",
+        "filename": "core/java/android/service/carrier/CarrierIdentifier.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2018-01-06T01:29:38Z",
+      "side": 1,
+      "message": "Removed the added fields.",
+      "parentUuid": "3f36da25_e5697fbe",
       "revId": "f1fdf602865586919c683bb07cf4133b00c3fa36",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "0c5fd888_a53e1e05",
+        "filename": "core/java/android/service/carrier/CarrierIdentifier.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2018-01-06T01:29:38Z",
+      "side": 1,
+      "message": "Removed the added getter.",
+      "parentUuid": "7ae67b37_3be3c69a",
+      "revId": "f1fdf602865586919c683bb07cf4133b00c3fa36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ab2dfff3_3887198e",
         "filename": "core/java/android/service/carrier/CarrierIdentifier.java",
         "patchSetId": 4
@@ -70,6 +124,24 @@
     },
     {
       "key": {
+        "uuid": "079a3b22_81eb2a7b",
+        "filename": "core/java/android/service/carrier/CarrierIdentifier.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2018-01-06T01:29:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ab2dfff3_3887198e",
+      "revId": "f1fdf602865586919c683bb07cf4133b00c3fa36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "176077f0_6b374bed",
         "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
         "patchSetId": 4
@@ -81,6 +153,30 @@
       "writtenOn": "2018-01-04T20:30:24Z",
       "side": 1,
       "message": "this isn\u0027t symmetric with the above function which reads from the parcel. Seems like code would crash if this were null and you tried to unparcel. (Consider adding a unit test for this case?)\n\nThe standard pattern for this is to write a bit for isNull, IIRC.",
+      "range": {
+        "startLine": 179,
+        "startChar": 0,
+        "endLine": 181,
+        "endChar": 9
+      },
+      "revId": "f1fdf602865586919c683bb07cf4133b00c3fa36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "49263e60_65b4d571",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2018-01-06T01:29:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "176077f0_6b374bed",
       "range": {
         "startLine": 179,
         "startChar": 0,
