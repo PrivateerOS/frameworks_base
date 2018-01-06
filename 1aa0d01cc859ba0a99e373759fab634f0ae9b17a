@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "44f85e95_634cd867",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2018-01-06T02:09:49Z",
+      "side": 1,
+      "message": "Could also drop the finally as above, since you\u0027re catching all exceptions.",
+      "range": {
+        "startLine": 188,
+        "startChar": 12,
+        "endLine": 188,
+        "endChar": 23
+      },
+      "revId": "1aa0d01cc859ba0a99e373759fab634f0ae9b17a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
