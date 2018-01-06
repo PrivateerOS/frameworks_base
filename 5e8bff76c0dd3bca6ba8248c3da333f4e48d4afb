@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "5d59a960_dc8df640",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-01-06T02:04:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "208d21fd_ab41b011",
+      "range": {
+        "startLine": 146,
+        "startChar": 8,
+        "endLine": 147,
+        "endChar": 17
+      },
+      "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9d176a25_9894bc52",
         "filename": "core/java/android/app/SharedPreferencesImpl.java",
         "patchSetId": 1
@@ -165,6 +189,30 @@
       "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "448d7c19_9b2b0a50",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-01-06T02:04:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "99de0401_4de04bb5",
+      "range": {
+        "startLine": 162,
+        "startChar": 16,
+        "endLine": 162,
+        "endChar": 28
+      },
+      "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -284,6 +332,30 @@
       "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ee511ecf_835e8414",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-01-06T02:04:50Z",
+      "side": 1,
+      "message": "I\u0027ve reformatted a bit and added a comment for the thrown !\u003d null case.",
+      "parentUuid": "1cc6685c_c91f2f48",
+      "range": {
+        "startLine": 176,
+        "startChar": 24,
+        "endLine": 176,
+        "endChar": 47
+      },
+      "revId": "5e8bff76c0dd3bca6ba8248c3da333f4e48d4afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
