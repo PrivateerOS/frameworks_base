@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "04594a94_b7b558aa",
+        "filename": "core/java/android/service/euicc/EuiccProfileInfo.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1128278
+      },
+      "writtenOn": "2018-01-08T18:00:53Z",
+      "side": 1,
+      "message": "Platform code uses a different style for enums: prefix + static final out of annotation:\n\n    /** Profile policy rules (bit mask) */\n    @Retention(RetentionPolicy.SOURCE)\n    @IntDef(prefix \u003d \"POLICY_RULE_\", flag \u003d true, value \u003d {\n            POLICY_RULE_DO_NOT_DISABLE,\n            POLICY_RULE_DO_NOT_DELETE,\n            POLICY_RULE_DELETE_AFTER_DISABLING\n    })\n    public @interface PolicyRule {}\n\n    /** Once this profile is enabled, it cannot be disabled. */\n    public static final int POLICY_RULE_DO_NOT_DISABLE \u003d 1;\n\n    /** This profile cannot be deleted. */\n    public static final int POLICY_RULE_DO_NOT_DELETE \u003d 1 \u003c\u003c 1;\n\n    /** This profile should be deleted after being disabled. */\n    public static final int POLICY_RULE_DELETE_AFTER_DISABLING \u003d 1 \u003c\u003c 2;",
+      "range": {
+        "startLine": 40,
+        "startChar": 0,
+        "endLine": 58,
+        "endChar": 0
+      },
+      "revId": "916121b63a06d4d3e5c591e8ea710c11a0ac1772",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
