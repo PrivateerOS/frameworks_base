@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4f100389_14c44637",
+        "filename": "core/java/android/service/carrier/CarrierIdentifier.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-09T22:52:48Z",
+      "side": 1,
+      "message": "Should document what these params are as well.",
+      "range": {
+        "startLine": 69,
+        "startChar": 44,
+        "endLine": 69,
+        "endChar": 88
+      },
+      "revId": "f9cea672f4a53e65b86d2931783c0f031f1bae15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
