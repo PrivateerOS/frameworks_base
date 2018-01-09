@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6596853f_74802570",
+        "filename": "core/java/android/se/omapi/Reader.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2018-01-09T03:23:23Z",
+      "side": 1,
+      "message": "The API specification says that this method returns true if the SE is present, false otherwise. It might be better NOT to throw IllegalStateException. We might be able to say the same regarding closeSessions(), too. What application can do is just to catch the exception and ignore it anyway.",
+      "range": {
+        "startLine": 123,
+        "startChar": 22,
+        "endLine": 123,
+        "endChar": 43
+      },
+      "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
