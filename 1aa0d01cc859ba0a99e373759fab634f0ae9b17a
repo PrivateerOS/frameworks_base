@@ -46,6 +46,30 @@
       "revId": "1aa0d01cc859ba0a99e373759fab634f0ae9b17a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9e242d55_7432341e",
+        "filename": "core/java/android/app/SharedPreferencesImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-01-09T22:50:30Z",
+      "side": 1,
+      "message": "The structure came into being because I first only had the try-finally, but then thought an OOME from \"new HashMap\" should probably lead to an OOME being rethrown at getter time.\n\nI thought it more readable and future-proof to leave it that way, but then I\u0027m inconsistent with the missing finally block above, I guess.\n\nAny strong opinions? Hans? Philip?",
+      "parentUuid": "3252da91_af29665b",
+      "range": {
+        "startLine": 188,
+        "startChar": 12,
+        "endLine": 188,
+        "endChar": 23
+      },
+      "revId": "1aa0d01cc859ba0a99e373759fab634f0ae9b17a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
