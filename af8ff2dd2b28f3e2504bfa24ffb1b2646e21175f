@@ -45,6 +45,54 @@
       "revId": "af8ff2dd2b28f3e2504bfa24ffb1b2646e21175f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d1481bcb_e4036e3c",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 8220,
+      "author": {
+        "id": 1247187
+      },
+      "writtenOn": "2018-01-09T11:14:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3515b703_a59147d3",
+      "range": {
+        "startLine": 8220,
+        "startChar": 33,
+        "endLine": 8220,
+        "endChar": 36
+      },
+      "revId": "af8ff2dd2b28f3e2504bfa24ffb1b2646e21175f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "48c4d459_0b18c375",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 8220,
+      "author": {
+        "id": 1247187
+      },
+      "writtenOn": "2018-01-09T11:14:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7793a5a9_c51cc1d2",
+      "range": {
+        "startLine": 8220,
+        "startChar": 56,
+        "endLine": 8220,
+        "endChar": 73
+      },
+      "revId": "af8ff2dd2b28f3e2504bfa24ffb1b2646e21175f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

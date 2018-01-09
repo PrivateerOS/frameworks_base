@@ -591,6 +591,30 @@
     },
     {
       "key": {
+        "uuid": "71ddd0ab_d58b5035",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11228,
+      "author": {
+        "id": 1247187
+      },
+      "writtenOn": "2018-01-09T11:14:15Z",
+      "side": 1,
+      "message": "So don\u0027t need to check here? Anyway if the apnId is invalid, the provider isn\u0027t going to delete anything/crash.",
+      "parentUuid": "f9d67631_703e6368",
+      "range": {
+        "startLine": 11228,
+        "startChar": 69,
+        "endLine": 11228,
+        "endChar": 74
+      },
+      "revId": "c49d32a5a2bf9e8e24398ac2826bd3fe71e12a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a2082bc9_32442d8a",
         "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
         "patchSetId": 12
