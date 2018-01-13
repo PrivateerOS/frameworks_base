@@ -1038,13 +1038,8 @@ final class SystemServiceRegistry {
     }
 
     public static void onServiceNotFound(ServiceNotFoundException e) {
-        // We're mostly interested in tracking down long-lived core system
-        // components that might stumble if they obtain bad references; just
-        // emit a tidy log message for normal apps
-        if (android.os.Process.myUid() < android.os.Process.FIRST_APPLICATION_UID) {
-            Log.wtf(TAG, e.getMessage(), e);
-        } else {
-            Log.w(TAG, e.getMessage());
-        }
+        // TODO: Restore hard-crash behavior for system apps once this no longer breaks the
+        // Settings app in the emulator.
+        Log.w(TAG, e.getMessage());
     }
 }
