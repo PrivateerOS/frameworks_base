@@ -3511,10 +3511,74 @@ public class Intent implements Parcelable, Cloneable {
      * For more details see TelephonyIntents.ACTION_SIM_STATE_CHANGED. This is here
      * because TelephonyIntents is an internal class.
      * @hide
+     * @deprecated Use {@link #ACTION_SIM_CARD_STATE_CHANGED} or
+     * {@link #ACTION_SIM_APPLICATION_STATE_CHANGED}
      */
+    @Deprecated
     @SystemApi
     @SdkConstant(SdkConstantType.BROADCAST_INTENT_ACTION)
     public static final String ACTION_SIM_STATE_CHANGED = "android.intent.action.SIM_STATE_CHANGED";
+
+    /**
+     * Broadcast Action: The sim card state has changed.
+     * The intent will have the following extra values:</p>
+     * <dl>
+     *   <dt>ss</dt><dd>The sim state. One of:
+     *     <dl>
+     *       <dt>{@code ABSENT}</dt><dd>SIM card not found</dd>
+     *       <dt>{@code CARD_IO_ERROR}</dt><dd>SIM card IO error</dd>
+     *       <dt>{@code CARD_RESTRICTED}</dt><dd>SIM card is restricted</dd>
+     *       <dt>{@code PRESENT}</dt><dd>SIM card is present</dd>
+     *     </dl></dd>
+     *   <dt>rebroadcastOnUnlock</dt>
+     *   <dd>Boolean indicating a rebroadcast on user unlock. Optional extra, defaults to
+     *   {@code false} if not specified. </dd>
+     * </dl>
+     *
+     * <p class="note">
+     * Requires the READ_PHONE_STATE permission.
+     *
+     * <p class="note">This is a protected intent that can only be sent by the system.
+     * @hide
+     */
+    @SystemApi
+    @SdkConstant(SdkConstantType.BROADCAST_INTENT_ACTION)
+    public static final String ACTION_SIM_CARD_STATE_CHANGED =
+            "android.intent.action.SIM_CARD_STATE_CHANGED";
+
+    /**
+     * Broadcast Action: The sim application state has changed.
+     * The intent will have the following extra values:</p>
+     * <dl>
+     *   <dt>ss</dt><dd>The sim state. One of:
+     *     <dl>
+     *       <dt>{@code NOT_READY}</dt><dd>SIM card applications not ready</dd>
+     *       <dt>{@code LOCKED}</dt><dd>SIM card locked (see {@code reason})</dd>
+     *       <dt>{@code LOADED}</dt><dd>SIM card data loaded</dd>
+     *     </dl></dd>
+     *   <dt>reason</dt><dd>The reason why ss is {@code LOCKED}; null otherwise.</dd>
+     *   <dl>
+     *       <dt>{@code PIN}</dt><dd>Locked on PIN1</dd>
+     *       <dt>{@code PUK}</dt><dd>Locked on PUK1</dd>
+     *       <dt>{@code NETWORK}</dt><dd>Locked on network personalization</dd>
+     *       <dt>{@code PERM_DISABLED}</dt><dd>Permanently disabled due to PUK failures</dd>
+     *   </dl>
+     *   <dt>rebroadcastOnUnlock</dt>
+     *   <dd>Boolean indicating a rebroadcast on user unlock. Optional extra, defaults to
+     *   {@code false} if not specified. </dd>
+     * </dl>
+     *
+     * <p class="note">
+     * Requires the READ_PHONE_STATE permission.
+     *
+     * <p class="note">This is a protected intent that can only be sent
+     * by the system.
+     * @hide
+     */
+    @SystemApi
+    @SdkConstant(SdkConstantType.BROADCAST_INTENT_ACTION)
+    public static final String ACTION_SIM_APPLICATION_STATE_CHANGED =
+            "android.intent.action.SIM_APPLICATION_STATE_CHANGED";
 
     /**
      * Broadcast Action: indicate that the phone service state has changed.
