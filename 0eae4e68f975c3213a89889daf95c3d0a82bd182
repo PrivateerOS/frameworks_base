@@ -107,6 +107,24 @@
     },
     {
       "key": {
+        "uuid": "99c745ed_59eea552",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsCallSessionImplBase.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-15T22:07:12Z",
+      "side": 1,
+      "message": "There are a few types of exceptions that will cross binder and be unpacked as their original type. Let me check...\n\nYou can use UnsupportedOperationException():\nhttps://cs.corp.google.com/android/frameworks/base/core/java/android/os/Parcel.java?q\u003dParcel.java\u0026dr\u0026l\u003d1761",
+      "parentUuid": "1bf41fbe_6b7536b8",
+      "revId": "0eae4e68f975c3213a89889daf95c3d0a82bd182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e94c52b8_68837bb6",
         "filename": "telephony/java/com/android/ims/internal/ImsCallSession.java",
         "patchSetId": 3
