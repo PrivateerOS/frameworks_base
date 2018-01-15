@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "9e5bfd47_70919e61",
+        "filename": "telephony/java/android/telephony/ims/feature/compat/MMTelFeature.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-01-15T21:35:21Z",
+      "side": 1,
+      "message": "I agree, applicability comment has been removed.",
+      "parentUuid": "84ff680b_6bbe1d0c",
+      "range": {
+        "startLine": 39,
+        "startChar": 7,
+        "endLine": 39,
+        "endChar": 41
+      },
+      "revId": "0eae4e68f975c3213a89889daf95c3d0a82bd182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d5a678ff_a82e8b27",
         "filename": "telephony/java/android/telephony/ims/stub/ImsCallSessionImplBase.java",
         "patchSetId": 3
@@ -59,6 +83,24 @@
       "writtenOn": "2018-01-15T19:38:49Z",
       "side": 1,
       "message": "I can\u0027t remember... why do these not throw a NotImplemented exception?",
+      "revId": "0eae4e68f975c3213a89889daf95c3d0a82bd182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1bf41fbe_6b7536b8",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsCallSessionImplBase.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-01-15T21:35:21Z",
+      "side": 1,
+      "message": "If we use a UnsupportedOperationException, these will get re-thrown as RemoteExceptions on the Telephony side, which will cause a constant rebind retry.",
+      "parentUuid": "d5a678ff_a82e8b27",
       "revId": "0eae4e68f975c3213a89889daf95c3d0a82bd182",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
