@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "12c05f23_5f736473",
+        "filename": "telephony/java/android/telephony/ims/ImsCallSessionListener.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-15T19:38:49Z",
+      "side": 1,
+      "message": "Sanity check: I don\u0027t understand what this means, but if this is meaningful to someone who understands telecom (I don\u0027t) then we\u0027re all good.",
+      "range": {
+        "startLine": 220,
+        "startChar": 39,
+        "endLine": 220,
+        "endChar": 73
+      },
+      "revId": "0eae4e68f975c3213a89889daf95c3d0a82bd182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "84ff680b_6bbe1d0c",
+        "filename": "telephony/java/android/telephony/ims/feature/compat/MMTelFeature.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-15T19:38:49Z",
+      "side": 1,
+      "message": "Strange to say \"use other methods\" and then provide a caveat. Are other methods not always applicable? If not, when? It\u0027s also interesting that this comment is discussing the retval of ImsCallSession. Perhaps there should be some helpful description at the top of the ImsCallSession class that says \"look but don\u0027t touch\" in lieu of this admonishment here?",
+      "range": {
+        "startLine": 39,
+        "startChar": 7,
+        "endLine": 39,
+        "endChar": 41
+      },
+      "revId": "0eae4e68f975c3213a89889daf95c3d0a82bd182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d5a678ff_a82e8b27",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsCallSessionImplBase.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-15T19:38:49Z",
+      "side": 1,
+      "message": "I can\u0027t remember... why do these not throw a NotImplemented exception?",
+      "revId": "0eae4e68f975c3213a89889daf95c3d0a82bd182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e94c52b8_68837bb6",
+        "filename": "telephony/java/com/android/ims/internal/ImsCallSession.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 995,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-15T19:38:49Z",
+      "side": 1,
+      "message": "Is the removed exception now covered via the callbacks? If so, that\u0027s super swanky.",
+      "revId": "0eae4e68f975c3213a89889daf95c3d0a82bd182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
