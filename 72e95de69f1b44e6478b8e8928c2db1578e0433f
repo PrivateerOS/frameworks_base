@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e4441e3d_4d7d74e8",
+        "filename": "core/java/android/app/ProfilerInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-01-15T22:03:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "698f2b75_df129b7a",
+      "range": {
+        "startLine": 59,
+        "startChar": 41,
+        "endLine": 59,
+        "endChar": 47
+      },
+      "revId": "72e95de69f1b44e6478b8e8928c2db1578e0433f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3134bca6_d44d02a0",
         "filename": "core/java/android/app/ProfilerInfo.java",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2018-01-15T13:06:43Z",
       "side": 1,
       "message": "attachAgentAtBind or similar (see other comment)",
+      "range": {
+        "startLine": 64,
+        "startChar": 25,
+        "endLine": 64,
+        "endChar": 44
+      },
+      "revId": "72e95de69f1b44e6478b8e8928c2db1578e0433f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c1491b40_acdf4a88",
+        "filename": "core/java/android/app/ProfilerInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-01-15T22:03:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3134bca6_d44d02a0",
       "range": {
         "startLine": 64,
         "startChar": 25,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "8d1c71ca_215bac6b",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerShellCommand.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-01-15T22:03:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c212bed_450525ca",
+      "range": {
+        "startLine": 117,
+        "startChar": 20,
+        "endLine": 117,
+        "endChar": 40
+      },
+      "revId": "72e95de69f1b44e6478b8e8928c2db1578e0433f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0b712025_efa8f866",
         "filename": "services/core/java/com/android/server/am/ActivityManagerShellCommand.java",
         "patchSetId": 2
@@ -82,6 +154,30 @@
       "writtenOn": "2018-01-15T13:06:43Z",
       "side": 1,
       "message": "so only one of these two are allowed ? you should throw an exception if they\u0027re both specified in that case, otherwise you get unexpected behaviour because mAgent is overwritten.",
+      "range": {
+        "startLine": 298,
+        "startChar": 11,
+        "endLine": 303,
+        "endChar": 48
+      },
+      "revId": "72e95de69f1b44e6478b8e8928c2db1578e0433f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "00a51142_79bad51f",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerShellCommand.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-01-15T22:03:49Z",
+      "side": 1,
+      "message": "We only have one field to store, and I don\u0027t think it\u0027s super meaningful to support both at the same time.\n\nDone",
+      "parentUuid": "0b712025_efa8f866",
       "range": {
         "startLine": 298,
         "startChar": 11,
