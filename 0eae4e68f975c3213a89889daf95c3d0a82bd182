@@ -125,6 +125,24 @@
     },
     {
       "key": {
+        "uuid": "9de21b72_bdcc82a4",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsCallSessionImplBase.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-01-15T22:18:31Z",
+      "side": 1,
+      "message": "sure, will do in follow up CL, that would be a larger refactor on the Telephony side to anticipate that type of exception.",
+      "parentUuid": "99c745ed_59eea552",
+      "revId": "0eae4e68f975c3213a89889daf95c3d0a82bd182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e94c52b8_68837bb6",
         "filename": "telephony/java/com/android/ims/internal/ImsCallSession.java",
         "patchSetId": 3
