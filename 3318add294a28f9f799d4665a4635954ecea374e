@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a4ace3b2_9b97b3bb",
+        "filename": "cmds/app_process/app_main.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 351,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2018-01-15T11:02:09Z",
+      "side": 1,
+      "message": "Please add a comment here that explains why we\u0027re setting this to SIG_IGN (basically, some of the explanation from your bug).",
+      "range": {
+        "startLine": 351,
+        "startChar": 8,
+        "endLine": 351,
+        "endChar": 32
+      },
+      "revId": "3318add294a28f9f799d4665a4635954ecea374e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
