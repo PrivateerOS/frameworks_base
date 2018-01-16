@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "151140bd_0077a692",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3574,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2018-01-16T18:52:34Z",
+      "side": 1,
+      "message": "no need to wrap here",
+      "range": {
+        "startLine": 3574,
+        "startChar": 67,
+        "endLine": 3574,
+        "endChar": 71
+      },
+      "revId": "b76db6fca4238a0b999cfeb630f56c4f55a043e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5cc1a1a0_3dbf417d",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2086,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2018-01-16T18:52:34Z",
+      "side": 1,
+      "message": "Will we get SIM_STATE_PRESENT?  it is not listed in the comment.",
+      "range": {
+        "startLine": 2086,
+        "startChar": 15,
+        "endLine": 2086,
+        "endChar": 26
+      },
+      "revId": "b76db6fca4238a0b999cfeb630f56c4f55a043e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "050ff502_a67261dd",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2086,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2018-01-16T18:52:34Z",
+      "side": 1,
+      "message": "Do we want to make this method deprecated? My understanding is that users should use getSimCardState() and getSimApplicationState(), the reason that we still keep this method is only for backward compatibility.",
+      "range": {
+        "startLine": 2086,
+        "startChar": 15,
+        "endLine": 2086,
+        "endChar": 26
+      },
+      "revId": "b76db6fca4238a0b999cfeb630f56c4f55a043e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b57e9ff_4ed7a1e1",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2088,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2018-01-16T18:52:34Z",
+      "side": 1,
+      "message": "In current implementation, SIM_STATE_LOADED should never be returned because in IccCardProxy, \"LOADED\" is broadcast but never stored in mExternalState",
+      "range": {
+        "startLine": 2088,
+        "startChar": 24,
+        "endLine": 2088,
+        "endChar": 40
+      },
+      "revId": "b76db6fca4238a0b999cfeb630f56c4f55a043e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9bbb4d62_fa0b6bd4",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2150,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2018-01-16T18:52:34Z",
+      "side": 1,
+      "message": "LOADED will not be returned",
+      "range": {
+        "startLine": 2150,
+        "startChar": 13,
+        "endLine": 2150,
+        "endChar": 29
+      },
+      "revId": "b76db6fca4238a0b999cfeb630f56c4f55a043e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ca38a419_3ed84c30",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2165,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2018-01-16T18:52:34Z",
+      "side": 1,
+      "message": "If you are trying to make the returned result of this method the same as the broadcast, then we should not return SIM_STATE_PIN_REQUIRED, SIM_STATE_PUK_REQUIRED, SIM_STATE_NETWORK_LOCKED and SIM_STATE_PERM_DISABLED, because we will broadcast LOCKED for all those states.",
+      "range": {
+        "startLine": 2165,
+        "startChar": 32,
+        "endLine": 2165,
+        "endChar": 38
+      },
+      "revId": "b76db6fca4238a0b999cfeb630f56c4f55a043e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f4c85839_2613f8cc",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2190,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2018-01-16T18:52:34Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 2190,
+        "startChar": 24,
+        "endLine": 2190,
+        "endChar": 40
+      },
+      "revId": "b76db6fca4238a0b999cfeb630f56c4f55a043e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbb8c199_7c226ee9",
+        "filename": "telephony/java/com/android/internal/telephony/IccCardConstants.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2018-01-16T18:52:34Z",
+      "side": 1,
+      "message": "Why not add \"PRESENT\" into the enum?",
+      "range": {
+        "startLine": 79,
+        "startChar": 8,
+        "endLine": 79,
+        "endChar": 14
+      },
+      "revId": "b76db6fca4238a0b999cfeb630f56c4f55a043e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
