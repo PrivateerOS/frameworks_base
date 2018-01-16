@@ -2564,6 +2564,35 @@ public final class Telephony {
         public static final Uri CONTENT_URI = Uri.parse("content://telephony/carriers");
 
         /**
+         * The URL to be called from DevicePolicyManagerService, the only URL to manipulate
+         * DPC-owned APNs.
+         * @hide
+         */
+        public static final Uri DPC_URI = Uri.parse("content://telephony/carriers/dpc");
+
+        /**
+         * The URL to be called from Telephony to query APNs. When DPC-owned APNs are enforced,
+         * this URL returns DPC-owned APNs and APNs from other sources otherwise.
+         * @hide
+         */
+        public static final Uri FILTERED_URI = Uri.parse("content://telephony/carriers/filtered");
+
+        /**
+         * The URL to be called from DevicePolicyManagerService or Telephony to enforce DPC-owned
+         * APNs or query if DPC-owned APNs are enforced.
+         * @hide
+         */
+        public static final Uri ENFORCE_MANAGED_URI = Uri.parse(
+                "content://telephony/carriers/enforce_managed");
+
+        /**
+         * The column name to be put in the input or output cursor of ENFORCE_MANAGED_URI, the data
+         * in this column indicates whether DPC-owned APNs are enforced.
+         * @hide
+         */
+        public static final String ENFORCE_KEY = "enforced";
+
+        /**
          * The default sort order for this table.
          */
         public static final String DEFAULT_SORT_ORDER = "name ASC";
