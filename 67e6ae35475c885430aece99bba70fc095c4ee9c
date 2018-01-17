@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e7e9e47c_b117f668",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2018-01-17T20:08:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6d419013_ff47e6a2",
+      "range": {
+        "startLine": 177,
+        "startChar": 19,
+        "endLine": 177,
+        "endChar": 37
+      },
+      "revId": "67e6ae35475c885430aece99bba70fc095c4ee9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4208957b_b5635b52",
         "filename": "telephony/java/android/telephony/NetworkService.java",
         "patchSetId": 6
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "4b97463e_ccce3d79",
+        "filename": "telephony/java/android/telephony/NetworkService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2018-01-17T20:08:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4208957b_b5635b52",
+      "range": {
+        "startLine": 55,
+        "startChar": 3,
+        "endLine": 55,
+        "endChar": 68
+      },
+      "revId": "67e6ae35475c885430aece99bba70fc095c4ee9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d818b37a_a0926ba9",
         "filename": "telephony/java/android/telephony/NetworkService.java",
         "patchSetId": 6
@@ -59,6 +107,30 @@
       "writtenOn": "2018-01-15T22:51:24Z",
       "side": 1,
       "message": "nit",
+      "range": {
+        "startLine": 290,
+        "startChar": 0,
+        "endLine": 290,
+        "endChar": 8
+      },
+      "revId": "67e6ae35475c885430aece99bba70fc095c4ee9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a88d880_c80c69e8",
+        "filename": "telephony/java/android/telephony/NetworkService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2018-01-17T20:08:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d818b37a_a0926ba9",
       "range": {
         "startLine": 290,
         "startChar": 0,
@@ -105,6 +177,30 @@
       "writtenOn": "2018-01-15T22:51:24Z",
       "side": 1,
       "message": "this is somewhat confusing. Suggest some wordsmithing.\n\nThis callback is used to provide asynchronous feedback from NetworkService objects. Callers to a NetworkService should register a NetworkServiceCallback to return results and status for requests made to the service.\n\nEach request should be made with a unique NetworkServiceCallback instance.\n\n\n... or something.",
+      "range": {
+        "startLine": 29,
+        "startChar": 29,
+        "endLine": 30,
+        "endChar": 11
+      },
+      "revId": "67e6ae35475c885430aece99bba70fc095c4ee9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1ab2bde3_587239de",
+        "filename": "telephony/java/android/telephony/NetworkServiceCallback.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2018-01-17T20:08:49Z",
+      "side": 1,
+      "message": "Actually the previous description is not only confusing but also wrong.\n\nUpdated it.",
+      "parentUuid": "9811db9e_0b8a3601",
       "range": {
         "startLine": 29,
         "startChar": 29,
