@@ -22,6 +22,30 @@
       "revId": "b8407e83a49b82311d3b02f6111cb02d6a8191de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5db8d793_69045c09",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2018-01-17T09:36:12Z",
+      "side": 1,
+      "message": "That causes a reboot loop, since it\u0027s not requestable.  :(",
+      "parentUuid": "1d57cfcc_fc9c84d5",
+      "range": {
+        "startLine": 278,
+        "startChar": 41,
+        "endLine": 278,
+        "endChar": 42
+      },
+      "revId": "b8407e83a49b82311d3b02f6111cb02d6a8191de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
