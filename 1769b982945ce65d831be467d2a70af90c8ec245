@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "34b9a024_5b3e3c4b",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3526,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2018-01-18T08:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "274dba47_a353aecf",
+      "range": {
+        "startLine": 3526,
+        "startChar": 13,
+        "endLine": 3526,
+        "endChar": 15
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e5f88668_7d75405a",
         "filename": "core/java/android/content/Intent.java",
         "patchSetId": 3
@@ -72,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "028b62ed_ad7c89c2",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3528,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2018-01-18T08:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e5f88668_7d75405a",
+      "range": {
+        "startLine": 3528,
+        "startChar": 24,
+        "endLine": 3528,
+        "endChar": 30
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cc151550_48515313",
         "filename": "core/java/android/content/Intent.java",
         "patchSetId": 3
@@ -92,6 +140,30 @@
       "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "befdfb70_48a599fd",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3533,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2018-01-18T08:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cc151550_48515313",
+      "range": {
+        "startLine": 3533,
+        "startChar": 13,
+        "endLine": 3533,
+        "endChar": 32
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -165,6 +237,30 @@
     },
     {
       "key": {
+        "uuid": "eac7061b_a58b1e74",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3539,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2018-01-18T08:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1b6ba506_70cff87c",
+      "range": {
+        "startLine": 3539,
+        "startChar": 20,
+        "endLine": 3539,
+        "endChar": 36
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "10e55fbe_391f215e",
         "filename": "core/java/android/content/Intent.java",
         "patchSetId": 3
@@ -188,6 +284,30 @@
     },
     {
       "key": {
+        "uuid": "a210511f_4cbc505c",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3569,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2018-01-18T08:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "10e55fbe_391f215e",
+      "range": {
+        "startLine": 3552,
+        "startChar": 4,
+        "endLine": 3569,
+        "endChar": 12
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8ad553aa_390802ee",
         "filename": "core/java/android/content/Intent.java",
         "patchSetId": 3
@@ -208,6 +328,30 @@
       "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c49e88a3_bc99dd2c",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3572,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2018-01-18T08:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8ad553aa_390802ee",
+      "range": {
+        "startLine": 3572,
+        "startChar": 20,
+        "endLine": 3572,
+        "endChar": 36
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
