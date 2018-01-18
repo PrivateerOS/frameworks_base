@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a9a5e702_f057e605",
+        "filename": "core/java/android/se/omapi/Channel.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-18T17:43:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc248cb8_75a8457f",
+      "range": {
+        "startLine": 62,
+        "startChar": 5,
+        "endLine": 62,
+        "endChar": 7
+      },
+      "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "764efa04_0ea30261",
         "filename": "core/java/android/se/omapi/Channel.java",
         "patchSetId": 7
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "6de6ccae_323c9f09",
+        "filename": "core/java/android/se/omapi/Channel.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-18T17:43:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "764efa04_0ea30261",
+      "range": {
+        "startLine": 66,
+        "startChar": 11,
+        "endLine": 66,
+        "endChar": 79
+      },
+      "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "00e58677_5f50c15f",
         "filename": "core/java/android/se/omapi/Channel.java",
         "patchSetId": 7
@@ -68,6 +116,30 @@
       "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b8b94c5e_cbe35502",
+        "filename": "core/java/android/se/omapi/Channel.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-18T17:43:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "00e58677_5f50c15f",
+      "range": {
+        "startLine": 75,
+        "startChar": 16,
+        "endLine": 77,
+        "endChar": 17
+      },
+      "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +189,30 @@
     },
     {
       "key": {
+        "uuid": "2b4d55da_53e97661",
+        "filename": "core/java/android/se/omapi/Channel.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-18T17:43:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3aa943a1_3c790ecc",
+      "range": {
+        "startLine": 198,
+        "startChar": 11,
+        "endLine": 198,
+        "endChar": 31
+      },
+      "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2c5e958e_1be38e13",
         "filename": "core/java/android/se/omapi/Reader.java",
         "patchSetId": 7
@@ -140,6 +236,30 @@
     },
     {
       "key": {
+        "uuid": "edac26e8_4adac520",
+        "filename": "core/java/android/se/omapi/Reader.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-18T17:43:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c5e958e_1be38e13",
+      "range": {
+        "startLine": 50,
+        "startChar": 22,
+        "endLine": 50,
+        "endChar": 33
+      },
+      "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c2c87e68_317d74ee",
         "filename": "core/java/android/se/omapi/Reader.java",
         "patchSetId": 7
@@ -154,6 +274,24 @@
       "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "09af47cb_6411ce35",
+        "filename": "core/java/android/se/omapi/Reader.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-18T17:43:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c2c87e68_317d74ee",
+      "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
