@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8bc90746_a30c9db2",
+        "filename": "telecomm/java/android/telecom/Call.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1243,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T03:30:16Z",
+      "side": 1,
+      "message": "I presume not all calls and carriers will support call deflection, correct?\nIf so, we should add CAPABILITY_DEFLECT above so that the ConnectionService can declare whether deflect is supported for a call.  Would need the corresponding value in the Connection class as well.",
+      "range": {
+        "startLine": 1243,
+        "startChar": 16,
+        "endLine": 1243,
+        "endChar": 23
+      },
+      "revId": "c77f0de422701f901cbce3c67a35c023d1566b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db17bec2_96450dc4",
+        "filename": "telecomm/java/android/telecom/Call.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1243,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T03:30:16Z",
+      "side": 1,
+      "message": "Uri address",
+      "range": {
+        "startLine": 1243,
+        "startChar": 24,
+        "endLine": 1243,
+        "endChar": 37
+      },
+      "revId": "c77f0de422701f901cbce3c67a35c023d1566b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "efab8560_e89a078a",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2751,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T03:30:16Z",
+      "side": 1,
+      "message": "Uri address",
+      "range": {
+        "startLine": 2751,
+        "startChar": 26,
+        "endLine": 2751,
+        "endChar": 39
+      },
+      "revId": "c77f0de422701f901cbce3c67a35c023d1566b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4cbb36e2_7fa507e1",
+        "filename": "telecomm/java/android/telecom/ConnectionService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T03:30:16Z",
+      "side": 1,
+      "message": "Uri address",
+      "range": {
+        "startLine": 343,
+        "startChar": 43,
+        "endLine": 343,
+        "endChar": 56
+      },
+      "revId": "c77f0de422701f901cbce3c67a35c023d1566b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "61b961f2_34e44688",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsCallSessionImplBase.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T03:30:16Z",
+      "side": 1,
+      "message": "Uri deflectAddress",
+      "range": {
+        "startLine": 190,
+        "startChar": 24,
+        "endLine": 190,
+        "endChar": 44
+      },
+      "revId": "c77f0de422701f901cbce3c67a35c023d1566b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "57a195a0_8b956fbb",
+        "filename": "telephony/java/com/android/ims/internal/IImsCallSession.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T03:30:16Z",
+      "side": 1,
+      "message": "Uri address",
+      "range": {
+        "startLine": 142,
+        "startChar": 17,
+        "endLine": 142,
+        "endChar": 37
+      },
+      "revId": "c77f0de422701f901cbce3c67a35c023d1566b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a4fadff5_84d69d20",
+        "filename": "telephony/java/com/android/ims/internal/ImsCallSession.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 750,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T03:30:16Z",
+      "side": 1,
+      "message": "Uri address",
+      "range": {
+        "startLine": 750,
+        "startChar": 24,
+        "endLine": 750,
+        "endChar": 37
+      },
+      "revId": "c77f0de422701f901cbce3c67a35c023d1566b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
