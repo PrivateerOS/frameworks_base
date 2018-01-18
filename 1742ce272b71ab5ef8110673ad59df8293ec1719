@@ -22,6 +22,30 @@
       "revId": "1742ce272b71ab5ef8110673ad59df8293ec1719",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fcafa85d_6c48e0d2",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3882,
+      "author": {
+        "id": 1059815
+      },
+      "writtenOn": "2018-01-18T13:30:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fd54d058_286e3515",
+      "range": {
+        "startLine": 3880,
+        "startChar": 0,
+        "endLine": 3882,
+        "endChar": 13
+      },
+      "revId": "1742ce272b71ab5ef8110673ad59df8293ec1719",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
