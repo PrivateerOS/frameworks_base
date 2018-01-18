@@ -17,8 +17,10 @@
 package com.android.captiveportallogin;
 
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.app.LoadedApk;
 import android.content.Context;
+import android.content.DialogInterface;
 import android.content.Intent;
 import android.graphics.Bitmap;
 import android.net.CaptivePortal;
@@ -30,6 +32,7 @@ import android.net.NetworkInfo;
 import android.net.NetworkRequest;
 import android.net.Proxy;
 import android.net.Uri;
+import android.net.http.SslCertificate;
 import android.net.http.SslError;
 import android.os.Build;
 import android.os.Bundle;
@@ -37,8 +40,9 @@ import android.provider.Settings;
 import android.support.v4.widget.SwipeRefreshLayout;
 import android.util.ArrayMap;
 import android.util.Log;
-import android.util.TypedValue;
 import android.util.SparseArray;
+import android.util.TypedValue;
+import android.view.LayoutInflater;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
@@ -46,8 +50,8 @@ import android.webkit.SslErrorHandler;
 import android.webkit.WebChromeClient;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
-import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.LinearLayout;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 
@@ -206,15 +210,19 @@ public class CaptivePortalLoginActivity extends Activity {
         switch (result) {
             case DISMISSED:
                 mCaptivePortal.reportCaptivePortalDismissed();
+                moveTaskToBack(true);
                 break;
             case UNWANTED:
                 mCaptivePortal.ignoreNetwork();
+                finishAndRemoveTask();
                 break;
             case WANTED_AS_IS:
                 mCaptivePortal.useNetwork();
+                finishAndRemoveTask();
                 break;
+            default:
+                finishAndRemoveTask();
         }
-        finishAndRemoveTask();
     }
 
     @Override
@@ -259,6 +267,13 @@ public class CaptivePortalLoginActivity extends Activity {
 
     @Override
     public void onDestroy() {
+        final WebView webview = (WebView) findViewById(R.id.webview);
+        if (webview != null) {
+            webview.stopLoading();
+            webview.setWebViewClient(null);
+            webview.setWebChromeClient(null);
+            webview.destroy();
+        }
         super.onDestroy();
         if (mNetworkCallback != null) {
             // mNetworkCallback is not null if mUrl is not null.
@@ -372,6 +387,11 @@ public class CaptivePortalLoginActivity extends Activity {
             return mPagesLoaded > 1;
         }
 
+        private WebView mSslView;
+        private SslErrorHandler mSslHandler;
+        private SslError mSslError;
+        private View mCertificateView;
+
         @Override
         public void onPageStarted(WebView view, String urlString, Bitmap favicon) {
             if (urlString.contains(mBrowserBailOutToken)) {
@@ -435,19 +455,13 @@ public class CaptivePortalLoginActivity extends Activity {
 
         @Override
         public void onReceivedSslError(WebView view, SslErrorHandler handler, SslError error) {
-            final URL url = makeURL(error.getUrl());
-            final String host = host(url);
-            Log.d(TAG, String.format("SSL error: %s, url: %s, certificate: %s",
-                    sslErrorName(error), sanitizeURL(url), error.getCertificate()));
-            if (url == null || !Objects.equals(host, mHostname)) {
-                // Ignore ssl errors for resources coming from a different hostname than the page
-                // that we are currently loading, and only cancel the request.
-                handler.cancel();
-                return;
-            }
-            logMetricsEvent(MetricsEvent.CAPTIVE_PORTAL_LOGIN_ACTIVITY_SSL_ERROR);
-            final String sslErrorPage = makeSslErrorPage();
-            view.loadDataWithBaseURL(INTERNAL_ASSETS, sslErrorPage, "text/HTML", "UTF-8", null);
+            mSslView = view;
+            mSslHandler = handler;
+            mSslError = error;
+
+            mCertificateView = null;
+
+            showSslAlertDialog();
         }
 
         private String makeSslErrorPage() {
@@ -510,6 +524,99 @@ public class CaptivePortalLoginActivity extends Activity {
             }
             return false;
         }
+
+        private void showSslAlertDialog() {
+            final LayoutInflater factory = LayoutInflater.from(CaptivePortalLoginActivity.this);
+            final View sslWarningView = factory.inflate(R.layout.ssl_warning, null);
+
+            // Set error message type
+            setViewErrorMessageType(sslWarningView);
+
+            // Set Security certificate
+            setViewSecurityCertificate(sslWarningView);
+
+            // Set Page info
+            setViewPageInfo(mSslError.getUrl(), sslWarningView);
+            AlertDialog sslAlertDialog = new AlertDialog.Builder(CaptivePortalLoginActivity.this)
+                    .setTitle(R.string.security_warning)
+                    .setView(sslWarningView)
+                    .setPositiveButton(R.string.ok,
+                            new DialogInterface.OnClickListener() {
+                                public void onClick(DialogInterface dialog,
+                                        int whichButton) {
+                                    dialog.cancel();
+                                }
+                            })
+                    .setNegativeButton(R.string.cancel,
+                            new DialogInterface.OnClickListener() {
+                                @Override
+                                public void onClick(DialogInterface dialog,
+                                        int whichButton) {
+                                    finishAndRemoveTask();
+                                }
+                            })
+                    .setOnCancelListener(
+                            new DialogInterface.OnCancelListener() {
+                                @Override
+                                public void onCancel(DialogInterface dialog) {
+                                    mSslHandler.cancel();
+                                    final String html = makeSslErrorPage();
+                                    mSslView.loadDataWithBaseURL(INTERNAL_ASSETS, html,
+                                            "text/HTML", "UTF-8", null);
+                                }
+                            }).create();
+            sslAlertDialog.show();
+        }
+
+        private void setViewErrorMessageType(View sslWarningView) {
+            TextView textView = sslWarningView.findViewById(R.id.ssl_error_type);
+            textView.setText(sslErrorName(mSslError));
+            textView.setOnClickListener(new View.OnClickListener() {
+                public void onClick(View v) {
+                    showCertificateView();
+                }
+            });
+        }
+
+        private void setViewSecurityCertificate(View sslWarningView) {
+            SslCertificate cert = mSslError.getCertificate();
+            if (cert == null) {
+                if (DBG) Log.e(TAG, "Certificate is null");
+                return;
+            }
+
+            View certificateView = cert.inflateCertificateView(CaptivePortalLoginActivity.this);
+            final LinearLayout placeholder = (LinearLayout)certificateView
+                    .findViewById(com.android.internal.R.id.placeholder);
+            LayoutInflater factory = LayoutInflater.from(CaptivePortalLoginActivity.this);
+
+            TextView textView = (TextView)factory.inflate(
+                    R.layout.ssl_error_msg, placeholder, false);
+            textView.setText(sslErrorMessage(mSslError));
+            placeholder.addView(textView);
+
+            LinearLayout certificateLayout = sslWarningView.findViewById(R.id.certificate_layout);
+            certificateView.setVisibility(View.GONE);
+            certificateLayout.addView(certificateView);
+            mCertificateView = certificateView;
+        }
+
+        private void showCertificateView() {
+            if (mCertificateView != null) {
+                mCertificateView.setVisibility(mCertificateView.getVisibility() == View.GONE
+                        ? View.VISIBLE : View.GONE);
+            } else {
+                if (DBG) Log.e(TAG, "Certificate is null");
+            }
+        }
+
+        void setViewPageInfo(final String urlOnError, View sslWarningView) {
+            String url = urlOnError == null ? "" : urlOnError;
+            String title = mSslView.getTitle() == null ? "" : mSslView.getTitle();
+
+            ((TextView)sslWarningView.findViewById(R.id.title)).setText(title);
+            ((TextView)sslWarningView.findViewById(R.id.address)).setText(url);
+        }
     }
 
     private class MyWebChromeClient extends WebChromeClient {
@@ -564,5 +671,19 @@ public class CaptivePortalLoginActivity extends Activity {
 
     private static String sslErrorName(SslError error) {
         return SSL_ERRORS.get(error.getPrimaryError(), "UNKNOWN");
+    }
+
+    private static final SparseArray<Integer> SSL_ERROR_MSGS = new SparseArray<>();
+    static {
+        SSL_ERROR_MSGS.put(SslError.SSL_NOTYETVALID,  R.string.ssl_not_yet_valid);
+        SSL_ERROR_MSGS.put(SslError.SSL_EXPIRED,      R.string.ssl_expired);
+        SSL_ERROR_MSGS.put(SslError.SSL_IDMISMATCH,   R.string.ssl_mismatch);
+        SSL_ERROR_MSGS.put(SslError.SSL_UNTRUSTED,    R.string.ssl_untrusted);
+        SSL_ERROR_MSGS.put(SslError.SSL_DATE_INVALID, R.string.ssl_date_invalid);
+        SSL_ERROR_MSGS.put(SslError.SSL_INVALID,      R.string.ssl_invalid);
+    }
+
+    private static Integer sslErrorMessage(SslError error) {
+        return SSL_ERROR_MSGS.get(error.getPrimaryError(), R.string.ssl_unknown);
     }
 }
