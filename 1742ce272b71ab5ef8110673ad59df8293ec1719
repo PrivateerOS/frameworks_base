@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fd54d058_286e3515",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3882,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2018-01-18T11:33:57Z",
+      "side": 1,
+      "message": "Add a comment,",
+      "range": {
+        "startLine": 3880,
+        "startChar": 0,
+        "endLine": 3882,
+        "endChar": 13
+      },
+      "revId": "1742ce272b71ab5ef8110673ad59df8293ec1719",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
