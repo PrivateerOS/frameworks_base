@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "274dba47_a353aecf",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3526,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2018-01-18T06:47:59Z",
+      "side": 1,
+      "message": "Should the extras be defined in TelephonyManager? Or this file itself?\n\nThe data type is String, but I think I can reuse TelephonyManager constants instead (which are ints).",
+      "parentUuid": "8c575c5b_170abc5a",
+      "range": {
+        "startLine": 3526,
+        "startChar": 13,
+        "endLine": 3526,
+        "endChar": 15
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e5f88668_7d75405a",
         "filename": "core/java/android/content/Intent.java",
         "patchSetId": 3
@@ -82,6 +106,30 @@
       "writtenOn": "2018-01-18T02:52:51Z",
       "side": 1,
       "message": "Just want to clarify, this is set to TRUE if the intent is a rebroadcast due to the user unlocking the phone?",
+      "range": {
+        "startLine": 3534,
+        "startChar": 21,
+        "endLine": 3534,
+        "endChar": 45
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bef364a0_3e80ed94",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3534,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2018-01-18T06:47:59Z",
+      "side": 1,
+      "message": "Yes.",
+      "parentUuid": "517978e1_0ac7a0b9",
       "range": {
         "startLine": 3534,
         "startChar": 21,
