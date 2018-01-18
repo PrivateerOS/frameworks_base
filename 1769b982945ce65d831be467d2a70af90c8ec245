@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8c575c5b_170abc5a",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3526,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T02:52:51Z",
+      "side": 1,
+      "message": "Lets define @SystemAPI constants in TelephonyManager for these and other values.\nE.g.\nEXTRA_SIM_STATE \u003d \"android.telephony.extra.SIM_STATE\"\nAlso make it clear what the data type is; I\u0027m assuming its int?",
+      "range": {
+        "startLine": 3526,
+        "startChar": 13,
+        "endLine": 3526,
+        "endChar": 15
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5f88668_7d75405a",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3528,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T02:52:51Z",
+      "side": 1,
+      "message": "Same with these; needs @System API constants defined somewhere.",
+      "range": {
+        "startLine": 3528,
+        "startChar": 24,
+        "endLine": 3528,
+        "endChar": 30
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc151550_48515313",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3533,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T02:52:51Z",
+      "side": 1,
+      "message": "Again, well defined extra key is needed here.",
+      "range": {
+        "startLine": 3533,
+        "startChar": 13,
+        "endLine": 3533,
+        "endChar": 32
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "517978e1_0ac7a0b9",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3534,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T02:52:51Z",
+      "side": 1,
+      "message": "Just want to clarify, this is set to TRUE if the intent is a rebroadcast due to the user unlocking the phone?",
+      "range": {
+        "startLine": 3534,
+        "startChar": 21,
+        "endLine": 3534,
+        "endChar": 45
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b6ba506_70cff87c",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3539,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T02:52:51Z",
+      "side": 1,
+      "message": "For an @SystemAPI we need an actual system permission.  READ_PRIVILEGED_PHONE_STATE perhaps?",
+      "range": {
+        "startLine": 3539,
+        "startChar": 20,
+        "endLine": 3539,
+        "endChar": 36
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "10e55fbe_391f215e",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3569,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T02:52:51Z",
+      "side": 1,
+      "message": "Same comment about the extra keys and values.  Unless the existing TelephonyManager values are applicable?",
+      "range": {
+        "startLine": 3552,
+        "startChar": 4,
+        "endLine": 3569,
+        "endChar": 12
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8ad553aa_390802ee",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3572,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-18T02:52:51Z",
+      "side": 1,
+      "message": "Again, permission requirement should be READ_PRIVILEGED_PHONE_STATE",
+      "range": {
+        "startLine": 3572,
+        "startChar": 20,
+        "endLine": 3572,
+        "endChar": 36
+      },
+      "revId": "1769b982945ce65d831be467d2a70af90c8ec245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
