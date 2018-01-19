@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e95231cc_d32c8fe7",
+        "filename": "telephony/java/android/telephony/euicc/EuiccManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2018-01-19T18:51:23Z",
+      "side": 1,
+      "message": "removed.",
+      "parentUuid": "9fbdc50d_a376a062",
+      "range": {
+        "startLine": 277,
+        "startChar": 8,
+        "endLine": 277,
+        "endChar": 68
+      },
+      "revId": "0220da0880b397de59d3ba30bd4566067999606e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e507e965_1f89f278",
         "filename": "telephony/java/android/telephony/euicc/EuiccManager.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "0220da0880b397de59d3ba30bd4566067999606e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb5d6b86_310f3a3b",
+        "filename": "telephony/java/android/telephony/euicc/EuiccManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1248840
+      },
+      "writtenOn": "2018-01-19T18:51:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e507e965_1f89f278",
+      "range": {
+        "startLine": 305,
+        "startChar": 8,
+        "endLine": 305,
+        "endChar": 31
+      },
+      "revId": "0220da0880b397de59d3ba30bd4566067999606e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
