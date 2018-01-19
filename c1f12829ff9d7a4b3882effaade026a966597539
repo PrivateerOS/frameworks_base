@@ -365,6 +365,30 @@
     },
     {
       "key": {
+        "uuid": "0b8f6f9a_85ee8722",
+        "filename": "core/java/android/se/omapi/SEService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-19T22:02:13Z",
+      "side": 1,
+      "message": "As per OMAPI Spec:\nClass (or interface): SEService:CallBack\n\nI guess, we can change if there is strong preference?",
+      "parentUuid": "da8e4f1d_cf9fa3ea",
+      "range": {
+        "startLine": 82,
+        "startChar": 21,
+        "endLine": 82,
+        "endChar": 29
+      },
+      "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "552e87ae_569d399e",
         "filename": "core/java/android/se/omapi/SEService.java",
         "patchSetId": 7
@@ -385,6 +409,30 @@
       "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bcefb80e_34855f9e",
+        "filename": "core/java/android/se/omapi/SEService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-19T22:02:13Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "552e87ae_569d399e",
+      "range": {
+        "startLine": 205,
+        "startChar": 29,
+        "endLine": 205,
+        "endChar": 45
+      },
+      "revId": "c1f12829ff9d7a4b3882effaade026a966597539",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
