@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dfad4f13_25a64deb",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2098,
+      "author": {
+        "id": 1019829
+      },
+      "writtenOn": "2018-01-19T06:31:23Z",
+      "side": 1,
+      "message": "Does this API returns SIM application state ? if yes, why the LOADED is being mapped to READY ?\n\n\nI see in below change SIM state LOADED sent but READY is \n modified to NOT_READY whereas here LOADED is modified to READY.\nThese two changes are returning different SIM app state values to clients.\nhttps://android-review.googlesource.com/#/c/platform/frameworks/opt/telephony/+/591549/8/src/java/com/android/internal/telephony/SubscriptionInfoUpdater.java",
+      "range": {
+        "startLine": 2094,
+        "startChar": 0,
+        "endLine": 2098,
+        "endChar": 9
+      },
+      "revId": "5d70fc9ae34138f34d2dd69b93a8ca718f0b14fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
