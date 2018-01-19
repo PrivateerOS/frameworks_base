@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9fbdc50d_a376a062",
+        "filename": "telephony/java/android/telephony/euicc/EuiccManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 1269489
+      },
+      "writtenOn": "2018-01-19T18:41:17Z",
+      "side": 1,
+      "message": "Per Google Java style guide, braces should used even if there is only a single statement.",
+      "range": {
+        "startLine": 277,
+        "startChar": 8,
+        "endLine": 277,
+        "endChar": 68
+      },
+      "revId": "0220da0880b397de59d3ba30bd4566067999606e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e507e965_1f89f278",
+        "filename": "telephony/java/android/telephony/euicc/EuiccManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1269489
+      },
+      "writtenOn": "2018-01-19T18:41:17Z",
+      "side": 1,
+      "message": "Looks like isEnabled() above checks the same thing so we might not need this after all?",
+      "range": {
+        "startLine": 305,
+        "startChar": 8,
+        "endLine": 305,
+        "endChar": 31
+      },
+      "revId": "0220da0880b397de59d3ba30bd4566067999606e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
