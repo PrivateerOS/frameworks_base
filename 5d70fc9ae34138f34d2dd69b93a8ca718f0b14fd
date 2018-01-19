@@ -22,6 +22,30 @@
       "revId": "5d70fc9ae34138f34d2dd69b93a8ca718f0b14fd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d1961da9_18dc3224",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2098,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2018-01-19T06:45:08Z",
+      "side": 1,
+      "message": "There is no change to this API. LOADED is mapped to READY since this API never returns LOADED (that was the earlier behavior). This public API returns a combined state of both the card and application. The new APIs return separate states for the two, and in that context READY is not a useful state for application - so we transition directly from NOT_READY to LOCKED or LOADED, and therefore READY is mapped to NOT_READY.",
+      "parentUuid": "dfad4f13_25a64deb",
+      "range": {
+        "startLine": 2094,
+        "startChar": 0,
+        "endLine": 2098,
+        "endChar": 9
+      },
+      "revId": "5d70fc9ae34138f34d2dd69b93a8ca718f0b14fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
