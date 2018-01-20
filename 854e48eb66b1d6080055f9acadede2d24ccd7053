@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e5e9a82a_3efb099c",
+        "filename": "telephony/java/android/telephony/NetworkService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-20T01:18:13Z",
+      "side": 1,
+      "message": "100 chars limit",
+      "range": {
+        "startLine": 37,
+        "startChar": 98,
+        "endLine": 37,
+        "endChar": 104
+      },
+      "revId": "854e48eb66b1d6080055f9acadede2d24ccd7053",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f8be2f93_a141f97b",
+        "filename": "telephony/java/android/telephony/NetworkService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-20T01:18:13Z",
+      "side": 1,
+      "message": "public",
+      "range": {
+        "startLine": 105,
+        "startChar": 8,
+        "endLine": 105,
+        "endChar": 17
+      },
+      "revId": "854e48eb66b1d6080055f9acadede2d24ccd7053",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a2ba20e8_cf4d4506",
+        "filename": "telephony/java/android/telephony/NetworkService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-20T01:18:13Z",
+      "side": 1,
+      "message": "@hide",
+      "range": {
+        "startLine": 189,
+        "startChar": 4,
+        "endLine": 189,
+        "endChar": 32
+      },
+      "revId": "854e48eb66b1d6080055f9acadede2d24ccd7053",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "78b204b3_561cb8c7",
+        "filename": "telephony/java/android/telephony/NetworkService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-20T01:18:13Z",
+      "side": 1,
+      "message": "probably want to be consistent with createDataService section in DataService",
+      "range": {
+        "startLine": 197,
+        "startChar": 0,
+        "endLine": 203,
+        "endChar": 79
+      },
+      "revId": "854e48eb66b1d6080055f9acadede2d24ccd7053",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
