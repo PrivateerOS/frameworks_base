@@ -16,8 +16,13 @@
 
 package com.android.server.connectivity.tethering;
 
+import static android.net.NetworkCapabilities.NET_CAPABILITY_NOT_METERED;
+import static android.net.NetworkCapabilities.NET_CAPABILITY_NOT_RESTRICTED;
+import static android.net.NetworkCapabilities.NET_CAPABILITY_NOT_ROAMING;
+import static android.net.NetworkCapabilities.NET_CAPABILITY_NOT_VPN;
 import static android.net.util.NetworkConstants.RFC7421_PREFIX_LENGTH;
 
+import android.content.Context;
 import android.net.ConnectivityManager;
 import android.net.INetd;
 import android.net.INetworkStatsService;
@@ -25,6 +30,10 @@ import android.net.InterfaceConfiguration;
 import android.net.IpPrefix;
 import android.net.LinkAddress;
 import android.net.LinkProperties;
+import android.net.NetworkAgent;
+import android.net.NetworkCapabilities;
+import android.net.NetworkInfo;
+import android.net.NetworkInfo.DetailedState;
 import android.net.NetworkUtils;
 import android.net.RouteInfo;
 import android.net.ip.InterfaceController;
@@ -106,6 +115,7 @@ public class TetherInterfaceStateMachine extends StateMachine {
     private final State mTetheredState;
     private final State mUnavailableState;
 
+    private final Context mContext;
     private final SharedLog mLog;
     private final INetworkManagementService mNMService;
     private final INetd mNetd;
@@ -130,12 +140,14 @@ public class TetherInterfaceStateMachine extends StateMachine {
     private LinkProperties mLastIPv6LinkProperties;
     private RouterAdvertisementDaemon mRaDaemon;
     private RaParams mLastRaParams;
+    private NetworkAgent mNetworkAgent;
 
     public TetherInterfaceStateMachine(
-            String ifaceName, Looper looper, int interfaceType, SharedLog log,
+            String ifaceName, Looper looper, Context ctx, int interfaceType, SharedLog log,
             INetworkManagementService nMService, INetworkStatsService statsService,
             IControlsTethering tetherController) {
         super(ifaceName, looper);
+        mContext = ctx;
         mLog = log.forSubComponent(ifaceName);
         mNMService = nMService;
         // TODO: This should be passed in for testability.
@@ -489,6 +501,11 @@ public class TetherInterfaceStateMachine extends StateMachine {
     }
 
     class BaseServingState extends State {
+        final NetworkCapabilities mNetworkCapabilities = new NetworkCapabilities();
+        // TODO: Consider possible new TYPE_LOCALNETWORK.
+        final NetworkInfo mNetworkInfo = new NetworkInfo(
+                ConnectivityManager.TYPE_DUMMY, 0, "local_network", mIfaceName);
+
         @Override
         public void enter() {
             if (!startIPv4()) {
@@ -509,10 +526,14 @@ public class TetherInterfaceStateMachine extends StateMachine {
                 // TODO: Make this a fatal error once Bluetooth IPv6 is sorted.
                 return;
             }
+
+            setupNetworkAgent();
         }
 
         @Override
         public void exit() {
+            teardownNetworkAgent();
+
             // Note that at this point, we're leaving the tethered state.  We can fail any
             // of these operations, but it doesn't really change that we have to try them
             // all in sequence.
@@ -558,6 +579,43 @@ public class TetherInterfaceStateMachine extends StateMachine {
                     return false;
             }
             return true;
+        }
+
+        private void setupNetworkAgent() {
+            mNetworkInfo.setDetailedState(DetailedState.CONNECTED, "", mIfaceName);
+
+            mNetworkCapabilities.clearAll();
+            mNetworkCapabilities.addCapability(NET_CAPABILITY_NOT_METERED);
+            mNetworkCapabilities.addCapability(NET_CAPABILITY_NOT_RESTRICTED);
+            mNetworkCapabilities.addCapability(NET_CAPABILITY_NOT_ROAMING);
+            mNetworkCapabilities.addCapability(NET_CAPABILITY_NOT_VPN);
+
+            final int NETWORK_SCORE = 70;
+            final String LOG_TAG = "local_network:" + mIfaceName;
+            mNetworkAgent = new NetworkAgent(
+                    getHandler().getLooper(), mContext, LOG_TAG,
+                    mNetworkInfo, mNetworkCapabilities, mLinkProperties, NETWORK_SCORE) {
+                    @Override
+                public void unwanted() {
+                    // "ConnectivityService isn't the boss of me!"
+                    //
+                    // Whether a tethering NetworkAgent is "wanted" or not is
+                    // governed not by NetworkRequests but by explicit user
+                    // signals through UI and various transport managers (e.g.
+                    // UsbManager, WifiManager, ...).
+                }
+            };
+        }
+
+        private void teardownNetworkAgent() {
+            if (mNetworkAgent == null) return;
+
+            mNetworkAgent.sendNetworkScore(0);
+
+            mNetworkInfo.setDetailedState(DetailedState.DISCONNECTED, "", mIfaceName);
+            mNetworkAgent.sendNetworkInfo(mNetworkInfo);
+
+            mNetworkAgent = null;
         }
     }
 

@@ -1939,7 +1939,7 @@ public class Tethering extends BaseNetworkObserver {
         mLog.log("adding TetheringInterfaceStateMachine for: " + iface);
         final TetherState tetherState = new TetherState(
                 new TetherInterfaceStateMachine(
-                    iface, mLooper, interfaceType, mLog, mNMService, mStatsService,
+                    iface, mLooper, mContext, interfaceType, mLog, mNMService, mStatsService,
                     makeControlCallback(iface)));
         mTetherStates.put(iface, tetherState);
         tetherState.stateMachine.start();
