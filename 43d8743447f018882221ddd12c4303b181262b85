@@ -22,6 +22,30 @@
       "revId": "43d8743447f018882221ddd12c4303b181262b85",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4527fabb_284f935a",
+        "filename": "telephony/java/android/telephony/INetworkService.aidl",
+        "patchSetId": 10
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-22T23:59:19Z",
+      "side": 1,
+      "message": "But this maps to one of the item in network registration state list inside ServiceState.\n\nhttps://android-review.googlesource.com/#/c/platform/frameworks/base/+/575262/10/telephony/java/android/telephony/ServiceState.java\n\nAny other ideas?",
+      "parentUuid": "ad2a190b_461b5f31",
+      "range": {
+        "startLine": 26,
+        "startChar": 9,
+        "endLine": 26,
+        "endChar": 36
+      },
+      "revId": "43d8743447f018882221ddd12c4303b181262b85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
