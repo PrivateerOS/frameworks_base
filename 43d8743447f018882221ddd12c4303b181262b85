@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad2a190b_461b5f31",
+        "filename": "telephony/java/android/telephony/INetworkService.aidl",
+        "patchSetId": 10
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-22T23:52:56Z",
+      "side": 1,
+      "message": "Feel free to say \"no\", but it occurs to me that all of this would be better renamed to \"ServiceState\". It would be more correct (since we report things that aren\u0027t strictly network registration), and it would match with our higher-level naming.",
+      "range": {
+        "startLine": 26,
+        "startChar": 9,
+        "endLine": 26,
+        "endChar": 36
+      },
+      "revId": "43d8743447f018882221ddd12c4303b181262b85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
