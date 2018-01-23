@@ -93,6 +93,30 @@
       "revId": "979c8a56bd56d295abc561a68664cbc7c2728bd7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "738fcbf8_4d5614cf",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1459,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2018-01-23T23:55:09Z",
+      "side": 1,
+      "message": "As discussed, in Parcelable object like this it\u0027s hard to check permission here. We\u0027ll have it as it is now.",
+      "parentUuid": "6ff23bc1_77bb70d9",
+      "range": {
+        "startLine": 1411,
+        "startChar": 4,
+        "endLine": 1459,
+        "endChar": 5
+      },
+      "revId": "979c8a56bd56d295abc561a68664cbc7c2728bd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
