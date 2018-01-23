@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d606f7cf_b23bdd9c",
+        "filename": "core/java/android/provider/Settings.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7770,
+      "author": {
+        "id": 1233564
+      },
+      "writtenOn": "2018-01-23T10:24:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "94018a5b_e5b75581",
+      "range": {
+        "startLine": 7770,
+        "startChar": 10,
+        "endLine": 7770,
+        "endChar": 93
+      },
+      "revId": "da7adb4ee44eed1eaf3cb9bbc1b22cf61bda0e2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5b25ac58_c85ca241",
         "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "0d45b94b_0c27aa1c",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1129,
+      "author": {
+        "id": 1233564
+      },
+      "writtenOn": "2018-01-23T10:24:24Z",
+      "side": 1,
+      "message": "Done. This setting has now been removed.",
+      "parentUuid": "5b25ac58_c85ca241",
+      "range": {
+        "startLine": 1124,
+        "startChar": 0,
+        "endLine": 1129,
+        "endChar": 56
+      },
+      "revId": "da7adb4ee44eed1eaf3cb9bbc1b22cf61bda0e2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b32f2dd3_5bc2bb6e",
         "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
         "patchSetId": 1
@@ -59,6 +107,30 @@
       "writtenOn": "2017-12-06T00:00:56Z",
       "side": 1,
       "message": "To be consistent, 0 should be off and 1 should be on",
+      "range": {
+        "startLine": 1134,
+        "startChar": 0,
+        "endLine": 1134,
+        "endChar": 21
+      },
+      "revId": "da7adb4ee44eed1eaf3cb9bbc1b22cf61bda0e2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "411ae994_5f1cb144",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1134,
+      "author": {
+        "id": 1233564
+      },
+      "writtenOn": "2018-01-23T10:24:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b32f2dd3_5bc2bb6e",
       "range": {
         "startLine": 1134,
         "startChar": 0,
