@@ -1188,11 +1188,14 @@ public class CarrierConfigManager {
             "carrier_app_no_wake_signal_config";
 
     /**
-     * Default value for {@link Settings.Global#DATA_ROAMING}
+     * Default data roaming type value for {@link Settings.Global#DATA_ROAMING}
+     * 0 = Roaming off
+     * 1 = Roaming on
+     * 2 = National roaming
      * @hide
      */
-    public static final String KEY_CARRIER_DEFAULT_DATA_ROAMING_ENABLED_BOOL =
-            "carrier_default_data_roaming_enabled_bool";
+    public static final String KEY_CARRIER_DEFAULT_DATA_ROAMING_TYPE_INT =
+            "carrier_default_data_roaming_type_int";
 
     /**
      * Determines whether the carrier supports making non-emergency phone calls while the phone is
@@ -1679,11 +1682,11 @@ public class CarrierConfigManager {
     public static final String KEY_RTT_SUPPORTED_BOOL = "rtt_supported_bool";
 
     /**
-     * The flag to disable the popup dialog which warns the user of data charges.
+     * Flag that controls if the roaming options should include a national roaming option.
      * @hide
      */
-    public static final String KEY_DISABLE_CHARGE_INDICATION_BOOL =
-            "disable_charge_indication_bool";
+    public static final String KEY_SHOW_NATIONAL_ROAMING_OPTION_BOOL =
+            "show_national_roaming_option_bool";
 
     /**
      * Boolean indicating whether to skip the call forwarding (CF) fail-to-disable dialog.
@@ -1904,7 +1907,7 @@ public class CarrierConfigManager {
         sDefaults.putBoolean(KEY_CARRIER_NAME_OVERRIDE_BOOL, false);
         sDefaults.putString(KEY_CARRIER_NAME_STRING, "");
         sDefaults.putBoolean(KEY_SUPPORT_DIRECT_FDN_DIALING_BOOL, false);
-        sDefaults.putBoolean(KEY_CARRIER_DEFAULT_DATA_ROAMING_ENABLED_BOOL, false);
+        sDefaults.putInt(KEY_CARRIER_DEFAULT_DATA_ROAMING_TYPE_INT, 0);
         sDefaults.putBoolean(KEY_SKIP_CF_FAIL_TO_DISABLE_DIALOG_BOOL, false);
 
         // MMS defaults
@@ -2024,7 +2027,7 @@ public class CarrierConfigManager {
         sDefaults.putStringArray(KEY_ROAMING_OPERATOR_STRING_ARRAY, null);
         sDefaults.putBoolean(KEY_SHOW_IMS_REGISTRATION_STATUS_BOOL, false);
         sDefaults.putBoolean(KEY_RTT_SUPPORTED_BOOL, false);
-        sDefaults.putBoolean(KEY_DISABLE_CHARGE_INDICATION_BOOL, false);
+        sDefaults.putBoolean(KEY_SHOW_NATIONAL_ROAMING_OPTION_BOOL, true);
         sDefaults.putStringArray(KEY_FEATURE_ACCESS_CODES_STRING_ARRAY, null);
         sDefaults.putBoolean(KEY_IDENTIFY_HIGH_DEFINITION_CALLS_IN_CALL_LOG_BOOL, false);
         sDefaults.putBoolean(KEY_SHOW_PRECISE_FAILED_CAUSE_BOOL, false);
