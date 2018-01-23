@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e23df6a1_cf5d5f50",
+        "filename": "telephony/java/android/telephony/NetworkService.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2018-01-23T22:20:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "667a7a27_d785a52f",
+      "range": {
+        "startLine": 55,
+        "startChar": 31,
+        "endLine": 55,
+        "endChar": 45
+      },
+      "revId": "979c8a56bd56d295abc561a68664cbc7c2728bd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dd6f2356_a0688105",
         "filename": "telephony/java/android/telephony/ServiceState.java",
         "patchSetId": 13
@@ -45,6 +69,30 @@
       "revId": "979c8a56bd56d295abc561a68664cbc7c2728bd7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6ff23bc1_77bb70d9",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1459,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2018-01-23T22:20:52Z",
+      "side": 1,
+      "message": "Don\u0027t quite understand... They are @hide and @SystemApi, don\u0027t they indicate it\u0027s only for system app?",
+      "parentUuid": "dd6f2356_a0688105",
+      "range": {
+        "startLine": 1411,
+        "startChar": 4,
+        "endLine": 1459,
+        "endChar": 5
+      },
+      "revId": "979c8a56bd56d295abc561a68664cbc7c2728bd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
