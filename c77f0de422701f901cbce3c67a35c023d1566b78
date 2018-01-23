@@ -48,6 +48,54 @@
     },
     {
       "key": {
+        "uuid": "9efc3ab3_4a654498",
+        "filename": "telecomm/java/android/telecom/Call.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1243,
+      "author": {
+        "id": 1236087
+      },
+      "writtenOn": "2018-01-23T22:02:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db17bec2_96450dc4",
+      "range": {
+        "startLine": 1243,
+        "startChar": 24,
+        "endLine": 1243,
+        "endChar": 37
+      },
+      "revId": "c77f0de422701f901cbce3c67a35c023d1566b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2639c700_0aafe8e2",
+        "filename": "telecomm/java/android/telecom/Call.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1243,
+      "author": {
+        "id": 1236087
+      },
+      "writtenOn": "2018-01-23T22:02:47Z",
+      "side": 1,
+      "message": "Yes, currently only KDDI is supporting Call deflection. Have added a new capability \"CAPABILITY_SUPPORT_DEFLECT\" in new patchset. Also, added the corresponding value in Connection class. The TelephonyConnection will be adding this capability based on whether the carrier supports call deflection or not.",
+      "parentUuid": "8bc90746_a30c9db2",
+      "range": {
+        "startLine": 1243,
+        "startChar": 16,
+        "endLine": 1243,
+        "endChar": 23
+      },
+      "revId": "c77f0de422701f901cbce3c67a35c023d1566b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "efab8560_e89a078a",
         "filename": "telecomm/java/android/telecom/Connection.java",
         "patchSetId": 2
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "4df79080_ad9b7490",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2751,
+      "author": {
+        "id": 1236087
+      },
+      "writtenOn": "2018-01-23T22:02:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "efab8560_e89a078a",
+      "range": {
+        "startLine": 2751,
+        "startChar": 26,
+        "endLine": 2751,
+        "endChar": 39
+      },
+      "revId": "c77f0de422701f901cbce3c67a35c023d1566b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "4cbb36e2_7fa507e1",
         "filename": "telecomm/java/android/telecom/ConnectionService.java",
         "patchSetId": 2
@@ -82,6 +154,30 @@
       "writtenOn": "2018-01-18T03:30:16Z",
       "side": 1,
       "message": "Uri address",
+      "range": {
+        "startLine": 343,
+        "startChar": 43,
+        "endLine": 343,
+        "endChar": 56
+      },
+      "revId": "c77f0de422701f901cbce3c67a35c023d1566b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "596e2cfa_b375044f",
+        "filename": "telecomm/java/android/telecom/ConnectionService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1236087
+      },
+      "writtenOn": "2018-01-23T22:02:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4cbb36e2_7fa507e1",
       "range": {
         "startLine": 343,
         "startChar": 43,
