@@ -70,6 +70,30 @@
       "revId": "43d8743447f018882221ddd12c4303b181262b85",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9162e831_01c3491f",
+        "filename": "telephony/java/android/telephony/INetworkService.aidl",
+        "patchSetId": 10
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-23T00:09:33Z",
+      "side": 1,
+      "message": "But once https://android-review.googlesource.com/#/c/platform/frameworks/base/+/575262/11/telephony/java/android/telephony/NetworkRegistrationState.java\nbecomes a system API, we probably can\u0027t rename it.",
+      "parentUuid": "b804da85_ef0e4efc",
+      "range": {
+        "startLine": 26,
+        "startChar": 9,
+        "endLine": 26,
+        "endChar": 36
+      },
+      "revId": "43d8743447f018882221ddd12c4303b181262b85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
