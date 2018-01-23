@@ -46,6 +46,30 @@
       "revId": "43d8743447f018882221ddd12c4303b181262b85",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b804da85_ef0e4efc",
+        "filename": "telephony/java/android/telephony/INetworkService.aidl",
+        "patchSetId": 10
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-23T00:03:29Z",
+      "side": 1,
+      "message": "It\u0027s true that SST keeps other stuff, and naming is hard. My preference, practically speaking, is to check this in because it\u0027s structurally what we want. If we want to change the name, we can always do some global-find-and-replace later (as long as it\u0027s soon.)",
+      "parentUuid": "4527fabb_284f935a",
+      "range": {
+        "startLine": 26,
+        "startChar": 9,
+        "endLine": 26,
+        "endChar": 36
+      },
+      "revId": "43d8743447f018882221ddd12c4303b181262b85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
