@@ -94,6 +94,30 @@
       "revId": "43d8743447f018882221ddd12c4303b181262b85",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5e648eef_fb481e01",
+        "filename": "telephony/java/android/telephony/INetworkService.aidl",
+        "patchSetId": 10
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-23T00:11:22Z",
+      "side": 1,
+      "message": "Correct. Let\u0027s meditate on it and see if Robert or TGunn have ideas on what we should call it (but let\u0027s check it in now).",
+      "parentUuid": "9162e831_01c3491f",
+      "range": {
+        "startLine": 26,
+        "startChar": 9,
+        "endLine": 26,
+        "endChar": 36
+      },
+      "revId": "43d8743447f018882221ddd12c4303b181262b85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
