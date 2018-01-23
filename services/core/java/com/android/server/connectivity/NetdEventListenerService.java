@@ -252,6 +252,35 @@ public class NetdEventListenerService extends INetdEventListener.Stub {
         addWakeupEvent(event);
     }
 
+    @Override
+    public synchronized void onTcpSocketStatsEvent(int[] networkIds,
+            int[] packetSentCounters, int[] packetLostCounters) {
+        if (networkIds.length != packetSentCounters.length
+                || networkIds.length != packetLostCounters.length) {
+            Log.e(TAG, "Invalid data FIXME");
+            return;
+        }
+
+        long timestamp = System.currentTimeMillis();
+        for (int i = 0; i < networkIds.length; i++) {
+            int netId = networkIds[i];
+            int sent = packetSentCounters[i];
+            int lost = packetLostCounters[i];
+            getMetricsForNetwork(timestamp, netId).addTcpStatsResult(sent, lost);
+        }
+
+        if (DBG) {
+            StringJoiner j = new StringJoiner(", ");
+            for (int i = 0; i < networkIds.length; i++) {
+                int netId = networkIds[i];
+                int sent = packetSentCounters[i];
+                int lost = packetLostCounters[i];
+                j.add(String.format("{netId=%d, sent=%d, lost=%d}", netId, sent, lost));
+            }
+            Log.d(TAG, "TcpSocketStatsEvent: " + j.toString());
+        }
+    }
+
     private void addWakeupEvent(WakeupEvent event) {
         String iface = event.iface;
         mWakeupEvents.append(event);
