@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f158ff5c_e3595631",
+        "filename": "core/java/android/se/omapi/Channel.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-24T21:46:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0fada0ff_76ae55e7",
+      "range": {
+        "startLine": 66,
+        "startChar": 8,
+        "endLine": 66,
+        "endChar": 38
+      },
+      "revId": "43a119eaa43bb029b486e1e56758b4b24fb34863",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "74f34b1f_a80b764e",
         "filename": "core/java/android/se/omapi/Channel.java",
         "patchSetId": 12
@@ -36,6 +60,30 @@
       "writtenOn": "2018-01-24T11:02:04Z",
       "side": 1,
       "message": "Any difference from \u0027this\u0027 ?\n\n -          synchronized (mLock) {\n +          synchronized (this) {",
+      "range": {
+        "startLine": 71,
+        "startChar": 12,
+        "endLine": 71,
+        "endChar": 34
+      },
+      "revId": "43a119eaa43bb029b486e1e56758b4b24fb34863",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "55bd0de1_ff417f6e",
+        "filename": "core/java/android/se/omapi/Channel.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-24T21:46:56Z",
+      "side": 1,
+      "message": "There isn\u0027t much difference. But I prefer to not use this and having a dedicated object for synchronization helps readability.",
+      "parentUuid": "74f34b1f_a80b764e",
       "range": {
         "startLine": 71,
         "startChar": 12,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "d8766f2c_f656b4fe",
+        "filename": "core/java/android/se/omapi/Channel.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-24T21:46:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0591c4c3_e76e1dbd",
+      "range": {
+        "startLine": 171,
+        "startChar": 12,
+        "endLine": 171,
+        "endChar": 72
+      },
+      "revId": "43a119eaa43bb029b486e1e56758b4b24fb34863",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c0c7563f_639617f5",
         "filename": "core/java/android/se/omapi/Channel.java",
         "patchSetId": 12
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "3722b170_8d8f9575",
+        "filename": "core/java/android/se/omapi/Channel.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-24T21:46:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c0c7563f_639617f5",
+      "range": {
+        "startLine": 253,
+        "startChar": 12,
+        "endLine": 253,
+        "endChar": 38
+      },
+      "revId": "43a119eaa43bb029b486e1e56758b4b24fb34863",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f9cd164a_39e428c8",
         "filename": "core/java/android/se/omapi/Channel.java",
         "patchSetId": 12
@@ -105,6 +201,30 @@
       "writtenOn": "2018-01-24T11:02:04Z",
       "side": 1,
       "message": "IOException is thrown in transmit() in the same situation.\n\n        } catch (RemoteException e) {\n -          throw new IllegalStateException(e.getMessage());\n +          throw new IOException(e.getMessage());\n        }\n\nSome methods still throw IllegalStateException. Is that intentional ?",
+      "range": {
+        "startLine": 260,
+        "startChar": 12,
+        "endLine": 260,
+        "endChar": 60
+      },
+      "revId": "43a119eaa43bb029b486e1e56758b4b24fb34863",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b4dbeca1_90b8f0ac",
+        "filename": "core/java/android/se/omapi/Channel.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-24T21:46:56Z",
+      "side": 1,
+      "message": "We have tried to stay by the Specification as much as possible. Do point out if the exceptions do not have make sense at places. \n\nIn this case I will change to IOException.",
+      "parentUuid": "f9cd164a_39e428c8",
       "range": {
         "startLine": 260,
         "startChar": 12,
@@ -137,6 +257,30 @@
       "revId": "43a119eaa43bb029b486e1e56758b4b24fb34863",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "67b7ed23_96bcf363",
+        "filename": "core/java/android/se/omapi/Reader.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-24T21:46:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5fe30f1b_4464ea14",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 54
+      },
+      "revId": "43a119eaa43bb029b486e1e56758b4b24fb34863",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
