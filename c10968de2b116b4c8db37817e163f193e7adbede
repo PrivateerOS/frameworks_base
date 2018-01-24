@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a299deb_2f8fc7fa",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 1449,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-24T02:35:00Z",
+      "side": 1,
+      "message": "Per jack\u0027s question over chat... I don\u0027t think we can have more than one network registration state per transport type and domain. In fact, the only time I expect 2 is if we have them on different domains.",
+      "range": {
+        "startLine": 1449,
+        "startChar": 16,
+        "endLine": 1449,
+        "endChar": 40
+      },
+      "revId": "c10968de2b116b4c8db37817e163f193e7adbede",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
