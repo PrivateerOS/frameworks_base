@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "44b7b3b2_6bb40fba",
+        "filename": "core/java/android/se/omapi/Channel.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2018-01-25T05:26:28Z",
+      "side": 1,
+      "message": "Ruchi, I am sorry but IllegalArgumentException was also incorrect.\nNullPointerException shall be thrown if command is NULL,\nso we should remove these 3 lines.\n\n    public @NonNull byte[] transmit(byte[] command) throws IOException {\n\n        if (!mService.isConnected()) {\n            throw new IllegalStateException(\"service not connected to system\");\n        }\n -      if (command \u003d\u003d null) {\n -          throw new IllegalArgumentException(\"command must not be null\");\n -      }\n    ...\n\nAs Channel.transmit() on the service side checks if the specified command is null (see below),\nit is unnecessary to have the same check condition in the API layer.\n\n    public byte[] transmit(byte[] command) throws RemoteException {\n        if (isClosed()) {\n            throw new IllegalStateException(\"Channel is closed\");\n        }\n        if (command \u003d\u003d null) {\n            throw new NullPointerException(\"Command must not be null\");\n        }\n    ...",
+      "range": {
+        "startLine": 165,
+        "startChar": 8,
+        "endLine": 165,
+        "endChar": 30
+      },
+      "revId": "f9be3f8c64640aa42dede285b87adf2e37d1f2d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
