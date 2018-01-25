@@ -22,6 +22,30 @@
       "revId": "f9be3f8c64640aa42dede285b87adf2e37d1f2d3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8deb7ff1_e1d02cb0",
+        "filename": "core/java/android/se/omapi/Channel.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-01-25T17:19:14Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "44b7b3b2_6bb40fba",
+      "range": {
+        "startLine": 165,
+        "startChar": 8,
+        "endLine": 165,
+        "endChar": 30
+      },
+      "revId": "f9be3f8c64640aa42dede285b87adf2e37d1f2d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
