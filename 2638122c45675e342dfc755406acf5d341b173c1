@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "98fe8cc6_c824d22d",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1123609
+      },
+      "writtenOn": "2018-01-25T07:21:05Z",
+      "side": 1,
+      "message": "If set SIGHUP handler back to default behavior in zygote children, when SIGHUP comes, system_server will be killed by signal 1, and then zygote will reboot. So I do not think zygote children need to care about SIGHUP either.",
+      "revId": "2638122c45675e342dfc755406acf5d341b173c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "9f173199_1424a200",
         "filename": "core/jni/com_android_internal_os_Zygote.cpp",
         "patchSetId": 2
