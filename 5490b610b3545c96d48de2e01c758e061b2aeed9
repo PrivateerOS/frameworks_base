@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "308eccb8_979f7117",
+        "filename": "libs/services/src/os/DropBoxManager.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2018-01-26T14:29:35Z",
+      "side": 1,
+      "message": "i know this is a cherry-pick but i am not too happy with this change. in my opinion, this guard against a bad FD should be moved down to addFile(const String16\u0026, int, int).",
+      "range": {
+        "startLine": 176,
+        "startChar": 4,
+        "endLine": 181,
+        "endChar": 5
+      },
+      "revId": "5490b610b3545c96d48de2e01c758e061b2aeed9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
