@@ -46,6 +46,30 @@
       "revId": "5490b610b3545c96d48de2e01c758e061b2aeed9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "160a71c7_43d607be",
+        "filename": "libs/services/src/os/DropBoxManager.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2018-01-26T18:09:34Z",
+      "side": 1,
+      "message": "follow up in aosp (as you\u0027ve done) is the easiest way :)",
+      "parentUuid": "267b35e1_bfa17ea3",
+      "range": {
+        "startLine": 176,
+        "startChar": 4,
+        "endLine": 181,
+        "endChar": 5
+      },
+      "revId": "5490b610b3545c96d48de2e01c758e061b2aeed9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
