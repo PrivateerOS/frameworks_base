@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4848c8b9_64a344db",
+        "filename": "libs/services/src/os/DropBoxManager.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2018-01-26T18:02:02Z",
+      "side": 1,
+      "message": "dunno if it\u0027s worth making this \"fd \u003c 0\" but no strong opinion, -1 is going to catch all the cases like addFile(.. open()); and so on.",
+      "range": {
+        "startLine": 188,
+        "startChar": 8,
+        "endLine": 188,
+        "endChar": 16
+      },
+      "revId": "372938942ffc1a7cc3e87cb5be524f234077f5c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
