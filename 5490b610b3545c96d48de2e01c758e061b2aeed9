@@ -22,6 +22,30 @@
       "revId": "5490b610b3545c96d48de2e01c758e061b2aeed9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "267b35e1_bfa17ea3",
+        "filename": "libs/services/src/os/DropBoxManager.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1040443
+      },
+      "writtenOn": "2018-01-26T14:38:35Z",
+      "side": 1,
+      "message": "ah makes sense. lemme do this.\n\nLet me figure out how to make this converge from a git viewpoint.\nI *think* (but happy to hear a better proposal) that the a way to avoid merge conflicts could be:\n1) prepare the change you proposed in AOSP as a separate CL\n2) land this as-is\n3) land 1) (this should be automerged into internal master)\n\nBut maybe there is a better way? (DO_NOT_MERGE?)",
+      "parentUuid": "308eccb8_979f7117",
+      "range": {
+        "startLine": 176,
+        "startChar": 4,
+        "endLine": 181,
+        "endChar": 5
+      },
+      "revId": "5490b610b3545c96d48de2e01c758e061b2aeed9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
