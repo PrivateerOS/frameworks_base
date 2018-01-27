@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "94289ffe_4c1b9afd",
+        "filename": "core/java/android/net/TrafficStats.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 515,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-01-27T07:32:17Z",
+      "side": 1,
+      "message": "I would de-dup all this similar code into a private static function, something like:\n\n    private static long addIfSupported(long stat) {\n        return (stat \u003d\u003d UNSUPPORTED) ? 0 : stat;\n    }\n\nthen everything can just be:\n\n    total +\u003d addIfSupported(getRxBytes(iface));\n\nand so on.",
+      "range": {
+        "startLine": 515,
+        "startChar": 12,
+        "endLine": 515,
+        "endChar": 13
+      },
+      "revId": "5a7f2ce9784f0e368b7e9d83a194f00187583fed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
