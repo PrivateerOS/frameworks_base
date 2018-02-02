@@ -22,6 +22,30 @@
       "revId": "78db7688146181ab2fa51ae0296b0ab5cb62a3b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "53b792c7_a606d960",
+        "filename": "packages/SystemUI/src/com/android/systemui/volume/VolumeDialogControllerImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1278152
+      },
+      "writtenOn": "2018-02-02T17:44:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d271d686_bdc9f5dc",
+      "range": {
+        "startLine": 349,
+        "startChar": 60,
+        "endLine": 349,
+        "endChar": 61
+      },
+      "revId": "78db7688146181ab2fa51ae0296b0ab5cb62a3b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
