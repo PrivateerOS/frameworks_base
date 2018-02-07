@@ -22,6 +22,30 @@
       "revId": "83ca0cf3ccd43816f8fc4a6b1e5129880825a976",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a088ccb6_dca82cec",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 666,
+      "author": {
+        "id": 1013030
+      },
+      "writtenOn": "2018-02-07T09:35:08Z",
+      "side": 1,
+      "message": "I was actually thinking the same thing when reading the CL in the UI, I\u0027ll change it.",
+      "parentUuid": "492547c3_7e56bf37",
+      "range": {
+        "startLine": 666,
+        "startChar": 12,
+        "endLine": 666,
+        "endChar": 25
+      },
+      "revId": "83ca0cf3ccd43816f8fc4a6b1e5129880825a976",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
