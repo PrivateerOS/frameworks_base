@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "81fc49c7_727ef906",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 666,
+      "author": {
+        "id": 1013030
+      },
+      "writtenOn": "2018-02-07T09:30:44Z",
+      "side": 0,
+      "message": "mmm...line 666...",
+      "range": {
+        "startLine": 666,
+        "startChar": 0,
+        "endLine": 666,
+        "endChar": 22
+      },
+      "revId": "1f14eab551c8c0d32b5b922618c41ac3e72d85e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
