@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fb42b8ef_7ef4fa59",
+        "filename": "telephony/java/com/android/internal/telephony/PhoneConstants.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-02-08T19:59:32Z",
+      "side": 1,
+      "message": "Roaming types. See {@link Settings#DATA_ROAMING}. The default value is set by {@link CarrierConfigManager#KEY_CARRIER_DEFAULT_DATA_ROAMING_TYPE_INT}.",
+      "revId": "ae6ca678ce41375e57cc45440e0ce0d33436dfea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
