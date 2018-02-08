@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b77f2b16_b036b61d",
+        "filename": "services/tests/servicestests/src/com/android/server/WatchdogDiagnosticsTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2018-02-08T14:10:59Z",
+      "side": 1,
+      "message": "tott episode: avoid too much logic in unit tests. Just use String.replaceAll(regex..) rather than rolling your own. Performanice is a non-issue",
+      "range": {
+        "startLine": 187,
+        "startChar": 8,
+        "endLine": 198,
+        "endChar": 9
+      },
+      "revId": "7205d0809a9d8d06330efd862348fe766739506a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
