@@ -16,6 +16,23 @@
       "revId": "ae6ca678ce41375e57cc45440e0ce0d33436dfea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8cc95631_cc4763bd",
+        "filename": "telephony/java/com/android/internal/telephony/PhoneConstants.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-02-08T20:09:05Z",
+      "side": 1,
+      "message": "// Roaming is enabled only on non-international networks",
+      "revId": "ae6ca678ce41375e57cc45440e0ce0d33436dfea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
