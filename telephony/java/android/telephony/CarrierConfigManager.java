@@ -790,6 +790,13 @@ public class CarrierConfigManager {
         "hide_signal_strength_in_sim_status_bool";
 
     /**
+     * List of security profile options of UICC secure element.
+     * @hide
+     */
+    public static final String KEY_SECURE_ELEMENT_SECURITY_PROFILE_STRING_ARRAY =
+            "secure_element_security_profile_string_array";
+
+    /**
      * Flag specifying whether an additional (client initiated) intent needs to be sent on System
      * update
      */
@@ -1888,6 +1895,13 @@ public class CarrierConfigManager {
         sDefaults.putStringArray(KEY_CARRIER_VVM_PACKAGE_NAME_STRING_ARRAY, null);
         sDefaults.putBoolean(KEY_SHOW_ICCID_IN_SIM_STATUS_BOOL, false);
         sDefaults.putBoolean(KEY_HIDE_SIGNAL_STRENGTH_IN_SIM_STATUS_BOOL, false);
+
+        sDefaults.putStringArray(KEY_SECURE_ELEMENT_SECURITY_PROFILE_STRING_ARRAY,
+                new String[] {
+                        "ara",  // ARA-M
+                        "arf"   // ARF
+                });
+
         sDefaults.putBoolean(KEY_CI_ACTION_ON_SYS_UPDATE_BOOL, false);
         sDefaults.putString(KEY_CI_ACTION_ON_SYS_UPDATE_INTENT_STRING, "");
         sDefaults.putString(KEY_CI_ACTION_ON_SYS_UPDATE_EXTRA_STRING, "");
