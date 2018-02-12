@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c235b3ae_3d78dc2d",
+        "filename": "telecomm/java/android/telecom/Conference.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 650,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-02-12T22:11:58Z",
+      "side": 1,
+      "message": "Should this be renamed too?",
+      "range": {
+        "startLine": 650,
+        "startChar": 22,
+        "endLine": 650,
+        "endChar": 43
+      },
+      "revId": "ccdef911879955178979f76ee98bb263c9a26007",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
