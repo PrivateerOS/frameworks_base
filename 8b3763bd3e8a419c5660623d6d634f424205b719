@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7b789ffe_cd092776",
+        "filename": "core/java/android/net/metrics/NetworkMetrics.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-02-12T20:25:34Z",
+      "side": 1,
+      "message": "Unclear ; if the ack is \"expected\" then there is no duration is there ?\nMaybe \"durations since the last packet when the corresponding ack arrives\" ?",
+      "range": {
+        "startLine": 134,
+        "startChar": 53,
+        "endLine": 134,
+        "endChar": 83
+      },
+      "revId": "8b3763bd3e8a419c5660623d6d634f424205b719",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb31b01a_e630b7b0",
+        "filename": "core/java/android/net/metrics/NetworkMetrics.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-02-12T20:25:34Z",
+      "side": 1,
+      "message": "Difference ? (unrelated to this change so maybe not here unless it\u0027s trivial)",
+      "range": {
+        "startLine": 135,
+        "startChar": 40,
+        "endLine": 135,
+        "endChar": 48
+      },
+      "revId": "8b3763bd3e8a419c5660623d6d634f424205b719",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
