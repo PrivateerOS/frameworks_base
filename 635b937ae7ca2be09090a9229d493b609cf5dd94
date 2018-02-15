@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4c9dfcc1_bbd3e3b3",
+        "filename": "test-mock/src/android/test/mock/ContentResolverAdapter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2018-02-15T12:28:33Z",
+      "side": 1,
+      "message": "The message is misleading or confusing at least because this class is not a stub implementation - it will still be used at runtime. Could you explain the circumstances under which this exception would be thrown? If it is impossible for it to be thrown then maybe a different message would be better.",
+      "revId": "635b937ae7ca2be09090a9229d493b609cf5dd94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7b8d06c7_267da27b",
+        "filename": "test-mock/src/android/test/mock/ContextAdapter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2018-02-15T12:28:33Z",
+      "side": 1,
+      "message": "Can this throw the same exception and message as the ones thrown in the other adapter class?",
+      "revId": "635b937ae7ca2be09090a9229d493b609cf5dd94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7c23022b_e462a8f9",
+        "filename": "test-mock/src/android/test/mock/PackageManagerAdapter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2018-02-15T12:28:33Z",
+      "side": 1,
+      "message": "Ditto for using consistent exception/message. If there are two or more different behaviors then having separate but consistent exceptions/messages would be helpful.\n\nMaybe even have a hidden class to which all of these methods delegate which would be a central point for some documentation to explain what is going on.",
+      "revId": "635b937ae7ca2be09090a9229d493b609cf5dd94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
