@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4f4e589b_da8e7fab",
+        "filename": "core/java/com/android/internal/os/BatteryStatsImpl.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 10938,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2018-02-16T04:23:25Z",
+      "side": 1,
+      "message": "Is there a reason we don\u0027t create BATTERY_STATUS_NONE constant instead of using UNKNOWN?",
+      "range": {
+        "startLine": 10938,
+        "startChar": 37,
+        "endLine": 10938,
+        "endChar": 59
+      },
+      "revId": "64d534cdfa3b29533caa65fcf2882cbed66cf0a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
