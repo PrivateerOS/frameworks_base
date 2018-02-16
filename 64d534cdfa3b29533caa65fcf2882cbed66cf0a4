@@ -22,6 +22,30 @@
       "revId": "64d534cdfa3b29533caa65fcf2882cbed66cf0a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "16151f35_74029dc4",
+        "filename": "core/java/com/android/internal/os/BatteryStatsImpl.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 10938,
+      "author": {
+        "id": 1004277
+      },
+      "writtenOn": "2018-02-16T04:34:39Z",
+      "side": 1,
+      "message": "I just followed some existing code seen elsewhere and didn\u0027t want to add any new stuff to keep it simple (and laziness in avoiding API bump).  \n\nUNKNOWN could probably become NONE, since it just means there isn\u0027t any info found about a battery -- there actually is no positive indication \"there is no battery\" from the kernel, which should probably be extended to add such info.",
+      "parentUuid": "4f4e589b_da8e7fab",
+      "range": {
+        "startLine": 10938,
+        "startChar": 37,
+        "endLine": 10938,
+        "endChar": 59
+      },
+      "revId": "64d534cdfa3b29533caa65fcf2882cbed66cf0a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
