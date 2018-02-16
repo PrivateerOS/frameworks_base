@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4001d9f2_6fa19c7d",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1864,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-16T08:42:09Z",
+      "side": 1,
+      "message": "Where did we end up with https://android-review.googlesource.com/c/platform/frameworks/base/+/346443 ?",
+      "range": {
+        "startLine": 1864,
+        "startChar": 24,
+        "endLine": 1864,
+        "endChar": 63
+      },
+      "revId": "4b567cc45c914f2affcab57524ef3c2da4db1d5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "060a025f_a6a45fb1",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1893,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-16T08:42:09Z",
+      "side": 1,
+      "message": "You don\u0027t need these, tearDown() does them for you.",
+      "range": {
+        "startLine": 1885,
+        "startChar": 0,
+        "endLine": 1893,
+        "endChar": 78
+      },
+      "revId": "4b567cc45c914f2affcab57524ef3c2da4db1d5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
