@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f2f194a4_6d9247b4",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1864,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-02-16T09:27:40Z",
+      "side": 1,
+      "message": "That change has had +2 from me for a while ; it just needs hugging. I do think it\u0027s a bit convoluted, but it is efficient and the comment makes it clear enough. So um, personally I\u0027m happy with shipping it.",
+      "parentUuid": "4001d9f2_6fa19c7d",
+      "range": {
+        "startLine": 1864,
+        "startChar": 24,
+        "endLine": 1864,
+        "endChar": 63
+      },
+      "revId": "4b567cc45c914f2affcab57524ef3c2da4db1d5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "060a025f_a6a45fb1",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "4b567cc45c914f2affcab57524ef3c2da4db1d5d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "31a85e97_ea8986f5",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1893,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-02-16T09:27:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "060a025f_a6a45fb1",
+      "range": {
+        "startLine": 1885,
+        "startChar": 0,
+        "endLine": 1893,
+        "endChar": 78
+      },
+      "revId": "4b567cc45c914f2affcab57524ef3c2da4db1d5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
