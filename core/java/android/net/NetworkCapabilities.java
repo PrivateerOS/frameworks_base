@@ -1241,9 +1241,17 @@ public final class NetworkCapabilities implements Parcelable {
 
         String signalStrength = (hasSignalStrength() ? " SignalStrength: " + mSignalStrength : "");
 
-        String uids = (null != mUids ? " Uids: <" + mUids + ">" : "");
+        final String uids;
+        if (null == mUids) {
+            uids = "";
+        } else if (1 == mUids.size() && mUids.valueAt(0).isSingleUid()) {
+            uids = " Uid: " + mUids.valueAt(0).start;
+        } else {
+            uids = " Uids: <" + mUids + ">";
+        }
 
-        String establishingAppUid = " EstablishingAppUid: " + mEstablishingVpnAppUid;
+        String establishingAppUid = 0 > mEstablishingVpnAppUid ? ""
+                : " EstablishingAppUid: " + mEstablishingVpnAppUid;
 
         return "[" + transports + capabilities + upBand + dnBand + specifier + signalStrength
             + uids + establishingAppUid + "]";

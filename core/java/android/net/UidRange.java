@@ -21,8 +21,6 @@ import static android.os.UserHandle.PER_USER_RANGE;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-import java.lang.IllegalArgumentException;
-
 /**
  * An inclusive range of UIDs.
  *
@@ -50,6 +48,10 @@ public final class UidRange implements Parcelable {
 
     public boolean contains(int uid) {
         return start <= uid && uid <= stop;
+    }
+
+    public boolean isSingleUid() {
+        return start == stop;
     }
 
     /**
