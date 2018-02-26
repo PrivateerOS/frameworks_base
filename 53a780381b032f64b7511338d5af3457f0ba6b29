@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "01454f27_6d86c6de",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1359,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-26T05:55:25Z",
+      "side": 1,
+      "message": "Per in-person discussion: seems better that by default privileged apps see the same behaviour as unprivileged apps. I think that means that here we\u0027d just do:\n\n    if (!checkSettingsPermission()) {\n        nc.setSingleUid(Binder.getCallingUid());\n    }\n\nand in NetworkRequest.Builder (or in the NetworkRequest constructor) set the UIDs to the single UID by default. A privileged application that wants to see NetworkCallbacks for all UIDs can simply use clearUids() or setUids() to indicate that.\n\nAlso seems more intuitive if satisfiedByUids() returns true if mUids is null. That way, a NetworkRequest with null UIDs will match all networks regardless of what their UID ranges are. The current behaviour, where a request with null UIDs will only match a network that allows every UID, doesn\u0027t really seem useful at the moment. If it does turn out to be useful, perhaps the right thing to do is then to have a ALL_UIDS constant which would be equal to {[0, Integer.MAX_VALUE]}?",
+      "range": {
+        "startLine": 1355,
+        "startChar": 0,
+        "endLine": 1359,
+        "endChar": 9
+      },
+      "revId": "53a780381b032f64b7511338d5af3457f0ba6b29",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
