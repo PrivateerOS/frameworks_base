@@ -348,6 +348,12 @@ public class RestrictedLockUtils {
         }
         boolean isAccountTypeDisabled = false;
         String[] disabledTypes = dpm.getAccountTypesWithManagementDisabledAsUser(userId);
+
+        // return null if PackageManager.FEATURE_DEVICE_ADMIN feature is not enabled by the device
+        if (disabledTypes == null){
+            return null;
+        }
+
         for (String type : disabledTypes) {
             if (accountType.equals(type)) {
                 isAccountTypeDisabled = true;
