@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8f877fa9_e6e35112",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-27T14:04:12Z",
+      "side": 1,
+      "message": "Hmm. This implies that we never remove from this map, and never stack a given interface A first on top of interface B and later on on top of interface C.\n\nThis obviously cannot happen at the moment since the name of a stacked interface is always 100% determined by its underlying interface. (It\u0027s \"v4-\" + the underlying interface\u0027s name). So this comment is correct.\n\nHowever - I think it\u0027s not necessary for correctness that we keep all associations since boot. We only populate this map in updateIfacesLocked, right after doing a poll (and the poll applies the adjustments). So I think we could theoretically even clear this map in that method.\n\nNot sure what to do about this. What you have is fine because our stacked interfaces all use the \"v4-\" scheme. But if we change that in the future this code might stop working. I wonder if we should just bite the bullet and clear sStackedIfaces inside updateIfacesLocked? That will ensure that we\u0027re not relying on the naming scheme for the correctness of this code.",
+      "range": {
+        "startLine": 250,
+        "startChar": 85,
+        "endLine": 250,
+        "endChar": 95
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2dc31730_75ac6f43",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-27T14:04:12Z",
+      "side": 1,
+      "message": "Actually it looks like this is guarded by mStatsLock, not sStackedInterfaces: all accesses to it are done with mStatsLock held, and we never do synchronized(sStackedIfaces).",
+      "range": {
+        "startLine": 251,
+        "startChar": 16,
+        "endLine": 251,
+        "endChar": 30
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86edd201_05e911a5",
+        "filename": "tests/net/java/android/net/NetworkStatsTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-27T14:04:12Z",
+      "side": 1,
+      "message": "Nit: the system uid is Process.SYSTEM_UID, which is 1000, not 0. 0 is Process.ROOT_UID. Use that instead?",
+      "range": {
+        "startLine": 651,
+        "startChar": 16,
+        "endLine": 651,
+        "endChar": 25
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b2356896_bd3ca269",
+        "filename": "tests/net/java/android/net/NetworkStatsTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 664,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-27T14:04:12Z",
+      "side": 1,
+      "message": "Is this 10001 appUid? If so, use that.",
+      "range": {
+        "startLine": 664,
+        "startChar": 30,
+        "endLine": 664,
+        "endChar": 35
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "579a045a_6e13958a",
+        "filename": "tests/net/java/android/net/NetworkStatsTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 670,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-27T14:04:12Z",
+      "side": 1,
+      "message": "rootUid",
+      "range": {
+        "startLine": 670,
+        "startChar": 32,
+        "endLine": 670,
+        "endChar": 33
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
