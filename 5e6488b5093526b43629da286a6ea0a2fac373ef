@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c975f9de_ae2b07ea",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-02-28T04:55:14Z",
+      "side": 1,
+      "message": "I\u0027m not sure we do, but apply464xlatAdjustments skips interfaces that are not stacked, so we\u0027d need to have another stacked interface with the same prefix: I don\u0027t know if that is possible at the moment.\nSome kind of clat marker in the base-\u003estacked association would be best, but I don\u0027t think we have that.",
+      "parentUuid": "2bf99a6f_ecf6dd46",
+      "range": {
+        "startLine": 98,
+        "startChar": 58,
+        "endLine": 98,
+        "endChar": 60
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8f877fa9_e6e35112",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 1
