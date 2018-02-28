@@ -22,6 +22,30 @@
       "revId": "1028b886c6be2e78fe647a7d04b08e9eab3a35c3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dfffb109_611aa9ff",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1828,
+      "author": {
+        "id": 1103264
+      },
+      "writtenOn": "2018-02-28T17:29:44Z",
+      "side": 1,
+      "message": "The plan is to hard coded this in dialer until this api is ready to be made public.",
+      "parentUuid": "3767d413_50533f39",
+      "range": {
+        "startLine": 1828,
+        "startChar": 7,
+        "endLine": 1828,
+        "endChar": 12
+      },
+      "revId": "1028b886c6be2e78fe647a7d04b08e9eab3a35c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
