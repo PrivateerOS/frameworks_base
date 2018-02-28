@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "481a76fb_f311b77b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-02-28T03:16:51Z",
+      "side": 1,
+      "message": "Nit : By convention patch summaries are usually written in the imperative voice, as if you ordered the patch to fix the bug : \"Fix network usage...\"",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 5
+      },
+      "revId": "388d85f904841abb3b045e6b879a672333740c38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "263ce272_ec7be72c",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-02-28T03:16:51Z",
+      "side": 1,
+      "message": "Considering this is private and now readNetworkStatsDetail() only calls this, I suggest merging them",
+      "range": {
+        "startLine": 229,
+        "startChar": 25,
+        "endLine": 229,
+        "endChar": 55
+      },
+      "revId": "388d85f904841abb3b045e6b879a672333740c38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

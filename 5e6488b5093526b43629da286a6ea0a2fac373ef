@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "2bf99a6f_ecf6dd46",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-02-28T03:16:51Z",
+      "side": 1,
+      "message": "Do we have a guarantee that this prefix cannot ever happen on non-clatd interfaces ?",
+      "range": {
+        "startLine": 98,
+        "startChar": 58,
+        "endLine": 98,
+        "endChar": 60
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8f877fa9_e6e35112",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 1
