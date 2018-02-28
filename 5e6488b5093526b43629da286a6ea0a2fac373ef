@@ -96,6 +96,29 @@
     },
     {
       "key": {
+        "uuid": "ded2cd8f_49084ac2",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-28T08:46:30Z",
+      "side": 1,
+      "message": "Because counters must never roll backwards, once a given interface is stacked on top of an underlying interface, the stacked interface can never be stacked on top of another interface.",
+      "range": {
+        "startLine": 250,
+        "startChar": 95,
+        "endLine": 250,
+        "endChar": 96
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2dc31730_75ac6f43",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 1

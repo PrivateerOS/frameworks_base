@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "26518968_3cc7e7c4",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-28T08:46:30Z",
+      "side": 1,
+      "message": "The stats are not on a per-socket basis, though. Maybe remove this text?",
+      "range": {
+        "startLine": 222,
+        "startChar": 63,
+        "endLine": 222,
+        "endChar": 85
+      },
+      "revId": "9ffe6e02bbd94e9f7c2892ad5ae1b3885d1ad620",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "59676a18_9fc80859",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-28T08:46:30Z",
+      "side": 1,
+      "message": "I don\u0027t think we should necessarily add this text here. There\u0027s a lot going on in this method and 464xlat adjustment is just a small part of it.",
+      "range": {
+        "startLine": 234,
+        "startChar": 0,
+        "endLine": 236,
+        "endChar": 62
+      },
+      "revId": "9ffe6e02bbd94e9f7c2892ad5ae1b3885d1ad620",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
