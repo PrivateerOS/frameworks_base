@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3767d413_50533f39",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1828,
+      "author": {
+        "id": 1237921
+      },
+      "writtenOn": "2018-02-28T11:08:52Z",
+      "side": 1,
+      "message": "If we add @hide, Dialer will be build error.\n\nIn my understanding, Dialer can\u0027t use hide APIs because it defines this in the Android.mk.\n\n/packages/apps/Dialer/Android.mk\nLOCAL_SDK_VERSION :\u003d system_current",
+      "range": {
+        "startLine": 1828,
+        "startChar": 7,
+        "endLine": 1828,
+        "endChar": 12
+      },
+      "revId": "1028b886c6be2e78fe647a7d04b08e9eab3a35c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
