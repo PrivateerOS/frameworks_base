@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "177c6d32_a86ef37f",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-02-28T03:07:26Z",
+      "side": 1,
+      "message": "\"Since boot\" would not be correct indeed, maybe \"latest (stacked) -\u003e (base) association for each interface seen as stacked\" would work better ? This does not solve the issue if a stacked interface is ever \"unstacked\" (set as an \"independent\" interface) though, I\u0027d need to clear obsolete associations in updateIfacesLocked.\n\nI don\u0027t understand the flow you mentioned with \"we only populate this map in updateIfacesLocked, right after doing a poll\": updateIfaces is called in forceUpdateIfaces (from ConnectivityService#notifyIfacesChangedForNetworkStats) or through the Handler for MSG_UPDATE_IFACES (not sure where that might be called). Do you mean that this always happens after a stats poll ? Maybe we can discuss this directly.",
+      "parentUuid": "8f877fa9_e6e35112",
+      "range": {
+        "startLine": 250,
+        "startChar": 85,
+        "endLine": 250,
+        "endChar": 95
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2dc31730_75ac6f43",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ff1f1fb4_66fb4d21",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-02-28T03:07:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2dc31730_75ac6f43",
+      "range": {
+        "startLine": 251,
+        "startChar": 16,
+        "endLine": 251,
+        "endChar": 30
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "14106872_6520d840",
+        "filename": "tests/net/java/android/net/NetworkStatsTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-02-28T03:07:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86edd201_05e911a5",
+      "range": {
+        "startLine": 651,
+        "startChar": 16,
+        "endLine": 651,
+        "endChar": 25
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b2356896_bd3ca269",
         "filename": "tests/net/java/android/net/NetworkStatsTest.java",
         "patchSetId": 1
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "8d6ee76c_ffd0de4c",
+        "filename": "tests/net/java/android/net/NetworkStatsTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 664,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-02-28T03:07:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b2356896_bd3ca269",
+      "range": {
+        "startLine": 664,
+        "startChar": 30,
+        "endLine": 664,
+        "endChar": 35
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "579a045a_6e13958a",
         "filename": "tests/net/java/android/net/NetworkStatsTest.java",
         "patchSetId": 1
@@ -114,6 +210,30 @@
       "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c239619a_a8a6286e",
+        "filename": "tests/net/java/android/net/NetworkStatsTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 670,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-02-28T03:07:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "579a045a_6e13958a",
+      "range": {
+        "startLine": 670,
+        "startChar": 32,
+        "endLine": 670,
+        "endChar": 33
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
