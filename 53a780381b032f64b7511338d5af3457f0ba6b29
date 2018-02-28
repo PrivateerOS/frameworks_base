@@ -22,6 +22,30 @@
       "revId": "53a780381b032f64b7511338d5af3457f0ba6b29",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4f1fa41d_ed0b5834",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1359,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-02-28T10:40:34Z",
+      "side": 1,
+      "message": "Done. Had the UID set in the constructor for NetworkRequest.Builder, as it seemed more intuitive that a privileged app could say setCapabilities() with a NetworkCapabilities object set up however it wants and have that respected. It can still say request.networkCapabilities.setUids().\n\nAlso done for null meaning \"any\" in the request. We concluded it was more intuitive this way. I don\u0027t think the constant is necessary or useful – I see no use case for it, and if there is it\u0027s easy enough to write a set like the one you describe.",
+      "parentUuid": "01454f27_6d86c6de",
+      "range": {
+        "startLine": 1355,
+        "startChar": 0,
+        "endLine": 1359,
+        "endChar": 9
+      },
+      "revId": "53a780381b032f64b7511338d5af3457f0ba6b29",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
