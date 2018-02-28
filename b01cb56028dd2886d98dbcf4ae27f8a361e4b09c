@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b90a2f1d_bc7015bb",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 890,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-28T15:15:32Z",
+      "side": 1,
+      "message": "Nit: \"in practice\".",
+      "range": {
+        "startLine": 890,
+        "startChar": 26,
+        "endLine": 890,
+        "endChar": 41
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8699b30b_a20dac3c",
+        "filename": "core/java/android/net/NetworkRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-28T15:15:32Z",
+      "side": 1,
+      "message": "NETWORK_SETTINGS",
+      "range": {
+        "startLine": 143,
+        "startChar": 48,
+        "endLine": 143,
+        "endChar": 68
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5590136c_ea0c8d52",
+        "filename": "core/java/android/net/NetworkRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-28T15:15:32Z",
+      "side": 1,
+      "message": "myUid",
+      "range": {
+        "startLine": 145,
+        "startChar": 54,
+        "endLine": 145,
+        "endChar": 59
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "136997be_121c4c12",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1334,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-28T15:15:32Z",
+      "side": 1,
+      "message": "Is this TODO now resolved?",
+      "range": {
+        "startLine": 1333,
+        "startChar": 0,
+        "endLine": 1334,
+        "endChar": 65
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "662f017d_802dc214",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1350,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-28T15:15:32Z",
+      "side": 1,
+      "message": "I notice that this method used to return a copy in all cases. But after this CL, in this case will return the original object. I think this is incorrect in some codepaths, e.g., the call while processing ConnectivityManager.CALLBACK_CAP_CHANGED. It might be safer to do:\n\n    nc \u003d new NetworkCapabilities(nc);\n    if (checkSettingsPermission()) return nc;\n    return nc.setUids(null);\n\nor somesuch.",
+      "range": {
+        "startLine": 1350,
+        "startChar": 39,
+        "endLine": 1350,
+        "endChar": 48
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e767410c_b118d470",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1354,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-28T15:15:32Z",
+      "side": 1,
+      "message": "This name is a bit long. restrictRequestUids? enforceRequestUids? forceRequestUidRanges?",
+      "range": {
+        "startLine": 1354,
+        "startChar": 17,
+        "endLine": 1354,
+        "endChar": 59
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e8dc891_4e3b0f54",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4957,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-28T15:15:32Z",
+      "side": 1,
+      "message": "I don\u0027t think it\u0027s correct to call this here. This code runs on the ConnectivityService handler thread, where checkSettingsPermission will always return true.\n\nI think this is why checkCallingOrSelfPermission is regarded to be dangerous.\n\nOne way to fix this would be to add checkSettingsPermission override that takes an \"int uid\" and call it with nri.mUid.",
+      "range": {
+        "startLine": 4957,
+        "startChar": 47,
+        "endLine": 4957,
+        "endChar": 90
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0dafd3cb_632c108c",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3776,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-28T15:15:32Z",
+      "side": 1,
+      "message": "Nit: seems like it would be helpful if MockNetworkAgent automatically removed NOT_VPN if created with TRANSPORT_VPN. That way, test cases wouldn\u0027t have to remember to do that. (But perhaps that would be surprising? Either way is fine.)",
+      "range": {
+        "startLine": 3776,
+        "startChar": 8,
+        "endLine": 3776,
+        "endChar": 90
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
