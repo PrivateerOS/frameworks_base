@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9b61b6f7_c6006e78",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1334,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-03-02T08:47:45Z",
+      "side": 1,
+      "message": "We should add a comment that this is only correct if we\u0027re performing a binder IPC on behalf of a caller. Otherwise, Binder.getCallingUid() will be SYSTEM_UID, and this will return a NetworkCapabilities object that has the full UIDs, which may or may not be correct.\n\nIn a future CL, we might want to remove the UID fixups here, and just always return the full UIDs. Then we\u0027d just put the calls to networkCapabilitiesWithoutUidsUnlessAllowed into the callers of this function. The callers have much more context on what they should do.\n\nThis is not a problem in this CL because the code is correct - there are only two callers of this method.",
+      "range": {
+        "startLine": 1334,
+        "startChar": 52,
+        "endLine": 1334,
+        "endChar": 74
+      },
+      "revId": "b552c4655f59131cbfd00beaf9cbfcd291dfe852",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
