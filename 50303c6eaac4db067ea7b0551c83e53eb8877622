@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b60df66f_2b13f3dc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1286922
+      },
+      "writtenOn": "2018-03-02T05:06:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce83e7b8_923b6445",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 10
+      },
+      "revId": "50303c6eaac4db067ea7b0551c83e53eb8877622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "45340a94_7795ae73",
         "filename": "core/java/android/util/StatsLog.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "50303c6eaac4db067ea7b0551c83e53eb8877622",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6491cbea_31975a78",
+        "filename": "core/java/android/util/StatsLog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1286922
+      },
+      "writtenOn": "2018-03-02T05:06:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "45340a94_7795ae73",
+      "range": {
+        "startLine": 21,
+        "startChar": 3,
+        "endLine": 21,
+        "endChar": 28
+      },
+      "revId": "50303c6eaac4db067ea7b0551c83e53eb8877622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
