@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "45340a94_7795ae73",
+        "filename": "core/java/android/util/StatsLog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1261841
+      },
+      "writtenOn": "2018-03-02T03:29:53Z",
+      "side": 1,
+      "message": "add comment that this will be removed once we cut master to aosp?",
+      "range": {
+        "startLine": 21,
+        "startChar": 3,
+        "endLine": 21,
+        "endChar": 28
+      },
+      "revId": "50303c6eaac4db067ea7b0551c83e53eb8877622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
