@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "986542fa_2c0474f8",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 890,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T09:53:40Z",
+      "side": 1,
+      "message": "Damn I\u0027ve been speaking English wrong the whole time\nDone.",
+      "parentUuid": "b90a2f1d_bc7015bb",
+      "range": {
+        "startLine": 890,
+        "startChar": 26,
+        "endLine": 890,
+        "endChar": 41
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8699b30b_a20dac3c",
         "filename": "core/java/android/net/NetworkRequest.java",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b6479c6f_82c778dc",
+        "filename": "core/java/android/net/NetworkRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T09:53:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8699b30b_a20dac3c",
+      "range": {
+        "startLine": 143,
+        "startChar": 48,
+        "endLine": 143,
+        "endChar": 68
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "52d1e3b1_b9b5265a",
+        "filename": "core/java/android/net/NetworkRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T09:53:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5590136c_ea0c8d52",
+      "range": {
+        "startLine": 145,
+        "startChar": 54,
+        "endLine": 145,
+        "endChar": 59
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "136997be_121c4c12",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
@@ -91,6 +163,30 @@
       "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ffd09cda_673dc156",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1334,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T09:53:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "136997be_121c4c12",
+      "range": {
+        "startLine": 1333,
+        "startChar": 0,
+        "endLine": 1334,
+        "endChar": 65
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "2ce72940_2840e064",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1350,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T09:53:40Z",
+      "side": 1,
+      "message": "Done (though not in the same style ; I usually avoid reassigning the args of a function except in very rare cases, and newer languages like Kotlin typically don\u0027t even let you do it).",
+      "parentUuid": "662f017d_802dc214",
+      "range": {
+        "startLine": 1350,
+        "startChar": 39,
+        "endLine": 1350,
+        "endChar": 48
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e767410c_b118d470",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
@@ -137,6 +257,30 @@
       "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fcb8ab45_a281a800",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1354,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T09:53:40Z",
+      "side": 1,
+      "message": "I made it restrictRequestUidsForCaller, as I think it\u0027s good to draw the attention on the fact that it depends on the caller. WDYT ? If you think it\u0027s still too long I\u0027ll make it restrictRequestUids.",
+      "parentUuid": "e767410c_b118d470",
+      "range": {
+        "startLine": 1354,
+        "startChar": 17,
+        "endLine": 1354,
+        "endChar": 59
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "f69bb577_6ffe151d",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4957,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T09:53:40Z",
+      "side": 1,
+      "message": "Agree with your assessment, and implemented as you suggested.",
+      "parentUuid": "7e8dc891_4e3b0f54",
+      "range": {
+        "startLine": 4957,
+        "startChar": 47,
+        "endLine": 4957,
+        "endChar": 90
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0dafd3cb_632c108c",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 2
@@ -183,6 +351,30 @@
       "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "159fdf4c_e3287c48",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3776,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T09:53:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0dafd3cb_632c108c",
+      "range": {
+        "startLine": 3776,
+        "startChar": 8,
+        "endLine": 3776,
+        "endChar": 90
+      },
+      "revId": "b01cb56028dd2886d98dbcf4ae27f8a361e4b09c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
