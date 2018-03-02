@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "5ac0f5fb_49427128",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T14:12:48Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "c975f9de_ae2b07ea",
+      "range": {
+        "startLine": 98,
+        "startChar": 58,
+        "endLine": 98,
+        "endChar": 60
+      },
+      "revId": "5e6488b5093526b43629da286a6ea0a2fac373ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8f877fa9_e6e35112",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 1
