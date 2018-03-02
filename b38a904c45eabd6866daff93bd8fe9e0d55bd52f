@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bbc01d1b_01439065",
+        "filename": "core/java/android/net/INattKeepaliveCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-02T19:26:28Z",
+      "side": 1,
+      "message": "Should this be \"Invoked to report that a NattKeepalive session has successfully started\"?\n\nRequested sounds like it hasn\u0027t started yet?",
+      "range": {
+        "startLine": 23,
+        "startChar": 63,
+        "endLine": 23,
+        "endChar": 72
+      },
+      "revId": "b38a904c45eabd6866daff93bd8fe9e0d55bd52f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bdaf644f_fc9fd074",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-02T19:26:28Z",
+      "side": 1,
+      "message": "These first two appear to not be used anywhere else. Perhaps just using the local variables?",
+      "range": {
+        "startLine": 272,
+        "startChar": 0,
+        "endLine": 273,
+        "endChar": 50
+      },
+      "revId": "b38a904c45eabd6866daff93bd8fe9e0d55bd52f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8a64c0be_1c4beb6d",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-02T19:26:28Z",
+      "side": 1,
+      "message": "I assume onError() and onStopped can\u0027t both be called? Otherwise we could end up with a NPE when one clears the keepalive callback handler, then the other tries to use it.",
+      "range": {
+        "startLine": 285,
+        "startChar": 0,
+        "endLine": 285,
+        "endChar": 97
+      },
+      "revId": "b38a904c45eabd6866daff93bd8fe9e0d55bd52f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f61859e0_cfed22e3",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-02T19:26:28Z",
+      "side": 1,
+      "message": "Should we let IpSecService manage the callbacks as part of the resources? It\u0027d give us a central location to ensure synchronization and callback management, and maybe allow us to remove mLock?",
+      "range": {
+        "startLine": 327,
+        "startChar": 0,
+        "endLine": 330,
+        "endChar": 13
+      },
+      "revId": "b38a904c45eabd6866daff93bd8fe9e0d55bd52f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5a179666_f189a86c",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-02T19:26:28Z",
+      "side": 1,
+      "message": "It seems like we\u0027re checking for an active keepalive both here and in IpSecTransform. Perhaps we should de-duplicate?",
+      "range": {
+        "startLine": 662,
+        "startChar": 12,
+        "endLine": 662,
+        "endChar": 36
+      },
+      "revId": "b38a904c45eabd6866daff93bd8fe9e0d55bd52f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
