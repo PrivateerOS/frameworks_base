@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fdac1d6b_e710aa7b",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 854,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-06T06:32:02Z",
+      "side": 1,
+      "message": "Long line",
+      "range": {
+        "startLine": 854,
+        "startChar": 96,
+        "endLine": 854,
+        "endChar": 101
+      },
+      "revId": "54935a7192b72ca6b618b81904f1ee8bb01fbf1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
