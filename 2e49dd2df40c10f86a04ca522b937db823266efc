@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "305175d6_9d571a20",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-06T10:00:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc837eb1_7df17e57",
+      "revId": "2e49dd2df40c10f86a04ca522b937db823266efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bbe73cb1_bad911e5",
         "filename": "core/java/android/net/NetworkStats.java",
         "patchSetId": 2
@@ -39,6 +57,30 @@
       "revId": "2e49dd2df40c10f86a04ca522b937db823266efc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "598b3580_03be59a4",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 835,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-06T10:00:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bbe73cb1_bad911e5",
+      "range": {
+        "startLine": 835,
+        "startChar": 17,
+        "endLine": 835,
+        "endChar": 21
+      },
+      "revId": "2e49dd2df40c10f86a04ca522b937db823266efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "5baf0f9f_777886bd",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 837,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-06T10:00:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "407879ec_bce872bf",
+      "range": {
+        "startLine": 837,
+        "startChar": 45,
+        "endLine": 837,
+        "endChar": 46
+      },
+      "revId": "2e49dd2df40c10f86a04ca522b937db823266efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "52e410b8_108e6726",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 2
@@ -76,6 +142,30 @@
       "writtenOn": "2018-03-06T08:52:40Z",
       "side": 1,
       "message": "Hmm. Getting all the stats and then filtering them for the desired parameters could cause lots of memory to be allocated and data to be copied, only to be then thrown away.\n\nWhat sort of operations do we expect callers to do? If they will typically only pass empty filters, then perhaps it\u0027s OK to do this. If we expect that they will usually pass restrictive filters (e.g., just one UID, just one interface), then we might want to pass those values down into NetworkStatsFactory and have that do the filtering for us at parsing time.\n\nWe could either add the filts as extra parameters to NetworkManagementService#getNetworkStatsUidDetail, or just observe that that method is only ever called from here, and move the method into here.",
+      "range": {
+        "startLine": 754,
+        "startChar": 33,
+        "endLine": 755,
+        "endChar": 24
+      },
+      "revId": "2e49dd2df40c10f86a04ca522b937db823266efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c1ecc1ef_cf49a208",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 755,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-06T10:00:05Z",
+      "side": 1,
+      "message": "The problem I had with passing filters down to NetworkStatsFactory is that some stats that do not match the filters could actually matter to apply 464xlat adjustments to other stats afterwards.\n\nFor BatteryStats, they are doing 2 calls with only interface filters: one for wifi interfaces and one for mobile interfaces. In that particular case this may be fine as long as the caller includes base and stacked interfaces in the filters. I could enforce that by expanding the interfaces filter with the base\u003c-\u003estacked pairs, then get data, apply corrections, and filter again (dropping support for uid and tag filters).\n\nA small optimization I was thinking of for NetworkStats was to only write \"size\" values and not \"capacity\" in writeToParcel, so when this is called through Binder in another process we use a little less memory. But that does not solve reading all the values at the beginning.",
+      "parentUuid": "52e410b8_108e6726",
       "range": {
         "startLine": 754,
         "startChar": 33,
