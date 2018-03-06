@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dc837eb1_7df17e57",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-03-06T08:52:40Z",
+      "side": 1,
+      "message": "Suggest using \"entry\" for consistency.",
+      "revId": "2e49dd2df40c10f86a04ca522b937db823266efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bbe73cb1_bad911e5",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 835,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-03-06T08:52:40Z",
+      "side": 1,
+      "message": "entries?",
+      "range": {
+        "startLine": 835,
+        "startChar": 17,
+        "endLine": 835,
+        "endChar": 21
+      },
+      "revId": "2e49dd2df40c10f86a04ca522b937db823266efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "407879ec_bce872bf",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 837,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-03-06T08:52:40Z",
+      "side": 1,
+      "message": "in place. After this method is called, size is the number of matching entries, and capacity is the previous capacity.",
+      "range": {
+        "startLine": 837,
+        "startChar": 45,
+        "endLine": 837,
+        "endChar": 46
+      },
+      "revId": "2e49dd2df40c10f86a04ca522b937db823266efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52e410b8_108e6726",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 755,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-03-06T08:52:40Z",
+      "side": 1,
+      "message": "Hmm. Getting all the stats and then filtering them for the desired parameters could cause lots of memory to be allocated and data to be copied, only to be then thrown away.\n\nWhat sort of operations do we expect callers to do? If they will typically only pass empty filters, then perhaps it\u0027s OK to do this. If we expect that they will usually pass restrictive filters (e.g., just one UID, just one interface), then we might want to pass those values down into NetworkStatsFactory and have that do the filtering for us at parsing time.\n\nWe could either add the filts as extra parameters to NetworkManagementService#getNetworkStatsUidDetail, or just observe that that method is only ever called from here, and move the method into here.",
+      "range": {
+        "startLine": 754,
+        "startChar": 33,
+        "endLine": 755,
+        "endChar": 24
+      },
+      "revId": "2e49dd2df40c10f86a04ca522b937db823266efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
