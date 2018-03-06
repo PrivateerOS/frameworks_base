@@ -22,6 +22,30 @@
       "revId": "54935a7192b72ca6b618b81904f1ee8bb01fbf1b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc9db743_0bbfb189",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 854,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-06T07:07:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fdac1d6b_e710aa7b",
+      "range": {
+        "startLine": 854,
+        "startChar": 96,
+        "endLine": 854,
+        "endChar": 101
+      },
+      "revId": "54935a7192b72ca6b618b81904f1ee8bb01fbf1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
