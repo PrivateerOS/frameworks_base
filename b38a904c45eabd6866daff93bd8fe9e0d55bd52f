@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f0993ddd_d6359d43",
+        "filename": "core/java/android/net/INattKeepaliveCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-07T00:38:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bbc01d1b_01439065",
+      "range": {
+        "startLine": 23,
+        "startChar": 63,
+        "endLine": 23,
+        "endChar": 72
+      },
+      "revId": "b38a904c45eabd6866daff93bd8fe9e0d55bd52f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bdaf644f_fc9fd074",
         "filename": "core/java/android/net/IpSecTransform.java",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2018-03-02T19:26:28Z",
       "side": 1,
       "message": "These first two appear to not be used anywhere else. Perhaps just using the local variables?",
+      "range": {
+        "startLine": 272,
+        "startChar": 0,
+        "endLine": 273,
+        "endChar": 50
+      },
+      "revId": "b38a904c45eabd6866daff93bd8fe9e0d55bd52f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c2352271_37fa80b9",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-07T00:38:39Z",
+      "side": 1,
+      "message": "Moved in to Callback as final.",
+      "parentUuid": "bdaf644f_fc9fd074",
       "range": {
         "startLine": 272,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "4bfc432e_455d3bf6",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-07T00:38:39Z",
+      "side": 1,
+      "message": "Addressed by the previous change (moved in to the INattKeepalive instance).",
+      "parentUuid": "8a64c0be_1c4beb6d",
+      "range": {
+        "startLine": 285,
+        "startChar": 0,
+        "endLine": 285,
+        "endChar": 97
+      },
+      "revId": "b38a904c45eabd6866daff93bd8fe9e0d55bd52f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f61859e0_cfed22e3",
         "filename": "core/java/android/net/IpSecTransform.java",
         "patchSetId": 4
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "f06a412a_4a6b3f27",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-07T00:38:39Z",
+      "side": 1,
+      "message": "It mostly is, but we can\u0027t remove mLock which ensures not only safety but order-of-operations. This is also here to ensure order-of-operations. Basically, the entire start() procedure has to complete before someone can call stop(). Otherwise, either the old order or new order of start() has problems.",
+      "parentUuid": "f61859e0_cfed22e3",
+      "range": {
+        "startLine": 327,
+        "startChar": 0,
+        "endLine": 330,
+        "endChar": 13
+      },
+      "revId": "b38a904c45eabd6866daff93bd8fe9e0d55bd52f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5a179666_f189a86c",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 4
@@ -105,6 +201,30 @@
       "writtenOn": "2018-03-02T19:26:28Z",
       "side": 1,
       "message": "It seems like we\u0027re checking for an active keepalive both here and in IpSecTransform. Perhaps we should de-duplicate?",
+      "range": {
+        "startLine": 662,
+        "startChar": 12,
+        "endLine": 662,
+        "endChar": 36
+      },
+      "revId": "b38a904c45eabd6866daff93bd8fe9e0d55bd52f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4bb398e1_0f3732ba",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-07T00:38:39Z",
+      "side": 1,
+      "message": "The problem is that we are caching things that we locally generate inside of the IpSecTransform, and we are separately caching stuff here. We *have* to check here because otherwise we have something abuse-able, so this check prevents abuse. Within IpSecTransform, we also want to check because we are trying to avoid clobbering objects. I can re-work the IpSecTransform to not clobber anything unless this succeeds. It results in a weird pattern, but that\u0027s ok. You\u0027ll see it.",
+      "parentUuid": "5a179666_f189a86c",
       "range": {
         "startLine": 662,
         "startChar": 12,
