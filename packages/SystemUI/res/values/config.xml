@@ -1049,4 +1049,14 @@
 
     <!-- The width of the shortcut helper container, as a fraction of the screen's width. -->
     <item name="shortcut_helper_screen_width_fraction" format="float" type="dimen">1.0</item>
+
+    <!-- Timeout until Navigation Bar auto dim function is started -->
+    <integer name="navbar_auto_dim_timeout">2250</integer>
+    <!-- Duration time of NavigationBar auto dim function -->
+    <integer name="navbar_auto_dim_duration">1500</integer>
+    <!-- Alpha value of dark NavigationBar Button after auto dim -->
+    <item name="navbar_dim_dark_button_alpha" format="float" type="integer">0.7</item>
+    <!-- Alpha value of light NavigationBar Button after auto dim -->
+    <item name="navbar_dim_light_button_alpha" format="float" type="integer">0.6</item>
+
 </resources>
