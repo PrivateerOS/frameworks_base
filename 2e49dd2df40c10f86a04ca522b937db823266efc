@@ -175,6 +175,30 @@
       "revId": "2e49dd2df40c10f86a04ca522b937db823266efc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54a58806_dd3f2ee8",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 755,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-08T04:28:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c1ecc1ef_cf49a208",
+      "range": {
+        "startLine": 754,
+        "startChar": 33,
+        "endLine": 755,
+        "endChar": 24
+      },
+      "revId": "2e49dd2df40c10f86a04ca522b937db823266efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
