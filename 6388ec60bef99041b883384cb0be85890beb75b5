@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1904aec1_f67ecc16",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-08T08:49:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d3ea7a30_09796e75",
+      "range": {
+        "startLine": 101,
+        "startChar": 29,
+        "endLine": 101,
+        "endChar": 48
+      },
+      "revId": "6388ec60bef99041b883384cb0be85890beb75b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "af7e32c0_747dffa8",
         "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
         "patchSetId": 4
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "c2473fb6_d718a7e2",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-08T08:49:04Z",
+      "side": 1,
+      "message": "Not sure that would work, but it\u0027s probably best to avoid it indeed - done.",
+      "parentUuid": "af7e32c0_747dffa8",
+      "range": {
+        "startLine": 67,
+        "startChar": 9,
+        "endLine": 67,
+        "endChar": 16
+      },
+      "revId": "6388ec60bef99041b883384cb0be85890beb75b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f638f1b6_b4a60789",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 4
@@ -59,6 +107,30 @@
       "writtenOn": "2018-03-02T14:12:48Z",
       "side": 1,
       "message": "Why change this ?",
+      "range": {
+        "startLine": 1862,
+        "startChar": 60,
+        "endLine": 1862,
+        "endChar": 0
+      },
+      "revId": "6388ec60bef99041b883384cb0be85890beb75b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "496505d7_d3c0b686",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1862,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-08T08:49:04Z",
+      "side": 1,
+      "message": "In this patchset I separated readNetworkStatsDetail (with clat adjustments but not done correctly due to missing tethering data, used by BatteryStats/other clients) and readRawNetworkStatsDetail (without clat adjustments, internal, adjustments done later once we have all necessary data).\nEventually we decided to try to migrate BatteryStats off NetworkStatsFactory, so reverting this in next patchset.",
+      "parentUuid": "f638f1b6_b4a60789",
       "range": {
         "startLine": 1862,
         "startChar": 60,
