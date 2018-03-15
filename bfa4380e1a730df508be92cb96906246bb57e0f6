@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1d0efd41_c15cf715",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2167,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2018-03-15T00:47:22Z",
+      "side": 1,
+      "message": "I think it might be cleaner to just use can unary operator gated by \"enable\" so that we don\u0027t have two lines that are almost the same. \n\nOr we can just use a variable to store the intended state and assign it to ENABLE/DISABLE based on the \"enable\" value.",
+      "range": {
+        "startLine": 2157,
+        "startChar": 0,
+        "endLine": 2167,
+        "endChar": 13
+      },
+      "revId": "bfa4380e1a730df508be92cb96906246bb57e0f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
