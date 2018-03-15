@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "61272bf0_67742a47",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 773,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-15T08:40:41Z",
+      "side": 1,
+      "message": "Should this be static ? I don\u0027t think it makes a lot of sense to call this method on one object passing it another.",
+      "range": {
+        "startLine": 773,
+        "startChar": 16,
+        "endLine": 773,
+        "endChar": 39
+      },
+      "revId": "f9fd37e1812b53d5ccca0abf61afba9099fb6da4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ea9434e2_92b2d87b",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 786,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-15T08:40:41Z",
+      "side": 1,
+      "message": "Why copy this here ? I think this can be removed, or if you feel it\u0027s really relevant, just say to refer to the method comment.",
+      "range": {
+        "startLine": 781,
+        "startChar": 0,
+        "endLine": 786,
+        "endChar": 64
+      },
+      "revId": "f9fd37e1812b53d5ccca0abf61afba9099fb6da4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f2d3f6eb_c55df7b0",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-15T08:40:41Z",
+      "side": 1,
+      "message": "Why this ? Are you taking a snapshot to make sure it\u0027s not mutated during iteration ? If so I suggest a comment.",
+      "range": {
+        "startLine": 771,
+        "startChar": 36,
+        "endLine": 771,
+        "endChar": 44
+      },
+      "revId": "f9fd37e1812b53d5ccca0abf61afba9099fb6da4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
