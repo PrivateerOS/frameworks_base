@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1700b979_849a802d",
+        "filename": "core/java/android/os/INetworkManagementService.aidl",
+        "patchSetId": 6
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-15T09:42:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ac129b3a_ca4f0d5d",
+      "range": {
+        "startLine": 273,
+        "startChar": 78,
+        "endLine": 273,
+        "endChar": 79
+      },
+      "revId": "38ebe5b8dce3c7d029bffd79487b92856a8b8c26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "32c9053d_eac518ff",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 6
@@ -45,6 +69,30 @@
       "revId": "38ebe5b8dce3c7d029bffd79487b92856a8b8c26",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fc0a841a_cc190394",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1498,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-15T09:42:29Z",
+      "side": 1,
+      "message": "Clearer indeed - done.",
+      "parentUuid": "32c9053d_eac518ff",
+      "range": {
+        "startLine": 1498,
+        "startChar": 21,
+        "endLine": 1498,
+        "endChar": 67
+      },
+      "revId": "38ebe5b8dce3c7d029bffd79487b92856a8b8c26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
