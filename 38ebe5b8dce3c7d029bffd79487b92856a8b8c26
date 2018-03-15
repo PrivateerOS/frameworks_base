@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ac129b3a_ca4f0d5d",
+        "filename": "core/java/android/os/INetworkManagementService.aidl",
+        "patchSetId": 6
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-15T08:26:45Z",
+      "side": 1,
+      "message": "Nit : code style recommends this ends with a full stop (.)",
+      "range": {
+        "startLine": 273,
+        "startChar": 78,
+        "endLine": 273,
+        "endChar": 79
+      },
+      "revId": "38ebe5b8dce3c7d029bffd79487b92856a8b8c26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32c9053d_eac518ff",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1498,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-15T08:26:45Z",
+      "side": 1,
+      "message": "Suggest the following wording if you agree with me that it\u0027s clearer :\n@param ifaces A list of interfaces the stats should be restricted to, or INTERFACES_ALL.",
+      "range": {
+        "startLine": 1498,
+        "startChar": 21,
+        "endLine": 1498,
+        "endChar": 67
+      },
+      "revId": "38ebe5b8dce3c7d029bffd79487b92856a8b8c26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
