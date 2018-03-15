@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "dd852031_1292d005",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 773,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-15T10:53:55Z",
+      "side": 1,
+      "message": "Good point - done.",
+      "parentUuid": "61272bf0_67742a47",
+      "range": {
+        "startLine": 773,
+        "startChar": 16,
+        "endLine": 773,
+        "endChar": 39
+      },
+      "revId": "f9fd37e1812b53d5ccca0abf61afba9099fb6da4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ea9434e2_92b2d87b",
         "filename": "core/java/android/net/NetworkStats.java",
         "patchSetId": 5
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "54bad40a_e19357e1",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 786,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-15T10:53:55Z",
+      "side": 1,
+      "message": "I just forgot to remove it from here - done.",
+      "parentUuid": "ea9434e2_92b2d87b",
+      "range": {
+        "startLine": 781,
+        "startChar": 0,
+        "endLine": 786,
+        "endChar": 64
+      },
+      "revId": "f9fd37e1812b53d5ccca0abf61afba9099fb6da4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f2d3f6eb_c55df7b0",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 5
@@ -68,6 +116,30 @@
       "revId": "f9fd37e1812b53d5ccca0abf61afba9099fb6da4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ceeb43a6_d4a4b88a",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-15T10:53:55Z",
+      "side": 1,
+      "message": "Yes, that\u0027s so I don\u0027t have to hold mStatsLock while calling getNetworkStatsUidDetail. mStackedIfaces should be very small (1 or 2 entries). getNetworkStatsUidDetail gets its data from different sources that don\u0027t use the same locks so these snapshots won\u0027t be perfectly in sync with the map anyway.\nComment added.",
+      "parentUuid": "f2d3f6eb_c55df7b0",
+      "range": {
+        "startLine": 771,
+        "startChar": 36,
+        "endLine": 771,
+        "endChar": 44
+      },
+      "revId": "f9fd37e1812b53d5ccca0abf61afba9099fb6da4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
