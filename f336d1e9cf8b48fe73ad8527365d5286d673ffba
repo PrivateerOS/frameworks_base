@@ -70,6 +70,30 @@
       "revId": "f336d1e9cf8b48fe73ad8527365d5286d673ffba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c817ff11_fe0dd423",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2162,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2018-03-19T21:58:00Z",
+      "side": 1,
+      "message": "Are we differentiating between uid and package name? Aren\u0027t we generally using uid, and not package name? Don\u0027t we internally convert uid to package name (somehow, even though it\u0027s n:n)?",
+      "parentUuid": "15389158_f6e6dc20",
+      "range": {
+        "startLine": 2162,
+        "startChar": 61,
+        "endLine": 2162,
+        "endChar": 72
+      },
+      "revId": "f336d1e9cf8b48fe73ad8527365d5286d673ffba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
