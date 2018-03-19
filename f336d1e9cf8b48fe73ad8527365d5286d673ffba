@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "98dd48b9_f64e6066",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2162,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2018-03-19T21:43:28Z",
+      "side": 1,
+      "message": "Why do we take a uid as well as the package name? Isn\u0027t the attribution/uid supposed to incorporate the packageName information?",
+      "range": {
+        "startLine": 2162,
+        "startChar": 61,
+        "endLine": 2162,
+        "endChar": 72
+      },
+      "revId": "f336d1e9cf8b48fe73ad8527365d5286d673ffba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
