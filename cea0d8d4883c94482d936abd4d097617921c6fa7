@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "97e559e2_48088e2a",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2274,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-03-19T18:01:18Z",
+      "side": 1,
+      "message": "Is it correct to say that this can only really happen if the sim is removed or service is lost at the same time the ACTION_CARRIER_CONFIG_CHANGED occurs?",
+      "range": {
+        "startLine": 2256,
+        "startChar": 7,
+        "endLine": 2274,
+        "endChar": 54
+      },
+      "revId": "cea0d8d4883c94482d936abd4d097617921c6fa7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
