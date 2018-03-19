@@ -46,6 +46,30 @@
       "revId": "f336d1e9cf8b48fe73ad8527365d5286d673ffba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "15389158_f6e6dc20",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2162,
+      "author": {
+        "id": 1261841
+      },
+      "writtenOn": "2018-03-19T21:55:18Z",
+      "side": 1,
+      "message": "I don\u0027t know how attribution/uid supposed to incorporate the packageName information.\nDo you mean to put package name in tag field in attribution node?\nFrom the comments in atoms.proto, it is not obvious.",
+      "parentUuid": "0725a7b4_15e356a5",
+      "range": {
+        "startLine": 2162,
+        "startChar": 61,
+        "endLine": 2162,
+        "endChar": 72
+      },
+      "revId": "f336d1e9cf8b48fe73ad8527365d5286d673ffba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
