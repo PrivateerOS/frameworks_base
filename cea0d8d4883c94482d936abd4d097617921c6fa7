@@ -118,6 +118,30 @@
       "revId": "cea0d8d4883c94482d936abd4d097617921c6fa7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "313a83a6_ae427fd9",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2274,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2018-03-20T21:00:32Z",
+      "side": 1,
+      "message": "Actually we do. We load the carrier config first and then send the broadcast. Just as the comment \"it is possible\nthat another reload of the carrier configuration has begun since the intent was sent.\"  if the user fetch the config after the last broadcast and before the new broadcast, the status of the bundle is uncertain",
+      "parentUuid": "e5a29ccd_073992c0",
+      "range": {
+        "startLine": 2256,
+        "startChar": 7,
+        "endLine": 2274,
+        "endChar": 54
+      },
+      "revId": "cea0d8d4883c94482d936abd4d097617921c6fa7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
