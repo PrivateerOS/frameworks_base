@@ -3161,4 +3161,8 @@
     <!-- IWLAN network service package name to bind to by default. If none is specified in an overlay, an
          empty string is passed in -->
     <string name="config_wlan_network_service_package" translatable="false"></string>
+
+    <!-- When device is in power save mode, whether we should disable signal strength update from
+         modem.-->
+    <bool name="config_disable_signal_strength_update_in_powersave_mode">false</bool>
 </resources>

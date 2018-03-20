@@ -3091,4 +3091,6 @@
   <java-symbol type="bool" name="config_display_no_service_when_sim_unready" />
 
   <java-symbol type="bool" name="config_supportBluetoothPersistedState" />
+
+  <java-symbol type="bool" name="config_disable_signal_strength_update_in_powersave_mode" />
 </resources>
