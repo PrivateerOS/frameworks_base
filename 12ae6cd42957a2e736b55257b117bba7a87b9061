@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "363c0ca3_11ea4289",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-03-20T10:25:50Z",
+      "side": 1,
+      "message": "Nit: NetworkStats.INTERFACES_ALL?",
+      "range": {
+        "startLine": 98,
+        "startChar": 30,
+        "endLine": 98,
+        "endChar": 34
+      },
+      "revId": "12ae6cd42957a2e736b55257b117bba7a87b9061",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a46d4472_d82730a7",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-03-20T10:25:50Z",
+      "side": 1,
+      "message": "This is safe if sStackedIfaces grows while this method is running, right? Because the adjustments.combineValues() call below will add a new entry if adjustments is full?",
+      "range": {
+        "startLine": 291,
+        "startChar": 61,
+        "endLine": 291,
+        "endChar": 82
+      },
+      "revId": "12ae6cd42957a2e736b55257b117bba7a87b9061",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
