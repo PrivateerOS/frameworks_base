@@ -45,6 +45,30 @@
       "revId": "932627e5f623d0025c5b11f3c2f21902774f85e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d3476b87_cfed4ff3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1064710
+      },
+      "writtenOn": "2018-03-20T16:22:13Z",
+      "side": 1,
+      "message": "Wow, this is a lot better than what I\u0027ve found in chats (\"DO NOT MERGE\" trick) .\nthanks.",
+      "parentUuid": "7273a513_8dd42c63",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 52
+      },
+      "revId": "932627e5f623d0025c5b11f3c2f21902774f85e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
