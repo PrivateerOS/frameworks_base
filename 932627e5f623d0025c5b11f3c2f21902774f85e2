@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "49abe025_3a5a71d1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-03-20T16:15:37Z",
+      "side": 1,
+      "message": "Remove",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 12
+      },
+      "revId": "932627e5f623d0025c5b11f3c2f21902774f85e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7273a513_8dd42c63",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-03-20T16:15:37Z",
+      "side": 1,
+      "message": "Replace with:\n\n Merged-In: I5b63b96335fdaf86f0cd0caec2c53c32c0e41d72\n Change-Id: I5b63b96335fdaf86f0cd0caec2c53c32c0e41d72\n\n(This will create a new Gerrit entry on upload, and you should abandon this one.)",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 52
+      },
+      "revId": "932627e5f623d0025c5b11f3c2f21902774f85e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
