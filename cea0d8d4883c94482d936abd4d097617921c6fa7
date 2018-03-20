@@ -46,6 +46,30 @@
       "revId": "cea0d8d4883c94482d936abd4d097617921c6fa7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cf41d2e6_dc7307d2",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2274,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-03-20T16:16:07Z",
+      "side": 1,
+      "message": "What does \"the profile is switched\" mean?\nHow would the user miss the ACTION_CARRIER_CONFIG_CHANGED broadcast?  \nSo to clarify, this is only going to return true when the device hasn\u0027t fully identified the current sim and loaded its carrier config right?\nI can see this being the case if you call getConfig().\nIf you were to call getConfigForSubId(int), I presume isConfigForIdentifiedCarrier should always return true since you\u0027re asking for a specific sim?",
+      "parentUuid": "717a0a01_c0c55433",
+      "range": {
+        "startLine": 2256,
+        "startChar": 7,
+        "endLine": 2274,
+        "endChar": 54
+      },
+      "revId": "cea0d8d4883c94482d936abd4d097617921c6fa7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
