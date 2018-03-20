@@ -94,6 +94,30 @@
       "revId": "cea0d8d4883c94482d936abd4d097617921c6fa7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5a29ccd_073992c0",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2274,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-03-20T20:45:41Z",
+      "side": 1,
+      "message": "Is there a reason why we don\u0027t wait to send ACTION_CARRIER_CONFIG_CHANGED until it actually has changed?",
+      "parentUuid": "89243b0b_73d054ff",
+      "range": {
+        "startLine": 2256,
+        "startChar": 7,
+        "endLine": 2274,
+        "endChar": 54
+      },
+      "revId": "cea0d8d4883c94482d936abd4d097617921c6fa7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
