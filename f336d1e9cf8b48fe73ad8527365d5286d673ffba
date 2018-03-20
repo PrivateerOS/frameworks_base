@@ -118,6 +118,30 @@
       "revId": "f336d1e9cf8b48fe73ad8527365d5286d673ffba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5308c97_59fa7103",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2162,
+      "author": {
+        "id": 1286922
+      },
+      "writtenOn": "2018-03-20T23:56:56Z",
+      "side": 1,
+      "message": "Discussed in stand up today. We decided to keep this.",
+      "parentUuid": "fe4ffece_fe3e1583",
+      "range": {
+        "startLine": 2162,
+        "startChar": 61,
+        "endLine": 2162,
+        "endChar": 72
+      },
+      "revId": "f336d1e9cf8b48fe73ad8527365d5286d673ffba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
