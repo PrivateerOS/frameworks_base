@@ -70,6 +70,30 @@
       "revId": "cea0d8d4883c94482d936abd4d097617921c6fa7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "89243b0b_73d054ff",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2274,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2018-03-20T17:02:46Z",
+      "side": 1,
+      "message": "\"Switching Profile\" is for Project Fi, when we switch from TMO to SPR, the carrier config will be first cleared, then reloaded, and ACTION_CARRIER_CONFIG_CHANGED will be sent.\nI guess you actually mean \"this is only going to return FALSE when the device hasn\u0027t fully identified the current sim and loaded its carrier config\", and yes it is. This may happen for both getConfig() and getConfigForSubId(int).  getConfigForSubId(int) will try to get the carrier config associated with the specific \"SubId\", not specific sim, so if the intput SubId is not the current active one, you will always get the default config and this API will return false; even when the input SubId is the current active ID, there is still a chance that \"the config has not been fully loaded\",  so this API may still return false.",
+      "parentUuid": "cf41d2e6_dc7307d2",
+      "range": {
+        "startLine": 2256,
+        "startChar": 7,
+        "endLine": 2274,
+        "endChar": 54
+      },
+      "revId": "cea0d8d4883c94482d936abd4d097617921c6fa7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
