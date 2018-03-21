@@ -2140,7 +2140,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     // trigger reevaluation of the network to test it.
                     if (reevaluationRequired) {
                         nai.networkMonitor.sendMessage(
-                                NetworkMonitor.CMD_FORCE_REEVALUATION, Process.SYSTEM_UID);
+                                NetworkMonitor.CMD_FORCE_REEVALUATION, Process.SYSTEM_UID, 1);
                         break;
                     }
                     if (valid != nai.lastValidated) {
@@ -2215,7 +2215,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     final boolean reevaluationRequired = updatePrivateDns(nai, cfg);
                     if (nai.lastValidated && reevaluationRequired) {
                         nai.networkMonitor.sendMessage(
-                                NetworkMonitor.CMD_FORCE_REEVALUATION, Process.SYSTEM_UID);
+                                NetworkMonitor.CMD_FORCE_REEVALUATION, Process.SYSTEM_UID, 1);
                     }
                     break;
                 }

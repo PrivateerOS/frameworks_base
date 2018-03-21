@@ -34,6 +34,7 @@ import android.net.NetworkRequest;
 import android.net.ProxyInfo;
 import android.net.TrafficStats;
 import android.net.Uri;
+import android.net.dns.ResolvUtil;
 import android.net.metrics.IpConnectivityLog;
 import android.net.metrics.NetworkEvent;
 import android.net.metrics.ValidationProbeEvent;
@@ -164,6 +165,7 @@ public class NetworkMonitor extends StateMachine {
     /**
      * Force evaluation even if it has succeeded in the past.
      * arg1 = UID responsible for requesting this reeval.  Will be billed for data.
+     * arg2 = 0: use local nameservers (default), 1: use Private DNS (if configured)
      */
     public static final int CMD_FORCE_REEVALUATION = BASE + 8;
 
@@ -217,6 +219,7 @@ public class NetworkMonitor extends StateMachine {
     private int mReevaluateToken = 0;
     private static final int INVALID_UID = -1;
     private int mUidResponsibleForReeval = INVALID_UID;
+    private Boolean mPrivateDnsBypass = true;
     // Stop blaming UID that requested re-evaluation after this many attempts.
     private static final int BLAME_FOR_EVALUATION_ATTEMPTS = 5;
     // Delay between reevaluations once a captive portal has been found.
@@ -298,7 +301,7 @@ public class NetworkMonitor extends StateMachine {
         mConnectivityServiceHandler = handler;
         mSettings = settings;
         mNetworkAgentInfo = networkAgentInfo;
-        mNetwork = new OneAddressPerFamilyNetwork(networkAgentInfo.network());
+        mNetwork = new OneAddressPerFamilyNetwork(networkAgentInfo.network(), mPrivateDnsBypass);
         mNetId = mNetwork.netId;
         mTelephonyManager = (TelephonyManager) context.getSystemService(Context.TELEPHONY_SERVICE);
         mWifiManager = (WifiManager) context.getSystemService(Context.WIFI_SERVICE);
@@ -371,6 +374,7 @@ public class NetworkMonitor extends StateMachine {
                 case CMD_CAPTIVE_PORTAL_RECHECK:
                     log("Forcing reevaluation for UID " + message.arg1);
                     mUidResponsibleForReeval = message.arg1;
+                    mPrivateDnsBypass = (message.arg2 == 0);
                     transitionTo(mEvaluatingState);
                     return HANDLED;
                 case CMD_CAPTIVE_PORTAL_APP_FINISHED:
@@ -638,6 +642,7 @@ public class NetworkMonitor extends StateMachine {
         @Override
         public void exit() {
             TrafficStats.clearThreadStatsUid();
+            mPrivateDnsBypass = true;
         }
     }
 
@@ -704,13 +709,22 @@ public class NetworkMonitor extends StateMachine {
     // most one per address family. This ensures we only wait up to 20 seconds for TCP connections
     // to complete, regardless of how many IP addresses a host has.
     private static class OneAddressPerFamilyNetwork extends Network {
+        private Boolean mUseLocalNameservers;
+
         public OneAddressPerFamilyNetwork(Network network) {
+            this(network, true);
+        }
+
+        public OneAddressPerFamilyNetwork(Network network, Boolean useLocalNameservers) {
             super(network);
+            mUseLocalNameservers = useLocalNameservers;
         }
 
         @Override
         public InetAddress[] getAllByName(String host) throws UnknownHostException {
-            List<InetAddress> addrs = Arrays.asList(super.getAllByName(host));
+            List<InetAddress> addrs = Arrays.asList(mUseLocalNameservers
+                    ? ResolvUtil.blockingResolveAllLocally(this, host)
+                    : super.getAllByName(host));
 
             // Ensure the address family of the first address is tried first.
             LinkedHashMap<Class, InetAddress> addressByFamily = new LinkedHashMap<>();
