@@ -22,6 +22,30 @@
       "revId": "b00812c2c2cfa757b881dce88ae8c76733d196ec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "46c316e7_da09f92d",
+        "filename": "core/java/com/android/internal/os/WrapperInit.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1065473
+      },
+      "writtenOn": "2018-03-21T15:17:34Z",
+      "side": 1,
+      "message": "True. So wrap.sh will be used even on userdebug build. I am not sure if this is a bug or a feature...",
+      "parentUuid": "b00d8a63_664478da",
+      "range": {
+        "startLine": 119,
+        "startChar": 29,
+        "endLine": 119,
+        "endChar": 95
+      },
+      "revId": "b00812c2c2cfa757b881dce88ae8c76733d196ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
