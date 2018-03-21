@@ -94,6 +94,30 @@
       "revId": "b00812c2c2cfa757b881dce88ae8c76733d196ec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "120c6747_b69a576d",
+        "filename": "core/java/com/android/internal/os/WrapperInit.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1065473
+      },
+      "writtenOn": "2018-03-21T15:45:25Z",
+      "side": 1,
+      "message": "But I think your main point is that the comment needs rewording, which is true.",
+      "parentUuid": "05f76068_b3ce3813",
+      "range": {
+        "startLine": 119,
+        "startChar": 29,
+        "endLine": 119,
+        "endChar": 95
+      },
+      "revId": "b00812c2c2cfa757b881dce88ae8c76733d196ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
