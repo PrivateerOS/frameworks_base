@@ -70,6 +70,30 @@
       "revId": "b00812c2c2cfa757b881dce88ae8c76733d196ec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "05f76068_b3ce3813",
+        "filename": "core/java/com/android/internal/os/WrapperInit.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1065473
+      },
+      "writtenOn": "2018-03-21T15:44:16Z",
+      "side": 1,
+      "message": "Ah... still, is that a bug or a feature? (i.e. is that desirable effect?  I would argue it probably is)\n\nFor example, if developers turn on debug-malloc with the wrap property, being able to do backtraces is desirable.\n\nOn the other hand, if they can set the \"wrap.x.y.z\" property, then can also set the \"dalvik.vm.minidebuginfo\" property.  So the argument is still the same - there is a workaround, but it would be nice if it \"just worked\".",
+      "parentUuid": "68c6d969_28485479",
+      "range": {
+        "startLine": 119,
+        "startChar": 29,
+        "endLine": 119,
+        "endChar": 95
+      },
+      "revId": "b00812c2c2cfa757b881dce88ae8c76733d196ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
