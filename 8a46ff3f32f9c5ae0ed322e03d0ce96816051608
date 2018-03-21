@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1b0fbfb1_c41503e3",
+        "filename": "core/java/com/android/internal/os/WrapperInit.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2018-03-21T22:13:02Z",
+      "side": 1,
+      "message": "be",
+      "range": {
+        "startLine": 120,
+        "startChar": 41,
+        "endLine": 120,
+        "endChar": 42
+      },
+      "revId": "8a46ff3f32f9c5ae0ed322e03d0ce96816051608",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1c6cc05d_8d83cd3d",
+        "filename": "core/java/com/android/internal/os/WrapperInit.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2018-03-21T22:13:02Z",
+      "side": 1,
+      "message": "be",
+      "range": {
+        "startLine": 122,
+        "startChar": 87,
+        "endLine": 122,
+        "endChar": 88
+      },
+      "revId": "8a46ff3f32f9c5ae0ed322e03d0ce96816051608",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
