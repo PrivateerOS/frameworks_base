@@ -34,6 +34,7 @@ import android.net.NetworkRequest;
 import android.net.ProxyInfo;
 import android.net.TrafficStats;
 import android.net.Uri;
+import android.net.dns.ResolvUtil;
 import android.net.metrics.IpConnectivityLog;
 import android.net.metrics.NetworkEvent;
 import android.net.metrics.ValidationProbeEvent;
@@ -64,6 +65,7 @@ import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.util.Protocol;
 import com.android.internal.util.State;
 import com.android.internal.util.StateMachine;
+import com.android.server.connectivity.DnsManager.PrivateDnsConfig;
 
 import java.io.IOException;
 import java.net.HttpURLConnection;
@@ -78,6 +80,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Random;
 import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.Callable;
 import java.util.concurrent.TimeUnit;
 
 /**
@@ -103,6 +106,9 @@ public class NetworkMonitor extends StateMachine {
 
     private static final int SOCKET_TIMEOUT_MS = 10000;
     private static final int PROBE_TIMEOUT_MS  = 3000;
+
+    private static final int BYPASS_PRIVATE_DNS      = 0;
+    private static final int DONT_BYPASS_PRIVATE_DNS = 1;
 
     static enum EvaluationResult {
         VALIDATED(true),
@@ -164,8 +170,9 @@ public class NetworkMonitor extends StateMachine {
     /**
      * Force evaluation even if it has succeeded in the past.
      * arg1 = UID responsible for requesting this reeval.  Will be billed for data.
+     * arg2 = 0: use local nameservers (default), 1: use Private DNS (if configured)
      */
-    public static final int CMD_FORCE_REEVALUATION = BASE + 8;
+    private static final int CMD_FORCE_REEVALUATION = BASE + 8;
 
     /**
      * Message to self indicating captive portal app finished.
@@ -217,6 +224,7 @@ public class NetworkMonitor extends StateMachine {
     private int mReevaluateToken = 0;
     private static final int INVALID_UID = -1;
     private int mUidResponsibleForReeval = INVALID_UID;
+    private Boolean mPrivateDnsBypass = true;
     // Stop blaming UID that requested re-evaluation after this many attempts.
     private static final int BLAME_FOR_EVALUATION_ATTEMPTS = 5;
     // Delay between reevaluations once a captive portal has been found.
@@ -237,6 +245,7 @@ public class NetworkMonitor extends StateMachine {
     private final int mNetId;
     private final TelephonyManager mTelephonyManager;
     private final WifiManager mWifiManager;
+    // TODO: See if we can pass in a Callable<Boolean>, a la isValidationRequired(), instead.
     private final NetworkRequest mDefaultRequest;
     private final IpConnectivityLog mMetricsLog;
     private final NetworkMonitorSettings mSettings;
@@ -261,7 +270,7 @@ public class NetworkMonitor extends StateMachine {
 
     public boolean systemReady = false;
 
-    private DnsManager.PrivateDnsConfig mPrivateDnsCfg = null;
+    private PrivateDnsConfig mPrivateDnsCfg = null;
 
     private final State mDefaultState = new DefaultState();
     private final State mValidatedState = new ValidatedState();
@@ -298,7 +307,8 @@ public class NetworkMonitor extends StateMachine {
         mConnectivityServiceHandler = handler;
         mSettings = settings;
         mNetworkAgentInfo = networkAgentInfo;
-        mNetwork = new OneAddressPerFamilyNetwork(networkAgentInfo.network());
+        mNetwork = new OneAddressPerFamilyNetwork(
+                networkAgentInfo.network(), () -> { return mPrivateDnsBypass; });
         mNetId = mNetwork.netId;
         mTelephonyManager = (TelephonyManager) context.getSystemService(Context.TELEPHONY_SERVICE);
         mWifiManager = (WifiManager) context.getSystemService(Context.WIFI_SERVICE);
@@ -319,6 +329,17 @@ public class NetworkMonitor extends StateMachine {
         mCaptivePortalFallbackUrls = makeCaptivePortalFallbackUrls();
 
         start();
+    }
+
+    public void forceReevaluation(int responsibleUid) {
+        sendMessage(CMD_FORCE_REEVALUATION, responsibleUid, DONT_BYPASS_PRIVATE_DNS);
+    }
+
+    public void notifyPrivateDnsSettingsChanged(PrivateDnsConfig newCfg) {
+        // Cancel any outstanding resolutions.
+        removeMessages(CMD_PRIVATE_DNS_SETTINGS_CHANGED);
+        // Send the update to the proper thread.
+        sendMessage(CMD_PRIVATE_DNS_SETTINGS_CHANGED, newCfg);
     }
 
     @Override
@@ -350,8 +371,10 @@ public class NetworkMonitor extends StateMachine {
     }
 
     // DefaultState is the parent of all States.  It exists only to handle CMD_* messages but
-    // does not entail any real state (hence no enter() or exit() routines).
+    // does not entail much of any real state (hence no enter() or exit() routines).
     private class DefaultState extends State {
+        private int mReresolveDelayMs = INITIAL_REEVALUATE_DELAY_MS;
+
         @Override
         public boolean processMessage(Message message) {
             switch (message.what) {
@@ -368,6 +391,7 @@ public class NetworkMonitor extends StateMachine {
                     quit();
                     return HANDLED;
                 case CMD_FORCE_REEVALUATION:
+                    mPrivateDnsBypass = (message.arg2 == BYPASS_PRIVATE_DNS);
                 case CMD_CAPTIVE_PORTAL_RECHECK:
                     log("Forcing reevaluation for UID " + message.arg1);
                     mUidResponsibleForReeval = message.arg1;
@@ -413,20 +437,41 @@ public class NetworkMonitor extends StateMachine {
                     }
                     return HANDLED;
                 case CMD_PRIVATE_DNS_SETTINGS_CHANGED:
-                    if (isValidationRequired()) {
-                        // This performs a blocking DNS resolution of the
-                        // strict mode hostname, if required.
-                        resolvePrivateDnsConfig((DnsManager.PrivateDnsConfig) message.obj);
-                        if ((mPrivateDnsCfg != null) && mPrivateDnsCfg.inStrictMode()) {
-                            mConnectivityServiceHandler.sendMessage(obtainMessage(
-                                    EVENT_PRIVATE_DNS_CONFIG_RESOLVED, 0, mNetId,
-                                    new DnsManager.PrivateDnsConfig(mPrivateDnsCfg)));
+                    if (!isValidationRequired()) break;
+
+                    // This performs a blocking DNS resolution of the strict
+                    // mode hostname, if required; and updates mPrivateDnsCfg.
+                    resolvePrivateDnsConfig((PrivateDnsConfig) message.obj);
+                    if ((mPrivateDnsCfg == null) || !mPrivateDnsCfg.inStrictMode()) {
+                        break;
+                    }
+
+                    // Defensive copy.
+                    final PrivateDnsConfig cfg = new PrivateDnsConfig(mPrivateDnsCfg);
+                    if (mPrivateDnsCfg.ips.length > 0) {
+                        // We resolved the strict mode hostname. Relay this to
+                        // ConnectivityService so it make its way to netd.
+                        mConnectivityServiceHandler.sendMessage(obtainMessage(
+                                EVENT_PRIVATE_DNS_CONFIG_RESOLVED, 0, mNetId, cfg));
+                        mReresolveDelayMs = INITIAL_REEVALUATE_DELAY_MS;
+                        // XXX: Send ourselves a reevaluation command without
+                        // TLS bypass, and remove all the complicated handling
+                        // of PrivateDnsConfig's in ConnectivityService's
+                        // handling of EVENT_NETWORK_TESTED.
+                    } else {
+                        // Queue up a re-resolution.
+                        final Message msg = obtainMessage(CMD_PRIVATE_DNS_SETTINGS_CHANGED, cfg);
+                        sendMessageDelayed(msg, mReresolveDelayMs);
+                        mReresolveDelayMs *= 2;
+                        if (mReresolveDelayMs > MAX_REEVALUATE_DELAY_MS) {
+                            mReresolveDelayMs = MAX_REEVALUATE_DELAY_MS;
                         }
                     }
-                    return HANDLED;
+                    break;
                 default:
-                    return HANDLED;
+                    break;
             }
+            return HANDLED;
         }
     }
 
@@ -638,6 +683,7 @@ public class NetworkMonitor extends StateMachine {
         @Override
         public void exit() {
             TrafficStats.clearThreadStatsUid();
+            mPrivateDnsBypass = true;
         }
     }
 
@@ -704,13 +750,23 @@ public class NetworkMonitor extends StateMachine {
     // most one per address family. This ensures we only wait up to 20 seconds for TCP connections
     // to complete, regardless of how many IP addresses a host has.
     private static class OneAddressPerFamilyNetwork extends Network {
+        public Callable<Boolean> getPrivateDnsBypass;
+
         public OneAddressPerFamilyNetwork(Network network) {
+            this(network, () -> { return true; });
+        }
+
+        public OneAddressPerFamilyNetwork(Network network, Callable<Boolean> getPrivateDnsBypass) {
             super(network);
+            this.getPrivateDnsBypass = getPrivateDnsBypass;
         }
 
         @Override
         public InetAddress[] getAllByName(String host) throws UnknownHostException {
-            List<InetAddress> addrs = Arrays.asList(super.getAllByName(host));
+Log.w(TAG, "XXX bypassPrivateDns: " + bypassPrivateDns());
+            List<InetAddress> addrs = Arrays.asList(bypassPrivateDns()
+                    ? ResolvUtil.blockingResolveAllLocally(this, host)
+                    : super.getAllByName(host));
 
             // Ensure the address family of the first address is tried first.
             LinkedHashMap<Class, InetAddress> addressByFamily = new LinkedHashMap<>();
@@ -722,6 +778,14 @@ public class NetworkMonitor extends StateMachine {
             }
 
             return addressByFamily.values().toArray(new InetAddress[addressByFamily.size()]);
+        }
+
+        private boolean bypassPrivateDns() {
+            try {
+                return getPrivateDnsBypass.call();
+            } catch (Exception e) {
+                return true;
+            }
         }
     }
 
@@ -1065,18 +1129,11 @@ public class NetworkMonitor extends StateMachine {
         return null;
     }
 
-    public void notifyPrivateDnsSettingsChanged(DnsManager.PrivateDnsConfig newCfg) {
-        // Cancel any outstanding resolutions.
-        removeMessages(CMD_PRIVATE_DNS_SETTINGS_CHANGED);
-        // Send the update to the proper thread.
-        sendMessage(CMD_PRIVATE_DNS_SETTINGS_CHANGED, newCfg);
-    }
-
     private void resolvePrivateDnsConfig() {
         resolvePrivateDnsConfig(DnsManager.getPrivateDnsConfig(mContext.getContentResolver()));
     }
 
-    private void resolvePrivateDnsConfig(DnsManager.PrivateDnsConfig cfg) {
+    private void resolvePrivateDnsConfig(PrivateDnsConfig cfg) {
         // Nothing to do.
         if (cfg == null) {
             mPrivateDnsCfg = null;
@@ -1090,17 +1147,15 @@ public class NetworkMonitor extends StateMachine {
         }
 
         if ((mPrivateDnsCfg != null) && mPrivateDnsCfg.inStrictMode() &&
-                (mPrivateDnsCfg.ips.length > 0) && mPrivateDnsCfg.hostname.equals(cfg.hostname)) {
+                mPrivateDnsCfg.hostname.equals(cfg.hostname) &&
+                (mPrivateDnsCfg.ips.length > 0)) {
             // We have already resolved this strict mode hostname. Assume that
             // Private DNS services won't be changing serving IP addresses very
             // frequently and save ourselves one re-resolve.
             return;
         }
 
-        mPrivateDnsCfg = cfg;
-        final DnsManager.PrivateDnsConfig resolvedCfg = DnsManager.tryBlockingResolveOf(
-                mNetwork, mPrivateDnsCfg.hostname);
-        if (resolvedCfg != null) mPrivateDnsCfg = resolvedCfg;
+        mPrivateDnsCfg = DnsManager.tryBlockingResolveOf(mNetwork, cfg.hostname);
     }
 
     /**
