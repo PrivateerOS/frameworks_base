@@ -28,7 +28,6 @@ import static org.mockito.Mockito.verify;
 
 import android.net.LinkAddress;
 import android.net.LinkProperties;
-import android.net.NetworkUtils;
 import android.net.apf.ApfFilter.ApfConfiguration;
 import android.net.apf.ApfGenerator.IllegalInstructionException;
 import android.net.apf.ApfGenerator.Register;
@@ -40,22 +39,13 @@ import android.os.ConditionVariable;
 import android.os.Parcelable;
 import android.os.SystemClock;
 import android.support.test.InstrumentationRegistry;
-import android.support.test.runner.AndroidJUnit4;
 import android.support.test.filters.SmallTest;
+import android.support.test.runner.AndroidJUnit4;
 import android.system.ErrnoException;
 import android.system.Os;
 import android.text.format.DateUtils;
-
 import com.android.frameworks.tests.net.R;
 import com.android.internal.util.HexDump;
-
-import org.junit.Before;
-import org.junit.Test;
-import org.junit.runner.RunWith;
-import org.mockito.ArgumentCaptor;
-import org.mockito.Mock;
-import org.mockito.MockitoAnnotations;
-
 import java.io.File;
 import java.io.FileDescriptor;
 import java.io.FileOutputStream;
@@ -66,9 +56,14 @@ import java.net.InetAddress;
 import java.nio.ByteBuffer;
 import java.util.List;
 import java.util.Random;
-
 import libcore.io.IoUtils;
 import libcore.io.Streams;
+import org.junit.Before;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import org.mockito.ArgumentCaptor;
+import org.mockito.Mock;
+import org.mockito.MockitoAnnotations;
 
 /**
  * Tests for APF program generator and interpreter.
@@ -128,11 +123,11 @@ public class ApfTest {
     }
 
     private void assertVerdict(int expected, byte[] program, byte[] packet, int filterAge) {
-        assertReturnCodesEqual(expected, apfSimulate(program, packet, filterAge));
+        assertReturnCodesEqual(expected, apfSimulate(program, packet, null, filterAge));
     }
 
     private void assertVerdict(int expected, byte[] program, byte[] packet) {
-        assertReturnCodesEqual(expected, apfSimulate(program, packet, 0));
+        assertReturnCodesEqual(expected, apfSimulate(program, packet, null, 0));
     }
 
     private void assertPass(byte[] program, byte[] packet, int filterAge) {
@@ -151,9 +146,23 @@ public class ApfTest {
         assertVerdict(DROP, program, packet);
     }
 
+  private void assertDataMemoryContents(
+      int expected, ApfGenerator gen, byte[] packet, byte[] expected_data, int filterAge)
+      throws IllegalInstructionException, Exception {
+        byte[] data = new byte[expected_data.length];  // zero-initialized
+        byte[] program = gen.generate();
+        assertReturnCodesEqual(expected, apfSimulate(program, packet, data, filterAge));
+
+        // assertArrayEquals() would not print the entire buffer.
+        if (!java.util.Arrays.equals(expected_data, data)) {
+          throw new Exception("program: " + HexDump.toHexString(program) + "\ndata memory: " + HexDump.toHexString(data) + "\nexpected: " + HexDump.toHexString(expected_data));
+        }
+    }
+
     private void assertVerdict(int expected, ApfGenerator gen, byte[] packet, int filterAge)
             throws IllegalInstructionException {
-        assertReturnCodesEqual(expected, apfSimulate(gen.generate(), packet, filterAge));
+        assertReturnCodesEqual(expected, apfSimulate(gen.generate(), packet, null,
+              filterAge));
     }
 
     private void assertPass(ApfGenerator gen, byte[] packet, int filterAge)
@@ -583,6 +592,35 @@ public class ApfTest {
         gen.addLoadImmediate(Register.R0, 1);
         gen.addJumpIfBytesNotEqual(Register.R0, new byte[]{1,2,3,4,5}, gen.DROP_LABEL);
         assertPass(gen, packet12345, 0);
+    }
+
+    @Test
+    public void testApfData() throws IllegalInstructionException, Exception {
+        byte[] packet12345 = {0,1,2,3,4,5,0,0,0,0,0,0,0,0,0};
+        byte[] expected_data = new byte[32];  // zero initialized
+
+        // No memory access instructions: should leave the data segment to all zeros.
+        ApfGenerator gen = new ApfGenerator();
+        assertDataMemoryContents(PASS, gen, packet12345, expected_data, 0);
+
+        // Expect value 42 to be stored at address 3 + 2 (immediate 3 + contents of R1).
+        gen = new ApfGenerator();
+        gen.addLoadImmediate(Register.R0, 42);
+        gen.addLoadImmediate(Register.R1, 2);
+        gen.addStoreData(Register.R0, 3);
+        expected_data[5] = 42;
+        assertDataMemoryContents(PASS, gen, packet12345, expected_data, 0);
+
+        // Expect value 0x87654321 to be stored starting from address 3 + 2, in little-endian order.
+        gen = new ApfGenerator();
+        gen.addLoadImmediate(Register.R0, 0x87654321);
+        gen.addLoadImmediate(Register.R1, 2);
+        gen.addStoreData(Register.R0, 3);
+        expected_data[5] = 0x21;
+        expected_data[6] = 0x43;
+        expected_data[7] = 0x65;
+        expected_data[8] = (byte)0x87;
+        assertDataMemoryContents(PASS, gen, packet12345, expected_data, 0);
     }
 
     /**
@@ -1385,10 +1423,11 @@ public class ApfTest {
     }
 
     /**
-     * Call the APF interpreter the run {@code program} on {@code packet} pretending the
-     * filter was installed {@code filter_age} seconds ago.
+     * Call the APF interpreter to run {@code program} on {@code packet} with persistent memory
+     * segment {@data} pretending the filter was installed {@code filter_age} seconds ago.
      */
-    private native static int apfSimulate(byte[] program, byte[] packet, int filter_age);
+    private native static int apfSimulate(byte[] program, byte[] packet, byte[] data,
+        int filter_age);
 
     /**
      * Compile a tcpdump human-readable filter (e.g. "icmp" or "tcp port 54") into a BPF
