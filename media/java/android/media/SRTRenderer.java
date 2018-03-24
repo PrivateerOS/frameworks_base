@@ -109,9 +109,8 @@ class SRTTrack extends WebVttTrack {
     @Override
     public void onData(byte[] data, boolean eos, long runID) {
         // TODO make reentrant
-        try {
-            Reader r = new InputStreamReader(new ByteArrayInputStream(data), "UTF-8");
-            BufferedReader br = new BufferedReader(r);
+        try (BufferedReader br =
+                new BufferedReader(new InputStreamReader(new ByteArrayInputStream(data), "UTF-8"))) {
 
             String header;
             while ((header = br.readLine()) != null) {
