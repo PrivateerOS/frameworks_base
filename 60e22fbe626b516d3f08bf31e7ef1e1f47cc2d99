@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d7f3b1c0_0b96b390",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-26T04:52:22Z",
+      "side": 1,
+      "message": "It\u0027s also used in the Nat464Xlat class but I don\u0027t think I can cross-reference it from here (or the other way around). Or maybe there\u0027s a common package that would make sense ? I\u0027m removing the one from NetworkStatsFactory as I just forgot to clean that up.",
+      "parentUuid": "5c17e6c6_bf1f3701",
+      "range": {
+        "startLine": 101,
+        "startChar": 32,
+        "endLine": 101,
+        "endChar": 62
+      },
+      "revId": "60e22fbe626b516d3f08bf31e7ef1e1f47cc2d99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0503cd7e_438f88bc",
         "filename": "core/java/android/net/NetworkStats.java",
         "patchSetId": 8
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "b68f930a_4e7b362b",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-26T04:52:22Z",
+      "side": 1,
+      "message": "This was actually moved from NetworkStatsFactory, but I forgot to remove the previous one: done.",
+      "parentUuid": "0503cd7e_438f88bc",
+      "range": {
+        "startLine": 104,
+        "startChar": 4,
+        "endLine": 104,
+        "endChar": 54
+      },
+      "revId": "60e22fbe626b516d3f08bf31e7ef1e1f47cc2d99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "642e2899_b8cdcb85",
         "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
         "patchSetId": 8
@@ -68,6 +116,30 @@
       "revId": "60e22fbe626b516d3f08bf31e7ef1e1f47cc2d99",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e1aea678_73fca53b",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-26T04:52:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "642e2899_b8cdcb85",
+      "range": {
+        "startLine": 57,
+        "startChar": 0,
+        "endLine": 60,
+        "endChar": 54
+      },
+      "revId": "60e22fbe626b516d3f08bf31e7ef1e1f47cc2d99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
