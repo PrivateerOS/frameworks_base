@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "59f1d7c1_1ad9e886",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 820,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-27T11:47:58Z",
+      "side": 1,
+      "message": "Maybe \"the receiver\" or \"the object this method is called on\" or something ; I wonder if \"original\" is clear",
+      "range": {
+        "startLine": 820,
+        "startChar": 27,
+        "endLine": 820,
+        "endChar": 35
+      },
+      "revId": "9a16ac779db70376fefedad4c44a62a5d5f1681a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0735d4f7_e0dbf6ff",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 759,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-27T11:47:58Z",
+      "side": 1,
+      "message": "Something is wrong here. This is called from a method not called *Locked, without taking a lock. Either augmentWithStackedInterface indeed needs to be called lock or it needn\u0027t.\nIf it needs :\n- it should document what lock must be used. If a specific lock it should mention it ; if the caller needs to manage the locking the necessary invariant should be described carefully.\n- the caller should either take the appropriate lock, or require to be called locked by being called *Locked and providing the same documentation.\nIf it needn\u0027t :\n- then s/Locked//\nAlternatively, augmentWithStackedInterface may just manage its own locking.\n\nI would prefer one of the two latter solutions. public *Locked tends to be kind of dangerous ; case in point : this change is calling a *Locked method without holding the lock and all reviewers had missed it so far.",
+      "range": {
+        "startLine": 759,
+        "startChar": 68,
+        "endLine": 759,
+        "endChar": 75
+      },
+      "revId": "9a16ac779db70376fefedad4c44a62a5d5f1681a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
