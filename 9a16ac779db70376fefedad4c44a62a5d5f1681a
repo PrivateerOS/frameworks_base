@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "65f50058_d35b4da6",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 820,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-28T03:15:01Z",
+      "side": 1,
+      "message": "Done: \"the object this method is called on\"",
+      "parentUuid": "59f1d7c1_1ad9e886",
+      "range": {
+        "startLine": 820,
+        "startChar": 27,
+        "endLine": 820,
+        "endChar": 35
+      },
+      "revId": "9a16ac779db70376fefedad4c44a62a5d5f1681a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0735d4f7_e0dbf6ff",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 10
@@ -45,6 +69,30 @@
       "revId": "9a16ac779db70376fefedad4c44a62a5d5f1681a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f916c54_5e3ba484",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 759,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-03-28T03:15:01Z",
+      "side": 1,
+      "message": "augmentWithStackedInterfaces[Locked] is actually designed to be called without a lock: not sure why I named it like that (probably tried different designs and forgot to update the name when I settled for this one). Comments on that method already give some details on the threading model: \"weakly consistent\" guarantees from the ConcurrentHashMap entrySet iterator are enough for us.\n\ns/Locked// as suggested.",
+      "parentUuid": "0735d4f7_e0dbf6ff",
+      "range": {
+        "startLine": 759,
+        "startChar": 68,
+        "endLine": 759,
+        "endChar": 75
+      },
+      "revId": "9a16ac779db70376fefedad4c44a62a5d5f1681a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
