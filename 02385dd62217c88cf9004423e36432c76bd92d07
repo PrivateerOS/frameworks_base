@@ -22,6 +22,29 @@
       "revId": "02385dd62217c88cf9004423e36432c76bd92d07",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed647645_3eec538d",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-04-03T01:32:49Z",
+      "side": 1,
+      "message": "while it\u0027s kind of nonsense, we should probably also go ahead and do the same check on remove. Otherwise a call that should silently do nothing will return EBADF.",
+      "range": {
+        "startLine": 449,
+        "startChar": 16,
+        "endLine": 449,
+        "endChar": 45
+      },
+      "revId": "02385dd62217c88cf9004423e36432c76bd92d07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
