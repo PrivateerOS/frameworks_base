@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "250c4386_4d7e4bbd",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-04-03T01:30:15Z",
+      "side": 1,
+      "message": "Can you just file a bug and we can point people to a bug number?",
+      "range": {
+        "startLine": 339,
+        "startChar": 7,
+        "endLine": 343,
+        "endChar": 51
+      },
+      "revId": "02385dd62217c88cf9004423e36432c76bd92d07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
