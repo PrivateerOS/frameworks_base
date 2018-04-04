@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "61d5f2e0_21834a5f",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-04T23:07:13Z",
+      "side": 1,
+      "message": "Perhaps we could delegate the creation and error handling to the function below? \n\nie, `return allocateSecurityParameterIndex(destinationAddress, IpSecManager.INVALID_SECURITY_PARAMETER_INDEX)`? \n\nWe would have to relax the requestedSpi check, but it would allow us to merge the error handling code.",
+      "range": {
+        "startLine": 264,
+        "startChar": 8,
+        "endLine": 272,
+        "endChar": 9
+      },
+      "revId": "8e40da87baf938bb44d1628c9edfbe3dbc092a1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e42f0c30_a5e232bd",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-04T23:07:13Z",
+      "side": 1,
+      "message": "Hmm. This line contradicts the javadoc string. INVALID_SECURITY_PARAMETER_INDEX is equal to 0, and the docstring suggests that \"0\" would allocate a random SPI.",
+      "range": {
+        "startLine": 295,
+        "startChar": 0,
+        "endLine": 296,
+        "endChar": 0
+      },
+      "revId": "8e40da87baf938bb44d1628c9edfbe3dbc092a1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c084676_3b82da52",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-04T23:07:13Z",
+      "side": 1,
+      "message": "Do we not need to catch SpiUnavailableException?",
+      "range": {
+        "startLine": 300,
+        "startChar": 9,
+        "endLine": 302,
+        "endChar": 9
+      },
+      "revId": "8e40da87baf938bb44d1628c9edfbe3dbc092a1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60368401_80c3343f",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 717,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-04T23:07:13Z",
+      "side": 1,
+      "message": "Was the removal of this space intended?",
+      "range": {
+        "startLine": 716,
+        "startChar": 0,
+        "endLine": 717,
+        "endChar": 0
+      },
+      "revId": "8e40da87baf938bb44d1628c9edfbe3dbc092a1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a00caef3_c5f6fdba",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 733,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-04T23:07:13Z",
+      "side": 1,
+      "message": "Line length",
+      "range": {
+        "startLine": 733,
+        "startChar": 100,
+        "endLine": 733,
+        "endChar": 101
+      },
+      "revId": "8e40da87baf938bb44d1628c9edfbe3dbc092a1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b70a53d0_9d738871",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-04T23:07:13Z",
+      "side": 1,
+      "message": "Is this still necessary?",
+      "range": {
+        "startLine": 1094,
+        "startChar": 12,
+        "endLine": 1094,
+        "endChar": 99
+      },
+      "revId": "8e40da87baf938bb44d1628c9edfbe3dbc092a1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b4c1de9b_df525e43",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1098,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-04T23:07:13Z",
+      "side": 1,
+      "message": "If it\u0027s not ENOENT, do we need to rethrow this?",
+      "range": {
+        "startLine": 1098,
+        "startChar": 12,
+        "endLine": 1098,
+        "endChar": 13
+      },
+      "revId": "8e40da87baf938bb44d1628c9edfbe3dbc092a1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

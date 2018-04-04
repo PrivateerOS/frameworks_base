@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d3b2adfd_79e81336",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1314,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-04T23:07:13Z",
+      "side": 0,
+      "message": "Deleting this seems like we\u0027d be leaking netIds if we get an SSE?",
+      "range": {
+        "startLine": 1310,
+        "startChar": 0,
+        "endLine": 1314,
+        "endChar": 90
+      },
+      "revId": "aef9956de295378608306740bdc927e47e09794a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
