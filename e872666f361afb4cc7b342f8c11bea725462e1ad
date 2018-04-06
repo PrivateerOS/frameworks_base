@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e7659155_bbf69364",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-06T23:44:45Z",
+      "side": 1,
+      "message": "This can throw an error because it\u0027s looking for a transform that may no longer exist.",
+      "range": {
+        "startLine": 180,
+        "startChar": 12,
+        "endLine": 180,
+        "endChar": 32
+      },
+      "revId": "e872666f361afb4cc7b342f8c11bea725462e1ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce1883c3_11bc11b2",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-06T23:44:45Z",
+      "side": 1,
+      "message": "This probably should be tmp. mKeepaliveCallback can be null here",
+      "range": {
+        "startLine": 294,
+        "startChar": 54,
+        "endLine": 294,
+        "endChar": 72
+      },
+      "revId": "e872666f361afb4cc7b342f8c11bea725462e1ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b9b3c2f0_c1477c9d",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-06T23:44:45Z",
+      "side": 1,
+      "message": "IpSecService now throws an error if there\u0027s no keepalive to stop, and this method is always called on transform close.",
+      "range": {
+        "startLine": 319,
+        "startChar": 16,
+        "endLine": 319,
+        "endChar": 65
+      },
+      "revId": "e872666f361afb4cc7b342f8c11bea725462e1ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "deeb6a31_b616a1f6",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 718,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-04-06T23:44:45Z",
+      "side": 1,
+      "message": "As per comment in IpSecTransform, this currently throws for all non-keepalive\u0027d transforms.",
+      "range": {
+        "startLine": 718,
+        "startChar": 16,
+        "endLine": 718,
+        "endChar": 80
+      },
+      "revId": "e872666f361afb4cc7b342f8c11bea725462e1ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
