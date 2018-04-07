@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f473a754_b614d412",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-04-07T01:05:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e7659155_bbf69364",
+      "range": {
+        "startLine": 180,
+        "startChar": 12,
+        "endLine": 180,
+        "endChar": 32
+      },
+      "revId": "e872666f361afb4cc7b342f8c11bea725462e1ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ce1883c3_11bc11b2",
         "filename": "core/java/android/net/IpSecTransform.java",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2018-04-06T23:44:45Z",
       "side": 1,
       "message": "This probably should be tmp. mKeepaliveCallback can be null here",
+      "range": {
+        "startLine": 294,
+        "startChar": 54,
+        "endLine": 294,
+        "endChar": 72
+      },
+      "revId": "e872666f361afb4cc7b342f8c11bea725462e1ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a6b6b370_336e14f7",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-04-07T01:05:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce1883c3_11bc11b2",
       "range": {
         "startLine": 294,
         "startChar": 54,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "1476bb90_6b9b3725",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-04-07T01:05:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b9b3c2f0_c1477c9d",
+      "range": {
+        "startLine": 319,
+        "startChar": 16,
+        "endLine": 319,
+        "endChar": 65
+      },
+      "revId": "e872666f361afb4cc7b342f8c11bea725462e1ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "deeb6a31_b616a1f6",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 5
@@ -82,6 +154,30 @@
       "writtenOn": "2018-04-06T23:44:45Z",
       "side": 1,
       "message": "As per comment in IpSecTransform, this currently throws for all non-keepalive\u0027d transforms.",
+      "range": {
+        "startLine": 718,
+        "startChar": 16,
+        "endLine": 718,
+        "endChar": 80
+      },
+      "revId": "e872666f361afb4cc7b342f8c11bea725462e1ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e0a4a1d_f21c0c2a",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 718,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-04-07T01:05:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "deeb6a31_b616a1f6",
       "range": {
         "startLine": 718,
         "startChar": 16,
