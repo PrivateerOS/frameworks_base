@@ -22,6 +22,30 @@
       "revId": "c0b39c1ffd8c227eb62e2680081abb9e39f94807",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b69b0908_67920762",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1814,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-04-23T20:41:52Z",
+      "side": 1,
+      "message": "agreed. getAllCellInfo returns a list of cell tower information.",
+      "parentUuid": "172980e0_e3240e19",
+      "range": {
+        "startLine": 1814,
+        "startChar": 34,
+        "endLine": 1814,
+        "endChar": 41
+      },
+      "revId": "c0b39c1ffd8c227eb62e2680081abb9e39f94807",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
