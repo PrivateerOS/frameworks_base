@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "172980e0_e3240e19",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1814,
+      "author": {
+        "id": 1098848
+      },
+      "writtenOn": "2018-04-23T18:30:02Z",
+      "side": 1,
+      "message": "nearest or nearby, I think nearby is more accurate.",
+      "range": {
+        "startLine": 1814,
+        "startChar": 34,
+        "endLine": 1814,
+        "endChar": 41
+      },
+      "revId": "c0b39c1ffd8c227eb62e2680081abb9e39f94807",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
