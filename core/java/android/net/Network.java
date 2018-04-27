@@ -19,13 +19,16 @@ package android.net;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.system.ErrnoException;
+import android.system.GaiException;
 import android.system.Os;
 import android.system.OsConstants;
+import android.system.StructAddrinfo;
 
 import com.android.okhttp.internalandroidapi.Dns;
 import com.android.okhttp.internalandroidapi.HttpURLConnectionFactory;
 
 import libcore.io.IoUtils;
+import libcore.io.Libcore;
 
 import java.io.FileDescriptor;
 import java.io.IOException;
@@ -67,6 +70,7 @@ public class Network implements Parcelable {
     // maybeInitUrlConnectionFactory() must be called prior to reading this field.
     private volatile HttpURLConnectionFactory mUrlConnectionFactory;
     private final Object mLock = new Object();
+    private boolean mBypassPrivateDns = false;
 
     // Default connection pool values. These are evaluated at startup, just
     // like the OkHttp code. Also like the OkHttp code, we will throw parse
@@ -102,21 +106,73 @@ public class Network implements Parcelable {
      * @throws UnknownHostException if the address lookup fails.
      */
     public InetAddress[] getAllByName(String host) throws UnknownHostException {
-        return InetAddress.getAllByNameOnNet(host, netId);
+        return mBypassPrivateDns
+                ? resolveAllLocally(host, getNetIdForResolv())
+                : InetAddress.getAllByNameOnNet(host, netId);
     }
 
     /**
      * Operates the same as {@code InetAddress.getByName} except that host
      * resolution is done on this network.
      *
-     * @param host
-     *            the hostName to be resolved to an address or {@code null}.
+     * @param host the hostname to be resolved to an address or {@code null}.
      * @return the {@code InetAddress} instance representing the host.
      * @throws UnknownHostException
      *             if the address lookup fails.
      */
     public InetAddress getByName(String host) throws UnknownHostException {
-        return InetAddress.getByNameOnNet(host, netId);
+        return mBypassPrivateDns
+                ? resolveOneLocally(host, getNetIdForResolv())
+                : InetAddress.getByNameOnNet(host, netId);
+    }
+
+    /**
+     * XXX
+     * @hide
+     */
+    public void setBypassPrivateDns(boolean bypass) {
+        mBypassPrivateDns = bypass;
+    }
+
+    /**
+     * XXX
+     * @hide
+     */
+    public int getNetIdForResolv() {
+        return mBypassPrivateDns
+                ? (int) (0x80000000L | (long) netId)  // Non-portable DNS resolution flag.
+                : netId;
+    }
+
+    /**
+     * XXX
+     * @hide
+     */
+    private static InetAddress[] resolveAllLocally(String host, int netId)
+            throws UnknownHostException {
+        final StructAddrinfo hints = new StructAddrinfo();
+        // Unnecessary, but expressly no AI_ADDRCONFIG.
+        hints.ai_flags = 0;
+        // Fetch all IP addresses at once to minimize re-resolution.
+        hints.ai_family = OsConstants.AF_UNSPEC;
+        hints.ai_socktype = OsConstants.SOCK_DGRAM;
+
+        try {
+            return Libcore.os.android_getaddrinfo(host, hints, netId);
+        } catch (GaiException gai) {
+            gai.rethrowAsUnknownHostException(host + ": TLS-bypass resolution failed");
+            return null;  // keep compiler quiet
+        }
+    }
+
+    /**
+     * XXX
+     * @hide
+     */
+    private static InetAddress resolveOneLocally(String host, int netId)
+            throws UnknownHostException {
+        final InetAddress[] ips = resolveAllLocally(host, netId);
+        return ((ips != null) && (ips.length > 0)) ? ips[0] : null;
     }
 
     /**
