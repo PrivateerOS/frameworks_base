@@ -34,11 +34,21 @@ public final class ImsSsInfo implements Parcelable {
     public static final int DISABLED = 0;
     public static final int ENABLED = 1;
 
+    /**
+     * Provision status of service
+     */
+    /** @hide */
+    public static final int SERVICE_NOT_PROVISIONED = 0;
+    /** @hide */
+    public static final int SERVICE_PROVISIONED = 1;
+
     // 0: disabled, 1: enabled
     /** @hide */
     public int mStatus;
     /** @hide */
     public String mIcbNum;
+    /** @hide */
+    public int mProvisionStatus;
 
     public ImsSsInfo() {
     }
@@ -56,16 +66,30 @@ public final class ImsSsInfo implements Parcelable {
     public void writeToParcel(Parcel out, int flags) {
         out.writeInt(mStatus);
         out.writeString(mIcbNum);
+        out.writeInt(mProvisionStatus);
     }
 
     @Override
     public String toString() {
-        return super.toString() + ", Status: " + ((mStatus == 0) ? "disabled" : "enabled");
+        return super.toString() + ", Status: " + ((mStatus == 0) ? "disabled" : "enabled")
+                + ", ProvisionStatus: " + provisionStatusToString(mProvisionStatus);
+    }
+
+    private static String provisionStatusToString(int pStatus) {
+        switch (pStatus) {
+            case SERVICE_NOT_PROVISIONED:
+                return "Service not provisioned";
+             case SERVICE_PROVISIONED:
+                return "Service provisioned";
+             default:
+                return "Service provisioning unknown";
+        }
     }
 
     private void readFromParcel(Parcel in) {
         mStatus = in.readInt();
         mIcbNum = in.readString();
+        mProvisionStatus = in.readInt();
     }
 
     public static final Creator<ImsSsInfo> CREATOR =
@@ -87,5 +111,10 @@ public final class ImsSsInfo implements Parcelable {
 
     public String getIcbNum() {
         return mIcbNum;
+    }
+
+    /** @hide */
+    public int getProvisionStatus() {
+        return mProvisionStatus;
     }
 }
