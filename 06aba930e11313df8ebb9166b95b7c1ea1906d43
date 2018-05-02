@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8de3c216_7e611c5b",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 624,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2018-05-02T15:09:20Z",
+      "side": 1,
+      "message": "why P? I\u0027d just call it blacklist.",
+      "range": {
+        "startLine": 624,
+        "startChar": 17,
+        "endLine": 624,
+        "endChar": 19
+      },
+      "revId": "06aba930e11313df8ebb9166b95b7c1ea1906d43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
