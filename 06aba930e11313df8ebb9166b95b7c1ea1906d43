@@ -46,6 +46,30 @@
       "revId": "06aba930e11313df8ebb9166b95b7c1ea1906d43",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5cbfbb1_b14b20d6",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 624,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2018-05-02T15:16:52Z",
+      "side": 1,
+      "message": "Sure, but it\u0027s misleading as it\u0027s aosp blacklist.",
+      "parentUuid": "365b6f81_fdfb9955",
+      "range": {
+        "startLine": 624,
+        "startChar": 17,
+        "endLine": 624,
+        "endChar": 19
+      },
+      "revId": "06aba930e11313df8ebb9166b95b7c1ea1906d43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
