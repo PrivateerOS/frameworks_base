@@ -70,6 +70,30 @@
       "revId": "06aba930e11313df8ebb9166b95b7c1ea1906d43",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c39400f7_21718f0a",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 624,
+      "author": {
+        "id": 1059815
+      },
+      "writtenOn": "2018-05-03T10:04:34Z",
+      "side": 1,
+      "message": "hiddenapi-aosp-blacklist as discussed",
+      "parentUuid": "a5cbfbb1_b14b20d6",
+      "range": {
+        "startLine": 624,
+        "startChar": 17,
+        "endLine": 624,
+        "endChar": 19
+      },
+      "revId": "06aba930e11313df8ebb9166b95b7c1ea1906d43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
