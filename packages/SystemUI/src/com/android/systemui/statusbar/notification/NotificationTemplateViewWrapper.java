@@ -117,6 +117,25 @@ public class NotificationTemplateViewWrapper extends NotificationHeaderViewWrapp
                 }, TRANSFORMING_VIEW_TEXT);
     }
 
+    public void setRTLMargin() {
+        if (mView != null) {
+            LinearLayout line1 = (LinearLayout) mView.findViewById(com.android.internal.R.id.line1);
+            if (line1 != null) {
+                LinearLayout.LayoutParams lp = (LinearLayout.LayoutParams) line1.getLayoutParams();
+                lp.setMarginEnd(0);
+                line1.setLayoutParams(lp);
+            }
+        }
+
+        if (mText != null) {
+            LinearLayout.LayoutParams lp = (LinearLayout.LayoutParams) mText.getLayoutParams();
+            if (lp != null) {
+                lp.setMarginEnd(0);
+                mText.setLayoutParams(lp);
+            }
+        }
+    }
+
     private void resolveTemplateViews(StatusBarNotification notification) {
         mPicture = (ImageView) mView.findViewById(com.android.internal.R.id.right_icon);
         if (mPicture != null) {
@@ -125,6 +144,14 @@ public class NotificationTemplateViewWrapper extends NotificationHeaderViewWrapp
         }
         mTitle = (TextView) mView.findViewById(com.android.internal.R.id.title);
         mText = (TextView) mView.findViewById(com.android.internal.R.id.text);
+
+        boolean isLayoutRTL = (mContext.getResources().getConfiguration().getLayoutDirection()
+                == View.LAYOUT_DIRECTION_RTL);
+
+        if (isLayoutRTL) {
+            setRTLMargin();
+        }
+
         final View progress = mView.findViewById(com.android.internal.R.id.progress);
         if (progress instanceof ProgressBar) {
             mProgressBar = (ProgressBar) progress;
