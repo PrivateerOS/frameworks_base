@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "29050fa7_ed2de204",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2018-05-08T14:42:13Z",
+      "side": 1,
+      "message": "need a Merged-In: field?",
+      "revId": "f4e04c413d597880baa830d0620b908f8fb26efd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c622a116_7a774036",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 11019,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2018-05-08T14:42:13Z",
+      "side": 1,
+      "message": "\u003e 100 col",
+      "range": {
+        "startLine": 11017,
+        "startChar": 23,
+        "endLine": 11019,
+        "endChar": 101
+      },
+      "revId": "f4e04c413d597880baa830d0620b908f8fb26efd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
