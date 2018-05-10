@@ -44,6 +44,7 @@ cc_library {
         "ZipUtils.cpp",
     ],
     export_include_dirs: ["include"],
+    export_shared_lib_headers: ["libz"],
     target: {
         android: {
             srcs: [
@@ -84,9 +85,9 @@ cc_library {
         },
         windows: {
             enabled: true,
-            cppflags: ["-Wno-missing-field-initializers"],  // The Windows compiler warns
-                                                            // incorrectly for value
-                                                            // initialization with {}.
+            cppflags: ["-Wno-missing-field-initializers"], // The Windows compiler warns
+            // incorrectly for value
+            // initialization with {}.
         },
     },
     sanitize: {
