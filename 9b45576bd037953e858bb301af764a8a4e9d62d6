@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "edc31862_33a84717",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 933,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2018-05-11T01:16:01Z",
+      "side": 1,
+      "message": "can we make this and another for current: as variables so that we can eliminate the duplication in this Android.bp file?",
+      "range": {
+        "startLine": 931,
+        "startChar": 18,
+        "endLine": 933,
+        "endChar": 50
+      },
+      "revId": "9b45576bd037953e858bb301af764a8a4e9d62d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
