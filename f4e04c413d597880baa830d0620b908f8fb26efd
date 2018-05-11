@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "df3d0a80_79f74558",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1178083
+      },
+      "writtenOn": "2018-05-11T02:27:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "29050fa7_ed2de204",
+      "revId": "f4e04c413d597880baa830d0620b908f8fb26efd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c622a116_7a774036",
         "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 3
@@ -39,6 +57,30 @@
       "revId": "f4e04c413d597880baa830d0620b908f8fb26efd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c4b3d1c1_02ca4491",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 11019,
+      "author": {
+        "id": 1178083
+      },
+      "writtenOn": "2018-05-11T02:27:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c622a116_7a774036",
+      "range": {
+        "startLine": 11017,
+        "startChar": 23,
+        "endLine": 11019,
+        "endChar": 101
+      },
+      "revId": "f4e04c413d597880baa830d0620b908f8fb26efd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
