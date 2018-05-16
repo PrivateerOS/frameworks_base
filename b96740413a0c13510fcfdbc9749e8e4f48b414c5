@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5390ce45_7df9e74c",
+        "filename": "core/tests/coretests/src/android/net/SntpClientTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-05-16T09:06:44Z",
+      "side": 1,
+      "message": "ConnectivityManager.NETID_UNSET\n\nAdd a comment to say that this allows the test to run, talking to a loopback server, with or without external networking.",
+      "range": {
+        "startLine": 75,
+        "startChar": 31,
+        "endLine": 75,
+        "endChar": 32
+      },
+      "revId": "b96740413a0c13510fcfdbc9749e8e4f48b414c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
