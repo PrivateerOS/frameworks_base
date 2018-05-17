@@ -22,6 +22,30 @@
       "revId": "b96740413a0c13510fcfdbc9749e8e4f48b414c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7cfd62fd_b7c120c2",
+        "filename": "core/tests/coretests/src/android/net/SntpClientTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-05-17T01:26:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5390ce45_7df9e74c",
+      "range": {
+        "startLine": 75,
+        "startChar": 31,
+        "endLine": 75,
+        "endChar": 32
+      },
+      "revId": "b96740413a0c13510fcfdbc9749e8e4f48b414c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
