@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "48783406_28074760",
+        "filename": "core/java/android/app/trust/BiometricSourceType.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-05-17T22:17:54Z",
+      "side": 1,
+      "message": "This should be @hidden.  If you look at BiometricPrompt in the P preview, we don\u0027t expose the actual modality to apps. So this can be a hidden API, but needs to move based on the comment below.",
+      "range": {
+        "startLine": 22,
+        "startChar": 12,
+        "endLine": 22,
+        "endChar": 31
+      },
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ad07e8ae_3c35e45b",
         "filename": "core/java/android/app/trust/BiometricSourceType.java",
         "patchSetId": 1
@@ -13,6 +36,24 @@
       "writtenOn": "2018-04-09T08:46:14Z",
       "side": 1,
       "message": "IS this the correct place to define the different biometric types? We added it here because it\u0027s required by ITrustManager.aidl, however we use it across the system.",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "453eb109_8b5c9f7e",
+        "filename": "core/java/android/app/trust/BiometricSourceType.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-05-17T22:17:54Z",
+      "side": 1,
+      "message": "In short, no.\n\nThis area is reserved for things that provide *trust*, not security, the difference being that trust can extend unlock, but not actually unlock the device. If your face authentication solution *can\u0027t* meet the biometric bar set by fingerprint in the CDD (see FAR and SAR requirements), then it should be integrated here.  \n\nIf it does meet or beat the bar set by fingerprint, then it should be in frameworks/base/core/java/android/hardware/biometrics.",
+      "parentUuid": "ad07e8ae_3c35e45b",
       "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -36,6 +77,47 @@
     },
     {
       "key": {
+        "uuid": "ce6d666e_677ee407",
+        "filename": "core/java/android/hardware/face/FaceAuthenticationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-05-17T22:17:54Z",
+      "side": 1,
+      "message": "This was intended to reflect the status of the storage medium (i.e. flash).  IOW, if the operation cannot succeed because there\u0027s no space in flash, this message is returned. It is OK for the driver to return this as well if there\u0027s no room for additional faces, but the framework is expected to interpret it as an action for the user to clean up the device rather than prevent another enrollment. To prevent another enrollment, the calling code (e.g. Settings) should check the total number of faces is less than the limit and disable the \"add face\" UI.",
+      "parentUuid": "95e03aec_18ffd949",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2b42cf97_39dbecfb",
+        "filename": "core/java/android/hardware/face/FaceAuthenticationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-05-17T22:17:54Z",
+      "side": 1,
+      "message": "Please change this to reflect the constant. Poor gaze means the user isn\u0027t looking in the direction required by the camera. If you asked the user to look up for enrollment, for example, this could be used to instruct the user they need to move more in that direction. Likewise if you want the user to look at the camera.",
+      "range": {
+        "startLine": 229,
+        "startChar": 33,
+        "endLine": 229,
+        "endChar": 44
+      },
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2d4e0f50_6507c5f8",
         "filename": "core/res/res/values/strings.xml",
         "patchSetId": 1
@@ -47,6 +129,47 @@
       "writtenOn": "2018-04-09T08:46:14Z",
       "side": 1,
       "message": "Do those strings require translation to all other supported languages? Is there a process to do so?",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aeca4097_58694557",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1312,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-05-17T22:17:54Z",
+      "side": 1,
+      "message": "When these get integrated into the next version of Android, they will get automatically translated. If you need to ship a device before then, then you will need to provide translations.",
+      "parentUuid": "2d4e0f50_6507c5f8",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "70d50383_c4b4dd69",
+        "filename": "packages/SystemUI/src/com/android/keyguard/KeyguardUpdateMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 665,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-05-17T22:17:54Z",
+      "side": 1,
+      "message": "The plan is to rename all of these to be handleBiometric*().  These would be called by an intermediate BiometricManager class that wraps all available biometric modalities (face, finger, iris). This is fine for now, but will be consolidated into a single handler for all biometrics in the future.",
+      "range": {
+        "startLine": 665,
+        "startChar": 17,
+        "endLine": 665,
+        "endChar": 37
+      },
       "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -70,6 +193,24 @@
     },
     {
       "key": {
+        "uuid": "19a4b130_9e5a4dab",
+        "filename": "packages/SystemUI/src/com/android/keyguard/KeyguardUpdateMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 672,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-05-17T22:17:54Z",
+      "side": 1,
+      "message": "You will need a modality-specific string, since some translations may have fingerprint context.",
+      "parentUuid": "ab0290b1_734954bf",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5dd03722_77472761",
         "filename": "packages/SystemUI/src/com/android/keyguard/KeyguardUpdateMonitor.java",
         "patchSetId": 1
@@ -81,6 +222,24 @@
       "writtenOn": "2018-04-09T08:46:14Z",
       "side": 1,
       "message": "This code is blocking the ability to provide the user with acquisition feedback during authentication, in case acquisition isn\u0027t good. Should we modify the condition here to pass any acquisition status and allow the application to decide on it? Do the existing registered clients assume the acquisition is good?",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8ffcfeca_04fe145e",
+        "filename": "packages/SystemUI/src/com/android/keyguard/KeyguardUpdateMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 677,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-05-17T22:17:54Z",
+      "side": 1,
+      "message": "This looks like a bug, but Keyguard still shows the message. I filed a bug to fix it. Thanks.",
+      "parentUuid": "5dd03722_77472761",
       "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -104,6 +263,47 @@
     },
     {
       "key": {
+        "uuid": "b8682e50_059723b8",
+        "filename": "packages/SystemUI/src/com/android/keyguard/LatencyTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-05-17T22:17:54Z",
+      "side": 1,
+      "message": "We should have a common name for all biometrics. If you want, you can add a new \"biometric wake-and-unlock\" and we can deprecate the old one in the future.",
+      "parentUuid": "b480d605_cf42a7ff",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d56eaa9a_9e734b28",
+        "filename": "services/core/java/com/android/server/face/FaceService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 515,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-05-17T22:17:54Z",
+      "side": 1,
+      "message": "Please @hide.",
+      "range": {
+        "startLine": 515,
+        "startChar": 16,
+        "endLine": 515,
+        "endChar": 31
+      },
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bc2152eb_9416d2ea",
         "filename": "services/core/java/com/android/server/face/FaceService.java",
         "patchSetId": 1
@@ -115,6 +315,24 @@
       "writtenOn": "2018-04-09T08:46:14Z",
       "side": 1,
       "message": "How come we don\u0027t need to check permissions here, as in hasEnrolledFace?\nif (userId !\u003d UserHandle.getCallingUserId()) {\n            checkPermission(INTERACT_ACROSS_USERS);\n        }\n(we followed the behavior of fingerprints here)",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1bef0966_f4dc9ed7",
+        "filename": "services/core/java/com/android/server/face/FaceService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 516,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-05-17T22:17:54Z",
+      "side": 1,
+      "message": "This should be @hidden.  \n\nThe permission restriction was relaxed because this was called indirectly for hasEnrolledFingerprints(). It shouldn\u0027t pose a security risk for fingerprint (or face AFAICT), so as long as it\u0027s hidden, it should be fine.",
+      "parentUuid": "bc2152eb_9416d2ea",
       "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
