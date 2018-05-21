@@ -70,6 +70,30 @@
       "revId": "fb496deda7c56b78cbc5fd23744a59d48f7a770f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f3258fc7_d3f3d41a",
+        "filename": "core/java/android/hardware/camera2/impl/CameraDeviceImpl.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 813,
+      "author": {
+        "id": 1060513
+      },
+      "writtenOn": "2018-05-21T15:59:02Z",
+      "side": 1,
+      "message": "You\u0027re right... actually we did add this line in P (and it was me adding it... :P)",
+      "parentUuid": "de8bb806_c14f4081",
+      "range": {
+        "startLine": 812,
+        "startChar": 76,
+        "endLine": 813,
+        "endChar": 13
+      },
+      "revId": "fb496deda7c56b78cbc5fd23744a59d48f7a770f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
