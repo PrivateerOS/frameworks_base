@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c3310b0c_17fd93c9",
+        "filename": "core/java/android/hardware/camera2/impl/CameraDeviceImpl.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 813,
+      "author": {
+        "id": 1128729
+      },
+      "writtenOn": "2018-05-21T08:36:23Z",
+      "side": 1,
+      "message": "Need following here?\n\n    mConfiguredOutputs.put(streamId, config);",
+      "range": {
+        "startLine": 812,
+        "startChar": 76,
+        "endLine": 813,
+        "endChar": 13
+      },
+      "revId": "fb496deda7c56b78cbc5fd23744a59d48f7a770f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
