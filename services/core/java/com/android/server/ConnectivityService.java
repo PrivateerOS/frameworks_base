@@ -1447,7 +1447,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 mRestrictBackground = restrictBackground;
             }
 
-            if (restrictBackground) {
+            if (restrictBackground)
+                    && !mUserManager.hasUserRestriction(UserManager.DISALLOW_CONFIG_TETHERING)) {
                 log("onRestrictBackgroundChanged(true): disabling tethering");
                 mTethering.untetherAll();
             }
