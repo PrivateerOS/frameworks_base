@@ -954,7 +954,8 @@ public class DockedStackDividerController {
                 / (float) minimizeDistance;
         final float amountPrime = t * mAnimationTarget + (1 - t) * startPrime;
         final float t2 = Math.min(t / mMaximizeMeetFraction, 1);
-        return amountPrime * t2 + naturalAmount * (1 - t2);
+        final float tmpMaximizeAmount = amountPrime * t2 + naturalAmount * (1 - t2);
+        return Float.isNaN(tmpMaximizeAmount) ? 0 : tmpMaximizeAmount;
     }
 
     /**
