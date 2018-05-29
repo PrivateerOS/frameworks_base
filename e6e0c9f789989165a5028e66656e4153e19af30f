@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "8379f828_1eb27a73",
+        "filename": "core/java/android/app/trust/BiometricSourceType.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-05-29T19:41:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "48783406_28074760",
+      "range": {
+        "startLine": 22,
+        "startChar": 12,
+        "endLine": 22,
+        "endChar": 31
+      },
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad07e8ae_3c35e45b",
         "filename": "core/java/android/app/trust/BiometricSourceType.java",
         "patchSetId": 1
@@ -57,6 +81,24 @@
       "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "63e2207f_ffeaeb30",
+        "filename": "core/java/android/app/trust/BiometricSourceType.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-05-29T19:41:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "453eb109_8b5c9f7e",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -95,6 +137,24 @@
     },
     {
       "key": {
+        "uuid": "12f91c10_d4b0e4c0",
+        "filename": "core/java/android/hardware/face/FaceAuthenticationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-05-29T19:41:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ce6d666e_677ee407",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2b42cf97_39dbecfb",
         "filename": "core/java/android/hardware/face/FaceAuthenticationManager.java",
         "patchSetId": 1
@@ -115,6 +175,30 @@
       "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "558a0521_ce507ce9",
+        "filename": "core/java/android/hardware/face/FaceAuthenticationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-05-29T19:41:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "2b42cf97_39dbecfb",
+      "range": {
+        "startLine": 229,
+        "startChar": 33,
+        "endLine": 229,
+        "endChar": 44
+      },
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -153,6 +237,24 @@
     },
     {
       "key": {
+        "uuid": "9f736b52_22da30a0",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1312,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-05-29T19:41:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "aeca4097_58694557",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "70d50383_c4b4dd69",
         "filename": "packages/SystemUI/src/com/android/keyguard/KeyguardUpdateMonitor.java",
         "patchSetId": 1
@@ -173,6 +275,30 @@
       "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "87aa6914_c15f6265",
+        "filename": "packages/SystemUI/src/com/android/keyguard/KeyguardUpdateMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 665,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-05-29T19:41:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "70d50383_c4b4dd69",
+      "range": {
+        "startLine": 665,
+        "startChar": 17,
+        "endLine": 665,
+        "endChar": 37
+      },
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -246,6 +372,24 @@
     },
     {
       "key": {
+        "uuid": "3dc2fac2_fcee9cf7",
+        "filename": "packages/SystemUI/src/com/android/keyguard/KeyguardUpdateMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 677,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-05-29T19:41:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8ffcfeca_04fe145e",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b480d605_cf42a7ff",
         "filename": "packages/SystemUI/src/com/android/keyguard/LatencyTracker.java",
         "patchSetId": 1
@@ -281,6 +425,24 @@
     },
     {
       "key": {
+        "uuid": "7c4bdd49_11e36fb1",
+        "filename": "packages/SystemUI/src/com/android/keyguard/LatencyTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-05-29T19:41:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "b8682e50_059723b8",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d56eaa9a_9e734b28",
         "filename": "services/core/java/com/android/server/face/FaceService.java",
         "patchSetId": 1
@@ -301,6 +463,30 @@
       "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d364c6bd_77eeb26b",
+        "filename": "services/core/java/com/android/server/face/FaceService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 515,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-05-29T19:41:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d56eaa9a_9e734b28",
+      "range": {
+        "startLine": 515,
+        "startChar": 16,
+        "endLine": 515,
+        "endChar": 31
+      },
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -336,6 +522,24 @@
       "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b6de1f5d_4eee15f7",
+        "filename": "services/core/java/com/android/server/face/FaceService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 516,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-05-29T19:41:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1bef0966_f4dc9ed7",
+      "revId": "e6e0c9f789989165a5028e66656e4153e19af30f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
