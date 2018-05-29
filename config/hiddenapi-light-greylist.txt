@@ -8560,7 +8560,6 @@ Ljava/util/PriorityQueue;->queue:[Ljava/lang/Object;
 Ljava/util/PriorityQueue;->size:I
 Ljava/util/Properties;->saveConvert(Ljava/lang/String;ZZ)Ljava/lang/String;
 Ljava/util/Random;->seedUniquifier()J
-Ljava/util/regex/Matcher;->appendPos:I
 Ljava/util/TimerTask;->period:J
 Ljava/util/UUID;->leastSigBits:J
 Ljava/util/UUID;->mostSigBits:J
