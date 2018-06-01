@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e31f1691_688c0bae",
+        "filename": "api/current.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 15148,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-06-01T02:23:07Z",
+      "side": 1,
+      "message": "This should not be public. It looks like you @hide the interface, but maybe forgot to update this file?",
+      "range": {
+        "startLine": 15148,
+        "startChar": 0,
+        "endLine": 15148,
+        "endChar": 35
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "922a2649_f9217d2b",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3386,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-06-01T02:23:07Z",
+      "side": 1,
+      "message": "Please use these constants and values:\n\n   /**\n     * Disable face authentication on keyguard secure screens (e.g. PIN/Pattern/Password).\n     */\n    public static final int KEYGUARD_DISABLE_FACE \u003d 1 \u003c\u003c 7;\n\n    /**\n     * Disable iris authentication on keyguard secure screens (e.g. PIN/Pattern/Password).\n     */\n    public static final int KEYGUARD_DISABLE_IRIS \u003d 1 \u003c\u003c 8;\n\n    /**\n     * Disable all biometric authentication on keyguard secure screens (e.g. PIN/Pattern/Password).\n     */\n    public static final int KEYGUARD_DISABLE_BIOMETRICS \u003d\n            DevicePolicyManager.KEYGUARD_DISABLE_FACE\n            | DevicePolicyManager.KEYGUARD_DISABLE_IRIS\n            | DevicePolicyManager.KEYGUARD_DISABLE_FINGERPRINT;",
+      "range": {
+        "startLine": 3381,
+        "startChar": 1,
+        "endLine": 3386,
+        "endChar": 7
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0080eb5b_f5f7081e",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3401,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-06-01T02:23:07Z",
+      "side": 1,
+      "message": "Please replace with DevicePolicyManager.KEYGUARD_DISABLE_BIOMETRICS",
+      "range": {
+        "startLine": 3400,
+        "startChar": 0,
+        "endLine": 3401,
+        "endChar": 56
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2b33c5a1_d1965591",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 4251,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-06-01T02:23:07Z",
+      "side": 1,
+      "message": "Please add FACE and IRIS and new BIOMETRIC constants to this list.",
+      "range": {
+        "startLine": 4251,
+        "startChar": 26,
+        "endLine": 4251,
+        "endChar": 54
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6ac12ee8_7b0dff65",
+        "filename": "core/java/android/hardware/biometrics/BiometricSourceType.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-06-01T02:23:07Z",
+      "side": 1,
+      "message": "@hide this",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 30
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c601bb4a_8a1754f9",
+        "filename": "core/java/android/hardware/biometrics/BiometricSourceType.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-06-01T02:23:07Z",
+      "side": 1,
+      "message": "This should be double stars (\u0027**\u0027). Maybe that\u0027s why it\u0027s showing up as a public class?",
+      "range": {
+        "startLine": 22,
+        "startChar": 1,
+        "endLine": 22,
+        "endChar": 2
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "118ddd35_31f697be",
+        "filename": "core/java/android/hardware/face/FaceAuthenticationManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-06-01T02:23:07Z",
+      "side": 1,
+      "message": "I\u0027m tempted to split this into two pieces.  This one should be used to instruct the user to look at the device.  There should be a different one (or maybe just FACE_ACQUIRED_NOT_DETECTED) to indicate the face is out of frame.",
+      "range": {
+        "startLine": 197,
+        "startChar": 28,
+        "endLine": 197,
+        "endChar": 51
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d17f73aa_83c13208",
+        "filename": "services/core/java/com/android/server/face/FaceService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 519,
+      "author": {
+        "id": 1004017
+      },
+      "writtenOn": "2018-06-01T02:23:07Z",
+      "side": 1,
+      "message": "As discussed, this should return a list of faces.  On phones, it will be exactly 1, but other devices may have more.",
+      "range": {
+        "startLine": 519,
+        "startChar": 11,
+        "endLine": 519,
+        "endChar": 31
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
