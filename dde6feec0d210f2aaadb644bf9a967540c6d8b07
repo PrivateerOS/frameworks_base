@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "30180062_9bcce223",
+        "filename": "api/current.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 15148,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-06-03T18:25:53Z",
+      "side": 1,
+      "message": "Tried update-api again after my most recent updates - it still appears here.",
+      "parentUuid": "e31f1691_688c0bae",
+      "range": {
+        "startLine": 15148,
+        "startChar": 0,
+        "endLine": 15148,
+        "endChar": 35
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "922a2649_f9217d2b",
         "filename": "core/java/android/app/admin/DevicePolicyManager.java",
         "patchSetId": 5
@@ -45,6 +69,30 @@
       "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0433f830_189592c4",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3386,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-06-03T18:25:53Z",
+      "side": 1,
+      "message": "I assume you wanted them to be @hidden so that\u0027s how I wrote them",
+      "parentUuid": "922a2649_f9217d2b",
+      "range": {
+        "startLine": 3381,
+        "startChar": 1,
+        "endLine": 3386,
+        "endChar": 7
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "ecafe08b_bbf1fec5",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3401,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-06-03T18:25:53Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "0080eb5b_f5f7081e",
+      "range": {
+        "startLine": 3400,
+        "startChar": 0,
+        "endLine": 3401,
+        "endChar": 56
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2b33c5a1_d1965591",
         "filename": "core/java/android/app/admin/DevicePolicyManager.java",
         "patchSetId": 5
@@ -82,6 +154,30 @@
       "writtenOn": "2018-06-01T02:23:07Z",
       "side": 1,
       "message": "Please add FACE and IRIS and new BIOMETRIC constants to this list.",
+      "range": {
+        "startLine": 4251,
+        "startChar": 26,
+        "endLine": 4251,
+        "endChar": 54
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7345b760_5f3b280f",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 4251,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-06-03T18:25:53Z",
+      "side": 1,
+      "message": "Can\u0027t do that while they are @hidden",
+      "parentUuid": "2b33c5a1_d1965591",
       "range": {
         "startLine": 4251,
         "startChar": 26,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "c7795ac6_afbcfa63",
+        "filename": "core/java/android/hardware/biometrics/BiometricSourceType.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-06-03T18:25:53Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "6ac12ee8_7b0dff65",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 30
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c601bb4a_8a1754f9",
         "filename": "core/java/android/hardware/biometrics/BiometricSourceType.java",
         "patchSetId": 5
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "eee5f267_04fad4c0",
+        "filename": "core/java/android/hardware/biometrics/BiometricSourceType.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-06-03T18:25:53Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "c601bb4a_8a1754f9",
+      "range": {
+        "startLine": 22,
+        "startChar": 1,
+        "endLine": 22,
+        "endChar": 2
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "118ddd35_31f697be",
         "filename": "core/java/android/hardware/face/FaceAuthenticationManager.java",
         "patchSetId": 5
@@ -151,6 +295,30 @@
       "writtenOn": "2018-06-01T02:23:07Z",
       "side": 1,
       "message": "I\u0027m tempted to split this into two pieces.  This one should be used to instruct the user to look at the device.  There should be a different one (or maybe just FACE_ACQUIRED_NOT_DETECTED) to indicate the face is out of frame.",
+      "range": {
+        "startLine": 197,
+        "startChar": 28,
+        "endLine": 197,
+        "endChar": 51
+      },
+      "revId": "dde6feec0d210f2aaadb644bf9a967540c6d8b07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a2bacf21_7de89178",
+        "filename": "core/java/android/hardware/face/FaceAuthenticationManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1297033
+      },
+      "writtenOn": "2018-06-03T18:25:53Z",
+      "side": 1,
+      "message": "I agree, that was our intention. FACE_ACQUIRED_TOO_[HIGH/LOW/RIGHT/LEFT] and FACE_ACQUIRED_NOT_DETECTED were meant to indicate when the face is out/partially out or too close to the borders of the frame. If it\u0027s not understood from the documentation we can edit it.",
+      "parentUuid": "118ddd35_31f697be",
       "range": {
         "startLine": 197,
         "startChar": 28,
