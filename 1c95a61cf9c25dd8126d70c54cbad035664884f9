@@ -94,6 +94,29 @@
     },
     {
       "key": {
+        "uuid": "94b27165_05e9e060",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1173768
+      },
+      "writtenOn": "2018-06-07T17:24:22Z",
+      "side": 1,
+      "message": "Seems availableServices are determined with registration state in CellularNetworkService for Radio side. Is this required by vendor for IWLAN side by considering emergency state? I assume it is for IMS PDN? Is it one of types, or list of types?",
+      "range": {
+        "startLine": 128,
+        "startChar": 89,
+        "endLine": 128,
+        "endChar": 0
+      },
+      "revId": "1c95a61cf9c25dd8126d70c54cbad035664884f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "de6a8bdb_67766a75",
         "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
         "patchSetId": 1
