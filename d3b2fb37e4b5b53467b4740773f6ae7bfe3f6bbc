@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "75d1335b_f9c32ce3",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-06-08T23:16:14Z",
+      "side": 1,
+      "message": "It\u0027s the information about what service the underlying networking can provide. We don\u0027t have use cases today. I think for now it\u0027s okay for IWLAN network to report a hardcoded value just like what we do in cellular network service.",
+      "parentUuid": "2b814d16_f70c2b13",
+      "range": {
+        "startLine": 190,
+        "startChar": 8,
+        "endLine": 191,
+        "endChar": 31
+      },
+      "revId": "d3b2fb37e4b5b53467b4740773f6ae7bfe3f6bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "7db9f675_267c258b",
         "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "e496d033_d4a93e87",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-06-08T23:16:14Z",
+      "side": 1,
+      "message": "Using BSSID? As discussed offline, we probably need to expand CellIdentity.",
+      "parentUuid": "7db9f675_267c258b",
+      "range": {
+        "startLine": 192,
+        "startChar": 27,
+        "endLine": 192,
+        "endChar": 97
+      },
+      "revId": "d3b2fb37e4b5b53467b4740773f6ae7bfe3f6bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1a88fea0_6204e741",
         "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
         "patchSetId": 2
@@ -59,6 +107,30 @@
       "writtenOn": "2018-06-08T22:10:10Z",
       "side": 1,
       "message": "suggest to swap the order here:\ndomain followed by transportType",
+      "range": {
+        "startLine": 194,
+        "startChar": 36,
+        "endLine": 194,
+        "endChar": 74
+      },
+      "revId": "d3b2fb37e4b5b53467b4740773f6ae7bfe3f6bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bccf47b0_55f63ed5",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-06-08T23:16:14Z",
+      "side": 1,
+      "message": "There are many many places like this needed to be changed. Will do in the next CL.",
+      "parentUuid": "1a88fea0_6204e741",
       "range": {
         "startLine": 194,
         "startChar": 36,
