@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "be9be192_21d3f55a",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-06-08T23:22:03Z",
+      "side": 1,
+      "message": "sgtm. I think that\u0027s the case.",
+      "parentUuid": "75d1335b_f9c32ce3",
+      "range": {
+        "startLine": 190,
+        "startChar": 8,
+        "endLine": 191,
+        "endChar": 31
+      },
+      "revId": "d3b2fb37e4b5b53467b4740773f6ae7bfe3f6bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "7db9f675_267c258b",
         "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
         "patchSetId": 2
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "Using BSSID? As discussed offline, we probably need to expand CellIdentity.",
       "parentUuid": "7db9f675_267c258b",
+      "range": {
+        "startLine": 192,
+        "startChar": 27,
+        "endLine": 192,
+        "endChar": 97
+      },
+      "revId": "d3b2fb37e4b5b53467b4740773f6ae7bfe3f6bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc86e1da_411268e4",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-06-08T23:22:03Z",
+      "side": 1,
+      "message": "How should we track that? Would you like to discuss with QC next week while I\u0027m out?",
+      "parentUuid": "e496d033_d4a93e87",
       "range": {
         "startLine": 192,
         "startChar": 27,
@@ -140,6 +188,30 @@
       "revId": "d3b2fb37e4b5b53467b4740773f6ae7bfe3f6bbc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c7bce0b0_6a5cdec2",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-06-08T23:22:03Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "bccf47b0_55f63ed5",
+      "range": {
+        "startLine": 194,
+        "startChar": 36,
+        "endLine": 194,
+        "endChar": 74
+      },
+      "revId": "d3b2fb37e4b5b53467b4740773f6ae7bfe3f6bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
