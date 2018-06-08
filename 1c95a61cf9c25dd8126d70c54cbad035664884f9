@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "908aab13_5419db34",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-06-08T20:30:25Z",
+      "side": 1,
+      "message": "As discussed offline, we still want transport type setting to WWAN for CS. Another thing is the order of these two params that we discussed that we should consider changing their order. After digging into this, I found that we\u0027ve already have some system APIs that have transport followed by domain https://android.googlesource.com/platform/frameworks/base/+/master/telephony/java/android/telephony/ServiceState.java#1571. So probably not changing the order.",
+      "parentUuid": "e12456a6_474533f9",
+      "range": {
+        "startLine": 117,
+        "startChar": 90,
+        "endLine": 117,
+        "endChar": 91
+      },
+      "revId": "1c95a61cf9c25dd8126d70c54cbad035664884f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b4ade429_8e9be343",
         "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "1c95a61cf9c25dd8126d70c54cbad035664884f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cd679902_8fcb9cfc",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-06-08T20:30:25Z",
+      "side": 1,
+      "message": "There is a emergencyOnly param that we should add javadoc for.",
+      "parentUuid": "b4ade429_8e9be343",
+      "range": {
+        "startLine": 120,
+        "startChar": 7,
+        "endLine": 121,
+        "endChar": 65
+      },
+      "revId": "1c95a61cf9c25dd8126d70c54cbad035664884f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "47b5bb15_afa959b4",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-06-08T20:30:25Z",
+      "side": 1,
+      "message": "I think we probably need to combine both 3GPP TS 24.008, 10.5.3.6 and Annex G and IWLAN reasons for denial into one enums. Will revisit this later. It\u0027s okay to set to 0 for WLAN now.",
+      "parentUuid": "af1155d7_76b26678",
+      "range": {
+        "startLine": 125,
+        "startChar": 14,
+        "endLine": 125,
+        "endChar": 29
+      },
+      "revId": "1c95a61cf9c25dd8126d70c54cbad035664884f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7b5cac4d_3e1b9d31",
         "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
         "patchSetId": 1
@@ -91,6 +163,30 @@
       "revId": "1c95a61cf9c25dd8126d70c54cbad035664884f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "92009f35_ab4888de",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-06-08T20:30:25Z",
+      "side": 1,
+      "message": "Done. Also I think we should create constants for that because we want to add reasons for IWLAN later.",
+      "parentUuid": "7b5cac4d_3e1b9d31",
+      "range": {
+        "startLine": 127,
+        "startChar": 32,
+        "endLine": 127,
+        "endChar": 36
+      },
+      "revId": "1c95a61cf9c25dd8126d70c54cbad035664884f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "0f9f0d76_5377f65c",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-06-08T20:30:25Z",
+      "side": 1,
+      "message": "Right it should be a list. I think you can do something similar to what we do in CelluarNetworkService?",
+      "parentUuid": "94b27165_05e9e060",
+      "range": {
+        "startLine": 128,
+        "startChar": 89,
+        "endLine": 128,
+        "endChar": 0
+      },
+      "revId": "1c95a61cf9c25dd8126d70c54cbad035664884f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "de6a8bdb_67766a75",
         "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
         "patchSetId": 1
@@ -137,6 +257,30 @@
       "revId": "1c95a61cf9c25dd8126d70c54cbad035664884f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9a543ac4_1972fc1a",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-06-08T20:30:25Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "de6a8bdb_67766a75",
+      "range": {
+        "startLine": 129,
+        "startChar": 14,
+        "endLine": 130,
+        "endChar": 44
+      },
+      "revId": "1c95a61cf9c25dd8126d70c54cbad035664884f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
