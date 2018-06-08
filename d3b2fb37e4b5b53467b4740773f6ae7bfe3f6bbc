@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2b814d16_f70c2b13",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-06-08T22:10:10Z",
+      "side": 1,
+      "message": "did we decide whether or not this is needed for WLAN? I am not sure the info is available to be reported.",
+      "range": {
+        "startLine": 190,
+        "startChar": 8,
+        "endLine": 191,
+        "endChar": 31
+      },
+      "revId": "d3b2fb37e4b5b53467b4740773f6ae7bfe3f6bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7db9f675_267c258b",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-06-08T22:10:10Z",
+      "side": 1,
+      "message": "FFS: how do we identify the wifi interface?",
+      "range": {
+        "startLine": 192,
+        "startChar": 27,
+        "endLine": 192,
+        "endChar": 97
+      },
+      "revId": "d3b2fb37e4b5b53467b4740773f6ae7bfe3f6bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1a88fea0_6204e741",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-06-08T22:10:10Z",
+      "side": 1,
+      "message": "suggest to swap the order here:\ndomain followed by transportType",
+      "range": {
+        "startLine": 194,
+        "startChar": 36,
+        "endLine": 194,
+        "endChar": 74
+      },
+      "revId": "d3b2fb37e4b5b53467b4740773f6ae7bfe3f6bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
