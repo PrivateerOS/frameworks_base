@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "191303f0_313b272f",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-06-11T07:25:18Z",
+      "side": 1,
+      "message": "It kind of is, but we also call this method all over the place. I surmise this may have been in an effort to avoid ConcurrentModificationExceptions ? But unmodifiable lists don\u0027t even provide this. It might be an artifact of code past... Maybe at some point one or more of these accessors were non-trivial and that was needed here, and the rest followed by local mimickery or something. If we\u0027re going to drop this, now is probably the best time. Done.",
+      "parentUuid": "1c4ce4db_bdee56eb",
+      "range": {
+        "startLine": 166,
+        "startChar": 41,
+        "endLine": 166,
+        "endChar": 57
+      },
+      "revId": "279f4fbf29c09fb0efd49fe08dcd1d9960295b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "39740927_ae71571b",
         "filename": "core/java/android/net/LinkProperties.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "279f4fbf29c09fb0efd49fe08dcd1d9960295b96",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "017df6f8_42a70559",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 776,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-06-11T07:25:18Z",
+      "side": 1,
+      "message": "Why am I not too surprised. I even thought it to myself while writing it.\nRewrote.",
+      "parentUuid": "39740927_ae71571b",
+      "range": {
+        "startLine": 772,
+        "startChar": 0,
+        "endLine": 776,
+        "endChar": 31
+      },
+      "revId": "279f4fbf29c09fb0efd49fe08dcd1d9960295b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -92,6 +140,30 @@
       "revId": "279f4fbf29c09fb0efd49fe08dcd1d9960295b96",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c72c6ba3_e28889aa",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 800,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-06-11T07:25:18Z",
+      "side": 1,
+      "message": "Done. Instead of having a joiner just at the bottom, I made one at the start and dispensed with storing the intermediate variables. It changes the local style significantly, but neither for the better nor for the worse IMO, but it\u0027s probably more extensible and looks like it does less useless work. Let me know what you think.",
+      "parentUuid": "b9b2b808_d8b1c072",
+      "range": {
+        "startLine": 800,
+        "startChar": 25,
+        "endLine": 800,
+        "endChar": 28
+      },
+      "revId": "279f4fbf29c09fb0efd49fe08dcd1d9960295b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

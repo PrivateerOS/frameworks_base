@@ -22,6 +22,30 @@
       "revId": "defc7c7635eef9926a6503c63a7fc86257288c4f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9a6990e7_172e4150",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-06-11T07:25:18Z",
+      "side": 0,
+      "message": "Ack",
+      "parentUuid": "0dbf6b2f_6982793f",
+      "range": {
+        "startLine": 123,
+        "startChar": 18,
+        "endLine": 123,
+        "endChar": 27
+      },
+      "revId": "defc7c7635eef9926a6503c63a7fc86257288c4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
