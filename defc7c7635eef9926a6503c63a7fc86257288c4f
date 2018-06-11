@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0dbf6b2f_6982793f",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-06-11T03:19:58Z",
+      "side": 0,
+      "message": "For better or worse \"dualstack\" is a not uncommon term.  Hmm,\n\n    https://trends.google.com/trends/explore?date\u003dtoday%205-y\u0026geo\u003dUS\u0026q\u003ddualstack,dual-stack\n\nsuggests that over the years it\u0027s about equally common.  Not important.",
+      "range": {
+        "startLine": 123,
+        "startChar": 18,
+        "endLine": 123,
+        "endChar": 27
+      },
+      "revId": "defc7c7635eef9926a6503c63a7fc86257288c4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

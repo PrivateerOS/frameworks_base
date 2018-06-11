@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1c4ce4db_bdee56eb",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-06-11T03:19:58Z",
+      "side": 1,
+      "message": "Why are we going through the public interfaces here instead of copying directly from the underlying types?  (perhaps this idea is just a micro-optimization though)",
+      "range": {
+        "startLine": 166,
+        "startChar": 41,
+        "endLine": 166,
+        "endChar": 57
+      },
+      "revId": "279f4fbf29c09fb0efd49fe08dcd1d9960295b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "49c0e6b4_93170440",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 800,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-06-11T03:19:58Z",
+      "side": 1,
+      "message": "While we\u0027re here, can we use a StringJoiner(\" \", \"{\", \"}\") and drop all the trailing \" \"s in the individual String instances?",
+      "range": {
+        "startLine": 800,
+        "startChar": 25,
+        "endLine": 800,
+        "endChar": 28
+      },
+      "revId": "279f4fbf29c09fb0efd49fe08dcd1d9960295b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
