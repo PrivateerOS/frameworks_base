@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a72afec4_743610c9",
+        "filename": "telephony/java/com/android/internal/telephony/ISmsBaseImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-06-11T22:07:05Z",
+      "side": 1,
+      "message": "Please correct license",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 3
+      },
+      "revId": "1cf3730b293f94d97b3c6cbcd62ae5b27ddbbac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "43a95049_b48f3333",
+        "filename": "telephony/java/com/android/internal/telephony/ISmsBaseImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-06-11T22:07:05Z",
+      "side": 1,
+      "message": "No need to expand the entire namespace, just RemoteException.\n\nSame with below",
+      "range": {
+        "startLine": 41,
+        "startChar": 19,
+        "endLine": 41,
+        "endChar": 45
+      },
+      "revId": "1cf3730b293f94d97b3c6cbcd62ae5b27ddbbac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "84bc3a29_f2aae5dd",
+        "filename": "telephony/java/com/android/internal/telephony/ISmsBaseImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-06-11T22:07:05Z",
+      "side": 1,
+      "message": "UnsupportedOperationException() would be better in this case.\n\nSame with below",
+      "range": {
+        "startLine": 42,
+        "startChar": 18,
+        "endLine": 42,
+        "endChar": 33
+      },
+      "revId": "1cf3730b293f94d97b3c6cbcd62ae5b27ddbbac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
