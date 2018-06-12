@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "d45a9381_895ee6fe",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-06-12T09:45:46Z",
+      "side": 1,
+      "message": "How did I miss that. Thanks.",
+      "parentUuid": "b235ef8e_8fa9553b",
+      "revId": "c3858df716e37b3d240f3c1954bf745c30da73c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b4215eed_e2770908",
         "filename": "core/java/android/net/LinkProperties.java",
         "patchSetId": 3
@@ -30,6 +48,30 @@
       "writtenOn": "2018-06-12T08:40:26Z",
       "side": 1,
       "message": "Nit: missing space here?",
+      "range": {
+        "startLine": 759,
+        "startChar": 44,
+        "endLine": 759,
+        "endChar": 45
+      },
+      "revId": "c3858df716e37b3d240f3c1954bf745c30da73c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ebfc8078_27e3aa85",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 759,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-06-12T09:45:46Z",
+      "side": 1,
+      "message": "Not any more, because the StringJoiner will add them – exactly as suggested by Erik. Added a comment.",
+      "parentUuid": "b4215eed_e2770908",
       "range": {
         "startLine": 759,
         "startChar": 44,
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "7657a265_5ed6c6df",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 776,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-06-12T09:45:46Z",
+      "side": 1,
+      "message": "It would indeed reduce log spam compared to P. Done.",
+      "parentUuid": "3e77be63_183beb67",
+      "range": {
+        "startLine": 775,
+        "startChar": 0,
+        "endLine": 776,
+        "endChar": 59
+      },
+      "revId": "c3858df716e37b3d240f3c1954bf745c30da73c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "7e2b21d9_1d3545c5",
         "filename": "core/java/android/net/LinkProperties.java",
         "patchSetId": 3
@@ -88,6 +154,30 @@
     },
     {
       "key": {
+        "uuid": "566d324a_2c234fd4",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 785,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-06-12T09:45:46Z",
+      "side": 1,
+      "message": "It would have if you hadn\u0027t noticed :D",
+      "parentUuid": "7e2b21d9_1d3545c5",
+      "range": {
+        "startLine": 785,
+        "startChar": 79,
+        "endLine": 785,
+        "endChar": 80
+      },
+      "revId": "c3858df716e37b3d240f3c1954bf745c30da73c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0a9ee666_1c913277",
         "filename": "core/java/android/net/LinkProperties.java",
         "patchSetId": 3
@@ -99,6 +189,30 @@
       "writtenOn": "2018-06-12T08:40:26Z",
       "side": 1,
       "message": "Nit: missing space here? Also in lots of other places.",
+      "range": {
+        "startLine": 792,
+        "startChar": 34,
+        "endLine": 792,
+        "endChar": 35
+      },
+      "revId": "c3858df716e37b3d240f3c1954bf745c30da73c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a644c42d_ec685cac",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 792,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-06-12T09:45:46Z",
+      "side": 1,
+      "message": "As above",
+      "parentUuid": "0a9ee666_1c913277",
       "range": {
         "startLine": 792,
         "startChar": 34,
