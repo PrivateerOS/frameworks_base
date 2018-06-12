@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b235ef8e_8fa9553b",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-06-12T08:40:26Z",
+      "side": 1,
+      "message": "While you\u0027re at it, consider 1,$s/umodifiable/unmodifiable/g",
+      "revId": "c3858df716e37b3d240f3c1954bf745c30da73c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b4215eed_e2770908",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 759,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-06-12T08:40:26Z",
+      "side": 1,
+      "message": "Nit: missing space here?",
+      "range": {
+        "startLine": 759,
+        "startChar": 44,
+        "endLine": 759,
+        "endChar": 45
+      },
+      "revId": "c3858df716e37b3d240f3c1954bf745c30da73c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3e77be63_183beb67",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 776,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-06-12T08:40:26Z",
+      "side": 1,
+      "message": "Consider making this optional and only adding it if it\u0027s true. Either is fine by me.",
+      "range": {
+        "startLine": 775,
+        "startChar": 0,
+        "endLine": 776,
+        "endChar": 59
+      },
+      "revId": "c3858df716e37b3d240f3c1954bf745c30da73c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e2b21d9_1d3545c5",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 785,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-06-12T08:40:26Z",
+      "side": 1,
+      "message": "Will this lead to a double space?",
+      "range": {
+        "startLine": 785,
+        "startChar": 79,
+        "endLine": 785,
+        "endChar": 80
+      },
+      "revId": "c3858df716e37b3d240f3c1954bf745c30da73c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0a9ee666_1c913277",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 792,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-06-12T08:40:26Z",
+      "side": 1,
+      "message": "Nit: missing space here? Also in lots of other places.",
+      "range": {
+        "startLine": 792,
+        "startChar": 34,
+        "endLine": 792,
+        "endChar": 35
+      },
+      "revId": "c3858df716e37b3d240f3c1954bf745c30da73c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
