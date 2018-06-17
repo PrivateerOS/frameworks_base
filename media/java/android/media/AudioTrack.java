@@ -963,8 +963,8 @@ public class AudioTrack extends PlayerBase
         // Format must be fully specified and be linear pcm
         if (format == null
                 || format.getSampleRate() == AudioFormat.SAMPLE_RATE_UNSPECIFIED
-                || !AudioFormat.isEncodingLinearPcm(format.getEncoding())
                 || !AudioFormat.isValidEncoding(format.getEncoding())
+                || !AudioFormat.isEncodingLinearPcm(format.getEncoding())
                 || format.getChannelCount() < 1) {
             return false;
         }
