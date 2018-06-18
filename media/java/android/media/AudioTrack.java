@@ -733,7 +733,7 @@ public class AudioTrack extends PlayerBase
     public static class Builder {
         private AudioAttributes mAttributes;
         private AudioFormat mFormat;
-        private int mBufferSizeInBytes;
+        private int mBufferSizeInBytes = 0;
         private int mSessionId = AudioManager.AUDIO_SESSION_ID_GENERATE;
         private int mMode = MODE_STREAM;
         private int mPerformanceMode = PERFORMANCE_MODE_NONE;
@@ -795,7 +795,7 @@ public class AudioTrack extends PlayerBase
          */
         public @NonNull Builder setBufferSizeInBytes(int bufferSizeInBytes)
                 throws IllegalArgumentException {
-            if (bufferSizeInBytes <= 0) {
+            if (bufferSizeInBytes < 0) {
                 throw new IllegalArgumentException("Invalid buffer size " + bufferSizeInBytes);
             }
             mBufferSizeInBytes = bufferSizeInBytes;
@@ -910,13 +910,6 @@ public class AudioTrack extends PlayerBase
                         .build();
             }
             try {
-                // If the buffer size is not specified in streaming mode,
-                // use a single frame for the buffer size and let the
-                // native code figure out the minimum buffer size.
-                if (mMode == MODE_STREAM && mBufferSizeInBytes == 0) {
-                    mBufferSizeInBytes = mFormat.getChannelCount()
-                            * mFormat.getBytesPerSample(mFormat.getEncoding());
-                }
                 final AudioTrack track = new AudioTrack(
                         mAttributes, mFormat, mBufferSizeInBytes, mMode, mSessionId);
                 if (track.getState() == STATE_UNINITIALIZED) {
@@ -1146,6 +1139,12 @@ public class AudioTrack extends PlayerBase
             frameSizeInBytes = mChannelCount * AudioFormat.getBytesPerSample(mAudioFormat);
         } else {
             frameSizeInBytes = 1;
+        }
+        // If the buffer size is not specified,
+        // use a single frame for the buffer size and let the
+        // native code figure out the minimum buffer size.
+        if (audioBufferSize == 0) {
+            audioBufferSize = frameSizeInBytes;
         }
         if ((audioBufferSize % frameSizeInBytes != 0) || (audioBufferSize < 1)) {
             throw new IllegalArgumentException("Invalid audio buffer size.");
