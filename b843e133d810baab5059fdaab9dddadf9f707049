@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b9cdc1c8_0aae0e37",
+        "filename": "core/java/android/text/TextUtils.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2018-06-21T18:17:10Z",
+      "side": 1,
+      "message": "Please mention about the behavior change starting with API 28 (like the one mentioned in Pattern change in https://android-review.googlesource.com/c/platform/libcore/+/708048/7/ojluni/src/main/java/java/util/regex/Pattern.java#1070)",
+      "revId": "b843e133d810baab5059fdaab9dddadf9f707049",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bf31e848_08445063",
+        "filename": "core/java/android/text/TextUtils.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2018-06-21T18:17:10Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "b843e133d810baab5059fdaab9dddadf9f707049",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
