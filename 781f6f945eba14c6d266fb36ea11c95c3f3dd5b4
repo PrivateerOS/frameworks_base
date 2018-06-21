@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0f7e408d_974eeae5",
+        "filename": "core/java/android/text/TextUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2018-06-21T09:39:29Z",
+      "side": 1,
+      "message": "Stray q.",
+      "range": {
+        "startLine": 372,
+        "startChar": 6,
+        "endLine": 372,
+        "endChar": 7
+      },
+      "revId": "781f6f945eba14c6d266fb36ea11c95c3f3dd5b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
