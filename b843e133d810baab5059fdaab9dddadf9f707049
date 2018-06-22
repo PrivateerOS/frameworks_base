@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "6b5ef94d_d3d4d32e",
+        "filename": "core/java/android/text/TextUtils.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2018-06-22T10:28:04Z",
+      "side": 1,
+      "message": "Isn\u0027t that what lines 342-345 (and 368-371) do?\n\nDo you want me to duplicate the documentation of Pattern.split() rather than referring to it? I have a slight preference not to because duplications are harder to maintain - which is also the motivation for http://b/110470912 . But if you have a stronger preference, then I can duplicate the documentation here instead of referring to it.",
+      "parentUuid": "b9cdc1c8_0aae0e37",
+      "revId": "b843e133d810baab5059fdaab9dddadf9f707049",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bf31e848_08445063",
         "filename": "core/java/android/text/TextUtils.java",
         "patchSetId": 3
