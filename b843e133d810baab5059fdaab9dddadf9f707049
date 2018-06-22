@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "5b159767_ba07a2f1",
+        "filename": "core/java/android/text/TextUtils.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2018-06-22T16:46:16Z",
+      "side": 1,
+      "message": "my motivation was if a developer checks the javadoc on this function they would not be aware that something has changed on api 28.\n\nI would mention that something has changed on api 28, and refer to Pattern for more information at least. I do not have a strong opinion on it.",
+      "parentUuid": "6b5ef94d_d3d4d32e",
+      "revId": "b843e133d810baab5059fdaab9dddadf9f707049",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bf31e848_08445063",
         "filename": "core/java/android/text/TextUtils.java",
         "patchSetId": 3
