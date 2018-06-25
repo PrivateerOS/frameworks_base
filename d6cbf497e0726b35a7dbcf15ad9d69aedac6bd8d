@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a1a6e3ce_7d79bc35",
+        "filename": "telephony/java/com/android/internal/telephony/ISmsBaseImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-06-25T20:02:14Z",
+      "side": 1,
+      "message": "This line is still a problem, we are advised that for all new AOSP code, it should contain an AOSP copyright, not linux copyright.",
+      "revId": "d6cbf497e0726b35a7dbcf15ad9d69aedac6bd8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
