@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c5bebcb6_516fa69e",
+        "filename": "telephony/java/com/android/internal/telephony/ISmsBaseImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1134734
+      },
+      "writtenOn": "2018-06-25T17:36:08Z",
+      "side": 1,
+      "message": "Updated to use Apache License.",
+      "parentUuid": "a72afec4_743610c9",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 3
+      },
+      "revId": "1cf3730b293f94d97b3c6cbcd62ae5b27ddbbac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "43a95049_b48f3333",
         "filename": "telephony/java/com/android/internal/telephony/ISmsBaseImpl.java",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "7dc387e7_d08aeb6f",
+        "filename": "telephony/java/com/android/internal/telephony/ISmsBaseImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1134734
+      },
+      "writtenOn": "2018-06-25T17:36:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "43a95049_b48f3333",
+      "range": {
+        "startLine": 41,
+        "startChar": 19,
+        "endLine": 41,
+        "endChar": 45
+      },
+      "revId": "1cf3730b293f94d97b3c6cbcd62ae5b27ddbbac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "84bc3a29_f2aae5dd",
         "filename": "telephony/java/com/android/internal/telephony/ISmsBaseImpl.java",
         "patchSetId": 1
@@ -68,6 +116,30 @@
       "revId": "1cf3730b293f94d97b3c6cbcd62ae5b27ddbbac6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ae16a6e9_4a9591ce",
+        "filename": "telephony/java/com/android/internal/telephony/ISmsBaseImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1134734
+      },
+      "writtenOn": "2018-06-25T17:36:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "84bc3a29_f2aae5dd",
+      "range": {
+        "startLine": 42,
+        "startChar": 18,
+        "endLine": 42,
+        "endChar": 33
+      },
+      "revId": "1cf3730b293f94d97b3c6cbcd62ae5b27ddbbac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
