@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "841dcce0_fa6c7186",
+        "filename": "core/java/android/text/TextUtils.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2018-06-25T09:02:00Z",
+      "side": 1,
+      "message": "Rephrased to:\n\n     * Note that whether a leading zero-width match can result in a leading {@code \"\"} depends\n     * on whether your app {@link android.content.pm.ApplicationInfo#targetSdkVersion targets\n     * an SDK version} {@code \u003c\u003d 28}; see {@link Pattern#split(CharSequence, int)}.\n\nHow does that sound?",
+      "parentUuid": "5b159767_ba07a2f1",
+      "revId": "b843e133d810baab5059fdaab9dddadf9f707049",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bf31e848_08445063",
         "filename": "core/java/android/text/TextUtils.java",
         "patchSetId": 3
