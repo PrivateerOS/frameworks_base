@@ -2213,6 +2213,8 @@ public abstract class Connection extends Conferenceable {
      */
     public final void setConnectionCapabilities(int connectionCapabilities) {
         checkImmutable();
+        // Ensure conference-specific capabilities are not propagated to Telecom.
+        connectionCapabilities &= ~(CAPABILITY_MERGE_CONFERENCE | CAPABILITY_SWAP_CONFERENCE);
         if (mConnectionCapabilities != connectionCapabilities) {
             mConnectionCapabilities = connectionCapabilities;
             for (Listener l : mListeners) {
