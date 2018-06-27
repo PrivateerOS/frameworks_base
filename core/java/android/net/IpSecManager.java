@@ -44,6 +44,7 @@ import java.lang.annotation.RetentionPolicy;
 import java.net.DatagramSocket;
 import java.net.InetAddress;
 import java.net.Socket;
+import java.util.Arrays;
 
 /**
  * This class contains methods for managing IPsec sessions. Once configured, the kernel will apply
@@ -783,8 +784,26 @@ public final class IpSecManager {
             }
         }
 
-        private IpSecTunnelInterface(@NonNull Context ctx, @NonNull IIpSecService service,
-                @NonNull InetAddress localAddress, @NonNull InetAddress remoteAddress,
+        // /**
+        //  * Add interface for tunnel
+        //  *
+        //  * @hide
+        //  */
+        // public Network getTunnelNetwork(){
+        //     try {
+        //         return mService.requestNetwork(mResourceId);
+        //     } catch (ServiceSpecificException e) {
+        //         throw rethrowCheckedExceptionFromServiceSpecificException(e);
+        //     } catch (RemoteException e) {
+        //         throw e.rethrowFromSystemServer();
+        //     }
+        // }
+
+        private IpSecTunnelInterface(
+                @NonNull Context ctx,
+                @NonNull IIpSecService service,
+                @NonNull InetAddress localAddress,
+                @NonNull InetAddress remoteAddress,
                 @NonNull Network underlyingNetwork)
                 throws ResourceUnavailableException, IOException {
             mOpPackageName = ctx.getOpPackageName();
@@ -979,5 +998,77 @@ public final class IpSecManager {
         // If not, then all we can do is provide the SSE in the form of an IOException.
         throw new ErrnoException(
                 "IpSec encountered errno=" + sse.errorCode, sse.errorCode).rethrowAsIOException();
+    }
+
+    // ---------- TEST DATA ----------
+
+    private static final byte[] KEY_DATA = {
+        0x00, 0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07,
+        0x08, 0x09, 0x0A, 0x0B, 0x0C, 0x0D, 0x0E, 0x0F,
+        0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16, 0x17,
+        0x18, 0x19, 0x1A, 0x1B, 0x1C, 0x1D, 0x1E, 0x1F,
+        0x20, 0x21, 0x22, 0x23
+    };
+
+    private static final byte[] AUTH_KEY = getKey(256);
+    private static final byte[] CRYPT_KEY = getKey(256);
+
+    private static byte[] getKey(int bitLength) {
+        return Arrays.copyOf(KEY_DATA, bitLength / 8);
+    }
+
+    /** @hide */
+    public static class TestTunnel {
+        public final IpSecTransform mTransformIn;
+        public final IpSecTransform mTransformOut;
+        public final IpSecTunnelInterface mTunnelIntf;
+
+        private TestTunnel(
+                IpSecTransform transformIn,
+                IpSecTransform transformOut,
+                IpSecTunnelInterface tunnelInterface) {
+
+            mTransformIn = transformIn;
+            mTransformOut = transformOut;
+            mTunnelIntf = tunnelInterface;
+        }
+    }
+
+    /** @hide */
+    public TestTunnel setupTestTunnel(
+            InetAddress sourceAddress, InetAddress destinationAddress, Network underlyingNetwork)
+            throws IOException, ResourceUnavailableException, SpiUnavailableException {
+        if (!mContext.getOpPackageName().equals("android.net.cts")) {
+            throw new SecurityException("Test methods for CTS only");
+        }
+
+        SecurityParameterIndex inSpi = allocateSecurityParameterIndex(sourceAddress);
+        SecurityParameterIndex outSpi = allocateSecurityParameterIndex(destinationAddress);
+
+        IpSecTransform.Builder builder =
+                new IpSecTransform.Builder(mContext)
+                .setEncryption(new IpSecAlgorithm(IpSecAlgorithm.CRYPT_AES_CBC, CRYPT_KEY))
+                .setAuthentication(
+                        new IpSecAlgorithm(
+                                IpSecAlgorithm.AUTH_HMAC_SHA256,
+                                AUTH_KEY,
+                                AUTH_KEY.length * 4));
+
+        // if (encapSocket != null) {
+        //     builder.setIpv4Encapsulation(encapSocket, encapSocket.getPort());
+        // }
+
+        IpSecTransform transformIn = builder.buildTunnelModeTransform(destinationAddress, inSpi);
+        IpSecTransform transformOut = builder.buildTunnelModeTransform(sourceAddress, outSpi);
+
+        IpSecTunnelInterface tunnelIntf =
+                createIpSecTunnelInterface(sourceAddress, destinationAddress, underlyingNetwork);
+
+        applyTunnelModeTransform(tunnelIntf, DIRECTION_IN, transformIn);
+        applyTunnelModeTransform(tunnelIntf, DIRECTION_OUT, transformOut);
+
+        tunnelIntf.addAddress(InetAddress.getByAddress(new byte[] {10, 0, 0, 1}), 8);
+
+        return new TestTunnel(transformIn, transformOut, tunnelIntf);
     }
 }

@@ -25728,6 +25728,7 @@ package android.net {
     field public static final deprecated int TYPE_BLUETOOTH = 7; // 0x7
     field public static final deprecated int TYPE_DUMMY = 8; // 0x8
     field public static final deprecated int TYPE_ETHERNET = 9; // 0x9
+    field public static final deprecated int TYPE_IPSEC = 18; // 0x12
     field public static final deprecated int TYPE_MOBILE = 0; // 0x0
     field public static final deprecated int TYPE_MOBILE_DUN = 4; // 0x4
     field public static final deprecated int TYPE_MOBILE_HIPRI = 5; // 0x5
@@ -25831,6 +25832,14 @@ package android.net {
     method public void close() throws java.io.IOException;
     method public java.io.FileDescriptor getFileDescriptor();
     method public int getPort();
+  }
+
+  public class IpSecNetworkFactory extends android.os.Handler {
+    ctor public IpSecNetworkFactory(android.os.Handler, android.content.Context);
+    method public void addNetworkRequest(android.net.NetworkRequest, int);
+    method protected void handleAddRequest(android.net.NetworkRequest, int);
+    method protected void needNetworkFor(android.net.NetworkRequest, int);
+    method protected void releaseNetworkFor(android.net.NetworkRequest);
   }
 
   public final class IpSecTransform implements java.lang.AutoCloseable {
@@ -26002,6 +26011,7 @@ package android.net {
     field public static final int TRANSPORT_BLUETOOTH = 2; // 0x2
     field public static final int TRANSPORT_CELLULAR = 0; // 0x0
     field public static final int TRANSPORT_ETHERNET = 3; // 0x3
+    field public static final int TRANSPORT_IPSEC = 7; // 0x7
     field public static final int TRANSPORT_LOWPAN = 6; // 0x6
     field public static final int TRANSPORT_VPN = 4; // 0x4
     field public static final int TRANSPORT_WIFI = 1; // 0x1
