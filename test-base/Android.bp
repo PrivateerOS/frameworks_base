@@ -101,7 +101,7 @@ droiddoc {
 
 // Build the android.test.base.stubs library
 // =========================================
-java_library_static {
+java_library {
     name: "android.test.base.stubs",
     srcs: [
         ":android-test-base-api-stubs-gen-docs",
@@ -115,4 +115,5 @@ java_library_static {
         },
     },
     sdk_version: "current",
+    installable: true,
 }

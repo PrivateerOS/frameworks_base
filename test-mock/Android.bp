@@ -81,8 +81,9 @@ droiddoc {
     args: android_test_mock_docs_args,
 }
 
-java_library_static {
+java_library {
     name: "android.test.mock.stubs",
     srcs: [":android.test.mock.docs"],
     sdk_version: "current",
+    installable: true,
 }
