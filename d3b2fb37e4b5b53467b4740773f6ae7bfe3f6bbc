@@ -144,6 +144,30 @@
     },
     {
       "key": {
+        "uuid": "9dca7433_6124f7ad",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-06-28T22:20:33Z",
+      "side": 1,
+      "message": "Discussed offline. Will use WifiInfo as additional param here. Will do that in the next CL.",
+      "parentUuid": "bc86e1da_411268e4",
+      "range": {
+        "startLine": 192,
+        "startChar": 27,
+        "endLine": 192,
+        "endChar": 97
+      },
+      "revId": "d3b2fb37e4b5b53467b4740773f6ae7bfe3f6bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1a88fea0_6204e741",
         "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
         "patchSetId": 2
