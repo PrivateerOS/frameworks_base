@@ -2004,6 +2004,14 @@ public class CarrierConfigManager {
     public static final String KEY_UNDELIVERED_SMS_MESSAGE_EXPIRATION_TIME =
             "undelivered_sms_message_expiration_time";
 
+    /**
+     * Flag specifying whether to show mute overlay during video call.
+     * When true, the mute overlay is shown on video call screen.
+     * When false, the mute overlay is not shown on video call screen.
+     */
+    public static final String KEY_VIDEO_CALL_MUTE_OVERLAY_VISIBLE_BOOL =
+            "video_call_mute_overlay_visible_bool";
+
     /** The default value for every variable. */
     private final static PersistableBundle sDefaults;
 
@@ -2332,6 +2340,7 @@ public class CarrierConfigManager {
                         -85  /* SIGNAL_STRENGTH_GREAT */
                 });
         sDefaults.putString(KEY_WCDMA_DEFAULT_SIGNAL_STRENGTH_MEASUREMENT_STRING, "");
+        sDefaults.putBoolean(KEY_VIDEO_CALL_MUTE_OVERLAY_VISIBLE_BOOL, true);
     }
 
     /**
