@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "aa4eb068_7dcb00db",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-06-29T20:31:44Z",
+      "side": 1,
+      "message": "You\u0027re missing the spec reference to 24.301 9.9.3.9, which are the LTE causes. You can ref the docstrings here:\n\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/710844/2/telephony/java/android/telephony/ServiceState.java#1146",
+      "range": {
+        "startLine": 90,
+        "startChar": 1,
+        "endLine": 91,
+        "endChar": 62
+      },
+      "revId": "fea883d586ed6c1d4c10f304993ec28d837d1919",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
