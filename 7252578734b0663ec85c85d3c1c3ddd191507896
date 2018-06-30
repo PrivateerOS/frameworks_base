@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b0a3424b_152ed42e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-06-30T10:37:24Z",
+      "side": 1,
+      "message": "Perhaps: \"Some applications or services need\"",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 38
+      },
+      "revId": "7252578734b0663ec85c85d3c1c3ddd191507896",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b79ab78_96535bf7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-06-30T10:37:24Z",
+      "side": 1,
+      "message": "s/...//",
+      "range": {
+        "startLine": 9,
+        "startChar": 75,
+        "endLine": 9,
+        "endChar": 126
+      },
+      "revId": "7252578734b0663ec85c85d3c1c3ddd191507896",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "91a36e6f_412ea742",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-06-30T10:37:24Z",
+      "side": 1,
+      "message": "Perhaps \"This adds the PCSCF address to LinkProperties.\"",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 70
+      },
+      "revId": "7252578734b0663ec85c85d3c1c3ddd191507896",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8f4f1cf0_9c48d531",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 515,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-06-30T10:37:24Z",
+      "side": 1,
+      "message": "Question: is the P-CSCF always actually a SIP proxy?  And if so, should we just call this addSipProxy()?",
+      "range": {
+        "startLine": 515,
+        "startChar": 19,
+        "endLine": 515,
+        "endChar": 33
+      },
+      "revId": "7252578734b0663ec85c85d3c1c3ddd191507896",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
