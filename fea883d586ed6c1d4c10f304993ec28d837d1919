@@ -93,6 +93,30 @@
       "revId": "fea883d586ed6c1d4c10f304993ec28d837d1919",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "46e87765_cacafb80",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-07-02T20:44:50Z",
+      "side": 1,
+      "message": "How is a caller going to determine which RAT the cause code is for? Let\u0027s say I\u0027m on a carrier that supports CDMA2000 and LTE and I get a reject for PS data? Does accessNetworkTechnology need to be valid/set in the case of registration failure/camping for emergency services, etc? If so, I think we need to document that. Otherwise, radios can return NETWORK_TYPE_UNKNOWN. :-)",
+      "parentUuid": "9f5fd69d_09fbc621",
+      "range": {
+        "startLine": 187,
+        "startChar": 3,
+        "endLine": 188,
+        "endChar": 73
+      },
+      "revId": "fea883d586ed6c1d4c10f304993ec28d837d1919",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
