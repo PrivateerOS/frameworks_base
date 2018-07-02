@@ -91,6 +91,30 @@
       "revId": "7252578734b0663ec85c85d3c1c3ddd191507896",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1ea79b1d_b7cc2799",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 515,
+      "author": {
+        "id": 1318577
+      },
+      "writtenOn": "2018-07-02T04:14:18Z",
+      "side": 1,
+      "message": "No, it\u0027s true only in case of accessing IMS core network.\nPCSCF is a SipProxy only for IMS core service.\nSIP can be used for other IP based service for example SKYPE.\nWe would like to use PCSCF because it means explicitly proxy name for IMS core network.",
+      "parentUuid": "8f4f1cf0_9c48d531",
+      "range": {
+        "startLine": 515,
+        "startChar": 19,
+        "endLine": 515,
+        "endChar": 33
+      },
+      "revId": "7252578734b0663ec85c85d3c1c3ddd191507896",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
