@@ -46,6 +46,29 @@
       "revId": "fea883d586ed6c1d4c10f304993ec28d837d1919",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d9aa5ae4_dc92e9ae",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-07-02T19:38:30Z",
+      "side": 1,
+      "message": "It\u0027s unclear to me what these values should be for non-3gpp RATs; both IWLAN and CDMA2000 probably have their own set, which means the meaning of this field is dependent on some other field. Can we define that relationship as well as clarify what this should be for CDMA (with a TODO for IWLAN)?",
+      "range": {
+        "startLine": 187,
+        "startChar": 3,
+        "endLine": 188,
+        "endChar": 73
+      },
+      "revId": "fea883d586ed6c1d4c10f304993ec28d837d1919",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
