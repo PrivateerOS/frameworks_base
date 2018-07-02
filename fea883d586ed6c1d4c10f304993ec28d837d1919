@@ -69,6 +69,30 @@
       "revId": "fea883d586ed6c1d4c10f304993ec28d837d1919",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f5fd69d_09fbc621",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-07-02T20:28:49Z",
+      "side": 1,
+      "message": "CDMA reject cause is defined in 3GPP2 A.S0001 6.2.2.44 and their values collide with UMTS/LTE ones. I think we should revert this field back to int, and then based on the transport type/RAT, pointing to different spec.",
+      "parentUuid": "d9aa5ae4_dc92e9ae",
+      "range": {
+        "startLine": 187,
+        "startChar": 3,
+        "endLine": 188,
+        "endChar": 73
+      },
+      "revId": "fea883d586ed6c1d4c10f304993ec28d837d1919",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
