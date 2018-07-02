@@ -22,6 +22,30 @@
       "revId": "fea883d586ed6c1d4c10f304993ec28d837d1919",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "08df93b6_2aeb1376",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-07-02T18:05:28Z",
+      "side": 1,
+      "message": "Thanks for catching this. Not only the reference is missing, the constants are also missing.",
+      "parentUuid": "aa4eb068_7dcb00db",
+      "range": {
+        "startLine": 90,
+        "startChar": 1,
+        "endLine": 91,
+        "endChar": 62
+      },
+      "revId": "fea883d586ed6c1d4c10f304993ec28d837d1919",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
