@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4546b02e_765dfbd7",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-07-04T04:38:47Z",
+      "side": 1,
+      "message": "[nit] \"ipv4Addr\"",
+      "range": {
+        "startLine": 132,
+        "startChar": 48,
+        "endLine": 132,
+        "endChar": 55
+      },
+      "revId": "193078644664295826940086677692b12396e5a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a012ae98_78b5ce8a",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-07-04T04:38:47Z",
+      "side": 1,
+      "message": "not required, maybe?",
+      "range": {
+        "startLine": 132,
+        "startChar": 82,
+        "endLine": 132,
+        "endChar": 89
+      },
+      "revId": "193078644664295826940086677692b12396e5a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b4634c01_4c410dcf",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-07-04T04:38:47Z",
+      "side": 1,
+      "message": "[nit] \"ipv4Addr\", it can\u0027t be anything but.",
+      "range": {
+        "startLine": 336,
+        "startChar": 19,
+        "endLine": 336,
+        "endChar": 26
+      },
+      "revId": "193078644664295826940086677692b12396e5a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9bd95f40_b0a46bed",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-07-04T04:38:47Z",
+      "side": 1,
+      "message": "Why wouldn\u0027t this just always be zero?  I don\u0027t quite understand why we need this as an argument to this function.",
+      "range": {
+        "startLine": 349,
+        "startChar": 35,
+        "endLine": 349,
+        "endChar": 42
+      },
+      "revId": "193078644664295826940086677692b12396e5a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
