@@ -48,6 +48,54 @@
     },
     {
       "key": {
+        "uuid": "0471f71a_218b58c2",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-04T05:11:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4546b02e_765dfbd7",
+      "range": {
+        "startLine": 132,
+        "startChar": 48,
+        "endLine": 132,
+        "endChar": 55
+      },
+      "revId": "193078644664295826940086677692b12396e5a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "26728f49_c0cbbb3f",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-04T05:11:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a012ae98_78b5ce8a",
+      "range": {
+        "startLine": 132,
+        "startChar": 82,
+        "endLine": 132,
+        "endChar": 89
+      },
+      "revId": "193078644664295826940086677692b12396e5a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b4634c01_4c410dcf",
         "filename": "core/jni/android_net_NetUtils.cpp",
         "patchSetId": 3
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "023255ef_bf2a35ee",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-04T05:11:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b4634c01_4c410dcf",
+      "range": {
+        "startLine": 336,
+        "startChar": 19,
+        "endLine": 336,
+        "endChar": 26
+      },
+      "revId": "193078644664295826940086677692b12396e5a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9bd95f40_b0a46bed",
         "filename": "core/jni/android_net_NetUtils.cpp",
         "patchSetId": 3
@@ -91,6 +163,30 @@
       "revId": "193078644664295826940086677692b12396e5a1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b34cf858_621d83fb",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-04T05:11:38Z",
+      "side": 1,
+      "message": "Right, I did not think this through properly - removed.",
+      "parentUuid": "9bd95f40_b0a46bed",
+      "range": {
+        "startLine": 349,
+        "startChar": 35,
+        "endLine": 349,
+        "endChar": 42
+      },
+      "revId": "193078644664295826940086677692b12396e5a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
