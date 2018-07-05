@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f6154890_e69f7691",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T00:55:39Z",
+      "side": 1,
+      "message": "How about using ErrnoException everywhere instead, so we can include an error code and know exactly what failed? The copy failures could use EFAULT or EINVAL, the interface name too long could be E2BIG, etc.",
+      "range": {
+        "startLine": 344,
+        "startChar": 40,
+        "endLine": 344,
+        "endChar": 51
+      },
+      "revId": "4ea213a2c77df40ec78103be21b774b9a7a10ea9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0dd1c56a_73976047",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T00:55:39Z",
+      "side": 1,
+      "message": "Consider \"\u003e\u003d IFNAMSIZ\".",
+      "range": {
+        "startLine": 356,
+        "startChar": 14,
+        "endLine": 356,
+        "endChar": 28
+      },
+      "revId": "4ea213a2c77df40ec78103be21b774b9a7a10ea9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7711e565_af7b2566",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T00:55:39Z",
+      "side": 1,
+      "message": "What happens if this fails? Does it just return -1 or does it throw? IIRC in JNI code once an exception has been thrown it\u0027s generally not safe to continue.",
+      "range": {
+        "startLine": 363,
+        "startChar": 13,
+        "endLine": 363,
+        "endChar": 39
+      },
+      "revId": "4ea213a2c77df40ec78103be21b774b9a7a10ea9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
