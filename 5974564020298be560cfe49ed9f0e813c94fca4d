@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "466456ee_586c0b06",
+        "filename": "core/java/android/net/TrafficStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-06T04:06:39Z",
+      "side": 1,
+      "message": "It seems error-prone to get the tag from the caller, but the UID from another API. Suggest either making the UID be -1, or having the caller pass in the UID.",
+      "revId": "5974564020298be560cfe49ed9f0e813c94fca4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
