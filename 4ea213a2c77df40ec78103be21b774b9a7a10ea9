@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "373a491f_4f6b4e45",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-06T07:16:45Z",
+      "side": 1,
+      "message": "There is no jniThrowException helper for exceptions with more than a string message, so I\u0027d need to add code identical to throwErrnoException in android_os_SharedMemory.cpp. Ideally having it shared in JNIHelp.cpp rather than duplicated would help.\nBut since clients would typically not have different behavior depending on the type of error, I\u0027d think appropriate error messages in IOException would be enough (and more \"portable\"). jniThrowIOException(C_JNIEnv* env, int errnum) in JNIHelp also throws an IOException.\n\nI updated error messages to more precisely match each error case. But would you prefer having code similar to android_os_SharedMemory.cpp to really throw a ErrnoException ? Or try to have it added to JniHelp.cpp ?",
+      "parentUuid": "f6154890_e69f7691",
+      "range": {
+        "startLine": 344,
+        "startChar": 40,
+        "endLine": 344,
+        "endChar": 51
+      },
+      "revId": "4ea213a2c77df40ec78103be21b774b9a7a10ea9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0dd1c56a_73976047",
         "filename": "core/jni/android_net_NetUtils.cpp",
         "patchSetId": 6
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "0cd54f98_d98c2502",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-06T07:16:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0dd1c56a_73976047",
+      "range": {
+        "startLine": 356,
+        "startChar": 14,
+        "endLine": 356,
+        "endChar": 28
+      },
+      "revId": "4ea213a2c77df40ec78103be21b774b9a7a10ea9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7711e565_af7b2566",
         "filename": "core/jni/android_net_NetUtils.cpp",
         "patchSetId": 6
@@ -68,6 +116,30 @@
       "revId": "4ea213a2c77df40ec78103be21b774b9a7a10ea9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8bce5762_9e9869bb",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-06T07:16:45Z",
+      "side": 1,
+      "message": "From what I could see in the source, it would return -1 (I had a look at what this calls but could not find any other error handling we can act on). ioctl would fail but added a check for fd \u003c 0 to be clearer.",
+      "parentUuid": "7711e565_af7b2566",
+      "range": {
+        "startLine": 363,
+        "startChar": 13,
+        "endLine": 363,
+        "endChar": 39
+      },
+      "revId": "4ea213a2c77df40ec78103be21b774b9a7a10ea9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
