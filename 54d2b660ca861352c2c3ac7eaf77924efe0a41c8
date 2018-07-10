@@ -16,6 +16,24 @@
       "revId": "54d2b660ca861352c2c3ac7eaf77924efe0a41c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8283e19f_79e077ee",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 11779,
+      "author": {
+        "id": 1281589
+      },
+      "writtenOn": "2018-07-10T08:10:28Z",
+      "side": 1,
+      "message": "True.  My intention was to synchronize on the AMS, but my fingers must\u0027ve slipped.",
+      "parentUuid": "e76076a8_07062cea",
+      "revId": "54d2b660ca861352c2c3ac7eaf77924efe0a41c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
