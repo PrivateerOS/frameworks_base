@@ -16,9 +16,8 @@
 
 package android.net.http;
 
-import com.android.okhttp.Cache;
-import com.android.okhttp.AndroidShimResponseCache;
-import com.android.okhttp.OkCacheContainer;
+import com.android.okhttp.internalandroidapi.ShimCacheContainer;
+import com.android.okhttp.internalandroidapi.ShimResponseCache;
 
 import java.io.Closeable;
 import java.io.File;
@@ -149,11 +148,12 @@ import java.util.Map;
  *       } catch (Exception httpResponseCacheNotAvailable) {
  *       }}</pre>
  */
-public final class HttpResponseCache extends ResponseCache implements Closeable, OkCacheContainer {
+public final class HttpResponseCache extends ResponseCache
+        implements Closeable, ShimCacheContainer {
 
-    private final AndroidShimResponseCache delegate;
+    private final ShimResponseCache delegate;
 
-    private HttpResponseCache(AndroidShimResponseCache delegate) {
+    private HttpResponseCache(ShimResponseCache delegate) {
         this.delegate = delegate;
     }
 
@@ -185,7 +185,7 @@ public final class HttpResponseCache extends ResponseCache implements Closeable,
         if (installed instanceof HttpResponseCache) {
             HttpResponseCache installedResponseCache = (HttpResponseCache) installed;
             // don't close and reopen if an equivalent cache is already installed
-            AndroidShimResponseCache trueResponseCache = installedResponseCache.delegate;
+            ShimResponseCache trueResponseCache = installedResponseCache.delegate;
             if (trueResponseCache.isEquivalent(directory, maxSize)) {
                 return installedResponseCache;
             } else {
@@ -194,8 +194,7 @@ public final class HttpResponseCache extends ResponseCache implements Closeable,
             }
         }
 
-        AndroidShimResponseCache trueResponseCache =
-                AndroidShimResponseCache.create(directory, maxSize);
+        ShimResponseCache trueResponseCache = ShimResponseCache.create(directory, maxSize);
         HttpResponseCache newResponseCache = new HttpResponseCache(trueResponseCache);
         ResponseCache.setDefault(newResponseCache);
         return newResponseCache;
@@ -293,8 +292,8 @@ public final class HttpResponseCache extends ResponseCache implements Closeable,
 
     /** @hide Needed for OkHttp integration. */
     @Override
-    public Cache getCache() {
-        return delegate.getCache();
+    public ShimCache getShimCache() {
+        return delegate.getShimCache();
     }
 
 }
