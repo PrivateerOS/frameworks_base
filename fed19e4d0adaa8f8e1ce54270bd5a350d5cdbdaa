@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8c0dea24_68afa761",
+        "filename": "telephony/java/android/telephony/NetworkRegistrationState.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-07-11T17:57:41Z",
+      "side": 1,
+      "message": "Given that availableServices\u003dSERVICE_TYPE_EMERGENCY indicates the availability of emergency services, what\u0027s the interplay between emergencyOnly and availableServices?",
+      "range": {
+        "startLine": 129,
+        "startChar": 14,
+        "endLine": 129,
+        "endChar": 27
+      },
+      "revId": "fed19e4d0adaa8f8e1ce54270bd5a350d5cdbdaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
