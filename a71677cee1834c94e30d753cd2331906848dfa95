@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d03e8280_dcc5293b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2018-07-12T09:49:59Z",
+      "side": 1,
+      "message": "when central sends \"Service Changed\" indication",
+      "range": {
+        "startLine": 9,
+        "startChar": 32,
+        "endLine": 10,
+        "endChar": 28
+      },
+      "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cf7fbf69_7badbeaa",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2018-07-12T09:49:59Z",
+      "side": 1,
+      "message": "If you could add sl4a test for this hidden API, it would be great",
+      "range": {
+        "startLine": 14,
+        "startChar": 7,
+        "endLine": 14,
+        "endChar": 65
+      },
+      "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f4c0e8e_097d1b9a",
+        "filename": "core/java/android/bluetooth/BluetoothGatt.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2018-07-12T09:49:59Z",
+      "side": 1,
+      "message": "Service Changed Characteristic",
+      "range": {
+        "startLine": 335,
+        "startChar": 42,
+        "endLine": 335,
+        "endChar": 62
+      },
+      "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c1590f25_4a5526c1",
+        "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2018-07-12T09:49:59Z",
+      "side": 1,
+      "message": "Service Changed",
+      "range": {
+        "startLine": 79,
+        "startChar": 58,
+        "endLine": 79,
+        "endChar": 79
+      },
+      "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6997bb79_71d915ce",
+        "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2018-07-12T09:49:59Z",
+      "side": 1,
+      "message": "database has been changed and",
+      "range": {
+        "startLine": 80,
+        "startChar": 29,
+        "endLine": 80,
+        "endChar": 64
+      },
+      "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2eb7f3a5_72c3feaa",
+        "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2018-07-12T09:49:59Z",
+      "side": 1,
+      "message": "using {@link BluetoothGatt.discoverSerices()} , or whatever link to the proper method is.",
+      "range": {
+        "startLine": 80,
+        "startChar": 89,
+        "endLine": 80,
+        "endChar": 90
+      },
+      "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ecf359db_f40dec92",
+        "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2018-07-12T09:49:59Z",
+      "side": 1,
+      "message": "informing",
+      "range": {
+        "startLine": 80,
+        "startChar": 7,
+        "endLine": 80,
+        "endChar": 14
+      },
+      "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
