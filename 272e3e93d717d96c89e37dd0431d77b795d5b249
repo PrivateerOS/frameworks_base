@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "35a8b0ae_d67f3bde",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 612,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-07-13T22:58:40Z",
+      "side": 1,
+      "message": "I\u0027d prefer for RTT audio had its own dedicated connection event. The connection event mechanism is already meant for communicating sporadic events that don\u0027t fit anywhere else to the in-call layer, and it\u0027d add unnecessary complexity to have yet another layer of abstraction on top of that.",
+      "range": {
+        "startLine": 612,
+        "startChar": 0,
+        "endLine": 612,
+        "endChar": 60
+      },
+      "revId": "272e3e93d717d96c89e37dd0431d77b795d5b249",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
