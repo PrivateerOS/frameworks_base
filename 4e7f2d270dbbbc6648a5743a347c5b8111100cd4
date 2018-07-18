@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "af4d6797_1a207cb9",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 495,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-07-18T22:04:55Z",
+      "side": 1,
+      "message": "This should be a boolean extra, and it\u0027s only included on the EVENT_RTT_AUDIO_INDICATION connection event.\nAlso explain in the documentation what it means (e.g. when the extra value is true, there is audio present on the RTT call)",
+      "range": {
+        "startLine": 494,
+        "startChar": 7,
+        "endLine": 495,
+        "endChar": 24
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6cfae49f_773f5b34",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-07-18T22:04:55Z",
+      "side": 1,
+      "message": "Dialer will be using this, so it needs to be a public API",
+      "range": {
+        "startLine": 496,
+        "startChar": 7,
+        "endLine": 496,
+        "endChar": 12
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3e404017_0213b69b",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 498,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-07-18T22:04:55Z",
+      "side": 1,
+      "message": "The extra should be named differently from the connection event -- EXTRA_IS_RTT_AUDIO_PRESENT",
+      "range": {
+        "startLine": 498,
+        "startChar": 37,
+        "endLine": 498,
+        "endChar": 57
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6ff31c0b_df75eca3",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-07-18T22:04:55Z",
+      "side": 1,
+      "message": "That the RTT audio indication has changed",
+      "range": {
+        "startLine": 608,
+        "startChar": 64,
+        "endLine": 609,
+        "endChar": 17
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f216414b_2dabc0fc",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 610,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-07-18T22:04:55Z",
+      "side": 1,
+      "message": "this should be public too",
+      "range": {
+        "startLine": 610,
+        "startChar": 8,
+        "endLine": 610,
+        "endChar": 12
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b915c3a2_e3600e12",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 612,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-07-18T22:04:55Z",
+      "side": 1,
+      "message": "rename to EVENT_RTT_AUDIO_INDICATION_CHANGED",
+      "range": {
+        "startLine": 612,
+        "startChar": 31,
+        "endLine": 612,
+        "endChar": 57
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "44f4335e_9c9cbb97",
+        "filename": "telephony/java/android/telephony/ims/ImsCallSession.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-07-18T22:04:55Z",
+      "side": 1,
+      "message": "If you\u0027re not planning on adding any other properties, you should make this RTT-specific as well -- have a method named callSessionRttAudioIndicationChanged(boolean audioPresent)",
+      "range": {
+        "startLine": 457,
+        "startChar": 8,
+        "endLine": 457,
+        "endChar": 62
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
