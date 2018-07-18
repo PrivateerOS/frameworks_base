@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "01738329_efb96c9b",
+        "filename": "core/java/com/android/internal/os/ZygoteInit.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2018-07-18T08:42:46Z",
+      "side": 1,
+      "message": "Maybe beginPreload / endPreload should be called onBeginPreload and onEndPreload, given that the preloading is happening here and not in those methods ? I don\u0027t feel very strongly about it so it\u0027s fine either way.",
+      "revId": "c6cd8c2367204a862cdac8d283d33e3d366ade7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
