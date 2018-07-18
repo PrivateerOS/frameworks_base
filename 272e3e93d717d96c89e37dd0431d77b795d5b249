@@ -22,6 +22,30 @@
       "revId": "272e3e93d717d96c89e37dd0431d77b795d5b249",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "562502f6_108a04b6",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 612,
+      "author": {
+        "id": 1127958
+      },
+      "writtenOn": "2018-07-18T17:21:49Z",
+      "side": 1,
+      "message": "Seems fair. Since the payload for the event is a bundle, we thought we would make it generic. We will upload a patchset with the requested change.",
+      "parentUuid": "35a8b0ae_d67f3bde",
+      "range": {
+        "startLine": 612,
+        "startChar": 0,
+        "endLine": 612,
+        "endChar": 60
+      },
+      "revId": "272e3e93d717d96c89e37dd0431d77b795d5b249",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
