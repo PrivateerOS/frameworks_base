@@ -549,3 +549,11 @@ package android.widget {
 
 }
 
+package java.util.zip {
+
+  public class InflaterInputStream extends java.io.FilterInputStream {
+    field protected boolean closed;
+  }
+
+}
+
