@@ -160,6 +160,30 @@
       "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6908ef6a_55752d9a",
+        "filename": "telephony/java/android/telephony/ims/ImsCallSession.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1127958
+      },
+      "writtenOn": "2018-07-19T19:53:44Z",
+      "side": 1,
+      "message": "We do plan on using this for any other similar call session property changes. This was previously discussed with Google (Tyler) and we wanted to keep the API generic so we could use this pipe to send any other information from vendor to the UI about any other property changes.\nPlease note that the modem API for getting RTT audio information is generic and we would probably enhance it to provide more info. If we keep adding new pipes for propagating just a boolean data, we will end up bloating the frameworks. Please let me know what do you think.",
+      "parentUuid": "44f4335e_9c9cbb97",
+      "range": {
+        "startLine": 457,
+        "startChar": 8,
+        "endLine": 457,
+        "endChar": 62
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
