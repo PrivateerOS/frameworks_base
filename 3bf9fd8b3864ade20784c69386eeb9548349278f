@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "52233af3_c93e3435",
+        "filename": "telephony/java/android/telephony/ims/ImsSsInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-07-21T00:38:13Z",
+      "side": 1,
+      "message": "you should set a default value for this in case the IMS stack isn\u0027t updated in sync with AOSP. Would be best to have a SERVICE_PROVISIONING_UNKNOWN constant as well and have that as the default.",
+      "range": {
+        "startLine": 51,
+        "startChar": 4,
+        "endLine": 51,
+        "endChar": 32
+      },
+      "revId": "3bf9fd8b3864ade20784c69386eeb9548349278f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
