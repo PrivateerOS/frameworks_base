@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a1952da4_fc0cb4fa",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2018-07-23T13:53:13Z",
+      "side": 1,
+      "message": "nit: align this to the left, ot the other parameters to the right :-)\n\nThis file seems to be using a mixed style... so at least be consistent with yourself (-:",
+      "range": {
+        "startLine": 326,
+        "startChar": 30,
+        "endLine": 326,
+        "endChar": 32
+      },
+      "revId": "04702dadea55e588780e49e6222b934103f2dce6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d2b3c18e_b1c1fd31",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2018-07-23T13:53:13Z",
+      "side": 1,
+      "message": "Maybe add a side-comment saying what this cryptic flag does? I had to look it up:\n\n  // Completed entry (ha valid)",
+      "range": {
+        "startLine": 362,
+        "startChar": 4,
+        "endLine": 362,
+        "endChar": 28
+      },
+      "revId": "04702dadea55e588780e49e6222b934103f2dce6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7da28799_ededbb39",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2018-07-23T13:53:13Z",
+      "side": 1,
+      "message": "// See also: man 7 arp",
+      "range": {
+        "startLine": 368,
+        "startChar": 4,
+        "endLine": 368,
+        "endChar": 36
+      },
+      "revId": "04702dadea55e588780e49e6222b934103f2dce6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
