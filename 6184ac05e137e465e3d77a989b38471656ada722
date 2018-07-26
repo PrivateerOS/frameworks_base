@@ -22,6 +22,30 @@
       "revId": "6184ac05e137e465e3d77a989b38471656ada722",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9996bf8b_dc141afe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1226402
+      },
+      "writtenOn": "2018-07-26T15:13:48Z",
+      "side": 1,
+      "message": "Okay. I know it now. Thank you for your help!",
+      "parentUuid": "4693b200_e68ed2c4",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 40
+      },
+      "revId": "6184ac05e137e465e3d77a989b38471656ada722",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
