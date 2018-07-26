@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1fde254b_fa29ad73",
+        "filename": "telephony/java/android/telephony/ims/ImsSsInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-07-26T18:42:38Z",
+      "side": 1,
+      "message": "Didn\u0027t notice before, but these are system APIs. You\u0027ll need to run make update-api and upload the changed system.txt API file as part of the CL.\nAlso, please add individual documentation for these constants.",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 7
+      },
+      "revId": "806b740913ce8b560c053246218a36a39a688edd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
