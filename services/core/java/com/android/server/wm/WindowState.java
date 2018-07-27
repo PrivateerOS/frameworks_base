@@ -2926,6 +2926,10 @@ class WindowState extends WindowContainer<WindowState> implements WindowManagerP
             } else {
                 interestingNotDrawn++;
             }
+        }else {
+            if (interestingNotDrawn == -1) {
+                interestingNotDrawn = 0;
+            }
         }
         return interestingNotDrawn;
     }
