@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c989cae5_c3a43c5d",
+        "filename": "services/core/java/com/android/server/am/AppErrors.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 922,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2018-07-30T22:10:41Z",
+      "side": 1,
+      "message": "could be dupes?",
+      "range": {
+        "startLine": 922,
+        "startChar": 23,
+        "endLine": 922,
+        "endChar": 29
+      },
+      "revId": "bb446bdd80d34c1013d3dcf801fcbb8674c72082",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
