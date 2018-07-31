@@ -22,6 +22,30 @@
       "revId": "bb446bdd80d34c1013d3dcf801fcbb8674c72082",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "51d5ed8c_09b0346f",
+        "filename": "services/core/java/com/android/server/am/AppErrors.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 922,
+      "author": {
+        "id": 1332644
+      },
+      "writtenOn": "2018-07-31T03:07:55Z",
+      "side": 1,
+      "message": "do you mean this may cause NullPointException?\nif not silentAnr, \u0027pids\u0027 will not be null.\nAnd the method \u0027getInterestingHalPid\u0027 will always return a new ArrayList.",
+      "parentUuid": "c989cae5_c3a43c5d",
+      "range": {
+        "startLine": 922,
+        "startChar": 23,
+        "endLine": 922,
+        "endChar": 29
+      },
+      "revId": "bb446bdd80d34c1013d3dcf801fcbb8674c72082",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
