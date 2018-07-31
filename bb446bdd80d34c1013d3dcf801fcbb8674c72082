@@ -46,6 +46,30 @@
       "revId": "bb446bdd80d34c1013d3dcf801fcbb8674c72082",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "56173a85_d40d0dd9",
+        "filename": "services/core/java/com/android/server/am/AppErrors.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 922,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2018-07-31T18:33:24Z",
+      "side": 1,
+      "message": "I mean, PIDs present in nativePids could also be present in this new list, so the new list could contain multiple copies of the same pid.\n\nI\u0027m of the opinion that these objects should be replaced by some set object everywhere here to avoid this class of problem. Although, that would be a bit of a refactor.",
+      "parentUuid": "51d5ed8c_09b0346f",
+      "range": {
+        "startLine": 922,
+        "startChar": 23,
+        "endLine": 922,
+        "endChar": 29
+      },
+      "revId": "bb446bdd80d34c1013d3dcf801fcbb8674c72082",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
