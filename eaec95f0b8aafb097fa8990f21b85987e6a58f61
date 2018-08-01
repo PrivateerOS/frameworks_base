@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "876b41c5_ea70c7c5",
+        "filename": "api/current.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 40876,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-08-01T21:43:12Z",
+      "side": 1,
+      "message": "Not sure what\u0027s going on here, but Tyler (API council) will take a look once he\u0027s back from vacation",
+      "range": {
+        "startLine": 40875,
+        "startChar": 4,
+        "endLine": 40876,
+        "endChar": 48
+      },
+      "revId": "eaec95f0b8aafb097fa8990f21b85987e6a58f61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
