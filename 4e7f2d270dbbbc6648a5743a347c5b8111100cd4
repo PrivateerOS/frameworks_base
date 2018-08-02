@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7b86ee99_c6a94bac",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 495,
+      "author": {
+        "id": 1242639
+      },
+      "writtenOn": "2018-08-02T04:13:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af4d6797_1a207cb9",
+      "range": {
+        "startLine": 494,
+        "startChar": 7,
+        "endLine": 495,
+        "endChar": 24
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6cfae49f_773f5b34",
         "filename": "telecomm/java/android/telecom/Connection.java",
         "patchSetId": 3
@@ -45,6 +69,30 @@
       "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b0c6a85a_6db49531",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1242639
+      },
+      "writtenOn": "2018-08-02T04:13:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6cfae49f_773f5b34",
+      "range": {
+        "startLine": 496,
+        "startChar": 7,
+        "endLine": 496,
+        "endChar": 12
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "89909231_19a76076",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 498,
+      "author": {
+        "id": 1242639
+      },
+      "writtenOn": "2018-08-02T04:13:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3e404017_0213b69b",
+      "range": {
+        "startLine": 498,
+        "startChar": 37,
+        "endLine": 498,
+        "endChar": 57
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6ff31c0b_df75eca3",
         "filename": "telecomm/java/android/telecom/Connection.java",
         "patchSetId": 3
@@ -91,6 +163,30 @@
       "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "83d03aca_91a91563",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 1242639
+      },
+      "writtenOn": "2018-08-02T04:13:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ff31c0b_df75eca3",
+      "range": {
+        "startLine": 608,
+        "startChar": 64,
+        "endLine": 609,
+        "endChar": 17
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "3cfd0e25_97d483c5",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 610,
+      "author": {
+        "id": 1242639
+      },
+      "writtenOn": "2018-08-02T04:13:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f216414b_2dabc0fc",
+      "range": {
+        "startLine": 610,
+        "startChar": 8,
+        "endLine": 610,
+        "endChar": 12
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b915c3a2_e3600e12",
         "filename": "telecomm/java/android/telecom/Connection.java",
         "patchSetId": 3
@@ -137,6 +257,30 @@
       "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "743b5a38_de8e693d",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 612,
+      "author": {
+        "id": 1242639
+      },
+      "writtenOn": "2018-08-02T04:13:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b915c3a2_e3600e12",
+      "range": {
+        "startLine": 612,
+        "startChar": 31,
+        "endLine": 612,
+        "endChar": 57
+      },
+      "revId": "4e7f2d270dbbbc6648a5743a347c5b8111100cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
