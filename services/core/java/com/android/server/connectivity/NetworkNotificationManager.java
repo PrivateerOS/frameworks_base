@@ -34,6 +34,7 @@ import android.os.UserHandle;
 import android.telephony.AccessNetworkConstants.TransportType;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
+import android.telephony.SubscriptionManager;
 import android.text.TextUtils;
 import android.util.Slog;
 import android.util.SparseArray;
@@ -199,6 +200,7 @@ public class NetworkNotificationManager {
                     title = r.getString(R.string.network_available_sign_in, 0);
                     // TODO: Change this to pull from NetworkInfo once a printable
                     // name has been added to it
+<<<<<<< HEAD
                     NetworkSpecifier specifier = nai.networkCapabilities.getNetworkSpecifier();
                     int subId = SubscriptionManager.DEFAULT_SUBSCRIPTION_ID;
                     if (specifier instanceof StringNetworkSpecifier) {
@@ -213,6 +215,10 @@ public class NetworkNotificationManager {
 
                     details = mTelephonyManager.createForSubscriptionId(subId)
                             .getNetworkOperatorName();
+=======
+                    details = mTelephonyManager.getNetworkOperatorName(
+                            SubscriptionManager.getDefaultDataSubscriptionId());
+>>>>>>> 1dedc4e... MSIM: Get network operator name of default data sub.
                     break;
                 default:
                     title = r.getString(R.string.network_available_sign_in, 0);
