@@ -22,6 +22,30 @@
       "revId": "eaec95f0b8aafb097fa8990f21b85987e6a58f61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c6fca3de_d69d4f07",
+        "filename": "api/current.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 40876,
+      "author": {
+        "id": 1242639
+      },
+      "writtenOn": "2018-08-03T20:31:07Z",
+      "side": 1,
+      "message": "Synced to the latest tip. I don\u0027t see this file getting updated as it is fixed by https://android-review.googlesource.com/c/platform/frameworks/base/+/719329",
+      "parentUuid": "876b41c5_ea70c7c5",
+      "range": {
+        "startLine": 40875,
+        "startChar": 4,
+        "endLine": 40876,
+        "endChar": 48
+      },
+      "revId": "eaec95f0b8aafb097fa8990f21b85987e6a58f61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
