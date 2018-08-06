@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "183a44fd_8e8c14df",
+        "filename": "telephony/java/android/telephony/ims/ImsSsInfo.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-08-06T23:23:39Z",
+      "side": 1,
+      "message": "Can you the IntDef annotation - especially critical for public APIs. So define it and then also add to the getProvisionStatus API.",
+      "range": {
+        "startLine": 43,
+        "startChar": 24,
+        "endLine": 43,
+        "endChar": 27
+      },
+      "revId": "4cd82d24742960a8ebfe7c6fd7996013ff536eac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
