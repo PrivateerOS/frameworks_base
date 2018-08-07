@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "02e8641b_aa734a54",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1071489
+      },
+      "writtenOn": "2018-08-07T02:03:03Z",
+      "side": 1,
+      "message": "Nit: GATT",
+      "range": {
+        "startLine": 7,
+        "startChar": 44,
+        "endLine": 7,
+        "endChar": 48
+      },
+      "revId": "edc66987095b9a08a6d4c284ffecbd203f9bb54d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "9890963b_89945946",
         "filename": "core/java/android/bluetooth/le/BluetoothLeAdvertiser.java",
         "patchSetId": 1
