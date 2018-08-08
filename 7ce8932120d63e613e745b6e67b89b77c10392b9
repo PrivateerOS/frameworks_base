@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "22464bf1_a938ae32",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 15
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T06:56:15Z",
+      "side": 1,
+      "message": "Looks more generic than this. How about calling this checkLenAndCopy or something ?",
+      "range": {
+        "startLine": 326,
+        "startChar": 12,
+        "endLine": 326,
+        "endChar": 23
+      },
+      "revId": "7ce8932120d63e613e745b6e67b89b77c10392b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
