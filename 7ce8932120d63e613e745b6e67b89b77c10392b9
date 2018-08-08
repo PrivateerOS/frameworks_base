@@ -22,6 +22,30 @@
       "revId": "7ce8932120d63e613e745b6e67b89b77c10392b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa2717fd_2843a25d",
+        "filename": "core/jni/android_net_NetUtils.cpp",
+        "patchSetId": 15
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-08-08T09:26:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "22464bf1_a938ae32",
+      "range": {
+        "startLine": 326,
+        "startChar": 12,
+        "endLine": 326,
+        "endChar": 23
+      },
+      "revId": "7ce8932120d63e613e745b6e67b89b77c10392b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
