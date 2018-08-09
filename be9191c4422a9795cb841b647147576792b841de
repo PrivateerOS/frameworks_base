@@ -22,6 +22,30 @@
       "revId": "be9191c4422a9795cb841b647147576792b841de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86561dc7_76a9c4dd",
+        "filename": "telephony/java/android/telephony/ims/ImsSsInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1242639
+      },
+      "writtenOn": "2018-08-09T04:12:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9df61bfb_ffbc28f9",
+      "range": {
+        "startLine": 44,
+        "startChar": 5,
+        "endLine": 44,
+        "endChar": 11
+      },
+      "revId": "be9191c4422a9795cb841b647147576792b841de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
