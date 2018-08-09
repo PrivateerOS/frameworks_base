@@ -22,6 +22,30 @@
       "revId": "4cd82d24742960a8ebfe7c6fd7996013ff536eac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5adabada_82a3e0fc",
+        "filename": "telephony/java/android/telephony/ims/ImsSsInfo.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1242639
+      },
+      "writtenOn": "2018-08-09T01:06:16Z",
+      "side": 1,
+      "message": "Done.\nI have added RetentionPolicy.SOURCE as defined throughout the project.",
+      "parentUuid": "183a44fd_8e8c14df",
+      "range": {
+        "startLine": 43,
+        "startChar": 24,
+        "endLine": 43,
+        "endChar": 27
+      },
+      "revId": "4cd82d24742960a8ebfe7c6fd7996013ff536eac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
