@@ -670,8 +670,6 @@ public class Tethering extends BaseNetworkObserver {
 
     // TODO: Figure out how to update for local hotspot mode interfaces.
     private void sendTetherStateChangedBroadcast() {
-        if (!mDeps.isTetheringSupported()) return;
-
         final ArrayList<String> availableList = new ArrayList<>();
         final ArrayList<String> tetherList = new ArrayList<>();
         final ArrayList<String> localOnlyList = new ArrayList<>();
@@ -705,6 +703,13 @@ public class Tethering extends BaseNetworkObserver {
                 }
             }
         }
+
+        //Check the tethering user restrictions after tethering has been started.
+        if (!mDeps.isTetheringSupported() &&
+                (usbTethered || wifiTethered || bluetoothTethered)) {
+            return;
+        }
+
         final Intent bcast = new Intent(ACTION_TETHER_STATE_CHANGED);
         bcast.addFlags(Intent.FLAG_RECEIVER_REPLACE_PENDING |
                 Intent.FLAG_RECEIVER_REGISTERED_ONLY_BEFORE_BOOT);
