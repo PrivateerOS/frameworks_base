@@ -358,6 +358,27 @@ public class WorkSourceTest extends TestCase {
         assertEquals("tag", wc.getAttributionTag());
     }
 
+    public void testAddRemoveAdd_fromSameWorkSource() {
+        WorkSource ws1 = null;
+        WorkSource ws2 = new WorkSource(50, "foo");
+        ws1 = ws2;
+        ws1.add(ws2);
+        assertTrue(ws1.remove(ws2));
+        ws1.add(ws2);
+
+        assertEquals(0, ws1.size());
+    }
+
+    public void testAddRemoveAdd_fromNewWorkSource() {
+        WorkSource ws1 = new WorkSource();
+        WorkSource ws2 = new WorkSource(50, "foo");
+        ws1.add(ws2);
+        assertTrue(ws1.remove(ws2));
+        ws1.add(ws2);
+
+        assertEquals(1, ws1.size());
+    }
+
     public void testRemove_fromChainedWorkSource() {
         WorkSource ws1 = new WorkSource();
         ws1.createWorkChain().addNode(50, "foo");
