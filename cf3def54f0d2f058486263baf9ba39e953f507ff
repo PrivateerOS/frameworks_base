@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d377774a_6d5671c9",
+        "filename": "core/java/android/net/TrafficStats.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2018-08-10T14:55:41Z",
+      "side": 1,
+      "message": "Hmm, this API is risky (and possibly frustrating to devs), since a tag set via this API could be clobbered moments later deep in the OS stack.  :(\n\nTo help avoid this becoming a foot-gun, wdyt about putting the entire process into a mode where tagging must occur manually?  (It would disable any automatic socket tagging by the OS stack.)\n\nAnother idea would be to have this API throw if a thread tag was already set, or if it differed from what people were trying to tag as here.",
+      "revId": "cf3def54f0d2f058486263baf9ba39e953f507ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
