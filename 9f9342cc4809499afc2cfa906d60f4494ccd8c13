@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7d527c50_a1ff93a5",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 622,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-08-13T17:35:27Z",
+      "side": 1,
+      "message": "Actually, this should be defined in the ImsStreamMediaProfile (with the other RTT info) and updated with ImsCallSession#update. We do not need to define a new ImsCallSessionListener#callSessionPropertyChanged API for this.",
+      "parentUuid": "37865cb7_dcd4396e",
+      "range": {
+        "startLine": 622,
+        "startChar": 28,
+        "endLine": 622,
+        "endChar": 53
+      },
+      "revId": "9f9342cc4809499afc2cfa906d60f4494ccd8c13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "373fe0d3_74ddcd31",
         "filename": "telephony/java/android/telephony/ims/ImsCallSession.java",
         "patchSetId": 4
