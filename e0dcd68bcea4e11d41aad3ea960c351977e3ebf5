@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "766c5a18_150f8733",
+        "filename": "media/java/android/media/MediaHTTPService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1116648
+      },
+      "writtenOn": "2018-08-14T22:36:21Z",
+      "side": 1,
+      "message": "May you please review this:\n  https://telliott.io/node/40\nthe above says that synchronize on Boolean is dangerous practice, kind of prohibited\n\nThis AtomicBoolean should work for this one.",
+      "range": {
+        "startLine": 41,
+        "startChar": 8,
+        "endLine": 41,
+        "endChar": 42
+      },
+      "revId": "e0dcd68bcea4e11d41aad3ea960c351977e3ebf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2c6250f5_a08683a0",
+        "filename": "media/java/android/media/MediaHTTPService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1116648
+      },
+      "writtenOn": "2018-08-14T22:36:21Z",
+      "side": 1,
+      "message": "Set default is needed by OpenSLES UriPlayer; if removing it, please checkout it still works or update that part:\n  HTTPHelper.cpp, line 48 - 49.\nso URIPlayer could continue to work. Thanks!",
+      "range": {
+        "startLine": 44,
+        "startChar": 16,
+        "endLine": 44,
+        "endChar": 53
+      },
+      "revId": "e0dcd68bcea4e11d41aad3ea960c351977e3ebf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
