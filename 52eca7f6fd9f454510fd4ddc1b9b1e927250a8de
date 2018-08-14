@@ -22,6 +22,29 @@
       "revId": "52eca7f6fd9f454510fd4ddc1b9b1e927250a8de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9fe0626e_5dc30c59",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1164,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2018-08-14T18:00:01Z",
+      "side": 1,
+      "message": "nit: state\n\nPrefer using fully qualified name whenever possible.",
+      "range": {
+        "startLine": 1164,
+        "startChar": 16,
+        "endLine": 1164,
+        "endChar": 18
+      },
+      "revId": "52eca7f6fd9f454510fd4ddc1b9b1e927250a8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
