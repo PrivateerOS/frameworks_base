@@ -47,6 +47,8 @@ import android.content.pm.UserInfo;
 import android.net.ConnectivityManager;
 import android.net.INetworkManagementEventObserver;
 import android.net.IpPrefix;
+import android.net.IpSecManager;
+import android.net.IpSecTransform;
 import android.net.LinkAddress;
 import android.net.LinkProperties;
 import android.net.LocalSocket;
@@ -169,7 +171,7 @@ public class Vpn {
     private int mOwnerUID;
     private String mInterface;
     private Connection mConnection;
-    private LegacyVpnRunner mLegacyVpnRunner;
+    private NativeVpnRunner mLegacyVpnRunner;
     private PendingIntent mStatusIntent;
     private volatile boolean mEnableTeardown = true;
     private final INetworkManagementService mNetd;
@@ -1724,6 +1726,23 @@ public class Vpn {
         // Prepare arguments for racoon.
         String[] racoon = null;
         switch (profile.type) {
+            case VpnProfile.TYPE_IKEV2_IPSEC:
+                stopLegacyVpnPrivileged();
+
+                // Prepare for the new request.
+                prepareInternal(VpnConfig.LEGACY_VPN);
+
+                mConfig = new VpnConfig();
+                mConfig.legacy = true;
+                mConfig.user = profile.key;
+                mConfig.session = profile.name;
+
+                updateState(DetailedState.CONNECTING, "startIkev2Vpn");
+
+                // Start a new LegacyVpnRunner and we are done!
+                mLegacyVpnRunner = new Ikev2VpnRunner(profile, egress);
+                mLegacyVpnRunner.start();
+                return;
             case VpnProfile.TYPE_L2TP_IPSEC_PSK:
                 racoon = new String[] {
                     iface, profile.server, "udppsk", profile.ipsecIdentifier,
@@ -1853,14 +1872,172 @@ public class Vpn {
         }
     }
 
+    private interface NativeVpnRunner {
+        void start();
+
+        void exit();
+
+        void check(String intfName);
+    }
+
+    private boolean isLocalAddress(InetAddress addr) {
+        return addr.isLinkLocalAddress()
+                && addr.isSiteLocalAddress()
+                && addr.isMCNodeLocal()
+                && addr.isMCLinkLocal()
+                && addr.isMCSiteLocal()
+                && addr.isMCOrgLocal();
+    }
+
+    private class Ikev2VpnRunner extends Thread implements NativeVpnRunner {
+        private static final String TAG = "Ikev2VpnRunner";
+
+        private final IpSecManager mISM;
+        private final VpnProfile mProfile;
+        private final LinkProperties mUnderlyingLinkProperties;
+
+        private IpSecManager.IpSecTunnelInterface mTunnel;
+        private TunnelKeyingService mTks;
+
+        private Ikev2VpnRunner(VpnProfile profile, LinkProperties underlyingLinkProperties) {
+            super(TAG);
+            mISM = (IpSecManager) mContext.getSystemService(Context.IPSEC_SERVICE);
+            mProfile = profile;
+            mUnderlyingLinkProperties = underlyingLinkProperties;
+        }
+
+        @Override
+        public void run() {
+            try {
+                Network underlyingNetwork = null;
+                final ConnectivityManager cm = ConnectivityManager.from(mContext);
+
+                // Find our underlying network
+                for (Network network : cm.getAllNetworks()) {
+                    final LinkProperties lp = cm.getLinkProperties(network);
+                    if (lp != null
+                            && lp.getAllInterfaceNames()
+                                    .contains(mUnderlyingLinkProperties.getInterfaceName())) {
+                        underlyingNetwork = network;
+                    }
+                }
+                if (underlyingNetwork == null) {
+                    throw new IllegalArgumentException("No underlying network found");
+                }
+
+                // Find the set of local/remote addresses
+                InetAddress[] remoteAddrs = InetAddress.getAllByName(mProfile.server);
+                List<InetAddress> localAddrs = mUnderlyingLinkProperties.getAddresses();
+                InetAddress localAddr = null, remoteAddr = null;
+
+                // Find a local/remote address pair that is of matching address families, and
+                // non-link-local
+                outer:
+                for (InetAddress local : localAddrs) {
+                    for (InetAddress remote : remoteAddrs) {
+                        if (local.getClass().equals(remote.getClass()) && !isLocalAddress(local)) {
+                            remoteAddr = remote;
+                            localAddr = local;
+                            break outer;
+                        }
+                    }
+                }
+                if (remoteAddr == null || localAddr == null) {
+                    throw new IllegalArgumentException("No valid local/remote address pair found");
+                }
+
+                mTunnel = mISM.createIpSecTunnelInterface(localAddr, remoteAddr, underlyingNetwork);
+
+                // Set callbacks and start keying service
+                TunnelKeyingService.TunnelKeyingCallbacks tksCallbacks =
+                        new TunnelKeyingService.TunnelKeyingCallbacks() {
+                            @Override
+                            public void applyTransform(int direction, IpSecTransform transform)
+                                    throws IOException {
+                                mISM.applyTunnelModeTransform(mTunnel, direction, transform);
+                            }
+
+                            @Override
+                            public void addLinkAddress(LinkAddress linkAddr) throws IOException {
+                                mTunnel.addAddress(
+                                        linkAddr.getAddress(), linkAddr.getPrefixLength());
+                                mConfig.addresses.add(linkAddr);
+
+                                if (linkAddr.getAddress() instanceof Inet4Address) {
+                                    mConfig.allowIPv4 = true;
+                                } else if (linkAddr.getAddress() instanceof Inet6Address) {
+                                    mConfig.allowIPv6 = true;
+                                }
+                            }
+                        };
+
+                mTks = new TunnelKeyingService.TestTunnelKeyingService(mContext, localAddr,
+                                                                       remoteAddr, tksCallbacks);
+                // Runs synchronously.
+                mTks.openKeyingSession();
+
+                // Set up routes
+                if (mConfig.allowIPv4) {
+                    mConfig.routes.add(new RouteInfo(new IpPrefix("0.0.0.0/0")));
+                }
+                if (mConfig.allowIPv6) {
+                    mConfig.routes.add(new RouteInfo(new IpPrefix("::/1")));
+                }
+
+                // Setup interfaces
+                mConfig.interfaze = mTunnel.getInterfaceName();
+                mNetd.setInterfaceUp(mConfig.interfaze);
+
+                // Here is the last step and it must be done synchronously.
+                synchronized (Vpn.this) {
+                    // Set the start time
+                    mConfig.startTime = SystemClock.elapsedRealtime();
+
+                    // Check if the interface is gone while we are waiting.
+                    if (jniCheck(mConfig.interfaze) == 0) {
+                        throw new IllegalStateException(mConfig.interfaze + " is gone");
+                    }
+
+                    // Now INetworkManagementEventObserver is watching our back.
+                    mInterface = mTunnel.getInterfaceName();
+                    prepareStatusIntent();
+
+                    agentConnect();
+
+                    Log.i(TAG, "Connected!");
+                }
+            } catch (Exception e) {
+                throw new IllegalStateException(e);
+            }
+        }
+
+        @Override
+        public void exit() {
+            if (mTks != null) {
+                mTks.closeKeyingSession();
+            }
+            if (mTunnel != null) {
+                mTunnel.close();
+            }
+            agentDisconnect();
+        }
+
+        @Override
+        public void check(String interfaze) {
+            if (interfaze.equals(mUnderlyingLinkProperties.getInterfaceName())) {
+                Log.i(TAG, "IKEv2 VPN is going down with " + interfaze);
+                exit();
+            }
+        }
+    }
+
     /**
-     * Bringing up a VPN connection takes time, and that is all this thread
-     * does. Here we have plenty of time. The only thing we need to take
-     * care of is responding to interruptions as soon as possible. Otherwise
-     * requests will pile up. This could be done in a Handler as a state
+     * Bringing up a VPN connection takes time, and that is all this thread does. Here we have
+     * plenty of time. The only thing we need to take care of is responding to interruptions as soon
+     * as possible. Otherwise requests will pile up. This could be done in a Handler as a state
      * machine, but it is much easier to read in the current form.
      */
-    private class LegacyVpnRunner extends Thread {
+    private class LegacyVpnRunner extends Thread implements NativeVpnRunner {
         private static final String TAG = "LegacyVpnRunner";
 
         private final String[] mDaemons;
