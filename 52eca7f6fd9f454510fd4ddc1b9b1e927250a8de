@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0f08937e_d557fe3c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1325198
+      },
+      "writtenOn": "2018-08-16T00:03:59Z",
+      "side": 1,
+      "message": "Modified done, Thanks for your suggestion.",
+      "parentUuid": "d5c6d376_75bcd5eb",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 90
+      },
+      "revId": "52eca7f6fd9f454510fd4ddc1b9b1e927250a8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9fe0626e_5dc30c59",
         "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "52eca7f6fd9f454510fd4ddc1b9b1e927250a8de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e0621e28_1e555561",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1164,
+      "author": {
+        "id": 1325198
+      },
+      "writtenOn": "2018-08-16T00:03:59Z",
+      "side": 1,
+      "message": "Modified done, Thanks for your suggestion.",
+      "parentUuid": "9fe0626e_5dc30c59",
+      "range": {
+        "startLine": 1164,
+        "startChar": 16,
+        "endLine": 1164,
+        "endChar": 18
+      },
+      "revId": "52eca7f6fd9f454510fd4ddc1b9b1e927250a8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
