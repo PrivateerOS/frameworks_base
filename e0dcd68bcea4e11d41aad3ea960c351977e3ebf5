@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "816e9e4f_4556f244",
+        "filename": "media/java/android/media/MediaHTTPService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2018-08-16T04:33:15Z",
+      "side": 1,
+      "message": "You misunderstood. There\u0027s no problem with synchronizing on Boolean objects in principle; the problem is only when synchronizing on auto-boxed Booleans, since those are the same objects across an application.\n\nIn this case, the expression \"new Boolean(false)\" will always construct a new (not shared) Boolean object, so this concern does not apply.",
+      "parentUuid": "766c5a18_150f8733",
+      "range": {
+        "startLine": 41,
+        "startChar": 8,
+        "endLine": 41,
+        "endChar": 42
+      },
+      "revId": "e0dcd68bcea4e11d41aad3ea960c351977e3ebf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2c6250f5_a08683a0",
         "filename": "media/java/android/media/MediaHTTPService.java",
         "patchSetId": 17
@@ -45,6 +69,30 @@
       "revId": "e0dcd68bcea4e11d41aad3ea960c351977e3ebf5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e86cf7d1_bd752119",
+        "filename": "media/java/android/media/MediaHTTPService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2018-08-16T04:33:15Z",
+      "side": 1,
+      "message": "OpenSLES UriPlayer should not be relying on this behavior; if this app needs a cookie manager, it should set one itself, via CookieHandler.setDefault().",
+      "parentUuid": "2c6250f5_a08683a0",
+      "range": {
+        "startLine": 44,
+        "startChar": 16,
+        "endLine": 44,
+        "endChar": 53
+      },
+      "revId": "e0dcd68bcea4e11d41aad3ea960c351977e3ebf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
