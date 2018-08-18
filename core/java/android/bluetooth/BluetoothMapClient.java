@@ -393,6 +393,29 @@ public final class BluetoothMapClient implements BluetoothProfile {
         return false;
     }
 
+    /**
+     * Returns the SDP record's MapSupportedFeatures field (see Bluetooth MAP 1.4 spec, page 114).
+     * @param device The Bluetooth device to get this value for.
+     * @return the SDP record's MapSupportedFeatures field.
+     */
+    public int getSupportedFeatures(BluetoothDevice device) {
+        if (DBG) Log.d(TAG, "in BluetoothMapClient, getSupportedFeatures(" + device + ")");
+
+        final IBluetoothMapClient service = mService;
+        if (service != null && isEnabled() && isValidDevice(device)) {
+            try {
+                return service.getSupportedFeatures(device);
+            } catch (RemoteException e) {
+                Log.e(TAG, e.getMessage());
+            }
+        }
+        if (DBG) {
+            Log.d(TAG,
+                    "returning 0 in getSupportedFeatures because device/service is not valid");
+        }
+        return 0;
+    }
+
     private final ServiceConnection mConnection = new ServiceConnection() {
         public void onServiceConnected(ComponentName className, IBinder service) {
             if (DBG) Log.d(TAG, "Proxy object connected");
