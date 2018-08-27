@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c58220ae_88c26cd5",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1316,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2018-08-27T16:28:36Z",
+      "side": 1,
+      "message": "I\u0027m not a Java expert, but...\n\nIsn\u0027t there this a more idiomatic and simpler way to convert to an ArrayList to a bare array in Java8?",
+      "range": {
+        "startLine": 1316,
+        "startChar": 12,
+        "endLine": 1316,
+        "endChar": 54
+      },
+      "revId": "d2bcdeb2b415b6c77441f9ede8fa0b0ac50d39af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
