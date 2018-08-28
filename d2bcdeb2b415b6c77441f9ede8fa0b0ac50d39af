@@ -22,6 +22,30 @@
       "revId": "d2bcdeb2b415b6c77441f9ede8fa0b0ac50d39af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "94aca7fc_51a83f64",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1316,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-28T00:07:27Z",
+      "side": 1,
+      "message": "No. This is the idiomatic way.",
+      "parentUuid": "c58220ae_88c26cd5",
+      "range": {
+        "startLine": 1316,
+        "startChar": 12,
+        "endLine": 1316,
+        "endChar": 54
+      },
+      "revId": "d2bcdeb2b415b6c77441f9ede8fa0b0ac50d39af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
