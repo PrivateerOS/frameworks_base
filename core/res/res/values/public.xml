@@ -2875,6 +2875,8 @@
     <public type="attr" name="userRestriction" id="0x01010584" />
     <public type="attr" name="textFontWeight" id="0x01010585" />
     <public type="attr" name="windowLayoutInDisplayCutoutMode" id="0x01010586" />
+    <!-- @hide For use by platform and tools only. Developers should not specify this value. -->
+    <public type="attr" name="usesNonSdkApi" id="0x01010587" />
 
     <public type="style" name="Widget.DeviceDefault.Button.Colored" id="0x010302e0" />
     <public type="style" name="Widget.DeviceDefault.Button.Borderless.Colored" id="0x010302e1" />
