@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "82fcfac5_d649c1e5",
+        "filename": "core/java/android/se/omapi/ISecureElementService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2018-08-28T11:28:59Z",
+      "side": 1,
+      "message": "I am interested in what Ruchi will say if we change the type of the AID argument from byte array to String like;\n\n    boolean isOffhostAidRouteAllowed(String reader, String aid, String packageName);\n\nWe can pass AID with the control character \"*\" or \"#\" as it is and interpret it in the secure element application like;\n\n    String aid \u003d \"012345678*\";\n    boolean result \u003d isOffhostAidRouteAllowed(reader, aid, packageName);",
+      "range": {
+        "startLine": 54,
+        "startChar": 54,
+        "endLine": 54,
+        "endChar": 67
+      },
+      "revId": "e0b374690bb79fb3fe742f1838dd6ddff2bcccbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "834e9a6f_73f93ef7",
+        "filename": "core/java/android/se/omapi/ISecureElementService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2018-08-28T11:28:59Z",
+      "side": 1,
+      "message": "Do we really need a boolean array as the return value of this interface?",
+      "range": {
+        "startLine": 54,
+        "startChar": 4,
+        "endLine": 54,
+        "endChar": 13
+      },
+      "revId": "e0b374690bb79fb3fe742f1838dd6ddff2bcccbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0c11b603_ddc831e6",
+        "filename": "core/java/android/se/omapi/ISecureElementService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2018-08-28T11:28:59Z",
+      "side": 1,
+      "message": "Do we really need a string array as this argument? Or, only one package name is enough?",
+      "range": {
+        "startLine": 55,
+        "startChar": 15,
+        "endLine": 55,
+        "endChar": 36
+      },
+      "revId": "e0b374690bb79fb3fe742f1838dd6ddff2bcccbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
