@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8da0b742_4aab389c",
+        "filename": "api/system-current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 6103,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-08-29T23:49:04Z",
+      "side": 1,
+      "message": "Did this actually change?",
+      "range": {
+        "startLine": 6100,
+        "startChar": 0,
+        "endLine": 6103,
+        "endChar": 3
+      },
+      "revId": "8e533135fba92e8b5cb1a2b7798b8288f5e52ead",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
