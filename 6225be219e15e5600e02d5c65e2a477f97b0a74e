@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "62ca036c_9a3638a0",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2018-08-30T13:14:34Z",
+      "side": 1,
+      "message": "would it make sense to move this logic into python too (fine as is for now)",
+      "range": {
+        "startLine": 345,
+        "startChar": 11,
+        "endLine": 345,
+        "endChar": 15
+      },
+      "revId": "6225be219e15e5600e02d5c65e2a477f97b0a74e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b6727b7_b507c451",
+        "filename": "tools/hiddenapi/generate_hiddenapi_lists.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2018-08-30T13:14:34Z",
+      "side": 1,
+      "message": "would be nice to have more readable error messages when these things fail. What might cause this?",
+      "range": {
+        "startLine": 89,
+        "startChar": 4,
+        "endLine": 89,
+        "endChar": 10
+      },
+      "revId": "6225be219e15e5600e02d5c65e2a477f97b0a74e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
