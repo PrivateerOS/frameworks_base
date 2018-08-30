@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1ed53130_4c3f6b3c",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1059815
+      },
+      "writtenOn": "2018-08-30T15:20:17Z",
+      "side": 1,
+      "message": "Yeah, this is a small quirk of @removed - some of them are on the whitelist. Not sure what the best strategy is here and I didn\u0027t want to complicate the python logic because of it. This will leave things the way they are - whitelist takes priority. But maybe light grey is the correct answer. Either way, I\u0027d like this CL to not change the lists. We can change the logic in a follow up.",
+      "parentUuid": "62ca036c_9a3638a0",
+      "range": {
+        "startLine": 345,
+        "startChar": 11,
+        "endLine": 345,
+        "endChar": 15
+      },
+      "revId": "6225be219e15e5600e02d5c65e2a477f97b0a74e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3b6727b7_b507c451",
         "filename": "tools/hiddenapi/generate_hiddenapi_lists.py",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2018-08-30T13:14:34Z",
       "side": 1,
       "message": "would be nice to have more readable error messages when these things fail. What might cause this?",
+      "range": {
+        "startLine": 89,
+        "startChar": 4,
+        "endLine": 89,
+        "endChar": 10
+      },
+      "revId": "6225be219e15e5600e02d5c65e2a477f97b0a74e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "56cd4477_361c1e93",
+        "filename": "tools/hiddenapi/generate_hiddenapi_lists.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1059815
+      },
+      "writtenOn": "2018-08-30T15:20:17Z",
+      "side": 1,
+      "message": "Good point. The ones at the end of main() are just sanity checks. This one is the infamous \"light-greylist.txt not a subset of private-list.txt\". I\u0027ve added an error message. We can tweak it later.",
+      "parentUuid": "3b6727b7_b507c451",
       "range": {
         "startLine": 89,
         "startChar": 4,
