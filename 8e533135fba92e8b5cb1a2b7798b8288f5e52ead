@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "cf7b2d6d_c57bbcc0",
+        "filename": "api/system-current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 6103,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-08-30T22:49:30Z",
+      "side": 1,
+      "message": "Oops, looks like i was doing some other stuff and this got caught up in the change",
+      "parentUuid": "8da0b742_4aab389c",
+      "range": {
+        "startLine": 6100,
+        "startChar": 0,
+        "endLine": 6103,
+        "endChar": 3
+      },
+      "revId": "8e533135fba92e8b5cb1a2b7798b8288f5e52ead",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "4dca33b5_b2bc07bf",
         "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2018-08-30T18:43:13Z",
       "side": 1,
       "message": "If KEY_CALL_BARRING_VISIBILITY_BOOL is @hide, should these be @hide too? Or, should we make KEY_CALL_BARRING_VISIBILITY_BOOL public to be consistent?",
+      "range": {
+        "startLine": 98,
+        "startChar": 5,
+        "endLine": 98,
+        "endChar": 7
+      },
+      "revId": "8e533135fba92e8b5cb1a2b7798b8288f5e52ead",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd7edb97_3a80f653",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-08-30T22:49:30Z",
+      "side": 1,
+      "message": "I will make the other public as well.",
+      "parentUuid": "4dca33b5_b2bc07bf",
       "range": {
         "startLine": 98,
         "startChar": 5,
