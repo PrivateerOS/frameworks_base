@@ -22,6 +22,30 @@
       "revId": "fd13c362ad665a557cec34b21fae47adb84ea0ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c12d80b0_f675a45e",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2133,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-08-31T19:56:19Z",
+      "side": 1,
+      "message": "yes, thanks for the catch!",
+      "parentUuid": "5c972c25_22506293",
+      "range": {
+        "startLine": 2133,
+        "startChar": 8,
+        "endLine": 2133,
+        "endChar": 70
+      },
+      "revId": "fd13c362ad665a557cec34b21fae47adb84ea0ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
