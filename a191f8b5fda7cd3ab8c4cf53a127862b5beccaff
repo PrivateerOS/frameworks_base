@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5c56d4d5_d2d235b8",
+        "filename": "core/java/android/provider/Settings.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 8064,
+      "author": {
+        "id": 1081123
+      },
+      "writtenOn": "2018-09-04T19:38:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a020f947_9a802876",
+      "range": {
+        "startLine": 8064,
+        "startChar": 53,
+        "endLine": 8064,
+        "endChar": 67
+      },
+      "revId": "a191f8b5fda7cd3ab8c4cf53a127862b5beccaff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "24892f89_5e119227",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
@@ -36,6 +60,24 @@
       "writtenOn": "2018-06-07T06:24:52Z",
       "side": 1,
       "message": "Actually I\u0027m not sure this should be a BACKGROUND_REQUEST. The semantics for that request are rather specific to mobile data always on, and ensure that unprivileged apps can\u0027t connect to mobile unless it\u0027s the default (or there is an explicit request for it). I don\u0027t think this is what we should do for wifi. This should probably be a regular request.\n\nJean, any thoughts?",
+      "revId": "a191f8b5fda7cd3ab8c4cf53a127862b5beccaff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b9e220ab_1816a531",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 734,
+      "author": {
+        "id": 1081123
+      },
+      "writtenOn": "2018-09-04T19:38:33Z",
+      "side": 1,
+      "message": "+jchalard",
+      "parentUuid": "24892f89_5e119227",
       "revId": "a191f8b5fda7cd3ab8c4cf53a127862b5beccaff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
