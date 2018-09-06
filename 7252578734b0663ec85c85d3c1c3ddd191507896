@@ -71,6 +71,29 @@
     },
     {
       "key": {
+        "uuid": "79edceb4_ef567d77",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-06T10:30:35Z",
+      "side": 1,
+      "message": "Can you please add a short comment to explain quickly what these are ? Suggestion :\n\n  PCSCF addresses are addresses of SIP proxies that only exist for the IMS core service.\n\n...or something else if you have a better idea of how to formulate this",
+      "range": {
+        "startLine": 54,
+        "startChar": 35,
+        "endLine": 54,
+        "endChar": 42
+      },
+      "revId": "7252578734b0663ec85c85d3c1c3ddd191507896",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8f4f1cf0_9c48d531",
         "filename": "core/java/android/net/LinkProperties.java",
         "patchSetId": 3
@@ -111,6 +134,75 @@
         "startChar": 19,
         "endLine": 515,
         "endChar": 33
+      },
+      "revId": "7252578734b0663ec85c85d3c1c3ddd191507896",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa911a3d_c06001c2",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-06T10:30:35Z",
+      "side": 1,
+      "message": "Style : add a blank line",
+      "range": {
+        "startLine": 550,
+        "startChar": 3,
+        "endLine": 550,
+        "endChar": 6
+      },
+      "revId": "7252578734b0663ec85c85d3c1c3ddd191507896",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "438b80fb_ff4b25e5",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1398,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-06T10:30:35Z",
+      "side": 1,
+      "message": "61 is already used in line 1389. Suggest using 67",
+      "range": {
+        "startLine": 1397,
+        "startChar": 35,
+        "endLine": 1398,
+        "endChar": 0
+      },
+      "revId": "7252578734b0663ec85c85d3c1c3ddd191507896",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "79c61a32_7baad0b4",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1422,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-06T10:30:35Z",
+      "side": 1,
+      "message": "Style : add space between \"for\" and \"(\"",
+      "range": {
+        "startLine": 1422,
+        "startChar": 10,
+        "endLine": 1422,
+        "endChar": 12
       },
       "revId": "7252578734b0663ec85c85d3c1c3ddd191507896",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
