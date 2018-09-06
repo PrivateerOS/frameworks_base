@@ -4880,14 +4880,20 @@ public class AudioService extends IAudioService.Stub
                 // 0% for volume 0
                 index = 0;
             } else if (index == 1) {
-                // 50% for volume 1
-                index = (int)(mIndexMax * 0.5) /10;
+                // Pre-scale for volume 1
+                index = (int)(mIndexMax * mContext.getResources().getFraction(
+                    com.android.internal.R.fraction.config_prescaleAbsoluteVolume_index1,
+                    1, 1)) /10;
             } else if (index == 2) {
-                // 70% for volume 2
-                index = (int)(mIndexMax * 0.70) /10;
+                // Pre-scale for volume 2
+                index = (int)(mIndexMax * mContext.getResources().getFraction(
+                    com.android.internal.R.fraction.config_prescaleAbsoluteVolume_index2,
+                    1, 1)) /10;
             } else if (index == 3) {
-                // 85% for volume 3
-                index = (int)(mIndexMax * 0.85) /10;
+                // Pre-scale for volume 3
+                index = (int)(mIndexMax * mContext.getResources().getFraction(
+                    com.android.internal.R.fraction.config_prescaleAbsoluteVolume_index3,
+                    1, 1)) /10;
             } else {
                 // otherwise, full gain
                 index = (mIndexMax + 5)/10;
