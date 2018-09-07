@@ -16,6 +16,8 @@
 
 #include <jni.h>
 #include <nativehelper/JNIHelp.h>
+#include <signal.h>
+#include <stdlib.h>
 
 #include <hidl/HidlTransportSupport.h>
 
@@ -23,12 +25,38 @@
 #include <sensorservice/SensorService.h>
 #include <sensorservicehidl/SensorManager.h>
 
+#include <android-base/properties.h>
 #include <cutils/properties.h>
 #include <utils/Log.h>
 #include <utils/misc.h>
 #include <utils/AndroidThreads.h>
 
 namespace android {
+
+static struct sigaction gSystemServerOriginalTermAction;
+
+static void SigTermHookForSystemServer(int sig, siginfo_t *info, void *v)
+{
+    // If system server was terminated by other than init(=pid 1), sysrq would be triggered.
+    // The reason for except init is because init is the terminator on normal shutdown.
+    if ((info != NULL) && (info->si_pid != 1)) {
+        ALOGE("System server was terminated unexpectedly by pid %d, code %d.\n", info->si_pid, info->si_code);
+
+        // trigger sysrq (implement as async-signal-safe.)
+        int fd = TEMP_FAILURE_RETRY(open("/proc/sysrq-trigger", O_WRONLY));
+        if (fd >= 0) {
+            int result=0;
+            if ((result = TEMP_FAILURE_RETRY(write(fd, "c", 1)) != 1)) {
+                ALOGD("Sysrq-trigger is set, crash triggerred");
+            }
+            close(fd);
+        }
+    }
+
+    // Recover to default behavior 
+    sigaction(sig, &gSystemServerOriginalTermAction, NULL);
+    raise(sig);
+}
 
 static void android_server_SystemServer_startSensorService(JNIEnv* /* env */, jobject /* clazz */) {
     char propBuf[PROPERTY_VALUE_MAX];
@@ -73,6 +101,16 @@ static const JNINativeMethod gMethods[] = {
 
 int register_android_server_SystemServer(JNIEnv* env)
 {
+    bool triggerSysRq = android::base::GetBoolProperty("persist.sys.triggerSysRqToEnhanceDebug", false);
+    if(triggerSysRq) {
+        // Override action for SIGTERM to hook.
+        struct sigaction action;
+        sigemptyset(&action.sa_mask);
+        action.sa_sigaction = SigTermHookForSystemServer;
+        action.sa_flags = SA_SIGINFO;
+        sigaction(SIGTERM, &action, &gSystemServerOriginalTermAction);
+    }
+
     return jniRegisterNativeMethods(env, "com/android/server/SystemServer",
             gMethods, NELEM(gMethods));
 }
