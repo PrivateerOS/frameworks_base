@@ -29,6 +29,7 @@ import android.net.util.SharedLog;
 import android.os.Looper;
 
 import com.android.internal.util.StateMachine;
+import com.android.server.connectivity.MockableSystemProperties;
 
 import java.util.ArrayList;
 
@@ -76,5 +77,10 @@ public class TetheringDependencies {
     public DhcpServer makeDhcpServer(Looper looper, InterfaceParams iface, DhcpServingParams params,
             SharedLog log) {
         return new DhcpServer(looper, iface, params, log);
+    }
+
+    public EntitlementManager getEntitlementManager(Context ctx, StateMachine target,
+        SharedLog log, int what, MockableSystemProperties systemProperties) {
+        return new EntitlementManager(ctx, target, log, what, systemProperties);
     }
 }

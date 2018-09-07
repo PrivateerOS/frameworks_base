@@ -32,9 +32,11 @@ import static com.android.internal.R.string.config_wifi_tether_enable;
 
 import android.app.AlarmManager;
 import android.app.PendingIntent;
+import android.content.BroadcastReceiver;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
+import android.content.IntentFilter;
 import android.content.res.Resources;
 import android.net.util.SharedLog;
 import android.os.Binder;
@@ -69,10 +71,13 @@ public class EntitlementManager {
     private final static boolean DBG = false;
 
     protected static final String DISABLE_PROVISIONING_SYSPROP_KEY = "net.tethering.noprovisioning";
+    private static final String INTENT_PROVISIONING_ALARM =
+        "com.android.server.connectivity.tethering.provisioning_recheck_alarm";
 
     // {@link ComponentName} of the Service used to run tether provisioning.
     private static final ComponentName TETHER_SERVICE = ComponentName.unflattenFromString(Resources
             .getSystem().getString(config_wifi_tether_enable));
+    private static final int MS_PER_HOUR = 60 * 60 * 1000;
 
     private final ArrayList<Integer> mCurrentTethers;
     private final Context mContext;
@@ -98,6 +103,8 @@ public class EntitlementManager {
         mTarget = target;
         mWhat = what;
         final Handler handler = target.getHandler();
+        mContext.registerReceiver(mReceiver, new IntentFilter(INTENT_PROVISIONING_ALARM),
+                null, handler);
     }
 
     /**
@@ -304,6 +311,31 @@ public class EntitlementManager {
         return receiverForSending;
     }
 
+    private void scheduleProvisioningRechecks() {
+        if (mProvisionRecheckAlarm == null) {
+            int period = mConfig.provisionCheckPeriod;
+            if (period == 0) return;
+
+            Intent intent = new Intent(INTENT_PROVISIONING_ALARM);
+            mProvisionRecheckAlarm = PendingIntent.getService(mContext, 0, intent, 0);
+            AlarmManager alarmManager = (AlarmManager) mContext.getSystemService(
+                    Context.ALARM_SERVICE);
+            long periodMs = period * MS_PER_HOUR;
+            long firstTime = SystemClock.elapsedRealtime() + periodMs;
+            alarmManager.setRepeating(AlarmManager.ELAPSED_REALTIME, firstTime, periodMs,
+                    mProvisionRecheckAlarm);
+        }
+    }
+
+    private void cancelTetherProvisioningRechecks() {
+        if (mProvisionRecheckAlarm != null) {
+            AlarmManager alarmManager = (AlarmManager) mContext.getSystemService(
+                    Context.ALARM_SERVICE);
+            alarmManager.cancel(mProvisionRecheckAlarm);
+            mProvisionRecheckAlarm = null;
+        }
+    }
+
     private void checkIfPermittedChange() {
         boolean prePermitted = mCurrentPermitted;
         mCurrentPermitted = (!isTetherProvisioningRequired() ||
@@ -313,6 +345,13 @@ public class EntitlementManager {
         if (mCurrentPermitted != prePermitted) {
             mLog.log("Entitlement permitted change: " + mCurrentPermitted);
             mTarget.sendMessage(mWhat);
+        }
+        // Only schedule periodic re-check when tether is provisioned
+        // and the result is ok.
+        if (mCurrentPermitted && mMobilePermittedMap.size() > 0) {
+            scheduleProvisioningRechecks();
+        } else {
+            cancelTetherProvisioningRechecks();
         }
 
         if (mCellularUsing && !mCurrentPermitted && mNeedReRunUI) {
@@ -350,6 +389,17 @@ public class EntitlementManager {
         mMobilePermittedMap.delete(type);
         checkIfPermittedChange();
     }
+
+    private final BroadcastReceiver mReceiver = new BroadcastReceiver() {
+        @Override
+        public void onReceive(Context context, Intent intent) {
+            mLog.log("Got provision alarm " + intent);
+
+            if (INTENT_PROVISIONING_ALARM.equals(intent.getAction())) {
+                reevaluateSimCardProvisioning();
+            }
+        }
+    };
 
     /**
      * dump the log of EntitlementManager

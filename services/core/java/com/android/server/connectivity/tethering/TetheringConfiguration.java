@@ -31,6 +31,7 @@ import static com.android.internal.R.array.config_tether_upstream_types;
 import static com.android.internal.R.array.config_tether_wifi_regexs;
 import static com.android.internal.R.bool.config_tether_upstream_automatic;
 import static com.android.internal.R.string.config_mobile_hotspot_provision_app_no_ui;
+import static com.android.internal.R.integer.config_mobile_hotspot_provision_check_period;
 
 import android.content.ContentResolver;
 import android.content.Context;
@@ -99,6 +100,7 @@ public class TetheringConfiguration {
 
     public final String[] provisioningApp;
     public final String provisioningAppNoUi;
+    public final int provisionCheckPeriod;
 
     public TetheringConfiguration(Context ctx, SharedLog log) {
         final SharedLog configLog = log.forSubComponent("config");
@@ -123,6 +125,7 @@ public class TetheringConfiguration {
 
         provisioningApp = getResourceStringArray(ctx, config_mobile_hotspot_provision_app);
         provisioningAppNoUi = getProvisioningAppNoUi(ctx);
+        provisionCheckPeriod = getResourceInteger(ctx, config_mobile_hotspot_provision_check_period);
 
         configLog.log(toString());
     }
@@ -316,6 +319,14 @@ public class TetheringConfiguration {
             return (strArray != null) ? strArray : EMPTY_STRING_ARRAY;
         } catch (Resources.NotFoundException e404) {
             return EMPTY_STRING_ARRAY;
+        }
+    }
+
+    private static int getResourceInteger(Context ctx, int resId) {
+        try {
+            return ctx.getResources().getInteger(resId);
+        } catch (Resources.NotFoundException e404) {
+            return 0;
         }
     }
 
