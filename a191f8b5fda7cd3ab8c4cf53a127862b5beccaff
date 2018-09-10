@@ -81,6 +81,24 @@
       "revId": "a191f8b5fda7cd3ab8c4cf53a127862b5beccaff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a6957a46_449ca34a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 734,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-10T08:36:02Z",
+      "side": 1,
+      "message": "We still need a resolution on this point. Jean, let\u0027s find some time to discuss this, as I don\u0027t think the answer is obvious.",
+      "parentUuid": "b9e220ab_1816a531",
+      "revId": "a191f8b5fda7cd3ab8c4cf53a127862b5beccaff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
