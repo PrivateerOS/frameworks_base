@@ -22,6 +22,30 @@
       "revId": "c39385c34b7505c8453f4e07c59af91c7595c6e1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "64c71025_7de97890",
+        "filename": "tools/aosp/aosp_sha.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2018-09-11T18:16:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d065ab6e_1cd18032",
+      "range": {
+        "startLine": 16,
+        "startChar": 51,
+        "endLine": 16,
+        "endChar": 63
+      },
+      "revId": "c39385c34b7505c8453f4e07c59af91c7595c6e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
