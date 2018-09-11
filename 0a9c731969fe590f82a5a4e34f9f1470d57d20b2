@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b31037f6_69fd9821",
+        "filename": "tools/aosp/aosp_sha.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2018-09-11T18:09:29Z",
+      "side": 1,
+      "message": "Should have one more quite pair to actually handle paths with spaces: \"$( dirname \"${BASH_SOURCE}\" )\"",
+      "range": {
+        "startLine": 2,
+        "startChar": 22,
+        "endLine": 2,
+        "endChar": 36
+      },
+      "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "40452d79_276a8b6f",
+        "filename": "tools/aosp/aosp_sha.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2018-09-11T18:09:29Z",
+      "side": 1,
+      "message": "Instead of \"\u003e /dev/null\" you can do \"grep -q\" which ends as soon as the first match is found.",
+      "range": {
+        "startLine": 4,
+        "startChar": 32,
+        "endLine": 4,
+        "endChar": 36
+      },
+      "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fe44f405_decd10a0",
+        "filename": "tools/aosp/aosp_sha.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2018-09-11T18:09:29Z",
+      "side": 1,
+      "message": "nit: I\u0027d end the if here just to reduce the indent levels...",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 4
+      },
+      "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "823a8c84_c3150993",
+        "filename": "tools/aosp/aosp_sha.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2018-09-11T18:09:29Z",
+      "side": 1,
+      "message": "nit: should add \"-r\" otherwise the read command does funny unescaping.",
+      "range": {
+        "startLine": 9,
+        "startChar": 63,
+        "endLine": 9,
+        "endChar": 67
+      },
+      "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f55aa9e2_2484ee82",
+        "filename": "tools/aosp/aosp_sha.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2018-09-11T18:09:29Z",
+      "side": 1,
+      "message": "nit: this would be \"more correct\":\ngrep -- \"$2\"",
+      "range": {
+        "startLine": 9,
+        "startChar": 52,
+        "endLine": 9,
+        "endChar": 54
+      },
+      "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
