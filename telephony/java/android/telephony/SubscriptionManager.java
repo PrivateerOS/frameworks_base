@@ -1600,6 +1600,18 @@ public class SubscriptionManager {
     }
 
     /**
+     * Check if the value of the subscription ID is usable to correspond to a subscription.
+     *
+     * A usable subscription ID means its value is a non-negative integer.
+     *
+     * @param subscriptionId the subscription ID
+     * @return {@code true} if the subscription ID is usable; {@code false} otherwise.
+     */
+    public static boolean isUsableSubscriptionId(int subscriptionId) {
+        return isUsableSubIdValue(subscriptionId);
+    }
+
+    /**
      * @return true if subId is an usable subId value else false. A
      * usable subId means its neither a INVALID_SUBSCRIPTION_ID nor a DEFAULT_SUB_ID.
      * @hide
