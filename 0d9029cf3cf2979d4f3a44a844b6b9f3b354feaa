@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6162f176_f37d22f5",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1338,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-12T10:27:05Z",
+      "side": 0,
+      "message": "(Note to self: this code had the effect of checking that the address was actually a valid IP address literal. But it\u0027s superfluous because setDnsForwarders already checks that the IP addresses are valid.)",
+      "range": {
+        "startLine": 1338,
+        "startChar": 26,
+        "endLine": 1338,
+        "endChar": 79
+      },
+      "revId": "0d9029cf3cf2979d4f3a44a844b6b9f3b354feaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
