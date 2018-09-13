@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "612fac4d_b7eb175f",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 622,
+      "author": {
+        "id": 1047993
+      },
+      "writtenOn": "2018-09-13T23:32:19Z",
+      "side": 1,
+      "message": "ImsCallSession#callSessionUpdated() is overloaded, e.g. call state, video state, extras, rtt. Once the event is triggered we have to go through \"if old \u003d\u003d new\" conditions to understand what caused the event. Having a dedicated APIs would make implementation clearer, e.g. onCallStateChnaged(), onVideoStateChanged(). It\u0027s probably too late to revisit all this, but I was hoping we can do that for new features at least.",
+      "parentUuid": "7d527c50_a1ff93a5",
+      "range": {
+        "startLine": 622,
+        "startChar": 28,
+        "endLine": 622,
+        "endChar": 53
+      },
+      "revId": "9f9342cc4809499afc2cfa906d60f4494ccd8c13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "373fe0d3_74ddcd31",
         "filename": "telephony/java/android/telephony/ims/ImsCallSession.java",
         "patchSetId": 4
