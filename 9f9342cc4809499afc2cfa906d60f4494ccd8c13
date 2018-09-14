@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "c55e0a41_08761d53",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 622,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-09-14T16:29:38Z",
+      "side": 1,
+      "message": "Yes, i agree that we should move away from these monolithic call profile updated messages. Garik\u0027s suggestion of having dedicated apis makes sense as well, as long as we also split up the profile into multiple subprofiles:\n- onMediaProfileChanged(ImsMediaStreamProfile p)\n- onCallStateChanged(ImsCallProfile p)\n...\n\nWe should still do an equality check on the the subprofiles in the framework to see what changed.\n\n----\n\nFor now you could just separate ImsCallProfile from ImsMediaStreamProfile, create a onMediaProfileChanged API instead of overloading update, and then add a hasRttAudioSpeech param to the media profile, which can be checked on the framework side to see if it changed and trigger the indication.",
+      "parentUuid": "612fac4d_b7eb175f",
+      "range": {
+        "startLine": 622,
+        "startChar": 28,
+        "endLine": 622,
+        "endChar": 53
+      },
+      "revId": "9f9342cc4809499afc2cfa906d60f4494ccd8c13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "373fe0d3_74ddcd31",
         "filename": "telephony/java/android/telephony/ims/ImsCallSession.java",
         "patchSetId": 4
