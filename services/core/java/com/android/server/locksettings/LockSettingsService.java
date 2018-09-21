@@ -1935,6 +1935,7 @@ public class LockSettingsService extends ILockSettings.Stub {
             final IGateKeeperService gk = getGateKeeperService();
             if (gk != null) {
                 gk.clearSecureUserId(userId);
+                mSpManager.removeFakeUser(gk, userId);
             }
         } catch (RemoteException ex) {
             Slog.w(TAG, "unable to clear GK secure user id");

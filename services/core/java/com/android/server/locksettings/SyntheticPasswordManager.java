@@ -1184,4 +1184,12 @@ public class SyntheticPasswordManager {
         }
         return new String(hexChars);
     }
+
+    public void removeFakeUser(IGateKeeperService gatekeeper, int userId) {
+        try {
+            gatekeeper.clearSecureUserId(fakeUid(userId));
+        } catch(RemoteException e) {
+            Log.w(TAG, "SyntheticPasswordManager removeFakeUser " + e);
+        }
+    }
 }
