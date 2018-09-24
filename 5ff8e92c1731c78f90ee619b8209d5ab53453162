@@ -191,6 +191,52 @@
     },
     {
       "key": {
+        "uuid": "b2e8b9f8_eac689bc",
+        "filename": "cmds/idmap2/include/idmap2/Idmap.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T23:27:32Z",
+      "side": 1,
+      "message": "more naming nits: TypeEntry?",
+      "range": {
+        "startLine": 118,
+        "startChar": 8,
+        "endLine": 118,
+        "endChar": 20
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5b148543_61b23d50",
+        "filename": "cmds/idmap2/include/idmap2/Idmap.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T23:27:32Z",
+      "side": 1,
+      "message": "Can we rename this GetTargetTypeId() and do the same for GetOverlayType to match the definition in ResourcesType.h?",
+      "range": {
+        "startLine": 122,
+        "startChar": 18,
+        "endLine": 122,
+        "endChar": 31
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2aee29c0_f9839ed2",
         "filename": "cmds/idmap2/libidmap2/BinaryStreamVisitor.cpp",
         "patchSetId": 4
@@ -207,6 +253,213 @@
         "startChar": 6,
         "endLine": 42,
         "endChar": 22
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b7d0360_74f72615",
+        "filename": "cmds/idmap2/libidmap2/FileUtils.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T23:27:32Z",
+      "side": 1,
+      "message": "Why check for both of these? And if a file starts with . or .., strcmp would return \u003e0 and would attempt to recuse into that file.",
+      "range": {
+        "startLine": 47,
+        "startChar": 47,
+        "endLine": 48,
+        "endChar": 36
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f5581cf_81bd9af2",
+        "filename": "cmds/idmap2/libidmap2/Idmap.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T23:27:32Z",
+      "side": 1,
+      "message": "A comment here to explain why this is happening is necessary.",
+      "range": {
+        "startLine": 93,
+        "startChar": 0,
+        "endLine": 115,
+        "endChar": 6
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85debcc3_143ebe15",
+        "filename": "cmds/idmap2/libidmap2/Idmap.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T23:27:32Z",
+      "side": 1,
+      "message": "You could use base::StringPrintf.",
+      "range": {
+        "startLine": 296,
+        "startChar": 0,
+        "endLine": 297,
+        "endChar": 49
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6ad95295_a2f9d04c",
+        "filename": "cmds/idmap2/libidmap2/RawPrintVisitor.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T23:27:32Z",
+      "side": 1,
+      "message": "nit: sizeof(uint16_t)",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 102,
+        "endChar": 15
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "59f543ca_94568232",
+        "filename": "cmds/idmap2/libidmap2/RawPrintVisitor.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T23:27:32Z",
+      "side": 1,
+      "message": "nit: sizeof(uint32_t)",
+      "range": {
+        "startLine": 114,
+        "startChar": 13,
+        "endLine": 114,
+        "endChar": 14
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7fb4bf0d_82af37c6",
+        "filename": "cmds/idmap2/libidmap2/RawPrintVisitor.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T23:27:32Z",
+      "side": 1,
+      "message": "The max string length should be a constant somewhere since it is used so often.",
+      "range": {
+        "startLine": 127,
+        "startChar": 13,
+        "endLine": 127,
+        "endChar": 16
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "30747eb9_4f850064",
+        "filename": "cmds/idmap2/libidmap2/ResourceUtils.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T23:27:32Z",
+      "side": 1,
+      "message": "ResidToTypeEntryName since this does not include the package.",
+      "range": {
+        "startLine": 26,
+        "startChar": 41,
+        "endLine": 26,
+        "endChar": 61
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "884d2cc1_65a73c9b",
+        "filename": "cmds/idmap2/libidmap2/ResourceUtils.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T23:27:32Z",
+      "side": 1,
+      "message": "You could do:\n    if (name.type !\u003d nullptr) {\n      out.append(name.type, name.type_len);\n    } else {\n      out +\u003d util::Utf16ToUtf8(StringPiece16(name.type16, name.type_len));\n    }\n\nandroid::util is from libandroidfw. You could use that to convert string encodings throughout this project.",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 3
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b2be8d0_be95c120",
+        "filename": "cmds/idmap2/libidmap2/Xml.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T23:27:32Z",
+      "side": 1,
+      "message": "Needle?",
+      "range": {
+        "startLine": 44,
+        "startChar": 17,
+        "endLine": 44,
+        "endChar": 23
       },
       "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
