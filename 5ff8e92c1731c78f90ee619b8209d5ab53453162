@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f528350f_67c57b37",
+        "filename": "cmds/idmap2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-09-24T21:27:45Z",
+      "side": 1,
+      "message": "this isn\u0027t necessary anymore -- true is the default, and false is no longer supported.",
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b7bcf8e6_4ec86e7b",
+        "filename": "cmds/idmap2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-09-24T21:27:45Z",
+      "side": 1,
+      "message": "exporting an include dir automatically adds it to the local include dirs",
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0faef6e0_51d1de61",
+        "filename": "cmds/idmap2/check_sha.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-09-24T21:27:45Z",
+      "side": 1,
+      "message": "This assumes that bpfmt will be in your $PATH, which is incorrect. We do have a prebuilt in prebuilts/build-tools/\u003cOS\u003e/bin/bpfmt",
+      "range": {
+        "startLine": 47,
+        "startChar": 20,
+        "endLine": 47,
+        "endChar": 25
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
