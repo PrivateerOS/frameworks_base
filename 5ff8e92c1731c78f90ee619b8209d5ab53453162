@@ -56,6 +56,201 @@
       "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2c13dce3_bd6e95d9",
+        "filename": "cmds/idmap2/idmap2/Create.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T22:16:11Z",
+      "side": 1,
+      "message": "Nit: A comment stating flags would help with clarity",
+      "range": {
+        "startLine": 71,
+        "startChar": 8,
+        "endLine": 71,
+        "endChar": 12
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5700623_e417f666",
+        "filename": "cmds/idmap2/idmap2/Lookup.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T22:16:11Z",
+      "side": 1,
+      "message": "Initialize to nullptr",
+      "range": {
+        "startLine": 52,
+        "startChar": 1,
+        "endLine": 52,
+        "endChar": 15
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c7ce03b_8e08846b",
+        "filename": "cmds/idmap2/idmap2/Lookup.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T22:16:11Z",
+      "side": 1,
+      "message": "You can use isUTF8() to check for string pool format.",
+      "range": {
+        "startLine": 102,
+        "startChar": 6,
+        "endLine": 107,
+        "endChar": 7
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4dc9db4d_123cc497",
+        "filename": "cmds/idmap2/idmap2/Lookup.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T22:16:11Z",
+      "side": 1,
+      "message": "Nit: Would be more readable if it was a for loop that iterates an index and this was:\nif (i \u003d\u003d 0) {\n    target_path \u003d idmap_header-\u003eGetTargetPath();\n    target_apk \u003d ApkAssets::Load(target_path);\n    ....\n} else if (target_path !\u003d idmap_header-\u003eGetTargetPath()) {\n    out_error \u003c\u003c ....\n}",
+      "range": {
+        "startLine": 151,
+        "startChar": 4,
+        "endLine": 151,
+        "endChar": 30
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "47e4764a_f9c9cc24",
+        "filename": "cmds/idmap2/idmap2d/Idmap2Service.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T22:16:11Z",
+      "side": 1,
+      "message": "I am commenting here to highlight that duplicate code exists in Create.cpp.",
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c88ce0e_99dfe94d",
+        "filename": "cmds/idmap2/idmap2d/Idmap2Service.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T22:16:11Z",
+      "side": 1,
+      "message": "+1",
+      "range": {
+        "startLine": 106,
+        "startChar": 2,
+        "endLine": 106,
+        "endChar": 88
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2aee29c0_f9839ed2",
+        "filename": "cmds/idmap2/libidmap2/BinaryStreamVisitor.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T22:16:11Z",
+      "side": 1,
+      "message": "We should check for value.size() \u003e\u003d 1.",
+      "range": {
+        "startLine": 42,
+        "startChar": 6,
+        "endLine": 42,
+        "endChar": 22
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2ad0cf5d_73412ab8",
+        "filename": "cmds/idmap2/libidmap2/ZipFile.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T22:16:11Z",
+      "side": 1,
+      "message": "Have you considered using libandroidfw\u0027s ZipFileRO?",
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "73cdc357_25962729",
+        "filename": "cmds/idmap2/tests/ResourceUtilsTests.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-09-24T22:16:11Z",
+      "side": 1,
+      "message": "Should either be a separate test, or ASSERT_EQ(name, \"integer/int1\"); and ASSERT_FALSE should be EXPECT_EQ and EXPECT_FALSE.",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 62,
+        "endChar": 26
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
