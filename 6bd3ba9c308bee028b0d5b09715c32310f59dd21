@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f45c062a_74d6d819",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/license/LicenseHtmlLoader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1110928
+      },
+      "writtenOn": "2018-09-25T16:57:13Z",
+      "side": 1,
+      "message": "nit: mContext.getString()",
+      "range": {
+        "startLine": 113,
+        "startChar": 20,
+        "endLine": 113,
+        "endChar": 53
+      },
+      "revId": "6bd3ba9c308bee028b0d5b09715c32310f59dd21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85a50bb0_143f7106",
+        "filename": "packages/SettingsLib/tests/robotests/src/com/android/settingslib/license/LicenseHtmlGeneratorFromXmlTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1110928
+      },
+      "writtenOn": "2018-09-25T16:57:13Z",
+      "side": 1,
+      "message": "Can we add a test for the new behavior with custom heading?",
+      "range": {
+        "startLine": 109,
+        "startChar": 5,
+        "endLine": 110,
+        "endChar": 36
+      },
+      "revId": "6bd3ba9c308bee028b0d5b09715c32310f59dd21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
