@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "966b7df3_524f6fb8",
+        "filename": "cmds/idmap2/tests/Idmap2BinaryTests.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T15:26:59Z",
+      "side": 1,
+      "message": "This won\u0027t compile. Will fix.",
+      "range": {
+        "startLine": 120,
+        "startChar": 43,
+        "endLine": 120,
+        "endChar": 55
+      },
+      "revId": "90fd4287c6932844b0706273f681320bb25d8bd9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
