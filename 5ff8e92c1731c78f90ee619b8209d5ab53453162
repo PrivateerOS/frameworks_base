@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "11de95f1_e76782e9",
+        "filename": "cmds/idmap2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f528350f_67c57b37",
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b7bcf8e6_4ec86e7b",
         "filename": "cmds/idmap2/Android.bp",
         "patchSetId": 4
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "d5aa5c70_bc599431",
+        "filename": "cmds/idmap2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b7bcf8e6_4ec86e7b",
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0faef6e0_51d1de61",
         "filename": "cmds/idmap2/check_sha.sh",
         "patchSetId": 4
@@ -47,6 +83,30 @@
       "writtenOn": "2018-09-24T21:27:45Z",
       "side": 1,
       "message": "This assumes that bpfmt will be in your $PATH, which is incorrect. We do have a prebuilt in prebuilts/build-tools/\u003cOS\u003e/bin/bpfmt",
+      "range": {
+        "startLine": 47,
+        "startChar": 20,
+        "endLine": 47,
+        "endChar": 25
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0157bc51_e29cac90",
+        "filename": "cmds/idmap2/check_sha.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Ah, good point.\n\nI can\u0027t find any environment variable that points to the correct prebuilt binary. The closest I get is ANDROID_PRE_BUILD_PATHS which expands to \"\u003croot-of-android-repo\u003e/prebuilts/jdk/jdk9/linux-x86/bin:\". (Should envsetup.sh be updated to add prebuilts/build-tools/\u003cOS\u003e/bin to ANDROID_PRE_BUILD_PATHS as well?)\n\nI guess the best solution is to add a bpfmt wrapper to tools/repohooks/tools that takes care of finding the correct binary. I can remove bpfmt from this CL and introduce and use the repo hook in future CLs. What do you say?",
+      "parentUuid": "0faef6e0_51d1de61",
       "range": {
         "startLine": 47,
         "startChar": 20,
@@ -82,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "6b98cd93_acf701da",
+        "filename": "cmds/idmap2/idmap2/Create.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done. Also changed mask to 0133: this will grant rw to owner, and r (as opposed to rx) to everyone else.",
+      "parentUuid": "2c13dce3_bd6e95d9",
+      "range": {
+        "startLine": 71,
+        "startChar": 8,
+        "endLine": 71,
+        "endChar": 12
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e5700623_e417f666",
         "filename": "cmds/idmap2/idmap2/Lookup.cpp",
         "patchSetId": 4
@@ -102,6 +186,30 @@
       "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "efb251d7_d041ca91",
+        "filename": "cmds/idmap2/idmap2/Lookup.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e5700623_e417f666",
+      "range": {
+        "startLine": 52,
+        "startChar": 1,
+        "endLine": 52,
+        "endChar": 15
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -128,6 +236,30 @@
     },
     {
       "key": {
+        "uuid": "1a7c36da_ac50df43",
+        "filename": "cmds/idmap2/idmap2/Lookup.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c7ce03b_8e08846b",
+      "range": {
+        "startLine": 102,
+        "startChar": 6,
+        "endLine": 107,
+        "endChar": 7
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4dc9db4d_123cc497",
         "filename": "cmds/idmap2/idmap2/Lookup.cpp",
         "patchSetId": 4
@@ -151,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "ba1d14f3_ec066af6",
+        "filename": "cmds/idmap2/idmap2/Lookup.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4dc9db4d_123cc497",
+      "range": {
+        "startLine": 151,
+        "startChar": 4,
+        "endLine": 151,
+        "endChar": 30
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "47e4764a_f9c9cc24",
         "filename": "cmds/idmap2/idmap2d/Idmap2Service.cpp",
         "patchSetId": 4
@@ -162,6 +318,24 @@
       "writtenOn": "2018-09-24T22:16:11Z",
       "side": 1,
       "message": "I am commenting here to highlight that duplicate code exists in Create.cpp.",
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "430fc423_51f0ed25",
+        "filename": "cmds/idmap2/idmap2d/Idmap2Service.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "How about we add a few very high-level functions to the libidmap2 API? I wanted libidmap2 to be as agnostic as possible, e.g. working with streams instead of file paths, and it still would if the high-level functions are *additions* to the API... something like \n\n  include/idmap2/convenience.h: bool CreateIdmap(const std::string\u0026 target_apk_path, const std::string\u0026 overlay_apk_path)?",
+      "parentUuid": "47e4764a_f9c9cc24",
       "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -191,6 +365,30 @@
     },
     {
       "key": {
+        "uuid": "11272950_bda6449a",
+        "filename": "cmds/idmap2/idmap2d/Idmap2Service.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c88ce0e_99dfe94d",
+      "range": {
+        "startLine": 106,
+        "startChar": 2,
+        "endLine": 106,
+        "endChar": 88
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b2e8b9f8_eac689bc",
         "filename": "cmds/idmap2/include/idmap2/Idmap.h",
         "patchSetId": 4
@@ -211,6 +409,30 @@
       "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b9ec79b6_81d0491b",
+        "filename": "cmds/idmap2/include/idmap2/Idmap.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b2e8b9f8_eac689bc",
+      "range": {
+        "startLine": 118,
+        "startChar": 8,
+        "endLine": 118,
+        "endChar": 20
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -237,6 +459,30 @@
     },
     {
       "key": {
+        "uuid": "87345c6d_3b29fa2a",
+        "filename": "cmds/idmap2/include/idmap2/Idmap.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b148543_61b23d50",
+      "range": {
+        "startLine": 122,
+        "startChar": 18,
+        "endLine": 122,
+        "endChar": 31
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2aee29c0_f9839ed2",
         "filename": "cmds/idmap2/libidmap2/BinaryStreamVisitor.cpp",
         "patchSetId": 4
@@ -260,6 +506,30 @@
     },
     {
       "key": {
+        "uuid": "7a98f85d_1932f159",
+        "filename": "cmds/idmap2/libidmap2/BinaryStreamVisitor.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2aee29c0_f9839ed2",
+      "range": {
+        "startLine": 42,
+        "startChar": 6,
+        "endLine": 42,
+        "endChar": 22
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0b7d0360_74f72615",
         "filename": "cmds/idmap2/libidmap2/FileUtils.cpp",
         "patchSetId": 4
@@ -271,6 +541,30 @@
       "writtenOn": "2018-09-24T23:27:32Z",
       "side": 1,
       "message": "Why check for both of these? And if a file starts with . or .., strcmp would return \u003e0 and would attempt to recuse into that file.",
+      "range": {
+        "startLine": 47,
+        "startChar": 47,
+        "endLine": 48,
+        "endChar": 36
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f29ef667_d01d7c17",
+        "filename": "cmds/idmap2/libidmap2/FileUtils.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "We want to ignore \".\" (no need to call FindFiles for the current directory but under the alias root + \"/.\") and \"..\" (we don\u0027t want to walk the directory tree upwards). I can change the test to\n\n  ... \u0026\u0026 strcmp(...) !\u003d 0 \u0026\u0026 strcmp(...) !\u003d 0\n\nto make the intention more clear.",
+      "parentUuid": "0b7d0360_74f72615",
       "range": {
         "startLine": 47,
         "startChar": 47,
@@ -306,6 +600,30 @@
     },
     {
       "key": {
+        "uuid": "5a8ad40f_12b9a510",
+        "filename": "cmds/idmap2/libidmap2/Idmap.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7f5581cf_81bd9af2",
+      "range": {
+        "startLine": 93,
+        "startChar": 0,
+        "endLine": 115,
+        "endChar": 6
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "85debcc3_143ebe15",
         "filename": "cmds/idmap2/libidmap2/Idmap.cpp",
         "patchSetId": 4
@@ -326,6 +644,30 @@
       "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b91df5da_1fd3ac9e",
+        "filename": "cmds/idmap2/libidmap2/Idmap.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "85debcc3_143ebe15",
+      "range": {
+        "startLine": 296,
+        "startChar": 0,
+        "endLine": 297,
+        "endChar": 49
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -352,6 +694,30 @@
     },
     {
       "key": {
+        "uuid": "0e1ca821_6f0ba6dc",
+        "filename": "cmds/idmap2/libidmap2/RawPrintVisitor.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ad95295_a2f9d04c",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 102,
+        "endChar": 15
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "59f543ca_94568232",
         "filename": "cmds/idmap2/libidmap2/RawPrintVisitor.cpp",
         "patchSetId": 4
@@ -372,6 +738,30 @@
       "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "616a4fa2_38aaef10",
+        "filename": "cmds/idmap2/libidmap2/RawPrintVisitor.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59f543ca_94568232",
+      "range": {
+        "startLine": 114,
+        "startChar": 13,
+        "endLine": 114,
+        "endChar": 14
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -398,6 +788,30 @@
     },
     {
       "key": {
+        "uuid": "c020f2de_c8e0d0fe",
+        "filename": "cmds/idmap2/libidmap2/RawPrintVisitor.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7fb4bf0d_82af37c6",
+      "range": {
+        "startLine": 127,
+        "startChar": 13,
+        "endLine": 127,
+        "endChar": 16
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "30747eb9_4f850064",
         "filename": "cmds/idmap2/libidmap2/ResourceUtils.cpp",
         "patchSetId": 4
@@ -418,6 +832,30 @@
       "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3fbb1a9c_37fb1edd",
+        "filename": "cmds/idmap2/libidmap2/ResourceUtils.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "30747eb9_4f850064",
+      "range": {
+        "startLine": 26,
+        "startChar": 41,
+        "endLine": 26,
+        "endChar": 61
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -444,6 +882,30 @@
     },
     {
       "key": {
+        "uuid": "136e1966_d735c31e",
+        "filename": "cmds/idmap2/libidmap2/ResourceUtils.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "884d2cc1_65a73c9b",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 3
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8b2be8d0_be95c120",
         "filename": "cmds/idmap2/libidmap2/Xml.cpp",
         "patchSetId": 4
@@ -467,6 +929,30 @@
     },
     {
       "key": {
+        "uuid": "86a4ca56_3aeff33c",
+        "filename": "cmds/idmap2/libidmap2/Xml.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "When implementing this I was thinking of the needle in the haystack, but because I forgot to actually reference any haystack I can see how this gets confusing...! :)\n\nWill rename.",
+      "parentUuid": "8b2be8d0_be95c120",
+      "range": {
+        "startLine": 44,
+        "startChar": 17,
+        "endLine": 44,
+        "endChar": 23
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2ad0cf5d_73412ab8",
         "filename": "cmds/idmap2/libidmap2/ZipFile.cpp",
         "patchSetId": 4
@@ -478,6 +964,24 @@
       "writtenOn": "2018-09-24T22:16:11Z",
       "side": 1,
       "message": "Have you considered using libandroidfw\u0027s ZipFileRO?",
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2e528299_3cb021cc",
+        "filename": "cmds/idmap2/libidmap2/ZipFile.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "I thought about it but decided against it.\n\nFor both zip and xml files I wanted a very small API towards the rest of libidmap2 with the same conventions as used elsewhere in the project (like the use of std::unique_ptr). This meant wrapping the calls to ZipFileRO or zip_archive anyway and I felt zip_archive was a better fit.",
+      "parentUuid": "2ad0cf5d_73412ab8",
       "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -504,6 +1008,30 @@
       "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6a066be0_a0ff3e2f",
+        "filename": "cmds/idmap2/tests/ResourceUtilsTests.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-26T08:18:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "73cdc357_25962729",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 62,
+        "endChar": 26
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
