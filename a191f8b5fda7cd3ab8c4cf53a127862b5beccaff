@@ -99,6 +99,24 @@
       "revId": "a191f8b5fda7cd3ab8c4cf53a127862b5beccaff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9c205c08_68a57b6c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 734,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-28T09:33:58Z",
+      "side": 1,
+      "message": "Sorry for being so late on this.\n\nWe just had an offline chat about this. We think the right call here is to keep this request as a background request. The justification is that apps that might be on Wifi when Ethernet comes up should be migrated on Ethernet, unless they hold the CHANGE_NETWORK_STATE permission and specifically request wifi (which is the effect of a background request).\nIf we made this a foreground request, then an app that started off on Wifi would stay on Wifi until it\u0027s restarted, and typically that is not what the user would expect (especially because typically this would give a much slower network to that app).\n\nThe downside is that a crappy app that is not ready to deal with network changes will exhibit a disconnection while if we made this a foreground request then the app would continue working on account of staying on Wifi. But apps that are not ready to handle network changes have disconnection problems anyway and this is not really making it worse, just exhibiting it in one more case. We think this case is relatively rare (because apps are typically ready to handle network changes, because network changes tend to happen all the time on Android) and nowhere strong enough to counterbalance the need to actually migrate the well-behaving apps to the better network and give the user a generally better experience on well-behaving apps.\n\n\n\nSo to sum up : let\u0027s leave this as BACKGROUND_REQUEST as already written. Also add a short comment to explain this decision, e.g. :\n\n  // The default WiFi request is a background request so that apps using WiFi are\n  // migrated to a better network (typically ethernet) when one comes up, instead\n  // of staying on WiFi forever.\n\n\nAgain, sorry this take so long.",
+      "parentUuid": "a6957a46_449ca34a",
+      "revId": "a191f8b5fda7cd3ab8c4cf53a127862b5beccaff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

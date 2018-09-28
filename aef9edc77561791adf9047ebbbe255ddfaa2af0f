@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b408a8de_fa30e772",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 957,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-28T09:33:58Z",
+      "side": 1,
+      "message": "Why remove the call to toBool here ? I think it used to be easier to understand.\n\nInstead I\u0027d suggest something like the following :\n\nprivate void handleAlwaysOnNetworkRequest(\n        NetworkRequest networkRequest, String settingName, bool defaultValue) {\n    final boolean enable \u003d toBool(Settings.Global.getInt(\n            mContext.getContentResolver(), settingName, encodeBool(defaultValue)));\n\n\nIn particular, I think this makes the call site a lot clearer.",
+      "range": {
+        "startLine": 957,
+        "startChar": 73,
+        "endLine": 957,
+        "endChar": 78
+      },
+      "revId": "aef9edc77561791adf9047ebbbe255ddfaa2af0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
