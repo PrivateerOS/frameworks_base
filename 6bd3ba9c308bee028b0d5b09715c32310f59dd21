@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c93c4eb5_5e4dcb83",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/license/LicenseHtmlLoader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1110928
+      },
+      "writtenOn": "2018-09-28T16:48:29Z",
+      "side": 1,
+      "message": "Resolved",
+      "parentUuid": "f45c062a_74d6d819",
+      "range": {
+        "startLine": 113,
+        "startChar": 20,
+        "endLine": 113,
+        "endChar": 53
+      },
+      "revId": "6bd3ba9c308bee028b0d5b09715c32310f59dd21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "85a50bb0_143f7106",
         "filename": "packages/SettingsLib/tests/robotests/src/com/android/settingslib/license/LicenseHtmlGeneratorFromXmlTest.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "6bd3ba9c308bee028b0d5b09715c32310f59dd21",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "39f19f42_05ead8f4",
+        "filename": "packages/SettingsLib/tests/robotests/src/com/android/settingslib/license/LicenseHtmlGeneratorFromXmlTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1110928
+      },
+      "writtenOn": "2018-09-28T16:48:29Z",
+      "side": 1,
+      "message": "Resolved",
+      "parentUuid": "85a50bb0_143f7106",
+      "range": {
+        "startLine": 109,
+        "startChar": 5,
+        "endLine": 110,
+        "endChar": 36
+      },
+      "revId": "6bd3ba9c308bee028b0d5b09715c32310f59dd21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
