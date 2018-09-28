@@ -119,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "9f733a11_c1be73d5",
+        "filename": "cmds/idmap2/check_sha.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-09-28T21:26:35Z",
+      "side": 1,
+      "message": "You shouldn\u0027t expect that the environment has been set up at all. I had attempted to add a bpfmt hook to the common repohooks repository, but they were not taking android-specific changes: https://android-review.googlesource.com/c/platform/tools/repohooks/+/295130",
+      "parentUuid": "0157bc51_e29cac90",
+      "range": {
+        "startLine": 47,
+        "startChar": 20,
+        "endLine": 47,
+        "endChar": 25
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2c13dce3_bd6e95d9",
         "filename": "cmds/idmap2/idmap2/Create.cpp",
         "patchSetId": 4
