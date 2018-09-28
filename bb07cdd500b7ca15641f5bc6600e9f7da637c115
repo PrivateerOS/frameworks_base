@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "84dd1527_4f900cf2",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1037,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-28T11:09:51Z",
+      "side": 1,
+      "message": "This seems useful enough and quiet enough to be enabled on user builds as well. Maybe just delete the check for IS_USER?",
+      "range": {
+        "startLine": 1037,
+        "startChar": 8,
+        "endLine": 1037,
+        "endChar": 23
+      },
+      "revId": "bb07cdd500b7ca15641f5bc6600e9f7da637c115",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f3645ca_0444a509",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1044,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-28T11:09:51Z",
+      "side": 1,
+      "message": "Can this actually ever happen? If not, remove the if.",
+      "range": {
+        "startLine": 1044,
+        "startChar": 16,
+        "endLine": 1044,
+        "endChar": 73
+      },
+      "revId": "bb07cdd500b7ca15641f5bc6600e9f7da637c115",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
