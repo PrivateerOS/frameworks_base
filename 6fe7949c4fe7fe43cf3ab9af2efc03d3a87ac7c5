@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f897f0bc_27ed44d5",
+        "filename": "services/tests/runtests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-30T23:42:06Z",
+      "side": 1,
+      "message": "My understanding is that androidx is not available in AOSP. As a matter of fact when I cherry-pick your patch :\n\nINSTRUMENTATION_STATUS: Error\u003dUnable to find instrumentation info for: ComponentInfo{com.android.frameworks.servicestests/androidx.test.runner.AndroidJUnitRunner}Traceback (most recent call last):\n\n...but if I revert only this line things run as expected.\nDid you test this on AOSP ?",
+      "range": {
+        "startLine": 22,
+        "startChar": 31,
+        "endLine": 22,
+        "endChar": 72
+      },
+      "revId": "6fe7949c4fe7fe43cf3ab9af2efc03d3a87ac7c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "810a9842_58ca5704",
+        "filename": "services/tests/runtests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-30T23:42:06Z",
+      "side": 1,
+      "message": "Maybe call this $ANDROID_BUILD_TOP",
+      "range": {
+        "startLine": 40,
+        "startChar": 5,
+        "endLine": 40,
+        "endChar": 6
+      },
+      "revId": "6fe7949c4fe7fe43cf3ab9af2efc03d3a87ac7c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9a0adf18_4c48ed29",
+        "filename": "services/tests/runtests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-30T23:42:06Z",
+      "side": 1,
+      "message": "package",
+      "range": {
+        "startLine": 41,
+        "startChar": 62,
+        "endLine": 41,
+        "endChar": 69
+      },
+      "revId": "6fe7949c4fe7fe43cf3ab9af2efc03d3a87ac7c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2029ea84_62b6d608",
+        "filename": "services/tests/runtests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-30T23:42:06Z",
+      "side": 1,
+      "message": "The -e argument versions are not working at all :\n\nError: Argument expected after \"com.android.frameworks.servicestests/androidx.test.runner.AndroidJUnitRunner\"\n\nThat being said, your patch does not change this (it was already broken) so I see no reason to hold the patch for this reason.",
+      "range": {
+        "startLine": 42,
+        "startChar": 53,
+        "endLine": 42,
+        "endChar": 58
+      },
+      "revId": "6fe7949c4fe7fe43cf3ab9af2efc03d3a87ac7c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
