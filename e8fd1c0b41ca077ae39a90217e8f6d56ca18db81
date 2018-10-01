@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "06965fbd_b33733ea",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 632,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-01T00:21:33Z",
+      "side": 1,
+      "message": "There is no reason to declare this here. Just remove this, and join declaration with the assignment in l.635 with the final modifier. It will also have (albeit negligibly) better performance.",
+      "revId": "e8fd1c0b41ca077ae39a90217e8f6d56ca18db81",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "357f2ab5_84d7dc96",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 642,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-01T00:21:33Z",
+      "side": 1,
+      "message": "Printing this is not useful (it will always be part of the stack trace) but this code is also not actually printing it (thanks to the iteration starting at i \u003d 2), so this line of the comment should be removed.",
+      "revId": "e8fd1c0b41ca077ae39a90217e8f6d56ca18db81",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
