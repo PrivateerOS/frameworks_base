@@ -466,6 +466,24 @@
     },
     {
       "key": {
+        "uuid": "2fdfd524_7ed2b1ef",
+        "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2018-10-01T11:19:05Z",
+      "side": 1,
+      "message": "So, pthread_create calls read_thread passing its argument straight through and the caller is passing an int so it is safe. That does mean that there is some coupling between this method and the code that calls pthread_create with the int value (below). It would be really helpful if that coupling was described both here and in the code that calls pthread_create so that people like me who review this code understand what is happening.",
+      "parentUuid": "4f3ec9eb_82e45c4e",
+      "revId": "092d5996703e51a70a5a3ad76063736ed16972fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0fabf157_05ea92c8",
         "filename": "libs/usb/tests/AccessoryChat/accessorychat/accessorychat.c",
         "patchSetId": 2
