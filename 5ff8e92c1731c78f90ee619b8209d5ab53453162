@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "bcb9bc9c_b1eac2d4",
+        "filename": "cmds/idmap2/check_sha.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-10-01T06:25:22Z",
+      "side": 1,
+      "message": "Thanks for pointing me to https://android-review.googlesource.com/295130. I can see the benefits of a common repohooks for multiple projects, but I can also see the benefits of having project specific additions like bpfmt. (I also agree with your comment about the risk of different results on different machines if repohooks relies on whatever version of a tool it finds in $PATH.)\n\nI\u0027ll remove the bpfmt stuff from check_sha.sh, but if official support is added at a later point in time I would love to bring the bpfmt check back.",
+      "parentUuid": "9f733a11_c1be73d5",
+      "range": {
+        "startLine": 47,
+        "startChar": 20,
+        "endLine": 47,
+        "endChar": 25
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2c13dce3_bd6e95d9",
         "filename": "cmds/idmap2/idmap2/Create.cpp",
         "patchSetId": 4
