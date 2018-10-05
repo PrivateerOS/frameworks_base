@@ -292,8 +292,8 @@ public class Tethering extends BaseNetworkObserver {
     }
 
     private void maybeUpdateConfiguration() {
-        final int dunCheck = TetheringConfiguration.checkDunRequired(mContext);
-        if (dunCheck == mConfig.dunCheck) return;
+        final boolean isDunRequired = TetheringConfiguration.checkDunRequired(mContext);
+        if (isDunRequired == mConfig.isDunRequired) return;
         updateConfiguration();
     }
 
@@ -1066,7 +1066,8 @@ public class Tethering extends BaseNetworkObserver {
                 (cfg.tetherableUsbRegexs.length != 0) ||
                 (cfg.tetherableWifiRegexs.length != 0) ||
                 (cfg.tetherableBluetoothRegexs.length != 0);
-        final boolean hasUpstreamConfiguration = !cfg.preferredUpstreamIfaceTypes.isEmpty();
+        final boolean hasUpstreamConfiguration =
+                !cfg.preferredUpstreamIfaceTypes.isEmpty();
 
         return hasDownstreamConfiguration && hasUpstreamConfiguration;
     }
