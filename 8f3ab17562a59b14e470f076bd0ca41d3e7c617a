@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c91bbf96_936ad1ec",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2018-10-08T20:39:36Z",
+      "side": 1,
+      "message": "Why not Uri.withAppendedPath() like you have used in TelephonyProvider?",
+      "range": {
+        "startLine": 131,
+        "startChar": 15,
+        "endLine": 131,
+        "endChar": 26
+      },
+      "revId": "8f3ab17562a59b14e470f076bd0ca41d3e7c617a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4b4aa264_17040210",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2018-10-08T20:39:36Z",
+      "side": 1,
+      "message": "Add a comment to these about appended subId.",
+      "revId": "8f3ab17562a59b14e470f076bd0ca41d3e7c617a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
