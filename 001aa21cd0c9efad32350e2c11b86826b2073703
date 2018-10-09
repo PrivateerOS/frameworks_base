@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1c483252_92301062",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 630,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-09T08:40:03Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 630,
+        "startChar": 12,
+        "endLine": 630,
+        "endChar": 24
+      },
+      "revId": "001aa21cd0c9efad32350e2c11b86826b2073703",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df3ef0b9_400edb20",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 631,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-09T08:40:03Z",
+      "side": 1,
+      "message": "Sorry I don\u0027t think we got clarity ; it seems to me your original code was correct. With 3, you will not see what function is requesting the stack trace.\nYou should also reinstate the comment as I think it will help readers – only leave out the first line of your original comment, as the code will simply not print it.",
+      "range": {
+        "startLine": 631,
+        "startChar": 25,
+        "endLine": 631,
+        "endChar": 27
+      },
+      "revId": "001aa21cd0c9efad32350e2c11b86826b2073703",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "14fafd65_0bc609e5",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 632,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-09T08:40:03Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 632,
+        "startChar": 16,
+        "endLine": 632,
+        "endChar": 22
+      },
+      "revId": "001aa21cd0c9efad32350e2c11b86826b2073703",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e94fa4d2_ad09eddd",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 636,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-09T08:40:03Z",
+      "side": 1,
+      "message": "I think for readability you want some more separation. \\n is most readable but will make a lot of lines ; I suggest something like\n\n  sb.append(\" [\").append(stackTrace).append(\"]\")",
+      "range": {
+        "startLine": 636,
+        "startChar": 16,
+        "endLine": 636,
+        "endChar": 50
+      },
+      "revId": "001aa21cd0c9efad32350e2c11b86826b2073703",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
