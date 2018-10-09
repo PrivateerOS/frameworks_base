@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "baf2f9da_d908fdc2",
+        "filename": "core/java/android/view/View.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 24048,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2018-10-09T04:38:45Z",
+      "side": 1,
+      "message": "Spelling: positive",
+      "range": {
+        "startLine": 24048,
+        "startChar": 64,
+        "endLine": 24048,
+        "endChar": 73
+      },
+      "revId": "aea176a83a3a60eac7ee052efa3c7a565402b9fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
