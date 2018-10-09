@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "59a457ce_54069dd4",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3969,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-09T08:41:06Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 3969,
+        "startChar": 12,
+        "endLine": 3969,
+        "endChar": 24
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc318a08_1a614369",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3970,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-09T08:41:06Z",
+      "side": 1,
+      "message": "I think you want 2 here ? Otherwise you won\u0027t know where this is printed from.\n\nRemember that here your stack trace looks like\n0 : java.lang.Thread.getStackTrace (Thread.java:xxxx)\n1 : android.net.ConnectivityManager.printStackTrace (ConnectivityManager.java:3970)\n2 : android.net.ConnectivityManager.unregisterNetworkCallback (ConnectivityManager.java:3532)\n3 : some.application.somewhere (xxxx.java:xxxx)\n\nI think you want to print the element at index 2.",
+      "range": {
+        "startLine": 3970,
+        "startChar": 25,
+        "endLine": 3970,
+        "endChar": 26
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "988030f3_c1772ccf",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3971,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-09T08:41:06Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 3971,
+        "startChar": 16,
+        "endLine": 3971,
+        "endChar": 22
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86aa205d_15617331",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3975,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-09T08:41:06Z",
+      "side": 1,
+      "message": "I think for readability you want some more separation. \\n is most readable but will make a lot of lines ; I suggest something like\n\n  sb.append(\" [\").append(stackTrace).append(\"]\")",
+      "range": {
+        "startLine": 3975,
+        "startChar": 24,
+        "endLine": 3975,
+        "endChar": 50
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4f77e594_bc5e10dd",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3977,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-09T08:41:06Z",
+      "side": 1,
+      "message": "Style : spaces\n\n\"StackLog: \" + sb.toString()",
+      "range": {
+        "startLine": 3977,
+        "startChar": 34,
+        "endLine": 3977,
+        "endChar": 37
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
