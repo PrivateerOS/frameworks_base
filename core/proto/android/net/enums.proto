@@ -1,0 +1,225 @@
+/*
+ * Copyright (C) 2018 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+syntax = "proto2";
+option java_outer_classname = "NetProtoEnums";
+option java_multiple_files = true;
+
+package android.net;
+
+enum NetTypeEnum {
+    NETWORK_TYPE_NONE        = -1;
+    // A Mobile data connection. Devices may support more than one.
+    NETWORK_TYPE_MOBILE      = 0;
+    // A WIFI data connection. Devices may support more than one.
+    NETWORK_TYPE_WIFI        = 1;
+    // An MMS-specific Mobile data connection.
+    NETWORK_TYPE_MOBILE_MMS  = 2;
+    // A SUPL-specific Mobile data connection.
+    NETWORK_TYPE_MOBILE_SUPL = 3;
+    // A DUN-specific Mobile data connection.
+    NETWORK_TYPE_MOBILE_DUN  = 4;
+    // A High Priority Mobile data connection.
+    NETWORK_TYPE_MOBILE_HIPRI = 5;
+    // A WiMAX data connection.
+    NETWORK_TYPE_WIMAX       = 6;
+    // A Bluetooth data connection.
+    NETWORK_TYPE_BLUETOOTH   = 7;
+    // Dummy data connection.  This should not be used on shipping devices.
+    NETWORK_TYPE_DUMMY       = 8;
+    // An Ethernet data connection.
+    NETWORK_TYPE_ETHERNET    = 9;
+    // Over the air Administration.
+    NETWORK_TYPE_MOBILE_FOTA = 10;
+    // IP Multimedia Subsystem.
+    NETWORK_TYPE_MOBILE_IMS  = 11;
+    // Carrier Branded Services.
+    NETWORK_TYPE_MOBILE_CBS  = 12;
+    // A Wi-Fi p2p connection. Only requesting processes will have access to
+    // the peers connected.
+    NETWORK_TYPE_WIFI_P2P    = 13;
+    // The network to use for initially attaching to the network
+    NETWORK_TYPE_MOBILE_IA = 14;
+    // Emergency PDN connection for emergency services.  This
+    // may include IMS and MMS in emergency situations.
+    NETWORK_TYPE_MOBILE_EMERGENCY = 15;
+    // The network that uses proxy to achieve connectivity.
+    NETWORK_TYPE_PROXY = 16;
+    // A virtual network using one or more native bearers.
+    // It may or may not be providing security services.
+    NETWORK_TYPE_VPN = 17;
+}
+
+enum NetTransportEnum {
+    // Indicates this network uses a Cellular transport.
+    TRANSPORT_CELLULAR = 0;
+    // Indicates this network uses a Wi-Fi transport.
+    TRANSPORT_WIFI = 1;
+    // Indicates this network uses a Bluetooth transport.
+    TRANSPORT_BLUETOOTH = 2;
+    // Indicates this network uses an Ethernet transport.
+    TRANSPORT_ETHERNET = 3;
+    // Indicates this network uses a VPN transport.
+    TRANSPORT_VPN = 4;
+    // Indicates this network uses a Wi-Fi Aware transport.
+    TRANSPORT_WIFI_AWARE = 5;
+    // Indicates this network uses a LoWPAN transport.
+    TRANSPORT_LOWPAN = 6;
+}
+
+enum NetCapabilityEnum {
+    // Indicates this is a network that has the ability to reach the
+    // carrier's MMSC for sending and receiving MMS messages.
+    NET_CAPABILITY_MMS = 0;
+    // Indicates this is a network that has the ability to reach the
+    // carrier's SUPL server, used to retrieve GPS information.
+    NET_CAPABILITY_SUPL = 1;
+    // Indicates this is a network that has the ability to reach the
+    // carrier's DUN or tethering gateway.
+    NET_CAPABILITY_DUN = 2;
+    // Indicates this is a network that has the ability to reach the
+    // carrier's FOTA portal, used for over the air updates.
+    NET_CAPABILITY_FOTA = 3;
+    // Indicates this is a network that has the ability to reach the
+    // carrier's IMS servers, used for network registration and signaling.
+    NET_CAPABILITY_IMS = 4;
+    // Indicates this is a network that has the ability to reach the
+    // carrier's CBS servers, used for carrier specific services.
+    NET_CAPABILITY_CBS = 5;
+    // Indicates this is a network that has the ability to reach a Wi-Fi
+    // direct peer.
+    NET_CAPABILITY_WIFI_P2P = 6;
+    // Indicates this is a network that has the ability to reach a carrier's
+    // Initial Attach servers.
+    NET_CAPABILITY_IA = 7;
+    // Indicates this is a network that has the ability to reach a carrier's
+    // RCS servers, used for Rich Communication Services.
+    NET_CAPABILITY_RCS = 8;
+    // Indicates this is a network that has the ability to reach a carrier's
+    // XCAP servers, used for configuration and control.
+    NET_CAPABILITY_XCAP = 9;
+    // Indicates this is a network that has the ability to reach a carrier's
+    // Emergency IMS servers or other services, used for network signaling
+    // during emergency calls.
+    NET_CAPABILITY_EIMS = 10;
+    // Indicates that this network is unmetered.
+    NET_CAPABILITY_NOT_METERED = 11;
+    // Indicates that this network should be able to reach the internet.
+    NET_CAPABILITY_INTERNET = 12;
+    // Indicates that this network is available for general use. If this is
+    // not set applications should not attempt to communicate on this
+    // network. Note that this is simply informative and not enforcement -
+    // enforcement is handled via other means. Set by default.
+    NET_CAPABILITY_NOT_RESTRICTED = 13;
+    // Indicates that the user has indicated implicit trust of this network.
+    // This generally means it's a sim-selected carrier, a plugged in
+    // ethernet, a paired BT device or a wifi the user asked to connect to.
+    // Untrusted networks are probably limited to unknown wifi AP. Set by
+    // default.
+    NET_CAPABILITY_TRUSTED = 14;
+    // Indicates that this network is not a VPN.  This capability is set by
+    // default and should be explicitly cleared for VPN networks.
+    NET_CAPABILITY_NOT_VPN = 15;
+    // Indicates that connectivity on this network was successfully
+    // validated. For example, for a network with NET_CAPABILITY_INTERNET,
+    // it means that Internet connectivity was successfully detected.
+    NET_CAPABILITY_VALIDATED = 16;
+    // Indicates that this network was found to have a captive portal in
+    // place last time it was probed.
+    NET_CAPABILITY_CAPTIVE_PORTAL = 17;
+    // Indicates that this network is not roaming.
+    NET_CAPABILITY_NOT_ROAMING = 18;
+    // Indicates that this network is available for use by apps, and not a
+    // network that is being kept up in the background to facilitate fast
+    // network switching.
+    NET_CAPABILITY_FOREGROUND = 19;
+    // Indicates that this network is not congested.
+    NET_CAPABILITY_NOT_CONGESTED = 20;
+    // Indicates that this network is not currently suspended.
+    NET_CAPABILITY_NOT_SUSPENDED = 21;
+    // Indicates that traffic that goes through this network is paid by oem. For example,
+    // this network can be used by system apps to upload telemetry data.
+    NET_CAPABILITY_OEM_PAID = 22;
+}
+
+/**
+ * Coarse-grained network state. This is probably what most applications should
+ * use, rather than NetworkDetailedStateEnum.
+ * The mapping between the two is as follows:
+ * <br/><br/>
+ * <table>
+ * <tr><td><b>Detailed state</b></td><td><b>Coarse-grained state</b></td></tr>
+ * <tr><td><code>IDLE</code></td><td><code>DISCONNECTED</code></td></tr>
+ * <tr><td><code>SCANNING</code></td><td><code>DISCONNECTED</code></td></tr>
+ * <tr><td><code>CONNECTING</code></td><td><code>CONNECTING</code></td></tr>
+ * <tr><td><code>AUTHENTICATING</code></td><td><code>CONNECTING</code></td></tr>
+ * <tr><td><code>OBTAINING_IPADDR</code></td><td><code>CONNECTING</code></td></tr>
+ * <tr><td><code>VERIFYING_POOR_LINK</code></td><td><code>CONNECTING</code></td></tr>
+ * <tr><td><code>CAPTIVE_PORTAL_CHECK</code></td><td><code>CONNECTING</code></td></tr>
+ * <tr><td><code>CONNECTED</code></td><td><code>CONNECTED</code></td></tr>
+ * <tr><td><code>SUSPENDED</code></td><td><code>SUSPENDED</code></td></tr>
+ * <tr><td><code>DISCONNECTING</code></td><td><code>DISCONNECTING</code></td></tr>
+ * <tr><td><code>DISCONNECTED</code></td><td><code>DISCONNECTED</code></td></tr>
+ * <tr><td><code>FAILED</code></td><td><code>DISCONNECTED</code></td></tr>
+ * <tr><td><code>BLOCKED</code></td><td><code>DISCONNECTED</code></td></tr>
+ * </table>
+ */
+enum NetStateEnum {
+    NETWORK_STATE_CONNECTING = 0;
+
+    NETWORK_STATE_CONNECTED = 1;
+
+    NETWORK_STATE_SUSPENDED = 2;
+
+    NETWORK_STATE_DISCONNECTING = 3;
+
+    NETWORK_STATE_DISCONNECTED = 4;
+
+    NETWORK_STATE_UNKNOWN = 5;
+}
+
+/**
+ * The fine-grained state of a network connection. This level of detail
+ * is probably of interest to few applications.
+ */
+enum NetDetailedStateEnum {
+    /** Ready to start data connection setup. */
+    NETWORK_DETAILED_STATE_IDLE = 0;
+    /** Searching for an available access point. */
+    NETWORK_DETAILED_STATE_SCANNING = 1;
+    /** Currently setting up data connection. */
+    NETWORK_DETAILED_STATE_CONNECTING = 2;
+    /** Network link established, performing authentication. */
+    NETWORK_DETAILED_STATE_AUTHENTICATING = 3;
+    /** Awaiting response from DHCP server in order to assign IP address information. */
+    NETWORK_DETAILED_STATE_OBTAINING_IPADDR = 4;
+    /** IP traffic should be available. */
+    NETWORK_DETAILED_STATE_CONNECTED = 5;
+    /** IP traffic is suspended */
+    NETWORK_DETAILED_STATE_SUSPENDED = 6;
+    /** Currently tearing down data connection. */
+    NETWORK_DETAILED_STATE_DISCONNECTING = 7;
+    /** IP traffic not available. */
+    NETWORK_DETAILED_STATE_DISCONNECTED = 8;
+    /** Attempt to connect failed. */
+    NETWORK_DETAILED_STATE_FAILED = 9;
+    /** Access to this network is blocked. */
+    NETWORK_DETAILED_STATE_BLOCKED = 10;
+    /** Link has poor connectivity. */
+    NETWORK_DETAILED_STATE_VERIFYING_POOR_LINK = 11;
+    /** Checking if network is a captive portal */
+    NETWORK_DETAILED_STATE_CAPTIVE_PORTAL_CHECK = 12;
+}

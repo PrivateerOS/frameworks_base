@@ -24,6 +24,7 @@ import "frameworks/base/cmds/statsd/src/atom_field_options.proto";
 import "frameworks/base/core/proto/android/app/enums.proto";
 import "frameworks/base/core/proto/android/app/job/enums.proto";
 import "frameworks/base/core/proto/android/bluetooth/enums.proto";
+import "frameworks/base/core/proto/android/net/enums.proto";
 import "frameworks/base/core/proto/android/os/enums.proto";
 import "frameworks/base/core/proto/android/server/enums.proto";
 import "frameworks/base/core/proto/android/telecomm/enums.proto";
@@ -121,8 +122,7 @@ message Atom {
         ANROccurred anr_occurred = 79;
         WTFOccurred wtf_occurred = 80;
         LowMemReported low_mem_reported = 81;
-
-
+        DeviceConnectivityStateChanged device_connectivity_state_changed = 97;
     }
 
     // Pulled events will start at field 10000.
@@ -528,6 +528,32 @@ message ScreenBrightnessChanged {
     // Screen brightness level. Should be in [-1, 255] according to PowerManager.java.
     optional int32 level = 1;
 }
+
+/**
+ * Logs device connectivity state changes.
+ *
+ * Logged from:
+ *   frameworks/base/services/core/java/com/android/server/ConnectivityService.java
+ */
+message DeviceConnectivityStateChanged {
+    // Network type.
+    optional android.net.NetTypeEnum network_type = 1;
+    // Network state.
+    optional android.net.NetStateEnum state = 2;
+    // Detailed network state.
+    optional android.net.NetDetailedStateEnum detailed_state = 3;
+
+    // Network capability.
+    optional int64 capabilities = 4;
+    // Transport types.
+    optional int64 transports = 5;
+    // Passive link bandwidth.
+    optional int32 link_up_bandwidth_kbps = 6;
+    optional int32 link_down_bandwidth_kbps = 7;
+    // Signal strength. This is a signed integer, and higher values indicate better signal.
+    optional int32 signal_strength = 8;
+}
+
 
 /**
  * Logs battery level (percent full, from 0 to 100).

@@ -30,8 +30,8 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.net.ConnectivityManager;
-import android.net.LinkProperties;
 import android.net.LinkAddress;
+import android.net.LinkProperties;
 import android.net.NetworkInfo;
 import android.net.NetworkInfo.DetailedState;
 import android.net.NetworkInfo.State;
@@ -194,7 +194,8 @@ public class LockdownVpnTracker {
 
             final NetworkInfo clone = new NetworkInfo(egressInfo);
             augmentNetworkInfo(clone);
-            mConnService.sendConnectedBroadcast(clone);
+            mConnService.sendConnectedBroadcast(clone,
+                    mConnService.getNetworkCapabilitiesUnfiltered());
         }
     }
 

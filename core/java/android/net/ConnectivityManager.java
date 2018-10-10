@@ -182,6 +182,14 @@ public class ConnectivityManager {
     public static final String EXTRA_NETWORK_TYPE = "networkType";
 
     /**
+     * Network capabilities which triggered a {@link #CONNECTIVITY_ACTION} broadcast.
+     * Retrieve it with
+     *      * {@link android.content.Intent#getParcelableExtra(String)}.
+     */
+    public static final String EXTRA_NETWORK_CAPABILITIES =
+            "android.net.extra.NETWORK_CAPABILITIES";
+
+    /**
      * The lookup key for a boolean that indicates whether a connect event
      * is for a network to which the connectivity manager was failing over
      * following a disconnect on another network.
@@ -466,7 +474,8 @@ public class ConnectivityManager {
      * @hide
      */
     @UnsupportedAppUsage
-    public static final int TYPE_NONE        = -1;
+
+    public static final int TYPE_NONE        = NetProtoEnums.NETWORK_TYPE_NONE; // -1
 
     /**
      * A Mobile data connection. Devices may support more than one.
@@ -476,7 +485,7 @@ public class ConnectivityManager {
      *         appropriate network. {@see NetworkCapabilities} for supported transports.
      */
     @Deprecated
-    public static final int TYPE_MOBILE      = 0;
+    public static final int TYPE_MOBILE      = NetProtoEnums.NETWORK_TYPE_MOBILE; // 0
 
     /**
      * A WIFI data connection. Devices may support more than one.
@@ -486,7 +495,7 @@ public class ConnectivityManager {
      *         appropriate network. {@see NetworkCapabilities} for supported transports.
      */
     @Deprecated
-    public static final int TYPE_WIFI        = 1;
+    public static final int TYPE_WIFI        = NetProtoEnums.NETWORK_TYPE_WIFI; // 1;
 
     /**
      * An MMS-specific Mobile data connection.  This network type may use the
@@ -499,7 +508,7 @@ public class ConnectivityManager {
      *         provides the {@link NetworkCapabilities#NET_CAPABILITY_MMS} capability.
      */
     @Deprecated
-    public static final int TYPE_MOBILE_MMS  = 2;
+    public static final int TYPE_MOBILE_MMS  = NetProtoEnums.NETWORK_TYPE_MOBILE_MMS; // 2
 
     /**
      * A SUPL-specific Mobile data connection.  This network type may use the
@@ -512,7 +521,7 @@ public class ConnectivityManager {
      *         provides the {@link NetworkCapabilities#NET_CAPABILITY_SUPL} capability.
      */
     @Deprecated
-    public static final int TYPE_MOBILE_SUPL = 3;
+    public static final int TYPE_MOBILE_SUPL = NetProtoEnums.NETWORK_TYPE_MOBILE_SUPL;  // 3
 
     /**
      * A DUN-specific Mobile data connection.  This network type may use the
@@ -525,7 +534,7 @@ public class ConnectivityManager {
      *         provides the {@link NetworkCapabilities#NET_CAPABILITY_DUN} capability.
      */
     @Deprecated
-    public static final int TYPE_MOBILE_DUN  = 4;
+    public static final int TYPE_MOBILE_DUN  = NetProtoEnums.NETWORK_TYPE_MOBILE_DUN; // 4
 
     /**
      * A High Priority Mobile data connection.  This network type uses the
@@ -537,7 +546,7 @@ public class ConnectivityManager {
      *         appropriate network. {@see NetworkCapabilities} for supported transports.
      */
     @Deprecated
-    public static final int TYPE_MOBILE_HIPRI = 5;
+    public static final int TYPE_MOBILE_HIPRI = NetProtoEnums.NETWORK_TYPE_MOBILE_HIPRI; // 5
 
     /**
      * A WiMAX data connection.
@@ -547,7 +556,7 @@ public class ConnectivityManager {
      *         appropriate network. {@see NetworkCapabilities} for supported transports.
      */
     @Deprecated
-    public static final int TYPE_WIMAX       = 6;
+    public static final int TYPE_WIMAX       = NetProtoEnums.NETWORK_TYPE_WIMAX;  // 6
 
     /**
      * A Bluetooth data connection.
@@ -557,14 +566,14 @@ public class ConnectivityManager {
      *         appropriate network. {@see NetworkCapabilities} for supported transports.
      */
     @Deprecated
-    public static final int TYPE_BLUETOOTH   = 7;
+    public static final int TYPE_BLUETOOTH   = NetProtoEnums.NETWORK_TYPE_BLUETOOTH; // 7
 
     /**
      * Dummy data connection.  This should not be used on shipping devices.
      * @deprecated This is not used any more.
      */
     @Deprecated
-    public static final int TYPE_DUMMY       = 8;
+    public static final int TYPE_DUMMY       = NetProtoEnums.NETWORK_TYPE_DUMMY; // 8
 
     /**
      * An Ethernet data connection.
@@ -574,7 +583,7 @@ public class ConnectivityManager {
      *         appropriate network. {@see NetworkCapabilities} for supported transports.
      */
     @Deprecated
-    public static final int TYPE_ETHERNET    = 9;
+    public static final int TYPE_ETHERNET    = NetProtoEnums.NETWORK_TYPE_ETHERNET; // 9;
 
     /**
      * Over the air Administration.
@@ -583,7 +592,7 @@ public class ConnectivityManager {
      */
     @Deprecated
     @UnsupportedAppUsage
-    public static final int TYPE_MOBILE_FOTA = 10;
+    public static final int TYPE_MOBILE_FOTA = NetProtoEnums.NETWORK_TYPE_MOBILE_FOTA; // 10
 
     /**
      * IP Multimedia Subsystem.
@@ -592,7 +601,7 @@ public class ConnectivityManager {
      */
     @Deprecated
     @UnsupportedAppUsage
-    public static final int TYPE_MOBILE_IMS  = 11;
+    public static final int TYPE_MOBILE_IMS  = NetProtoEnums.NETWORK_TYPE_MOBILE_IMS; // 11;
 
     /**
      * Carrier Branded Services.
@@ -601,7 +610,7 @@ public class ConnectivityManager {
      */
     @Deprecated
     @UnsupportedAppUsage
-    public static final int TYPE_MOBILE_CBS  = 12;
+    public static final int TYPE_MOBILE_CBS  = NetProtoEnums.NETWORK_TYPE_MOBILE_CBS; // 12
 
     /**
      * A Wi-Fi p2p connection. Only requesting processes will have access to
@@ -611,7 +620,7 @@ public class ConnectivityManager {
      */
     @Deprecated
     @UnsupportedAppUsage
-    public static final int TYPE_WIFI_P2P    = 13;
+    public static final int TYPE_WIFI_P2P    = NetProtoEnums.NETWORK_TYPE_WIFI_P2P;  // 13
 
     /**
      * The network to use for initially attaching to the network
@@ -620,7 +629,7 @@ public class ConnectivityManager {
      */
     @Deprecated
     @UnsupportedAppUsage
-    public static final int TYPE_MOBILE_IA = 14;
+    public static final int TYPE_MOBILE_IA = NetProtoEnums.NETWORK_TYPE_MOBILE_IA;  // 14
 
     /**
      * Emergency PDN connection for emergency services.  This
@@ -630,7 +639,8 @@ public class ConnectivityManager {
      */
     @Deprecated
     @UnsupportedAppUsage
-    public static final int TYPE_MOBILE_EMERGENCY = 15;
+    public static final int TYPE_MOBILE_EMERGENCY =
+            NetProtoEnums.NETWORK_TYPE_MOBILE_EMERGENCY;  // 15
 
     /**
      * The network that uses proxy to achieve connectivity.
@@ -639,7 +649,7 @@ public class ConnectivityManager {
      */
     @Deprecated
     @UnsupportedAppUsage
-    public static final int TYPE_PROXY = 16;
+    public static final int TYPE_PROXY = NetProtoEnums.NETWORK_TYPE_PROXY;  // 16
 
     /**
      * A virtual network using one or more native bearers.
@@ -647,7 +657,7 @@ public class ConnectivityManager {
      * @deprecated Applications should use {@link NetworkCapabilities#TRANSPORT_VPN} instead.
      */
     @Deprecated
-    public static final int TYPE_VPN = 17;
+    public static final int TYPE_VPN = NetProtoEnums.NETWORK_TYPE_VPN;  // 17
 
     /** {@hide} */
     public static final int MAX_RADIO_TYPE   = TYPE_VPN;

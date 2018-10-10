@@ -127,6 +127,7 @@ import android.util.Slog;
 import android.util.SparseArray;
 import android.util.SparseBooleanArray;
 import android.util.SparseIntArray;
+import android.util.StatsLog;
 import android.util.Xml;
 
 import com.android.internal.R;
@@ -139,6 +140,7 @@ import com.android.internal.net.VpnInfo;
 import com.android.internal.net.VpnProfile;
 import com.android.internal.util.ArrayUtils;
 import com.android.internal.util.AsyncChannel;
+import com.android.internal.util.BitUtils;
 import com.android.internal.util.DumpUtils;
 import com.android.internal.util.IndentingPrintWriter;
 import com.android.internal.util.MessageUtils;
@@ -1185,6 +1187,17 @@ public class ConnectivityService extends IConnectivityManager.Stub
         return state.networkInfo;
     }
 
+    /**
+     * Return network capabilities for the active (i.e., connected) network interface.
+     */
+    public NetworkCapabilities getNetworkCapabilitiesUnfiltered() {
+        enforceAccessPermission();
+        final int uid = Binder.getCallingUid();
+        NetworkState state = getUnfilteredActiveNetworkState(uid);
+        return state.networkCapabilities;
+    }
+
+
     @Override
     public Network getActiveNetwork() {
         enforceAccessPermission();
@@ -1742,17 +1755,21 @@ public class ConnectivityService extends IConnectivityManager.Stub
         mContext.enforceCallingOrSelfPermission(KeepaliveTracker.PERMISSION, "ConnectivityService");
     }
 
+    /**
+     * Sends connected broadcast about the connected network info and capabilities.
+     */
     // Public because it's used by mLockdownTracker.
-    public void sendConnectedBroadcast(NetworkInfo info) {
+    public void sendConnectedBroadcast(NetworkInfo info, NetworkCapabilities capabilities) {
         enforceConnectivityInternalPermission();
-        sendGeneralBroadcast(info, CONNECTIVITY_ACTION);
+        sendGeneralBroadcast(info, capabilities, CONNECTIVITY_ACTION);
     }
 
-    private void sendInetConditionBroadcast(NetworkInfo info) {
-        sendGeneralBroadcast(info, ConnectivityManager.INET_CONDITION_ACTION);
+    private void sendInetConditionBroadcast(NetworkInfo info, NetworkCapabilities capabilities) {
+        sendGeneralBroadcast(info, capabilities, ConnectivityManager.INET_CONDITION_ACTION);
     }
 
-    private Intent makeGeneralIntent(NetworkInfo info, String bcastType) {
+    private Intent makeGeneralIntent(NetworkInfo info, NetworkCapabilities capabilities,
+            String bcastType) {
         synchronized (mVpns) {
             if (mLockdownTracker != null) {
                 info = new NetworkInfo(info);
@@ -1763,6 +1780,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
         Intent intent = new Intent(bcastType);
         intent.putExtra(ConnectivityManager.EXTRA_NETWORK_INFO, new NetworkInfo(info));
         intent.putExtra(ConnectivityManager.EXTRA_NETWORK_TYPE, info.getType());
+        intent.putExtra(ConnectivityManager.EXTRA_NETWORK_CAPABILITIES,
+                new NetworkCapabilities(capabilities));
         if (info.isFailover()) {
             intent.putExtra(ConnectivityManager.EXTRA_IS_FAILOVER, true);
             info.setFailover(false);
@@ -1778,8 +1797,9 @@ public class ConnectivityService extends IConnectivityManager.Stub
         return intent;
     }
 
-    private void sendGeneralBroadcast(NetworkInfo info, String bcastType) {
-        sendStickyBroadcast(makeGeneralIntent(info, bcastType));
+    private void sendGeneralBroadcast(NetworkInfo info, NetworkCapabilities capabilities,
+            String bcastType) {
+        sendStickyBroadcast(makeGeneralIntent(info, capabilities, bcastType));
     }
 
     private void sendDataActivityBroadcast(int deviceType, boolean active, long tsNanos) {
@@ -1811,6 +1831,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
             if (ConnectivityManager.CONNECTIVITY_ACTION.equals(intent.getAction())) {
                 final NetworkInfo ni = intent.getParcelableExtra(
                         ConnectivityManager.EXTRA_NETWORK_INFO);
+                final NetworkCapabilities netCapabilities = intent.getParcelableExtra(
+                        ConnectivityManager.EXTRA_NETWORK_CAPABILITIES);
                 if (ni.getType() == ConnectivityManager.TYPE_MOBILE_SUPL) {
                     intent.setAction(ConnectivityManager.CONNECTIVITY_ACTION_SUPL);
                     intent.addFlags(Intent.FLAG_RECEIVER_REGISTERED_ONLY);
@@ -1826,6 +1848,17 @@ public class ConnectivityService extends IConnectivityManager.Stub
                             ni.getState().toString());
                 } catch (RemoteException e) {
                 }
+
+                StatsLog.write(StatsLog.DEVICE_CONNECTIVITY_STATE_CHANGED,
+                        intent.getIntExtra(
+                                ConnectivityManager.EXTRA_NETWORK_TYPE,
+                                ConnectivityManager.TYPE_NONE),
+                        ni.getState().ordinal(), ni.getDetailedState().ordinal(),
+                        BitUtils.packBits(netCapabilities.getCapabilities()),
+                        BitUtils.packBits(netCapabilities.getTransportTypes()),
+                        netCapabilities.getLinkUpstreamBandwidthKbps(),
+                        netCapabilities.getLinkDownstreamBandwidthKbps(),
+                        netCapabilities.getSignalStrength());
                 intent.addFlags(Intent.FLAG_RECEIVER_VISIBLE_TO_INSTANT_APPS);
             }
             try {
@@ -5465,7 +5498,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         if (newInetCondition == mDefaultInetConditionPublished) return;
 
         mDefaultInetConditionPublished = newInetCondition;
-        sendInetConditionBroadcast(nai.networkInfo);
+        sendInetConditionBroadcast(nai.networkInfo, nai.networkCapabilities);
     }
 
     private void notifyLockdownVpn(NetworkAgentInfo nai) {
@@ -5638,12 +5671,14 @@ public class ConnectivityService extends IConnectivityManager.Stub
         info.setType(type);
         if (state != DetailedState.DISCONNECTED) {
             info.setDetailedState(state, null, info.getExtraInfo());
-            sendConnectedBroadcast(info);
+            sendConnectedBroadcast(info, nai.networkCapabilities);
         } else {
             info.setDetailedState(state, info.getReason(), info.getExtraInfo());
             Intent intent = new Intent(ConnectivityManager.CONNECTIVITY_ACTION);
             intent.putExtra(ConnectivityManager.EXTRA_NETWORK_INFO, info);
             intent.putExtra(ConnectivityManager.EXTRA_NETWORK_TYPE, info.getType());
+            intent.putExtra(ConnectivityManager.EXTRA_NETWORK_CAPABILITIES,
+                    new NetworkCapabilities(nai.networkCapabilities));
             if (info.isFailover()) {
                 intent.putExtra(ConnectivityManager.EXTRA_IS_FAILOVER, true);
                 nai.networkInfo.setFailover(false);
@@ -5668,7 +5703,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     mDefaultInetConditionPublished);
             sendStickyBroadcast(intent);
             if (newDefaultAgent != null) {
-                sendConnectedBroadcast(newDefaultAgent.networkInfo);
+                sendConnectedBroadcast(newDefaultAgent.networkInfo,
+                        newDefaultAgent.networkCapabilities);
             }
         }
     }
