@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "6dc7d893_84691650",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3970,
+      "author": {
+        "id": 1159753
+      },
+      "writtenOn": "2018-10-10T01:29:26Z",
+      "side": 1,
+      "message": "We got bellow stack trace on Xperia, start from index 3 is what we want to do, will double check on pixel and update here.\n--\n0 [dalvik.system.VMStack.getThreadStackTrace(Native Method)]\n1 [java.lang.Thread.getStackTrace(Thread.java:1538)]\n2 [android.net.ConnectivityManager.printStackTrace(ConnectivityManager.java:3902)]\n3 [android.net.ConnectivityManager.sendRequestForNetwork(ConnectivityManager.java:3038)]\n--",
+      "parentUuid": "bc318a08_1a614369",
+      "range": {
+        "startLine": 3970,
+        "startChar": 25,
+        "endLine": 3970,
+        "endChar": 26
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "988030f3_c1772ccf",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 4
