@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "93b555dd_e2b26e1f",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3969,
+      "author": {
+        "id": 1159753
+      },
+      "writtenOn": "2018-10-10T03:00:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59a457ce_54069dd4",
+      "range": {
+        "startLine": 3969,
+        "startChar": 12,
+        "endLine": 3969,
+        "endChar": 24
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bc318a08_1a614369",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 4
@@ -72,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "bbf657cf_7c518d98",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3970,
+      "author": {
+        "id": 1159753
+      },
+      "writtenOn": "2018-10-10T03:00:59Z",
+      "side": 1,
+      "message": "Pixel has same stack trace log. it is OK to print log from idx 3.",
+      "parentUuid": "6dc7d893_84691650",
+      "range": {
+        "startLine": 3970,
+        "startChar": 25,
+        "endLine": 3970,
+        "endChar": 26
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "988030f3_c1772ccf",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 4
@@ -92,6 +140,30 @@
       "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc2f2c3e_c51fada7",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3971,
+      "author": {
+        "id": 1159753
+      },
+      "writtenOn": "2018-10-10T03:00:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "988030f3_c1772ccf",
+      "range": {
+        "startLine": 3971,
+        "startChar": 16,
+        "endLine": 3971,
+        "endChar": 22
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -118,6 +190,30 @@
     },
     {
       "key": {
+        "uuid": "1ba48147_7125e175",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3975,
+      "author": {
+        "id": 1159753
+      },
+      "writtenOn": "2018-10-10T03:00:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86aa205d_15617331",
+      "range": {
+        "startLine": 3975,
+        "startChar": 24,
+        "endLine": 3975,
+        "endChar": 50
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4f77e594_bc5e10dd",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 4
@@ -138,6 +234,30 @@
       "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1da5cd73_a54e9211",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3977,
+      "author": {
+        "id": 1159753
+      },
+      "writtenOn": "2018-10-10T03:00:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f77e594_bc5e10dd",
+      "range": {
+        "startLine": 3977,
+        "startChar": 34,
+        "endLine": 3977,
+        "endChar": 37
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
