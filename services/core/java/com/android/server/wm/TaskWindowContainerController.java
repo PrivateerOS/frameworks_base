@@ -24,6 +24,8 @@ import android.os.Looper;
 import android.os.Message;
 import android.util.EventLog;
 import android.util.Slog;
+import android.view.DisplayInfo;
+import android.view.View;
 import com.android.internal.annotations.VisibleForTesting;
 
 import java.lang.ref.WeakReference;
@@ -35,6 +37,9 @@ import static com.android.server.wm.WindowContainer.POSITION_BOTTOM;
 import static com.android.server.wm.WindowContainer.POSITION_TOP;
 import static com.android.server.wm.WindowManagerDebugConfig.DEBUG_STACK;
 import static com.android.server.wm.WindowManagerDebugConfig.TAG_WM;
+import static com.android.server.policy.WindowManagerPolicy.NAV_BAR_BOTTOM;
+import static com.android.server.policy.WindowManagerPolicy.NAV_BAR_LEFT;
+import static com.android.server.policy.WindowManagerPolicy.NAV_BAR_RIGHT;
 
 /**
  * Controller for the task container. This is created by activity manager to link task records to
@@ -47,6 +52,17 @@ public class TaskWindowContainerController
 
     private final int mTaskId;
     private final H mHandler;
+
+    //The position of Activity which has maxAcpectRatio.
+    public static final int POSITION_UNDEFINED = 0x0;
+    //For portrait
+    public static final int POSITION_TOP_IN_PORTRAIT = 0x1;
+    public static final int POSITION_CENTER_IN_PORTRAIT = 0x2;
+    public static final int POSITION_BOTTOM_IN_PORTRAIT = 0x4;
+    //For landscape
+    public static final int POSITION_LEFT_IN_LANDSCAPE = 0x8;
+    public static final int POSITION_CENTER_IN_LANDSCAPE = 0x10;
+    public static final int POSITION_RIGHT_IN_LANDSCAPE = 0x20;
 
     public TaskWindowContainerController(int taskId, TaskWindowContainerListener listener,
             StackWindowController stackController, int userId, Rect bounds, int resizeMode,
@@ -251,5 +267,98 @@ public class TaskWindowContainerController
                     break;
             }
         }
+    }
+
+    /**
+     * Adjust the frame position of activity which has maxAspectRatio.
+     *
+     * @param outBounds Ajusted activity bounds
+     * @param position Which position to adjust the activity bounds
+     * @param maxWidth Max activity width
+     * @param maxHeight Max activity height
+     */
+    public boolean adjustActivityFramePosition(Rect outBounds, int position, int maxWidth,
+            int maxHeight) {
+        if (position == POSITION_UNDEFINED) {
+            return false;
+        }
+        synchronized (mWindowMap) {
+            if (mContainer == null) {
+                Slog.w(TAG_WM, "adjustActivityFramePosition: taskId " + mTaskId + " not found.");
+                return false;
+            }
+
+            final AppWindowToken atoken = mContainer.getTopVisibleAppToken();
+            final boolean hasNavBar = mService.mPolicy.hasNavigationBar();
+            boolean hideNavBar = false;
+            if (atoken != null) {
+                final WindowState win = atoken.findMainWindow(false);
+                if (win != null) {
+                    final int sysui = win.getAttrs().systemUiVisibility;
+                    final int vsysui = win.getAttrs().subtreeSystemUiVisibility;
+                    hideNavBar = ((sysui | vsysui) & View.SYSTEM_UI_FLAG_HIDE_NAVIGATION) != 0;
+                }
+            }
+
+            final DisplayInfo di = mContainer.getDisplayContent().getDisplayInfo();
+            final Rect nonDecorInsets = new Rect();
+            mService.mPolicy.getNonDecorInsetsLw(di.rotation, di.logicalWidth, di.logicalHeight,
+                    di.displayCutout, nonDecorInsets);
+
+            final Rect displayBounds = new Rect();
+            displayBounds.set(0, 0, di.logicalWidth, di.logicalHeight);
+            if (!hideNavBar && hasNavBar) {
+                //If window has a navigation bar, appBounds is placed in non decor frame.
+                displayBounds.inset(nonDecorInsets);
+            }
+
+            final int navBar = mService.mPolicy.getNavBarPosition();
+            if (navBar == NAV_BAR_BOTTOM) {
+                if ((position & POSITION_TOP_IN_PORTRAIT) != 0)  {
+                    //Place the activity frame to the top.
+                    outBounds.top = displayBounds.top;
+                    outBounds.bottom = outBounds.top + maxHeight;
+                } else if ((position & POSITION_CENTER_IN_PORTRAIT) != 0) {
+                    //Place the activity frame to the center.
+                    final int top = (di.logicalHeight - maxHeight) >> 1;
+                    final int bottom = top + maxHeight;
+                    //Check if the bottom overlaps with navigation bar.
+                    if ((displayBounds.bottom < bottom) || (displayBounds.top > top)) {
+                        //If the bottom of activity overlaps with naviation bar,
+                        //we do not place the activity to the center.
+                        return false;
+                    }
+                    outBounds.top = top;
+                    outBounds.bottom = bottom;
+                } else if ((position & POSITION_BOTTOM_IN_PORTRAIT) != 0) {
+                    //Place the activity frame to the bottom.
+                    outBounds.bottom = displayBounds.bottom;
+                    outBounds.top = outBounds.bottom - maxHeight;
+                }
+            } else if ((navBar == NAV_BAR_RIGHT) || (navBar == NAV_BAR_LEFT)) {
+                if ((position & POSITION_LEFT_IN_LANDSCAPE) != 0)  {
+                    //Place the activity frame to the left.
+                    outBounds.left = displayBounds.left;
+                    outBounds.right = outBounds.left + maxWidth;
+                } else if ((position & POSITION_CENTER_IN_LANDSCAPE) != 0) {
+                    //Place the activity frame to the center.
+                    final int left = (di.logicalWidth - maxWidth) >> 1;
+                    final int right = left + maxWidth;
+                    //Check if the right/left side overlaps with navigation bar.
+                    if ((displayBounds.right < right) || (displayBounds.left > left)){
+                        //If the right/left side of activity overlaps with navigation bar,
+                        //we do not place the activity to the center.
+                        return false;
+                    }
+                    outBounds.left = left;
+                    outBounds.right = right;
+                } else if ((position & POSITION_RIGHT_IN_LANDSCAPE) != 0) {
+                    //Place the activity frame to the right.
+                    outBounds.right = displayBounds.right;
+                    outBounds.left = outBounds.right - maxWidth;
+                }
+            }
+        }
+        return true;
     }
 }

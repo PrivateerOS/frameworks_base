@@ -3398,4 +3398,7 @@
   <java-symbol type="fraction" name="config_prescaleAbsoluteVolume_index1" />
   <java-symbol type="fraction" name="config_prescaleAbsoluteVolume_index2" />
   <java-symbol type="fraction" name="config_prescaleAbsoluteVolume_index3" />
+
+  <!-- The frame position of Activity which has maxAspectratio. -->
+  <java-symbol type="integer" name="config_defaultActivityFramePosition" />
 </resources>

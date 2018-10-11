@@ -130,6 +130,7 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.PackageManagerInternal;
 import android.content.res.Configuration;
+import android.content.res.Resources;
 import android.database.ContentObserver;
 import android.graphics.Bitmap;
 import android.graphics.GraphicBuffer;
@@ -804,6 +805,9 @@ public class WindowManagerService extends IWindowManager.Stub
     TransactionFactory mTransactionFactory = SurfaceControl.Transaction::new;
 
     private final SurfaceControl.Transaction mTransaction = mTransactionFactory.make();
+
+    private static final int DEFAULT_ACTIVITY_FRAME_POSITION = Resources.getSystem().getInteger(
+            com.android.internal.R.integer.config_defaultActivityFramePosition);
 
     static void boostPriorityForLockedSection() {
         sThreadPriorityBooster.boost();
@@ -6015,6 +6019,17 @@ public class WindowManagerService extends IWindowManager.Stub
             mLastStatusBarVisibility = visibility;
             visibility = mPolicy.adjustSystemUiVisibilityLw(visibility);
             updateStatusBarVisibilityLocked(visibility);
+        }
+
+        //We need to update activity frame position when system ui visibility is changed
+        if (DEFAULT_ACTIVITY_FRAME_POSITION != 0) {
+            long origId = Binder.clearCallingIdentity();
+            try {
+                mActivityManager.updateAppBoundsForOverrideConfiguration();
+            } catch (RemoteException e) {
+            } finally {
+                Binder.restoreCallingIdentity(origId);
+            }
         }
     }
 

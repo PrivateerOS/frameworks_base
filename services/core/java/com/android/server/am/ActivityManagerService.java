@@ -189,6 +189,7 @@ import static com.android.server.am.ActivityManagerDebugConfig.POSTFIX_URI_PERMI
 import static com.android.server.am.ActivityManagerDebugConfig.POSTFIX_VISIBILITY;
 import static com.android.server.am.ActivityManagerDebugConfig.TAG_AM;
 import static com.android.server.am.ActivityManagerDebugConfig.TAG_WITH_CLASS_NAME;
+import static com.android.server.am.ActivityRecord.KEY_ACTIVITY_FRAME_POSITION;
 import static com.android.server.am.ActivityStack.REMOVE_TASK_MODE_DESTROYING;
 import static com.android.server.am.ActivityStackSupervisor.DEFER_RESUME;
 import static com.android.server.am.ActivityStackSupervisor.MATCH_TASK_IN_STACKS_ONLY;
@@ -1339,6 +1340,38 @@ public class ActivityManagerService extends IActivityManager.Stub
         }
     }
 
+    private static final int DEFAULT_ACTIVITY_FRAME_POSITION = Resources.getSystem().getInteger(
+            com.android.internal.R.integer.config_defaultActivityFramePosition);
+
+    ActivityFramePositionObserver mActivityFramePositionObserver;
+
+    private final class ActivityFramePositionObserver extends ContentObserver {
+
+        private final Uri mUri = Settings.System.getUriFor(KEY_ACTIVITY_FRAME_POSITION);
+
+        public ActivityFramePositionObserver() {
+            super(mHandler);
+            mContext.getContentResolver().registerContentObserver(mUri, false, this,
+                    UserHandle.USER_ALL);
+        }
+
+        @Override
+        public void onChange(boolean selfChange, Uri uri, @UserIdInt int userId) {
+            if (mUri.equals(uri)) {
+                final int position = Settings.System.getInt(mContext.getContentResolver(),
+                        KEY_ACTIVITY_FRAME_POSITION, 0);
+                synchronized (ActivityManagerService.this) {
+                    final ActivityStack mainStack = mStackSupervisor.getFocusedStack();
+                    if (mainStack != null) {
+                        final ActivityRecord record = mainStack.topRunningActivityLocked();
+                        if (record != null) {
+                            record.activityFramePositionChanged(position);
+                       }
+                    }
+                }
+            }
+        }
+    }
     /**
      * Thread-local storage used to carry caller permissions over through
      * indirect content-provider access.
@@ -12773,6 +12806,9 @@ public class ActivityManagerService extends IActivityManager.Stub
         RescueParty.onSettingsProviderPublished(mContext);
 
         //mUsageStatsService.monitorPackages();
+        if (DEFAULT_ACTIVITY_FRAME_POSITION != 0) {
+            mActivityFramePositionObserver = new ActivityFramePositionObserver();
+        }
     }
 
     void startPersistentApps(int matchFlags) {
@@ -27066,6 +27102,22 @@ public class ActivityManagerService extends IActivityManager.Stub
                 mAppWarnings.alwaysShowUnsupportedCompileSdkWarning(activity);
             } finally {
                 Binder.restoreCallingIdentity(origId);
+            }
+        }
+    }
+
+    @Override
+    public void updateAppBoundsForOverrideConfiguration() {
+        enforceCallingPermission(CHANGE_CONFIGURATION, "updateAppBoundsForOverrideConfiguration()");
+        synchronized (this) {
+            if (DEFAULT_ACTIVITY_FRAME_POSITION != 0) {
+                final ActivityStack mainStack = mStackSupervisor.getFocusedStack();
+                if (mainStack != null) {
+                    final ActivityRecord starting = mainStack.topRunningActivityLocked();
+                    if (starting != null) {
+                        starting.updateActivityFramePosition();
+                    }
+                }
             }
         }
     }

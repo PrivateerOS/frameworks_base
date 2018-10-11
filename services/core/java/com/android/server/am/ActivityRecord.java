@@ -145,11 +145,13 @@ import android.app.servertransaction.ResumeActivityItem;
 import android.app.servertransaction.WindowVisibilityItem;
 import android.app.servertransaction.ActivityConfigurationChangeItem;
 import android.content.ComponentName;
+import android.content.ContentResolver;
 import android.content.Intent;
 import android.content.pm.ActivityInfo;
 import android.content.pm.ApplicationInfo;
 import android.content.res.CompatibilityInfo;
 import android.content.res.Configuration;
+import android.content.res.Resources;
 import android.graphics.Bitmap;
 import android.graphics.GraphicBuffer;
 import android.graphics.Rect;
@@ -166,6 +168,7 @@ import android.os.SystemClock;
 import android.os.Trace;
 import android.os.UserHandle;
 import android.os.storage.StorageManager;
+import android.provider.Settings;
 import android.service.voice.IVoiceInteractionSession;
 import android.util.EventLog;
 import android.util.Log;
@@ -367,6 +370,11 @@ final class ActivityRecord extends ConfigurationContainer implements AppWindowCo
      */
     private final Configuration mTmpConfig = new Configuration();
     private final Rect mTmpBounds = new Rect();
+
+    public static final String KEY_ACTIVITY_FRAME_POSITION = "activity_frame_position";
+    private static final int DEFAULT_ACTIVITY_FRAME_POSITION = Resources.getSystem().getInteger(
+            com.android.internal.R.integer.config_defaultActivityFramePosition);
+    private int mActivityFramePosition = 0;
 
     private static String startingWindowStateToString(int state) {
         switch (state) {
@@ -983,6 +991,8 @@ final class ActivityRecord extends ConfigurationContainer implements AppWindowCo
                 lockTaskLaunchMode = LOCK_TASK_LAUNCH_MODE_IF_WHITELISTED;
             }
         }
+
+        mActivityFramePosition = getActivityFramePosition();
     }
 
     void setProcess(ProcessRecord proc) {
@@ -2473,6 +2483,16 @@ final class ActivityRecord extends ConfigurationContainer implements AppWindowCo
             outBounds.left = appBounds.right - maxActivityWidth;
             outBounds.right = appBounds.right;
         }
+
+        final TaskWindowContainerController controller = task.getWindowContainerController();
+        if (controller != null) {
+            final Rect tmpBounds = new Rect();
+            tmpBounds.set(outBounds);
+            if (controller.adjustActivityFramePosition(tmpBounds, mActivityFramePosition,
+                    maxActivityWidth, maxActivityHeight)) {
+                outBounds.set(tmpBounds);
+            }
+        }
     }
 
     boolean ensureActivityConfiguration(int globalChanges, boolean preserveWindow) {
@@ -3038,5 +3058,26 @@ final class ActivityRecord extends ConfigurationContainer implements AppWindowCo
         }
         proto.write(TRANSLUCENT, !fullscreen);
         proto.end(token);
+    }
+
+    public void activityFramePositionChanged(int position) {
+        if (position == mActivityFramePosition) {
+            return;
+        }
+        mActivityFramePosition = position;
+        updateOverrideConfiguration();
+    }
+
+    public void updateActivityFramePosition() {
+        if (DEFAULT_ACTIVITY_FRAME_POSITION != 0) {
+            updateOverrideConfiguration();
+        }
+    }
+
+    private int getActivityFramePosition() {
+        final ContentResolver resolver = service.mContext.getContentResolver();
+        final int position = Settings.System.getInt(resolver,
+                KEY_ACTIVITY_FRAME_POSITION, DEFAULT_ACTIVITY_FRAME_POSITION);
+        return position;
     }
 }

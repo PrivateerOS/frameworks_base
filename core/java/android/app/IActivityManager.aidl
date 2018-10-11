@@ -714,4 +714,9 @@ interface IActivityManager {
 
     /** @see android.app.ActivityManager#alwaysShowUnsupportedCompileSdkWarning */
     void alwaysShowUnsupportedCompileSdkWarning(in ComponentName activity);
+
+    /**
+     * Update app bounds for override configuration.
+     */
+    void updateAppBoundsForOverrideConfiguration();
 }
