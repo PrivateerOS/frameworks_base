@@ -120,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "060b0ee8_93768925",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3970,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-11T08:27:51Z",
+      "side": 1,
+      "message": "Ah you are right. Sorry about this.",
+      "parentUuid": "bbf657cf_7c518d98",
+      "range": {
+        "startLine": 3970,
+        "startChar": 25,
+        "endLine": 3970,
+        "endChar": 26
+      },
+      "revId": "6a6a1ad5cb98d8a4fb25ad933946648bddb17fc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "988030f3_c1772ccf",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 4
