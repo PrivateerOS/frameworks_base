@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "135ebab6_86045e61",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4616,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-10-15T11:31:39Z",
+      "side": 1,
+      "message": "It looks strange to me since default/non-default case are handled by different function within different module.\nNot in this commit, but could we also refactor the default case?\nFurthermore, is it possible to use single function to handle both cases?\ne.g. mProxyTracker.updateProxy(NetworkAgentInfo nai, ProxyInfo oldProxyInfo)",
+      "range": {
+        "startLine": 4616,
+        "startChar": 12,
+        "endLine": 4616,
+        "endChar": 35
+      },
+      "revId": "b1bccc58e12ec695e8f4fa19e5f0c9463905ca5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
