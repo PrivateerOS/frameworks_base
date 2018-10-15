@@ -625,6 +625,30 @@
     },
     {
       "key": {
+        "uuid": "80147cb2_3c8b8d92",
+        "filename": "cmds/idmap2/libidmap2/FileUtils.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2018-10-15T23:42:25Z",
+      "side": 1,
+      "message": "Yes \" strcmp(...) !\u003d 0 \u0026\u0026 strcmp(...) !\u003d 0\" is correct to me.\nThe current code returns true if dirent-\u003ed_name \u003e \".\" \u0026\u0026 dirent-\u003ed_name \u003e \"..\" unless I am reading something incorrectly.",
+      "parentUuid": "f29ef667_d01d7c17",
+      "range": {
+        "startLine": 47,
+        "startChar": 47,
+        "endLine": 48,
+        "endChar": 36
+      },
+      "revId": "5ff8e92c1731c78f90ee619b8209d5ab53453162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7f5581cf_81bd9af2",
         "filename": "cmds/idmap2/libidmap2/Idmap.cpp",
         "patchSetId": 4
