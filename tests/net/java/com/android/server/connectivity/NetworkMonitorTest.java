@@ -25,6 +25,8 @@ import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.any;
 import static org.mockito.Mockito.anyInt;
 import static org.mockito.Mockito.never;
+import static org.mockito.Mockito.reset;
+import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
@@ -40,6 +42,7 @@ import android.net.captiveportal.CaptivePortalProbeResult;
 import android.net.metrics.IpConnectivityLog;
 import android.net.wifi.WifiManager;
 import android.os.Handler;
+import android.os.SystemClock;
 import android.provider.Settings;
 import android.support.test.filters.SmallTest;
 import android.support.test.runner.AndroidJUnit4;
@@ -49,6 +52,7 @@ import android.util.ArrayMap;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 
@@ -64,6 +68,7 @@ import javax.net.ssl.SSLHandshakeException;
 @RunWith(AndroidJUnit4.class)
 @SmallTest
 public class NetworkMonitorTest {
+    private static final int TIMEOUT_MS = 200;
     private static final String LOCATION_HEADER = "location";
 
     private @Mock Context mContext;
@@ -141,16 +146,25 @@ public class NetworkMonitorTest {
     }
 
     NetworkMonitor makeMonitor() {
-        return new NetworkMonitor(
-                mContext, mHandler, mAgent, mRequest, mLogger, mDependencies);
+        return spy(new NetworkMonitor(
+                mContext, mHandler, mAgent, mRequest, mLogger, mDependencies));
+    }
+
+    CaptivePortalProbeResult makeDetectionProbe() {
+        final NetworkMonitor monitor = makeMonitor();
+        monitor.startDetectionThread();
+        SystemClock.sleep(TIMEOUT_MS);
+        ArgumentCaptor<CaptivePortalProbeResult> argument =
+                ArgumentCaptor.forClass(CaptivePortalProbeResult.class);
+        verify(monitor, times(1)).sendProbeResult(argument.capture());
+        return argument.getValue();
     }
 
     @Test
     public void testIsCaptivePortal_HttpProbeIsPortal() throws IOException {
         setSslException(mHttpsConnection);
         setPortal302(mHttpConnection);
-
-        assertPortal(makeMonitor().isCaptivePortal());
+        assertPortal(makeDetectionProbe());
     }
 
     @Test
@@ -158,7 +172,7 @@ public class NetworkMonitorTest {
         setStatus(mHttpsConnection, 204);
         setStatus(mHttpConnection, 500);
 
-        assertNotPortal(makeMonitor().isCaptivePortal());
+        assertNotPortal(makeDetectionProbe());
     }
 
     @Test
@@ -168,7 +182,7 @@ public class NetworkMonitorTest {
         setStatus(mHttpConnection, 204);
         setStatus(mFallbackConnection, 500);
 
-        assertFailed(makeMonitor().isCaptivePortal());
+        assertFailed(makeDetectionProbe());
     }
 
     @Test
@@ -177,7 +191,7 @@ public class NetworkMonitorTest {
         setStatus(mHttpConnection, 500);
         setPortal302(mFallbackConnection);
 
-        assertPortal(makeMonitor().isCaptivePortal());
+        assertPortal(makeDetectionProbe());
     }
 
     @Test
@@ -187,7 +201,7 @@ public class NetworkMonitorTest {
         setStatus(mFallbackConnection, 204);
 
         // Fallback probe did not see portal, HTTPS failed -> inconclusive
-        assertFailed(makeMonitor().isCaptivePortal());
+        assertFailed(makeDetectionProbe());
     }
 
     @Test
@@ -205,14 +219,22 @@ public class NetworkMonitorTest {
         when(mRandom.nextInt()).thenReturn(2);
 
         final NetworkMonitor monitor = makeMonitor();
+        monitor.startDetectionThread();
+        SystemClock.sleep(TIMEOUT_MS);
+        ArgumentCaptor<CaptivePortalProbeResult> argument =
+                ArgumentCaptor.forClass(CaptivePortalProbeResult.class);
+        verify(monitor, times(1)).sendProbeResult(argument.capture());
 
         // First check always uses the first fallback URL: inconclusive
-        assertFailed(monitor.isCaptivePortal());
+        assertFailed(argument.getValue());
         verify(mFallbackConnection, times(1)).getResponseCode();
         verify(mOtherFallbackConnection, never()).getResponseCode();
-
+        reset(monitor);
+        monitor.startDetectionThread();
+        SystemClock.sleep(TIMEOUT_MS);
+        verify(monitor, times(1)).sendProbeResult(argument.capture());
         // Second check uses the URL chosen by Random
-        assertPortal(monitor.isCaptivePortal());
+        assertPortal(argument.getValue());
         verify(mOtherFallbackConnection, times(1)).getResponseCode();
     }
 
@@ -222,7 +244,7 @@ public class NetworkMonitorTest {
         setStatus(mHttpConnection, 500);
         setStatus(mFallbackConnection, 404);
 
-        assertFailed(makeMonitor().isCaptivePortal());
+        assertFailed(makeDetectionProbe());
         verify(mFallbackConnection, times(1)).getResponseCode();
         verify(mOtherFallbackConnection, never()).getResponseCode();
     }
@@ -236,7 +258,7 @@ public class NetworkMonitorTest {
         setStatus(mHttpConnection, 500);
         setPortal302(mOtherFallbackConnection);
 
-        assertPortal(makeMonitor().isCaptivePortal());
+        assertPortal(makeDetectionProbe());
         verify(mOtherFallbackConnection, times(1)).getResponseCode();
         verify(mFallbackConnection, never()).getResponseCode();
     }
@@ -259,7 +281,7 @@ public class NetworkMonitorTest {
         set302(mOtherFallbackConnection, "https://www.google.com/test?q=3");
 
         // HTTPS failed, fallback spec did not see a portal -> inconclusive
-        assertFailed(makeMonitor().isCaptivePortal());
+        assertFailed(makeDetectionProbe());
         verify(mOtherFallbackConnection, times(1)).getResponseCode();
         verify(mFallbackConnection, never()).getResponseCode();
     }
@@ -269,7 +291,7 @@ public class NetworkMonitorTest {
         setupFallbackSpec();
         set302(mOtherFallbackConnection, "http://login.portal.example.com");
 
-        assertPortal(makeMonitor().isCaptivePortal());
+        assertPortal(makeDetectionProbe());
     }
 
     private void setFallbackUrl(String url) {
