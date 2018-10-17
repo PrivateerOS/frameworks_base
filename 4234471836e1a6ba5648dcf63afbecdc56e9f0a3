@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "15916e88_2927b7ab",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-10-17T02:19:13Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "362d683d_06a54b02",
+      "revId": "4234471836e1a6ba5648dcf63afbecdc56e9f0a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b314cbbe_397961b7",
         "filename": "core/java/android/net/INetdEventCallback.aidl",
         "patchSetId": 1
@@ -39,6 +57,30 @@
       "revId": "4234471836e1a6ba5648dcf63afbecdc56e9f0a3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "64f094ef_033091e8",
+        "filename": "core/java/android/net/INetdEventCallback.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-10-17T02:19:13Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "b314cbbe_397961b7",
+      "range": {
+        "startLine": 32,
+        "startChar": 49,
+        "endLine": 32,
+        "endChar": 62
+      },
+      "revId": "4234471836e1a6ba5648dcf63afbecdc56e9f0a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
