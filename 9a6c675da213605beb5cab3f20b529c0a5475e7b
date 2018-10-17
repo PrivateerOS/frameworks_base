@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7afb41c2_93fa40c0",
+        "filename": "telephony/java/android/telephony/ims/ImsExternalCallState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-10-17T17:54:08Z",
+      "side": 1,
+      "message": "Shouldn\u0027t we just store this as a String and do the conversion in getId?",
+      "range": {
+        "startLine": 74,
+        "startChar": 12,
+        "endLine": 74,
+        "endChar": 15
+      },
+      "revId": "9a6c675da213605beb5cab3f20b529c0a5475e7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
