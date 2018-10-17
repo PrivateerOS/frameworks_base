@@ -22,6 +22,30 @@
       "revId": "9a6c675da213605beb5cab3f20b529c0a5475e7b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a3bf619d_51ae2521",
+        "filename": "telephony/java/android/telephony/ims/ImsExternalCallState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-10-17T18:06:22Z",
+      "side": 1,
+      "message": "I\u0027d rather not do the calculation every time getId is called, so I just decided to keep it stored internally as a string... Eventually we can swap it to string internally.",
+      "parentUuid": "7afb41c2_93fa40c0",
+      "range": {
+        "startLine": 74,
+        "startChar": 12,
+        "endLine": 74,
+        "endChar": 15
+      },
+      "revId": "9a6c675da213605beb5cab3f20b529c0a5475e7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
