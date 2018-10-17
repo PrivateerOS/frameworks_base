@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0a8efea6_d6f849b6",
+        "filename": "telephony/java/android/telephony/ims/ImsExternalCallState.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-10-17T17:21:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "caae401a_3cff2737",
+      "range": {
+        "startLine": 109,
+        "startChar": 56,
+        "endLine": 110,
+        "endChar": 79
+      },
+      "revId": "373c35e7a267c99d8c4a776cc0aca06413af5fc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7fbf50fb_43a079b0",
         "filename": "telephony/java/android/telephony/ims/ImsExternalCallState.java",
         "patchSetId": 3
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "435ffd79_4b0e18ec",
+        "filename": "telephony/java/android/telephony/ims/ImsExternalCallState.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-10-17T17:21:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7fbf50fb_43a079b0",
+      "range": {
+        "startLine": 111,
+        "startChar": 0,
+        "endLine": 113,
+        "endChar": 94
+      },
+      "revId": "373c35e7a267c99d8c4a776cc0aca06413af5fc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b8a25202_f2f0f623",
         "filename": "telephony/java/android/telephony/ims/ImsExternalCallState.java",
         "patchSetId": 3
@@ -59,6 +107,30 @@
       "writtenOn": "2018-10-17T02:10:33Z",
       "side": 1,
       "message": "😧",
+      "range": {
+        "startLine": 221,
+        "startChar": 19,
+        "endLine": 221,
+        "endChar": 38
+      },
+      "revId": "373c35e7a267c99d8c4a776cc0aca06413af5fc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f8fff86_b5663f9f",
+        "filename": "telephony/java/android/telephony/ims/ImsExternalCallState.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-10-17T17:21:08Z",
+      "side": 1,
+      "message": "It is dark magic, i know, but we want to support strings as per the RFC... We will modify the maps later to track a String instead of an int.",
+      "parentUuid": "b8a25202_f2f0f623",
       "range": {
         "startLine": 221,
         "startChar": 19,
