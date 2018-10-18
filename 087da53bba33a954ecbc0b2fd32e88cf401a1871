@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "be409edb_0efacb0b",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1320,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-10-18T17:20:25Z",
+      "side": 1,
+      "message": "I think it\u0027s critical that this value never be null. Instead of checking null here, the CarrierConfig getter should default to some reasonable set of values. If we don\u0027t take that approach them getLevel() won\u0027t return sane values. Can we provide sane defaults to getLteRsrpThresholds? (we can copy them from the default carrier config?)",
+      "range": {
+        "startLine": 1320,
+        "startChar": 29,
+        "endLine": 1320,
+        "endChar": 37
+      },
+      "revId": "087da53bba33a954ecbc0b2fd32e88cf401a1871",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "79d83875_6d4eb8d3",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1326,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-10-18T17:20:25Z",
+      "side": 1,
+      "message": "same for WCDMA?",
+      "range": {
+        "startLine": 1326,
+        "startChar": 12,
+        "endLine": 1326,
+        "endChar": 31
+      },
+      "revId": "087da53bba33a954ecbc0b2fd32e88cf401a1871",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
