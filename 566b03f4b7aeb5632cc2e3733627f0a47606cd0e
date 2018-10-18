@@ -22,6 +22,53 @@
       "revId": "566b03f4b7aeb5632cc2e3733627f0a47606cd0e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d486944_0709693d",
+        "filename": "telephony/java/android/telephony/mbms/InternalDownloadProgressListener.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-10-18T23:50:41Z",
+      "side": 1,
+      "message": "+1 to this.. it makes the code non-trivially shorter and cleaner.",
+      "parentUuid": "0e16c670_3ee8e9e9",
+      "range": {
+        "startLine": 46,
+        "startChar": 20,
+        "endLine": 46,
+        "endChar": 51
+      },
+      "revId": "566b03f4b7aeb5632cc2e3733627f0a47606cd0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4d847b4f_45fb762c",
+        "filename": "telephony/java/android/telephony/mbms/InternalDownloadProgressListener.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-10-18T23:50:41Z",
+      "side": 1,
+      "message": "You can also make this implicit with a lambda, which further reduces the bulk of the code.",
+      "range": {
+        "startLine": 48,
+        "startChar": 29,
+        "endLine": 48,
+        "endChar": 46
+      },
+      "revId": "566b03f4b7aeb5632cc2e3733627f0a47606cd0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
