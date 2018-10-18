@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5dbcff90_167f9738",
+        "filename": "cmds/idmap2/idmap2/Lookup.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-10-18T07:12:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4eff0f70_90cb9345",
+      "range": {
+        "startLine": 62,
+        "startChar": 70,
+        "endLine": 62,
+        "endChar": 82
+      },
+      "revId": "f5a1e7f8db03a8d07aa7e0ef24f530c41c900182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1c19c975_c4802d07",
         "filename": "cmds/idmap2/idmap2/Lookup.cpp",
         "patchSetId": 8
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "852ca431_3ab6aadf",
+        "filename": "cmds/idmap2/idmap2/Lookup.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-10-18T07:12:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1c19c975_c4802d07",
+      "range": {
+        "startLine": 73,
+        "startChar": 2,
+        "endLine": 83,
+        "endChar": 0
+      },
+      "revId": "f5a1e7f8db03a8d07aa7e0ef24f530c41c900182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "344117be_6201ede5",
         "filename": "cmds/idmap2/libidmap2/BinaryStreamVisitor.cpp",
         "patchSetId": 8
@@ -59,6 +107,30 @@
       "writtenOn": "2018-10-15T23:42:25Z",
       "side": 1,
       "message": "Should we log/surface an error if the string is longer than 256? That would be helpful if this ever comes up as a problem.",
+      "range": {
+        "startLine": 39,
+        "startChar": 73,
+        "endLine": 39,
+        "endChar": 91
+      },
+      "revId": "f5a1e7f8db03a8d07aa7e0ef24f530c41c900182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "90404430_701240da",
+        "filename": "cmds/idmap2/libidmap2/BinaryStreamVisitor.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-10-18T07:12:24Z",
+      "side": 1,
+      "message": "If the string is longer than 256 we would already have failed when creating the IdmapHeader object. IdmapHeader objects are created in IdmapHeader::FromBinaryStream and Idmap::FromApkAssets.\n\nIdmapHeader::FromBinaryStream will error out if the string is too long (albeit with a generic \"failed to create idmap\" error); in Idmap::FromApkAssets I have mistakenly omitted to verify the string length. Will fix.\n\nWe should change the type of IdmapHeader::{target,overlay}_path_ from std::string to a new type, class IdmapString, that wraps some buffer, ensures that its length never exceeds kIdmapStringLength and that it is always null-terminated. This makes the constraints much more explicit. Also, by consolidating the constraint checks to the time of object creation the rest of the code can trust the data and use it without additional checks.",
+      "parentUuid": "344117be_6201ede5",
       "range": {
         "startLine": 39,
         "startChar": 73,
@@ -91,6 +163,30 @@
       "revId": "f5a1e7f8db03a8d07aa7e0ef24f530c41c900182",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a61048b5_3d553121",
+        "filename": "cmds/idmap2/libidmap2/BinaryStreamVisitor.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-10-18T07:12:24Z",
+      "side": 1,
+      "message": "Ooops!\n\nThis piece of code will no longer be needed when WriteString accepts an IdmapString instead of a std::string.",
+      "parentUuid": "ce3e26bb_6cce20e7",
+      "range": {
+        "startLine": 42,
+        "startChar": 5,
+        "endLine": 42,
+        "endChar": 23
+      },
+      "revId": "f5a1e7f8db03a8d07aa7e0ef24f530c41c900182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
