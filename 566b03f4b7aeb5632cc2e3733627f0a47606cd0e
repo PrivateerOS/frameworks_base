@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0e16c670_3ee8e9e9",
+        "filename": "telephony/java/android/telephony/mbms/InternalDownloadProgressListener.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-10-18T23:10:30Z",
+      "side": 1,
+      "message": "You can also use Binder.withCleanCallingIdentity(Runnable) if you would like to be extra fancy.",
+      "range": {
+        "startLine": 46,
+        "startChar": 20,
+        "endLine": 46,
+        "endChar": 51
+      },
+      "revId": "566b03f4b7aeb5632cc2e3733627f0a47606cd0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
