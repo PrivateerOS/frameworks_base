@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a9731f57_41f40502",
+        "filename": "core/java/android/hardware/radio/Utils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2018-10-23T19:12:46Z",
+      "side": 1,
+      "message": "nit: you know the size, specify the initial capacity so you don\u0027t do any unnecessary growing (or conversely have a HashSet that\u0027s larger than necessary)",
+      "revId": "a2dafb73ff5f74afb5fd43d6052412a750224823",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
