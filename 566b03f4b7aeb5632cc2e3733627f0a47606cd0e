@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "19ee0d6c_15ea0f8d",
+        "filename": "telephony/java/android/telephony/mbms/InternalDownloadProgressListener.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-10-24T23:21:37Z",
+      "side": 1,
+      "message": "I can\u0027t use lambdas because of a QC limitation, so the cleanup is probably limited given that the runnable in withCleanCallingIdentity is actually a subclass of Runnable.",
+      "parentUuid": "3d486944_0709693d",
+      "range": {
+        "startLine": 46,
+        "startChar": 20,
+        "endLine": 46,
+        "endChar": 51
+      },
+      "revId": "566b03f4b7aeb5632cc2e3733627f0a47606cd0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "4d847b4f_45fb762c",
         "filename": "telephony/java/android/telephony/mbms/InternalDownloadProgressListener.java",
         "patchSetId": 1
