@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "bcdd8c51_6b0d7e2b",
+        "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-10-24T07:41:30Z",
+      "side": 1,
+      "message": "After looking into this, to verify this we\u0027ll need to change the interface of WatchlistLoggingHandler.asyncNetworkEvent to pass parameters we need.\nHowever the test is mainly focus on NetworkWatchlistService, it does not use these additional parameters at all, so we think it is inappropriate to do it here.\nInstead, we could add a follow-up commit to check onDnsEvent callback in NetdEventListenerServiceTest.java (which doesn\u0027t check any callback at all currently).\nIs that ok?",
+      "parentUuid": "836a16f1_d4919787",
+      "range": {
+        "startLine": 184,
+        "startChar": 60,
+        "endLine": 184,
+        "endChar": 61
+      },
+      "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b30a38a5_76436915",
         "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
         "patchSetId": 2
@@ -93,6 +117,30 @@
       "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "54acd8fc_27b4f3d4",
+        "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-10-24T07:41:30Z",
+      "side": 1,
+      "message": "Please refer to above comment.",
+      "parentUuid": "1460c75e_8e82fd17",
+      "range": {
+        "startLine": 214,
+        "startChar": 0,
+        "endLine": 217,
+        "endChar": 44
+      },
+      "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
