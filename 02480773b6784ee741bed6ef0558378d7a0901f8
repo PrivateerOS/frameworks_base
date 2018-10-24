@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b3b75783_a4180b6d",
+        "filename": "core/java/android/net/INetdEventCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-10-24T11:11:36Z",
+      "side": 1,
+      "message": "Hmm, it seems you point out a real problem we missed here.\nAfter discuss with yumike@, returnCode will vary based on different event type.\ne.g. for gethostbyname() or getaddrinfo(), the returnCode\u003d1 has different meaning.\nSo for this change, we\u0027ll need to pass the eventType to upper layer. \nAlthough we have no intention of using it for now.\n\n@Bernie, is that ok?\nOr is it possible to unify returnCode into one list?\n\n/*\n* Error return codes from gethostbyname() and gethostbyaddr()\n* (left in h_errno).\n*/\n\n#define\tNETDB_INTERNAL\t-1\t/* see errno */\n#define\tNETDB_SUCCESS\t0\t/* no problem */\n#define\tHOST_NOT_FOUND\t1 /* Authoritative Answer Host not found */\n#define\tTRY_AGAIN\t2 /* Non-Authoritative Host not found, or SERVERFAIL */\n#define\tNO_RECOVERY\t3 /* Non recoverable errors, FORMERR, REFUSED, NOTIMP */\n#define\tNO_DATA\t4 /* Valid name, no data record of requested type */\n#define\tNO_ADDRESS\tNO_DATA\t/* no address, look for MX record */\n\n/*\n* Error return codes from getaddrinfo()\n*/\n#define\tEAI_ADDRFAMILY\t1\t/* address family for hostname not supported */\n#define\tEAI_AGAIN\t2\t/* temporary failure in name resolution */\n#define\tEAI_BADFLAGS\t3\t/* invalid value for ai_flags */\n#define\tEAI_FAIL\t4\t/* non-recoverable failure in name resolution */\n#define\tEAI_FAMILY\t5\t/* ai_family not supported */\n#define\tEAI_MEMORY\t6\t/* memory allocation failure */\n#define\tEAI_NODATA\t7\t/* no address associated with hostname */\n#define\tEAI_NONAME\t8\t/* hostname nor servname provided, or not known */\n#define\tEAI_SERVICE\t9\t/* servname not supported for ai_socktype */\n#define\tEAI_SOCKTYPE\t10\t/* ai_socktype not supported */\n#define\tEAI_SYSTEM\t11\t/* system error returned in errno */\n#define\tEAI_BADHINTS\t12\t/* invalid value for hints */\n#define\tEAI_PROTOCOL\t13\t/* resolved protocol is unknown */\n#define\tEAI_OVERFLOW\t14\t/* argument buffer overflow */\n#define\tEAI_MAX\t15",
+      "parentUuid": "dfce3115_e454beb9",
+      "range": {
+        "startLine": 32,
+        "startChar": 14,
+        "endLine": 32,
+        "endChar": 24
+      },
+      "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "157d8bd2_6e6ee850",
         "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3da960b9_87c7d52e",
+        "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-10-24T11:11:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "157d8bd2_6e6ee850",
+      "range": {
+        "startLine": 54,
+        "startChar": 30,
+        "endLine": 54,
+        "endChar": 37
+      },
+      "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
