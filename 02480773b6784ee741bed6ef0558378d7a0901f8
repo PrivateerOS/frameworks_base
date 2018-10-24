@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "167a7b37_2883a2a5",
+        "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2018-10-24T09:10:38Z",
+      "side": 1,
+      "message": "Sounds good, thanks for looking into it.\n\nIt\u0027s very worrying that nothing is testing onDnsEvent() currently because recently one of my changes broke returnCode to be always 0, and nobody noticed for weeks.\n\nWould you be able to address this in a followup change?\n\n(this change is ok as is, confirming my +1)",
+      "parentUuid": "bcdd8c51_6b0d7e2b",
+      "range": {
+        "startLine": 184,
+        "startChar": 60,
+        "endLine": 184,
+        "endChar": 61
+      },
+      "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b30a38a5_76436915",
         "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
         "patchSetId": 2
