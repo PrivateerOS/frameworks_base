@@ -4000,7 +4000,7 @@ public class ConnectivityServiceTest {
         final String[] TLS_SERVERS = new String[]{ TLS_SERVER6 };
         final Handler h = mCellNetworkAgent.getWrappedNetworkMonitor().connectivityHandler;
         h.sendMessage(h.obtainMessage(
-                NetworkMonitor.EVENT_PRIVATE_DNS_CONFIG_RESOLVED, 0,
+                ConnectivityConstants.EVENT_PRIVATE_DNS_CONFIG_RESOLVED, 0,
                 mCellNetworkAgent.getNetwork().netId,
                 new DnsManager.PrivateDnsConfig(TLS_SPECIFIER, TLS_IPS)));
         waitForIdle();
