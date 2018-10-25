@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "29afc205_b303edb3",
+        "filename": "core/java/android/net/INetdEventCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-10-25T05:51:19Z",
+      "side": 1,
+      "message": "Does it even make sense to include the returnCode in the event without the event type? If the returnCode cannot be interpreted without knowing the event type, then how is it useful?",
+      "parentUuid": "b3b75783_a4180b6d",
+      "range": {
+        "startLine": 32,
+        "startChar": 14,
+        "endLine": 32,
+        "endChar": 24
+      },
+      "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "157d8bd2_6e6ee850",
         "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
         "patchSetId": 2
