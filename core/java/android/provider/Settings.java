@@ -7299,6 +7299,15 @@ public final class Settings {
         public static final String DIALER_DEFAULT_APPLICATION = "dialer_default_application";
 
         /**
+         * Specifies the component name currently configured to be the default call screening
+         * application
+         * @hide
+         */
+        @UnsupportedAppUsage
+        public static final String CALL_SCREENING_DEFAULT_APPLICATION =
+                "call_screening_default_application";
+
+        /**
          * Specifies the package name currently configured to be the default application to perform
          * the user-defined call redirection service with Telecom.
          * @hide
