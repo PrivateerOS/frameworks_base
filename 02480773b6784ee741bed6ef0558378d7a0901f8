@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "d80b4172_5c7f742e",
+        "filename": "core/java/android/net/INetdEventCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-25T06:48:41Z",
+      "side": 1,
+      "message": "I think the right thing to do is to pass the event type as an additional argument. That will let the caller figure out what the error code means.\nEven if we managed to have disjoint error codes for the various event types, it would be difficult for the caller to distinguish - presumably we\u0027d have to have a function deducing the event type from the error, maybe one for native and one for Java that we\u0027d have to keep the code in sync somehow.",
+      "parentUuid": "29afc205_b303edb3",
+      "range": {
+        "startLine": 32,
+        "startChar": 14,
+        "endLine": 32,
+        "endChar": 24
+      },
+      "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "157d8bd2_6e6ee850",
         "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
         "patchSetId": 2
