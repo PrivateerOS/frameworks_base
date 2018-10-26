@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "5a77f333_0ca14885",
+        "filename": "core/java/android/net/INetdEventCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-10-26T10:28:29Z",
+      "side": 1,
+      "message": "After some offline discussion, it seems that we still need some time to unify the error code and make a copy in java.\nso about this commit, how about we just\n1. add eventType parameter\n2. add comment that says please refer to corresponding section of bionic/libc/include/netdb.h\n\nand after the error code is unified and exported to java, then we can modify comments to refer to the error code constant class at that time.",
+      "parentUuid": "d80b4172_5c7f742e",
+      "range": {
+        "startLine": 32,
+        "startChar": 14,
+        "endLine": 32,
+        "endChar": 24
+      },
+      "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "157d8bd2_6e6ee850",
         "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
         "patchSetId": 2
