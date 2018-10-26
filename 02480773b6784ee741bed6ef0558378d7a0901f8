@@ -121,6 +121,30 @@
     },
     {
       "key": {
+        "uuid": "5f687265_642d7874",
+        "filename": "core/java/android/net/INetdEventCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-26T12:03:03Z",
+      "side": 1,
+      "message": "Yes I think that\u0027s fine. Please do reference all relevant error code lists so that someone reading this knows all the places they have to look into.\n\n+codewiz@\nBernie, what about the code path ? Will bionic/ still be the right place to look this up when the move is finished ?",
+      "parentUuid": "5a77f333_0ca14885",
+      "range": {
+        "startLine": 32,
+        "startChar": 14,
+        "endLine": 32,
+        "endChar": 24
+      },
+      "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "157d8bd2_6e6ee850",
         "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
         "patchSetId": 2
