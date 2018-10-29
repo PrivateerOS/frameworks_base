@@ -145,6 +145,30 @@
     },
     {
       "key": {
+        "uuid": "8e0bb589_a1d3486b",
+        "filename": "core/java/android/net/INetdEventCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2018-10-29T03:53:31Z",
+      "side": 1,
+      "message": "The errors will be generated from the code that lives in system/netd/resolv/, but the definitions will stay in bionic (as long as we\u0027re still using the POSIX EAI_xxx return codes).\n\nThe plan is to use the EAI_xxx return codes for all three calls proxied by netd (gethostbyname(), gethostbyaddr() and getaddrinfo()). This will reduce the confusion and make monitoring more useful.\n\nCurrently, monitoring flattens the error code to a single success/error bit: \n\nhttps://cs.corp.google.com/aosp-master/frameworks/base/core/java/android/net/metrics/DnsEvent.java?q\u003ddnsevent.java\u0026sq\u003dpackage:aosp-master\u0026dr\u0026l\u003d62\n\nEven if mixing different error spaces seems wrong, in practice it works because both use 0 as success. Let\u0027s just document the current limitation of returnCode until when we have time to unify the error codes and possibly also redefine them to make DNS metrics more useful.",
+      "parentUuid": "5f687265_642d7874",
+      "range": {
+        "startLine": 32,
+        "startChar": 14,
+        "endLine": 32,
+        "endChar": 24
+      },
+      "revId": "02480773b6784ee741bed6ef0558378d7a0901f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "157d8bd2_6e6ee850",
         "filename": "services/tests/servicestests/src/com/android/server/net/watchlist/NetworkWatchlistServiceTests.java",
         "patchSetId": 2
