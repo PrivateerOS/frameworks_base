@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "829e057b_e9681cc2",
+        "filename": "core/java/android/net/INetdEventCallback.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-30T07:06:20Z",
+      "side": 1,
+      "message": "s/varies/vary",
+      "range": {
+        "startLine": 33,
+        "startChar": 60,
+        "endLine": 33,
+        "endChar": 66
+      },
+      "revId": "60e16efe4229f4869711e40295a88401c3e88d77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
