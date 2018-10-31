@@ -127,6 +127,7 @@ static jboolean com_android_server_ApfTest_compareBpfApf(JNIEnv* env, jclass, js
     ScopedPcap bpf_pcap(pcap_fopen_offline(bpf_fp.get(), pcap_error));
     if (bpf_pcap.get() == NULL) {
         throwException(env, "pcap_fopen_offline failed: " + std::string(pcap_error));
+        env->ReleaseByteArrayElements(japf_program, (jbyte*)apf_program, JNI_ABORT);
         return false;
     }
 
@@ -135,6 +136,7 @@ static jboolean com_android_server_ApfTest_compareBpfApf(JNIEnv* env, jclass, js
     ScopedPcap apf_pcap(pcap_fopen_offline(apf_fp.get(), pcap_error));
     if (apf_pcap.get() == NULL) {
         throwException(env, "pcap_fopen_offline failed: " + std::string(pcap_error));
+        env->ReleaseByteArrayElements(japf_program, (jbyte*)apf_program, JNI_ABORT);
         return false;
     }
 
@@ -142,12 +144,14 @@ static jboolean com_android_server_ApfTest_compareBpfApf(JNIEnv* env, jclass, js
     bpf_program bpf;
     if (pcap_compile(bpf_pcap.get(), &bpf, filter.c_str(), 0, PCAP_NETMASK_UNKNOWN)) {
         throwException(env, "pcap_compile failed");
+        env->ReleaseByteArrayElements(japf_program, (jbyte*)apf_program, JNI_ABORT);
         return false;
     }
 
     // Install BPF filter on bpf_pcap
     if (pcap_setfilter(bpf_pcap.get(), &bpf)) {
         throwException(env, "pcap_setfilter failed");
+        env->ReleaseByteArrayElements(japf_program, (jbyte*)apf_program, JNI_ABORT);
         return false;
     }
 
@@ -167,14 +171,67 @@ static jboolean com_android_server_ApfTest_compareBpfApf(JNIEnv* env, jclass, js
         // Make sure both filters matched the same packet.
         if (apf_packet == NULL && bpf_packet == NULL)
              break;
-        if (apf_packet == NULL || bpf_packet == NULL)
-             return false;
+        if (apf_packet == NULL || bpf_packet == NULL) {
+            env->ReleaseByteArrayElements(japf_program, (jbyte*)apf_program, JNI_ABORT);
+            return false;
+        }
         if (apf_header.len != bpf_header.len ||
                 apf_header.ts.tv_sec != bpf_header.ts.tv_sec ||
                 apf_header.ts.tv_usec != bpf_header.ts.tv_usec ||
-                memcmp(apf_packet, bpf_packet, apf_header.len))
+                memcmp(apf_packet, bpf_packet, apf_header.len)) {
+            env->ReleaseByteArrayElements(japf_program, (jbyte*)apf_program, JNI_ABORT);
             return false;
+        }
     }
+    env->ReleaseByteArrayElements(japf_program, (jbyte*)apf_program, JNI_ABORT);
+    return true;
+}
+
+static jboolean com_android_server_ApfTest_dropsAllPackets(JNIEnv* env, jclass, jbyteArray jprogram,
+                                                          jbyteArray jdata, jstring jpcap_filename) {
+    ScopedUtfChars pcap_filename(env, jpcap_filename);
+    uint8_t* apf_program = (uint8_t*)env->GetByteArrayElements(jprogram, NULL);
+    uint32_t apf_program_len = env->GetArrayLength(jprogram);
+    uint8_t* data_raw = (uint8_t*)(jdata ? env->GetByteArrayElements(jdata, nullptr) : nullptr);
+    uint32_t data_len = jdata ? env->GetArrayLength(jdata) : 0;
+    pcap_pkthdr apf_header;
+    const uint8_t* apf_packet;
+    char pcap_error[PCAP_ERRBUF_SIZE];
+
+    // Merge program and data into a single buffer.
+    uint8_t* program_and_data = (uint8_t*)malloc(apf_program_len + data_len);
+    memcpy(program_and_data, apf_program, apf_program_len);
+    memcpy(program_and_data + apf_program_len, data_raw, data_len);
+
+    // Open pcap file
+    ScopedFILE apf_fp(fopen(pcap_filename.c_str(), "rb"));
+    ScopedPcap apf_pcap(pcap_fopen_offline(apf_fp.get(), pcap_error));
+
+    if (apf_pcap.get() == NULL) {
+        throwException(env, "pcap_fopen_offline failed: " + std::string(pcap_error));
+        env->ReleaseByteArrayElements(jprogram, (jbyte*)apf_program, JNI_ABORT);
+        env->ReleaseByteArrayElements(jdata, (jbyte*)data_raw, JNI_ABORT);
+        free(program_and_data);
+        return false;
+    }
+
+    while ((apf_packet = pcap_next(apf_pcap.get(), &apf_header)) != NULL) {
+        int result = accept_packet(program_and_data, apf_program_len, apf_program_len + data_len,
+                                   apf_packet, apf_header.len, 0);
+
+        // return false once packet passes the filter
+        if (result) {
+            memcpy(data_raw, program_and_data + apf_program_len, data_len);
+            env->ReleaseByteArrayElements(jprogram, (jbyte*)apf_program, JNI_ABORT);
+            env->ReleaseByteArrayElements(jdata, (jbyte*)data_raw, 0);
+            free(program_and_data);
+            return false;
+         }
+    }
+
+    env->ReleaseByteArrayElements(jdata, (jbyte*)data_raw, JNI_ABORT);
+    env->ReleaseByteArrayElements(jprogram, (jbyte*)apf_program, JNI_COMMIT);
+    free(program_and_data);
     return true;
 }
 
@@ -192,6 +249,8 @@ extern "C" jint JNI_OnLoad(JavaVM* vm, void*) {
                     (void*)com_android_server_ApfTest_compileToBpf },
             { "compareBpfApf", "(Ljava/lang/String;Ljava/lang/String;[B)Z",
                     (void*)com_android_server_ApfTest_compareBpfApf },
+            { "dropsAllPackets", "([B[BLjava/lang/String;)Z",
+                    (void*)com_android_server_ApfTest_dropsAllPackets },
     };
 
     jniRegisterNativeMethods(env, "android/net/apf/ApfTest",
