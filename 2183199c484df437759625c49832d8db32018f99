@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2a3bb0cd_7fbf920f",
+        "filename": "packages/SystemUI/src/com/android/systemui/pip/tv/PipManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 776,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2018-10-31T22:16:41Z",
+      "side": 1,
+      "message": "Should the call to update the media controller also be called when re-registering for the new user?  If so, you can remove move updateMediaController above and move it into this method.",
+      "revId": "2183199c484df437759625c49832d8db32018f99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
