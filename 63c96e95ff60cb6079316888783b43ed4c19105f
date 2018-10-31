@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "634c2644_6707ea3c",
+        "filename": "startop/view_compiler/dex_builder_test/src/android/startop/test/DexBuilderTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2018-10-31T23:58:25Z",
+      "side": 1,
+      "message": "I think \u0027klass\u0027 is the slightly preferred spelling in Android.  CodeSearch turns up 4243 results for \u0027clazz\u0027 and 5480 results for \u0027klass\u0027.",
+      "revId": "63c96e95ff60cb6079316888783b43ed4c19105f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
