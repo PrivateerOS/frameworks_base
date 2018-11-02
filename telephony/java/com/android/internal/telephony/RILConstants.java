@@ -256,6 +256,11 @@ public interface RILConstants {
     public static final int DATA_PROFILE_OEM_BASE  = 1000;
     public static final int DATA_PROFILE_INVALID   = 0xFFFFFFFF;
 
+    /** RILhealth constants */
+    int RIL_HEALTH_NORMAL = 0x00;
+    int RIL_HEALTH_STUCK  = 0x01;
+    int RIL_HEALTH_CONSTANT_SYSTEM_ERR = 0x02;
+
     /**
      * The request/response/unsol message IDs below match RIL.h through Android O-MR1.
      *
