@@ -34,6 +34,24 @@
       "revId": "63c96e95ff60cb6079316888783b43ed4c19105f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b929a883_db7c61ed",
+        "filename": "startop/view_compiler/dex_builder_test/src/android/startop/test/DexBuilderTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2018-11-02T00:07:26Z",
+      "side": 1,
+      "message": "Not similar enough. Using this website (http://unicode.org/cldr/utility/confusables.jsp?a\u003dfast+forward+labs\u0026r\u003dNone) I think the answer is clearly to use U+0455, CYRILLIC SMALL LETTER DZE.",
+      "parentUuid": "1b828dcf_9de648d4",
+      "revId": "63c96e95ff60cb6079316888783b43ed4c19105f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
