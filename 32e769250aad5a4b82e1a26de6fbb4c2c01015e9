@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d60a3d52_5b52cf97",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerShellCommand.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2073,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2018-11-02T08:10:43Z",
+      "side": 1,
+      "message": "Same comment as the one on the other cl. Could you please update this to\nArrays.sort(features, (o1, o2) -\u003e {\n    if (o1.name \u003d\u003d o2.name) return 0;\n    if (o1.name \u003d\u003d null) return -1;\n    if (o2.name \u003d\u003d null) return 1;\n    return o1.name.compareTo(o2.name);\n});",
+      "range": {
+        "startLine": 2072,
+        "startChar": 8,
+        "endLine": 2073,
+        "endChar": 119
+      },
+      "revId": "32e769250aad5a4b82e1a26de6fbb4c2c01015e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
