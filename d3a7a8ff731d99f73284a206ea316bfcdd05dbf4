@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "370d03d2_7122d204",
+        "filename": "services/core/java/com/android/server/pm/dex/DexManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2018-11-03T02:59:36Z",
+      "side": 1,
+      "message": "Since you add extra debug log change this to:\n\n    private static final boolean DEBUG \u003d Log.isLoggable(TAG, Log.DEBUG);",
+      "range": {
+        "startLine": 77,
+        "startChar": 4,
+        "endLine": 77,
+        "endChar": 47
+      },
+      "revId": "d3a7a8ff731d99f73284a206ea316bfcdd05dbf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d1eb2f6d_b125b5bd",
+        "filename": "services/core/java/com/android/server/pm/dex/DexManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2018-11-03T02:59:36Z",
+      "side": 1,
+      "message": "append classLoadersNames as well.",
+      "range": {
+        "startLine": 199,
+        "startChar": 82,
+        "endLine": 199,
+        "endChar": 88
+      },
+      "revId": "d3a7a8ff731d99f73284a206ea316bfcdd05dbf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0c3a5d81_f0d11644",
+        "filename": "services/core/java/com/android/server/pm/dex/PackageDexUsage.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 809,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2018-11-03T02:59:36Z",
+      "side": 1,
+      "message": "line too long.",
+      "range": {
+        "startLine": 809,
+        "startChar": 100,
+        "endLine": 809,
+        "endChar": 103
+      },
+      "revId": "d3a7a8ff731d99f73284a206ea316bfcdd05dbf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
