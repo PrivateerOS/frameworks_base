@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "10566c14_90b49227",
+        "filename": "telephony/java/android/telephony/ims/ImsCallProfile.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 531,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-11-05T18:25:42Z",
+      "side": 1,
+      "message": "nit: @CallRestrictCause",
+      "range": {
+        "startLine": 531,
+        "startChar": 10,
+        "endLine": 531,
+        "endChar": 12
+      },
+      "revId": "1c650e40f6b227321ab99e4a246b32b96be90445",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
