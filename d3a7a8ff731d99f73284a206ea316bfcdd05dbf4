@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9e6cf870_29f15986",
+        "filename": "services/core/java/com/android/server/pm/dex/DexManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1060831
+      },
+      "writtenOn": "2018-11-05T14:09:19Z",
+      "side": 1,
+      "message": "Done\n(But given it\u0027s a constant and I suspect initialised fairly early, how can it be set true?)",
+      "parentUuid": "370d03d2_7122d204",
+      "range": {
+        "startLine": 77,
+        "startChar": 4,
+        "endLine": 77,
+        "endChar": 47
+      },
+      "revId": "d3a7a8ff731d99f73284a206ea316bfcdd05dbf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d1eb2f6d_b125b5bd",
         "filename": "services/core/java/com/android/server/pm/dex/DexManager.java",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "8823daa2_36145161",
+        "filename": "services/core/java/com/android/server/pm/dex/DexManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1060831
+      },
+      "writtenOn": "2018-11-05T14:09:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d1eb2f6d_b125b5bd",
+      "range": {
+        "startLine": 199,
+        "startChar": 82,
+        "endLine": 199,
+        "endChar": 88
+      },
+      "revId": "d3a7a8ff731d99f73284a206ea316bfcdd05dbf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0c3a5d81_f0d11644",
         "filename": "services/core/java/com/android/server/pm/dex/PackageDexUsage.java",
         "patchSetId": 1
@@ -68,6 +116,30 @@
       "revId": "d3a7a8ff731d99f73284a206ea316bfcdd05dbf4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5759fdac_447540ca",
+        "filename": "services/core/java/com/android/server/pm/dex/PackageDexUsage.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 809,
+      "author": {
+        "id": 1060831
+      },
+      "writtenOn": "2018-11-05T14:09:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c3a5d81_f0d11644",
+      "range": {
+        "startLine": 809,
+        "startChar": 100,
+        "endLine": 809,
+        "endChar": 103
+      },
+      "revId": "d3a7a8ff731d99f73284a206ea316bfcdd05dbf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
