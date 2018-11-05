@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "4c03bd34_3ec990fb",
+        "filename": "services/core/java/com/android/server/pm/dex/DexManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2018-11-05T21:59:02Z",
+      "side": 1,
+      "message": "Check the docs for  Log.isLoggable.\n\nYou can enable them with:\nadb shell stop\nadb shell setprop log.tag.DexManager DEBUG\nadb shell start",
+      "parentUuid": "9e6cf870_29f15986",
+      "range": {
+        "startLine": 77,
+        "startChar": 4,
+        "endLine": 77,
+        "endChar": 47
+      },
+      "revId": "d3a7a8ff731d99f73284a206ea316bfcdd05dbf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d1eb2f6d_b125b5bd",
         "filename": "services/core/java/com/android/server/pm/dex/DexManager.java",
         "patchSetId": 1
