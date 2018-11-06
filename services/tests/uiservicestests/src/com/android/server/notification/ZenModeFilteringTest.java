@@ -70,7 +70,8 @@ public class ZenModeFilteringTest extends UiServiceTestCase {
 
     private NotificationRecord getNotificationRecord(NotificationChannel c) {
         StatusBarNotification sbn = mock(StatusBarNotification.class);
-        when(sbn.getNotification()).thenReturn(mock(Notification.class));
+        Notification notif = mock(Notification.class);
+        when(sbn.getNotification()).thenReturn(notif);
         return new NotificationRecord(mContext, sbn, c);
     }
 
@@ -172,3 +173,4 @@ public class ZenModeFilteringTest extends UiServiceTestCase {
         assertFalse(mZenModeFiltering.shouldIntercept(ZEN_MODE_OFF, config, r));
     }
 }
+
