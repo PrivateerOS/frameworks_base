@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "538af89c_fd9cbd78",
+        "filename": "services/core/java/com/android/server/pm/dex/DexManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1060831
+      },
+      "writtenOn": "2018-11-06T08:58:54Z",
+      "side": 1,
+      "message": "Thanks!",
+      "parentUuid": "4c03bd34_3ec990fb",
+      "range": {
+        "startLine": 77,
+        "startChar": 4,
+        "endLine": 77,
+        "endChar": 47
+      },
+      "revId": "d3a7a8ff731d99f73284a206ea316bfcdd05dbf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d1eb2f6d_b125b5bd",
         "filename": "services/core/java/com/android/server/pm/dex/DexManager.java",
         "patchSetId": 1
