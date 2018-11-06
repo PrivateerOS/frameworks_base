@@ -16,6 +16,24 @@
       "revId": "2183199c484df437759625c49832d8db32018f99",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7297f902_7ac4d9d0",
+        "filename": "packages/SystemUI/src/com/android/systemui/pip/tv/PipManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 776,
+      "author": {
+        "id": 1238642
+      },
+      "writtenOn": "2018-11-06T05:37:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2a3bb0cd_7fbf920f",
+      "revId": "2183199c484df437759625c49832d8db32018f99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
