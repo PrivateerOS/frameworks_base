@@ -181,6 +181,13 @@ public final class NotificationRecord {
         mTargetSdkVersion = LocalServices.getService(PackageManagerInternal.class)
                 .getPackageTargetSdkVersion(sbn.getPackageName());
         mAm = ActivityManager.getService();
+        try {
+        Log.e("MOCK", sbn.getClass().toString());
+        Log.e("MOCK", "Directly: " + sbn.getNotification());
+        Log.e("MOCK", "Through reflection: " + sbn.getClass().getDeclaredMethod("getNotification").invoke(sbn));
+        } catch (Throwable e) {
+            Log.e("MOCK", e.getMessage());
+        }
         mOriginalFlags = sbn.getNotification().flags;
         mRankingTimeMs = calculateRankingTimeMs(0L);
         mCreationTimeMs = sbn.getPostTime();
