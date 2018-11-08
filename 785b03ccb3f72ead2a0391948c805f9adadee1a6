@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2f2694ad_d2fc8470",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2018-11-08T20:46:44Z",
+      "side": 1,
+      "message": "Could you add a test stanza here describing how this change has been tested (for e.g., see https://android-review.googlesource.com/c/platform/platform_testing/+/812813, https://android-review.googlesource.com/c/platform/bootable/recovery/+/817347)",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 52
+      },
+      "revId": "785b03ccb3f72ead2a0391948c805f9adadee1a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
