@@ -145,6 +145,11 @@ class ZygoteConnection {
 
         parsedArgs = new Arguments(args);
 
+        if (parsedArgs.blastulasToFork >= 0) {
+            Zygote.forkBlastulas(parsedArgs.blastulasToFork);
+            return null;
+        }
+
         if (parsedArgs.abiListQuery) {
             handleAbiListQuery();
             return null;
@@ -502,6 +507,12 @@ class ZygoteConnection {
         int hiddenApiAccessLogSampleRate = -1;
 
         /**
+         * TODO (chriswailes): Add documentation
+         */
+
+        int blastulasToFork = -1;
+
+        /**
          * Constructs instance and parses args
          * @param args zygote command-line args
          * @throws IllegalArgumentException
@@ -531,6 +542,14 @@ class ZygoteConnection {
                 if (arg.equals("--")) {
                     curArg++;
                     break;
+                } else if (arg.startsWith("--fork-blastulas=")) {
+                    if (blastulasToFork != -1) {
+                        throw new IllegalArgumentException(
+                                "Duplicate fork-blastulas arg specified.");
+                    }
+
+                    blastulasToFork = Integer.parseInt(arg.substring(arg.indexOf('=') + 1));
+                    expectRuntimeArgs = false;
                 } else if (arg.startsWith("--setuid=")) {
                     if (uidSpecified) {
                         throw new IllegalArgumentException(

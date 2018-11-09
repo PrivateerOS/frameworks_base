@@ -521,6 +521,14 @@ public class Process {
     }
 
     /**
+     * TODO (chriswailes): Add documentation
+     * @hide
+     */
+    public static final void forkBlastulas(int numToFork) {
+        zygoteProcess.forkBlastulas(numToFork);
+    }
+
+    /**
      * Returns elapsed milliseconds of the time this process has run.
      * @return  Returns the number of milliseconds this process has return.
      */

@@ -241,6 +241,39 @@ public class ZygoteProcess {
         }
     }
 
+    /**
+     * TODO (chriswailes): Add documentation
+     * TODO (chriswailes): Add a parameter to specify if we want to fork the primary or secondary
+     *                     Zygote.
+     */
+    public final void forkBlastulas(int numToFork) {
+        synchronized (mLock) {
+            try {
+                ArrayList<String> argsForZygote = new ArrayList<String>();
+                argsForZygote.add("--fork-blastulas=" + numToFork);
+
+                ZygoteState zygoteState = openZygoteSocketIfNeeded("arm64-v8a");
+
+                final BufferedWriter writer = zygoteState.writer;
+
+                writer.write(Integer.toString(argsForZygote.size()));
+                writer.newLine();
+
+                for (int i = 0; i < argsForZygote.size(); i++) {
+                    String arg = argsForZygote.get(i);
+                    writer.write(arg);
+                    writer.newLine();
+                }
+
+                writer.flush();
+            } catch (Exception ex) {
+                Log.e(LOG_TAG, "Failed to call the fork-blastula method: " + ex.getMessage());
+                throw new RuntimeException(
+                    "Failed to call the fork-blastula method: " + ex.getMessage());
+            }
+        }
+    }
+
     /** retry interval for opening a zygote socket */
     static final int ZYGOTE_RETRY_MILLIS = 500;
 

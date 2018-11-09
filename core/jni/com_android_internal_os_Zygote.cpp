@@ -1042,6 +1042,10 @@ static void com_android_internal_os_Zygote_nativeUnmountStorageOnInit(JNIEnv* en
     UnmountTree("/storage");
 }
 
+static void com_android_internal_os_Zygote_nativeForkBlastulas(JNIEnv* env, jclass, jint num_to_fork) {
+  ALOGI("Zygote - Received a request to fork %d blastulas", num_to_fork);
+}
+
 static const JNINativeMethod gMethods[] = {
     { "nativeSecurityInit", "()V",
       (void *) com_android_internal_os_Zygote_nativeSecurityInit },
@@ -1055,7 +1059,9 @@ static const JNINativeMethod gMethods[] = {
     { "nativeUnmountStorageOnInit", "()V",
       (void *) com_android_internal_os_Zygote_nativeUnmountStorageOnInit },
     { "nativePreApplicationInit", "()V",
-      (void *) com_android_internal_os_Zygote_nativePreApplicationInit }
+      (void *) com_android_internal_os_Zygote_nativePreApplicationInit },
+    { "nativeForkBlastulas", "(I)V",
+      (void *) com_android_internal_os_Zygote_nativeForkBlastulas }
 };
 
 int register_com_android_internal_os_Zygote(JNIEnv* env) {

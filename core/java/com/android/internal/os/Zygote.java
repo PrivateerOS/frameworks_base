@@ -211,6 +211,16 @@ public final class Zygote {
      */
     native protected static void nativeUnmountStorageOnInit();
 
+    /**
+     * TODO (chriswailes): Add documentation
+     */
+
+    public static void forkBlastulas(int numToFork) {
+        nativeForkBlastulas(numToFork);
+    }
+
+    native protected static void nativeForkBlastulas(int numToFork);
+
     private static void callPostForkSystemServerHooks() {
         // SystemServer specific post fork hooks run before child post fork hooks.
         VM_HOOKS.postForkSystemServer();
