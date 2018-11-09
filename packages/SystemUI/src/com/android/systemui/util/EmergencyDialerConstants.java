@@ -35,4 +35,7 @@ public class EmergencyDialerConstants {
     public static final int ENTRY_TYPE_UNKNOWN = 0;
     public static final int ENTRY_TYPE_LOCKSCREEN_BUTTON = 1;
     public static final int ENTRY_TYPE_POWER_MENU = 2;
+
+    /** Intent extra used to indicate whether to show the emergency shortcuts */
+    public static final String EXTRA_SHOW_EMERGENCY_SHORTCUTS = "show_emergency_shortcuts";
 }

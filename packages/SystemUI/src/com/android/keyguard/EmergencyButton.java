@@ -54,7 +54,8 @@ public class EmergencyButton extends Button {
                     | Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS
                     | Intent.FLAG_ACTIVITY_CLEAR_TOP)
             .putExtra(EmergencyDialerConstants.EXTRA_ENTRY_TYPE,
-                    EmergencyDialerConstants.ENTRY_TYPE_LOCKSCREEN_BUTTON);
+                    EmergencyDialerConstants.ENTRY_TYPE_LOCKSCREEN_BUTTON)
+            .putExtra(EmergencyDialerConstants.EXTRA_SHOW_EMERGENCY_SHORTCUTS, false);
 
     private static final String LOG_TAG = "EmergencyButton";
     private final EmergencyAffordanceManager mEmergencyAffordanceManager;
