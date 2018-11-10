@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6d449d25_17f52418",
+        "filename": "telephony/java/android/telephony/ims/ImsMmTelManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-11-10T02:00:48Z",
+      "side": 1,
+      "message": "This doesn\u0027t address the 3rd and 5th MMTel capabilities - SMS and UT. It would be good to outline exactly what this does and doesn\u0027t control. AFAIK this means:\n1) VoLTE is enabled, ViLTE is unlocked but enablement/disablement is not controlled by this, SMS over IMS is independent.\n2) Wifi Calling and Video over Wifi are both unlocked but enablement/disablement is not controlled by this. SMS over WiFi is completely independent.\n\nI don\u0027t know about UT?\n\nI think that for ON and OFF, there are 4 outcomes for these: enabled, disabled, CC dependant, user-setting dependant. Maybe some kind of a grid/matrix would make it easier to understand?",
+      "range": {
+        "startLine": 418,
+        "startChar": 3,
+        "endLine": 422,
+        "endChar": 39
+      },
+      "revId": "b25e6f538f941afa1ee428b03827d891d976f587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
