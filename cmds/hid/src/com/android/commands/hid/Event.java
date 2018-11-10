@@ -19,6 +19,7 @@ package com.android.commands.hid;
 import android.util.JsonReader;
 import android.util.JsonToken;
 import android.util.Log;
+import android.util.SparseArray;
 
 import java.io.InputStreamReader;
 import java.io.IOException;
@@ -39,6 +40,7 @@ public class Event {
     private int mVid;
     private int mPid;
     private byte[] mReport;
+    private SparseArray<byte[]> mFeatureReports = new SparseArray<>();
     private int mDuration;
 
     public int getId() {
@@ -69,6 +71,10 @@ public class Event {
         return mReport;
     }
 
+    public SparseArray<byte[]> getFeatureReports() {
+        return mFeatureReports;
+    }
+
     public int getDuration() {
         return mDuration;
     }
@@ -81,6 +87,7 @@ public class Event {
             + ", vid=" + mVid
             + ", pid=" + mPid
             + ", report=" + Arrays.toString(mReport)
+            + ", feature_reports=" + mFeatureReports.toString()
             + ", duration=" + mDuration
             + "}";
     }
@@ -110,6 +117,11 @@ public class Event {
 
         public void setReport(byte[] report) {
             mEvent.mReport = report;
+        }
+
+        public void addFeatureReport(byte[] report) {
+            // The first byte of each report is the report number
+            mEvent.mFeatureReports.put(report[0], report);
         }
 
         public void setVid(int vid) {
@@ -184,6 +196,20 @@ public class Event {
                                 break;
                             case "report":
                                 eb.setReport(readData());
+                                break;
+                            case "feature_reports":
+                                try {
+                                    mReader.beginArray();
+                                    while (mReader.hasNext()) {
+                                        eb.addFeatureReport(readData());
+                                    }
+                                    mReader.endArray();
+                                } catch (IllegalStateException|NumberFormatException e1) {
+                                    consumeRemainingElements();
+                                    mReader.endArray();
+                                    throw new IllegalStateException("Encountered malformed data.",
+                                            e1);
+                                }
                                 break;
                             case "duration":
                                 eb.setDuration(readInt());
