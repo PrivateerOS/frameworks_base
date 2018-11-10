@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "18ba2ee9_8f31336e",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 6218,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-11-10T02:15:27Z",
+      "side": 1,
+      "message": "While it is possible to overload in this direction, I think being explicit helps a lot with symmetry in the API. For reference I give you Bundle, which uses \"putInt\", \"putString\", etc etc:\nhttps://developer.android.com/reference/android/os/Bundle",
+      "range": {
+        "startLine": 6217,
+        "startChar": 0,
+        "endLine": 6218,
+        "endChar": 61
+      },
+      "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d8312d1c_435a8df7",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 6223,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-11-10T02:15:27Z",
+      "side": 1,
+      "message": "Same here... might as well go with onProvisioningStringChanged...",
+      "range": {
+        "startLine": 6223,
+        "startChar": 23,
+        "endLine": 6223,
+        "endChar": 44
+      },
+      "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6963a246_795c9ab4",
+        "filename": "telephony/java/android/telephony/ims/ProvisioningManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-11-10T02:15:27Z",
+      "side": 1,
+      "message": "exclusively?",
+      "range": {
+        "startLine": 40,
+        "startChar": 35,
+        "endLine": 40,
+        "endChar": 44
+      },
+      "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
