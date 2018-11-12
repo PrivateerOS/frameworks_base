@@ -92,6 +92,30 @@
       "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b0e02f5f_da81aaa9",
+        "filename": "telephony/java/android/telephony/ims/ProvisioningManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-11-12T18:29:48Z",
+      "side": 1,
+      "message": "Ok, if you\u0027re going to do that (as in, create some well-defined values), then do we need to be careful about how we partition the key space? Also, what\u0027s the reason we are going to define values publicly? Do we need to use them in AOSP?",
+      "parentUuid": "fe6a38ea_ed9fe581",
+      "range": {
+        "startLine": 40,
+        "startChar": 35,
+        "endLine": 40,
+        "endChar": 44
+      },
+      "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
