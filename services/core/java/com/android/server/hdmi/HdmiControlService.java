@@ -579,6 +579,7 @@ public class HdmiControlService extends SystemService {
         String[] settings = new String[] {
                 Global.HDMI_CONTROL_ENABLED,
                 Global.HDMI_CONTROL_AUTO_WAKEUP_ENABLED,
+                Global.HDMI_CONTROL_UCP_POWER_WAKEUP_ENABLED,
                 Global.HDMI_CONTROL_AUTO_DEVICE_OFF_ENABLED,
                 Global.HDMI_SYSTEM_AUDIO_CONTROL_ENABLED,
                 Global.MHL_INPUT_SWITCHING_ENABLED,
@@ -611,6 +612,11 @@ public class HdmiControlService extends SystemService {
                         tv().setAutoWakeup(enabled);
                     }
                     setCecOption(OptionKey.WAKEUP, enabled);
+                    break;
+                case Global.HDMI_CONTROL_UCP_POWER_WAKEUP_ENABLED:
+                    if (isTvDeviceEnabled()) {
+                        tv().setUcpPowerWakeup(enabled);
+                    }
                     break;
                 case Global.HDMI_CONTROL_AUTO_DEVICE_OFF_ENABLED:
                     for (int type : mLocalDevices) {

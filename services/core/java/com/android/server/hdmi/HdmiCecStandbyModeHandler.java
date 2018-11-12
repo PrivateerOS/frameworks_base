@@ -69,6 +69,9 @@ public final class HdmiCecStandbyModeHandler {
         public boolean handle(HdmiCecMessage message) {
             // The power status here is always standby.
             if (HdmiCecLocalDevice.isPowerOnOrToggleCommand(message)) {
+                if (!mTv.getUcpPowerWakeup()) {
+                    return true;
+                }
                 return false;
             } else if (HdmiCecLocalDevice.isPowerOffOrToggleCommand(message)) {
                 return true;

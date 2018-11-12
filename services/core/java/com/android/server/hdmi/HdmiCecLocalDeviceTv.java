@@ -113,6 +113,9 @@ final class HdmiCecLocalDeviceTv extends HdmiCecLocalDevice {
     // If true, TV wakes itself up when receiving <Text/Image View On>.
     private boolean mAutoWakeup;
 
+    // If true, TV wakes itself up when receiving <User Control Pressed>.
+    private boolean mUcpPowerWakeup;
+
     // List of the logical address of local CEC devices. Unmodifiable, thread-safe.
     private List<Integer> mLocalDeviceAddresses;
 
@@ -187,6 +190,8 @@ final class HdmiCecLocalDeviceTv extends HdmiCecLocalDevice {
         mAutoDeviceOff = mService.readBooleanSetting(Global.HDMI_CONTROL_AUTO_DEVICE_OFF_ENABLED,
                 true);
         mAutoWakeup = mService.readBooleanSetting(Global.HDMI_CONTROL_AUTO_WAKEUP_ENABLED, true);
+        mUcpPowerWakeup = mService.readBooleanSetting(Global.HDMI_CONTROL_UCP_POWER_WAKEUP_ENABLED,
+                true);
         mSystemAudioControlFeatureEnabled =
                 mService.readBooleanSetting(Global.HDMI_SYSTEM_AUDIO_CONTROL_ENABLED, true);
         mStandbyHandler = new HdmiCecStandbyModeHandler(service, this);
@@ -1594,6 +1599,18 @@ final class HdmiCecLocalDeviceTv extends HdmiCecLocalDevice {
     boolean getAutoWakeup() {
         assertRunOnServiceThread();
         return mAutoWakeup;
+    }
+
+    @ServiceThreadOnly
+    void setUcpPowerWakeup(boolean enabled) {
+        assertRunOnServiceThread();
+        mUcpPowerWakeup = enabled;
+    }
+
+    @ServiceThreadOnly
+    boolean getUcpPowerWakeup() {
+        assertRunOnServiceThread();
+        return mUcpPowerWakeup;
     }
 
     @Override
