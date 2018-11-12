@@ -68,6 +68,30 @@
       "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fe6a38ea_ed9fe581",
+        "filename": "telephony/java/android/telephony/ims/ProvisioningManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-11-12T18:26:14Z",
+      "side": 1,
+      "message": "There are some configurations, such as some RCS configurations, that are defined in GSMA specs as management objects. These are still provisioning options, but are defined in a formal spec.\n\nI am actually planning on creating a follow up CL that defines the GSMA defined configuration options, such as some RCS config options for polling intervals and stuff.",
+      "parentUuid": "6963a246_795c9ab4",
+      "range": {
+        "startLine": 40,
+        "startChar": 35,
+        "endLine": 40,
+        "endChar": 44
+      },
+      "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
