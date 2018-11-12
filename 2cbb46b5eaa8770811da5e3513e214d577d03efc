@@ -116,6 +116,30 @@
       "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5ae462c_d8d456d4",
+        "filename": "telephony/java/android/telephony/ims/ProvisioningManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-11-12T21:46:43Z",
+      "side": 1,
+      "message": "Yes, there are a few provisioning keys that are used in AOSP, including some RCS and service/technology provisioning keys (such as VoLTE/VT provisioning). I am planning on creating a well-defined API or constant for these provisioning items specifically.\n\nI will upload a new patch with these changes.",
+      "parentUuid": "b0e02f5f_da81aaa9",
+      "range": {
+        "startLine": 40,
+        "startChar": 35,
+        "endLine": 40,
+        "endChar": 44
+      },
+      "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
