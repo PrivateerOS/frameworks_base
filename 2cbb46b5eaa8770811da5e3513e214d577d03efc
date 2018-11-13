@@ -140,6 +140,30 @@
       "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d876b5f0_f6dc67d9",
+        "filename": "telephony/java/android/telephony/ims/ProvisioningManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-11-13T19:19:48Z",
+      "side": 1,
+      "message": "Looking at the scope of the work, this will be in a separate patch/feature. There are too many situations to consider and i will need a design doc for this.",
+      "parentUuid": "d5ae462c_d8d456d4",
+      "range": {
+        "startLine": 40,
+        "startChar": 35,
+        "endLine": 40,
+        "endChar": 44
+      },
+      "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
