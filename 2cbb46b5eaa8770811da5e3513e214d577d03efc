@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "785ec75b_01000d1b",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 6218,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-11-13T19:19:56Z",
+      "side": 1,
+      "message": "Agree recommend:\nsetProvisioningIntValue\nsetProvisioningStringValue",
+      "parentUuid": "18ba2ee9_8f31336e",
+      "range": {
+        "startLine": 6217,
+        "startChar": 0,
+        "endLine": 6218,
+        "endChar": 61
+      },
+      "revId": "2cbb46b5eaa8770811da5e3513e214d577d03efc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d8312d1c_435a8df7",
         "filename": "api/system-current.txt",
         "patchSetId": 2
