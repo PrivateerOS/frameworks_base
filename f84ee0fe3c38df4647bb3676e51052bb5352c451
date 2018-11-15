@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d704624_3f116eca",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1617,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-11-15T02:15:58Z",
+      "side": 1,
+      "message": "Nits: period at end.",
+      "range": {
+        "startLine": 1617,
+        "startChar": 94,
+        "endLine": 1617,
+        "endChar": 95
+      },
+      "revId": "f84ee0fe3c38df4647bb3676e51052bb5352c451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
