@@ -23,7 +23,7 @@ package android.text.format;
 import android.content.res.Resources;
 
 import libcore.icu.LocaleData;
-import libcore.util.ZoneInfo;
+import libcore.timezone.ZoneInfo;
 
 import java.nio.CharBuffer;
 import java.util.Formatter;
