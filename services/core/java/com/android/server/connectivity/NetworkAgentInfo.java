@@ -18,6 +18,7 @@ package com.android.server.connectivity;
 
 import static android.net.NetworkCapabilities.NET_CAPABILITY_VALIDATED;
 
+import android.annotation.NonNull;
 import android.content.Context;
 import android.net.LinkProperties;
 import android.net.Network;
@@ -573,8 +574,8 @@ public class NetworkAgentInfo implements Comparable<NetworkAgentInfo> {
         for (LingerTimer timer : mLingerTimers) { pw.println(timer); }
     }
 
-    public void updateClat(INetworkManagementService netd) {
-        if (Nat464Xlat.requiresClat(this)) {
+    public void updateClat(INetworkManagementService netd, @NonNull LinkProperties newLp) {
+        if (Nat464Xlat.requiresClat(this, newLp)) {
             maybeStartClat(netd);
         } else {
             maybeStopClat();

@@ -28,6 +28,7 @@ import static android.provider.Settings.Global.PRIVATE_DNS_DEFAULT_MODE;
 import static android.provider.Settings.Global.PRIVATE_DNS_MODE;
 import static android.provider.Settings.Global.PRIVATE_DNS_SPECIFIER;
 
+import android.annotation.NonNull;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
@@ -313,7 +314,7 @@ public class DnsManager {
                 : mPrivateDnsMap.remove(network.netId);
     }
 
-    public void updatePrivateDnsStatus(int netId, LinkProperties lp) {
+    public void updatePrivateDnsStatus(int netId, @NonNull LinkProperties lp) {
         // Use the PrivateDnsConfig data pushed to this class instance
         // from ConnectivityService.
         final PrivateDnsConfig privateDnsCfg = mPrivateDnsMap.getOrDefault(netId,

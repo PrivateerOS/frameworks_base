@@ -111,11 +111,11 @@ public class Nat464XlatTest {
 
                 mMisc.skip464xlat = true;
                 String errorMsg = msg + String.format(" skip464xlat=%b", mMisc.skip464xlat);
-                assertFalse(errorMsg, Nat464Xlat.requiresClat(mNai));
+                assertFalse(errorMsg, Nat464Xlat.requiresClat(mNai, mNai.linkProperties));
 
                 mMisc.skip464xlat = false;
                 errorMsg = msg + String.format(" skip464xlat=%b", mMisc.skip464xlat);
-                assertTrue(errorMsg, Nat464Xlat.requiresClat(mNai));
+                assertTrue(errorMsg, Nat464Xlat.requiresClat(mNai, mNai.linkProperties));
             }
         }
     }
