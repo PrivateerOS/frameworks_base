@@ -1229,6 +1229,15 @@ public class ConnectivityService extends IConnectivityManager.Stub
         return getActiveNetworkForUidInternal(uid, ignoreBlocked);
     }
 
+    /** @hide */
+    @Override
+    public Network getDefaultNonVpnNetwork() {
+        mContext.enforceCallingOrSelfPermission(
+            android.Manifest.permission.NETWORK_STACK, "ConnectivityService");
+        NetworkAgentInfo nai = getDefaultNetwork();
+        return nai != null ? nai.network : null;
+    }
+
     private Network getActiveNetworkForUidInternal(final int uid, boolean ignoreBlocked) {
         final int user = UserHandle.getUserId(uid);
         int vpnNetId = NETID_UNSET;
@@ -5242,6 +5251,9 @@ public class ConnectivityService extends IConnectivityManager.Stub
         updateTcpBufferSizes(newNetwork);
         mDnsManager.setDefaultDnsSystemProperties(newNetwork.linkProperties.getDnsServers());
         notifyIfacesChangedForNetworkStats();
+        // For VPNs that follow platform default, notify them here rather than depending on change
+        // in capabilities of non-VPN networks.
+        updateAllVpnsCapabilities();
     }
 
     private void processListenRequests(NetworkAgentInfo nai, boolean capabilitiesChanged) {

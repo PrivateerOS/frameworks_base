@@ -950,6 +950,15 @@ public class ConnectivityManager {
         }
     }
 
+    /** {@hide} */
+    public Network getDefaultNonVpnNetwork() {
+        try {
+            return mService.getDefaultNonVpnNetwork();
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
     /**
      * Checks if a VPN app supports always-on mode.
      *

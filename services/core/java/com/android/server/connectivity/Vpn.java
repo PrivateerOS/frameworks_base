@@ -301,9 +301,21 @@ public class Vpn {
     }
 
     public void updateCapabilities() {
-        final Network[] underlyingNetworks = (mConfig != null) ? mConfig.underlyingNetworks : null;
-        updateCapabilities(mContext.getSystemService(ConnectivityManager.class), underlyingNetworks,
-                mNetworkCapabilities);
+        ConnectivityManager cm = mContext.getSystemService(ConnectivityManager.class);
+        Network[] underlyingNetworks = (mConfig != null) ? mConfig.underlyingNetworks : null;
+        if (underlyingNetworks == null && mConfig != null) {
+            Network defaultNetwork = null;
+            final long token = Binder.clearCallingIdentity();
+            try {
+                defaultNetwork = cm.getDefaultNonVpnNetwork();
+            } finally {
+                Binder.restoreCallingIdentity(token);
+            }
+            if (defaultNetwork != null) {
+                underlyingNetworks = new Network[] { defaultNetwork };
+            }
+        }
+        updateCapabilities(cm, underlyingNetworks, mNetworkCapabilities);
 
         if (mNetworkAgent != null) {
             mNetworkAgent.sendNetworkCapabilities(mNetworkCapabilities);
@@ -1096,6 +1108,7 @@ public class Vpn {
                 // as rules are deleted. This prevents data leakage as the rules are moved over.
                 agentDisconnect(oldNetworkAgent);
             }
+            updateCapabilities();
 
             if (oldConnection != null) {
                 mContext.unbindService(oldConnection);
