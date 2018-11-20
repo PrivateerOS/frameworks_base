@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "869cc825_d38b3ea0",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1628,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-11-20T08:12:50Z",
+      "side": 1,
+      "message": "Should we do anything to disregard the probes that happened while the network was suspended even after it comes back online ?\n\nHere is what I\u0027m worried about :\n- The network is suspended.\n- Some apps do DNS lookups regardless.\n- DNS lookups time out because the network is suspended.\n- A last DNS request times out. While this is being sent to NetworkMonitor, the network comes out of suspended mode.\n- Immediately a data stall is suspected.",
+      "range": {
+        "startLine": 1628,
+        "startChar": 16,
+        "endLine": 1628,
+        "endChar": 64
+      },
+      "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
