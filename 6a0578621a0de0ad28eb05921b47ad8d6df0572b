@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "5df47e10_69a6e08a",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1627,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-11-20T13:10:24Z",
+      "side": 1,
+      "message": "Is it safe to access NetworkAgentInfo from outside the ConnectivityService handler thread?",
+      "range": {
+        "startLine": 1627,
+        "startChar": 30,
+        "endLine": 1627,
+        "endChar": 64
+      },
+      "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "869cc825_d38b3ea0",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 4
@@ -42,6 +65,29 @@
         "startChar": 16,
         "endLine": 1628,
         "endChar": 64
+      },
+      "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4910a45c_acfb8277",
+        "filename": "tests/net/java/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-11-20T13:10:24Z",
+      "side": 1,
+      "message": "I wonder if this should be in NetworkCapabilities.DEFAULT_CAPABILITIES... Jean, any thoughts?",
+      "range": {
+        "startLine": 101,
+        "startChar": 51,
+        "endLine": 101,
+        "endChar": 79
       },
       "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
