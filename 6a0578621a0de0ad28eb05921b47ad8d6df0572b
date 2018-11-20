@@ -22,6 +22,30 @@
       "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c27c0bf8_42da5d49",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1628,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-11-20T13:08:14Z",
+      "side": 1,
+      "message": "That\u0027s a good point. \nI will disregard the probe result while the network was suspended but renew the probe time. It will provide some time to receive cleaner dns events. Does it make sense?",
+      "parentUuid": "869cc825_d38b3ea0",
+      "range": {
+        "startLine": 1628,
+        "startChar": 16,
+        "endLine": 1628,
+        "endChar": 64
+      },
+      "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
