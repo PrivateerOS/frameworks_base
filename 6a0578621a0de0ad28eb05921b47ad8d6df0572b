@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "bdfe1a06_1fc860f5",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1627,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-11-20T13:13:59Z",
+      "side": 1,
+      "message": "Particularly - once this code is unbundled, the NetworkAgentInfo will be in another process and we won\u0027t be able to access it any more, since NetworkAgentInfo is not parcelable and a lot of the information it contains is only meaningful to ConnectivityService.\n\nRemi, how does your current code deal with this issue? There\u0027s already code in NetworkMonitor that accesses mNetworkAgentInfo.",
+      "parentUuid": "5df47e10_69a6e08a",
+      "range": {
+        "startLine": 1627,
+        "startChar": 30,
+        "endLine": 1627,
+        "endChar": 64
+      },
+      "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "869cc825_d38b3ea0",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 4
