@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "25d5a927_fa7f6a03",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1749,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-11-21T10:09:22Z",
+      "side": 1,
+      "message": "Per in-person conversation: it looks like this depends on a kernel patch that is not being upstreamed, and that it\u0027s not actually needed for things to work. That being the case, this comment should explain why we think the ability to update marks would be useful and what it will buy us.",
+      "range": {
+        "startLine": 1747,
+        "startChar": 0,
+        "endLine": 1749,
+        "endChar": 49
+      },
+      "revId": "4ebbb53c75b6f4dc4ff9c828f03ab22df75ffb8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
