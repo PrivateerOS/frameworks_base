@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "497cb9dd_9b1f1064",
+        "filename": "telephony/java/com/android/internal/telephony/RILConstants.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1131623
+      },
+      "writtenOn": "2018-11-21T20:18:10Z",
+      "side": 1,
+      "message": "Maybe better to document and explain these constants with what they mean",
+      "range": {
+        "startLine": 260,
+        "startChar": 0,
+        "endLine": 262,
+        "endChar": 46
+      },
+      "revId": "071dcac5bd0432a5de70ccef7996e014b9a5b14c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68a04c05_bbd03751",
+        "filename": "telephony/java/com/android/internal/telephony/TelephonyIntents.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 497,
+      "author": {
+        "id": 1131623
+      },
+      "writtenOn": "2018-11-21T20:18:10Z",
+      "side": 1,
+      "message": "Should this require system permission: READ_PRIVILEGED_PHONE_STATE.",
+      "range": {
+        "startLine": 495,
+        "startChar": 0,
+        "endLine": 497,
+        "endChar": 7
+      },
+      "revId": "071dcac5bd0432a5de70ccef7996e014b9a5b14c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e1cfd5d1_0ce0d1c6",
+        "filename": "telephony/java/com/android/internal/telephony/TelephonyIntents.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1131623
+      },
+      "writtenOn": "2018-11-21T20:18:10Z",
+      "side": 1,
+      "message": "What\u0027s the reason to attach sub ID? Do you want to know which Modem?",
+      "range": {
+        "startLine": 502,
+        "startChar": 31,
+        "endLine": 502,
+        "endChar": 43
+      },
+      "revId": "071dcac5bd0432a5de70ccef7996e014b9a5b14c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
