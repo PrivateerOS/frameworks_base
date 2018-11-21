@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "9fa5428b_a034aaa9",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1627,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-11-21T08:59:30Z",
+      "side": 1,
+      "message": "Yes, it seems not safe to access NetworkAgentInfo from outside the ConnectivityService handler thread. Look like that pass the NetworkAgentInfo into NetworkMonitor itself is not safe. I could qeury from ConnectivityManeger using network via getNetworkCapabilities\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000().(though the design looks a little strange I tihnk). In that case, the safety should able to be guarded inside ConnectivityService. Is that ok?",
+      "parentUuid": "7fc26a25_c69426b7",
+      "range": {
+        "startLine": 1627,
+        "startChar": 30,
+        "endLine": 1627,
+        "endChar": 64
+      },
+      "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "869cc825_d38b3ea0",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 4
