@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "1617d600_e35201f6",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1627,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-11-21T09:06:40Z",
+      "side": 1,
+      "message": "That could expose us to race conditions because getNetworkCapabilities() could return results out of order. It\u0027s possible that a given change in CS has been sent to NetworkMonitor via one of its CMD_xxx messages and NM hasn\u0027t received it yet, but getNetworkCapabilities returns the capabilities *after* that change.\n\nI think it would be better to add a direct hook from CS to NetworkMonitor that updates the capabilities. This might be as simple as EVENT_CAPABILITIES_CHANGED. That way we\u0027re guaranteed that all interactions between CS and NM happen in the right order, i.e., the ordering of events seen by",
+      "parentUuid": "9fa5428b_a034aaa9",
+      "range": {
+        "startLine": 1627,
+        "startChar": 30,
+        "endLine": 1627,
+        "endChar": 64
+      },
+      "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "869cc825_d38b3ea0",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 4
