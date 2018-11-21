@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "7fc26a25_c69426b7",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1627,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-11-21T05:15:54Z",
+      "side": 1,
+      "message": "I\u0027m notifying the NetworkMonitor process on capabilities change, so networkCapabilities may be slightly out of sync with what mNetworkAgent actually has on the other side.\nI still need to change the code a little, but the end result should be that NetworkAgentInfo gets notified of the changes and sends them through the usual Binder calls to the NetworkMonitor process.",
+      "parentUuid": "bdfe1a06_1fc860f5",
+      "range": {
+        "startLine": 1627,
+        "startChar": 30,
+        "endLine": 1627,
+        "endChar": 64
+      },
+      "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "869cc825_d38b3ea0",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 4
