@@ -121,6 +121,30 @@
     },
     {
       "key": {
+        "uuid": "f175a95e_f3cdb3c2",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1627,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-11-21T09:19:35Z",
+      "side": 1,
+      "message": "Yes, the design I\u0027m trying to implement will use this kind of ConnectivityService/NetworkAgentInfo -\u003e [Binder] -\u003e [EVENT_CAPABILITIES_CHANGED] -\u003e NetworkMonitor logic, so if it is already implemented this way in NetworkMonitor (without the Binder step), this would let me avoid migrating the code. This might fit a parent CL better though.",
+      "parentUuid": "1617d600_e35201f6",
+      "range": {
+        "startLine": 1627,
+        "startChar": 30,
+        "endLine": 1627,
+        "endChar": 64
+      },
+      "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "869cc825_d38b3ea0",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 4
