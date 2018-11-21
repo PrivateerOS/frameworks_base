@@ -576,6 +576,14 @@ public class SubscriptionManager {
     public static final String PARENT_SUB_ID = "parent_sub_id";
 
     /**
+     * TelephonyProvider column name for subId of parent subscription of an opportunistic
+     * subscription.
+     * if the parent sub id is valid, then is_opportunistic should always to true.
+     * @hide
+     */
+    public static final String IS_METERED = "is_metered";
+
+    /**
      * Broadcast Action: The user has changed one of the default subs related to
      * data, phone calls, or sms</p>
      *
@@ -2369,6 +2377,24 @@ public class SubscriptionManager {
         return setSubscriptionPropertyHelper(subId, "parentSubId",
                 (iSub)-> iSub.setParentSubId(parentSubId, subId));
     }
+
+    /**
+     * Set metered by simInfo index
+     *
+     * @param isMetered whether it’s a metered subscription.
+     * @param subId the unique SubscriptionInfo index in database
+     * @return the number of records updated
+     * @hide
+     */
+    @RequiresPermission(android.Manifest.permission.MODIFY_PHONE_STATE)
+    public int setMetered(boolean isMetered, int subId) {
+        if (VDBG) logd("[setIsMetered]+ isMetered:" + isMetered + " subId:" + subId);
+        return setSubscriptionPropertyHelper(subId, "setIsMetered",
+                (iSub)-> iSub.setMetered(isMetered, subId));
+    }
+
+    //TODO: see if extra methods needed to be implemented for this
+    //TODO: if above is needed, have to add those to AIDL as well
 
     private interface CallISubMethodHelper {
         int callMethod(ISub iSub) throws RemoteException;

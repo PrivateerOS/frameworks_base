@@ -42819,6 +42819,7 @@ package android.telephony {
     method public int getSubscriptionId();
     method public boolean isEmbedded();
     method public boolean isOpportunistic();
+    method public boolean isMetered();
     method public void writeToParcel(android.os.Parcel, int);
     field public static final android.os.Parcelable.Creator<android.telephony.SubscriptionInfo> CREATOR;
   }
