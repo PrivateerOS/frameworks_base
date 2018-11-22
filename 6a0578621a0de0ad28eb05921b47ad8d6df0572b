@@ -169,6 +169,30 @@
     },
     {
       "key": {
+        "uuid": "c794f95b_2a511cf2",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1627,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-11-22T07:31:27Z",
+      "side": 1,
+      "message": "I had one implementation do that but we had a conversation with Lorenzo a while back about potential risks due to having ConnectivityService -\u003e NetworkMonitor binder calls and network callbacks be delivered in two different channels with no ordering guarantee.\nWhile we were not able to identify of an actual issue as of now, we concluded that two different channels would mean we need to be extra careful with potential ordering issues now or in the future.",
+      "parentUuid": "055fd369_95792d9e",
+      "range": {
+        "startLine": 1627,
+        "startChar": 30,
+        "endLine": 1627,
+        "endChar": 64
+      },
+      "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "869cc825_d38b3ea0",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 4
