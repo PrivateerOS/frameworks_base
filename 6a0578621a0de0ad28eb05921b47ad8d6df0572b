@@ -145,6 +145,30 @@
     },
     {
       "key": {
+        "uuid": "055fd369_95792d9e",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1627,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-11-22T04:49:46Z",
+      "side": 1,
+      "message": "Another way is to have NM listen to callbacks. It seems likely that in the future, the connectivity process will need to know essentially everything about networking on the device. We may want to use the callback API to do this ; Tethering is already doing exactly that and is supposed to move to the connectivity process. Maybe we want to bite the bullet and think about having the connectivity process implement some kind of central authority about the device networking state ?",
+      "parentUuid": "f175a95e_f3cdb3c2",
+      "range": {
+        "startLine": 1627,
+        "startChar": 30,
+        "endLine": 1627,
+        "endChar": 64
+      },
+      "revId": "6a0578621a0de0ad28eb05921b47ad8d6df0572b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "869cc825_d38b3ea0",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 4
