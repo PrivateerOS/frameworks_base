@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0b33c805_46269f19",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 1749,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-11-22T04:06:47Z",
+      "side": 1,
+      "message": "Let\u0027s also explain the consequences of *not* being able to do this. Per in-person conversation, these appear to be that on VTIs, all SAs have zero marks and thus traffic matching relies only on src and dst. Thus, any policy that specifies the same src and dst in its template will match these SAs. (And at least for IPv4, src pretty much will always be \"our only IP address\".) That likely means these APIs cannot coexist with existing IWLAN implementations.",
+      "range": {
+        "startLine": 1749,
+        "startChar": 77,
+        "endLine": 1749,
+        "endChar": 78
+      },
+      "revId": "ab80e1fb303e0e28b2638212b9038f049ddf2ba2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
