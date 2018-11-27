@@ -16,6 +16,7 @@
 
 package com.android.server;
 
+import android.Manifest;
 import android.app.ActivityManager;
 import android.app.AppOpsManager;
 import android.content.BroadcastReceiver;
@@ -54,7 +55,9 @@ import android.telephony.data.ApnSetting;
 import android.telephony.emergency.EmergencyNumber;
 import android.telephony.ims.ImsReasonInfo;
 import android.util.LocalLog;
+import android.util.Log;
 import android.util.StatsLog;
+import android.widget.Toast;
 
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.app.IBatteryStats;
@@ -247,6 +250,15 @@ public class TelephonyRegistry extends ITelephonyRegistry.Stub {
                 new PreciseDataConnectionState();
 
     static final int ENFORCE_COARSE_LOCATION_PERMISSION_MASK =
+            PhoneStateListener.LISTEN_SERVICE_STATE;
+
+    static final int ENFORCE_FINE_LOCATION_PERMISSION_MASK =
+            PhoneStateListener.LISTEN_CELL_LOCATION
+                    | PhoneStateListener.LISTEN_CELL_INFO;
+
+    // For apps targeting pre-Q, we'll allow them to access the following events using only
+    // ACCESS_COARSE_LOCATION.
+    static final int PRE_Q_COARSE_OK_FOR_FINE_LOCATION_EVENTS =
             PhoneStateListener.LISTEN_CELL_LOCATION
                     | PhoneStateListener.LISTEN_CELL_INFO;
 
@@ -637,8 +649,10 @@ public class TelephonyRegistry extends ITelephonyRegistry.Stub {
                     if ((events & PhoneStateListener.LISTEN_SERVICE_STATE) != 0) {
                         try {
                             if (VDBG) log("listen: call onSSC state=" + mServiceState[phoneId]);
-                            r.callback.onServiceStateChanged(
-                                    new ServiceState(mServiceState[phoneId]));
+                            if (checkCoarseLocationAccess(r)) {
+                                r.callback.onServiceStateChanged(
+                                        new ServiceState(mServiceState[phoneId]));
+                            }
                         } catch (RemoteException ex) {
                             remove(r.binder);
                         }
@@ -673,7 +687,7 @@ public class TelephonyRegistry extends ITelephonyRegistry.Stub {
                         try {
                             if (DBG_LOC) log("listen: mCellLocation = "
                                     + mCellLocation[phoneId]);
-                            if (checkLocationAccess(r)) {
+                            if (checkFineLocationAccess(r)) {
                                 r.callback.onCellLocationChanged(
                                         new Bundle(mCellLocation[phoneId]));
                             }
@@ -722,7 +736,7 @@ public class TelephonyRegistry extends ITelephonyRegistry.Stub {
                         try {
                             if (DBG_LOC) log("listen: mCellInfo[" + phoneId + "] = "
                                     + mCellInfo.get(phoneId));
-                            if (checkLocationAccess(r)) {
+                            if (checkFineLocationAccess(r)) {
                                 r.callback.onCellInfoChanged(mCellInfo.get(phoneId));
                             }
                         } catch (RemoteException ex) {
@@ -1008,7 +1022,8 @@ public class TelephonyRegistry extends ITelephonyRegistry.Stub {
                                 + " phoneId=" + phoneId + " state=" + state);
                     }
                     if (r.matchPhoneStateListenerEvent(PhoneStateListener.LISTEN_SERVICE_STATE) &&
-                            idMatch(r.subId, subId, phoneId)) {
+                            idMatch(r.subId, subId, phoneId) &&
+                            checkCoarseLocationAccess(r)) {
                         try {
                             if (DBG) {
                                 log("notifyServiceStateForSubscriber: callback.onSSC r=" + r
@@ -1198,7 +1213,7 @@ public class TelephonyRegistry extends ITelephonyRegistry.Stub {
                 for (Record r : mRecords) {
                     if (validateEventsAndUserLocked(r, PhoneStateListener.LISTEN_CELL_INFO) &&
                             idMatch(r.subId, subId, phoneId) &&
-                            checkLocationAccess(r)) {
+                            checkFineLocationAccess(r)) {
                         try {
                             if (DBG_LOC) {
                                 log("notifyCellInfo: mCellInfo=" + cellInfo + " r=" + r);
@@ -1500,7 +1515,7 @@ public class TelephonyRegistry extends ITelephonyRegistry.Stub {
                 for (Record r : mRecords) {
                     if (validateEventsAndUserLocked(r, PhoneStateListener.LISTEN_CELL_LOCATION) &&
                             idMatch(r.subId, subId, phoneId) &&
-                            checkLocationAccess(r)) {
+                            checkFineLocationAccess(r)) {
                         try {
                             if (DBG_LOC) {
                                 log("notifyCellLocation: cellLocation=" + cellLocation
@@ -2107,14 +2122,74 @@ public class TelephonyRegistry extends ITelephonyRegistry.Stub {
                 == PackageManager.PERMISSION_GRANTED;
     }
 
+    private void logAndNotifyForServiceStateLocation(String callingPackage) {
+        // TODO: Remove this in a future CL -- this is to prevent breakage for apps that
+        // don't have coarse permission yet.
+        String errorMsg = "Service state listening will soon"
+                + " require ACCESS_COARSE_LOCATION permission. Please update "
+                + callingPackage;
+        try {
+            Toast.makeText(mContext, errorMsg, Toast.LENGTH_SHORT).show();
+        } catch (Throwable t) {
+            // whatever, not important
+        }
+        Log.e(TAG, errorMsg);
+    }
+
     private boolean checkListenerPermission(
             int events, int subId, String callingPackage, String message) {
         if ((events & ENFORCE_COARSE_LOCATION_PERMISSION_MASK) != 0) {
-            mContext.enforceCallingOrSelfPermission(
-                    android.Manifest.permission.ACCESS_COARSE_LOCATION, null);
+            // TODO: Remove this in a future CL -- this is to prevent breakage for apps that
+            // don't have coarse permission yet.
+            boolean softEnforceServiceStatePermission =
+                    (events & ENFORCE_COARSE_LOCATION_PERMISSION_MASK)
+                            == PhoneStateListener.LISTEN_SERVICE_STATE;
+
+            try {
+                mContext.enforceCallingOrSelfPermission(
+                        android.Manifest.permission.ACCESS_COARSE_LOCATION, null);
+            } catch (SecurityException e) {
+                if (softEnforceServiceStatePermission) {
+                    logAndNotifyForServiceStateLocation(callingPackage);
+                } else {
+                    throw e;
+                }
+            }
             if (mAppOps.noteOp(AppOpsManager.OP_COARSE_LOCATION, Binder.getCallingUid(),
                     callingPackage) != AppOpsManager.MODE_ALLOWED) {
-                return false;
+                if (softEnforceServiceStatePermission) {
+                    logAndNotifyForServiceStateLocation(callingPackage);
+                } else {
+                    return false;
+                }
+            }
+        }
+
+        if ((events & ENFORCE_FINE_LOCATION_PERMISSION_MASK) != 0) {
+            // Check if the events requested for fine permission only include the ones OK for
+            // coarse-only for pre-Q apps
+            int requestedEventsNeedingFinePermission =
+                    events & ENFORCE_FINE_LOCATION_PERMISSION_MASK;
+            if (LocationAccessPolicy.isPreQApp(mContext, callingPackage) &&
+                    (requestedEventsNeedingFinePermission
+                            & PRE_Q_COARSE_OK_FOR_FINE_LOCATION_EVENTS)
+                            == requestedEventsNeedingFinePermission) {
+                Rlog.i(TAG, "Checking coarse instead of fine location for " + callingPackage
+                        + " since it targets <Q.");
+
+                mContext.enforceCallingOrSelfPermission(
+                        Manifest.permission.ACCESS_COARSE_LOCATION, null);
+                if (mAppOps.noteOp(AppOpsManager.OP_COARSE_LOCATION, Binder.getCallingUid(),
+                        callingPackage) != AppOpsManager.MODE_ALLOWED) {
+                    return false;
+                }
+            } else {
+                mContext.enforceCallingOrSelfPermission(
+                        android.Manifest.permission.ACCESS_FINE_LOCATION, null);
+                if (mAppOps.noteOp(AppOpsManager.OP_FINE_LOCATION, Binder.getCallingUid(),
+                        callingPackage) != AppOpsManager.MODE_ALLOWED) {
+                    return false;
+                }
             }
         }
 
@@ -2229,10 +2304,21 @@ public class TelephonyRegistry extends ITelephonyRegistry.Stub {
         }
     }
 
-    private boolean checkLocationAccess(Record r) {
+    private boolean checkFineLocationAccess(Record r) {
         long token = Binder.clearCallingIdentity();
         try {
-            return LocationAccessPolicy.canAccessCellLocation(mContext,
+            return LocationAccessPolicy.canAccessFineLocation(mContext,
+                    r.callingPackage, r.callerUid, r.callerPid,
+                    /*throwOnDeniedPermission*/ false);
+        } finally {
+            Binder.restoreCallingIdentity(token);
+        }
+    }
+
+    private boolean checkCoarseLocationAccess(Record r) {
+        long token = Binder.clearCallingIdentity();
+        try {
+            return LocationAccessPolicy.canAccessCoarseLocation(mContext,
                     r.callingPackage, r.callerUid, r.callerPid,
                     /*throwOnDeniedPermission*/ false);
         } finally {
@@ -2287,7 +2373,7 @@ public class TelephonyRegistry extends ITelephonyRegistry.Stub {
                     log("checkPossibleMissNotify: onCellInfoChanged[" + phoneId + "] = "
                             + mCellInfo.get(phoneId));
                 }
-                if (checkLocationAccess(r)) {
+                if (checkFineLocationAccess(r)) {
                     r.callback.onCellInfoChanged(mCellInfo.get(phoneId));
                 }
             } catch (RemoteException ex) {
@@ -2337,7 +2423,7 @@ public class TelephonyRegistry extends ITelephonyRegistry.Stub {
             try {
                 if (DBG_LOC) log("checkPossibleMissNotify: onCellLocationChanged mCellLocation = "
                         + mCellLocation[phoneId]);
-                if (checkLocationAccess(r)) {
+                if (checkFineLocationAccess(r)) {
                     r.callback.onCellLocationChanged(new Bundle(mCellLocation[phoneId]));
                 }
             } catch (RemoteException ex) {
