@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "666e8cb6_19c9d7ae",
+        "filename": "core/java/android/net/Uri.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 381,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-11-28T06:25:14Z",
+      "side": 1,
+      "message": "As you surmised I don\u0027t think it\u0027s great to promise the exact types in the documentation. I suggest you just remove this sentence.",
+      "range": {
+        "startLine": 380,
+        "startChar": 51,
+        "endLine": 381,
+        "endChar": 80
+      },
+      "revId": "e226d19f9afff10427f54f5dfbcbdc91d591ef30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
