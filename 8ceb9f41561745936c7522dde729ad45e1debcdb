@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "17730b95_1df5f0b5",
+        "filename": "core/java/android/net/Uri.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-11-28T04:20:25Z",
+      "side": 1,
+      "message": "Comment from Jeff :\n\nI\u0027d suggest changing the docs language to say something like \"Return a string representation of this URI that has common forms of PII redacted, making it safer to use for logging purposes.  For example, {@code tel:800-466-4411} is returned as {@code tel:xxx-xxx-xxxx} and {@code http://example.com/path/to/item/} is returned as {@code http://example.com/...}.\"\n\n(We should avoid promising in the docs that we can get rid of *all* PII.)",
+      "range": {
+        "startLine": 379,
+        "startChar": 15,
+        "endLine": 379,
+        "endChar": 70
+      },
+      "revId": "8ceb9f41561745936c7522dde729ad45e1debcdb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
