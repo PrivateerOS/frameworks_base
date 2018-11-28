@@ -22,6 +22,30 @@
       "revId": "8ceb9f41561745936c7522dde729ad45e1debcdb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "056c5f20_72b6dd22",
+        "filename": "core/java/android/net/Uri.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1360706
+      },
+      "writtenOn": "2018-11-28T05:36:52Z",
+      "side": 1,
+      "message": "Done, I also add comment to hint developer which type of URI we can handled but I am not sure this is appropriate or not. I upload it later for you review. Thanks~",
+      "parentUuid": "17730b95_1df5f0b5",
+      "range": {
+        "startLine": 379,
+        "startChar": 15,
+        "endLine": 379,
+        "endChar": 70
+      },
+      "revId": "8ceb9f41561745936c7522dde729ad45e1debcdb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
