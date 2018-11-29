@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e6777590_6b8c7d7e",
+        "filename": "telephony/java/android/telephony/NumberVerificationCallback.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-11-29T01:22:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e5a0a643_2ca80c67",
+      "range": {
+        "startLine": 80,
+        "startChar": 32,
+        "endLine": 80,
+        "endChar": 38
+      },
+      "revId": "1492e1f309680e6c7723102dd14e94d5bd5be416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7a99d08b_04bb5e3b",
         "filename": "telephony/java/android/telephony/PhoneNumberRange.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2018-11-29T01:11:57Z",
       "side": 1,
       "message": "It might be worth giving an example here.\nIts clear from the code that the ranges should have leading zeros, but not clear from these docs.\n\nEg.\ncountryCode \u003d 1\nprefix \u003d 650555\nlowerBound \u003d 0010\nupperBound \u003d 0015\n\nPresume this matches:\n16505550010, 16505550011, 16505550012, 16505550013, 16505550014, 16505550015",
+      "range": {
+        "startLine": 52,
+        "startChar": 6,
+        "endLine": 57,
+        "endChar": 55
+      },
+      "revId": "1492e1f309680e6c7723102dd14e94d5bd5be416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "312134cf_8fcf2260",
+        "filename": "telephony/java/android/telephony/PhoneNumberRange.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-11-29T01:22:32Z",
+      "side": 1,
+      "message": "put it up in the class docs",
+      "parentUuid": "7a99d08b_04bb5e3b",
       "range": {
         "startLine": 52,
         "startChar": 6,
@@ -68,6 +116,30 @@
       "revId": "1492e1f309680e6c7723102dd14e94d5bd5be416",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "223e3bf8_319054f2",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5516,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-11-29T01:22:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da21fe74_0767bcc5",
+      "range": {
+        "startLine": 5516,
+        "startChar": 20,
+        "endLine": 5516,
+        "endChar": 21
+      },
+      "revId": "1492e1f309680e6c7723102dd14e94d5bd5be416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
