@@ -22,6 +22,30 @@
       "revId": "7eb94b2df5f6f06b249d3b33b6f7d6e4124f467f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4423b7a3_e671492d",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 990,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-03T13:37:43Z",
+      "side": 1,
+      "message": "Understood. \n\nI update the design accordingly but I suppose that we should only suspend the probing not all operations. However, there will be a behaviour change that mEvaluateAttempts\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 and mReevaluateDelayMs\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 will be reset. Reevaluation waiting delay will become shorter. Another option is to transit the state back to WaitingForNextProbeState. The message will apply double delay comparing to previous one. It will take longer time to have the reevaluation. If our purpose is to know if the network able to be validated or not, I think we could transit to EvaluatingState and get the probe triggered early.",
+      "parentUuid": "ef8d3a71_f97282c0",
+      "range": {
+        "startLine": 975,
+        "startChar": 0,
+        "endLine": 990,
+        "endChar": 49
+      },
+      "revId": "7eb94b2df5f6f06b249d3b33b6f7d6e4124f467f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
