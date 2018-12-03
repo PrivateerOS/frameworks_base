@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ef8d3a71_f97282c0",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 990,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-03T05:47:51Z",
+      "side": 1,
+      "message": "From past experience, this sort of event-triggered code is very hard to maintain and keep correct as new events are added.\n\nThe problem is every time we add a new condition where we want the code to do something (in this case the condition is \"the network capabilities changed\"), the code for that condition needs to evaluate all the other conditions, and the code for *all the other conditions* need to be modified to take into account the new condition. Over time this leads to spaghetti code and almost always to bugs where if events happen in order A B C then the behaviour is correct, but if they happen in order A C B then the behaviour is not correct.\n\nThe general advice in this situation is to have a single method that examines the previous state and all the conditions, and then makes a decision. In this case you might have a method that decides whether to suspend or re-start operation.\n\nAdditionally, the fact that this code calls hasMessages is not a good sign. It suggests that there is some state in this class that is not captured by the current state of the state machine but only by the message queue. Again, I think it\u0027s going to be difficult to keep that sort of thing correct as we modify the code in the future.\n\nIf we really want to suspend all operations when the network is suspended (do we? is it guaranteed that the network cannot send or receive packets for as long as it\u0027s in SUSPENDED state), then it seems safer to add a new NetworkSuspended state. From just looking at the code for that state it will be easy to understand what the state machine does in that state. When the network goes into suspended, we go into NetworkSuspended state. When it exits suspended, we go back into EvaluatingState.",
+      "range": {
+        "startLine": 975,
+        "startChar": 0,
+        "endLine": 990,
+        "endChar": 49
+      },
+      "revId": "7eb94b2df5f6f06b249d3b33b6f7d6e4124f467f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
