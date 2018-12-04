@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "34737723_ebc4995f",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-04T11:47:44Z",
+      "side": 1,
+      "message": "Yes, you\u0027r right. Otherwise, it will introduce one unnecessary probe then stop in NetworkSuspendedState. We should able to skip that here.",
+      "parentUuid": "38682529_30c971f3",
+      "range": {
+        "startLine": 657,
+        "startChar": 24,
+        "endLine": 657,
+        "endChar": 38
+      },
+      "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b0f016c7_be80bc51",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
