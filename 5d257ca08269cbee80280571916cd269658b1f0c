@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b0f016c7_be80bc51",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 951,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-12-04T01:48:44Z",
+      "side": 1,
+      "message": "We are not actually waiting for something, right?\nInstead, the state handles fail from ProbingState.\nSo I think the original one is better, or even more, how about ProbeFailState?",
+      "range": {
+        "startLine": 950,
+        "startChar": 60,
+        "endLine": 951,
+        "endChar": 34
+      },
+      "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "325d83bb_c47e158e",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 986,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-12-04T01:48:44Z",
+      "side": 1,
+      "message": "From the naming, it confused me that NetworkSuspendedState is only handling the network which is evaluating \u0026 suspended, but not network suspended in all case.\nI think we should either \n  1. change the naming to reflect the fact; or \n  2. let NetworkSuspendedState handling all cases even for validated network.\nBut for 2 you will need to remember where you came from, which introduces more complexity, so I\u0027ll prefer 1.",
+      "range": {
+        "startLine": 986,
+        "startChar": 18,
+        "endLine": 986,
+        "endChar": 39
+      },
+      "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cdc5646c_bfcdd178",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 996,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-12-04T01:48:44Z",
+      "side": 1,
+      "message": "This implies that for someone who overrides EVENT_CAPABILITIES_CHANGE will need to remember to add this line, otherwise we\u0027ll have bug.\nShould we add comment and return NOT_HANDLED to let parent state doing this.\nE.g.\nhttps://cs.corp.google.com/aosp-master/frameworks/opt/net/wifi/service/java/com/android/server/wifi/WifiStateMachine.java?q\u003dWifiStateMachine\u0026sq\u003dpackage:aosp-master\u0026dr\u003dCSs\u0026l\u003d4950",
+      "range": {
+        "startLine": 996,
+        "startChar": 20,
+        "endLine": 996,
+        "endChar": 77
+      },
+      "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
