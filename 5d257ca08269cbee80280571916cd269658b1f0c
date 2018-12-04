@@ -167,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "587cf7c1_e984646a",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 996,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-04T07:08:46Z",
+      "side": 1,
+      "message": "Hi Lorenzo, Jean,\nDo you have comment or preference on this?",
+      "parentUuid": "b540b15b_f919ee5b",
+      "range": {
+        "startLine": 996,
+        "startChar": 20,
+        "endLine": 996,
+        "endChar": 77
+      },
+      "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2af8c5d0_4c6b65a2",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -178,6 +202,30 @@
       "writtenOn": "2018-12-04T06:36:26Z",
       "side": 1,
       "message": "After short discussion with lorenzo, we think it might not be worth that to add a new state and logics to handle netcap change event and re-trigger validation.\nAtlternatively, we might just return false in isDataStall when it is suspended, instead of handling suspended change event. Is that make sense?",
+      "range": {
+        "startLine": 1687,
+        "startChar": 22,
+        "endLine": 1687,
+        "endChar": 33
+      },
+      "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4bde4bf2_285ace10",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1687,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-04T07:08:46Z",
+      "side": 1,
+      "message": "If we just handle suspend case here instead of handling suspended change event, we may have the reevaluation continuously triggered when the network is suspended. \n\ne.g. If we get isDataStall() \u003d true here, network become suspended while it goes into reevaluation. Then NM will keep trying to evaluate network even device is suspended.\nIs this behavior acceptable?\n\nMeanwhile, the invalid network notification will keep sending to DcTracker and WifiStateMachine. DcTracker is going to handle the notification to trigger recovery. That is, data call may be disconnected as network is suspended. The behavior is different from previous one. Carriers side will receive more PDP disconnects from device.",
+      "parentUuid": "2af8c5d0_4c6b65a2",
       "range": {
         "startLine": 1687,
         "startChar": 22,
