@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "38682529_30c971f3",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-04T07:39:30Z",
+      "side": 1,
+      "message": "Looks to me like you should transitionTo(mNetworkSuspendedState) if the network is suspended here, shouldn\u0027t you ?",
+      "range": {
+        "startLine": 657,
+        "startChar": 24,
+        "endLine": 657,
+        "endChar": 38
+      },
+      "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b0f016c7_be80bc51",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -188,6 +211,30 @@
       "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "44f66c6e_be458216",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 996,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-04T07:39:30Z",
+      "side": 1,
+      "message": "I side with Chiachang on this. It\u0027s a bit difficult to decide, but generally speaking I think things are easier to think about if any time you do something about a message you always do everything here and return HANDLED, and if there should be common code then it\u0027s better to factorize it in a function (but in this case a one-line function would not help, so I prefer we leave it as is).\nIf we start introducing events where we do stuff and then return NOT_HANDLED, it\u0027s kind of re-implementing inheritance. In a sense, if we wanted to do this, we could do something like getParentState().processMessage(message), but not only is there no getParentState() method, I also think it has the same drawback of reimplementing a paradigm in terms of another and ends up mixing both, so I wouldn\u0027t be very happy about this solution ether.\n\nThe other relevant fact is that in this case, the logical way to let the parent handle it would require it to somehow run the code for DefaultState before here, but we don\u0027t have a legible way to do this.\n\n\nSo to sum up :\n- I think the current code is preferable\n- If the common code ever becomes any more complex than this we can just factorize it into a function",
+      "parentUuid": "587cf7c1_e984646a",
+      "range": {
+        "startLine": 996,
+        "startChar": 20,
+        "endLine": 996,
+        "endChar": 77
+      },
+      "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
