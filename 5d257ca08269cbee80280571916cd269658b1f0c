@@ -92,6 +92,30 @@
       "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b540b15b_f919ee5b",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 996,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-04T02:15:16Z",
+      "side": 1,
+      "message": "Thanks for the comment. I\u0027ve thought about this. However, state which is override EVENT_CAPABILITIES_CHANGE will still aware what should be overridden and what should be not if we just leave it NOT_HANDLED. Is it counterintuitive while reading the code? In the example, I could also find some events(e.g. CMD_ASSOCIATED_BSSID) are partial HANDLED and partial NOT_HANDLED.",
+      "parentUuid": "cdc5646c_bfcdd178",
+      "range": {
+        "startLine": 996,
+        "startChar": 20,
+        "endLine": 996,
+        "endChar": 77
+      },
+      "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
