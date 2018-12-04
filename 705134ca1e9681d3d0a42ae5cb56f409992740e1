@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a9464337_09a882d2",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 932,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-04T23:53:07Z",
+      "side": 1,
+      "message": "There\u0027s not really any concept of network type in NetworkCapabilities. Should this say \"transport\"?\n\nIs it currently guaranteed that, like NetworkSpecifier, TransportInfo may be non-null only if the network has exactly one transport type? If so, is that a guarantee that we want to document and provide going forward?",
+      "range": {
+        "startLine": 932,
+        "startChar": 41,
+        "endLine": 932,
+        "endChar": 84
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f9cacc28_597685d8",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 959,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-04T23:53:07Z",
+      "side": 1,
+      "message": "Lose this \u0027.",
+      "range": {
+        "startLine": 959,
+        "startChar": 76,
+        "endLine": 959,
+        "endChar": 77
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4677b441_653c262a",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1552,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-04T23:53:07Z",
+      "side": 1,
+      "message": "Should we require that all TransportInfo objects provide an @hide \"String toProto()\" method?",
+      "range": {
+        "startLine": 1552,
+        "startChar": 12,
+        "endLine": 1552,
+        "endChar": 91
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "149a3f1f_916c0276",
+        "filename": "core/java/android/net/TransportInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-04T23:53:07Z",
+      "side": 1,
+      "message": "Per other comment, should this say \"transports\"?",
+      "range": {
+        "startLine": 21,
+        "startChar": 68,
+        "endLine": 21,
+        "endChar": 73
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b56f155a_baca7e95",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-04T23:53:07Z",
+      "side": 1,
+      "message": "Nit: expected.",
+      "range": {
+        "startLine": 467,
+        "startChar": 39,
+        "endLine": 467,
+        "endChar": 40
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a61d058a_246dfca2",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 478,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-04T23:53:07Z",
+      "side": 1,
+      "message": "expected",
+      "range": {
+        "startLine": 478,
+        "startChar": 39,
+        "endLine": 478,
+        "endChar": 40
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "20529093_aa334ec3",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 484,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-04T23:53:07Z",
+      "side": 1,
+      "message": "TransportInfo",
+      "range": {
+        "startLine": 484,
+        "startChar": 23,
+        "endLine": 484,
+        "endChar": 44
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c958d56c_4d53f175",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-04T23:53:07Z",
+      "side": 1,
+      "message": "Need to test:\n- Calling setTransportInfo() again (with a different value?) throws.\n- Removing transport type, or adding another one, throws.\n- Calling setTransportInfo(null) and then removing transport type allows setTransportInfo() to succeed again.",
+      "range": {
+        "startLine": 494,
+        "startChar": 4,
+        "endLine": 494,
+        "endChar": 5
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
