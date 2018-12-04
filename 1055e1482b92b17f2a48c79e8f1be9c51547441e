@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2edd1bed_12b06b56",
+        "filename": "core/java/android/net/git_log.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-04T06:48:22Z",
+      "side": 1,
+      "message": "I suspect adding this file was a mistake, can you justify or remove it ?",
+      "revId": "1055e1482b92b17f2a48c79e8f1be9c51547441e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "801e8487_a4d2470a",
+        "filename": "services/core/java/com/android/server/git_log.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-04T06:48:22Z",
+      "side": 1,
+      "message": "I suspect adding this file was a mistake, can you justify or remove it ?",
+      "revId": "1055e1482b92b17f2a48c79e8f1be9c51547441e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8172a895_91af9b75",
+        "filename": "tests/net/java/android/net/LinkPropertiesTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-04T06:48:22Z",
+      "side": 1,
+      "message": "Please define another constant for this value, at least to make it easier to see that it\u0027s different from PCSCFV6",
+      "range": {
+        "startLine": 206,
+        "startChar": 12,
+        "endLine": 206,
+        "endChar": 49
+      },
+      "revId": "1055e1482b92b17f2a48c79e8f1be9c51547441e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
