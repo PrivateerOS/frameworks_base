@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "1dadf78d_7d497e48",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 951,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-04T02:33:07Z",
+      "side": 1,
+      "message": "Thanks for comment.\nThis is less related to this commit. I will evaluate it in other re-factor commit.",
+      "parentUuid": "44d9e89b_e441535f",
+      "range": {
+        "startLine": 950,
+        "startChar": 60,
+        "endLine": 951,
+        "endChar": 34
+      },
+      "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "325d83bb_c47e158e",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -60,6 +84,30 @@
       "writtenOn": "2018-12-04T01:48:44Z",
       "side": 1,
       "message": "From the naming, it confused me that NetworkSuspendedState is only handling the network which is evaluating \u0026 suspended, but not network suspended in all case.\nI think we should either \n  1. change the naming to reflect the fact; or \n  2. let NetworkSuspendedState handling all cases even for validated network.\nBut for 2 you will need to remember where you came from, which introduces more complexity, so I\u0027ll prefer 1.",
+      "range": {
+        "startLine": 986,
+        "startChar": 18,
+        "endLine": 986,
+        "endChar": 39
+      },
+      "revId": "5d257ca08269cbee80280571916cd269658b1f0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d970c11_daf6c4cc",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 986,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-04T02:33:07Z",
+      "side": 1,
+      "message": "Yes, the 2nd option should be complex. For option 1, how about change to ReevaluationSuspendedState? Would this be better?",
+      "parentUuid": "325d83bb_c47e158e",
       "range": {
         "startLine": 986,
         "startChar": 18,
