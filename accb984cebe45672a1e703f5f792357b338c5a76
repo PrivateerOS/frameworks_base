@@ -2,6 +2,75 @@
   "comments": [
     {
       "key": {
+        "uuid": "9d4605ba_3684ca0b",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 513,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-05T06:05:56Z",
+      "side": 1,
+      "message": "This comment seems inaccurate. It will be also false if the pcscfServer is null. It\u0027s not presented already.",
+      "range": {
+        "startLine": 513,
+        "startChar": 51,
+        "endLine": 513,
+        "endChar": 83
+      },
+      "revId": "accb984cebe45672a1e703f5f792357b338c5a76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d2e33794_5373ac16",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-05T06:05:56Z",
+      "side": 1,
+      "message": "similar as above comment",
+      "range": {
+        "startLine": 528,
+        "startChar": 53,
+        "endLine": 528,
+        "endChar": 79
+      },
+      "revId": "accb984cebe45672a1e703f5f792357b338c5a76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d97257a_91668de1",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-05T06:05:56Z",
+      "side": 1,
+      "message": "unmodifiable",
+      "range": {
+        "startLine": 555,
+        "startChar": 18,
+        "endLine": 555,
+        "endChar": 29
+      },
+      "revId": "accb984cebe45672a1e703f5f792357b338c5a76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "aee78ab8_00e680a8",
         "filename": "core/java/android/net/LinkProperties.java",
         "patchSetId": 6
