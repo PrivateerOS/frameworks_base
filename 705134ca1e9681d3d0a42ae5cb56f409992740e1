@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1b98271e_c0b0c634",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 932,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-05T11:27:14Z",
+      "side": 1,
+      "message": "No, and no.\n\nA VPN providing multiple network types may still provide a transport info.",
+      "parentUuid": "a9464337_09a882d2",
+      "range": {
+        "startLine": 932,
+        "startChar": 41,
+        "endLine": 932,
+        "endChar": 84
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f9cacc28_597685d8",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 1
