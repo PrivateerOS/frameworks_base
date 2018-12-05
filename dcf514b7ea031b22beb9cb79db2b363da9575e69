@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fecf43a3_d3569e84",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 513,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-05T12:47:09Z",
+      "side": 1,
+      "message": "Sorry, can you keep the style and cut the line to stay below 100 columns ? Likewise in line 528.",
+      "range": {
+        "startLine": 513,
+        "startChar": 92,
+        "endLine": 513,
+        "endChar": 107
+      },
+      "revId": "dcf514b7ea031b22beb9cb79db2b363da9575e69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
