@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4e753077_121111da",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-05T01:14:36Z",
+      "side": 1,
+      "message": "I suspect that it\u0027s a typo. \"Add\"?",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 5
+      },
+      "revId": "3ff1b7be0b328173febedc3dc214d5674aa4ffa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc87d421_79574066",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-05T01:14:36Z",
+      "side": 1,
+      "message": "applications or services",
+      "range": {
+        "startLine": 9,
+        "startChar": 5,
+        "endLine": 9,
+        "endChar": 27
+      },
+      "revId": "3ff1b7be0b328173febedc3dc214d5674aa4ffa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "62f5f361_8cabfc6b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-05T01:14:36Z",
+      "side": 1,
+      "message": "I see you also update LinkPropertiesTest.java. I suspect you\u0027ve also run FrameworksNetTests in your testing.\nCould you also add that into Test field?\ne.g. \nTest: get Linkproperties and check Pcscf addresses.\n      atest FrameworksNetTests",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 5
+      },
+      "revId": "3ff1b7be0b328173febedc3dc214d5674aa4ffa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
