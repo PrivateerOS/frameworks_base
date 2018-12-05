@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "aee78ab8_00e680a8",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 843,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-05T05:08:44Z",
+      "side": 1,
+      "message": "Maybe print this only if mPcscfs is not empty?",
+      "range": {
+        "startLine": 843,
+        "startChar": 8,
+        "endLine": 843,
+        "endChar": 46
+      },
+      "revId": "accb984cebe45672a1e703f5f792357b338c5a76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
