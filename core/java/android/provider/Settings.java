@@ -10471,6 +10471,20 @@ public final class Settings {
         public static final String DATA_STALL_EVALUATION_TYPE = "data_stall_evaluation_type";
 
         /**
+         * Whether to try cellular data recovery when a bad network is reported
+         *
+         * @hide
+         */
+        public static final String RECOVER_ON_BAD_NETWORK = "recover_on_bad_network";
+
+        /**
+         * Minumim duration between cellular data recovery attempts
+         *
+         * @hide
+         */
+        public static final String
+                MIN_DURATION_BETWEEN_RECOVERY_STEPS = "min_duration_between_recovery_steps";
+        /**
          * Whether network service discovery is enabled.
          *
          * @hide
