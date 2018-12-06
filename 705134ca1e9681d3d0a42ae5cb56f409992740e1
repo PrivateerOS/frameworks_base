@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "27838a88_f5f7f39e",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 932,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-06T14:52:48Z",
+      "side": 1,
+      "message": "Understood. So if \"transport\" is not an appropriate term here, can we find another alternative to \"type\"? We don\u0027t want developers to conclude that \"network type\" is, say, TYPE_MOBILE.",
+      "parentUuid": "1b98271e_c0b0c634",
+      "range": {
+        "startLine": 932,
+        "startChar": 41,
+        "endLine": 932,
+        "endChar": 84
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f9cacc28_597685d8",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 1
@@ -198,6 +222,30 @@
       "writtenOn": "2018-12-04T23:53:07Z",
       "side": 1,
       "message": "Need to test:\n- Calling setTransportInfo() again (with a different value?) throws.\n- Removing transport type, or adding another one, throws.\n- Calling setTransportInfo(null) and then removing transport type allows setTransportInfo() to succeed again.",
+      "range": {
+        "startLine": 494,
+        "startChar": 4,
+        "endLine": 494,
+        "endChar": 5
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1633899f_19c61cef",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-06T14:52:48Z",
+      "side": 1,
+      "message": "Actually, based on my new understanding, the test cases I\u0027m proposing are not correct. I still think we need more coverage here, e.g., what happens when we call combineCapabilities, and so on.",
+      "parentUuid": "c958d56c_4d53f175",
       "range": {
         "startLine": 494,
         "startChar": 4,
