@@ -6424,6 +6424,9 @@ package android.telephony.ims.feature {
     method public abstract void changeEnabledCapabilities(android.telephony.ims.feature.CapabilityChangeRequest, android.telephony.ims.feature.ImsFeature.CapabilityCallbackProxy);
     method public abstract void onFeatureReady();
     method public abstract void onFeatureRemoved();
+    method public abstract boolean queryCapabilityConfiguration(int, int);
+    method protected final void queryCapabilityConfigurationInternal(int, int, android.telephony.ims.aidl.IImsCapabilityCallback);
+    method protected void sendFeatureStateIntent(int, int);
     method public final void setFeatureState(int);
     field public static final int CAPABILITY_ERROR_GENERIC = -1; // 0xffffffff
     field public static final int CAPABILITY_SUCCESS = 0; // 0x0
@@ -6487,13 +6490,14 @@ package android.telephony.ims.feature {
 
   public class RcsFeature extends android.telephony.ims.feature.ImsFeature {
     ctor public RcsFeature();
+    ctor public RcsFeature(java.util.concurrent.Executor);
     method public void changeEnabledCapabilities(android.telephony.ims.feature.CapabilityChangeRequest, android.telephony.ims.feature.ImsFeature.CapabilityCallbackProxy);
     method public android.telephony.ims.stub.RcsSipOptionsImplBase getOptionsExchangeImpl();
     method public android.telephony.ims.stub.RcsPresenceExchangeImplBase getPresenceExchangeImpl();
     method public final void notifyCapabilitiesStatusChanged(android.telephony.ims.feature.RcsFeature.RcsImsCapabilities);
     method public void onFeatureReady();
     method public void onFeatureRemoved();
-    method public boolean queryCapabilityConfiguration(int);
+    method public boolean queryCapabilityConfiguration(int, int);
     method public final android.telephony.ims.feature.RcsFeature.RcsImsCapabilities queryCapabilityStatus();
   }
 
