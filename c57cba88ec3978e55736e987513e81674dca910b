@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a6a92c7a_8a265d52",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 995,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-06T14:38:02Z",
+      "side": 1,
+      "message": "Thinking about this some more, do we really want to disable all probes when the network is suspended?\n\nISTM that if someone calls reportNetworkConnectivity while we\u0027re suspended, then we should still do a probe, and if the probe fails, then we should inform the rest of the system that the network is now unvalidated. That way the system and apps can take action (e.g., JobScheduler will not schedule jobs, apps will know that the network is unvalidated, potentially we\u0027ll display an X in the status bar, etc.)",
+      "range": {
+        "startLine": 995,
+        "startChar": 18,
+        "endLine": 995,
+        "endChar": 42
+      },
+      "revId": "c57cba88ec3978e55736e987513e81674dca910b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
