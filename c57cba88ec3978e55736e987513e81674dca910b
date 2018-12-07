@@ -22,6 +22,30 @@
       "revId": "c57cba88ec3978e55736e987513e81674dca910b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c755b3f2_2cf3f720",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 995,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-07T01:36:18Z",
+      "side": 1,
+      "message": "ok, that make sense. This behavior will also align with previous one and keep the design clean to reduce the complexity. I will abandon this change if no other concern.",
+      "parentUuid": "a6a92c7a_8a265d52",
+      "range": {
+        "startLine": 995,
+        "startChar": 18,
+        "endLine": 995,
+        "endChar": 42
+      },
+      "revId": "c57cba88ec3978e55736e987513e81674dca910b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
