@@ -191,6 +191,30 @@
     },
     {
       "key": {
+        "uuid": "dc7c087d_94f2544f",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1552,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-07T17:38:53Z",
+      "side": 1,
+      "message": "Opened a bug and added here (see latest PS)",
+      "parentUuid": "0dbab379_9119ba0a",
+      "range": {
+        "startLine": 1552,
+        "startChar": 12,
+        "endLine": 1552,
+        "endChar": 91
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "149a3f1f_916c0276",
         "filename": "core/java/android/net/TransportInfo.java",
         "patchSetId": 1
