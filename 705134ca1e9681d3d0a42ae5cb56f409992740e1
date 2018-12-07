@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "ee986fd5_20378376",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 932,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-07T00:58:37Z",
+      "side": 1,
+      "message": "Added some lingo.",
+      "parentUuid": "27838a88_f5f7f39e",
+      "range": {
+        "startLine": 932,
+        "startChar": 41,
+        "endLine": 932,
+        "endChar": 84
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f9cacc28_597685d8",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 1
@@ -93,6 +117,30 @@
       "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "19bab561_268f55ed",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 959,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-07T00:58:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f9cacc28_597685d8",
+      "range": {
+        "startLine": 959,
+        "startChar": 76,
+        "endLine": 959,
+        "endChar": 77
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -142,6 +190,30 @@
     },
     {
       "key": {
+        "uuid": "13c01d7b_23661deb",
+        "filename": "core/java/android/net/TransportInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-07T00:58:37Z",
+      "side": 1,
+      "message": "Just removed",
+      "parentUuid": "149a3f1f_916c0276",
+      "range": {
+        "startLine": 21,
+        "startChar": 68,
+        "endLine": 21,
+        "endChar": 73
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b56f155a_baca7e95",
         "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
         "patchSetId": 1
@@ -162,6 +234,30 @@
       "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b8f59ef1_c815862c",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-07T00:58:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b56f155a_baca7e95",
+      "range": {
+        "startLine": 467,
+        "startChar": 39,
+        "endLine": 467,
+        "endChar": 40
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -188,6 +284,30 @@
     },
     {
       "key": {
+        "uuid": "1ee91633_a33667c9",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 478,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-07T00:58:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a61d058a_246dfca2",
+      "range": {
+        "startLine": 478,
+        "startChar": 39,
+        "endLine": 478,
+        "endChar": 40
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "20529093_aa334ec3",
         "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
         "patchSetId": 1
@@ -208,6 +328,30 @@
       "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9e605c16_40eb02a8",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 484,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-07T00:58:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "20529093_aa334ec3",
+      "range": {
+        "startLine": 484,
+        "startChar": 23,
+        "endLine": 484,
+        "endChar": 44
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -246,6 +390,30 @@
       "side": 1,
       "message": "Actually, based on my new understanding, the test cases I\u0027m proposing are not correct. I still think we need more coverage here, e.g., what happens when we call combineCapabilities, and so on.",
       "parentUuid": "c958d56c_4d53f175",
+      "range": {
+        "startLine": 494,
+        "startChar": 4,
+        "endLine": 494,
+        "endChar": 5
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7d0eb430_a5bc0d6c",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-07T00:58:37Z",
+      "side": 1,
+      "message": "Added verification of the combine capabilities",
+      "parentUuid": "1633899f_19c61cef",
       "range": {
         "startLine": 494,
         "startChar": 4,
