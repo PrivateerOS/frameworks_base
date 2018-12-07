@@ -167,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "0dbab379_9119ba0a",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1552,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-07T04:48:24Z",
+      "side": 1,
+      "message": "Ping on this comment? Doesn\u0027t necessarily need to be resolved in this CL, but we should have an answer.",
+      "parentUuid": "4677b441_653c262a",
+      "range": {
+        "startLine": 1552,
+        "startChar": 12,
+        "endLine": 1552,
+        "endChar": 91
+      },
+      "revId": "705134ca1e9681d3d0a42ae5cb56f409992740e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "149a3f1f_916c0276",
         "filename": "core/java/android/net/TransportInfo.java",
         "patchSetId": 1
