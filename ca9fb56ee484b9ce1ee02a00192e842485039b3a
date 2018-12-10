@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9048981c_3949b125",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 934,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-10T12:33:19Z",
+      "side": 1,
+      "message": "operator",
+      "range": {
+        "startLine": 934,
+        "startChar": 35,
+        "endLine": 934,
+        "endChar": 44
+      },
+      "revId": "ca9fb56ee484b9ce1ee02a00192e842485039b3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "daa5d8fc_180db777",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 466,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-10T12:33:19Z",
+      "side": 1,
+      "message": "Hm. While this is true today, I\u0027m not sure we want to keep this behavior. No need to address in this patch, but I see little reason to have this limitation, and it does make the builder asymetric which feels pretty ugly.",
+      "range": {
+        "startLine": 466,
+        "startChar": 12,
+        "endLine": 466,
+        "endChar": 16
+      },
+      "revId": "ca9fb56ee484b9ce1ee02a00192e842485039b3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a2ef231_952a813d",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 477,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-10T12:33:19Z",
+      "side": 1,
+      "message": "You mean Cannot set a second TransportType on a NetworkCapabilities that has a NetworkSpecfier !",
+      "range": {
+        "startLine": 477,
+        "startChar": 29,
+        "endLine": 477,
+        "endChar": 93
+      },
+      "revId": "ca9fb56ee484b9ce1ee02a00192e842485039b3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "75eb1735_206e9c23",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-10T12:33:19Z",
+      "side": 1,
+      "message": "Add a comment saying this is not #equals() to the one above, as it matters for the implementation. You may also (but don\u0027t have to) test for the ability to combine equals() TIs.",
+      "range": {
+        "startLine": 503,
+        "startChar": 33,
+        "endLine": 503,
+        "endChar": 46
+      },
+      "revId": "ca9fb56ee484b9ce1ee02a00192e842485039b3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fe14d5e4_ec23da0e",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-10T12:33:19Z",
+      "side": 1,
+      "message": "s/aa/apa/",
+      "range": {
+        "startLine": 509,
+        "startChar": 56,
+        "endLine": 509,
+        "endChar": 58
+      },
+      "revId": "ca9fb56ee484b9ce1ee02a00192e842485039b3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
