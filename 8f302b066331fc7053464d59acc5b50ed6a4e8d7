@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "105177ae_f742a7b7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1072749
+      },
+      "writtenOn": "2018-12-11T16:31:53Z",
+      "side": 1,
+      "message": "I\u0027m sorry but I need background to understand why this fix is required with raw pointers.\nCan you provide details? Is there a bug id associated with this?",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 40
+      },
+      "revId": "8f302b066331fc7053464d59acc5b50ed6a4e8d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
