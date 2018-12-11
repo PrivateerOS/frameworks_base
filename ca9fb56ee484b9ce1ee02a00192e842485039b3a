@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ae2a03e9_c4dd2764",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 934,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-11T23:01:35Z",
+      "side": 1,
+      "message": "Done in a follow-on CL.",
+      "parentUuid": "9048981c_3949b125",
+      "range": {
+        "startLine": 934,
+        "startChar": 35,
+        "endLine": 934,
+        "endChar": 44
+      },
+      "revId": "ca9fb56ee484b9ce1ee02a00192e842485039b3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "daa5d8fc_180db777",
         "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2018-12-10T12:33:19Z",
       "side": 1,
       "message": "Hm. While this is true today, I\u0027m not sure we want to keep this behavior. No need to address in this patch, but I see little reason to have this limitation, and it does make the builder asymetric which feels pretty ugly.",
+      "range": {
+        "startLine": 466,
+        "startChar": 12,
+        "endLine": 466,
+        "endChar": 16
+      },
+      "revId": "ca9fb56ee484b9ce1ee02a00192e842485039b3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1c83fc59_183be1fa",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 466,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-11T23:01:35Z",
+      "side": 1,
+      "message": "The code does it now by design - so we should test for it now, until the design changes.",
+      "parentUuid": "daa5d8fc_180db777",
       "range": {
         "startLine": 466,
         "startChar": 12,
@@ -68,6 +116,30 @@
       "revId": "ca9fb56ee484b9ce1ee02a00192e842485039b3a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8cda3307_355acac9",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 477,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-11T23:01:35Z",
+      "side": 1,
+      "message": "Done in a follow-on CL.",
+      "parentUuid": "7a2ef231_952a813d",
+      "range": {
+        "startLine": 477,
+        "startChar": 29,
+        "endLine": 477,
+        "endChar": 93
+      },
+      "revId": "ca9fb56ee484b9ce1ee02a00192e842485039b3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -105,6 +177,30 @@
       "writtenOn": "2018-12-10T12:33:19Z",
       "side": 1,
       "message": "s/aa/apa/",
+      "range": {
+        "startLine": 509,
+        "startChar": 56,
+        "endLine": 509,
+        "endChar": 58
+      },
+      "revId": "ca9fb56ee484b9ce1ee02a00192e842485039b3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b6ab976_4507486c",
+        "filename": "tests/net/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2018-12-11T23:01:35Z",
+      "side": 1,
+      "message": "Done in a follow-on CL.",
+      "parentUuid": "fe14d5e4_ec23da0e",
       "range": {
         "startLine": 509,
         "startChar": 56,
