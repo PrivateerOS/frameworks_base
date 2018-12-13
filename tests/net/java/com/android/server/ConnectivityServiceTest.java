@@ -4115,8 +4115,16 @@ public class ConnectivityServiceTest {
         LinkProperties oldLp = (LinkProperties) cbi.arg;
         mCellNetworkAgent.sendLinkProperties(cellLp);
         waitForIdle();
+        cellNetworkCallback.assertNoCallback();
         LinkProperties newLp = mCm.getLinkProperties(cbi.network);
         assertEquals(oldLp, newLp);
+
+        // Though this won't happen in reality because the agents don't send LP that
+        // already contain the private DNSes, if it should ever happen there should be
+        // no callback.
+        mCellNetworkAgent.sendLinkProperties(oldLp);
+        waitForIdle();
+        cellNetworkCallback.assertNoCallback();
     }
 
     @Test
