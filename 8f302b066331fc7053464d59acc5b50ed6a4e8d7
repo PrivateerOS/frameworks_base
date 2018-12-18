@@ -22,6 +22,30 @@
       "revId": "8f302b066331fc7053464d59acc5b50ed6a4e8d7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "29b8990c_e76d9edf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1099269
+      },
+      "writtenOn": "2018-12-18T07:03:58Z",
+      "side": 1,
+      "message": "Sorry, this patch is not required for raw pointers. It\u0027s independent.\n\nWe measure the executing time of each input stage, IME stage is the longest one.\nThis patch is to improve the latency of the input event by skip this stage.\n\nWe are going to send the request for reviewing the changes that are required for our Game Streaming feature.\nWould provide the bug number or detail later.",
+      "parentUuid": "105177ae_f742a7b7",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 40
+      },
+      "revId": "8f302b066331fc7053464d59acc5b50ed6a4e8d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
