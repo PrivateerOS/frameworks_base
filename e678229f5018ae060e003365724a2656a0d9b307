@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e24d3646_7eb8a224",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1015378
+      },
+      "writtenOn": "2018-12-18T02:22:41Z",
+      "side": 1,
+      "message": "Add bug number and test stanza?",
+      "revId": "e678229f5018ae060e003365724a2656a0d9b307",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
