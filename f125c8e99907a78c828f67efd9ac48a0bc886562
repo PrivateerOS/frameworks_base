@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "35e6f35e_ac9b4654",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2441,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-19T03:28:46Z",
+      "side": 1,
+      "message": "Optional : I tend to think it\u0027s more readable to keep the qualified name here :\nConnectivityConstants.EVENT_PROVISIONING_NOTIFICATION\n\nAlso, with the loss of \"NetworkMonitor\" here I think it would be clearer if these constants somehow bear the mark of where they are coming from in their name.",
+      "range": {
+        "startLine": 2441,
+        "startChar": 21,
+        "endLine": 2441,
+        "endChar": 41
+      },
+      "revId": "f125c8e99907a78c828f67efd9ac48a0bc886562",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6797c96_dd453a3e",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2445,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-19T03:28:46Z",
+      "side": 1,
+      "message": "Note that the objection above does not really apply to this, or at least a lot more weakly",
+      "range": {
+        "startLine": 2445,
+        "startChar": 55,
+        "endLine": 2445,
+        "endChar": 80
+      },
+      "revId": "f125c8e99907a78c828f67efd9ac48a0bc886562",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "72911c55_3be8ca5a",
+        "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-19T03:28:46Z",
+      "side": 1,
+      "message": "These constants are shared with other components (see Protocol.java and the usage of BASE in the old NetworkMonitor). I don\u0027t think you can change their numeric values, especially to values that overlap (numerically or morally) with existing ones.",
+      "range": {
+        "startLine": 47,
+        "startChar": 28,
+        "endLine": 47,
+        "endChar": 59
+      },
+      "revId": "f125c8e99907a78c828f67efd9ac48a0bc886562",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d77adc46_174a7b97",
+        "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-19T03:28:46Z",
+      "side": 1,
+      "message": "Frankly calling these three cases collectively \"INVALID\" is very unintuitive. As you\u0027re only moving code in this patch maybe you can add a TODO to think of a better name ?",
+      "range": {
+        "startLine": 67,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 82
+      },
+      "revId": "f125c8e99907a78c828f67efd9ac48a0bc886562",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9602a159_bc640e65",
+        "filename": "tests/net/java/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-19T03:28:46Z",
+      "side": 1,
+      "message": "Curious : while I have no objection to this hunk, wouldn\u0027t the old code have continued to work ?",
+      "range": {
+        "startLine": 106,
+        "startChar": 27,
+        "endLine": 106,
+        "endChar": 57
+      },
+      "revId": "f125c8e99907a78c828f67efd9ac48a0bc886562",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
