@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d3451441_4cbbbb7f",
+        "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-26T09:52:00Z",
+      "side": 1,
+      "message": "It\u0027s just the one most available to my mental model, it\u0027s fairly common in programming. But I don\u0027t have a very strong opinion.\n\nI did a quick survey among popular languages :\nJava, C (incl. C++, C#, Obj-C), Haskell, Visual basic, Go, Rust, Swift do not have an exponentiation operator.\nRuby, Javascript, PHP, Perl, OCaml, sh use ** for exponentiation.\nR uses ^ for exponentiation.\n\nThat being said, calculators usually use ^. LaTeX also uses ^ to format something as an exponent.\n\nI asked Rémi and he also thought ^ is more natural. Changed to use ^ throughout.",
+      "parentUuid": "a9e3d817_5a262d39",
+      "range": {
+        "startLine": 64,
+        "startChar": 23,
+        "endLine": 64,
+        "endChar": 25
+      },
+      "revId": "92752d56a52c3dbe32ce7cbb473b6b60be8a06ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "014b8552_94a940af",
         "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "92752d56a52c3dbe32ce7cbb473b6b60be8a06ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0cfde073_68a7e172",
+        "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-26T09:52:00Z",
+      "side": 1,
+      "message": "Added the unit on the abscissa.\n\nAs for maintaining the graph, while I understand you concern, I see only two options :\n- Keep it, admit it\u0027s hard to maintain, and hope we won\u0027t have to change it often\n- Remove it entirely\n\nI think the graph has value to help understand. If we find it too hard to update, we can remove it later.\n\nBy the way if you\u0027re curious, the way I did it is simply by plotting the function above with L \u003d 75 and K \u003d 1/40 as noted on the graph in gnuplot, then drawing over it by making my emacs window translucent.",
+      "parentUuid": "014b8552_94a940af",
+      "range": {
+        "startLine": 104,
+        "startChar": 80,
+        "endLine": 104,
+        "endChar": 83
+      },
+      "revId": "92752d56a52c3dbe32ce7cbb473b6b60be8a06ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "75e0efc2_c9c0410b",
+        "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-26T09:52:00Z",
+      "side": 1,
+      "message": "Added.",
+      "parentUuid": "1e570536_f7f996b5",
+      "range": {
+        "startLine": 130,
+        "startChar": 7,
+        "endLine": 133,
+        "endChar": 62
+      },
+      "revId": "92752d56a52c3dbe32ce7cbb473b6b60be8a06ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ab3354b0_f424c756",
         "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
         "patchSetId": 2
@@ -91,6 +163,30 @@
       "revId": "92752d56a52c3dbe32ce7cbb473b6b60be8a06ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "672f79c8_76423b16",
+        "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-12-26T09:52:00Z",
+      "side": 1,
+      "message": "That makes sense. While I don\u0027t think the DB can really grow too big (in the sense that we\u0027ll apply separate limits that will oust lines from the database if it grows out of control), being able to set those values through GServices is a good idea.\nWe\u0027ll just have to be careful that the old relevance would become useless, so if we ever change these parameters we\u0027ll probably have to wipe the database.\n\nAdded a TODO.\n\nBecause this is destined to live in Mainline, we also should be able to update them by updating the module. This would be useful to migrate old constants. I tried to write the TODO in a way that does not imply any specific particular way.",
+      "parentUuid": "ab3354b0_f424c756",
+      "range": {
+        "startLine": 185,
+        "startChar": 60,
+        "endLine": 185,
+        "endChar": 64
+      },
+      "revId": "92752d56a52c3dbe32ce7cbb473b6b60be8a06ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
