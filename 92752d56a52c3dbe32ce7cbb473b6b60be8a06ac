@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "2d22dd8c_fa2d43bd",
+        "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1126614
+      },
+      "writtenOn": "2018-12-27T17:28:35Z",
+      "side": 1,
+      "message": "You left out fortran and python, which both use **. \n\nMore to the point, this is java, and in java, ^ is exclusive-or. I don\u0027t know of a language that uses ** for anything other than exponentiation.\n\nEither one is probably clear from context, but it is probably best to say what it means the first time that you use it.",
+      "parentUuid": "4fe9bc51_7ee2d2ba",
+      "range": {
+        "startLine": 64,
+        "startChar": 23,
+        "endLine": 64,
+        "endChar": 25
+      },
+      "revId": "92752d56a52c3dbe32ce7cbb473b6b60be8a06ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "014b8552_94a940af",
         "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
         "patchSetId": 2
