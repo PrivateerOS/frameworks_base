@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "4fe9bc51_7ee2d2ba",
+        "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-12-27T11:24:02Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d3451441_4cbbbb7f",
+      "range": {
+        "startLine": 64,
+        "startChar": 23,
+        "endLine": 64,
+        "endChar": 25
+      },
+      "revId": "92752d56a52c3dbe32ce7cbb473b6b60be8a06ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "014b8552_94a940af",
         "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
         "patchSetId": 2
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "Added the unit on the abscissa.\n\nAs for maintaining the graph, while I understand you concern, I see only two options :\n- Keep it, admit it\u0027s hard to maintain, and hope we won\u0027t have to change it often\n- Remove it entirely\n\nI think the graph has value to help understand. If we find it too hard to update, we can remove it later.\n\nBy the way if you\u0027re curious, the way I did it is simply by plotting the function above with L \u003d 75 and K \u003d 1/40 as noted on the graph in gnuplot, then drawing over it by making my emacs window translucent.",
       "parentUuid": "014b8552_94a940af",
+      "range": {
+        "startLine": 104,
+        "startChar": 80,
+        "endLine": 104,
+        "endChar": 83
+      },
+      "revId": "92752d56a52c3dbe32ce7cbb473b6b60be8a06ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2470e736_54476d35",
+        "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-12-27T11:24:02Z",
+      "side": 1,
+      "message": "good to know that, thanks.",
+      "parentUuid": "0cfde073_68a7e172",
       "range": {
         "startLine": 104,
         "startChar": 80,
