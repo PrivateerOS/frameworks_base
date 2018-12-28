@@ -2290,6 +2290,35 @@ public class CarrierConfigManager {
             "undelivered_sms_message_expiration_time";
 
     /**
+     * Defines carrier-specific Network capabilities which disable 464xlat on carrier networks.
+     * If {@link NetworkCapabilities} satisfies any of items in the list,
+     * {@link NetworkMisc#skip464xlat} in {@link NetworkAgent} is set true.
+     *
+     * String array consists of integer as capability in {@link NetworkCapabilities}
+     * and be splitted into ",".
+     * Disable 464xlat when a capability satisfies all given capabilities in the item.
+     * Given capability can have prefix "!" which means the capability should *NOT* have.
+     * Format:
+     * {
+     *     "capability_1,capability_2,!capability_3",
+     *     "capability_2"
+     * }
+     * Example:
+     * 464xlat will be disabled:
+     * if the network has {@link NetworkCapabilities#NET_CAPABILITY_IMS} and
+     * has not {@link NetworkCapabilities#NET_CAPABILITY_INTERNET}, or
+     * the network has {@link NetworkCapabilities#NET_CAPABILITY_CBS}
+     * <string-array name="skip464xlat_capabilities_string_array" num="2">
+     *     <item value="4,!12" />
+     *     <item value="5" />
+     * </string-array>
+     *
+     * @hide
+     */
+    public static final String KEY_SKIP_464XLAT_CAPABILITIES_STRING_ARRAY =
+            "skip464xlat_capabilities_string_array";
+
+    /**
      * Support for the original string display of CDMA MO call.
      * By default, it is disabled.
      * @hide
@@ -2794,6 +2823,12 @@ public class CarrierConfigManager {
         sDefaults.putInt(KEY_OPPORTUNISTIC_NETWORK_ENTRY_OR_EXIT_HYSTERESIS_TIME_LONG, 10000);
         /* Default value is 10 seconds. */
         sDefaults.putInt(KEY_OPPORTUNISTIC_NETWORK_DATA_SWITCH_HYSTERESIS_TIME_LONG, 10000);
+        sDefaults.putStringArray(KEY_SKIP_464XLAT_CAPABILITIES_STRING_ARRAY,
+                new String[]{
+                        "4,!12"
+                        //4: NET_CAPABILITY_IMS
+                        //12: NET_CAPABILITY_INTERNET
+                });
     }
 
     /**
