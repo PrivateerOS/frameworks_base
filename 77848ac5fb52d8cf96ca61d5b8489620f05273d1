@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "50cd5e25_96e69260",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-12-28T21:00:14Z",
+      "side": 1,
+      "message": "yeah, this will handle the DSDS case but not the DSDA case (which Android doesn\u0027t actually support), but I think I can make this code handle that too... I can get the subId from the NetworkSpecifier and use that to create the TM instance.",
+      "parentUuid": "5f21c7cd_b04c2687",
+      "range": {
+        "startLine": 345,
+        "startChar": 42,
+        "endLine": 345,
+        "endChar": 93
+      },
+      "revId": "77848ac5fb52d8cf96ca61d5b8489620f05273d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e63c8abc_1e2a0b49",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 1
