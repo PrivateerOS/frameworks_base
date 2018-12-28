@@ -92,6 +92,54 @@
       "revId": "77848ac5fb52d8cf96ca61d5b8489620f05273d1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "187bcade_42a305a2",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1444,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-12-28T23:19:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e63c8abc_1e2a0b49",
+      "range": {
+        "startLine": 1444,
+        "startChar": 72,
+        "endLine": 1444,
+        "endChar": 73
+      },
+      "revId": "77848ac5fb52d8cf96ca61d5b8489620f05273d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4bae2e81_70395823",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1444,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-12-28T23:19:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2431eefd_ced61c64",
+      "range": {
+        "startLine": 1444,
+        "startChar": 30,
+        "endLine": 1444,
+        "endChar": 31
+      },
+      "revId": "77848ac5fb52d8cf96ca61d5b8489620f05273d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
