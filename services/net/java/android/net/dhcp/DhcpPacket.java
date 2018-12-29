@@ -181,6 +181,11 @@ public abstract class DhcpPacket {
     protected Inet4Address mBroadcastAddress;
 
     /**
+     * DHCP Optional Type: DHCP Static Route
+     */
+    protected static final byte DHCP_STATIC_ROUTE = 33;
+
+    /**
      * DHCP Optional Type: Vendor specific information
      */
     protected static final byte DHCP_VENDOR_INFO = 43;

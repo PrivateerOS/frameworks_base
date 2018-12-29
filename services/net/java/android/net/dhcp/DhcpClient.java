@@ -149,10 +149,11 @@ public class DhcpClient extends StateMachine {
     // DHCP parameters that we request.
     /* package */ static final byte[] REQUESTED_PARAMS = new byte[] {
         DHCP_SUBNET_MASK,
+        DHCP_STATIC_ROUTE,
         DHCP_ROUTER,
         DHCP_DNS_SERVER,
         DHCP_DOMAIN_NAME,
-        DHCP_MTU,
+        // DHCP_MTU,
         DHCP_BROADCAST_ADDRESS,  // TODO: currently ignored.
         DHCP_LEASE_TIME,
         DHCP_RENEWAL_TIME,
