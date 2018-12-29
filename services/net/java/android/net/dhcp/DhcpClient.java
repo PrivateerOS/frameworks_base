@@ -280,6 +280,7 @@ public class DhcpClient extends StateMachine {
 
         mHwAddr = mIface.macAddr.toByteArray();
         mInterfaceBroadcastAddr = new PacketSocketAddress(mIface.index, DhcpPacket.ETHER_BROADCAST);
+        mInterfaceBroadcastAddr.sll_protocol = 0x0800;
         return true;
     }
 
