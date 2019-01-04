@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "07d5e56a_d4c451bb",
+        "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-01-04T08:24:17Z",
+      "side": 1,
+      "message": "There are four items below. Is this \u0027four\u0027?",
+      "range": {
+        "startLine": 172,
+        "startChar": 44,
+        "endLine": 172,
+        "endChar": 47
+      },
+      "revId": "6d2edc3d649cfffac0203ac3d8a3cde7c7be3c2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "63d32bdb_8dd63e80",
+        "filename": "services/ipmemorystore/java/com/android/server/net/ipmemorystore/RelevanceUtils.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-01-04T08:24:17Z",
+      "side": 1,
+      "message": "Sorry to ask this. Could the meaning of this sentence be a time duration? Because the return value is a duration(e.g., 400 days), this is not a specific date yet @return. It will be a new expiration date after combining with current time.",
+      "range": {
+        "startLine": 272,
+        "startChar": 15,
+        "endLine": 272,
+        "endChar": 30
+      },
+      "revId": "6d2edc3d649cfffac0203ac3d8a3cde7c7be3c2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "abb8908f_b993aa04",
+        "filename": "tests/net/java/com/android/server/net/ipmemorystore/RelevanceUtilsTests.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-01-04T08:24:17Z",
+      "side": 1,
+      "message": "Is this intended to put an empty test here?",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 5
+      },
+      "revId": "6d2edc3d649cfffac0203ac3d8a3cde7c7be3c2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
