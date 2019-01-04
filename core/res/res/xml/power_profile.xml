@@ -126,6 +126,8 @@
     <value>0</value>
   </array>
   <item name="modem.controller.voltage">0</item>
+  <item name="thermal.skin.temperature.shutdown.preprod.c">60</item>
+  <item name="thermal.skin.temperature.shutdown.prod.c">60</item>
 
   <!-- GPS related values. Default is 0.-->
   <array name="gps.signalqualitybased"> <!-- Strength 0 to 1 -->

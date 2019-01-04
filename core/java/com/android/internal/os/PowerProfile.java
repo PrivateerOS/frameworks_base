@@ -103,6 +103,10 @@ public class PowerProfile {
     public static final String POWER_MODEM_CONTROLLER_TX = "modem.controller.tx";
     public static final String POWER_MODEM_CONTROLLER_OPERATING_VOLTAGE =
             "modem.controller.voltage";
+    public static final String THERMAL_SKIN_TEMPERATURE_SHUTDOWN_PREPROD_CELSIUS =
+            "thermal.skin.temperature.shutdown.preprod.c";
+    public static final String THERMAL_SKIN_TEMPERATURE_SHUTDOWN_PROD_CELSIUS =
+            "thermal.skin.temperature.shutdown.prod.c";
 
     /**
      * Power consumption when GPS is on.
