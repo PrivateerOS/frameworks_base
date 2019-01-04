@@ -249,6 +249,12 @@ public class NetworkMonitor extends StateMachine {
      */
     public static final int EVENT_DNS_NOTIFICATION = BASE + 17;
 
+    /**
+     * This event will be sent when device login the captive portal network. ConnectivityService
+     * will trigger a notification to notify user that the network is connected.
+     */
+    public static final int EVENT_CAPTIVE_PORTAL_NETWORK_CONNECTED = BASE + 18;
+
     // Start mReevaluateDelayMs at this value and double.
     private static final int INITIAL_REEVALUATE_DELAY_MS = 1000;
     private static final int MAX_REEVALUATE_DELAY_MS = 10*60*1000;
@@ -559,6 +565,10 @@ public class NetworkMonitor extends StateMachine {
             mConnectivityServiceHandler.sendMessage(obtainMessage(EVENT_NETWORK_TESTED,
                     NETWORK_TEST_RESULT_VALID, mNetId, null));
             mValidations++;
+            if (mLaunchCaptivePortalAppBroadcastReceiver != null) {
+                mConnectivityServiceHandler.sendMessage(obtainMessage(
+                        EVENT_CAPTIVE_PORTAL_NETWORK_CONNECTED, mNetId, 0));
+            }
         }
 
         @Override

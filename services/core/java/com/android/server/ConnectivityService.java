@@ -95,7 +95,6 @@ import android.net.util.NetdService;
 import android.os.Binder;
 import android.os.Build;
 import android.os.Bundle;
-import android.os.FileUtils;
 import android.os.Handler;
 import android.os.HandlerThread;
 import android.os.IBinder;
@@ -2454,6 +2453,11 @@ public class ConnectivityService extends IConnectivityManager.Stub
             switch (msg.what) {
                 default:
                     return false;
+                case NetworkMonitor.EVENT_CAPTIVE_PORTAL_NETWORK_CONNECTED: {
+                    final NetworkAgentInfo nai = getNetworkAgentInfoForNetId(msg.arg1);
+                    if (nai == null) break;
+                    showConnectedNotification(nai, NotificationType.CONNECTED);
+                }
                 case NetworkMonitor.EVENT_NETWORK_TESTED: {
                     final NetworkAgentInfo nai = getNetworkAgentInfoForNetId(msg.arg2);
                     if (nai == null) break;
@@ -3147,6 +3151,13 @@ public class ConnectivityService extends IConnectivityManager.Stub
         }
         pw.decreaseIndent();
         pw.decreaseIndent();
+    }
+
+    private void showConnectedNotification(NetworkAgentInfo nai, NotificationType type) {
+        Intent intent = new Intent(Settings.ACTION_WIFI_SETTINGS);
+        PendingIntent pendingIntent = PendingIntent.getActivity(
+                mContext, 0, intent, PendingIntent.FLAG_CANCEL_CURRENT);
+        mNotifier.showNotification(nai.network.netId, type, nai, null, pendingIntent, true);
     }
 
     private void showValidationNotification(NetworkAgentInfo nai, NotificationType type) {
