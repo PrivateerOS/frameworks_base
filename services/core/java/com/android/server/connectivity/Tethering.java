@@ -1155,18 +1155,25 @@ public class Tethering extends BaseNetworkObserver {
                 transitionTo(mSetIpForwardingEnabledErrorState);
                 return false;
             }
+
+            if (!cfg.enableLegacyDhcpServer && !cfg.enableLegacyDnsProxyServer) {
+                mLog.log("SET master tether settings: ON");
+                return true;
+            }
+
             // TODO: Randomize DHCPv4 ranges, especially in hotspot mode.
             // Legacy DHCP server is disabled if passed an empty ranges array
             final String[] dhcpRanges = cfg.enableLegacyDhcpServer
                     ? cfg.legacyDhcpRanges
                     : new String[0];
+
             try {
                 // TODO: Find a more accurate method name (startDHCPv4()?).
-                mNMService.startTethering(dhcpRanges);
+                mNMService.startTetheringLegacy(cfg.enableLegacyDnsProxyServer, dhcpRanges);
             } catch (Exception e) {
                 try {
                     mNMService.stopTethering();
-                    mNMService.startTethering(dhcpRanges);
+                    mNMService.startTetheringLegacy(cfg.enableLegacyDnsProxyServer, dhcpRanges);
                 } catch (Exception ee) {
                     mLog.e(ee);
                     transitionTo(mStartTetheringErrorState);
@@ -1837,6 +1844,7 @@ public class Tethering extends BaseNetworkObserver {
         final TetherState tetherState = new TetherState(
                 new IpServer(iface, mLooper, interfaceType, mLog, mNMService, mStatsService,
                              makeControlCallback(), mConfig.enableLegacyDhcpServer,
+                             mConfig.enableLegacyDnsProxyServer,
                              mDeps.getIpServerDependencies(mContext)));
         mTetherStates.put(iface, tetherState);
         tetherState.ipServer.start();
