@@ -20,6 +20,8 @@ import static android.os.UserHandle.PER_USER_RANGE;
 
 import android.os.Parcel;
 
+import java.util.Set;
+
 /**
  * An inclusive range of UIDs.
  *
@@ -104,4 +106,13 @@ public final class UidRange extends UidRangeParcel {
                 return new UidRange[size];
             }
     };
+
+    public static boolean containsUid(Set<UidRange> ranges, int uid) {
+        for (UidRange range : ranges) {
+            if (range.contains(uid)) {
+                return true;
+            }
+        }
+        return false;
+    }
 }
