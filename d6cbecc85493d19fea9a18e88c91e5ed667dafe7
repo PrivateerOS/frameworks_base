@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c5f551bd_cf622a09",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1454,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-01-09T06:05:11Z",
+      "side": 1,
+      "message": "tm.getServiceState might return null. We may need to check if dataSs is null or not before accessing it to prevent null pointer exception.",
+      "range": {
+        "startLine": 1454,
+        "startChar": 47,
+        "endLine": 1454,
+        "endChar": 53
+      },
+      "revId": "d6cbecc85493d19fea9a18e88c91e5ed667dafe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
