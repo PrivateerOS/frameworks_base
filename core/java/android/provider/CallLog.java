@@ -158,6 +158,11 @@ public class CallLog {
         public static final String DEFAULT_SORT_ORDER = "date DESC";
 
         /**
+         * @hide
+         */
+        public static final String DESC_ID_SORT_ORDER = "_id DESC";
+
+        /**
          * The MIME type of {@link #CONTENT_URI} and {@link #CONTENT_FILTER_URI}
          * providing a directory of calls.
          */
@@ -742,6 +747,122 @@ public class CallLog {
         }
 
         /**
+         * Updates a call's duration in the call log.
+         *
+         * @param context the context used to get the ContentResolver
+         * @param number the phone number to be added to the calls db
+         * @param accountHandle The accountHandle object identifying the provider of the call
+         * @param duration call duration in seconds
+         * @param addForAllUsers If true, the call is added to the call log of all currently
+         *          running users. The caller must have the MANAGE_USERS permission if this is true.
+         * @param userToBeUpdated {@link UserHandle} of user that the call is going to be
+         *                           inserted to. null if it is inserted to the current user. The
+         *                           value is ignored if @{link addForAllUsers} is true.
+         * @return
+         * {@hide}
+         */
+        public static Uri updateCallDuration(Context context, String number,
+                PhoneAccountHandle accountHandle, int duration, boolean addForAllUsers,
+                UserHandle userToBeUpdated) {
+
+            TelecomManager tm = null;
+            try {
+                tm = TelecomManager.from(context);
+            } catch (UnsupportedOperationException e) {
+                // doing nothing.
+                if (VERBOSE_LOG) {
+                    Log.v(LOG_TAG, "No TelecomManager for update call duration.");
+                }
+            }
+
+            String accountAddress = null;
+            if (tm != null && accountHandle != null) {
+                PhoneAccount account = tm.getPhoneAccount(accountHandle);
+                if (account != null) {
+                    Uri address = account.getSubscriptionAddress();
+                    if (address != null) {
+                        accountAddress = address.getSchemeSpecificPart();
+                    }
+                }
+            }
+
+            // accountHandle information
+            String accountComponentString = null;
+            String accountId = null;
+            if (accountHandle != null) {
+                accountComponentString = accountHandle.getComponentName().flattenToString();
+                accountId = accountHandle.getId();
+            }
+
+            ContentValues values = new ContentValues(6);
+            values.put(NUMBER, number);
+            values.put(PHONE_ACCOUNT_COMPONENT_NAME, accountComponentString);
+            values.put(PHONE_ACCOUNT_ID, accountId);
+            values.put(PHONE_ACCOUNT_ADDRESS, accountAddress);
+            values.put(DURATION, Long.valueOf(duration));
+
+            final UserManager userManager = context.getSystemService(UserManager.class);
+            final int currentUserId = userManager.getUserHandle();
+
+            UserHandle targetUserHandle = null;
+            Uri result = null;
+            if (addForAllUsers) {
+                targetUserHandle = UserHandle.SYSTEM;
+                Uri uriForSystem =
+                        findCallLogIdAndUpdateDuration(context, userManager, targetUserHandle,
+                                values);
+
+                if (uriForSystem == null
+                        || SHADOW_AUTHORITY.equals(uriForSystem.getAuthority())) {
+                    // This means the system user is still encrypted and the entry has inserted
+                    // into the shadow.  This means other users are still all encrypted.
+                    // Nothing further to do; just return null.
+                    return null;
+                }
+
+                // Otherwise, also update all other users that are running and unlocked.
+                final List<UserInfo> users = userManager.getUsers(true);
+
+                final int count = users.size();
+                for (int i = 0; i < count; i++) {
+                    final UserInfo userInfo = users.get(i);
+                    final UserHandle userHandle = userInfo.getUserHandle();
+                    final int userId = userHandle.getIdentifier();
+
+                    if (userHandle.isSystem()) {
+                        // Already written.
+                        continue;
+                    }
+
+                    if (!shouldHaveSharedCallLogEntries(context, userManager, userId)) {
+                        // Shouldn't have calllog entries.
+                        continue;
+                    }
+
+                    // For other users, we write only when they're running *and* decrypted.
+                    // Other providers will copy from the system user's real provider, when they
+                    // start.
+                    if (userManager.isUserRunning(userHandle)
+                            && userManager.isUserUnlocked(userHandle)) {
+                        final Uri uri = addEntryAndRemoveExpiredEntries(context, userManager,
+                                userHandle, values);
+                        if (userId == currentUserId) {
+                            result = uri;
+                        }
+                    }
+                }
+
+            } else {
+                targetUserHandle = userToBeUpdated != null
+                        ? userToBeUpdated
+                        : UserHandle.of(currentUserId);
+                result = findCallLogIdAndUpdateDuration(context, userManager, targetUserHandle,
+                        values);
+            }
+            return result;
+        }
+
+        /**
          * Adds a call to the call log.
          *
          * @param ci the CallerInfo object to get the target contact from.  Can be null
@@ -772,19 +893,6 @@ public class CallLog {
          * @param callBlockReason The reason why the call is blocked.
          * @param callScreeningAppName The call screening application name which block the call.
          * @param callScreeningComponentName The call screening component name which block the call.
-         * @param callIdPackageName The package name of the
-         *      {@link android.telecom.CallScreeningService} which provided
-         *      {@link CallIdentification}.
-         * @param callIdAppName The app name of the {@link android.telecom.CallScreeningService}
-         *                      which provided {@link CallIdentification}.
-         * @param callIdName The caller name provided by the
-         *      {@link android.telecom.CallScreeningService}.
-         * @param callIdDescription The caller description provided by the
-         *      {@link android.telecom.CallScreeningService}.
-         * @param callIdDetails The caller details provided by the
-         *      {@link android.telecom.CallScreeningService}.
-         * @param callIdCallType The caller type provided by the
-         *      {@link android.telecom.CallScreeningService}.
          *
          * @result The URI of the call log entry belonging to the user that made or received this
          *        call.  This could be of the shadow provider.  Do not return it to non-system apps,
@@ -1063,6 +1171,19 @@ public class CallLog {
             }
         }
 
+        private static Uri findCallLogIdAndUpdateDuration(Context context, UserManager userManager,
+                UserHandle user, ContentValues values) {
+            final Uri uri = ContentProvider.maybeAddUserId(
+                    userManager.isUserUnlocked(user) ? CONTENT_URI : SHADOW_CONTENT_URI,
+                    user.getIdentifier());
+
+            long callLogId = getLatestCallLogId(context, userManager, user, values);
+            if (callLogId > 0) {
+                updateDuration(context, uri, Long.toString(callLogId), values.getAsLong(DURATION));
+            }
+            return uri;
+        }
+
         private static Uri addEntryAndRemoveExpiredEntries(Context context, UserManager userManager,
                 UserHandle user, ContentValues values) {
             final ContentResolver resolver = context.getContentResolver();
@@ -1138,14 +1259,26 @@ public class CallLog {
             if (TextUtils.isEmpty(countryIso)) {
                 return;
             }
-            final String normalizedNumber = PhoneNumberUtils.formatNumberToE164(number,
-                    getCurrentCountryIso(context));
+            final String normalizedNumber = PhoneNumberUtils.formatNumberToE164(number, countryIso);
             if (TextUtils.isEmpty(normalizedNumber)) {
                 return;
             }
             final ContentValues values = new ContentValues();
             values.put(Phone.NORMALIZED_NUMBER, normalizedNumber);
             resolver.update(Data.CONTENT_URI, values, Data._ID + "=?", new String[] {dataId});
+        }
+
+        /**
+         * Update the call duration for the given dataId in the CallLog.
+         */
+        private static int updateDuration(Context context, Uri uri, String dataId, long duration) {
+            if (duration < 0 || TextUtils.isEmpty(dataId)) {
+                return -1;
+            }
+            final ContentResolver resolver = context.getContentResolver();
+            final ContentValues values = new ContentValues();
+            values.put(DURATION, duration);
+            return resolver.update(uri, values, Data._ID + "=?", new String[] {dataId});
         }
 
         private static String getCurrentCountryIso(Context context) {
@@ -1159,6 +1292,46 @@ public class CallLog {
                 }
             }
             return countryIso;
+        }
+
+        private static long getLatestCallLogId(Context context, UserManager userManager,
+                UserHandle user, ContentValues values) {
+            final ContentResolver resolver = context.getContentResolver();
+
+            // Since we're doing this operation on behalf of an app, we only
+            // want to use the actual "unlocked" state.
+            final Uri uri = ContentProvider.maybeAddUserId(
+                    userManager.isUserUnlocked(user) ? CONTENT_URI : SHADOW_CONTENT_URI,
+                    user.getIdentifier());
+
+            if (VERBOSE_LOG) {
+                Log.v(LOG_TAG, String.format("Querying from %s", uri));
+            }
+
+            Cursor cursor = null;
+            try {
+                String [] projection = new String [] {Data._ID};
+                String selection = PHONE_ACCOUNT_COMPONENT_NAME + " = ?"
+                        + " AND " + PHONE_ACCOUNT_ID + " = ?"
+                        + " AND " + PHONE_ACCOUNT_ADDRESS + " = ?"
+                        + " AND " + NUMBER + " = ?";
+                String [] selectionArgs = new String[] {
+                        values.getAsString(PHONE_ACCOUNT_COMPONENT_NAME),
+                        values.getAsString(PHONE_ACCOUNT_ID),
+                        values.getAsString(PHONE_ACCOUNT_ADDRESS),
+                        values.getAsString(NUMBER)};
+                cursor = resolver
+                        .query(uri, projection, selection, selectionArgs, DESC_ID_SORT_ORDER);
+                if (cursor != null && cursor.moveToFirst()) {
+                    long callLogId = cursor.getLong(cursor.getColumnIndexOrThrow(Data._ID));
+                    return callLogId;
+                }
+            } finally {
+                if (cursor != null) {
+                    cursor.close();
+                }
+            }
+            return -1;
         }
     }
 }
