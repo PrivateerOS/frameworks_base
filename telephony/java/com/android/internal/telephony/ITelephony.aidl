@@ -1804,6 +1804,7 @@ interface ITelephony {
     int setImsProvisioningString(int subId, int key, String value);
 
     /**
+
      * Update Emergency Number List for Test Mode.
      */
     void updateEmergencyNumberListTestMode(int action, in EmergencyNumber num);
@@ -1829,7 +1830,7 @@ interface ITelephony {
      * @hide
      */
     boolean isMultisimCarrierRestricted();
-    
+
     /**
      * Switch configs to enable multi-sim or switch back to single-sim
      * @hide
@@ -1840,4 +1841,11 @@ interface ITelephony {
      * @hide
      */
     int getNumOfActiveSims();
+
+    /**
+     * Returns true if the specified type of application (e.g. {@link #APPTYPE_CSIM} is present
+     * on the UICC card.
+     * @hide
+     */
+    boolean isApplicationOnUicc(int subId, int appType);
 }
