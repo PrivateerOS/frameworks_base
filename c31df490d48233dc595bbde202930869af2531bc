@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1305f5fb_79b2db54",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9756,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2019-01-10T18:47:33Z",
+      "side": 1,
+      "message": "Why  @hide? Should be @SystemApi?",
+      "range": {
+        "startLine": 9756,
+        "startChar": 8,
+        "endLine": 9756,
+        "endChar": 12
+      },
+      "revId": "c31df490d48233dc595bbde202930869af2531bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "430e45a7_4f6f9b01",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9758,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2019-01-10T18:47:33Z",
+      "side": 1,
+      "message": "Do not ask for sub id as param here, isntead use getSubId(), since TelephonyManager pattern requires a subId (or it will use default).",
+      "range": {
+        "startLine": 9758,
+        "startChar": 19,
+        "endLine": 9758,
+        "endChar": 37
+      },
+      "revId": "c31df490d48233dc595bbde202930869af2531bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "361d184c_8bc8cdf2",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9758,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2019-01-10T18:47:33Z",
+      "side": 1,
+      "message": "add @RequiresPermission(android.Manifest.permission.READ_PRIVILEGED_PHONE_STATE)",
+      "revId": "c31df490d48233dc595bbde202930869af2531bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
