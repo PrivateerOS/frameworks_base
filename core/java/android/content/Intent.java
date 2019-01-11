@@ -3186,6 +3186,10 @@ public class Intent implements Parcelable, Cloneable {
     public static final String ACTION_INSTALL_LIVEIMAGE =
             "android.intent.action.INSTALL_LIVEIMAGE";
 
+    public static final String ACTION_NOTIFY_IF_IN_LIVEIMAGE =
+            "android.intent.action.NOTIFY_IF_IN_LIVEIMAGE";
+
+
     /**
      * Broadcast sent by the system when a user is started. Carries an extra
      * EXTRA_USER_HANDLE that has the userHandle of the user.  This is only sent to
