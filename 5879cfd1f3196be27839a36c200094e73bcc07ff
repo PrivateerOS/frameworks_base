@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "deed7900_ff56617f",
+        "filename": "telephony/java/com/android/internal/telephony/ITelephony.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 1782,
+      "author": {
+        "id": 1254469
+      },
+      "writtenOn": "2019-01-11T16:06:57Z",
+      "side": 1,
+      "message": "subId to be removed here and in comments above",
+      "revId": "5879cfd1f3196be27839a36c200094e73bcc07ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
