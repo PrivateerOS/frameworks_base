@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "56f0f098_ecd471eb",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9756,
+      "author": {
+        "id": 1265670
+      },
+      "writtenOn": "2019-01-11T04:28:31Z",
+      "side": 1,
+      "message": "Add @SystemApi",
+      "parentUuid": "1305f5fb_79b2db54",
+      "range": {
+        "startLine": 9756,
+        "startChar": 8,
+        "endLine": 9756,
+        "endChar": 12
+      },
+      "revId": "c31df490d48233dc595bbde202930869af2531bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "430e45a7_4f6f9b01",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 1
@@ -62,6 +86,48 @@
       "revId": "c31df490d48233dc595bbde202930869af2531bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ad32e170_60311625",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9758,
+      "author": {
+        "id": 1265670
+      },
+      "writtenOn": "2019-01-11T04:28:31Z",
+      "side": 1,
+      "message": "I removed subId in parameter and modified to use getSubId() API",
+      "parentUuid": "430e45a7_4f6f9b01",
+      "range": {
+        "startLine": 9758,
+        "startChar": 19,
+        "endLine": 9758,
+        "endChar": 37
+      },
+      "revId": "c31df490d48233dc595bbde202930869af2531bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "72cd2b0f_fa3c5e4a",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9758,
+      "author": {
+        "id": 1265670
+      },
+      "writtenOn": "2019-01-11T04:28:31Z",
+      "side": 1,
+      "message": "add @RequiresPermission(android.Manifest.permission.READ_PRIVILEGED_PHONE_STATE)",
+      "parentUuid": "361d184c_8bc8cdf2",
+      "revId": "c31df490d48233dc595bbde202930869af2531bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
