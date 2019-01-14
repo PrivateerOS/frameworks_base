@@ -16,6 +16,24 @@
       "revId": "5879cfd1f3196be27839a36c200094e73bcc07ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1e29613e_e72d9a67",
+        "filename": "telephony/java/com/android/internal/telephony/ITelephony.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 1782,
+      "author": {
+        "id": 1265670
+      },
+      "writtenOn": "2019-01-14T07:14:18Z",
+      "side": 1,
+      "message": "This comment is for PhoneInterfaceManager\nsubId is needed in PhoneInterfaceManager. isn\u0027t it?",
+      "parentUuid": "deed7900_ff56617f",
+      "revId": "5879cfd1f3196be27839a36c200094e73bcc07ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
