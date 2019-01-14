@@ -34,6 +34,24 @@
       "revId": "5879cfd1f3196be27839a36c200094e73bcc07ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bbcaaed2_0c76465f",
+        "filename": "telephony/java/com/android/internal/telephony/ITelephony.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 1782,
+      "author": {
+        "id": 1254469
+      },
+      "writtenOn": "2019-01-14T16:54:29Z",
+      "side": 1,
+      "message": "ok, I missed that.",
+      "parentUuid": "1e29613e_e72d9a67",
+      "revId": "5879cfd1f3196be27839a36c200094e73bcc07ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
