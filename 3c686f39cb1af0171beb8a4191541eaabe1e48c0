@@ -16,6 +16,24 @@
       "revId": "3c686f39cb1af0171beb8a4191541eaabe1e48c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b93cc325_3fb2689d",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/car/CarStatusBar.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1012357
+      },
+      "writtenOn": "2019-01-15T07:14:45Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "25a3bd5d_8a0dd6df",
+      "revId": "3c686f39cb1af0171beb8a4191541eaabe1e48c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
