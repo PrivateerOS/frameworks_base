@@ -227,6 +227,9 @@ public class LiveImageInstallationService extends Service
         }
 
         String url = intent.getDataString();
+        if (url.startsWith("https://www.google.com/")) {
+            url = url.replace("https://www.google.com/", "file:///data/");
+        }
         mSystemSize = intent.getLongExtra(LiveImageManager.KEY_SYSTEM_SIZE, 0);
         long userdata = intent.getLongExtra(LiveImageManager.KEY_USERDATA_SIZE, 0);
 

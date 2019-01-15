@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Live Image</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="downloading_dots">Downloading…</string>
+    <string name="downloaded">Downloaded</string>
+    <string name="reboot_to_liveimage">Reboot into LiveImage</string>
+</resources>
