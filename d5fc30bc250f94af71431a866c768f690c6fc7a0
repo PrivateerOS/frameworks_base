@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "82499c88_8965b3ed",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 17292,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2019-01-15T14:52:01Z",
+      "side": 1,
+      "message": "if you care about _all_ APKs [even those on a system partition], this should be a parse flag and we should fail at APK parse time. otherwise, this should be a pre-validation step in the PackageInstaller so we never get to this point unless we\u0027re fairly confident the APK is installable.",
+      "range": {
+        "startLine": 17290,
+        "startChar": 0,
+        "endLine": 17292,
+        "endChar": 0
+      },
+      "revId": "d5fc30bc250f94af71431a866c768f690c6fc7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
