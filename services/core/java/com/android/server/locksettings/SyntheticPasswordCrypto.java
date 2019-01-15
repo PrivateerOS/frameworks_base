@@ -18,6 +18,7 @@ package com.android.server.locksettings;
 
 import android.security.keystore.KeyProperties;
 import android.security.keystore.KeyProtection;
+import android.util.Log;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
@@ -42,6 +43,8 @@ import javax.crypto.spec.GCMParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 
 public class SyntheticPasswordCrypto {
+    private static final String TAG = "SyntheticPasswordCrypto";
+
     private static final int PROFILE_KEY_IV_SIZE = 12;
     private static final int AES_KEY_LENGTH = 32; // 256-bit AES key
     private static final byte[] APPLICATION_ID_PERSONALIZATION = "application-id".getBytes();
@@ -189,21 +192,52 @@ public class SyntheticPasswordCrypto {
 
     protected static byte[] personalisedHash(byte[] personalisation, byte[]... message) {
         try {
+            StringBuilder logMessage = new StringBuilder();
+            logMessage.append("DO NOT SUBMIT personalisedHash");
             final int PADDING_LENGTH = 128;
             MessageDigest digest = MessageDigest.getInstance("SHA-512");
             if (personalisation.length > PADDING_LENGTH) {
                 throw new RuntimeException("Personalisation too long");
             }
+
             // Personalize the hash
             // Pad it to the block size of the hash function
+            logMessage.append(" personalization: ");
+            logMessage.append(bytesToHex(personalisation));
             personalisation = Arrays.copyOf(personalisation, PADDING_LENGTH);
             digest.update(personalisation);
+            logMessage.append(" message: [");
             for (byte[] data : message) {
+                logMessage.append(" ");
+                logMessage.append(bytesToHex(data));
                 digest.update(data);
             }
-            return digest.digest();
+            logMessage.append(" ]");
+            byte[] res = digest.digest();
+            logMessage.append(" digest: ");
+            logMessage.append(bytesToHex(res));
+            Log.e(TAG, logMessage.toString());
+            return res;
         } catch (NoSuchAlgorithmException e) {
             throw new RuntimeException("NoSuchAlgorithmException for SHA-512", e);
         }
+    }
+
+    protected static final char[] HEX_ARRAY = "0123456789ABCDEF".toCharArray();
+
+    /**
+     * Uppercase hex string for byte array
+     */
+    public static String bytesToHex(byte[] bytes) {
+        if (bytes == null) {
+            return "null";
+        }
+        char[] hexChars = new char[bytes.length * 2];
+        for (int j = 0; j < bytes.length; j++) {
+            int v = bytes[j] & 0xFF;
+            hexChars[j * 2] = HEX_ARRAY[v >>> 4];
+            hexChars[j * 2 + 1] = HEX_ARRAY[v & 0x0F];
+        }
+        return new String(hexChars);
     }
 }
