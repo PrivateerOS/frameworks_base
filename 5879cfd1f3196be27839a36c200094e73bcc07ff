@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "a63fdf43_b0f039e7",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 9749,
+      "author": {
+        "id": 1265670
+      },
+      "writtenOn": "2019-01-16T07:44:36Z",
+      "side": 1,
+      "message": "I will modify to the comment as your recommendation.",
+      "parentUuid": "17160813_e5f9f107",
+      "revId": "5879cfd1f3196be27839a36c200094e73bcc07ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c336865b_b9d82584",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 2
@@ -30,6 +48,30 @@
       "writtenOn": "2019-01-15T17:58:41Z",
       "side": 1,
       "message": "Recommend the name:\nisApplicationOnUicc",
+      "range": {
+        "startLine": 9760,
+        "startChar": 19,
+        "endLine": 9760,
+        "endChar": 37
+      },
+      "revId": "5879cfd1f3196be27839a36c200094e73bcc07ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "142f192f_5ee2a86a",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 9760,
+      "author": {
+        "id": 1265670
+      },
+      "writtenOn": "2019-01-16T07:44:36Z",
+      "side": 1,
+      "message": "isApplicationOnIcc is already used UiccProfile.java\nDo you want to change all API name?",
+      "parentUuid": "c336865b_b9d82584",
       "range": {
         "startLine": 9760,
         "startChar": 19,
