@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eb456149_085ca7d3",
+        "filename": "packages/LiveImagePicker/test/boot-live-image.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1135739
+      },
+      "writtenOn": "2019-01-16T03:24:07Z",
+      "side": 1,
+      "message": "this test script is obsolete",
+      "revId": "b426410609d12b5ec8a9d6f1b9e745e3e59ba1a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
