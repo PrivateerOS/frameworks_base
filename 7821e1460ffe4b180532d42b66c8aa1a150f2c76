@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cc4d866a_9e7cb4f0",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1013030
+      },
+      "writtenOn": "2019-01-17T15:12:45Z",
+      "side": 1,
+      "message": "isn\u0027t this always -1 here? Also, need to check return value of checkPackage.",
+      "range": {
+        "startLine": 75,
+        "startChar": 29,
+        "endLine": 75,
+        "endChar": 39
+      },
+      "revId": "7821e1460ffe4b180532d42b66c8aa1a150f2c76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "22a7c06e_2db50c58",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1013030
+      },
+      "writtenOn": "2019-01-17T15:12:45Z",
+      "side": 1,
+      "message": "what was the original reason for passing these in - access control checks, or are they relevant to the bugreport itself?",
+      "range": {
+        "startLine": 82,
+        "startChar": 27,
+        "endLine": 82,
+        "endChar": 66
+      },
+      "revId": "7821e1460ffe4b180532d42b66c8aa1a150f2c76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
