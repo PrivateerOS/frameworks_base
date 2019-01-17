@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ac29b747_b882b642",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-01-17T16:18:30Z",
+      "side": 1,
+      "message": "It throws a SecurityException if the check fails. Not enough?\n\n(oops about the callingUid - fixed)",
+      "parentUuid": "cc4d866a_9e7cb4f0",
+      "range": {
+        "startLine": 75,
+        "startChar": 29,
+        "endLine": 75,
+        "endChar": 39
+      },
+      "revId": "7821e1460ffe4b180532d42b66c8aa1a150f2c76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "22a7c06e_2db50c58",
         "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "7821e1460ffe4b180532d42b66c8aa1a150f2c76",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7ccbc0ab_e4af2fdd",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-01-17T16:18:30Z",
+      "side": 1,
+      "message": "It\u0027s only to get user consent later. Not used in bugreport in any form\n\n(The consent service does the checks already, but on principle we should check it at the earliest convenience as well, since once they are available they may get used elsewhere)",
+      "parentUuid": "22a7c06e_2db50c58",
+      "range": {
+        "startLine": 82,
+        "startChar": 27,
+        "endLine": 82,
+        "endChar": 66
+      },
+      "revId": "7821e1460ffe4b180532d42b66c8aa1a150f2c76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
