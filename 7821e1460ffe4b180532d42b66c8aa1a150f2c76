@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "c183da1b_b01e37e5",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-01-17T16:31:43Z",
+      "side": 1,
+      "message": "Yes only via binder. A few services I checked did it this way (eg: StorageManagerService.mkdirs)",
+      "parentUuid": "df137ce3_35611dca",
+      "range": {
+        "startLine": 75,
+        "startChar": 29,
+        "endLine": 75,
+        "endChar": 39
+      },
+      "revId": "7821e1460ffe4b180532d42b66c8aa1a150f2c76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "22a7c06e_2db50c58",
         "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
         "patchSetId": 4
