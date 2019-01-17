@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "990cf2e1_b42a0c5a",
+        "filename": "core/java/android/os/BugreportManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-01-17T14:44:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "33e304e1_af1af297",
+      "range": {
+        "startLine": 115,
+        "startChar": 35,
+        "endLine": 115,
+        "endChar": 91
+      },
+      "revId": "730f59114d57bc687d94ebe62c53a8cd4b6b9898",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "be4d5a9a_b4449dec",
         "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
         "patchSetId": 2
@@ -39,6 +63,24 @@
       "revId": "730f59114d57bc687d94ebe62c53a8cd4b6b9898",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "efbcbe3e_98c5aecc",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-01-17T14:44:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be4d5a9a_b4449dec",
+      "revId": "730f59114d57bc687d94ebe62c53a8cd4b6b9898",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
