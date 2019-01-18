@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3f432fa2_81ac01fc",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1760,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-01-18T15:22:06Z",
+      "side": 1,
+      "message": "by offline discuss with jean\nneed to properly shutdown this",
+      "range": {
+        "startLine": 1760,
+        "startChar": 48,
+        "endLine": 1760,
+        "endChar": 71
+      },
+      "revId": "ab1427d821f31793197c40f7d26a61f792a20741",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
