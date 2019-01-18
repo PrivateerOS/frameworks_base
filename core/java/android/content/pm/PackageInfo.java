@@ -556,8 +556,10 @@ public class PackageInfo implements Parcelable {
      * @hide
      */
     public PackageInfo(ApexInfo apexInfo) {
-        packageName = apexInfo.packageName;
-        setLongVersionCode(apexInfo.versionCode);
+        PackageParser.PackageLite pkg = PackageParser.parsePackageLite(
+                new File(apexInfo.packagePath, 0));
+        packageName = pkg.packageName;
+        setLongVersionCode(pkg.versionCode);
         isApex = true;
     }
 
