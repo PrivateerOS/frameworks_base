@@ -7965,7 +7965,33 @@ public class PackageManagerService extends IPackageManager.Stub
                     try {
                         final ApexInfo[] activePkgs = apex.getActivePackages();
                         for (ApexInfo apexInfo : activePkgs) {
-                            list.add(new PackageInfo(apexInfo));
+                            PackageInfo pi = new PackageInfo();
+                            try {
+                                PackageParser.ApkLite apk = PackageParser.parseApkLite(
+                                        new File(apexInfo.packagePath), 0);
+                                pi.packageName = apk.packageName;
+                                pi.setLongVersionCode(apk.versionCode);
+                                if ((flags & PackageManagaer.GET_SIGNATURES) != 0) {
+                                    if (apk.signingDetails.hasPastSigningCertificates()) {
+                                        // Package has included signing certificate rotation information.  Return the oldest
+                                        // cert so that programmatic checks keep working even if unaware of key rotation.
+                                        pi.signatures = new Signature[1];
+                                        pi.signatures[0] = apk.signingDetails.pastSigningCertificates[0];
+                                    } else if (apk.signingDetails.hasSignatures()) {
+                                        // otherwise keep old behavior
+                                        int numberOfSigs = apk.signingDetails.signatures.length;
+                                        pi.signatures = new Signature[numberOfSigs];
+                                        System.arraycopy(apk.signingDetails.signatures, 0, pi.signatures, 0, numberOfSigs);
+                                    }
+                                }
+                            } catch (PackageParserException e) {
+                                Slog.w(TAG, "Failed to parse apex file at " + apexInfo.packagePath
+                                        + ": " + e);
+                                pi.packageName = apexInfo.packageName;
+                                pi.setLongVersionCode(apexInfo.versionCode);
+                            }
+                            pi.isApex = true;
+                            list.add(pi);
                         }
                     } catch (RemoteException e) {
                         Log.e(TAG, "Unable to retrieve packages from apexservice: " + e.toString());
