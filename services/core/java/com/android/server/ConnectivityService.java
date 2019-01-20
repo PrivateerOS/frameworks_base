@@ -3279,6 +3279,12 @@ public class ConnectivityService extends IConnectivityManager.Stub
     }
 
     @Override
+    public boolean getAvoidBadWifi() {
+        enforceAccessPermission();
+        return mMultinetworkPolicyTracker.getAvoidBadWifi();
+    }
+
+    @Override
     public int getMultipathPreference(Network network) {
         enforceAccessPermission();
 
