@@ -23,7 +23,9 @@ import static org.junit.Assert.assertTrue;
 import static org.junit.Assert.fail;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.spy;
 
+import android.app.job.JobScheduler;
 import android.content.Context;
 import android.net.ipmemorystore.Blob;
 import android.net.ipmemorystore.IOnBlobRetrievedListener;
@@ -68,7 +70,8 @@ public class IpMemoryStoreServiceTest {
     private static final String TEST_CLIENT_ID = "testClientId";
     private static final String TEST_DATA_NAME = "testData";
 
-    private static final int FAKE_KEY_COUNT = 20;
+    private static final int TEST_DATABASE_SIZE_THRESHOLD = 100 * 1024; //100KB
+    private static final int FAKE_KEY_COUNT = 500;
     private static final String[] FAKE_KEYS;
     static {
         FAKE_KEYS = new String[FAKE_KEY_COUNT];
@@ -79,6 +82,8 @@ public class IpMemoryStoreServiceTest {
 
     @Mock
     private Context mMockContext;
+    @Mock
+    private JobScheduler mMockJobScheduler;
     private File mDbFile;
 
     private IpMemoryStoreService mService;
@@ -90,7 +95,9 @@ public class IpMemoryStoreServiceTest {
         final File dir = context.getFilesDir();
         mDbFile = new File(dir, "test.db");
         doReturn(mDbFile).when(mMockContext).getDatabasePath(anyString());
-        mService = new IpMemoryStoreService(mMockContext);
+        doReturn(mMockJobScheduler).when(mMockContext)
+                .getSystemService(Context.JOB_SCHEDULER_SERVICE);
+        mService = spy(new IpMemoryStoreService(mMockContext));
     }
 
     @After
@@ -223,6 +230,39 @@ public class IpMemoryStoreServiceTest {
                 })));
     }
 
+    private void retrieveNetworkAttributes(final String l2Key, final NetworkAttributes na) {
+        retrieveNetworkAttributes("Did not complete retrieving attributes", l2Key, na);
+    }
+    private void retrieveNetworkAttributes(final String timeoutMessage, final String l2Key,
+            final NetworkAttributes na) {
+        doLatched(timeoutMessage, latch -> mService.retrieveNetworkAttributes(l2Key,
+                onNetworkAttributesRetrieved((status, key, attr) -> {
+                    assertTrue("Retrieve network attributes not successful : "
+                            + status.resultCode, status.isSuccess());
+                    assertEquals(l2Key, key);
+                    assertEquals("Retrieved data not stored", na, attr);
+                    latch.countDown();
+                })));
+    }
+
+    private void retrieveBlob(final String l2Key, final String clientId, final String testName,
+            final byte[] data) {
+        retrieveBlob("Did not complete retrieving attributes", l2Key, clientId, testName, data);
+    }
+    private void retrieveBlob(final String timeoutMessage, final String l2Key,
+            final String clientId, final String testName, final byte[] data) {
+        doLatched("Did not complete retrieving nothing", latch ->
+                mService.retrieveBlob(l2Key, clientId, testName, onBlobRetrieved(
+                    (status, key, name, blob) -> {
+                        assertTrue("Retrieve blob status not successful : "
+                                + status.resultCode, status.isSuccess());
+                        assertEquals(l2Key, key);
+                        assertEquals(testName, name);
+                        assertTrue(Arrays.equals(data, blob));
+                        latch.countDown();
+                    })));
+    }
+
     @Test
     public void testNetworkAttributes() throws UnknownHostException {
         final NetworkAttributes.Builder na = new NetworkAttributes.Builder();
@@ -233,15 +273,7 @@ public class IpMemoryStoreServiceTest {
         NetworkAttributes attributes = na.build();
         storeAttributes(l2Key, attributes);
 
-        doLatched("Did not complete retrieving attributes", latch ->
-                mService.retrieveNetworkAttributes(l2Key, onNetworkAttributesRetrieved(
-                        (status, key, attr) -> {
-                            assertTrue("Retrieve network attributes not successful : "
-                                    + status.resultCode, status.isSuccess());
-                            assertEquals(l2Key, key);
-                            assertEquals(attributes, attr);
-                            latch.countDown();
-                        })));
+        retrieveNetworkAttributes(l2Key, attributes);
 
         final NetworkAttributes.Builder na2 = new NetworkAttributes.Builder();
         na.setDnsAddresses(Arrays.asList(
@@ -333,28 +365,10 @@ public class IpMemoryStoreServiceTest {
                             latch.countDown();
                         })));
 
-        doLatched("Did not complete retrieving private data", latch ->
-                mService.retrieveBlob(l2Key, TEST_CLIENT_ID, TEST_DATA_NAME, onBlobRetrieved(
-                        (status, key, name, data) -> {
-                            assertTrue("Retrieve blob status not successful : " + status.resultCode,
-                                    status.isSuccess());
-                            assertEquals(l2Key, key);
-                            assertEquals(name, TEST_DATA_NAME);
-                            Arrays.equals(b.data, data);
-                            latch.countDown();
-                        })));
-
+        retrieveBlob(l2Key, TEST_CLIENT_ID, TEST_DATA_NAME, b.data);
         // Most puzzling error message ever
-        doLatched("Did not complete retrieving nothing", latch ->
-                mService.retrieveBlob(l2Key, TEST_CLIENT_ID, TEST_DATA_NAME + "2", onBlobRetrieved(
-                        (status, key, name, data) -> {
-                            assertTrue("Retrieve blob status not successful : " + status.resultCode,
-                                    status.isSuccess());
-                            assertEquals(l2Key, key);
-                            assertEquals(name, TEST_DATA_NAME + "2");
-                            assertNull(data);
-                            latch.countDown();
-                        })));
+        retrieveBlob("Did not complete retrieving nothing",
+                l2Key, TEST_CLIENT_ID, TEST_DATA_NAME + "2", null);
     }
 
     @Test
@@ -501,5 +515,46 @@ public class IpMemoryStoreServiceTest {
                     assertNull(answer);
                     latch.countDown();
                 })));
+    }
+
+    @Test
+    public void testFullMaintenance() throws RemoteException {
+        final NetworkAttributes.Builder na = new NetworkAttributes.Builder();
+        try {
+            na.setAssignedV4Address(
+                    (Inet4Address) Inet4Address.getByAddress(new byte[]{1, 2, 3, 4}));
+        } catch (UnknownHostException e) { /* Can't happen */ }
+        na.setGroupHint("hint1");
+        na.setMtu(219);
+        final NetworkAttributes attributes = na.build();
+        final byte[] data = new byte[] { -3, 6, 8, -9, 12, -128, 0, 89, 112, 91, -34 };
+        final long time = System.currentTimeMillis();
+        for (int i = 0; i < FAKE_KEYS.length; i++) {
+            int errorCode = IpMemoryStoreDatabase.storeNetworkAttributes(
+                    mService.mDb,
+                    FAKE_KEYS[i],
+                    // Let 50 records get zero relevance.
+                    i < 50 ? time : time + TimeUnit.HOURS.toMillis(i),
+                    attributes);
+            assertEquals(errorCode, Status.SUCCESS);
+
+            errorCode = IpMemoryStoreDatabase.storeBlob(
+                    mService.mDb, FAKE_KEYS[i], TEST_CLIENT_ID, TEST_DATA_NAME, data);
+            assertEquals(errorCode, Status.SUCCESS);
+        }
+
+        // After added 500 records, db size is 108KB here. Fake the threshold to 100KB to over it.
+        doReturn(TEST_DATABASE_SIZE_THRESHOLD).when(mService).getDbSizeThreshold();
+        assertFalse(mService.isDbSizeMetThreshold());
+
+        // Doing full maintenance and then db size should be met the threshold.
+        doLatched("Did not complete full maintenance", latch ->
+                mService.fullMaintenance(onStatus((status) -> {
+                    assertTrue("Execute full maintenance failed: "
+                            + status.resultCode, status.isSuccess());
+                    latch.countDown();
+                })));
+
+        assertTrue(mService.isDbSizeMetThreshold());
     }
 }

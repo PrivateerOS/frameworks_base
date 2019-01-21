@@ -491,6 +491,121 @@ public class IpMemoryStoreDatabase {
         return bestKey;
     }
 
+    // Drops all records which are expired. Relevance has decayed to zero of these records. Returns
+    // an int out of Status.{SUCCESS,ERROR_*}
+    static int dropAllExpiredRecords(@NonNull final SQLiteDatabase db) {
+        // Query all NetworkAttributes
+        final Cursor cursor = db.query(NetworkAttributesContract.TABLENAME,
+                null, // columns
+                null, // selection
+                null, // selectionArgs
+                null, // groupBy
+                null, // having
+                null); // orderBy
+        if (cursor == null || cursor.getCount() <= 0) return Status.ERROR_STORAGE;
+        cursor.moveToFirst();
+
+        final ArrayList<String> l2Keys = new ArrayList<>();
+        while (!cursor.isAfterLast()) {
+            final long expiry = getLong(cursor, NetworkAttributesContract.COLNAME_EXPIRYDATE, 0);
+            final int relevance = expiry < 0
+                    ? (int) expiry : RelevanceUtils.computeRelevanceForNow(expiry);
+            if (relevance <= 0) {
+                l2Keys.add(getString(cursor, NetworkAttributesContract.COLNAME_L2KEY));
+            }
+            cursor.moveToNext();
+        }
+        cursor.close();
+
+        int result = Status.SUCCESS;
+        for (String key : l2Keys) {
+            if (delteData(db, key) != Status.SUCCESS) {
+                result = Status.ERROR_GENERIC;
+            }
+        }
+        return result;
+    }
+
+    // Drops a record which relevance is the lowest in DB. Returns an int out of Status.
+    // {SUCCESS,ERROR_*}
+    static int dropLowestRelevanceRecord(@NonNull final SQLiteDatabase db) {
+        // Query all NetworkAttributes
+        final Cursor cursor = db.query(NetworkAttributesContract.TABLENAME,
+                null, // columns
+                null, // selection
+                null, // selectionArgs
+                null, // groupBy
+                null, // having
+                null); // orderBy
+        if (cursor == null || cursor.getCount() <= 0) return Status.ERROR_STORAGE;
+        cursor.moveToFirst();
+
+        String lowestL2Key = null;
+        int lowestRelevance = Integer.MAX_VALUE;
+        while (!cursor.isAfterLast()) {
+            final long expiry = getLong(cursor, NetworkAttributesContract.COLNAME_EXPIRYDATE, 0);
+            final int relevance = expiry < 0
+                    ? (int) expiry : RelevanceUtils.computeRelevanceForNow(expiry);
+            if (relevance < lowestRelevance) {
+                lowestRelevance = relevance;
+                lowestL2Key = getString(cursor, NetworkAttributesContract.COLNAME_L2KEY);
+            }
+            cursor.moveToNext();
+        }
+        cursor.close();
+        return delteData(db, lowestL2Key);
+    }
+
+    // Deletes a data which is storing in DB by specifying L2Key. Don't leave any data in DB for
+    // this L2key, remove NetworkAttributes and Blob together. Returns an int out of Status.
+    // {SUCCESS,ERROR_*}
+    static int delteData(@NonNull final SQLiteDatabase db, @NonNull final String key) {
+        final int rowsNA = deleteNetworkAttributes(db, key);
+        final int rowsBlob = deleteBlob(db, key);
+        if (rowsNA > 0 || rowsBlob > 0) {
+            return Status.SUCCESS;
+        } else if (rowsNA == 0 && rowsBlob == 0) {
+            return Status.ERROR_ILLEGAL_ARGUMENT;
+        } else if (rowsNA == -1 && rowsBlob == -1) {
+            return Status.ERROR_STORAGE;
+        } else {
+            return Status.ERROR_GENERIC;
+        }
+    }
+
+    private static int deleteNetworkAttributes(@NonNull final SQLiteDatabase db,
+            @NonNull final String key) {
+        db.beginTransaction();
+        try {
+            final int rows = db.delete(
+                    NetworkAttributesContract.TABLENAME, SELECT_L2KEY, new String[]{key});
+            db.setTransactionSuccessful();
+            return rows;
+        } catch (SQLiteException e) {
+            Log.e(TAG, "Could not delete NetworkAttributes from memory store", e);
+        } finally {
+            db.endTransaction();
+        }
+        return -1;
+    }
+
+    static final String SELECT_PRIVATE_DATA_L2KEY = PrivateDataContract.COLNAME_L2KEY + " = ?";
+
+    private static int deleteBlob(@NonNull final SQLiteDatabase db, @NonNull final String key) {
+        db.beginTransaction();
+        try {
+            final int rows = db.delete(
+                    PrivateDataContract.TABLENAME, SELECT_PRIVATE_DATA_L2KEY, new String[]{key});
+            db.setTransactionSuccessful();
+            return rows;
+        } catch (SQLiteException e) {
+            Log.e(TAG, "Could not delete Blob from memory store", e);
+        } finally {
+            db.endTransaction();
+        }
+        return -1;
+    }
+
     // Helper methods
     private static String getString(final Cursor cursor, final String columnName) {
         final int columnIndex = cursor.getColumnIndex(columnName);
