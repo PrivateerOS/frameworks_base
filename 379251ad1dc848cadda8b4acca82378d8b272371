@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3052e818_4d1598cf",
+        "filename": "core/java/android/content/pm/PackageParser.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2707,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2019-01-22T16:43:30Z",
+      "side": 1,
+      "message": "nit: comment can be removed",
+      "range": {
+        "startLine": 2707,
+        "startChar": 8,
+        "endLine": 2707,
+        "endChar": 20
+      },
+      "revId": "379251ad1dc848cadda8b4acca82378d8b272371",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9ae9475a_d3e950e6",
+        "filename": "core/java/android/content/pm/PackageParser.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2709,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2019-01-22T16:43:30Z",
+      "side": 1,
+      "message": "should only happen when\n  ((fi.flags \u0026 FeatureInfo.FLAG_REQUIRED) !\u003d 0)",
+      "range": {
+        "startLine": 2709,
+        "startChar": 12,
+        "endLine": 2709,
+        "endChar": 24
+      },
+      "revId": "379251ad1dc848cadda8b4acca82378d8b272371",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "826e1aa0_ded9b379",
+        "filename": "core/java/android/content/pm/PackageParser.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2709,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2019-01-22T16:43:30Z",
+      "side": 1,
+      "message": "\"Platform doesn\u0027t have required feature \" + fi.name",
+      "range": {
+        "startLine": 2709,
+        "startChar": 27,
+        "endLine": 2709,
+        "endChar": 76
+      },
+      "revId": "379251ad1dc848cadda8b4acca82378d8b272371",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
