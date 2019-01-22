@@ -45,6 +45,30 @@
       "revId": "c3d7de01c7d1ec5b2eaf628c40a1d848bbbd2cfa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0475ff7b_fe9c371d",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1185,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2019-01-22T22:31:13Z",
+      "side": 1,
+      "message": "True this should be a SystemApi. Currently only Settings and System ui use them. Will update later as a bug.",
+      "parentUuid": "875aa082_a6a47a5c",
+      "range": {
+        "startLine": 1185,
+        "startChar": 4,
+        "endLine": 1185,
+        "endChar": 32
+      },
+      "revId": "c3d7de01c7d1ec5b2eaf628c40a1d848bbbd2cfa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
