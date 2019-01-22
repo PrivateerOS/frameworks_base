@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "52d85477_f1393528",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1181,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-01-22T21:13:52Z",
+      "side": 1,
+      "message": "Please document what constitutes a \"hidden\" subscription.",
+      "range": {
+        "startLine": 1181,
+        "startChar": 24,
+        "endLine": 1181,
+        "endChar": 60
+      },
+      "revId": "c3d7de01c7d1ec5b2eaf628c40a1d848bbbd2cfa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "875aa082_a6a47a5c",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1185,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-01-22T21:13:52Z",
+      "side": 1,
+      "message": "@SystemApi?",
+      "range": {
+        "startLine": 1185,
+        "startChar": 4,
+        "endLine": 1185,
+        "endChar": 32
+      },
+      "revId": "c3d7de01c7d1ec5b2eaf628c40a1d848bbbd2cfa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
