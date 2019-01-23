@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "42f0f2bd_14abe80d",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 3312,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-23T13:20:22Z",
+      "side": 1,
+      "message": "What is this for?",
+      "revId": "a9faea3fe7169f48be26046d167d8627e8cb6e56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
