@@ -19,6 +19,8 @@ package android.net.apf;
 import android.annotation.SystemApi;
 import android.annotation.TestApi;
 
+import com.android.internal.R;
+
 /**
  * APF program support capabilities.
  *
@@ -73,5 +75,19 @@ public class ApfCapabilities {
      */
     public boolean hasDataAccess() {
         return apfVersionSupported >= 4;
+    }
+
+    /**
+     * @return Whether the APF Filter in the device should filter out IEEE 802.3 Frames.
+     */
+    public boolean getApfDrop8023Frames() {
+        return mContext.getResources().getBoolean(R.bool.config_apfDrop802_3Frames);
+    }
+
+    /**
+     * @return An array of blacklisted EtherType, packets with EtherTypes within it will be dropped.
+     */
+    public int[] getApfEthTypeBlackList() {
+        return mContext.getResources().getIntArray(R.array.config_apfEthTypeBlackList);
     }
 }
