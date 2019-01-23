@@ -16,6 +16,24 @@
       "revId": "a9faea3fe7169f48be26046d167d8627e8cb6e56",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ea7fb491_dd529d11",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 3312,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-23T13:23:16Z",
+      "side": 1,
+      "message": "This is how clients obtain an instance of this class, IpConnectivityLog then takes care of obtaining the log service.",
+      "parentUuid": "42f0f2bd_14abe80d",
+      "revId": "a9faea3fe7169f48be26046d167d8627e8cb6e56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
