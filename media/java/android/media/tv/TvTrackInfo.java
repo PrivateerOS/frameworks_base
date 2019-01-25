@@ -290,7 +290,6 @@ public final class TvTrackInfo implements Parcelable {
                 && TextUtils.equals(mLanguage, obj.mLanguage)
                 && TextUtils.equals(mDescription, obj.mDescription)
                 && mEncrypted == obj.mEncrypted
-                && Objects.equals(mExtra, obj.mExtra)
                 && (mType == TYPE_AUDIO
                         ? mAudioChannelCount == obj.mAudioChannelCount
                         && mAudioSampleRate == obj.mAudioSampleRate
@@ -303,7 +302,9 @@ public final class TvTrackInfo implements Parcelable {
 
     @Override
     public int hashCode() {
-        return Objects.hashCode(mId);
+        return Objects.hash(mId, mType, mLanguage, mDescription, mAudioChannelCount,
+                mAudioSampleRate, mVideoWidth, mVideoHeight, mVideoFrameRate,
+                mVideoPixelAspectRatio);
     }
 
     public static final Parcelable.Creator<TvTrackInfo> CREATOR =
