@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5aedffd4_9d8b1edc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1101726
+      },
+      "writtenOn": "2019-01-26T00:03:52Z",
+      "side": 1,
+      "message": "Can you also briefly mention what the test was?",
+      "revId": "a6c93efb4223ae7cee1f63ce41954c61d6623b99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f441971_059f304c",
+        "filename": "services/core/java/com/android/server/AlarmManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 1101726
+      },
+      "writtenOn": "2019-01-26T00:03:52Z",
+      "side": 1,
+      "message": "large / high ?",
+      "range": {
+        "startLine": 509,
+        "startChar": 43,
+        "endLine": 509,
+        "endChar": 44
+      },
+      "revId": "a6c93efb4223ae7cee1f63ce41954c61d6623b99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
