@@ -13211,6 +13211,16 @@ public final class Settings {
          */
         public static final String GNSS_HAL_LOCATION_REQUEST_DURATION_MILLIS =
                 "gnss_hal_location_request_duration_millis";
+
+        /**
+         * The log severity of DNS resolver module.
+         *
+         * The value can be "VERBOSE", "DEBUG", "INFO", "WARNING", "ERROR",
+         * "FATAL_WITHOUT_ABORT", or "FATAL".
+         *
+         * @hide
+         */
+        public static final String DNS_RESOLVER_LOG = "dns_resolver_log";
     }
 
     /**

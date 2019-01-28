@@ -100,6 +100,29 @@
         <item>Always use HDCP checking</item>
     </string-array>
 
+    <!-- Titles for DNS resolver log. [CHAR LIMIT=35] -->
+    <string-array name="nw_dns_resolver_log_titles">
+        <item>Debug</item>
+        <item>Info</item>
+        <item>Warning</item>
+        <item>Error</item>
+    </string-array>
+
+    <!-- Values for DNS resolver log. -->
+    <string-array name="nw_dns_resolver_log_values" translatable="false" >
+        <item>DEBUG</item>
+        <item>INFO</item>
+        <item>WARNING</item>
+        <item>ERROR</item>
+    </string-array>
+
+    <!-- Summaries for DNS resolver log. [CHAR LIMIT=100]-->
+    <string-array name="nw_dns_resolver_log_summaries" >
+        <item>Dump DNS Resolver log in Debug level</item>
+        <item>Dump DNS Resolver log in Info level</item>
+        <item>Dump DNS Resolver log in Warning level</item>
+        <item>Dump DNS Resolver log in Error level</item>
+    </string-array>
 
     <!-- Bluetooth settings -->
     <!-- Titles for Bluetooth AVRCP Versions -->
