@@ -33,6 +33,7 @@ import static android.net.metrics.ValidationProbeEvent.PROBE_FALLBACK;
 import static android.net.metrics.ValidationProbeEvent.PROBE_PRIVDNS;
 import static android.net.util.NetworkStackUtils.isEmpty;
 
+import android.annotation.NonNull;
 import android.annotation.Nullable;
 import android.app.PendingIntent;
 import android.content.BroadcastReceiver;
@@ -55,6 +56,8 @@ import android.net.TrafficStats;
 import android.net.Uri;
 import android.net.captiveportal.CaptivePortalProbeResult;
 import android.net.captiveportal.CaptivePortalProbeSpec;
+import android.net.metrics.DataStallDetectionStats;
+import android.net.metrics.DataStallStatsImpl;
 import android.net.metrics.IpConnectivityLog;
 import android.net.metrics.NetworkEvent;
 import android.net.metrics.ValidationProbeEvent;
@@ -128,6 +131,8 @@ public class NetworkMonitor extends StateMachine {
     private static final int DATA_STALL_EVALUATION_TYPE_DNS = 1;
     private static final int DEFAULT_DATA_STALL_EVALUATION_TYPES =
             (1 << DATA_STALL_EVALUATION_TYPE_DNS);
+    // Reevaluate it whenever intending to increase the number.
+    private static final int DEFAULT_DNS_LOG_SIZE = 20;
 
     enum EvaluationResult {
         VALIDATED(true),
@@ -303,6 +308,8 @@ public class NetworkMonitor extends StateMachine {
     private final int mDataStallEvaluationType;
     private final DnsStallDetector mDnsStallDetector;
     private long mLastProbeTime;
+    @NonNull
+    private final DataStallStatsImpl mStallStatsImpl = new DataStallStatsImpl();
 
     public NetworkMonitor(Context context, INetworkMonitorCallbacks cb, Network network,
             NetworkRequest defaultRequest, SharedLog validationLog) {
@@ -666,8 +673,7 @@ public class NetworkMonitor extends StateMachine {
                 case EVENT_DNS_NOTIFICATION:
                     mDnsStallDetector.accumulateConsecutiveDnsTimeoutCount(message.arg1);
                     if (isDataStall()) {
-                        validationLog("Suspecting data stall, reevaluate");
-                        transitionTo(mEvaluatingState);
+                        handleDatastallSuspected();
                     }
                     break;
                 default:
@@ -676,6 +682,74 @@ public class NetworkMonitor extends StateMachine {
             return HANDLED;
         }
     }
+
+    private void maybeWriteStats(@NonNull CaptivePortalProbeResult result, final int token) {
+        mStallStatsImpl.updateEvalStatsAndWriteStats(result, token);
+    }
+
+    private void handleDatastallSuspected() {
+        mStallStatsImpl.resetDetectionStats();
+        collectDataStallMetrics();
+        validationLog("Suspecting data stall, reevaluate");
+        transitionTo(mEvaluatingState);
+    }
+
+    private void collectDataStallMetrics() {
+        /*
+         * Collect data stall detection level information for each transport type. Colloect type
+         * specific information for cellular and wifi only currently. Generate
+         * DataStallDetectionStats for each transport type. e.g., if a network support both
+         * TRNSPORT_WIFI and TRANSPORT_VPN, two DataStallDetectionStats will be generated.
+         */
+        final int[] transports = mNetworkCapabilities.getTransportTypes();
+
+        for (int i = 0; i < transports.length; i++) {
+            DataStallDetectionStats.Builder stats = new DataStallDetectionStats.Builder();
+            if (VDBG_STALL) log("collectDataStallMetrics: type=" + transports[i]);
+            stats.setEvaluationType(DATA_STALL_EVALUATION_TYPE_DNS);
+            stats.setNetworkType(transports[i]);
+            // Expect result received in the coming probe event.
+            stats.setSeqNo(mProbeToken + 1);
+            switch (transports[i]) {
+                case NetworkCapabilities.TRANSPORT_WIFI:
+                    // TODO: Update it if status query in dual wifi is supported.
+                    final WifiInfo wifiInfo = mWifiManager.getConnectionInfo();
+                    if (wifiInfo != null) {
+                        stats.setWiFiData(wifiInfo.getRssi(), wifiInfo);
+                    }
+                    break;
+                case NetworkCapabilities.TRANSPORT_CELLULAR:
+                    final boolean isRoaming = mNetworkCapabilities.hasCapability(
+                            NetworkCapabilities.NET_CAPABILITY_NOT_ROAMING);
+                    final TelephonyManager tm = getTelephonyManagerForNetwork();
+                    if (tm != null) {
+                        stats.setCellData(
+                                tm.getDataNetworkType(),
+                                isRoaming,
+                                tm.getNetworkOperator(),
+                                tm.getSimOperator(),
+                                tm.getSignalStrength().getLevel());
+                    }
+                    break;
+                default:
+                    // No transport type specific information for the other types.
+                    break;
+            }
+
+            logDnsEvents(stats);
+            mStallStatsImpl.addDetectionStats(stats.build());
+        }
+    }
+
+    private void logDnsEvents(@NonNull final DataStallDetectionStats.Builder stats) {
+        final int size = mDnsStallDetector.mResultIndices.size();
+        for (int i = 1; i <= DEFAULT_DNS_LOG_SIZE && i <= size; i++) {
+            int index = mDnsStallDetector.mResultIndices.indexOf(size - i);
+            stats.setDnsEvent(mDnsStallDetector.mDnsEvents[index].mReturnCode,
+                    mDnsStallDetector.mDnsEvents[index].mTimeStamp);
+        }
+    }
+
 
     // Being in the MaybeNotifyState State indicates the user may have been notified that sign-in
     // is required.  This State takes care to clear the notification upon exit from the State.
@@ -996,6 +1070,9 @@ public class NetworkMonitor extends StateMachine {
                     final CaptivePortalProbeResult probeResult =
                             (CaptivePortalProbeResult) message.obj;
                     mLastProbeTime = SystemClock.elapsedRealtime();
+
+                    maybeWriteStats(probeResult, message.arg1);
+
                     if (probeResult.isSuccessful()) {
                         // Transit EvaluatingPrivateDnsState to get to Validated
                         // state (even if no Private DNS validation required).
@@ -1639,7 +1716,6 @@ public class NetworkMonitor extends StateMachine {
      */
     @VisibleForTesting
     protected class DnsStallDetector {
-        private static final int DEFAULT_DNS_LOG_SIZE = 50;
         private int mConsecutiveTimeoutCount = 0;
         private int mSize;
         final DnsResult[] mDnsEvents;
