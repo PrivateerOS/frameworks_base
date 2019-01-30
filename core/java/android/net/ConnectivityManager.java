@@ -3973,7 +3973,7 @@ public class ConnectivityManager {
         if (netId == NetworkUtils.getBoundNetworkForProcess()) {
             return true;
         }
-        if (NetworkUtils.bindProcessToNetwork(netId)) {
+        if (NetworkUtils.bindProcessToNetwork(network.getNetIdForResolv())) {
             // Set HTTP proxy system properties to match network.
             // TODO: Deprecate this static method and replace it with a non-static version.
             try {
