@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "834863ca_ba7a64dd",
+        "filename": "startop/view_compiler/dex_builder.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1015378
+      },
+      "writtenOn": "2019-02-01T18:51:50Z",
+      "side": 1,
+      "message": "Is this API a bit bug prone? If you do something like\nGetScratchRegisters()\nMakeRegister()\nit will allocate a register over the scratch one I think?\n\nEither way, just a thought.",
+      "range": {
+        "startLine": 391,
+        "startChar": 39,
+        "endLine": 391,
+        "endChar": 53
+      },
+      "revId": "d1b4383660de31590f855b336f489e696c5d6cf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
