@@ -22,6 +22,30 @@
       "revId": "d1b4383660de31590f855b336f489e696c5d6cf5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0eceedfe_00e4e024",
+        "filename": "startop/view_compiler/dex_builder.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1335232
+      },
+      "writtenOn": "2019-02-01T18:56:53Z",
+      "side": 1,
+      "message": "I agree. I thought about making wrapping scratch registers in an RAII thing that blocks MakeRegister while scratch registers are in use, but it seemed more complicated than necessary right now.\n\nGetScratchRegisters is private, so it\u0027s only meant to be used internally. That means we have a bit more ability to audit that they are only used locally. Since they\u0027re only used during the encode phase, there are no new registers being allocated.\n\nI will open a bug to clean up the API around DexBuilder, since there are a lot of warts like this one at this point.",
+      "parentUuid": "834863ca_ba7a64dd",
+      "range": {
+        "startLine": 391,
+        "startChar": 39,
+        "endLine": 391,
+        "endChar": 53
+      },
+      "revId": "d1b4383660de31590f855b336f489e696c5d6cf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
