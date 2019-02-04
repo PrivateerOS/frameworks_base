@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "454ce868_14d8485f",
+        "filename": "tests/net/java/android/net/TcpKeepalivePacketDataTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-02-04T12:34:43Z",
+      "side": 1,
+      "message": "I think this is just \"testParcel\"",
+      "range": {
+        "startLine": 102,
+        "startChar": 16,
+        "endLine": 102,
+        "endChar": 34
+      },
+      "revId": "c586cfc8ddc704cb2e9e57f0be97c60c2611edf9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9b0c183f_800a30c5",
+        "filename": "tests/net/java/android/net/TcpKeepalivePacketDataTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-02-04T12:34:43Z",
+      "side": 1,
+      "message": "Nit: I think InetAddresses.parseNumericAddress is preferred",
+      "revId": "c586cfc8ddc704cb2e9e57f0be97c60c2611edf9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0fbc1688_2eaf378a",
+        "filename": "tests/net/java/android/net/TcpKeepalivePacketDataTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-02-04T12:34:43Z",
+      "side": 1,
+      "message": "Nit: \"throws InvalidPacketException\" for the test would be enough (or better since the stacktrace is lost here)",
+      "range": {
+        "startLine": 118,
+        "startChar": 12,
+        "endLine": 118,
+        "endChar": 47
+      },
+      "revId": "c586cfc8ddc704cb2e9e57f0be97c60c2611edf9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
