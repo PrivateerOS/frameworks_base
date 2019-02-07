@@ -38,7 +38,6 @@ import static android.net.NetworkCapabilities.NET_CAPABILITY_VALIDATED;
 import static android.net.NetworkCapabilities.TRANSPORT_VPN;
 import static android.net.NetworkPolicyManager.RULE_NONE;
 import static android.net.NetworkPolicyManager.uidRulesToString;
-import static android.net.NetworkStack.NETWORKSTACK_PACKAGE_NAME;
 import static android.net.shared.NetworkMonitorUtils.isValidationRequired;
 import static android.net.shared.NetworkParcelableUtil.toStableParcelable;
 import static android.os.Process.INVALID_UID;
@@ -1892,6 +1891,12 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 "ConnectivityService");
     }
 
+    private void enforceNetworkStackPackagePermission() {
+        mContext.enforceCallingOrSelfPermission(
+                NetworkStack.PERMISSION_MAINLINE_NETWORK_STACK,
+                "ConnectivityService");
+    }
+
     private void enforceNetworkStackSettingsOrSetup() {
         enforceAnyPermissionOf(
             android.Manifest.permission.NETWORK_SETTINGS,
@@ -2643,27 +2648,31 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
         @Override
         public void onNetworkMonitorCreated(INetworkMonitor networkMonitor) {
+            enforceNetworkStackPackagePermission();
             mHandler.sendMessage(mHandler.obtainMessage(EVENT_REGISTER_NETWORK_AGENT,
                     new Pair<>(mNai, networkMonitor)));
         }
 
         @Override
         public void notifyNetworkTested(int testResult, @Nullable String redirectUrl) {
+            enforceNetworkStackPackagePermission();
             mTrackerHandler.sendMessage(mTrackerHandler.obtainMessage(EVENT_NETWORK_TESTED,
                     testResult, mNai.network.netId, redirectUrl));
         }
 
         @Override
         public void notifyPrivateDnsConfigResolved(PrivateDnsConfigParcel config) {
+            enforceNetworkStackPackagePermission();
             mTrackerHandler.sendMessage(mTrackerHandler.obtainMessage(
                     EVENT_PRIVATE_DNS_CONFIG_RESOLVED,
                     0, mNai.network.netId, PrivateDnsConfig.fromParcel(config)));
         }
 
         @Override
-        public void showProvisioningNotification(String action) {
+        public void showProvisioningNotification(String action, String packageName) {
+            enforceNetworkStackPackagePermission();
             final Intent intent = new Intent(action);
-            intent.setPackage(NETWORKSTACK_PACKAGE_NAME);
+            intent.setPackage(packageName);
 
             final PendingIntent pendingIntent;
             // Only the system server can register notifications with package "android"
@@ -2681,6 +2690,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
         @Override
         public void hideProvisioningNotification() {
+            enforceNetworkStackPackagePermission();
             mTrackerHandler.sendMessage(mTrackerHandler.obtainMessage(
                     EVENT_PROVISIONING_NOTIFICATION, PROVISIONING_NOTIFICATION_HIDE,
                     mNai.network.netId));
@@ -2688,6 +2698,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
         @Override
         public void logCaptivePortalLoginEvent(int eventId, String packageName) {
+            enforceNetworkStackPackagePermission();
             new MetricsLogger().action(eventId, packageName);
         }
     }

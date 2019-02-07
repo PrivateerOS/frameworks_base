@@ -328,6 +328,11 @@ public class ConnectivityServiceTest {
         public Resources getResources() {
             return mResources;
         }
+
+        @Override
+        public void enforceCallingOrSelfPermission(String permission, String message) {
+            // No-op
+        }
     }
 
     public void waitForIdle(int timeoutMsAsInt) {
@@ -554,7 +559,7 @@ public class ConnectivityServiceTest {
 
                 if (mNmValidationRedirectUrl != null) {
                     mNmCallbacks.showProvisioningNotification(
-                            "test_provisioning_notif_action");
+                            "test_provisioning_notif_action", "com.android.test.package");
                     mNmProvNotificationRequested = true;
                 }
             } catch (RemoteException e) {
