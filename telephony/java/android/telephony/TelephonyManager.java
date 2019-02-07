@@ -10182,4 +10182,26 @@ public class TelephonyManager {
         }
         return false;
     }
+
+    /**
+     * Retrieve the Radio HAL Version for this device.
+     *
+     * Get the HAL version for the IRadio interface for test purposes.
+     *
+     * @return an integer equal to MAJOR_VERSION * 10 + MINOR_VERSION or -1 if unknown.
+     *
+     * @hide
+     */
+    @TestApi
+    public int getRadioHalVersion() {
+        try {
+            ITelephony service = getITelephony();
+            if (service != null) {
+                return service.getRadioHalVersion();
+            }
+        } catch (RemoteException e) {
+            Log.e(TAG, "getRadioHalVersion() RemoteException", e);
+        }
+        return -1;
+    }
 }

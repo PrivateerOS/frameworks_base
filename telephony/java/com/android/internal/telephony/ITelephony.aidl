@@ -1844,4 +1844,9 @@ interface ITelephony {
      * Get if reboot is required upon altering modems configurations
      */
     boolean isRebootRequiredForModemConfigChange();
+
+    /**
+     * Get the IRadio HAL Version
+     */
+     int getRadioHalVersion();
 }
