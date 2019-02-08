@@ -22,6 +22,7 @@ import static org.mockito.Mockito.*;
 import android.hardware.health.V2_0.IHealth;
 import android.hidl.manager.V1_0.IServiceManager;
 import android.hidl.manager.V1_0.IServiceNotification;
+import android.hardware.health.V2_0.IHealthInfoCallback;
 import android.os.RemoteException;
 import android.support.test.filters.SmallTest;
 import android.test.AndroidTestCase;
@@ -29,9 +30,12 @@ import android.util.Slog;
 
 import java.util.Arrays;
 import java.util.Collection;
+import java.util.HashSet;
+import java.util.Set;
 import java.util.NoSuchElementException;
 
 import org.junit.runner.RunWith;
+import static org.junit.Assert.assertEquals;
 import org.mockito.ArgumentMatcher;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
@@ -42,16 +46,16 @@ import org.mockito.invocation.InvocationOnMock;
 public class BatteryServiceTest extends AndroidTestCase {
 
     @Mock IServiceManager mMockedManager;
-    @Mock IHealth mMockedHal;
-    @Mock IHealth mMockedHal2;
+    @Mock IHealth mMockedHal;  // For INSTANCE_HEALTHD.
+    @Mock IHealth mMockedHal2;  // For vendor.
 
-    @Mock BatteryService.HealthServiceWrapper.Callback mCallback;
-    @Mock BatteryService.HealthServiceWrapper.IServiceManagerSupplier mManagerSupplier;
-    @Mock BatteryService.HealthServiceWrapper.IHealthSupplier mHealthServiceSupplier;
-    BatteryService.HealthServiceWrapper mWrapper;
+    @Mock IHealthInfoCallback mCallback;
+    @Mock HealthServiceWrapper.IServiceManagerSupplier mManagerSupplier;
+    @Mock HealthServiceWrapper.IHealthSupplier mHealthServiceSupplier;
+    HealthServiceWrapper mWrapper;
 
-    private static final String HEALTHD = BatteryService.HealthServiceWrapper.INSTANCE_HEALTHD;
-    private static final String VENDOR = BatteryService.HealthServiceWrapper.INSTANCE_VENDOR;
+    private static final String HEALTHD = HealthServiceWrapper.INSTANCE_HEALTHD;
+    private static final String VENDOR = HealthServiceWrapper.INSTANCE_VENDOR;
 
     @Override
     public void setUp() {
@@ -76,28 +80,28 @@ public class BatteryServiceTest extends AndroidTestCase {
     }
 
     private void initForInstances(String... instanceNamesArr) throws Exception {
-        final Collection<String> instanceNames = Arrays.asList(instanceNamesArr);
-        doAnswer((invocation) -> {
-                // technically, preexisting is ignored by
-                // BatteryService.HealthServiceWrapper.Notification, but still call it correctly.
-                sendNotification(invocation, true);
-                sendNotification(invocation, true);
-                sendNotification(invocation, false);
-                return null;
-            }).when(mMockedManager).registerForNotifications(
+        Collection<String> instanceNames = Arrays.asList(instanceNamesArr);
+        Collection<String> healthInstanceNames = new HashSet<String>(instanceNames);
+        healthInstanceNames.remove(VENDOR);
+
+        Collection<String> vendorInstanceNames = new HashSet<String>(instanceNames);
+        vendorInstanceNames.remove(HEALTHD);
+
+        doReturn(mMockedHal).
+            when(mHealthServiceSupplier).get(argThat(isOneOf(healthInstanceNames)));
+
+        doReturn(mMockedHal2).
+            when(mHealthServiceSupplier).get(argThat(isOneOf(vendorInstanceNames)));
+
+        doReturn(mMockedManager).when(mManagerSupplier).get();
+
+        doReturn(true).
+            when(mMockedManager).registerForNotifications(
                 eq(IHealth.kInterfaceName),
                 argThat(isOneOf(instanceNames)),
                 any(IServiceNotification.class));
 
-        doReturn(mMockedManager).when(mManagerSupplier).get();
-        doReturn(mMockedHal)        // init calls this
-            .doReturn(mMockedHal)   // notification 1
-            .doReturn(mMockedHal)   // notification 2
-            .doReturn(mMockedHal2)  // notification 3
-            .doThrow(new RuntimeException("Should not call getService for more than 4 times"))
-            .when(mHealthServiceSupplier).get(argThat(isOneOf(instanceNames)));
-
-        mWrapper = new BatteryService.HealthServiceWrapper();
+        mWrapper = new HealthServiceWrapper();
     }
 
     private void waitHandlerThreadFinish() throws Exception {
@@ -110,22 +114,12 @@ public class BatteryServiceTest extends AndroidTestCase {
         assertFalse(mWrapper.getHandlerThread().getThreadHandler().hasMessagesOrCallbacks());
     }
 
-    private static void sendNotification(InvocationOnMock invocation, boolean preexisting)
-            throws Exception {
-        ((IServiceNotification)invocation.getArguments()[2]).onRegistration(
-                IHealth.kInterfaceName,
-                (String)invocation.getArguments()[1],
-                preexisting);
-    }
-
     @SmallTest
     public void testWrapPreferVendor() throws Exception {
         initForInstances(VENDOR, HEALTHD);
         mWrapper.init(mCallback, mManagerSupplier, mHealthServiceSupplier);
         waitHandlerThreadFinish();
-        verify(mCallback, times(1)).onRegistration(same(null), same(mMockedHal), eq(VENDOR));
-        verify(mCallback, never()).onRegistration(same(mMockedHal), same(mMockedHal), anyString());
-        verify(mCallback, times(1)).onRegistration(same(mMockedHal), same(mMockedHal2), eq(VENDOR));
+        assertEquals(mMockedHal2, mWrapper.getLastService());
     }
 
     @SmallTest
@@ -133,14 +127,12 @@ public class BatteryServiceTest extends AndroidTestCase {
         initForInstances(HEALTHD);
         mWrapper.init(mCallback, mManagerSupplier, mHealthServiceSupplier);
         waitHandlerThreadFinish();
-        verify(mCallback, times(1)).onRegistration(same(null), same(mMockedHal), eq(HEALTHD));
-        verify(mCallback, never()).onRegistration(same(mMockedHal), same(mMockedHal), anyString());
-        verify(mCallback, times(1)).onRegistration(same(mMockedHal), same(mMockedHal2), eq(HEALTHD));
+        assertEquals(mMockedHal, mWrapper.getLastService());
     }
 
     @SmallTest
     public void testNoService() throws Exception {
-        initForInstances("unrelated");
+        initForInstances("unrelated", "something else");
         try {
             mWrapper.init(mCallback, mManagerSupplier, mHealthServiceSupplier);
             fail("Expect NoSuchElementException");
