@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b7bab88_8204d4d0",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3801,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-12T13:19:36Z",
+      "side": 1,
+      "message": "Not relevant to this CL, but... are inline executors supported by the API at all? IIRC the API says that the executor must guarantee that it runs everything in order.",
+      "range": {
+        "startLine": 3801,
+        "startChar": 41,
+        "endLine": 3801,
+        "endChar": 55
+      },
+      "revId": "3f0d8c5344a5c2e71ac89302434fc39250de4c8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
