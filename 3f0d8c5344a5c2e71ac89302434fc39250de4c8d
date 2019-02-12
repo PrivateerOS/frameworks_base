@@ -22,6 +22,30 @@
       "revId": "3f0d8c5344a5c2e71ac89302434fc39250de4c8d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a2ac7908_36b37bbf",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3801,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-02-12T16:17:54Z",
+      "side": 1,
+      "message": "As you can see in next line, there is only r.run() in the executor.exec override (in lambda expression).\nSo the runnable will be run in-place whenever executor.exec has invoked.\nThus, IIUC, as long as we call exec in sequence, I think we can also guarantee runnable run in order.",
+      "parentUuid": "5b7bab88_8204d4d0",
+      "range": {
+        "startLine": 3801,
+        "startChar": 41,
+        "endLine": 3801,
+        "endChar": 55
+      },
+      "revId": "3f0d8c5344a5c2e71ac89302434fc39250de4c8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
