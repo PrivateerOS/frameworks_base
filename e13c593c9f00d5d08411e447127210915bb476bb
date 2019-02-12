@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "614821ed_bfbcecbd",
+        "filename": "telephony/java/android/telephony/CellIdentityNr.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2019-02-12T23:15:45Z",
+      "side": 1,
+      "message": "Oddly specific.",
+      "range": {
+        "startLine": 84,
+        "startChar": 49,
+        "endLine": 84,
+        "endChar": 60
+      },
+      "revId": "e13c593c9f00d5d08411e447127210915bb476bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e02dd700_cea6142e",
+        "filename": "telephony/java/android/telephony/CellIdentityNr.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2019-02-12T23:15:45Z",
+      "side": 1,
+      "message": "For future reference, there\u0027s a fancy annotation for this too:\n@IntRange(from\u003d0, to\u003d (that big number I can\u0027t copy/paste))",
+      "range": {
+        "startLine": 86,
+        "startChar": 10,
+        "endLine": 86,
+        "endChar": 17
+      },
+      "revId": "e13c593c9f00d5d08411e447127210915bb476bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
