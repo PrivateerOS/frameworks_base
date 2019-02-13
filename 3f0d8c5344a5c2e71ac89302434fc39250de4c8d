@@ -46,6 +46,29 @@
       "revId": "3f0d8c5344a5c2e71ac89302434fc39250de4c8d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d4c07ffd_38bb51e6",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3830,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-02-13T02:15:44Z",
+      "side": 1,
+      "message": "Nits: Not caused by your CL (actually by me), but it looks like if a test case which use mWifiNetworkAgent is failed, the disconnet will not be invoked. \nThus, the subsequent tests will failed when checking the disconnect state at this line, right?\nNot sure if it is worthy to fix it, since we\u0027ll fix first fail test case no matter how.",
+      "range": {
+        "startLine": 3830,
+        "startChar": 24,
+        "endLine": 3830,
+        "endChar": 47
+      },
+      "revId": "3f0d8c5344a5c2e71ac89302434fc39250de4c8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
