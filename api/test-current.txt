@@ -2871,6 +2871,7 @@ package android.telephony {
 
   public class CarrierConfigManager {
     method @RequiresPermission(android.Manifest.permission.MODIFY_PHONE_STATE) public void overrideConfig(int, @Nullable android.os.PersistableBundle);
+    method @RequiresPermission(android.Manifest.permission.MODIFY_PHONE_STATE) public void overrideConfig(int, @Nullable android.os.PersistableBundle, boolean);
   }
 
   public final class DataSpecificRegistrationInfo implements android.os.Parcelable {
