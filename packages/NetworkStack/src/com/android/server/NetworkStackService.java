@@ -44,7 +44,7 @@ import android.net.dhcp.IDhcpServerCallbacks;
 import android.net.ip.IIpClientCallbacks;
 import android.net.ip.IpClient;
 import android.net.shared.PrivateDnsConfig;
-import android.net.util.SharedLog;
+import android.net.shared.SharedLog;
 import android.os.IBinder;
 import android.os.RemoteException;
 

@@ -45,7 +45,7 @@ import android.annotation.Nullable;
 import android.net.INetworkStackStatusCallback;
 import android.net.MacAddress;
 import android.net.TrafficStats;
-import android.net.util.SharedLog;
+import android.net.shared.SharedLog;
 import android.net.util.SocketUtils;
 import android.os.Handler;
 import android.os.HandlerThread;

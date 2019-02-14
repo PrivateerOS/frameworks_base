@@ -14,12 +14,11 @@
  * limitations under the License.
  */
 
-package com.android.server.util;
+package android.net.shared;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 
-import android.net.util.SharedLog;
 import android.support.test.filters.SmallTest;
 import android.support.test.runner.AndroidJUnit4;
 

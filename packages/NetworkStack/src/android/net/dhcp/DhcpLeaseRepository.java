@@ -32,7 +32,7 @@ import android.annotation.Nullable;
 import android.net.IpPrefix;
 import android.net.MacAddress;
 import android.net.dhcp.DhcpServer.Clock;
-import android.net.util.SharedLog;
+import android.net.shared.SharedLog;
 import android.util.ArrayMap;
 
 import java.net.Inet4Address;
