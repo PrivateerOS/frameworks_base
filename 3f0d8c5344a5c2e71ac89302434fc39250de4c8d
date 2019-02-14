@@ -69,6 +69,30 @@
       "revId": "3f0d8c5344a5c2e71ac89302434fc39250de4c8d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "63211c95_38bddc02",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3830,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-02-14T03:02:28Z",
+      "side": 1,
+      "message": "My high level understanding of this is that each test should re-setup everything so there should be no state between each test (for example the mock ConnectivityService is being recreated).\nNow if that\u0027s not the case, I think it\u0027s a design problem in this unit test class.",
+      "parentUuid": "d4c07ffd_38bb51e6",
+      "range": {
+        "startLine": 3830,
+        "startChar": 24,
+        "endLine": 3830,
+        "endChar": 47
+      },
+      "revId": "3f0d8c5344a5c2e71ac89302434fc39250de4c8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
