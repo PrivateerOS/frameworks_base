@@ -340,6 +340,31 @@ public final class BatteryService extends SystemService {
         return false;
     }
 
+    private boolean shouldShutdownLocked() {
+        if (mHealthInfo.batteryLevel > 0) {
+            return false;
+        }
+
+        // Battery-less devices should not shutdown.
+        if (!mHealthInfo.batteryPresent) {
+            return false;
+        }
+
+        // assume we are powered if battery state is unknown so
+        // the "stay on while plugged in" option will work.
+        if (mHealthInfo.batteryStatus == BatteryManager.BATTERY_STATUS_UNKNOWN) {
+            return false;
+        }
+
+        // if battery state is not CHARGING, shutdown.
+        if (mHealthInfo.batteryStatus != BatteryManager.BATTERY_STATUS_CHARGING) {
+            return true;
+        }
+
+        // Even if it is charging, if charging current < 0 (net discharging), shutdown.
+        return mHealthInfo.batteryCurrent < 0;
+    }
+
     private boolean shouldSendBatteryLowLocked() {
         final boolean plugged = mPlugType != BATTERY_PLUGGED_NONE;
         final boolean oldPlugged = mLastPlugType != BATTERY_PLUGGED_NONE;
@@ -359,7 +384,7 @@ public final class BatteryService extends SystemService {
     private void shutdownIfNoPowerLocked() {
         // shut down gracefully if our battery is critically low and we are not powered.
         // wait until the system has booted before attempting to display the shutdown dialog.
-        if (mHealthInfo.batteryLevel == 0 && !isPoweredLocked(BatteryManager.BATTERY_PLUGGED_ANY)) {
+        if (shouldShutdownLocked()) {
             mHandler.post(new Runnable() {
                 @Override
                 public void run() {
