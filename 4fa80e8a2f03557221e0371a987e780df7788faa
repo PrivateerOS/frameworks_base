@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b0b44e47_9e598fc7",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6105,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-02-15T07:07:00Z",
+      "side": 1,
+      "message": "After looking into this a bit more, it might actually be better to update VPN caps from handleRegisterNetworkAgent, but after we have updated netd (i.e. created virtual network and updated uids), so basically after line 5136.\n\nEdit: With above changes following tests are failing:\nhttp://cs/aosp-master/frameworks/base/tests/net/java/com/android/server/ConnectivityServiceTest.java?l\u003d4818\n\njava.lang.AssertionError: Received capabilities don\u0027t match expectations : [ Transports: VPN Capabilities: NOT_RESTRICTED\u0026TRUSTED\u0026VALIDATED\u0026NOT_ROAMING\u0026FOREGROUND\u0026NOT_CONGESTED\u0026NOT_SUSPENDED]",
+      "parentUuid": "d03a286c_9db79b10",
+      "range": {
+        "startLine": 6103,
+        "startChar": 0,
+        "endLine": 6105,
+        "endChar": 13
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5a964fe6_7923e46d",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb84a9e4_fe07266d",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6370,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-02-15T07:07:00Z",
+      "side": 1,
+      "message": "yeah, we do: http://cs/aosp-master/frameworks/base/tests/net/java/com/android/server/ConnectivityServiceTest.java?l\u003d4783\n\nI\u0027d also like to add some CTS coverage for this as well. Basically, I\u0027m planning to add some CTS tests once we have all the core bug fixes checked in related to meteredness and data accounting. CTS tests we have right now for VpnService are kinda laughable.",
+      "parentUuid": "5a964fe6_7923e46d",
+      "range": {
+        "startLine": 6370,
+        "startChar": 16,
+        "endLine": 6370,
+        "endChar": 44
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
