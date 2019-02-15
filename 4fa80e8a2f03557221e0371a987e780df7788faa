@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d0b7a776_a37dfe1e",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 935,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-02-15T17:54:11Z",
+      "side": 1,
+      "message": "Not that I\u0027m aware of. This seems to be doing some stuff with lockdown tracker which I\u0027m not familiar with. But looking at the code, it seems like it should be fine to run on main thread. But yeah, moving it to CS handler thread would probably be okay as well.",
+      "parentUuid": "1012fc82_d3ce3be1",
+      "range": {
+        "startLine": 935,
+        "startChar": 68,
+        "endLine": 935,
+        "endChar": 72
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a9874c93_805d7c97",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
