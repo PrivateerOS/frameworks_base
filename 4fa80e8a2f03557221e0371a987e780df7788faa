@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "a9874c93_805d7c97",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 949,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T12:47:14Z",
+      "side": 1,
+      "message": "Junyu, I notice you moved this code from PermissionMonitor to here to avoid races between VPN and PermissionMonitor. Is it safe to move this code to the ConnectivityService handler thread, as we\u0027re doing in this change? We didn\u0027t see any problem with doing so, but wanted to check with you.",
+      "range": {
+        "startLine": 920,
+        "startChar": 0,
+        "endLine": 949,
+        "endChar": 0
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d03a286c_9db79b10",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
