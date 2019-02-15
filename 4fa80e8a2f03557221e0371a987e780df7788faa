@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "1012fc82_d3ce3be1",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 935,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-02-15T13:12:38Z",
+      "side": 1,
+      "message": "Is this kept in main thread for any specific reason?",
+      "range": {
+        "startLine": 935,
+        "startChar": 68,
+        "endLine": 935,
+        "endChar": 72
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a9874c93_805d7c97",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
@@ -22,6 +45,30 @@
       "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "79bdaf5b_faa10272",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 949,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-02-15T13:12:38Z",
+      "side": 1,
+      "message": "LGTM, I don\u0027t see any problem, too.",
+      "parentUuid": "a9874c93_805d7c97",
+      "range": {
+        "startLine": 920,
+        "startChar": 0,
+        "endLine": 949,
+        "endChar": 0
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
