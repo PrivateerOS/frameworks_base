@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "e6a69c33_7bae0c32",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6105,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-02-15T08:06:19Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "b0b44e47_9e598fc7",
+      "range": {
+        "startLine": 6103,
+        "startChar": 0,
+        "endLine": 6105,
+        "endChar": 13
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5a964fe6_7923e46d",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
@@ -119,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "4825720a_cc603bea",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 587,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-02-15T08:06:19Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "3aed50d6_de1b9aae",
+      "range": {
+        "startLine": 587,
+        "startChar": 12,
+        "endLine": 587,
+        "endChar": 72
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8fe4f549_5260f4e7",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 1
@@ -142,6 +190,30 @@
     },
     {
       "key": {
+        "uuid": "9c15b015_ab14dd93",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 923,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-02-15T08:06:19Z",
+      "side": 1,
+      "message": "yeah this should be fine coz it is only copying capabilities to mock network agent (and not sending them)",
+      "parentUuid": "8fe4f549_5260f4e7",
+      "range": {
+        "startLine": 921,
+        "startChar": 0,
+        "endLine": 923,
+        "endChar": 45
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd100e11_618769b0",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 1
@@ -162,6 +234,30 @@
       "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f2830f6_303f5eff",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4668,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-02-15T08:06:19Z",
+      "side": 1,
+      "message": "Discussed offline. This should be fine for now.",
+      "parentUuid": "fd100e11_618769b0",
+      "range": {
+        "startLine": 4668,
+        "startChar": 8,
+        "endLine": 4668,
+        "endChar": 55
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
