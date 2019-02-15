@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d03a286c_9db79b10",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6105,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T04:58:36Z",
+      "side": 1,
+      "message": "It occurs to me that if we get a default network switch when a VPN is in CONNECTING state, we\u0027ll think its capabilities have changed, and possibly issue spurious callbacks.\n\nShould we move these three lines of code to, say, line 6068? That way we know that as soon as a VPN\u0027s NetworkAgent is registered, its capabilities will be correct. But maybe that could still cause spurious callbacks. Maybe we should do this in handleRegisterNetworkAgent?\n\nWhat we have here is probably fine for now.",
+      "range": {
+        "startLine": 6103,
+        "startChar": 0,
+        "endLine": 6105,
+        "endChar": 13
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5a964fe6_7923e46d",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6370,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T04:58:36Z",
+      "side": 1,
+      "message": "Do we have test coverage that when an app calls setUnderlyingNetworks, that the VPN\u0027s capabilities are updated? If not, we should add coverage (but not in this CL, unless we think there is a bug here).",
+      "range": {
+        "startLine": 6370,
+        "startChar": 16,
+        "endLine": 6370,
+        "endChar": 44
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3aed50d6_de1b9aae",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 587,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T04:58:36Z",
+      "side": 1,
+      "message": "We should add a comment here explaining that this is incorrect and that it is not safe for a VPN to call NetworkAgent#sendNetworkCapabilities.\n\nThe reason for this is that sendNetworkCapabilities will tell CS about the new UIDs via the NetworkAgent. This will take some time because the message needs to clear the asyncChannel and go around the CS handler thread. If during that time CS calls Vpn#updateCapabilities (e.g., because the default network changed and thus runs updateAllVpnsCapabilities), then ConnectivityService will see the old capabilities from the NetworkAgent before it sees the new ones. This will not end well.\n\nI think the actual system code is safe because after this CL, Vpn.java never calls NetworkAgent#sendNetworkCapabilities. So this only affects the tests and we can just add a comment here.\n\nIn a future CL we should try to prevent this from happening entirely. We might be able to do this by ensuring that VPN NetworkAgents override sendNetworkCapabilities with a function that just throws IllegalStateException or something.",
+      "range": {
+        "startLine": 587,
+        "startChar": 12,
+        "endLine": 587,
+        "endChar": 72
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8fe4f549_5260f4e7",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 923,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T04:58:36Z",
+      "side": 1,
+      "message": "Nit: do we still need this, given that there is no path in Vpn.java where we call NetworkAgent#sendNetworkCapabilities?",
+      "range": {
+        "startLine": 921,
+        "startChar": 0,
+        "endLine": 923,
+        "endChar": 45
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd100e11_618769b0",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4668,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T04:58:36Z",
+      "side": 1,
+      "message": "Seems like this should be one line earlier, run before mMockVpn.connect()? Otherwise I think it might race with the VPN connection process, and rarely, WrappedConnectivityService would initially see the VPN as having the wrong capabilities.",
+      "range": {
+        "startLine": 4668,
+        "startChar": 8,
+        "endLine": 4668,
+        "endChar": 55
+      },
+      "revId": "4fa80e8a2f03557221e0371a987e780df7788faa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
