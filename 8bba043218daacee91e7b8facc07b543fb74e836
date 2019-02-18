@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4a937321_ffc29a06",
+        "filename": "core/java/com/android/internal/os/RoSystemProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1413436
+      },
+      "writtenOn": "2019-02-18T03:03:23Z",
+      "side": 1,
+      "message": "I will create extra property for \"ro.crypto.state\". Anyway, this is merged-in commit from master, so I will raise extra CL for this.",
+      "parentUuid": "40228a55_5e3e241b",
+      "range": {
+        "startLine": 47,
+        "startChar": 46,
+        "endLine": 47,
+        "endChar": 62
+      },
+      "revId": "8bba043218daacee91e7b8facc07b543fb74e836",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "35562eb1_f9a1f842",
         "filename": "core/java/com/android/internal/os/RoSystemProperties.java",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2019-02-18T01:54:56Z",
       "side": 1,
       "message": "In aosp/879873 this is \"none\". Which of these is correct?",
+      "range": {
+        "startLine": 48,
+        "startChar": 76,
+        "endLine": 48,
+        "endChar": 78
+      },
+      "revId": "8bba043218daacee91e7b8facc07b543fb74e836",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "73497cca_e18bcf6e",
+        "filename": "core/java/com/android/internal/os/RoSystemProperties.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1413436
+      },
+      "writtenOn": "2019-02-18T03:03:23Z",
+      "side": 1,
+      "message": "I think it is ok for both as it is just fallback value, but I will unify it as \"none\". Thanks for your comment :)",
+      "parentUuid": "35562eb1_f9a1f842",
       "range": {
         "startLine": 48,
         "startChar": 76,
