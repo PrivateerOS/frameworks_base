@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c508006b_c1eb323c",
+        "filename": "core/java/com/android/internal/os/RoSystemProperties.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2019-02-19T19:19:17Z",
+      "side": 1,
+      "message": "shouldn\u0027t this be orElse(null) to match the previous behavior?",
+      "range": {
+        "startLine": 48,
+        "startChar": 76,
+        "endLine": 48,
+        "endChar": 82
+      },
+      "revId": "feab82cf82778d7db88c7b7f3560e0f54b360dae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
