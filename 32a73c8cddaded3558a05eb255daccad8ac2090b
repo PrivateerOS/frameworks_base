@@ -25,6 +25,52 @@
     },
     {
       "key": {
+        "uuid": "6bf2b72b_05d3892c",
+        "filename": "core/java/android/net/SocketKeepalive.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-02-21T08:16:07Z",
+      "side": 1,
+      "message": "separate to different lines ?",
+      "range": {
+        "startLine": 163,
+        "startChar": 41,
+        "endLine": 163,
+        "endChar": 42
+      },
+      "revId": "32a73c8cddaded3558a05eb255daccad8ac2090b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d9224ea6_feb8b6d1",
+        "filename": "services/core/java/com/android/server/connectivity/KeepaliveTracker.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-02-21T08:16:07Z",
+      "side": 1,
+      "message": "If you only want to catch for onStop function, how about move the catch into line.273 IF function.",
+      "range": {
+        "startLine": 278,
+        "startChar": 0,
+        "endLine": 278,
+        "endChar": 67
+      },
+      "revId": "32a73c8cddaded3558a05eb255daccad8ac2090b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "898bd862_25c7bb25",
         "filename": "services/core/java/com/android/server/connectivity/KeepaliveTracker.java",
         "patchSetId": 3
@@ -41,6 +87,29 @@
         "startChar": 0,
         "endLine": 291,
         "endChar": 29
+      },
+      "revId": "32a73c8cddaded3558a05eb255daccad8ac2090b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "139fd7f8_b0addc1a",
+        "filename": "services/core/java/com/android/server/connectivity/KeepaliveTracker.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-02-21T08:16:07Z",
+      "side": 1,
+      "message": "You use debug flag here, but other \"Discarded XXX\" don\u0027t use. Why they are different ?",
+      "range": {
+        "startLine": 295,
+        "startChar": 16,
+        "endLine": 295,
+        "endChar": 19
       },
       "revId": "32a73c8cddaded3558a05eb255daccad8ac2090b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
