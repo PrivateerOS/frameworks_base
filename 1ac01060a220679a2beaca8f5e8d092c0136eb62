@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c14c4ae8_2d7d75e6",
+        "filename": "core/java/android/os/BugreportManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2019-02-21T15:37:28Z",
+      "side": 1,
+      "message": "the name for this error is inconsistent with the others. I\u0027d suggest BUGREPORT_ERROR_ALREADY_IN_PROGRESS or something like that since it describes what happened (like the other errors) rather than stating a technical limitation (\"concurrency forbidden\").",
+      "range": {
+        "startLine": 63,
+        "startChar": 16,
+        "endLine": 63,
+        "endChar": 31
+      },
+      "revId": "1ac01060a220679a2beaca8f5e8d092c0136eb62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
