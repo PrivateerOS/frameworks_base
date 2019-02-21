@@ -70,6 +70,30 @@
       "revId": "1ac01060a220679a2beaca8f5e8d092c0136eb62",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8c65be2a_cf54b8f8",
+        "filename": "core/java/android/os/BugreportManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-02-21T15:56:08Z",
+      "side": 1,
+      "message": "The tradeoff here is consistency vs being useful (ie my point that BUGREPORT_ERROR_ALREADY_IN_PROGRESS is a little misleading). I would rate usefulness higher than consistency here. But if you feel strongly I can change (just wanted to explain my rationale)",
+      "parentUuid": "5c7e0c53_3591d02b",
+      "range": {
+        "startLine": 63,
+        "startChar": 16,
+        "endLine": 63,
+        "endChar": 31
+      },
+      "revId": "1ac01060a220679a2beaca8f5e8d092c0136eb62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
