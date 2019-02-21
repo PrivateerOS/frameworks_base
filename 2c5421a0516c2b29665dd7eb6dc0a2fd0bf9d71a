@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "f1b3b683_11852e73",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-02-21T14:52:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a4487368_ac041b83",
+      "revId": "2c5421a0516c2b29665dd7eb6dc0a2fd0bf9d71a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cfd5a408_2d2d27b3",
         "filename": "cmds/bootanimation/bootanim.rc",
         "patchSetId": 1
@@ -33,6 +51,24 @@
       "revId": "2c5421a0516c2b29665dd7eb6dc0a2fd0bf9d71a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9e42990f_0748401d",
+        "filename": "cmds/bootanimation/bootanim.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-02-21T14:52:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cfd5a408_2d2d27b3",
+      "revId": "2c5421a0516c2b29665dd7eb6dc0a2fd0bf9d71a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
