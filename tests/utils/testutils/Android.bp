@@ -16,11 +16,8 @@
 
 java_library {
     name: "frameworks-base-testutils",
-
     srcs: ["java/**/*.java"],
-
     static_libs: ["android-support-test"],
-
     libs: [
         "android.test.runner",
         "android.test.base",
