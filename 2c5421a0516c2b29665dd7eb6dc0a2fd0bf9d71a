@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a4487368_ac041b83",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2019-02-21T14:08:40Z",
+      "side": 1,
+      "message": "\"Bug: 124939955\"",
+      "revId": "2c5421a0516c2b29665dd7eb6dc0a2fd0bf9d71a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cfd5a408_2d2d27b3",
+        "filename": "cmds/bootanimation/bootanim.rc",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2019-02-21T14:08:40Z",
+      "side": 1,
+      "message": "Can we have a TODO(b/124939955) comment here?",
+      "revId": "2c5421a0516c2b29665dd7eb6dc0a2fd0bf9d71a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
