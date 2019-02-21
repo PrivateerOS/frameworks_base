@@ -46,6 +46,30 @@
       "revId": "1ac01060a220679a2beaca8f5e8d092c0136eb62",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c7e0c53_3591d02b",
+        "filename": "core/java/android/os/BugreportManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2019-02-21T15:51:03Z",
+      "side": 1,
+      "message": "My point is that ALREADY_IN_PROGRESS describes why there was an error (i.e, what happened) rather than phrasing it in terms of policy. BUGREPORTS_FORBIDDEN in inconsistent because it doesn\u0027t describe why there was an error, but states the policy. (To draw a parallel, BUGREPORTS_FORBIDDEN would be consistent with VALID_INPUT_REQUIRED but less so with INVALID_INPUT).",
+      "parentUuid": "79b4afe2_5fd16dbe",
+      "range": {
+        "startLine": 63,
+        "startChar": 16,
+        "endLine": 63,
+        "endChar": 31
+      },
+      "revId": "1ac01060a220679a2beaca8f5e8d092c0136eb62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
