@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "742065c3_8e57acd1",
+        "filename": "services/core/java/com/android/server/connectivity/KeepaliveTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 274,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-02-22T08:12:32Z",
+      "side": 1,
+      "message": "Should also DATA_RECEIVED reason, otherwise there #onDataReceived would not be called anymore.",
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
