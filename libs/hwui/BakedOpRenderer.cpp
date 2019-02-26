@@ -119,9 +119,7 @@ void BakedOpRenderer::startFrame(uint32_t width, uint32_t height, const Rect& re
     mRenderState.bindFramebuffer(0);
     setViewport(width, height);
 
-    if (!mOpaque) {
-        clearColorBuffer(repaintRect);
-    }
+    clearColorBuffer(repaintRect);
 
     mRenderState.debugOverdraw(true, true);
 }
