@@ -22,6 +22,30 @@
       "revId": "c599c1bde242638c8b5012af83fb2fe7b84eb0e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "25915bd6_c3469521",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1847,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2019-02-27T21:48:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d5831f43_6a50e67c",
+      "range": {
+        "startLine": 1847,
+        "startChar": 43,
+        "endLine": 1847,
+        "endChar": 53
+      },
+      "revId": "c599c1bde242638c8b5012af83fb2fe7b84eb0e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
