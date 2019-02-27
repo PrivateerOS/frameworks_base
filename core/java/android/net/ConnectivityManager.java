@@ -2542,6 +2542,90 @@ public class ConnectivityManager {
     }
 
     /**
+     * Callback for use with {@link registerTetheringEventCallback} to find out tethering
+     * upstream status.
+     *
+     *@hide
+     */
+    @SystemApi
+    public abstract class OnTetheringEventCallback {
+
+        /**
+         * Called when tethering upstream changed. This can be called multiple times and can be
+         * called any time.
+         *
+         * @param network the {@link Network} of tethering upstream. Null means tethering doesn't
+         * have any upstream.
+         */
+        public void onUpstreamChanged(@Nullable Network network) {}
+    }
+
+    private final ArrayMap<OnTetheringEventCallback, ITetheringEventCallback>
+            mTetheringEventCallback = new ArrayMap<>();
+
+    /**
+     * Start listening to tethering change events. Any new added callback will
+     * receive the last tethering status right away. If callback is registered when
+     * tethering is not active, {@link OnTetheringEventCallback#onUpstreamChanged}
+     * will be called with a null argument.
+     *
+     * @param executor the executor on which callback will be invoked.
+     * @param callback the callback to be called when tethering has change events.
+     * @hide
+     */
+    @SystemApi
+    @RequiresPermission(android.Manifest.permission.TETHER_PRIVILEGED)
+    public void registerTetheringEventCallback(
+            @NonNull @CallbackExecutor Executor executor,
+            @NonNull final OnTetheringEventCallback callback) {
+        Preconditions.checkNotNull(callback, "OnTetheringEventCallback cannot be null.");
+        Preconditions.checkArgument(!mTetheringEventCallback.containsKey(callback),
+                "callback was already registered.");
+        ITetheringEventCallback remoteCallback = new ITetheringEventCallback.Stub() {
+            @Override
+            public void onUpstreamChanged(Network network) throws RemoteException {
+                Binder.withCleanCallingIdentity(() ->
+                        executor.execute(() -> {
+                            callback.onUpstreamChanged(network);
+                        }));
+            }
+        };
+
+        try {
+            String pkgName = mContext.getOpPackageName();
+            Log.i(TAG, "registerTetheringUpstreamCallback:" + pkgName);
+            mService.registerTetheringEventCallback(remoteCallback, pkgName);
+            mTetheringEventCallback.put(callback, remoteCallback);
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
+    /**
+     * Remove tethering event callback previously registered with
+     * {@link #registerTetheringEventCallback}.
+     *
+     * @param callback previously registered callback.
+     * @hide
+     */
+    @SystemApi
+    @RequiresPermission(android.Manifest.permission.TETHER_PRIVILEGED)
+    public void unregisterTetheringEventCallback(
+            @NonNull final OnTetheringEventCallback callback) {
+        ITetheringEventCallback remoteCallback = mTetheringEventCallback.remove(callback);
+        Preconditions.checkNotNull(remoteCallback, "callback was not registered.");
+
+        try {
+            String pkgName = mContext.getOpPackageName();
+            Log.i(TAG, "unregisterTetheringEventCallback:" + pkgName);
+            mService.unregisterTetheringEventCallback(remoteCallback, pkgName);
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
+
+    /**
      * Get the list of regular expressions that define any tetherable
      * USB network interfaces.  If USB tethering is not supported by the
      * device, this list should be empty.
