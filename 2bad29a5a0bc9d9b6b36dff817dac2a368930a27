@@ -46,6 +46,30 @@
       "revId": "2bad29a5a0bc9d9b6b36dff817dac2a368930a27",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7811ce7b_e20edd9b",
+        "filename": "core/java/android/bluetooth/BluetoothCodecStatus.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1306903
+      },
+      "writtenOn": "2019-02-27T11:50:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5bb41f47_8633fbd5",
+      "range": {
+        "startLine": 78,
+        "startChar": 0,
+        "endLine": 78,
+        "endChar": 44
+      },
+      "revId": "2bad29a5a0bc9d9b6b36dff817dac2a368930a27",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
