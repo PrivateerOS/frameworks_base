@@ -58,6 +58,11 @@ interface IDynamicAndroidService
     boolean isInstalled();
 
     /**
+     * @return true if the device has an DynamicAndroid image enabled
+     */
+    boolean isEnabled();
+
+    /**
      * Remove DynamicAndroid installation if present
      *
      * @return true if the call succeeds

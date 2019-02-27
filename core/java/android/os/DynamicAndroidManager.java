@@ -158,6 +158,16 @@ public class DynamicAndroidManager {
         }
     }
 
+    /** @return {@code true} if the device has a dynamic android enabled */
+    @RequiresPermission(android.Manifest.permission.MANAGE_DYNAMIC_ANDROID)
+    public boolean isEnabled() {
+        try {
+            return mService.isEnabled();
+        } catch (RemoteException e) {
+            throw new RuntimeException(e.toString());
+        }
+    }
+
     /**
      * Remove DynamicAndroid installation if present
      *
