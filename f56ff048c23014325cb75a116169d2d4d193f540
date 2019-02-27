@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7c472245_b69d6f79",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5246,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2019-02-27T11:06:47Z",
+      "side": 1,
+      "message": "perhaps \u0027updates default TCP buffer sizes\u0027\n\nI think this only takes effect either for new sockets or for new connects.\n\nIt seems unlikely that it would affect any established connection.\n\n(contents of this comment are unverified)",
+      "range": {
+        "startLine": 5246,
+        "startChar": 45,
+        "endLine": 5246,
+        "endChar": 48
+      },
+      "revId": "f56ff048c23014325cb75a116169d2d4d193f540",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
