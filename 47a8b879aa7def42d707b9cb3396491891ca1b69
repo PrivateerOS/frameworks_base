@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0487439c_893caeb5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1574,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2019-02-27T21:28:58Z",
+      "side": 1,
+      "message": "To make sure i\u0027m understanding this correctly, we\u0027re changing from using checking the \"default\" network to the \"active\" network. Is that correct?\n\nHeh, these names are super confusing. I\u0027d expect getUnfilteredActiveNetworkState to use the getActiveNetwork() call rather than getDefaultNetwork()",
+      "revId": "47a8b879aa7def42d707b9cb3396491891ca1b69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
