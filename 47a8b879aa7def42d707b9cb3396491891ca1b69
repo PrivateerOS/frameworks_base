@@ -16,6 +16,24 @@
       "revId": "47a8b879aa7def42d707b9cb3396491891ca1b69",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "209846d9_b65f72dd",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1574,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-02-28T20:20:08Z",
+      "side": 1,
+      "message": "getActiveNetwork and getDefaultNetwork are pretty much the same except the difference that *default* network will always be a physical network. So getUnfilteredActiveNetworkState basically sees if a virtual network is connected and applicable to the user before looking at the default network.\ngetActiveNetwork does the same thing where it returns VPN network if connected and applicable to user, otherwise returns default network.",
+      "parentUuid": "0487439c_893caeb5",
+      "revId": "47a8b879aa7def42d707b9cb3396491891ca1b69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
