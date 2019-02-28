@@ -54,6 +54,30 @@ public final class CellIdentityNr extends CellIdentity {
     }
 
     /**
+     * @hide
+     */
+    public CellIdentityNr() {
+        super(TAG, CellInfo.TYPE_NR, null, null, null, null);
+        mNci = CellInfo.UNAVAILABLE;
+        mPci = CellInfo.UNAVAILABLE;
+        mTac = CellInfo.UNAVAILABLE;
+        mNrArfcn = CellInfo.UNAVAILABLE;
+    }
+
+    private CellIdentityNr(String mcc, String mnc, String alphal, String alphas) {
+        super(TAG, CellInfo.TYPE_NR, mcc, mnc, alphal, alphas);
+        mNci = CellInfo.UNAVAILABLE;
+        mPci = CellInfo.UNAVAILABLE;
+        mTac = CellInfo.UNAVAILABLE;
+        mNrArfcn = CellInfo.UNAVAILABLE;
+    }
+
+    /** @hide */
+    public CellIdentityNr sanitizeLocationInfo() {
+        return new CellIdentityNr(mMccStr, mMncStr, mAlphaLong, mAlphaShort);
+    }
+
+    /**
      * @return a CellLocation object for this CellIdentity.
      * @hide
      */

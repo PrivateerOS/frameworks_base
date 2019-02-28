@@ -88,6 +88,14 @@ public final class CellIdentityGsm extends CellIdentity {
                 cid.base.mnc, cid.operatorNames.alphaLong, cid.operatorNames.alphaShort);
     }
 
+    private CellIdentityGsm(String mcc, String mnc, String alphal, String alphas) {
+        super(TAG, CellInfo.TYPE_GSM, mcc, mnc, alphal, alphas);
+        mLac = CellInfo.UNAVAILABLE;
+        mCid = CellInfo.UNAVAILABLE;
+        mArfcn = CellInfo.UNAVAILABLE;
+        mBsic = CellInfo.UNAVAILABLE;
+    }
+
     private CellIdentityGsm(CellIdentityGsm cid) {
         this(cid.mLac, cid.mCid, cid.mArfcn, cid.mBsic, cid.mMccStr,
                 cid.mMncStr, cid.mAlphaLong, cid.mAlphaShort);
@@ -95,6 +103,11 @@ public final class CellIdentityGsm extends CellIdentity {
 
     CellIdentityGsm copy() {
         return new CellIdentityGsm(this);
+    }
+
+    /** @hide */
+    public CellIdentityGsm sanitizeLocationInfo() {
+        return new CellIdentityGsm(mMccStr, mMncStr, mAlphaLong, mAlphaShort);
     }
 
     /**

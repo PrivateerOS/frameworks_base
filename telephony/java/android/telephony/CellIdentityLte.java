@@ -108,9 +108,23 @@ public final class CellIdentityLte extends CellIdentity {
                 cid.operatorNames.alphaShort);
     }
 
+    private CellIdentityLte(String mcc, String mnc, String alphal, String alphas) {
+        super(TAG, CellInfo.TYPE_LTE, mcc, mnc, alphal, alphas);
+        mCi = CellInfo.UNAVAILABLE;
+        mPci = CellInfo.UNAVAILABLE;
+        mTac = CellInfo.UNAVAILABLE;
+        mEarfcn = CellInfo.UNAVAILABLE;
+        mBandwidth = CellInfo.UNAVAILABLE;
+    }
+
     private CellIdentityLte(CellIdentityLte cid) {
         this(cid.mCi, cid.mPci, cid.mTac, cid.mEarfcn, cid.mBandwidth, cid.mMccStr,
                 cid.mMncStr, cid.mAlphaLong, cid.mAlphaShort);
+    }
+
+    /** @hide */
+    public CellIdentityLte sanitizeLocationInfo() {
+        return new CellIdentityLte(mMccStr, mMncStr, mAlphaLong, mAlphaShort);
     }
 
     CellIdentityLte copy() {

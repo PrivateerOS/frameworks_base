@@ -105,8 +105,22 @@ public final class CellIdentityCdma extends CellIdentity {
                 cid.mAlphaLong, cid.mAlphaShort);
     }
 
+    private CellIdentityCdma(String mcc, String mnc, String alphal, String alphas) {
+        super(TAG, CellInfo.TYPE_CDMA, mcc, mnc, alphal, alphas);
+        mNetworkId = CellInfo.UNAVAILABLE;
+        mSystemId = CellInfo.UNAVAILABLE;
+        mBasestationId = CellInfo.UNAVAILABLE;
+        mLongitude = CellInfo.UNAVAILABLE;
+        mLatitude = CellInfo.UNAVAILABLE;
+    }
+
     CellIdentityCdma copy() {
         return new CellIdentityCdma(this);
+    }
+
+    /** @hide */
+    public CellIdentityCdma sanitizeLocationInfo() {
+        return new CellIdentityCdma(mMccStr, mMncStr, mAlphaLong, mAlphaShort);
     }
 
     /**
