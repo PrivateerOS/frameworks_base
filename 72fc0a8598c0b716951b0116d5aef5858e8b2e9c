@@ -34,6 +34,24 @@
       "revId": "72fc0a8598c0b716951b0116d5aef5858e8b2e9c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "116885ef_153cb33b",
+        "filename": "cmds/hid/hid",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2019-03-01T19:42:42Z",
+      "side": 1,
+      "message": "Works just as well. PTAL.",
+      "parentUuid": "be9aac1a_5c421090",
+      "revId": "72fc0a8598c0b716951b0116d5aef5858e8b2e9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
