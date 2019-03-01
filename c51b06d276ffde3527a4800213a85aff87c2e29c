@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5aa0eed3_a5481e8e",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1576,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-01T08:02:11Z",
+      "side": 1,
+      "message": "The difference in behavior now is that apps will receive a `true` return value if they are currently blocked from using the default network, even if it\u0027s unmetered.\n\nI think this is unexpected as a behavior change. Though I see how it may make sense on its own, I\u0027m not sure it makes a lot of sense API-wise. After all, there is no way at all to know about the combined state of these in a synchronous way (there is no non-deprecated synchronous method to get that, and even if there were it may have changed between the two synchonous calls). But this also can\u0027t be used in combination with onBlockedStatusChanged in a race-free way.\n\nWhat I see happen is apps querying isActiveNetworkMetered, getting true because they are blocked, and then never refreshing that and treating their wifi as metered. This would result in behavior that is, from the user\u0027s point of view, erratic.",
+      "range": {
+        "startLine": 1576,
+        "startChar": 41,
+        "endLine": 1576,
+        "endChar": 84
+      },
+      "revId": "c51b06d276ffde3527a4800213a85aff87c2e29c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
