@@ -22,6 +22,30 @@
       "revId": "c51b06d276ffde3527a4800213a85aff87c2e29c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb64377f_c0b3efa8",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1576,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-03-01T08:17:18Z",
+      "side": 1,
+      "message": "My two cents.\nisActiveNetMetered should be tied to activeNetwork for calling UID. So, if current active network is WiFi and it is blocked, and an app calls this API, then it is fine to return `true` (which is the default value). Now if app really cares about dynamic state, then they shouldn\u0027t be relying on this in the first place.\n\nAlso checkout the documentation for this API: https://developer.android.com/reference/android/net/ConnectivityManager.html#isActiveNetworkMetered()\n\nReturn value for it says: \"true if large transfers should be avoided\"\n\nWhich I think applies to network blocked case.",
+      "parentUuid": "5aa0eed3_a5481e8e",
+      "range": {
+        "startLine": 1576,
+        "startChar": 41,
+        "endLine": 1576,
+        "endChar": 84
+      },
+      "revId": "c51b06d276ffde3527a4800213a85aff87c2e29c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
