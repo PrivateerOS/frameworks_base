@@ -46,6 +46,30 @@
       "revId": "c51b06d276ffde3527a4800213a85aff87c2e29c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e6e4390_6030fdf2",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1576,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T06:44:47Z",
+      "side": 1,
+      "message": "Hm. While I\u0027m not very convinced by the doc argument, I think you make a very good point about getActiveNetwork : I have to agree with you that isActiveNetworkMetered should kind of obviously tell you whether the active network (as defined by getActiveNetwork) is metered. And when it\u0027s blocked, getActiveNetwork returns nothing, so it makes sense that isActiveNetworkMetered returns true.\n\nThanks.",
+      "parentUuid": "bb64377f_c0b3efa8",
+      "range": {
+        "startLine": 1576,
+        "startChar": 41,
+        "endLine": 1576,
+        "endChar": 84
+      },
+      "revId": "c51b06d276ffde3527a4800213a85aff87c2e29c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
