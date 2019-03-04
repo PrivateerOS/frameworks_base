@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3b54d0fb_c314ea49",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5144,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2019-03-04T21:30:43Z",
+      "side": 1,
+      "message": "recursive call? or am I reading it wrong?",
+      "revId": "6fa4defbda4ec223f9bc34c759d12a6874c5e4ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
