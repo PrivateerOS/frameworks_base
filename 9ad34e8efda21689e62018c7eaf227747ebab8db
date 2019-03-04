@@ -2,6 +2,213 @@
   "comments": [
     {
       "key": {
+        "uuid": "b39a4b3c_f0d71107",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1769,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T04:34:56Z",
+      "side": 1,
+      "message": "(Not for this change) : is it possible to implement PacketKeepalive in terms of SocketKeepalive ? Ideally it would just be an empty object forwarding all methods to SocketKeepalive until it can be removed.",
+      "range": {
+        "startLine": 1769,
+        "startChar": 17,
+        "endLine": 1769,
+        "endChar": 32
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7b4e9627_8357ba52",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1862,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T04:34:56Z",
+      "side": 1,
+      "message": "Optionally add a comment here saying PacketKeepalive is only used for UDP keepalive and as such does not terminate when data is received.",
+      "range": {
+        "startLine": 1862,
+        "startChar": 28,
+        "endLine": 1862,
+        "endChar": 42
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ea893b55_8b716354",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1884,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T04:34:56Z",
+      "side": 1,
+      "message": "Maybe you want to shutdown the executor at this point ? Otherwise the thread stays alive forever (a started thread is a GC root). Maybe the simplest way to do this is to simply call k.mCallback.onError() with an error code meaning the remote process disappeared.",
+      "range": {
+        "startLine": 1884,
+        "startChar": 12,
+        "endLine": 1884,
+        "endChar": 18
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71075b0b_cdc07e85",
+        "filename": "core/java/android/net/ISocketKeepaliveCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T04:34:56Z",
+      "side": 1,
+      "message": "Suggest reword :\nThe keepalive was stopped because of an error.\n\n(the point is to make explicit that keepalive stopped)",
+      "range": {
+        "startLine": 30,
+        "startChar": 25,
+        "endLine": 30,
+        "endChar": 26
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bafbd810_614038fc",
+        "filename": "core/java/android/net/ISocketKeepaliveCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T04:34:56Z",
+      "side": 1,
+      "message": "Because you are also using this for UDP, maybe just say \"data was received on the socket\", possibly adding \"If this is a TCP socket then keepalive will have stopped\" or something.",
+      "range": {
+        "startLine": 32,
+        "startChar": 8,
+        "endLine": 32,
+        "endChar": 83
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cea44dda_146389b4",
+        "filename": "core/java/android/net/SocketKeepalive.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T04:34:56Z",
+      "side": 1,
+      "message": "So, it looks to me like we could (and should) completely remove mSlot.\n\nIIUC, now that you have cleaned up SocketKeepalive in this change, the only use for this is to pass to mService in TcpKeepalive#stopImpl, which is called from app space. While callers of this API are trusted to some extent because the API is @hide, it\u0027s frankly still not a good idea to trust whatever is passed here.\nReally, this should be handled completely in KeepaliveTracker. It\u0027s not difficult to do either : a map from binder to slot should be enough. Before this patch you had a Binder object, now you have an ISocketKeepaliveCallback object which is also a binder, that should work either way.\n\nIf this is kept in KeepaliveTracker instead, you can completely remove mSlot. From there you gain one interesting advantage : you don\u0027t need the serialized constraint on the passed executor any more if I\u0027m reading this correctly. The only reason you needed it was for mSlot. Otherwise, the contraints depend on the passed callback which are under the app\u0027s control. If their callbacks are fine with out-of-order calls, then they should be fine passing an out-of-order executor.\n\nIt doesn\u0027t look to me like that would be a difficult change, but you probably should make it a separate change from this one.",
+      "range": {
+        "startLine": 151,
+        "startChar": 4,
+        "endLine": 151,
+        "endChar": 28
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8f9d4be3_5df6a856",
+        "filename": "core/java/android/net/SocketKeepalive.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T04:34:56Z",
+      "side": 1,
+      "message": "Style : line break",
+      "range": {
+        "startLine": 163,
+        "startChar": 41,
+        "endLine": 163,
+        "endChar": 42
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d94ba6a8_f668a2fa",
+        "filename": "core/java/android/net/TcpSocketKeepalive.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T04:34:56Z",
+      "side": 1,
+      "message": "Is it necessary to run this on the executor ?\n\nMy reading of the flow here is :\n- The app calls start*Keepalive and gets some implementation of SocketKeepalive\n- The app calls #start on their SocketKeepalive instance\n- When they want to stop it they call #stop\n\nI think they should expect to see #startImpl and #stopImpl called inline. Was there a specific thinking in throwing this to the executor ?",
+      "range": {
+        "startLine": 57,
+        "startChar": 8,
+        "endLine": 57,
+        "endChar": 25
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fc60e6e2_dcccc4e1",
+        "filename": "services/core/java/com/android/server/connectivity/KeepaliveTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T04:34:56Z",
+      "side": 1,
+      "message": "This comment is not accurate any more. In fact, this cleanup makes this comment moot and resolves the TODO, IIUC.",
+      "range": {
+        "startLine": 269,
+        "startChar": 21,
+        "endLine": 269,
+        "endChar": 73
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "742065c3_8e57acd1",
         "filename": "services/core/java/com/android/server/connectivity/KeepaliveTracker.java",
         "patchSetId": 4
@@ -13,6 +220,52 @@
       "writtenOn": "2019-02-22T08:12:32Z",
       "side": 1,
       "message": "Should also DATA_RECEIVED reason, otherwise there #onDataReceived would not be called anymore.",
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "01d511d2_1d247087",
+        "filename": "services/core/java/com/android/server/connectivity/KeepaliveTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T04:34:56Z",
+      "side": 1,
+      "message": "Don\u0027t forget to resolve this before submitting :)",
+      "range": {
+        "startLine": 290,
+        "startChar": 44,
+        "endLine": 290,
+        "endChar": 65
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2dc36d01_868fcecf",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3658,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-04T04:34:56Z",
+      "side": 1,
+      "message": "So... you wait for 500ms unconditionally here, always imposing ½s delay ?\n\nHow about you implement this like in TestNetworkCallback :\n\n  void assertNoCallback() {\n    waitForIdle();\n    CallbackInfo c \u003d mCallbacks.peek();\n    assertNull(\"Unexpected callback: \" + c, c);\n  }\n\n\nYou can implement waitForIdle() for an executor in the exact same way it is implemented for Handlers (in TestUtils.java) : create a ConditionVariable, post a runnable that calls open() on it, and block on the CV. This will only work on a strictly serial executor obviously, but that\u0027s what you use in this test anyway.",
+      "range": {
+        "startLine": 3658,
+        "startChar": 16,
+        "endLine": 3658,
+        "endChar": 92
+      },
       "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
