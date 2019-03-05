@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8275008f_13a466dc",
+        "filename": "services/core/java/com/android/server/DynamicAndroidService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1135739
+      },
+      "writtenOn": "2019-03-05T08:50:15Z",
+      "side": 1,
+      "message": "How about \ngsiService.setGsiBootable(gsiService.isOneShot()) ?",
+      "revId": "844706a28f474a47b01d1327aba722a15744fd8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
