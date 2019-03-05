@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "fada5567_40b69865",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1769,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "It is unlikely, because SocketKeepalive takes a socket as parameter, which is possessed by user, and we don\u0027t have it here.\nBut I\u0027ll take another look to see if we can simplify this.\nThanks for taking notes here.",
+      "parentUuid": "b39a4b3c_f0d71107",
+      "range": {
+        "startLine": 1769,
+        "startChar": 17,
+        "endLine": 1769,
+        "endChar": 32
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7b4e9627_8357ba52",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cf478e4f_4dde892f",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1862,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "Done, but slightly modify it since it will only be called for TCP.",
+      "parentUuid": "7b4e9627_8357ba52",
+      "range": {
+        "startLine": 1862,
+        "startChar": 28,
+        "endLine": 1862,
+        "endChar": 42
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "a2d2c60a_0a3a1b53",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1884,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "Done, but not sure whether BINDER_DIED is suitable for this.\nI assume this also applies to SocketKeepalive.startImpl and stopImpl?",
+      "parentUuid": "ea893b55_8b716354",
+      "range": {
+        "startLine": 1884,
+        "startChar": 12,
+        "endLine": 1884,
+        "endChar": 18
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "71075b0b_cdc07e85",
         "filename": "core/java/android/net/ISocketKeepaliveCallback.aidl",
         "patchSetId": 4
@@ -91,6 +163,30 @@
       "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6054f164_fc9b66bf",
+        "filename": "core/java/android/net/ISocketKeepaliveCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "71075b0b_cdc07e85",
+      "range": {
+        "startLine": 30,
+        "startChar": 25,
+        "endLine": 30,
+        "endChar": 26
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "ddbc41f6_feedbc80",
+        "filename": "core/java/android/net/ISocketKeepaliveCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "Actually, we are using this for TCP only.\nSince the Nat-T keepalive don\u0027t involve seq \u0026 ack.\nWe don\u0027t monitor if data was received for Nat-T keepalive.\nPlease reopen this if you have any idea.",
+      "parentUuid": "bafbd810_614038fc",
+      "range": {
+        "startLine": 32,
+        "startChar": 8,
+        "endLine": 32,
+        "endChar": 83
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cea44dda_146389b4",
         "filename": "core/java/android/net/SocketKeepalive.java",
         "patchSetId": 4
@@ -137,6 +257,30 @@
       "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e8fad6fc_4927606a",
+        "filename": "core/java/android/net/SocketKeepalive.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "Good point.\nLet\u0027s add a todo here.\nThe mSlot here also serves as a protection when someone calls stop while it is already stopped.\nBut as you said, we can handle it in KeepaliveTracker.",
+      "parentUuid": "cea44dda_146389b4",
+      "range": {
+        "startLine": 151,
+        "startChar": 4,
+        "endLine": 151,
+        "endChar": 28
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "06a8e9a5_ce2fafa3",
+        "filename": "core/java/android/net/SocketKeepalive.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8f9d4be3_5df6a856",
+      "range": {
+        "startLine": 163,
+        "startChar": 41,
+        "endLine": 163,
+        "endChar": 42
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d94ba6a8_f668a2fa",
         "filename": "core/java/android/net/TcpSocketKeepalive.java",
         "patchSetId": 4
@@ -174,6 +342,30 @@
       "writtenOn": "2019-03-04T04:34:56Z",
       "side": 1,
       "message": "Is it necessary to run this on the executor ?\n\nMy reading of the flow here is :\n- The app calls start*Keepalive and gets some implementation of SocketKeepalive\n- The app calls #start on their SocketKeepalive instance\n- When they want to stop it they call #stop\n\nI think they should expect to see #startImpl and #stopImpl called inline. Was there a specific thinking in throwing this to the executor ?",
+      "range": {
+        "startLine": 57,
+        "startChar": 8,
+        "endLine": 57,
+        "endChar": 25
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b693bc13_e71cae8e",
+        "filename": "core/java/android/net/TcpSocketKeepalive.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "1. For stopImpl, since mSlot might be changed on executor while stopImpl checks mSlot in another tread.\nRunning this on executor is for the mSlot race condition mentioned in KA01:\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/858669/12/core/java/android/net/SocketKeepalive.java#188\n\n2. For startImpl, the major concern is for the rapid restart e.g.\n  ka.start(interval);\n  callback.expectStarted();\n  ka.stop();\n  ka.start(interval);\n  callback.expectStarted();\nif stopImpl runs on executor as 1 described, but startImpl runs inline, the above code will be run out-of-order.\n\n3. I think user should be fine since they are told to wait for the callback instead of expect synchronized result inline?",
+      "parentUuid": "d94ba6a8_f668a2fa",
       "range": {
         "startLine": 57,
         "startChar": 8,
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "7d97d5c1_cbd41e54",
+        "filename": "services/core/java/com/android/server/connectivity/KeepaliveTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc60e6e2_dcccc4e1",
+      "range": {
+        "startLine": 269,
+        "startChar": 21,
+        "endLine": 269,
+        "endChar": 73
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "742065c3_8e57acd1",
         "filename": "services/core/java/com/android/server/connectivity/KeepaliveTracker.java",
         "patchSetId": 4
@@ -223,6 +439,24 @@
       "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5a6ae5b3_3b67a769",
+        "filename": "services/core/java/com/android/server/connectivity/KeepaliveTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 274,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "742065c3_8e57acd1",
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -249,6 +483,30 @@
     },
     {
       "key": {
+        "uuid": "00cc0e11_06e1d3f1",
+        "filename": "services/core/java/com/android/server/connectivity/KeepaliveTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "01d511d2_1d247087",
+      "range": {
+        "startLine": 290,
+        "startChar": 44,
+        "endLine": 290,
+        "endChar": 65
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2dc36d01_868fcecf",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 4
@@ -260,6 +518,30 @@
       "writtenOn": "2019-03-04T04:34:56Z",
       "side": 1,
       "message": "So... you wait for 500ms unconditionally here, always imposing ½s delay ?\n\nHow about you implement this like in TestNetworkCallback :\n\n  void assertNoCallback() {\n    waitForIdle();\n    CallbackInfo c \u003d mCallbacks.peek();\n    assertNull(\"Unexpected callback: \" + c, c);\n  }\n\n\nYou can implement waitForIdle() for an executor in the exact same way it is implemented for Handlers (in TestUtils.java) : create a ConditionVariable, post a runnable that calls open() on it, and block on the CV. This will only work on a strictly serial executor obviously, but that\u0027s what you use in this test anyway.",
+      "range": {
+        "startLine": 3658,
+        "startChar": 16,
+        "endLine": 3658,
+        "endChar": 92
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e03892f4_c731f988",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3658,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 1,
+      "message": "Strongly agreed, IIUC we need to waitForIdle both on the passed executor and wifiNetworkAgent, right?\nHowever, due to TestSocketKeepaliveCallback is static class, \nthe waitForIdle here cannot be called:\nhttps://cs.corp.google.com/android/frameworks/base/tests/net/java/com/android/server/ConnectivityServiceTest.java?q\u003dConnectivityServiceTest\u0026dr\u003dCSs\u0026l\u003d337\n\nThus, 2 ways are proposed for this:\n1. pass networkAgent and executor into constructor of TestSocketKeepaliveCallback\nso we could call waitForIdle(mNetworkAgent, timeoutMs) and waitForIdle(executor)\n\n2. make TestSocketKeepalive non-static, so we could call waitForIdle directly.\nHowever due to enum CallbackType must defined in static context, so it must be changed to int constants, which will lose type checking.\n\nAny idea?",
+      "parentUuid": "2dc36d01_868fcecf",
       "range": {
         "startLine": 3658,
         "startChar": 16,

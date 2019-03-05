@@ -22,6 +22,30 @@
       "revId": "03c14760a593b8bbea502fc8cbcc0ffe1e2ac058",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b90c32ff_e6bf018e",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3762,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-05T02:44:26Z",
+      "side": 0,
+      "message": "The reason for remove this is because the actual stop keepalive was moved to stopImpl on executor with the reason described here: \nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/875738/4/core/java/android/net/TcpSocketKeepalive.java#57\n\nSo, the ordering of ka.stop() and mWiFiNetworkAgent.disconnect() cannot be guaranteed anymore since they are executed on different thread instead of run in-line. This invalid this test since the callback cannot be expected as before.",
+      "parentUuid": "40452fea_dd45b559",
+      "range": {
+        "startLine": 3762,
+        "startChar": 17,
+        "endLine": 3762,
+        "endChar": 35
+      },
+      "revId": "03c14760a593b8bbea502fc8cbcc0ffe1e2ac058",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
