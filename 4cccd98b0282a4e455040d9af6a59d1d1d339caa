@@ -131,6 +131,30 @@
     },
     {
       "key": {
+        "uuid": "7ef7fd7c_b077d140",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 5170,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2019-03-08T21:17:29Z",
+      "side": 1,
+      "message": "Okay, please add the @Nullable annotation then.",
+      "parentUuid": "39550bd9_574ea143",
+      "range": {
+        "startLine": 5170,
+        "startChar": 84,
+        "endLine": 5170,
+        "endChar": 94
+      },
+      "revId": "4cccd98b0282a4e455040d9af6a59d1d1d339caa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "59499268_83753424",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 4

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "42c01be6_c7531fa7",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 5436,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2019-03-08T21:17:29Z",
+      "side": 1,
+      "message": "Cool, please add @NonNull annotation then.",
+      "revId": "d99398af5c1895da9199ed26fae585ed8d84bb2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
