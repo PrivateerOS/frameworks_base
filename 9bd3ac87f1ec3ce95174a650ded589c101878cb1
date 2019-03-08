@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f4632d8c_6c7b49db",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-08T09:29:00Z",
+      "side": 1,
+      "message": "Would be nice to ensure that the .InProcess variant only ever runs as SYSTEM_UID, and the mainline one only ever runs as NETWORK_STACK_UID.",
+      "range": {
+        "startLine": 228,
+        "startChar": 12,
+        "endLine": 228,
+        "endChar": 73
+      },
+      "revId": "9bd3ac87f1ec3ce95174a650ded589c101878cb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
