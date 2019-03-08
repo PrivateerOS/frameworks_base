@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "5d3b94b1_2aa84b2d",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1884,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-08T13:52:01Z",
+      "side": 1,
+      "message": "Yes, BINDER_DIED is suitable. After all, that\u0027s what happened : the binder died.",
+      "parentUuid": "a2d2c60a_0a3a1b53",
+      "range": {
+        "startLine": 1884,
+        "startChar": 12,
+        "endLine": 1884,
+        "endChar": 18
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "71075b0b_cdc07e85",
         "filename": "core/java/android/net/ISocketKeepaliveCallback.aidl",
         "patchSetId": 4
@@ -225,6 +249,30 @@
       "side": 1,
       "message": "Actually, we are using this for TCP only.\nSince the Nat-T keepalive don\u0027t involve seq \u0026 ack.\nWe don\u0027t monitor if data was received for Nat-T keepalive.\nPlease reopen this if you have any idea.",
       "parentUuid": "bafbd810_614038fc",
+      "range": {
+        "startLine": 32,
+        "startChar": 8,
+        "endLine": 32,
+        "endChar": 83
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66d5b93d_65db30c9",
+        "filename": "core/java/android/net/ISocketKeepaliveCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-08T13:52:01Z",
+      "side": 1,
+      "message": "Then I suggest you add \"This is never called for UDP sockets.\"",
+      "parentUuid": "ddbc41f6_feedbc80",
       "range": {
         "startLine": 32,
         "startChar": 8,
@@ -375,6 +423,30 @@
       "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4198be8e_7506e0b0",
+        "filename": "core/java/android/net/TcpSocketKeepalive.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-08T13:52:01Z",
+      "side": 1,
+      "message": "Hm, I see. I do find it confusing because mSlot is declared in another file but is accessed here and has complex access semantics. But for now it\u0027s probably fine.\n\nAs for the user, yes of course you are right, I was just making a theoretical point.",
+      "parentUuid": "b693bc13_e71cae8e",
+      "range": {
+        "startLine": 57,
+        "startChar": 8,
+        "endLine": 57,
+        "endChar": 25
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {

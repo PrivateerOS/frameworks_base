@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "665a759a_d65db7d6",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1813,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-08T13:52:01Z",
+      "side": 1,
+      "message": "I think you can shutdown the executor on an independent thread, therefore it can be shutdown between this line and the next. It might be better to catch RejectedExecutionException. IIUC it\u0027s entirely possible that the client calls stop(), executes this line and the thread is preempted in favor of a binder thread that calls onError(). When this thread resumes, REE crashes the client.",
+      "range": {
+        "startLine": 1813,
+        "startChar": 26,
+        "endLine": 1813,
+        "endChar": 36
+      },
+      "revId": "2ceffd1a04a33c087c3727c077ea1a3b1ee5fc51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5ddddb2_c3077348",
+        "filename": "core/java/android/net/SocketKeepalive.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-08T13:52:01Z",
+      "side": 1,
+      "message": "This is not actually possible, right ? mCallback is an anonymous class generated just above, and calling onError() here is completely executed within the same process.\nIf that is correct, you can add this to the comment.",
+      "range": {
+        "startLine": 237,
+        "startChar": 15,
+        "endLine": 237,
+        "endChar": 35
+      },
+      "revId": "2ceffd1a04a33c087c3727c077ea1a3b1ee5fc51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
