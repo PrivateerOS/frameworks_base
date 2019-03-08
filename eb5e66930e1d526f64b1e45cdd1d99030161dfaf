@@ -22,6 +22,30 @@
       "revId": "eb5e66930e1d526f64b1e45cdd1d99030161dfaf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6473b7a4_e1dd889f",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-03-08T10:19:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "97125a0f_98037138",
+      "range": {
+        "startLine": 234,
+        "startChar": 13,
+        "endLine": 234,
+        "endChar": 22
+      },
+      "revId": "eb5e66930e1d526f64b1e45cdd1d99030161dfaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
