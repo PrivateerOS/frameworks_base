@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "97125a0f_98037138",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-08T10:02:45Z",
+      "side": 1,
+      "message": "Nit: this is not immediately obvious. inSystemProcess?",
+      "range": {
+        "startLine": 234,
+        "startChar": 13,
+        "endLine": 234,
+        "endChar": 22
+      },
+      "revId": "eb5e66930e1d526f64b1e45cdd1d99030161dfaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
