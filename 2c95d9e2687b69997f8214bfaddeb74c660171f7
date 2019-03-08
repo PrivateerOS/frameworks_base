@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fd2cf60f_1ab4461e",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5128,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2019-03-08T00:36:01Z",
+      "side": 1,
+      "message": "As discussed offline, let\u0027s update these comments to say that this refers to physical slot index. Other than that lgtm.",
+      "range": {
+        "startLine": 5128,
+        "startChar": 57,
+        "endLine": 5128,
+        "endChar": 67
+      },
+      "revId": "2c95d9e2687b69997f8214bfaddeb74c660171f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
