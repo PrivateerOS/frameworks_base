@@ -70,6 +70,30 @@
       "revId": "03c14760a593b8bbea502fc8cbcc0ffe1e2ac058",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f2909ce_bc87c472",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3762,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-11T11:05:59Z",
+      "side": 0,
+      "message": "No, because:\n1. due to ka.stop() sends the command to service, thus we also need to waitForIdle(mWifiNetworkAgent) first, then we can wait for executor.\nWhich is almost equivalent to callback.expectedStopped(), right?\n\n2. If we wait for one of the conditions(stop or disconnect) complete, then it will be either\na. stop then disconnect -\u003e tested in l.3726, or\nb. disconnect then stop -\u003e tested in l.3744\n\nThus, that makes me think this test is redundant. Any idea?",
+      "parentUuid": "e8e37905_65e0c606",
+      "range": {
+        "startLine": 3762,
+        "startChar": 17,
+        "endLine": 3762,
+        "endChar": 35
+      },
+      "revId": "03c14760a593b8bbea502fc8cbcc0ffe1e2ac058",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }

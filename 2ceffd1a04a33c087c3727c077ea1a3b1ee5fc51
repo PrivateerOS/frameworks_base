@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "66dd5c06_b85b7c59",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1813,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-11T11:05:59Z",
+      "side": 1,
+      "message": "Done, you are right about this.",
+      "parentUuid": "665a759a_d65db7d6",
+      "range": {
+        "startLine": 1813,
+        "startChar": 26,
+        "endLine": 1813,
+        "endChar": 36
+      },
+      "revId": "2ceffd1a04a33c087c3727c077ea1a3b1ee5fc51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d5ddddb2_c3077348",
         "filename": "core/java/android/net/SocketKeepalive.java",
         "patchSetId": 6
@@ -45,6 +69,30 @@
       "revId": "2ceffd1a04a33c087c3727c077ea1a3b1ee5fc51",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4d77b6dc_04124b37",
+        "filename": "core/java/android/net/SocketKeepalive.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-11T11:05:59Z",
+      "side": 1,
+      "message": "Done, also add Log.wtf for this.",
+      "parentUuid": "d5ddddb2_c3077348",
+      "range": {
+        "startLine": 237,
+        "startChar": 15,
+        "endLine": 237,
+        "endChar": 35
+      },
+      "revId": "2ceffd1a04a33c087c3727c077ea1a3b1ee5fc51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

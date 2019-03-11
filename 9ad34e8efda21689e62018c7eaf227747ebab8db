@@ -285,6 +285,30 @@
     },
     {
       "key": {
+        "uuid": "b3dab5e8_de0facea",
+        "filename": "core/java/android/net/ISocketKeepaliveCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-11T11:05:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "66d5b93d_65db30c9",
+      "range": {
+        "startLine": 32,
+        "startChar": 8,
+        "endLine": 32,
+        "endChar": 83
+      },
+      "revId": "9ad34e8efda21689e62018c7eaf227747ebab8db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cea44dda_146389b4",
         "filename": "core/java/android/net/SocketKeepalive.java",
         "patchSetId": 4
