@@ -22,6 +22,30 @@
       "revId": "b1bccc58e12ec695e8f4fa19e5f0c9463905ca5c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b2a8e7a_54412036",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4616,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-11T09:33:08Z",
+      "side": 1,
+      "message": "It was really easy to move handleApplyDefaultProxy to ProxyTracker, so I did it in this patch.\n\nAs for your updateProxy() suggestion, I think it\u0027s good, but it requires ProxyTracker to know whether a network is default or not. Therefore there are three ways :\n- Tell ProxyTracker every time a network becomes default\n    (I find this awful and dangerous)\n- Have ProxyTracker ask ConnectivityService whenever it wants to know\n    (This breaks encapsulation in the wrong direction – the goal of this series of changes is to make ProxyTracker into an independent class as much as possible, you can notice it does not contain any reference to it)\n- Pass it as a boolean argument\n\nThe third option is, I think, by far the superior option. However it also makes the point of moving the if() into ProxyTracker kind of useless. If there were multiple places with this logic then I would do it, but for now I tend to think it\u0027s best written the way it is right now. This may change in the future as future refactorings encapsulate things better and make your suggestion more attractive.\n\nThat being said, I think it\u0027s really a very thin difference, so if you feel strongly, I\u0027ll move the test into a ProxyTracker method.",
+      "parentUuid": "135ebab6_86045e61",
+      "range": {
+        "startLine": 4616,
+        "startChar": 12,
+        "endLine": 4616,
+        "endChar": 35
+      },
+      "revId": "b1bccc58e12ec695e8f4fa19e5f0c9463905ca5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
