@@ -16,6 +16,24 @@
       "revId": "d99398af5c1895da9199ed26fae585ed8d84bb2d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc790249_30bea610",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 5436,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2019-03-11T19:36:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "42c01be6_c7531fa7",
+      "revId": "d99398af5c1895da9199ed26fae585ed8d84bb2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
