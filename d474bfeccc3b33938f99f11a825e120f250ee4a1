@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "21a15c97_a2c110b0",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1827,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-11T15:22:19Z",
+      "side": 1,
+      "message": "Hm. Just to make sure : this can only happen if the executor is shut down, so that means onError() or onStopped() just happened. onStopped() can only happen as a response to stop(), so in this case it means the user called stop() twice right ? As for onError, it may happen in a variety of cases, but then you send onError() for the actual error and then onError with BINDER_DIED for stop().\n\nIf this picture is accurate then I think this is good. If however it\u0027s possible that the client calls stop() and receives onError() while they didn\u0027t do anything wrong (and there wasn\u0027t an error immediately before) then maybe we should just not call this.",
+      "range": {
+        "startLine": 1827,
+        "startChar": 16,
+        "endLine": 1827,
+        "endChar": 35
+      },
+      "revId": "d474bfeccc3b33938f99f11a825e120f250ee4a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

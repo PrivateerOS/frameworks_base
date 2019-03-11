@@ -94,6 +94,30 @@
       "revId": "03c14760a593b8bbea502fc8cbcc0ffe1e2ac058",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "080da83b_a773e400",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3762,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-11T15:22:19Z",
+      "side": 0,
+      "message": "I see, that makes sense. Thanks.\nIt\u0027s always nice actually to see test code removed because a better design makes it redundant.",
+      "parentUuid": "7f2909ce_bc87c472",
+      "range": {
+        "startLine": 3762,
+        "startChar": 17,
+        "endLine": 3762,
+        "endChar": 35
+      },
+      "revId": "03c14760a593b8bbea502fc8cbcc0ffe1e2ac058",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
