@@ -22,6 +22,30 @@
       "revId": "d474bfeccc3b33938f99f11a825e120f250ee4a1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "48149241_035a91fd",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1827,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-03-12T05:01:22Z",
+      "side": 1,
+      "message": "Yes your reading is accurate.\nThe case only happens when user stop() twice or stop() after onError or onStopped() is received.\nOn second thought, to sync behavior of what we did for socketKeepalive, which is siliently discard stop() if it called twice, we should not call this.",
+      "parentUuid": "21a15c97_a2c110b0",
+      "range": {
+        "startLine": 1827,
+        "startChar": 16,
+        "endLine": 1827,
+        "endChar": 35
+      },
+      "revId": "d474bfeccc3b33938f99f11a825e120f250ee4a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
