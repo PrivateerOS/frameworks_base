@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b917ad85_53e10b60",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2527,
+      "author": {
+        "id": 1307230
+      },
+      "writtenOn": "2019-03-13T01:49:12Z",
+      "side": 1,
+      "message": "In the future, TODO(b/\u003cnumber\u003e) is ideal for tracking, but disabling is more important currently.",
+      "range": {
+        "startLine": 2527,
+        "startChar": 0,
+        "endLine": 2527,
+        "endChar": 34
+      },
+      "revId": "5ae2caf8db5e77585267302790ac2fc0963f3b7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
