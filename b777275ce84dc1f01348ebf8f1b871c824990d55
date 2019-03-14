@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "09e89615_86d06223",
+        "filename": "api/system-current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 3321,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-14T08:32:10Z",
+      "side": 1,
+      "message": "Why do we need to unhide this? I can see why we might need to unhide the constructor that takes a Parcel, but why this one?",
+      "range": {
+        "startLine": 3321,
+        "startChar": 4,
+        "endLine": 3321,
+        "endChar": 65
+      },
+      "revId": "b777275ce84dc1f01348ebf8f1b871c824990d55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
