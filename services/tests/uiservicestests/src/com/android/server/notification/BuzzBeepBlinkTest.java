@@ -394,6 +394,10 @@ public class BuzzBeepBlinkTest extends UiServiceTestCase {
         verify(mLight, times(1)).setFlashing(anyInt(), anyInt(), anyInt(), anyInt());
     }
 
+    private void verifyLights(int num) {
+        verify(mLight, times(num)).setFlashing(anyInt(), anyInt(), anyInt(), anyInt());
+    }
+
     private void verifyCustomLights() {
         verify(mLight, times(1)).setFlashing(
                 eq(CUSTOM_LIGHT_COLOR), anyInt(), eq(CUSTOM_LIGHT_ON), eq(CUSTOM_LIGHT_OFF));
@@ -1056,9 +1060,8 @@ public class BuzzBeepBlinkTest extends UiServiceTestCase {
         r = getLightsOnceNotification();
         r.isUpdate = true;
         mService.buzzBeepBlinkLocked(r);
-        // checks that lights happened once, i.e. this new call didn't trigger them again
-        verifyLights();
-        assertFalse(r.isInterruptive());
+        verifyLights(2);
+        assertTrue(r.isInterruptive());
     }
 
     @Test
