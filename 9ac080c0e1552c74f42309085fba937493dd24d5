@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c8864414_68675e72",
+        "filename": "core/java/android/net/INetworkMonitor.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-14T13:46:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a521c276_e2f16f81",
+      "range": {
+        "startLine": 44,
+        "startChar": 9,
+        "endLine": 44,
+        "endChar": 40
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1cc6346c_eb5634cc",
         "filename": "core/java/android/net/INetworkMonitor.aidl",
         "patchSetId": 5
@@ -45,6 +69,30 @@
       "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "09887f25_a5c5a5d8",
+        "filename": "core/java/android/net/INetworkMonitor.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-14T13:46:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1cc6346c_eb5634cc",
+      "range": {
+        "startLine": 45,
+        "startChar": 46,
+        "endLine": 45,
+        "endChar": 71
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "63874d7f_9f6740c5",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-14T13:46:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "03713396_04f5975f",
+      "range": {
+        "startLine": 322,
+        "startChar": 0,
+        "endLine": 323,
+        "endChar": 55
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e1619c8b_38f6c6e6",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 5
@@ -91,6 +163,30 @@
       "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b387974c_07f4eff5",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-14T13:46:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e1619c8b_38f6c6e6",
+      "range": {
+        "startLine": 399,
+        "startChar": 54,
+        "endLine": 399,
+        "endChar": 85
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "682ee14b_dd74fad9",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-14T13:46:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0522a3a8_915ba9ae",
+      "range": {
+        "startLine": 402,
+        "startChar": 35,
+        "endLine": 402,
+        "endChar": 36
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "297cda38_4b64eff8",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 5
@@ -137,6 +257,30 @@
       "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5667264b_1a15ac97",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-14T13:46:54Z",
+      "side": 1,
+      "message": "It\u0027s trying to fix the nit that you mentioned at https://android-review.googlesource.com/c/platform/frameworks/base/+/842735/37/packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java#654\n\nIt seems like there is not a problem in the new design, I\u0027ll remove them.",
+      "parentUuid": "297cda38_4b64eff8",
+      "range": {
+        "startLine": 704,
+        "startChar": 0,
+        "endLine": 705,
+        "endChar": 26
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "e895f9fe_7b1ca102",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 976,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-14T13:46:54Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8b186a30_1af55a93",
+      "range": {
+        "startLine": 975,
+        "startChar": 0,
+        "endLine": 976,
+        "endChar": 26
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "44face2b_6ad1a265",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 5
@@ -174,6 +342,30 @@
       "writtenOn": "2019-03-14T10:27:28Z",
       "side": 1,
       "message": "Why is this if statement needed? Can\u0027t we just call setAcceptPartialConnectivity all the time?",
+      "range": {
+        "startLine": 6382,
+        "startChar": 16,
+        "endLine": 6382,
+        "endChar": 73
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "58c51ea3_dbdcf79f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 6382,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-14T13:46:54Z",
+      "side": 1,
+      "message": "My thinking is:\n1. For current design, it\u0027s only meaningful if user accepts partial connectivity because if user doesn\u0027t accept this network, then this network will be torn down immediately. So, NetworkMonitor don\u0027t need to do anything if acceptPartialConnectivity is false. Actually, NetworkMonitor will go away with this network.\n2. For other networks, it\u0027s meaningless if we always let ConnectivityService tell NetworkMonitor that user don\u0027t accept partial connectivity when network connected.\n3. Not sure, but *maybe* we could reduce the system loading by reducing two processes\u0027 communication.",
+      "parentUuid": "44face2b_6ad1a265",
       "range": {
         "startLine": 6382,
         "startChar": 16,
