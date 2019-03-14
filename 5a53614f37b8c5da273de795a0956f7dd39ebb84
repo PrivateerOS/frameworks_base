@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2927e9e8_875ad433",
+        "filename": "core/java/com/android/internal/os/BatteryStatsImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1050,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2019-03-14T08:26:05Z",
+      "side": 1,
+      "message": "This won\u0027t compile. Please fix.",
+      "range": {
+        "startLine": 1046,
+        "startChar": 12,
+        "endLine": 1050,
+        "endChar": 13
+      },
+      "revId": "5a53614f37b8c5da273de795a0956f7dd39ebb84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
