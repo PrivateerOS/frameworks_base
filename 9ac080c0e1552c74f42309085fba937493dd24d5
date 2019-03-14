@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a521c276_e2f16f81",
+        "filename": "core/java/android/net/INetworkMonitor.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-14T10:27:28Z",
+      "side": 1,
+      "message": "Do we still need this? Can we just call setAcceptPartialConnectivity(true) instead?",
+      "range": {
+        "startLine": 44,
+        "startChar": 9,
+        "endLine": 44,
+        "endChar": 40
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1cc6346c_eb5634cc",
+        "filename": "core/java/android/net/INetworkMonitor.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-14T10:27:28Z",
+      "side": 1,
+      "message": "Nit: would just call this \"accept\"",
+      "range": {
+        "startLine": 45,
+        "startChar": 46,
+        "endLine": 45,
+        "endChar": 71
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03713396_04f5975f",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-14T10:27:28Z",
+      "side": 1,
+      "message": "Nit: assigning these to false is not necessary since the language guarantees that they are set to false on construction.",
+      "range": {
+        "startLine": 322,
+        "startChar": 0,
+        "endLine": 323,
+        "endChar": 55
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e1619c8b_38f6c6e6",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-14T10:27:28Z",
+      "side": 1,
+      "message": "validate the network even if it has partial connectivity.",
+      "range": {
+        "startLine": 399,
+        "startChar": 54,
+        "endLine": 399,
+        "endChar": 85
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0522a3a8_915ba9ae",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-14T10:27:28Z",
+      "side": 1,
+      "message": "It is not safe to do this here because the handler thread may never observe this write. See https://yaqs.googleplex.com/eng/q/4844912345612288 .\n\nEither mark the member volatile, or define a new message code and call sendMessage. Or, per other comment, reuse EVENT_ACCEPT_PARTIAL_CONNECTIVITY, giving it a boolean argument.",
+      "range": {
+        "startLine": 402,
+        "startChar": 35,
+        "endLine": 402,
+        "endChar": 36
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "297cda38_4b64eff8",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-14T10:27:28Z",
+      "side": 1,
+      "message": "This looks weird/wrong because we\u0027re completely ignoring the message without doing anything about it. If you think this is correct, can you add a comment explaining why?",
+      "range": {
+        "startLine": 704,
+        "startChar": 0,
+        "endLine": 705,
+        "endChar": 26
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b186a30_1af55a93",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 976,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-14T10:27:28Z",
+      "side": 1,
+      "message": "Ditto.",
+      "range": {
+        "startLine": 975,
+        "startChar": 0,
+        "endLine": 976,
+        "endChar": 26
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "44face2b_6ad1a265",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 6382,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-14T10:27:28Z",
+      "side": 1,
+      "message": "Why is this if statement needed? Can\u0027t we just call setAcceptPartialConnectivity all the time?",
+      "range": {
+        "startLine": 6382,
+        "startChar": 16,
+        "endLine": 6382,
+        "endChar": 73
+      },
+      "revId": "9ac080c0e1552c74f42309085fba937493dd24d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
