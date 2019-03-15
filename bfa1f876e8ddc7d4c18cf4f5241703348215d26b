@@ -16,6 +16,24 @@
       "revId": "bfa1f876e8ddc7d4c18cf4f5241703348215d26b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1e3086fa_83dc1e05",
+        "filename": "core/java/android/util/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1110928
+      },
+      "writtenOn": "2019-03-15T17:50:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "0ec00fdb_3b122669",
+      "revId": "bfa1f876e8ddc7d4c18cf4f5241703348215d26b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
