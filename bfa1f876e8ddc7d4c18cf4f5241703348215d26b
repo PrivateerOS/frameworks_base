@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0ec00fdb_3b122669",
+        "filename": "core/java/android/util/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1014288
+      },
+      "writtenOn": "2019-03-15T17:38:01Z",
+      "side": 1,
+      "message": "I believe you can do multiple email addresses, comma delimited if you want",
+      "revId": "bfa1f876e8ddc7d4c18cf4f5241703348215d26b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
