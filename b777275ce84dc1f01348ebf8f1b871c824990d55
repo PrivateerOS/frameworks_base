@@ -22,6 +22,30 @@
       "revId": "b777275ce84dc1f01348ebf8f1b871c824990d55",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1d020908_d576ad88",
+        "filename": "api/system-current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 3321,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-03-15T04:43:00Z",
+      "side": 1,
+      "message": "Actually since ApfCapabilities is final the copy constructor is unnecessary: removed.\nI also removed the protected constructor that takes a Parcel, since the class is final: it does not make much sense to keep a constructor that has effectively package-private visibility.",
+      "parentUuid": "09e89615_86d06223",
+      "range": {
+        "startLine": 3321,
+        "startChar": 4,
+        "endLine": 3321,
+        "endChar": 65
+      },
+      "revId": "b777275ce84dc1f01348ebf8f1b871c824990d55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
