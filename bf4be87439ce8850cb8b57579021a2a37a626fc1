@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e4ef2cf5_0fa19950",
+        "filename": "core/java/android/bluetooth/BluetoothHearingAid.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2019-03-15T22:46:10Z",
+      "side": 1,
+      "message": "@Override should be on its own line (line should start with public...)",
+      "range": {
+        "startLine": 345,
+        "startChar": 4,
+        "endLine": 345,
+        "endChar": 13
+      },
+      "revId": "bf4be87439ce8850cb8b57579021a2a37a626fc1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "186b4f51_67f4881f",
+        "filename": "core/java/android/bluetooth/BluetoothProfile.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2019-03-15T22:46:10Z",
+      "side": 1,
+      "message": "BluetoothProfile.BtProfileState feels a little redundant, how about dropping the Bt and making it ProfileState?",
+      "range": {
+        "startLine": 74,
+        "startChar": 22,
+        "endLine": 74,
+        "endChar": 36
+      },
+      "revId": "bf4be87439ce8850cb8b57579021a2a37a626fc1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
