@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ab0ef2fc_4a7403d1",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-03-18T23:23:43Z",
+      "side": 1,
+      "message": "brevity is the soul of wit. One sentence to say it all? Maybe\n\n\"For historical reasons this class is not declared as final; however, it should be treated as though it were final.\"",
+      "revId": "0975526e6c0e408ffa6818860e8844f7dadc1daf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
