@@ -21,16 +21,21 @@ import android.os.Build;
 import android.os.GraphicsEnvironment;
 import android.os.Trace;
 import android.util.ArrayMap;
+import android.util.Log;
 
 import com.android.internal.os.ClassLoaderFactory;
 
 import dalvik.system.PathClassLoader;
 
 import java.util.Collection;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 /** @hide */
 public class ApplicationLoaders {
+    private static final String TAG = "ApplicationLoaders";
+
     @UnsupportedAppUsage
     public static ApplicationLoaders getDefault() {
         return gApplicationLoaders;
@@ -52,6 +57,34 @@ public class ApplicationLoaders {
         // For normal usage the cache key used is the same as the zip path.
         return getClassLoader(zip, targetSdkVersion, isBundled, librarySearchPath,
                               libraryPermittedPath, parent, zip, classLoaderName, sharedLibraries);
+    }
+
+    /**
+     * Gets a class loader for a shared library. Additional dependent shared libraries are allowed
+     * to be specified (sharedLibraries).
+     *
+     * Additionally, as an optimization, this will return a pre-created ClassLoader if one has
+     * been cached by cacheNonBootclasspathSystemLibs.
+     */
+    ClassLoader getSharedLibraryClassLoaderWithSharedLibraries(String zip, int targetSdkVersion,
+            boolean isBundled, String librarySearchPath, String libraryPermittedPath,
+            ClassLoader parent, String classLoaderName, List<ClassLoader> sharedLibraries) {
+        // In order to be able to accurately cache a ClassLoader, it must be loaded with and cached
+        // with the exact same environment. This approximate check is justified since we expect
+        // preloaded shared libraries to have no or a single dependency and no native component.
+        boolean sharedLibrariesRestricted = sharedLibraries == null || sharedLibraries.size() <= 1;
+
+        if (mSystemLibsPreloadMap != null && parent == null && classLoaderName == null
+                && sharedLibrariesRestricted) {
+            ClassLoader preloaded = mSystemLibsPreloadMap.get(zip);
+            if (preloaded != null) {
+                Log.d(TAG, "Returning zygote-cached class loader: " + zip);
+                return preloaded;
+            }
+        }
+
+        return getClassLoaderWithSharedLibraries(zip, targetSdkVersion, isBundled,
+              librarySearchPath, libraryPermittedPath, parent, classLoaderName, sharedLibraries);
     }
 
     private ClassLoader getClassLoader(String zip, int targetSdkVersion, boolean isBundled,
@@ -108,6 +141,32 @@ public class ApplicationLoaders {
     }
 
     /**
+     * Preloads system libraries which are not on the bootclasspath but are still used by many
+     * system apps. Only zips with no dependencies can currently be used here.
+     */
+    public void cacheNonBootclasspathSystemLibs(String[] zips) {
+        if (mSystemLibsPreloadMap != null) {
+            Log.wtf(TAG, "already pre-loaded");
+            return;
+        }
+
+        mSystemLibsPreloadMap = new HashMap<String, ClassLoader>();
+
+        for (String zip : zips) {
+            ClassLoader classLoader = getClassLoader(zip, 1000, true /*isBundled*/,
+                    null /*librarySearchPath*/, null /*libraryPermittedPath*/, null /*parent*/,
+                    null /*cacheKey*/, null /*classLoaderName*/, null /*sharedLibraries*/);
+
+            if (classLoader == null) {
+                Log.e(TAG, "Failed to preload " + zip);
+                continue;
+            }
+
+            mSystemLibsPreloadMap.put(zip, classLoader);
+        }
+    }
+
+    /**
      * Creates a classloader for the WebView APK and places it in the cache of loaders maintained
      * by this class. This is used in the WebView zygote, where its presence in the cache speeds up
      * startup and enables memory sharing.
@@ -151,4 +210,9 @@ public class ApplicationLoaders {
     private final ArrayMap<String, ClassLoader> mLoaders = new ArrayMap<>();
 
     private static final ApplicationLoaders gApplicationLoaders = new ApplicationLoaders();
+
+    /**
+     * This is a map of zip to associated class loader.
+     */
+    private Map<String, ClassLoader> mSystemLibsPreloadMap = null;
 }
