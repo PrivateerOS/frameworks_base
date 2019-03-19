@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1aafa55b_e798482c",
+        "filename": "core/java/android/net/INetworkMonitor.aidl",
+        "patchSetId": 6
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-19T15:48:10Z",
+      "side": 1,
+      "message": "It feels strange that this doesn\u0027t take a boolean. It\u0027s clear that we don\u0027t need a boolean now though. Do you think we might need one in the future?",
+      "range": {
+        "startLine": 44,
+        "startChar": 37,
+        "endLine": 44,
+        "endChar": 39
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2f6e97c3_991f68c0",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-19T15:48:10Z",
+      "side": 1,
+      "message": "I don\u0027t think this is true. For example, we could be in ValidatedState or EvaluatingPrivateDnsState.\n\nAnd in general, relying on the order in which events happen seems like it could break in the future. The fact that we need a comment here to explain what we\u0027re doing is also not a good sign.\n\nWhat is this code trying to achieve? That setAcceptPartialConnectivity only disables HTTPS if at least one probe has failed? If so, then a simple way to do this would be to have two booleans, mAcceptPartialConnectivity and mPartialConnectivityDetected. setAcceptPartialConnectivity woould only set mAcceptPartialConnectivity. A probe that results in partial connectivity would set mPartialConnectivityDetected. Any time any of those two variables changed, you could call something like this:\n\n    private void updatePartialConnectivity() {\n        if (mPartialConnectivityDetected \u0026\u0026 mAcceptPartialConnectivity) {\n            mUseHttps \u003d false;\n        }\n    }",
+      "range": {
+        "startLine": 656,
+        "startChar": 79,
+        "endLine": 657,
+        "endChar": 69
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa2d2f0d_9544583b",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 680,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-19T15:48:10Z",
+      "side": 1,
+      "message": "If we have a mPartialConnectivityDetected boolean, and it is true, then we can send NETWORK_TEST_RESULT_PARTIAL here.",
+      "range": {
+        "startLine": 680,
+        "startChar": 48,
+        "endLine": 680,
+        "endChar": 73
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34e5082c_46778c0e",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 797,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-19T15:48:10Z",
+      "side": 1,
+      "message": "I\u0027m concerned that if an EVENT_ACCEPT_PARTIAL_CONNECTIVITY message arrives at the wrong time this could take us from CaptivePortalState to EvaluatingPrivateDnsState even if the user has not logged in.\n\nCan we move this code to EvaluatingState instead of MaybeNotifyState? Or does that not work?",
+      "range": {
+        "startLine": 789,
+        "startChar": 0,
+        "endLine": 797,
+        "endChar": 35
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f182223_f97ca99a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2558,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-19T15:48:10Z",
+      "side": 1,
+      "message": "I don\u0027t think this comment is very useful.",
+      "range": {
+        "startLine": 2553,
+        "startChar": 0,
+        "endLine": 2558,
+        "endChar": 56
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "214898c3_7e0221bc",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2564,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-19T15:48:10Z",
+      "side": 1,
+      "message": "Would add:\n\n   This is because NetworkMonitor can only communicate either PARTIAL_CONNECTIVITY or VALID, but not both.\n\nAlso, we should consider fixing that by passing both signals back from NetworkMonitor instead of passing back just a single int. But not in this CL.",
+      "range": {
+        "startLine": 2564,
+        "startChar": 72,
+        "endLine": 2564,
+        "endChar": 73
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
