@@ -4019,21 +4019,25 @@ public class ConnectivityServiceTest {
     }
 
     // Helper method to prepare the executor and run test
-    private void runTestWithSerialExecutors(Consumer<Executor> functor) {
-        final ExecutorService executorSingleThread = Executors.newSingleThreadExecutor();
-        final Executor executorInline = (Runnable r) -> r.run();
-        functor.accept(executorSingleThread);
-        executorSingleThread.shutdown();
-        functor.accept(executorInline);
+    private void runTestWithSerialExecutors(Consumer<Executor> functor) throws Exception {
+        try {
+            final ExecutorService executorSingleThread = Executors.newSingleThreadExecutor();
+            final Executor executorInline = (Runnable r) -> r.run();
+            functor.accept(executorSingleThread);
+            executorSingleThread.shutdown();
+            functor.accept(executorInline);
+        } catch (RuntimeException e) {
+            throw e;
+        }
     }
 
     @Test
-    public void testNattSocketKeepalives() {
+    public void testNattSocketKeepalives() throws Exception {
         runTestWithSerialExecutors(executor -> {
             try {
                 doTestNattSocketKeepalivesWithExecutor(executor);
             } catch (Exception e) {
-                fail(e.getMessage());
+                throw new RuntimeException(e);
             }
         });
     }
@@ -4183,12 +4187,12 @@ public class ConnectivityServiceTest {
     }
 
     @Test
-    public void testTcpSocketKeepalives() {
+    public void testTcpSocketKeepalives() throws Exception {
         runTestWithSerialExecutors(executor -> {
             try {
                 doTestTcpSocketKeepalivesWithExecutor(executor);
             } catch (Exception e) {
-                fail(e.getMessage());
+                throw new RuntimeException(e);
             }
         });
     }
