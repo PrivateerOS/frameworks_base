@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b687af31_960e27a3",
+        "filename": "cmds/statsd/src/atoms.proto",
+        "patchSetId": 3
+      },
+      "lineNbr": 1719,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2019-03-20T13:02:13Z",
+      "side": 1,
+      "message": "NIT: Can this filed be variable-sized, in case some command in future wants to put more than 64 bits or value ? i.e. RawAddress ?",
+      "range": {
+        "startLine": 1719,
+        "startChar": 13,
+        "endLine": 1719,
+        "endChar": 18
+      },
+      "revId": "3b25983447e74671903b694ccd9712dac2a401d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
