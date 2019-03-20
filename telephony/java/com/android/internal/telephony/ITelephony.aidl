@@ -795,6 +795,7 @@ interface ITelephony {
      */
     boolean getTetherApnRequired();
 
+    boolean getTetherApnRequiredForSubscriber(int subId);
     /**
     * Enables framework IMS and triggers IMS Registration.
     */
