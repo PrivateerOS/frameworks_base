@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "64ced136_abfa9bf7",
+        "filename": "core/java/android/net/INetworkMonitor.aidl",
+        "patchSetId": 6
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-20T10:24:37Z",
+      "side": 1,
+      "message": "Yes, setXXX() method usually along with a boolean variable(or should we rename it back to notifyAcceptPartialConnectivity?), but I think we don\u0027t need a boolean because:\n1. CS only call this method when nai.networkMisc.acceptPartialConnectivity is ture.\n2. If network was detected as partial connectivity and we set mUseHttps to false, then we won\u0027t set mUseHttps back to true.\nSee the comments in CS:\n// Once a network is determined to have partial connectivity, it cannot\n// go back to full connectivity without a disconnect.\n3. The default value of mUseHttps is true, so we don\u0027t need to pass a boolean telling NetworkMonitor to set mUseHttps to true unless we plan to have a design to disable partial connectivity?",
+      "parentUuid": "1aafa55b_e798482c",
+      "range": {
+        "startLine": 44,
+        "startChar": 37,
+        "endLine": 44,
+        "endChar": 39
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2f6e97c3_991f68c0",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -36,6 +60,30 @@
       "writtenOn": "2019-03-19T15:48:10Z",
       "side": 1,
       "message": "I don\u0027t think this is true. For example, we could be in ValidatedState or EvaluatingPrivateDnsState.\n\nAnd in general, relying on the order in which events happen seems like it could break in the future. The fact that we need a comment here to explain what we\u0027re doing is also not a good sign.\n\nWhat is this code trying to achieve? That setAcceptPartialConnectivity only disables HTTPS if at least one probe has failed? If so, then a simple way to do this would be to have two booleans, mAcceptPartialConnectivity and mPartialConnectivityDetected. setAcceptPartialConnectivity woould only set mAcceptPartialConnectivity. A probe that results in partial connectivity would set mPartialConnectivityDetected. Any time any of those two variables changed, you could call something like this:\n\n    private void updatePartialConnectivity() {\n        if (mPartialConnectivityDetected \u0026\u0026 mAcceptPartialConnectivity) {\n            mUseHttps \u003d false;\n        }\n    }",
+      "range": {
+        "startLine": 656,
+        "startChar": 79,
+        "endLine": 657,
+        "endChar": 69
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c42ecae6_dd6503a7",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-20T10:24:37Z",
+      "side": 1,
+      "message": "Yes, you\u0027re right. I should refine the comments.\nOr do you think it\u0027s unnecessary? I can remove them.\n\nCurrent design is:\n1. If DefaultState received EVENT_ACCEPT_PARTIAL_CONNECTIVITY, it means the network validation not start yet or network validation just finished with positive result.\nAnd we set mUseHttps to false and go to ValidatedState when NM get PARTIAL_CONNECTIVITY after evaluating(or re-evaluating) the network.\n2. If EvaluatingState received EVENT_ACCEPT_PARTIAL_CONNECTIVITY, it means user has confirmed the dialog and said \"Yes, I want to use partial connectivity network\", then the state will transition to ValidatedState.\nI\u0027m thinking do we really need two booleans to handle this case?",
+      "parentUuid": "2f6e97c3_991f68c0",
       "range": {
         "startLine": 656,
         "startChar": 79,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "01da0e7c_a4f57a6a",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 680,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-20T10:24:37Z",
+      "side": 1,
+      "message": "I think it\u0027s too late to send NETWORK_TEST_RESULT_PARTIAL to CS in ValidatedState because:\n1. Settings need to know the network status in time, or user will see \"Connected, no internet\" in UI but not \"Limited connection\".\n2. CS depends on nai.partialConnectivity to show PARTIAL_CONNECTIVITY dialog, so if NM didn\u0027t send NETWORK_TEST_RESULT_PARTIAL to CS in time, user will see \"NO_INTERNET\" dialog but not \"PARTIAL_CONNECTIVITY\" dialog.\n\nIt reminds me that if NM cannot get the validation result in the first 8 seconds when network connected, then user will not see \"PARTIAL_CONNECTIVITY\" dialog but \"NO_INTERNET\" dialog...\nWe could think about the solution later.",
+      "parentUuid": "fa2d2f0d_9544583b",
+      "range": {
+        "startLine": 680,
+        "startChar": 48,
+        "endLine": 680,
+        "endChar": 73
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "34e5082c_46778c0e",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -91,6 +163,30 @@
       "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3947ae97_e5e2c335",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 797,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-20T10:24:37Z",
+      "side": 1,
+      "message": "Yes, you\u0027re right. It\u0027s more safer to put these code to EvaluatingState.",
+      "parentUuid": "34e5082c_46778c0e",
+      "range": {
+        "startLine": 789,
+        "startChar": 0,
+        "endLine": 797,
+        "endChar": 35
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "ee8593bc_3175dcaa",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2558,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-20T10:24:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5f182223_f97ca99a",
+      "range": {
+        "startLine": 2553,
+        "startChar": 0,
+        "endLine": 2558,
+        "endChar": 56
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "214898c3_7e0221bc",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 6
@@ -128,6 +248,30 @@
       "writtenOn": "2019-03-19T15:48:10Z",
       "side": 1,
       "message": "Would add:\n\n   This is because NetworkMonitor can only communicate either PARTIAL_CONNECTIVITY or VALID, but not both.\n\nAlso, we should consider fixing that by passing both signals back from NetworkMonitor instead of passing back just a single int. But not in this CL.",
+      "range": {
+        "startLine": 2564,
+        "startChar": 72,
+        "endLine": 2564,
+        "endChar": 73
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f7bada8c_3efddd06",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2564,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-20T10:24:37Z",
+      "side": 1,
+      "message": "I\u0027m not sure what\u0027s the relation between \"This is because NetworkMonitor can only communicate either PARTIAL_CONNECTIVITY or VALID, but not both.\" and above comments.\nAbove comments are trying to say: Hi Network! If you\u0027re a partial connectivity, then you will be a partial connectivity forever until you broke up with the device.\n\nI remember we discussed to combine PARTIAL_CONNECTIVITY and VALID is because we were discussing when should NM tell CS that the network is validated. (For the case of user already accepted partial connetivity before.)\n\nIn current design, I think that\u0027s not a problem because CS will tell NM that user already accepted PARTIAL_CONNECTIVITY before NM do network validation, and NM will set mAcceptPartialConnectivity to true.\nAfter network validation done, ProbingState will check the value of mAcceptPartialConnectivity, if it\u0027s true, then state will transition to EvaluatingPrivateDnsState and go to ValidatedState. The VALID result will be sent at that time.",
+      "parentUuid": "214898c3_7e0221bc",
       "range": {
         "startLine": 2564,
         "startChar": 72,
