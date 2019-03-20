@@ -22,6 +22,30 @@
       "revId": "3b25983447e74671903b694ccd9712dac2a401d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5becfa61_14ab4b2a",
+        "filename": "cmds/statsd/src/atoms.proto",
+        "patchSetId": 3
+      },
+      "lineNbr": 1719,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2019-03-20T17:52:04Z",
+      "side": 1,
+      "message": "Let\u0027s keep it as an int for now. We can add a variable length field once we need it.",
+      "parentUuid": "b687af31_960e27a3",
+      "range": {
+        "startLine": 1719,
+        "startChar": 13,
+        "endLine": 1719,
+        "endChar": 18
+      },
+      "revId": "3b25983447e74671903b694ccd9712dac2a401d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
