@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "674c2a91_45e82733",
+        "filename": "tests/net/java/android/net/TcpKeepalivePacketDataTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-03-20T01:32:45Z",
+      "side": 1,
+      "message": "Don\u0027t we need to check rcvWnd which is the same here?",
+      "range": {
+        "startLine": 73,
+        "startChar": 8,
+        "endLine": 73,
+        "endChar": 67
+      },
+      "revId": "15f8da48f949f7213f068aceef3bad1ebdf5ecfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0164f6ae_0503ab43",
+        "filename": "tests/net/java/android/net/TcpKeepalivePacketDataTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-03-20T01:32:45Z",
+      "side": 1,
+      "message": "Don\u0027t we need to check rcvWnd and rcvWndScale which are the same here ?",
+      "range": {
+        "startLine": 133,
+        "startChar": 8,
+        "endLine": 133,
+        "endChar": 42
+      },
+      "revId": "15f8da48f949f7213f068aceef3bad1ebdf5ecfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
