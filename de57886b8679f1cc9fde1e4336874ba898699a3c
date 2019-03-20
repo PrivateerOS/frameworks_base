@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "8a6fe83d_593f392f",
+        "filename": "core/java/android/net/INetworkMonitor.aidl",
+        "patchSetId": 6
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-20T13:46:58Z",
+      "side": 1,
+      "message": "I\u0027m just trying to think a little bit further ahead. Suppose that in the future we have a better way of detecting partial connectivity than just by the HTTPS probe, for example - will we still only need a way to set this, and never unset it? But since it\u0027s about the future, no need to do anything in this CL.",
+      "parentUuid": "64ced136_abfa9bf7",
+      "range": {
+        "startLine": 44,
+        "startChar": 37,
+        "endLine": 44,
+        "endChar": 39
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2f6e97c3_991f68c0",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "Yes, you\u0027re right. I should refine the comments.\nOr do you think it\u0027s unnecessary? I can remove them.\n\nCurrent design is:\n1. If DefaultState received EVENT_ACCEPT_PARTIAL_CONNECTIVITY, it means the network validation not start yet or network validation just finished with positive result.\nAnd we set mUseHttps to false and go to ValidatedState when NM get PARTIAL_CONNECTIVITY after evaluating(or re-evaluating) the network.\n2. If EvaluatingState received EVENT_ACCEPT_PARTIAL_CONNECTIVITY, it means user has confirmed the dialog and said \"Yes, I want to use partial connectivity network\", then the state will transition to ValidatedState.\nI\u0027m thinking do we really need two booleans to handle this case?",
       "parentUuid": "2f6e97c3_991f68c0",
+      "range": {
+        "startLine": 656,
+        "startChar": 79,
+        "endLine": 657,
+        "endChar": 69
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e56d8810_6bbf1c5d",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-20T13:46:58Z",
+      "side": 1,
+      "message": "I do think it would be better to have two booleans, because in the future that will allow NM to tell CS whether a network has partial connectivity independently from whether it has validated. But you\u0027re right that we probably don\u0027t need them in this CL.",
+      "parentUuid": "c42ecae6_dd6503a7",
       "range": {
         "startLine": 656,
         "startChar": 79,
@@ -272,6 +320,30 @@
       "side": 1,
       "message": "I\u0027m not sure what\u0027s the relation between \"This is because NetworkMonitor can only communicate either PARTIAL_CONNECTIVITY or VALID, but not both.\" and above comments.\nAbove comments are trying to say: Hi Network! If you\u0027re a partial connectivity, then you will be a partial connectivity forever until you broke up with the device.\n\nI remember we discussed to combine PARTIAL_CONNECTIVITY and VALID is because we were discussing when should NM tell CS that the network is validated. (For the case of user already accepted partial connetivity before.)\n\nIn current design, I think that\u0027s not a problem because CS will tell NM that user already accepted PARTIAL_CONNECTIVITY before NM do network validation, and NM will set mAcceptPartialConnectivity to true.\nAfter network validation done, ProbingState will check the value of mAcceptPartialConnectivity, if it\u0027s true, then state will transition to EvaluatingPrivateDnsState and go to ValidatedState. The VALID result will be sent at that time.",
       "parentUuid": "214898c3_7e0221bc",
+      "range": {
+        "startLine": 2564,
+        "startChar": 72,
+        "endLine": 2564,
+        "endChar": 73
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "758cc339_c46fe7e6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2564,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-20T13:46:58Z",
+      "side": 1,
+      "message": "Sure, the comment is saying that once we decide a network has partial connectivity, it has partial connectivity until it disconnects. But why is that the case? Why can\u0027t the code support going back from partial to full?\n\nI guess you could say \"because that\u0027s how we designed it\". Which is true, but it doesn\u0027t help us if we want to change the design in the future. Instead, if we say here: \"We cannot support moving back from partial to full because \u003creasons\u003e\" then if we ever want to support this, we will know what we need to fix. Also, having the comment will prevent us from thinking, \"hey, that\u0027s stupid, let\u0027s just fix it so we can move from partial to full\" and wasting our time trying to fix something that can\u0027t actually be fixed easily.\n\nI do think the reason we can\u0027t go back from partial to full is that NetworkMonitor can\u0027t give us enough information. Once we call setAcceptPartialConnectivity, NM has to tell us \"validated\" otherwise we won\u0027t treat the network as validated. CS has to remember \"partial\" by itself - and it stores it in nai.partialConnectivity. Because NM can only communicate \"validated\" or \"partial\", it simply has no way to tell CS \"validated, and no longer partial\".\n\nDoes that help explain the need for the comment I suggested?",
+      "parentUuid": "f7bada8c_3efddd06",
       "range": {
         "startLine": 2564,
         "startChar": 72,
