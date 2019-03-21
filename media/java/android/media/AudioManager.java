@@ -918,6 +918,17 @@ public class AudioManager {
         }
     }
 
+    /** @hide */
+    @UnsupportedAppUsage
+    public void setMsdEnable(boolean enable) {
+        final IAudioService service = getService();
+        try {
+            service.setMsdEnable(enable);
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
     /**
      * Returns the current ringtone mode.
      *
