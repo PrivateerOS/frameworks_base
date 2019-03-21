@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "01deedd5_246447b5",
+        "filename": "core/java/android/net/INetworkMonitor.aidl",
+        "patchSetId": 6
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-21T03:34:23Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8a6fe83d_593f392f",
+      "range": {
+        "startLine": 44,
+        "startChar": 37,
+        "endLine": 44,
+        "endChar": 39
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2f6e97c3_991f68c0",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -141,6 +165,30 @@
       "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2ce53d1d_c350d5bf",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-21T03:34:23Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e56d8810_6bbf1c5d",
+      "range": {
+        "startLine": 656,
+        "startChar": 79,
+        "endLine": 657,
+        "endChar": 69
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -353,6 +401,30 @@
       "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60b53b5c_6899ff1d",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2564,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-03-21T03:34:23Z",
+      "side": 1,
+      "message": "Got it! I\u0027ll add that comment and a TODO in the following CL.",
+      "parentUuid": "758cc339_c46fe7e6",
+      "range": {
+        "startLine": 2564,
+        "startChar": 72,
+        "endLine": 2564,
+        "endChar": 73
+      },
+      "revId": "de57886b8679f1cc9fde1e4336874ba898699a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
