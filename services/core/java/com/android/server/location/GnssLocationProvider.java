@@ -646,8 +646,17 @@ public class GnssLocationProvider implements LocationProviderInterface, InjectNt
         }
     }
 
+    private boolean hasGpsFeature() {
+        return mContext.getPackageManager().hasSystemFeature(
+                PackageManager.FEATURE_LOCATION_GPS);
+    }
+
     public static boolean isSupported() {
-        return native_is_supported();
+        if (!hasGpsFeature()) {
+            return false;
+        } else {
+            return native_is_supported();
+        }
     }
 
     interface SetCarrierProperty {
