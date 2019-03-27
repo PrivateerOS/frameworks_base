@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "27fe93d9_4340ea55",
+        "filename": "core/tests/coretests/src/android/app/ApplicationLoadersTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-03-27T13:48:51Z",
+      "side": 1,
+      "message": "This means that these are technically integration tests. Any thoughts on mocking private methods in Android/opening up more APIs? Downside of this is if these libraries are ever deleted.",
+      "range": {
+        "startLine": 36,
+        "startChar": 32,
+        "endLine": 36,
+        "endChar": 37
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
