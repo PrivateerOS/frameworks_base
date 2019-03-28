@@ -100,7 +100,7 @@ public final class CallQuality implements Parcelable {
      * Constructor.
      *
      * @param callQualityLevel the call quality level (see #CallQualityLevel)
-     * @param callDuration the call duration in milliseconds
+     * @param callDuration the call duration in seconds
      * @param numRtpPacketsTransmitted RTP packets sent to network
      * @param numRtpPacketsReceived RTP packets received from network
      * @param numRtpPacketsTransmittedLost RTP packets which were lost in network and never
@@ -154,7 +154,7 @@ public final class CallQuality implements Parcelable {
     }
 
     /**
-     * Returns the duration of the call, in milliseconds.
+     * Returns the duration of the call, in seconds.
      */
     public int getCallDuration() {
         return mCallDuration;
