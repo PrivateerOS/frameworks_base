@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "75fbee5e_5080709d",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-28T15:25:51Z",
+      "side": 1,
+      "message": "Do we still need this, or can we remove the comment and leave these default null-initialized?",
+      "range": {
+        "startLine": 383,
+        "startChar": 0,
+        "endLine": 386,
+        "endChar": 61
+      },
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "324ece62_c70035af",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-28T15:25:51Z",
+      "side": 1,
+      "message": "While this is correct, I think it\u0027s confusing to mix StateMachine, which has its own set of guarantees (e.g., \"nothing happens except if it\u0027s in enter, exit, or processmessage\"; \"every state is very explicit on the things that an happen in it\") with arbitrary lambdas that run on the handler thread.\n\nI think it would be less confusing to define separate CMD_UPDATE_LINKPROPERTIES and CMD_UPDATE_CAPABILITIES messages, and have notifyNetworkConnected send those two before it sends CMD_NETWORK_CONNECTED. Or just have the caller (CS) call the two functions before it notifies NM that the network connected.\n\nYes, it\u0027s a little more verbose, but it has the advantage that it maintains the invariants of StateMachine.\n\nThe new commands only need to be handled in the default state I think.",
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b1c1e4f6_bd48eec7",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5474,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-28T15:25:51Z",
+      "side": 1,
+      "message": "Nit: is it necessary to do this only if the networkagent has ever connected? Or can we do it all the time?",
+      "range": {
+        "startLine": 5473,
+        "startChar": 0,
+        "endLine": 5474,
+        "endChar": 57
+      },
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "726277ae_05c6dcb7",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5721,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-28T15:25:51Z",
+      "side": 1,
+      "message": "It\u0027s mildly concerning to have these calls sprinkled around ConnectivityService wherever they are necessary. What if we had something like:\n\n    private NetworkCapabilities setNaiCapabilities(NetworkAgentInfo nai, NetworkCapabilities nc) {\n        synchronized (nai) {\n            NetworkCapabilities prevNc \u003d nai.networkCapabilities;\n            nai.networkCapabilities \u003d nc;\n            nai.networkMonitor().notifyNetworkCapabilitiesChanged(nc);\n        }\n        return prevNc;\n    }\n\nor maybe even better, an equivalent setCapabilities method in NetworkAgentInfo? That way we\u0027d be guaranteed that every time we touch nai.networkCapabilities, we\u0027d update NetworkMonitor as well. Bonus points for making networkCapabilities private inside NetworkAgentInfo.java and adding a getter for it, though that might be a big change.\n\nThe same goes for LinkProperties, though to a lesser extent since the code that updates them is less complex and there are fewer callsites.",
+      "range": {
+        "startLine": 5721,
+        "startChar": 16,
+        "endLine": 5721,
+        "endChar": 95
+      },
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
