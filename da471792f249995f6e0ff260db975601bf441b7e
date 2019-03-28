@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5422ef80_d17a8a90",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-28T22:17:01Z",
+      "side": 1,
+      "message": "I really don\u0027t like members that start their life as null and that we have to trust they will be initialized to non-null before they are used. This is one of the leading causes of NPE in Android apps (the lifecycle APIs and their insistence on replacing constructors with onCreate *really* don\u0027t help).\n\nI would much prefer we keep this and annotate the members @NonNull.",
+      "parentUuid": "75fbee5e_5080709d",
+      "range": {
+        "startLine": 383,
+        "startChar": 0,
+        "endLine": 386,
+        "endChar": 61
+      },
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "324ece62_c70035af",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 3
@@ -36,6 +60,24 @@
       "writtenOn": "2019-03-28T15:25:51Z",
       "side": 1,
       "message": "While this is correct, I think it\u0027s confusing to mix StateMachine, which has its own set of guarantees (e.g., \"nothing happens except if it\u0027s in enter, exit, or processmessage\"; \"every state is very explicit on the things that an happen in it\") with arbitrary lambdas that run on the handler thread.\n\nI think it would be less confusing to define separate CMD_UPDATE_LINKPROPERTIES and CMD_UPDATE_CAPABILITIES messages, and have notifyNetworkConnected send those two before it sends CMD_NETWORK_CONNECTED. Or just have the caller (CS) call the two functions before it notifies NM that the network connected.\n\nYes, it\u0027s a little more verbose, but it has the advantage that it maintains the invariants of StateMachine.\n\nThe new commands only need to be handled in the default state I think.",
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8203637d_56dbbac4",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-28T22:17:01Z",
+      "side": 1,
+      "message": "Strong +1 to avoiding mixing StateMachine with runnables arbitrarily thrown on the thread.\n\nI\u0027m not too hot on CS calling the three methods in sequence though ; I would prefer to keep the current signature of the notifyNetworkConnected method and have it demultiplex.",
+      "parentUuid": "324ece62_c70035af",
       "revId": "da471792f249995f6e0ff260db975601bf441b7e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -65,6 +107,29 @@
     },
     {
       "key": {
+        "uuid": "fd9161ca_35aefb3a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5474,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-28T22:17:01Z",
+      "side": 1,
+      "message": "Use newLp instead of the member – less risky and fits on the same line.",
+      "range": {
+        "startLine": 5474,
+        "startChar": 28,
+        "endLine": 5474,
+        "endChar": 55
+      },
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "726277ae_05c6dcb7",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 3
@@ -76,6 +141,30 @@
       "writtenOn": "2019-03-28T15:25:51Z",
       "side": 1,
       "message": "It\u0027s mildly concerning to have these calls sprinkled around ConnectivityService wherever they are necessary. What if we had something like:\n\n    private NetworkCapabilities setNaiCapabilities(NetworkAgentInfo nai, NetworkCapabilities nc) {\n        synchronized (nai) {\n            NetworkCapabilities prevNc \u003d nai.networkCapabilities;\n            nai.networkCapabilities \u003d nc;\n            nai.networkMonitor().notifyNetworkCapabilitiesChanged(nc);\n        }\n        return prevNc;\n    }\n\nor maybe even better, an equivalent setCapabilities method in NetworkAgentInfo? That way we\u0027d be guaranteed that every time we touch nai.networkCapabilities, we\u0027d update NetworkMonitor as well. Bonus points for making networkCapabilities private inside NetworkAgentInfo.java and adding a getter for it, though that might be a big change.\n\nThe same goes for LinkProperties, though to a lesser extent since the code that updates them is less complex and there are fewer callsites.",
+      "range": {
+        "startLine": 5721,
+        "startChar": 16,
+        "endLine": 5721,
+        "endChar": 95
+      },
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "028fc129_86beb41a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5721,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-28T22:17:01Z",
+      "side": 1,
+      "message": "I suggest that if we do this, we do it in a separate change.\n\nMy concern with the setNaiCapabilities method is the multiplication of methods whose names are very close together and do things that are similar at a high level but have each their own unobvious role in updating state.\n\nWe already have handleUpdateLinkProperties, updateLinkProperties, updateCapabilities but confusingly no handleUpdateCapabilities, EVENT_NETWORK_CAPABILITIES_CHANGED, somehow updateCapabilities MUST run on the handler thread though it\u0027s not called handle*, and then we\u0027d have setNaiCapabilities, and it\u0027s the latter one is the one that must reach out to NetworkMonitor.\nPersonally there is no way I\u0027ll ever remember which of those must run where and update the state of what.\n\nHaving a method in NAI is a much better suggestion ; in fact, it reduces this chaos. Though to really reap the benefits I think it would need to make the NetworkMonitor instance private without getters.",
+      "parentUuid": "726277ae_05c6dcb7",
       "range": {
         "startLine": 5721,
         "startChar": 16,
