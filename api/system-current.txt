@@ -5532,12 +5532,12 @@ package android.telephony {
     method public int getNumRtpPacketsTransmittedLost();
     method public int getUplinkCallQualityLevel();
     method public void writeToParcel(android.os.Parcel, int);
-    field public static final int CALL_QUALITY_BAD = 4; // 0x4
-    field public static final int CALL_QUALITY_EXCELLENT = 0; // 0x0
-    field public static final int CALL_QUALITY_FAIR = 2; // 0x2
-    field public static final int CALL_QUALITY_GOOD = 1; // 0x1
-    field public static final int CALL_QUALITY_NOT_AVAILABLE = 5; // 0x5
-    field public static final int CALL_QUALITY_POOR = 3; // 0x3
+    field public static final int CALL_QUALITY_BAD = 1; // 0x1
+    field public static final int CALL_QUALITY_EXCELLENT = 5; // 0x5
+    field public static final int CALL_QUALITY_FAIR = 3; // 0x3
+    field public static final int CALL_QUALITY_GOOD = 4; // 0x4
+    field public static final int CALL_QUALITY_NOT_AVAILABLE = 0; // 0x0
+    field public static final int CALL_QUALITY_POOR = 2; // 0x2
     field public static final android.os.Parcelable.Creator<android.telephony.CallQuality> CREATOR;
   }
 

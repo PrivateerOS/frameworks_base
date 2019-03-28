@@ -41,24 +41,24 @@ import java.util.Objects;
 public final class CallQuality implements Parcelable {
 
     // Constants representing the call quality level (see #CallQuality);
-    public static final int CALL_QUALITY_EXCELLENT = 0;
-    public static final int CALL_QUALITY_GOOD = 1;
-    public static final int CALL_QUALITY_FAIR = 2;
-    public static final int CALL_QUALITY_POOR = 3;
-    public static final int CALL_QUALITY_BAD = 4;
-    public static final int CALL_QUALITY_NOT_AVAILABLE = 5;
+    public static final int CALL_QUALITY_NOT_AVAILABLE = 0;
+    public static final int CALL_QUALITY_BAD = 1;
+    public static final int CALL_QUALITY_POOR = 2;
+    public static final int CALL_QUALITY_FAIR = 3;
+    public static final int CALL_QUALITY_GOOD = 4;
+    public static final int CALL_QUALITY_EXCELLENT = 5;
 
     /**
      * Call quality
      * @hide
      */
     @IntDef(prefix = { "CALL_QUALITY_" }, value = {
-            CALL_QUALITY_EXCELLENT,
-            CALL_QUALITY_GOOD,
-            CALL_QUALITY_FAIR,
-            CALL_QUALITY_POOR,
-            CALL_QUALITY_BAD,
             CALL_QUALITY_NOT_AVAILABLE,
+            CALL_QUALITY_BAD,
+            CALL_QUALITY_POOR,
+            CALL_QUALITY_FAIR,
+            CALL_QUALITY_GOOD,
+            CALL_QUALITY_EXCELLENT,
     })
     @Retention(RetentionPolicy.SOURCE)
     public @interface CallQualityLevel {}
@@ -100,7 +100,7 @@ public final class CallQuality implements Parcelable {
      * Constructor.
      *
      * @param callQualityLevel the call quality level (see #CallQualityLevel)
-     * @param callDuration the call duration in milliseconds
+     * @param callDuration the call duration in seconds
      * @param numRtpPacketsTransmitted RTP packets sent to network
      * @param numRtpPacketsReceived RTP packets received from network
      * @param numRtpPacketsTransmittedLost RTP packets which were lost in network and never
@@ -154,7 +154,7 @@ public final class CallQuality implements Parcelable {
     }
 
     /**
-     * Returns the duration of the call, in milliseconds.
+     * Returns the duration of the call, in seconds.
      */
     public int getCallDuration() {
         return mCallDuration;
