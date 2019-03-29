@@ -2533,9 +2533,16 @@ public final class ViewRootImpl implements ViewParent,
 
     @Override
     public void onDescendantInvalidated(@NonNull View child, @NonNull View descendant) {
+<<<<<<< PATCH SET (337c90 Add missing checkThread)
+        checkThread();
+||||||| BASE
+        // TODO: Re-enable after camera is fixed or consider targetSdk checking this
+        // checkThread();
+=======
         if (sToolkitEnableInvalidateCheckThreadFlagValue) {
             checkThread();
         }
+>>>>>>> BASE      (d068a0 Merge "Add checkServerTrusted with OCSP and TlsData paramete)
         if ((descendant.mPrivateFlags & PFLAG_DRAW_ANIMATION) != 0) {
             mIsAnimating = true;
         }
