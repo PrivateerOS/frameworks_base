@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "693eec12_2a99f2cc",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-03-29T09:33:48Z",
+      "side": 1,
+      "message": "I agree with Jean here, we\u0027d also not have very strong guarantees that the NPE can\u0027t happen, since technically DefaultState does not require CMD_NETWORK_CONNECTED to be called before anything else happens.\nFor example sending CMD_FORCE_REEVALUATION before CMD_NETWORK_CONNECTED (even if I think clients are not supposed to do it) could lead to interesting results (looking at the code, probably null NC -\u003e isValidationRequired \u003d\u003d false -\u003e validated - empty NC leads to the same result though).\n\nI\u0027ll leave it here for now.",
+      "parentUuid": "5422ef80_d17a8a90",
+      "range": {
+        "startLine": 383,
+        "startChar": 0,
+        "endLine": 386,
+        "endChar": 61
+      },
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "324ece62_c70035af",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 3
@@ -81,6 +105,24 @@
       "revId": "da471792f249995f6e0ff260db975601bf441b7e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5ed0e23a_d9118a76",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-03-29T09:33:48Z",
+      "side": 1,
+      "message": "Done: added EVENT_LINK_PROPERTIES_CHANGED and EVENT_NETWORK_CAPABILITIES_CHANGED.\nI also prefer to demultiplex notifyNetworkConnected and the other 2 methods, to avoid 3 binder calls and avoid conditioning correctness of this class on call order.",
+      "parentUuid": "8203637d_56dbbac4",
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -127,6 +169,54 @@
       "revId": "da471792f249995f6e0ff260db975601bf441b7e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eda7ce50_69083bb9",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5474,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-03-29T09:33:48Z",
+      "side": 1,
+      "message": "All the time sounds good: done.",
+      "parentUuid": "b1c1e4f6_bd48eec7",
+      "range": {
+        "startLine": 5473,
+        "startChar": 0,
+        "endLine": 5474,
+        "endChar": 57
+      },
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "571d5508_26c2c6fb",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5474,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-03-29T09:33:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fd9161ca_35aefb3a",
+      "range": {
+        "startLine": 5474,
+        "startChar": 28,
+        "endLine": 5474,
+        "endChar": 55
+      },
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -213,6 +303,30 @@
       "side": 1,
       "message": "I think we are in agreement anyway that moving it into NAI is a step in the right direction. NAI#setNetworkCapabilities SGTM.\n\nI prefer this to be in a separate patch but will not insist on it.",
       "parentUuid": "24f14fa6_b25ea6e7",
+      "range": {
+        "startLine": 5721,
+        "startChar": 16,
+        "endLine": 5721,
+        "endChar": 95
+      },
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b5559e8b_fe0262c1",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5721,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-03-29T09:33:48Z",
+      "side": 1,
+      "message": "There are 61 value reads of this field, so I\u0027ll keep it for now.\nI still added the setter, with a TODO to make the field private - maybe not for Q ? Added to my list, I\u0027ll file a bug for it if we merge this.",
+      "parentUuid": "ddfa56aa_bde5672a",
       "range": {
         "startLine": 5721,
         "startChar": 16,
