@@ -198,6 +198,30 @@
       "revId": "da471792f249995f6e0ff260db975601bf441b7e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ddfa56aa_bde5672a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5721,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-29T07:57:50Z",
+      "side": 1,
+      "message": "I think we are in agreement anyway that moving it into NAI is a step in the right direction. NAI#setNetworkCapabilities SGTM.\n\nI prefer this to be in a separate patch but will not insist on it.",
+      "parentUuid": "24f14fa6_b25ea6e7",
+      "range": {
+        "startLine": 5721,
+        "startChar": 16,
+        "endLine": 5721,
+        "endChar": 95
+      },
+      "revId": "da471792f249995f6e0ff260db975601bf441b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
