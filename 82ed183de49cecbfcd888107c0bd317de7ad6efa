@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "682f8b55_8ff82f21",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-29T09:53:27Z",
+      "side": 1,
+      "message": "I see there\u0027s no defensive copy here. Is that intentional? In the in-process networkstack case, this will actually be the original mutable object in nai. Because this code was using the original before, it\u0027s probably fine. Seems safest to make a defensive copy here.",
+      "range": {
+        "startLine": 654,
+        "startChar": 38,
+        "endLine": 654,
+        "endChar": 54
+      },
+      "revId": "82ed183de49cecbfcd888107c0bd317de7ad6efa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
