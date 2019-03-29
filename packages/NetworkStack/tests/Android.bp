@@ -45,6 +45,7 @@ android_test {
         "libcrypto",
         "libcutils",
         "libdexfile",
+	"libdl_android",
         "libhidl-gen-utils",
         "libhidlbase",
         "libhidltransport",
