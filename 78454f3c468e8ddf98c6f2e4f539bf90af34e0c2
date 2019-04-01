@@ -22,6 +22,30 @@
       "revId": "78454f3c468e8ddf98c6f2e4f539bf90af34e0c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9c415c4b_bfc37150",
+        "filename": "services/net/java/android/net/INetworkMonitor.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-01T04:38:27Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "7eed53dc_fca1b71b",
+      "range": {
+        "startLine": 50,
+        "startChar": 9,
+        "endLine": 50,
+        "endChar": 26
+      },
+      "revId": "78454f3c468e8ddf98c6f2e4f539bf90af34e0c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
