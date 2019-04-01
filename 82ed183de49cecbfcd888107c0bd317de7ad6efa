@@ -46,6 +46,30 @@
       "revId": "82ed183de49cecbfcd888107c0bd317de7ad6efa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4d2b5f5d_a204379a",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-04-01T02:36:50Z",
+      "side": 1,
+      "message": "I did a quick test on a device with a networks stack running in the system process, and it turns out Binder does parceling/unparceling in notifyLinkPropertiesChanged, so we should be getting different instances both for in-process and separate process network stacks.\nStill, the notify* methods are public so defensive copies sound good: done.",
+      "parentUuid": "bc5bb3e8_4314e6ab",
+      "range": {
+        "startLine": 654,
+        "startChar": 38,
+        "endLine": 654,
+        "endChar": 54
+      },
+      "revId": "82ed183de49cecbfcd888107c0bd317de7ad6efa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
