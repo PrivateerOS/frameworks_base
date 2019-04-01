@@ -39,6 +39,29 @@
       "revId": "86638e08793517c3281cd4f4e6e520926ce6a3e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f67eb07_62e2fff4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-01T04:28:44Z",
+      "side": 1,
+      "message": "Fix: or Fixes:",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 3
+      },
+      "revId": "86638e08793517c3281cd4f4e6e520926ce6a3e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
