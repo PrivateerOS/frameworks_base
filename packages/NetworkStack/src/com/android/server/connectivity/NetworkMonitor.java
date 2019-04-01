@@ -32,8 +32,14 @@ import static android.net.metrics.ValidationProbeEvent.DNS_FAILURE;
 import static android.net.metrics.ValidationProbeEvent.DNS_SUCCESS;
 import static android.net.metrics.ValidationProbeEvent.PROBE_FALLBACK;
 import static android.net.metrics.ValidationProbeEvent.PROBE_PRIVDNS;
+import static android.net.util.DataStallUtils.DATA_STALL_EVALUATION_TYPE_DNS;
+import static android.net.util.DataStallUtils.DATA_STALL_EVALUATION_TYPE_REPORT_CONNECTIVITY;
+import static android.net.util.DataStallUtils.DEFAULT_CONSECUTIVE_DNS_TIMEOUT_THRESHOLD;
+import static android.net.util.DataStallUtils.DEFAULT_DATA_STALL_EVALUATION_TYPES;
+import static android.net.util.DataStallUtils.DEFAULT_DATA_STALL_MIN_EVALUATE_TIME_MS;
+import static android.net.util.DataStallUtils.DEFAULT_DATA_STALL_VALID_DNS_TIME_THRESHOLD_MS;
+import static android.net.util.DataStallUtils.DEFAULT_DNS_LOG_SIZE;
 import static android.net.util.NetworkStackUtils.isEmpty;
-import static android.provider.Settings.Global.DATA_STALL_EVALUATION_TYPE_DNS;
 
 import android.annotation.NonNull;
 import android.annotation.Nullable;
@@ -125,17 +131,6 @@ public class NetworkMonitor extends StateMachine {
 
     private static final int SOCKET_TIMEOUT_MS = 10000;
     private static final int PROBE_TIMEOUT_MS  = 3000;
-
-    // Default configuration values for data stall detection.
-    private static final int DEFAULT_CONSECUTIVE_DNS_TIMEOUT_THRESHOLD = 5;
-    private static final int DEFAULT_DATA_STALL_MIN_EVALUATE_TIME_MS = 60 * 1000;
-    private static final int DEFAULT_DATA_STALL_VALID_DNS_TIME_THRESHOLD_MS = 30 * 60 * 1000;
-
-    private static final int DEFAULT_DATA_STALL_EVALUATION_TYPES =
-            DATA_STALL_EVALUATION_TYPE_DNS;
-    // Reevaluate it as intending to increase the number. Larger log size may cause statsd
-    // log buffer bust and have stats log lost.
-    private static final int DEFAULT_DNS_LOG_SIZE = 20;
 
     enum EvaluationResult {
         VALIDATED(true),
@@ -320,7 +315,8 @@ public class NetworkMonitor extends StateMachine {
     private final DnsStallDetector mDnsStallDetector;
     private long mLastProbeTime;
     // Set to true if data stall is suspected and reset to false after metrics are sent to statsd.
-    private boolean mCollectDataStallMetrics;
+    private boolean mCollectDataStallMetrics = false;
+    private int mDataStallMetricsEvaluationType = DEFAULT_DATA_STALL_EVALUATION_TYPES;
     private boolean mAcceptPartialConnectivity;
 
     public NetworkMonitor(Context context, INetworkMonitorCallbacks cb, Network network,
@@ -377,7 +373,7 @@ public class NetworkMonitor extends StateMachine {
         mDnsStallDetector = new DnsStallDetector(mConsecutiveDnsTimeoutThreshold);
         mDataStallMinEvaluateTime = getDataStallMinEvaluateTime();
         mDataStallValidDnsTimeThreshold = getDataStallValidDnsTimeThreshold();
-        mDataStallEvaluationType = getDataStallEvalutionType();
+        mDataStallEvaluationType = getDataStallEvaluationType();
 
         // mLinkProperties and mNetworkCapbilities must never be null or we will NPE.
         // Provide empty objects in case we are started and the network disconnects before
@@ -569,6 +565,13 @@ public class NetworkMonitor extends StateMachine {
                     quit();
                     return HANDLED;
                 case CMD_FORCE_REEVALUATION:
+                    // Collect metrics for report connectivity. Ignore NO_UID case if it's triggered
+                    // by APP_RETURN_DISMISSED from captive portal
+                    if (message.arg1 != 0) {
+                        mCollectDataStallMetrics = true;
+                        mDataStallMetricsEvaluationType =
+                            DATA_STALL_EVALUATION_TYPE_REPORT_CONNECTIVITY;
+                    }
                 case CMD_CAPTIVE_PORTAL_RECHECK:
                     final int dnsCount = mDnsStallDetector.getConsecutiveTimeoutCount();
                     validationLog("Forcing reevaluation for UID " + message.arg1
@@ -693,6 +696,7 @@ public class NetworkMonitor extends StateMachine {
                     mDnsStallDetector.accumulateConsecutiveDnsTimeoutCount(message.arg1);
                     if (isDataStall()) {
                         mCollectDataStallMetrics = true;
+                        mDataStallMetricsEvaluationType = DATA_STALL_EVALUATION_TYPE_DNS;
                         validationLog("Suspecting data stall, reevaluate");
                         transitionTo(mEvaluatingState);
                     }
@@ -717,13 +721,14 @@ public class NetworkMonitor extends StateMachine {
             DataStallStatsUtils.write(buildDataStallDetectionStats(transports[i]), result);
         }
         mCollectDataStallMetrics = false;
+        mDataStallMetricsEvaluationType = DEFAULT_DATA_STALL_EVALUATION_TYPES;
     }
 
     @VisibleForTesting
     protected DataStallDetectionStats buildDataStallDetectionStats(int transport) {
         final DataStallDetectionStats.Builder stats = new DataStallDetectionStats.Builder();
         if (VDBG_STALL) log("collectDataStallMetrics: type=" + transport);
-        stats.setEvaluationType(DATA_STALL_EVALUATION_TYPE_DNS);
+        stats.setEvaluationType(mDataStallMetricsEvaluationType);
         stats.setNetworkType(transport);
         switch (transport) {
             case NetworkCapabilities.TRANSPORT_WIFI:
@@ -1213,7 +1218,7 @@ public class NetworkMonitor extends StateMachine {
                 DEFAULT_DATA_STALL_VALID_DNS_TIME_THRESHOLD_MS);
     }
 
-    private int getDataStallEvalutionType() {
+    private int getDataStallEvaluationType() {
         return mDependencies.getSetting(mContext, Settings.Global.DATA_STALL_EVALUATION_TYPE,
                 DEFAULT_DATA_STALL_EVALUATION_TYPES);
     }
