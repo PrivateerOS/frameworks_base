@@ -10682,7 +10682,7 @@ public class TelephonyManager {
         try {
             ITelephony service = getITelephony();
             if (service != null) {
-                return service.isRebootRequiredForModemConfigChange();
+                return service.isRebootRequiredForModemConfigChange(getSubId());
             }
         } catch (RemoteException e) {
             Log.e(TAG, "isRebootRequiredForModemConfigChange RemoteException", e);

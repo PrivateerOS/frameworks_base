@@ -1940,7 +1940,7 @@ interface ITelephony {
      * Get if reboot is required upon altering modems configurations
      * @hide
      */
-    boolean isRebootRequiredForModemConfigChange();
+    boolean isRebootRequiredForModemConfigChange(int subId);
 
     /**
      * Get the mapping from logical slots to physical slots.
