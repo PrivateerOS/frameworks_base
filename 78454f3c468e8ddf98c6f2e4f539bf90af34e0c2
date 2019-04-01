@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7eed53dc_fca1b71b",
+        "filename": "services/net/java/android/net/INetworkMonitor.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-01T04:24:32Z",
+      "side": 0,
+      "message": "We probably want to add a comment in SystemServer.java to explain that if we move the network stack to be started earlier in the boot process, then we need to be careful about this.",
+      "range": {
+        "startLine": 50,
+        "startChar": 9,
+        "endLine": 50,
+        "endChar": 26
+      },
+      "revId": "78454f3c468e8ddf98c6f2e4f539bf90af34e0c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
