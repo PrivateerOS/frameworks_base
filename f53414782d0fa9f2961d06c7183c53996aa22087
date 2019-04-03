@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "44ed8040_05910a34",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-04-03T18:59:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d2c5d08e_1dedb246",
+      "range": {
+        "startLine": 161,
+        "startChar": 7,
+        "endLine": 161,
+        "endChar": 75
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "921f9c31_aa24ec01",
         "filename": "core/java/android/app/ApplicationLoaders.java",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "5537b001_89b63d91",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-04-03T18:59:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "921f9c31_aa24ec01",
+      "range": {
+        "startLine": 190,
+        "startChar": 12,
+        "endLine": 190,
+        "endChar": 71
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7c323158_0ab5404d",
         "filename": "core/java/android/app/ApplicationLoaders.java",
         "patchSetId": 1
@@ -68,6 +116,30 @@
       "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4a438629_06ce6894",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-04-03T18:59:12Z",
+      "side": 1,
+      "message": "(obsolete)",
+      "parentUuid": "7c323158_0ab5404d",
+      "range": {
+        "startLine": 213,
+        "startChar": 64,
+        "endLine": 213,
+        "endChar": 76
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -118,6 +190,30 @@
     },
     {
       "key": {
+        "uuid": "448111e0_224c124e",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-04-03T18:59:12Z",
+      "side": 1,
+      "message": "Specifically, this is what happened:\n\njava.lang.IllegalAccessError: Method \u0027java.lang.ClassLoader android.app.ApplicationLoaders.getCachedNonBootclasspathSystemLib(java.lang.String, java.lang.ClassLoader, java.lang.String, java.util.List)\u0027 is inaccessible to class \u0027android.app.ApplicationLoadersTest\u0027 (declaration of \u0027android.app.ApplicationLoadersTest\u0027 appears in base.apk)",
+      "parentUuid": "da9cbe8c_34f9b30c",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 215,
+        "endChar": 10
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "01881ad5_b72fe4a7",
         "filename": "core/java/android/app/ApplicationLoaders.java",
         "patchSetId": 1
@@ -162,6 +258,30 @@
       "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8bfa516a_b5d81151",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-04-03T18:59:12Z",
+      "side": 1,
+      "message": "Removed now though just in case. Good point.",
+      "parentUuid": "dab0c07f_82d3fa2d",
+      "range": {
+        "startLine": 232,
+        "startChar": 8,
+        "endLine": 235,
+        "endChar": 9
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
