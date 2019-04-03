@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a2cea936_8f68441f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 5430,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-04-03T08:04:55Z",
+      "side": 1,
+      "message": "I think we should add \"nai.setNetworkCapabilities(nai.networkCapabilities);\" after this line, otherwise NetworkMonitor cannot do the private dns resolution due to lack \"mNetworkCapabilities\".\nCS will call NetworkStackService#notifyPrivateDnsChanged() before doing network validation.\nAfter NetworkMonitor received CMD_PRIVATE_DNS_SETTINGS_CHANGED, it will call isValidationRequired to check if the validation is required.\nBut mNetworkCapabilities didn\u0027t be set, so the mPrivateDnsProviderHostname will be set to empty and make EvaluatingPrivateDnsState doesn\u0027t do private dns resolution.",
+      "range": {
+        "startLine": 5430,
+        "startChar": 8,
+        "endLine": 5430,
+        "endChar": 9
+      },
+      "revId": "3962f678c3559ee62bcfd81d353af5d86a32622e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
