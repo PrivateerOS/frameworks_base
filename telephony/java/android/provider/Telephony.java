@@ -3058,6 +3058,8 @@ public final class Telephony {
 
         /**
          * Message send rate table.
+         *
+         * Used to evaluate SMS send Rate limit exceeded or not.
          */
         public static final class Rate {
 
