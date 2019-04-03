@@ -2,6 +2,121 @@
   "comments": [
     {
       "key": {
+        "uuid": "d2c5d08e_1dedb246",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-04-03T01:56:06Z",
+      "side": 1,
+      "message": "extend the docs and say that otherwise an exception is thrown.",
+      "range": {
+        "startLine": 161,
+        "startChar": 7,
+        "endLine": 161,
+        "endChar": 75
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "921f9c31_aa24ec01",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-04-03T01:56:06Z",
+      "side": 1,
+      "message": "Could you document when this can happen?\n\nNote that an exception here will bring down an entire system so it\u0027s good to be explicit if this can be cause by system wide misconfiguration or something else.",
+      "range": {
+        "startLine": 190,
+        "startChar": 12,
+        "endLine": 190,
+        "endChar": 71
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7c323158_0ab5404d",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-04-03T01:56:06Z",
+      "side": 1,
+      "message": "needs an update",
+      "range": {
+        "startLine": 213,
+        "startChar": 64,
+        "endLine": 213,
+        "endChar": 76
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "370d1798_deea91c8",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-04-03T01:56:06Z",
+      "side": 1,
+      "message": "/* package */",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 215,
+        "endChar": 10
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "01881ad5_b72fe4a7",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-04-03T01:56:06Z",
+      "side": 1,
+      "message": "I\u0027m a bit worry of throwing here. \n\nI think there could be prod cases where this might throw; for example, could an app declare only the partial dependencies in its manifest?",
+      "range": {
+        "startLine": 232,
+        "startChar": 8,
+        "endLine": 235,
+        "endChar": 9
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "27fe93d9_4340ea55",
         "filename": "core/tests/coretests/src/android/app/ApplicationLoadersTest.java",
         "patchSetId": 1
@@ -13,6 +128,30 @@
       "writtenOn": "2019-03-27T13:48:51Z",
       "side": 1,
       "message": "This means that these are technically integration tests. Any thoughts on mocking private methods in Android/opening up more APIs? Downside of this is if these libraries are ever deleted.",
+      "range": {
+        "startLine": 36,
+        "startChar": 32,
+        "endLine": 36,
+        "endChar": 37
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3024438e_3e30f62e",
+        "filename": "core/tests/coretests/src/android/app/ApplicationLoadersTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-04-03T01:56:06Z",
+      "side": 1,
+      "message": "You could use package instead public. It will minimize a bit the surface exposure.",
+      "parentUuid": "27fe93d9_4340ea55",
       "range": {
         "startLine": 36,
         "startChar": 32,
