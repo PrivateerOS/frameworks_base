@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a3f37dda_e2beaed2",
+        "filename": "core/java/android/os/BatteryStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 7742,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2019-04-03T15:25:03Z",
+      "side": 1,
+      "message": "remove the comments",
+      "range": {
+        "startLine": 7741,
+        "startChar": 0,
+        "endLine": 7742,
+        "endChar": 87
+      },
+      "revId": "e18b46f30eb9b1182a76280ae8a7e0d3e292a60e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2aab1fc8_40e0d02f",
+        "filename": "core/java/android/os/BatteryStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 7745,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2019-04-03T15:25:03Z",
+      "side": 1,
+      "message": "fix indentation",
+      "range": {
+        "startLine": 7743,
+        "startChar": 0,
+        "endLine": 7745,
+        "endChar": 87
+      },
+      "revId": "e18b46f30eb9b1182a76280ae8a7e0d3e292a60e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5625ab3_6ddd0b5a",
+        "filename": "core/java/android/os/BatteryStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 7746,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2019-04-03T15:25:03Z",
+      "side": 1,
+      "message": "remove the comment",
+      "range": {
+        "startLine": 7746,
+        "startChar": 0,
+        "endLine": 7746,
+        "endChar": 58
+      },
+      "revId": "e18b46f30eb9b1182a76280ae8a7e0d3e292a60e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
