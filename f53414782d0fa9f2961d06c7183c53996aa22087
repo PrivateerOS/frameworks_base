@@ -94,6 +94,30 @@
     },
     {
       "key": {
+        "uuid": "da9cbe8c_34f9b30c",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-04-03T02:06:42Z",
+      "side": 1,
+      "message": "I had tried this, but it was causing some breakage somewhere. Will check again, maybe it was PEBCAK.",
+      "parentUuid": "370d1798_deea91c8",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 215,
+        "endChar": 10
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "01881ad5_b72fe4a7",
         "filename": "core/java/android/app/ApplicationLoaders.java",
         "patchSetId": 1
@@ -105,6 +129,30 @@
       "writtenOn": "2019-04-03T01:56:06Z",
       "side": 1,
       "message": "I\u0027m a bit worry of throwing here. \n\nI think there could be prod cases where this might throw; for example, could an app declare only the partial dependencies in its manifest?",
+      "range": {
+        "startLine": 232,
+        "startChar": 8,
+        "endLine": 235,
+        "endChar": 9
+      },
+      "revId": "f53414782d0fa9f2961d06c7183c53996aa22087",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dab0c07f_82d3fa2d",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-04-03T02:06:42Z",
+      "side": 1,
+      "message": "The dependencies for these libs are explicitly created inside of package manager.",
+      "parentUuid": "01881ad5_b72fe4a7",
       "range": {
         "startLine": 232,
         "startChar": 8,
