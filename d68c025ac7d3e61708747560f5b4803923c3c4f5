@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ae60bdb4_d9bae884",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1723,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-04-05T01:53:57Z",
+      "side": 1,
+      "message": "To be addressed in separate change as discussed offline",
+      "parentUuid": "1f81a0f7_8f94031c",
+      "range": {
+        "startLine": 1723,
+        "startChar": 42,
+        "endLine": 1723,
+        "endChar": 62
+      },
+      "revId": "d68c025ac7d3e61708747560f5b4803923c3c4f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0d2a5a85_d661650a",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2019-02-04T05:50:05Z",
       "side": 1,
       "message": "As we spoke offline, let\u0027s check here for the remote end being UID 0. I have trouble seeing how that could not be netd, but this is an outgoing call from the system to an outside component with the system\u0027s permissions – IE this is in fact pretty dangerous. We\u0027re also doing it in other places but we\u0027ll want to plan a review of that practice, I think.",
+      "range": {
+        "startLine": 1725,
+        "startChar": 20,
+        "endLine": 1725,
+        "endChar": 71
+      },
+      "revId": "d68c025ac7d3e61708747560f5b4803923c3c4f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c4813931_c06bc007",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1725,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-04-05T01:53:57Z",
+      "side": 1,
+      "message": "I checked with maco@ a while back: if the binder token for this callback is only sent to INetd, Binder guarantees that the remote calling us back is netd",
+      "parentUuid": "0d2a5a85_d661650a",
       "range": {
         "startLine": 1725,
         "startChar": 20,
