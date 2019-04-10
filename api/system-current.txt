@@ -5977,6 +5977,7 @@ package android.telephony {
     field public static final int LOST_SIGNAL = 14; // 0xe
     field public static final int LOW_BATTERY = 61; // 0x3d
     field public static final int MAXIMUM_NUMBER_OF_CALLS_REACHED = 53; // 0x35
+    field public static final int MEDIA_TIMEOUT = 77; // 0x4d
     field public static final int MMI = 6; // 0x6
     field public static final int NORMAL = 2; // 0x2
     field public static final int NORMAL_UNSPECIFIED = 65; // 0x41
