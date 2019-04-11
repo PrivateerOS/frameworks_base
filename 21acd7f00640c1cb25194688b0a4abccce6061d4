@@ -45,6 +45,30 @@
       "revId": "21acd7f00640c1cb25194688b0a4abccce6061d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4ac1581f_4989f7ea",
+        "filename": "tools/preload-check/src/com/android/preload/check/PreloadCheck.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2019-04-11T23:25:19Z",
+      "side": 1,
+      "message": "It\u0027s nice to have one explicit that has a bug. For config file, see the general comment about follow-ups.",
+      "parentUuid": "b6028021_7a4f64e4",
+      "range": {
+        "startLine": 57,
+        "startChar": 57,
+        "endLine": 57,
+        "endChar": 77
+      },
+      "revId": "21acd7f00640c1cb25194688b0a4abccce6061d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
