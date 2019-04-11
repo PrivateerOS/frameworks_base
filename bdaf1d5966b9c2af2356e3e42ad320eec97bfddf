@@ -46,6 +46,30 @@
       "revId": "bdaf1d5966b9c2af2356e3e42ad320eec97bfddf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "490de287_d9174ad4",
+        "filename": "packages/NetworkStack/src/android/net/util/NetworkStackUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-04-11T04:20:41Z",
+      "side": 1,
+      "message": "I don\u0027t think parseInt() can get a null here anyway since there is a null check before it is called",
+      "parentUuid": "5ec9a024_856a63e2",
+      "range": {
+        "startLine": 120,
+        "startChar": 41,
+        "endLine": 120,
+        "endChar": 61
+      },
+      "revId": "bdaf1d5966b9c2af2356e3e42ad320eec97bfddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
