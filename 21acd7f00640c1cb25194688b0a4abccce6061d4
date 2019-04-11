@@ -22,6 +22,29 @@
       "revId": "21acd7f00640c1cb25194688b0a4abccce6061d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b6028021_7a4f64e4",
+        "filename": "tools/preload-check/src/com/android/preload/check/PreloadCheck.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-04-11T23:23:00Z",
+      "side": 1,
+      "message": "I think it will be useful if we put this in a config file. Rather then just adding extra tests methods (when needed).",
+      "range": {
+        "startLine": 57,
+        "startChar": 57,
+        "endLine": 57,
+        "endChar": 77
+      },
+      "revId": "21acd7f00640c1cb25194688b0a4abccce6061d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
