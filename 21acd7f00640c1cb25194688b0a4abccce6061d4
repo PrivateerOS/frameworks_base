@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "97804da6_e9db9fbc",
+        "filename": "tools/preload-check/device/src/com/android/preload/check/IntegrityCheck.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-04-11T23:19:16Z",
+      "side": 1,
+      "message": "Update the year. Here and everywhere else.",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "21acd7f00640c1cb25194688b0a4abccce6061d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
