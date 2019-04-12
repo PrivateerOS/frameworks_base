@@ -16,6 +16,24 @@
       "revId": "5613df987883f20656fb90e2f84d6fce8695ebe7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f96b605_45dabeb8",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 739,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-12T08:04:34Z",
+      "side": 1,
+      "message": "I don\u0027t have an opinion, so applied your suggestion.",
+      "parentUuid": "17d44855_821c9402",
+      "revId": "5613df987883f20656fb90e2f84d6fce8695ebe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
