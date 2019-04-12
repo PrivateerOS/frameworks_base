@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "17d44855_821c9402",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 739,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2019-04-12T01:57:35Z",
+      "side": 1,
+      "message": "How about applying \"DetailedState.DISCONNECTED\" as an argument directly?Like L.717,718, looks like we don\u0027t need to define an extra variable.",
+      "revId": "5613df987883f20656fb90e2f84d6fce8695ebe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
