@@ -104,6 +104,8 @@ class BluetoothManagerService extends IBluetoothManager.Stub {
     private static final int USER_SWITCHED_TIME_MS = 200;
     // Delay for the addProxy function in msec
     private static final int ADD_PROXY_DELAY_MS = 100;
+    // Delay for Postpone Disable in Unstable State
+    private static final int POSTPONE_DISABLE_DELAY_MS = 1800;
 
     private static final int MESSAGE_ENABLE = 1;
     private static final int MESSAGE_DISABLE = 2;
@@ -2193,7 +2195,25 @@ class BluetoothManagerService extends IBluetoothManager.Stub {
     }
 
     private void sendDisableMsg(int reason, String packageName) {
-        mHandler.sendMessage(mHandler.obtainMessage(MESSAGE_DISABLE));
+        try {
+            mBluetoothLock.readLock().lock();
+            if (mBluetooth == null) {
+                return;
+            }
+            if (mEnable && (mBluetooth.getState() != BluetoothAdapter.STATE_ON)) {
+                mHandler.removeMessages(MESSAGE_DISABLE);
+                Slog.d(TAG, "postpone disable BT in unstable state");
+                mHandler.sendMessageDelayed(mHandler.obtainMessage(MESSAGE_DISABLE),
+                        POSTPONE_DISABLE_DELAY_MS);
+            } else {
+                mHandler.sendMessage(mHandler.obtainMessage(MESSAGE_DISABLE));
+            }
+        } catch (RemoteException e) {
+            Slog.e(TAG, "Unable to call getState", e);
+            return;
+        } finally {
+            mBluetoothLock.readLock().unlock();
+        }
         addActiveLog(reason, packageName, false);
     }
 
