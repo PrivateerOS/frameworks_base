@@ -2067,6 +2067,9 @@ public final class PowerManagerService extends SystemService
             }
 
             mDirty |= DIRTY_USER_ACTIVITY;
+
+            checkScreenWakeLockDisabledStateLocked();
+
             updatePowerStateLocked();
         }
     }
@@ -4736,5 +4739,50 @@ public final class PowerManagerService extends SystemService
         public void powerHint(int hintId, int data) {
             powerHintInternal(hintId, data);
         }
+
+        @Override
+        public void addVisibleWindowUids(int uid) {
+            if (!mVisibleWindowUids.contains(uid)) {
+                mVisibleWindowUids.add(uid);
+            }
+        }
+
+        @Override
+        public void clearVisibleWindowUids() {
+            if (!mVisibleWindowUids.isEmpty()) {
+                mVisibleWindowUids.clear();
+            }
+        }
+
     }
+
+    private void checkScreenWakeLockDisabledStateLocked() {
+        boolean changed = false;
+        for (WakeLock wakeLock : mWakeLocks) {
+            int flag = wakeLock.mFlags & PowerManager.WAKE_LOCK_LEVEL_MASK;
+            if (flag == PowerManager.FULL_WAKE_LOCK
+                    || flag == PowerManager.SCREEN_BRIGHT_WAKE_LOCK
+                    || flag == PowerManager.SCREEN_DIM_WAKE_LOCK) {
+                if (UserHandle.isApp(wakeLock.mOwnerUid)) {
+                    boolean state = mVisibleWindowUids.contains(wakeLock.mOwnerUid);
+                    if (state == wakeLock.mDisabled) {
+                        changed = true;
+                        wakeLock.mDisabled = !state;
+                        if (wakeLock.mDisabled) {
+                            notifyWakeLockReleasedLocked(wakeLock);
+                            Slog.d(TAG, "screen wakeLock:[" + wakeLock.toString() + "] disabled");
+                        } else {
+                            notifyWakeLockAcquiredLocked(wakeLock);
+                            Slog.d(TAG, "screen wakeLock:[" + wakeLock.toString() + "] enabled");
+                        }
+                    }
+                }
+            }
+        }
+        if (changed) {
+            mDirty |= DIRTY_WAKE_LOCKS;
+        }
+    }
+
+    private final java.util.Vector<Integer> mVisibleWindowUids = new java.util.Vector<Integer>();
 }

@@ -582,6 +582,7 @@ class RootWindowContainer extends WindowContainer<DisplayContent> {
         mObscureApplicationContentOnSecondaryDisplays = false;
         mSustainedPerformanceModeCurrent = false;
         mService.mTransactionSequence++;
+        mService.mPowerManagerInternal.clearVisibleWindowUids();
 
         // TODO(multi-display):
         final DisplayContent defaultDisplay = mService.getDefaultDisplayContentLocked();
@@ -952,6 +953,11 @@ class RootWindowContainer extends WindowContainer<DisplayContent> {
             }
             if ((privateflags & PRIVATE_FLAG_SUSTAINED_PERFORMANCE_MODE) != 0) {
                 mSustainedPerformanceModeCurrent = true;
+            }
+
+            if (mService.mCurrentFocus != null
+                    && mService.mCurrentFocus.mAttrs.type != android.view.WindowManager.LayoutParams.TYPE_KEYGUARD) {
+                mService.mPowerManagerInternal.addVisibleWindowUids(w.mOwnerUid);
             }
         }
 
