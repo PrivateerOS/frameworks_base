@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "efc68548_a8be0944",
+        "filename": "media/java/android/media/tv/TvTrackInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1060286
+      },
+      "writtenOn": "2019-04-16T01:41:52Z",
+      "side": 1,
+      "message": "\u003cp\u003eFor example: ISO/IEC 13818-1 defines a CA descriptor that can be used to determine the encryption status of some broadcast streams.",
+      "range": {
+        "startLine": 142,
+        "startChar": 10,
+        "endLine": 143,
+        "endChar": 38
+      },
+      "revId": "3e52a75cb89a191f50253804bddf28b54311f21c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "de7a4671_a02188f7",
+        "filename": "media/java/android/media/tv/TvTrackInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1060286
+      },
+      "writtenOn": "2019-04-16T01:41:52Z",
+      "side": 1,
+      "message": "\u003cp\u003eFor example: ISO/IEC 13818-1 defines a CA descriptor that can be used to determine the encryption status of some broadcast streams.",
+      "range": {
+        "startLine": 384,
+        "startChar": 11,
+        "endLine": 385,
+        "endChar": 45
+      },
+      "revId": "3e52a75cb89a191f50253804bddf28b54311f21c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
