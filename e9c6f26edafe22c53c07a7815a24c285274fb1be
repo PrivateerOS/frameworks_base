@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ff6ba889_0cdab270",
+        "filename": "core/java/android/os/BugreportManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1404253
+      },
+      "writtenOn": "2019-04-17T09:14:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4132280e_c27652aa",
+      "range": {
+        "startLine": 149,
+        "startChar": 8,
+        "endLine": 149,
+        "endChar": 38
+      },
+      "revId": "e9c6f26edafe22c53c07a7815a24c285274fb1be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "29ba033c_3dffc49c",
         "filename": "core/java/android/os/BugreportManager.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "e9c6f26edafe22c53c07a7815a24c285274fb1be",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "02ffec15_bc6a8a15",
+        "filename": "core/java/android/os/BugreportManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1404253
+      },
+      "writtenOn": "2019-04-17T09:14:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "29ba033c_3dffc49c",
+      "range": {
+        "startLine": 172,
+        "startChar": 12,
+        "endLine": 172,
+        "endChar": 90
+      },
+      "revId": "e9c6f26edafe22c53c07a7815a24c285274fb1be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -83,6 +131,30 @@
       "side": 1,
       "message": "Also, i don\u0027t think this IOException can be thrown any more, can it ? The only exception that seems possible is a FileNotFoundException and it would be a serious problem if /dev/null was not found so consider taking stronger action.",
       "parentUuid": "25bd8e1c_2fb6204e",
+      "range": {
+        "startLine": 173,
+        "startChar": 24,
+        "endLine": 173,
+        "endChar": 73
+      },
+      "revId": "e9c6f26edafe22c53c07a7815a24c285274fb1be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "acc409d3_0e4a56a2",
+        "filename": "core/java/android/os/BugreportManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1404253
+      },
+      "writtenOn": "2019-04-17T09:14:54Z",
+      "side": 1,
+      "message": "stronger action like?",
+      "parentUuid": "7cc948ed_bad55cae",
       "range": {
         "startLine": 173,
         "startChar": 24,
