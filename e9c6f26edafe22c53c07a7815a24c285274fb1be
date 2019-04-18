@@ -212,6 +212,30 @@
       "revId": "e9c6f26edafe22c53c07a7815a24c285274fb1be",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bd82834e_7733fd53",
+        "filename": "core/java/android/os/BugreportManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-04-18T14:21:36Z",
+      "side": 1,
+      "message": "you don\u0027t have to do both. Log.wtf is fatal",
+      "parentUuid": "defecf90_a5a68acb",
+      "range": {
+        "startLine": 173,
+        "startChar": 24,
+        "endLine": 173,
+        "endChar": 73
+      },
+      "revId": "e9c6f26edafe22c53c07a7815a24c285274fb1be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
