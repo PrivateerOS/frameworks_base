@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6a593ed7_d27c721e",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1451,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-04-18T08:06:16Z",
+      "side": 1,
+      "message": "Do we want to have async dns query api to work synchronously？ The design is much simpler but that\u0027s kind of overqualified for the API? though there may be no other api that able to do so.",
+      "range": {
+        "startLine": 1451,
+        "startChar": 26,
+        "endLine": 1451,
+        "endChar": 49
+      },
+      "revId": "6e71305e9e6efc53c085e0527c74e308041e045b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
