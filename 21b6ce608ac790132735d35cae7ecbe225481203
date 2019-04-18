@@ -22,6 +22,30 @@
       "revId": "21b6ce608ac790132735d35cae7ecbe225481203",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2bc8dd7c_f4517342",
+        "filename": "core/java/android/os/BatteryStats.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 7741,
+      "author": {
+        "id": 1059872
+      },
+      "writtenOn": "2019-04-18T02:18:48Z",
+      "side": 1,
+      "message": "Please remove these lines.",
+      "parentUuid": "03847d71_5d820dd1",
+      "range": {
+        "startLine": 7740,
+        "startChar": 8,
+        "endLine": 7741,
+        "endChar": 56
+      },
+      "revId": "21b6ce608ac790132735d35cae7ecbe225481203",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
