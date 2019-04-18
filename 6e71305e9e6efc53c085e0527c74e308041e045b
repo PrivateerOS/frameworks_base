@@ -22,6 +22,30 @@
       "revId": "6e71305e9e6efc53c085e0527c74e308041e045b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "20093eae_38f794d3",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1451,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-18T08:16:20Z",
+      "side": 1,
+      "message": "Is the question \"do we have another DNS API that has a timeout\"? I think the answer to that question is no.",
+      "parentUuid": "6a593ed7_d27c721e",
+      "range": {
+        "startLine": 1451,
+        "startChar": 26,
+        "endLine": 1451,
+        "endChar": 49
+      },
+      "revId": "6e71305e9e6efc53c085e0527c74e308041e045b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
