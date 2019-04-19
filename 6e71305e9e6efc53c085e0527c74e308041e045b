@@ -46,6 +46,52 @@
       "revId": "6e71305e9e6efc53c085e0527c74e308041e045b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6620896d_6fc5434c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1454,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-19T08:45:39Z",
+      "side": 1,
+      "message": "While what you wrote is fine I tend to find the following clearer :\n\n  CompletableFuture\u003cList\u003cInetAddress\u003e\u003e futureAddresses \u003d new CompletableFuture\u003c\u003e();\n  ...\n  public void onAnswer() {\n    if (rcode \u003d\u003d 0) {\n      resultRef.set(anwser);\n    }\n  }\n  ...\n  final List\u003cInetAdress\u003e result;\n  try {\n    result \u003d futureAddresses.get(timeout, TimeUnit.MILLISECONDS);\n  } catch (InterruptedException e) {\n    result \u003d null;\n  }\n  if (result \u003d\u003d null || result.size() \u003d\u003d 0) {\n\nThis deals with the latching for you.",
+      "range": {
+        "startLine": 1454,
+        "startChar": 14,
+        "endLine": 1454,
+        "endChar": 29
+      },
+      "revId": "6e71305e9e6efc53c085e0527c74e308041e045b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5cce2d6f_ae1c5e0d",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1472,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-19T08:45:39Z",
+      "side": 1,
+      "message": "Executor e \u003d r -\u003e r.run();",
+      "range": {
+        "startLine": 1467,
+        "startChar": 8,
+        "endLine": 1472,
+        "endChar": 0
+      },
+      "revId": "6e71305e9e6efc53c085e0527c74e308041e045b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
