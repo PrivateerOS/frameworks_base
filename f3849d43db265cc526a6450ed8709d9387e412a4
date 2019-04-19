@@ -22,6 +22,30 @@
       "revId": "f3849d43db265cc526a6450ed8709d9387e412a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eecf78a6_3f3ccb87",
+        "filename": "tests/net/java/com/android/server/LegacyTypeTrackerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-19T05:10:24Z",
+      "side": 1,
+      "message": "Indeed, done",
+      "parentUuid": "0a4bea90_bb54956d",
+      "range": {
+        "startLine": 107,
+        "startChar": 0,
+        "endLine": 107,
+        "endChar": 2
+      },
+      "revId": "f3849d43db265cc526a6450ed8709d9387e412a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
