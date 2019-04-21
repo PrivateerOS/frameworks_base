@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "ca00d6a2_93dac992",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1454,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-21T13:38:35Z",
+      "side": 1,
+      "message": "CompletableFuture is discouraged in this internal guide:\n\nhttps://engdoc.corp.google.com/eng/doc/devguide/java/practices/futures.md?cl\u003dhead#completablefuture\n\nand at http://go/android-api . Is there an alternative?",
+      "parentUuid": "6620896d_6fc5434c",
+      "range": {
+        "startLine": 1454,
+        "startChar": 14,
+        "endLine": 1454,
+        "endChar": 29
+      },
+      "revId": "6e71305e9e6efc53c085e0527c74e308041e045b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5cce2d6f_ae1c5e0d",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 3
@@ -92,6 +116,30 @@
       "revId": "6e71305e9e6efc53c085e0527c74e308041e045b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d2d575fa_f553a911",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1472,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-21T13:38:35Z",
+      "side": 1,
+      "message": "Done inline.",
+      "parentUuid": "5cce2d6f_ae1c5e0d",
+      "range": {
+        "startLine": 1467,
+        "startChar": 8,
+        "endLine": 1472,
+        "endChar": 0
+      },
+      "revId": "6e71305e9e6efc53c085e0527c74e308041e045b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
