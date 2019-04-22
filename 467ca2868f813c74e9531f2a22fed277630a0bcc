@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d8c5e502_1cb22c1c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1198,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-22T14:39:33Z",
+      "side": 1,
+      "message": "Oops! Done.",
+      "parentUuid": "42fd3de4_506a37ba",
+      "range": {
+        "startLine": 1198,
+        "startChar": 16,
+        "endLine": 1198,
+        "endChar": 34
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "55b30d99_0f79a12f",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2019-04-22T09:57:05Z",
       "side": 1,
       "message": "Let\u0027s add a test that the resource is the right one when you install an overlay package.",
+      "range": {
+        "startLine": 1207,
+        "startChar": 7,
+        "endLine": 1209,
+        "endChar": 6
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f37c8127_fa247ba7",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1209,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-22T14:39:33Z",
+      "side": 1,
+      "message": "We already have b/130324939 for that. Added a TODO.",
+      "parentUuid": "55b30d99_0f79a12f",
       "range": {
         "startLine": 1207,
         "startChar": 7,
@@ -95,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "460ba0ce_54b2b14c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1514,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-22T14:39:33Z",
+      "side": 1,
+      "message": "Actually it was just a misguided attempt to reassert the interrupted status. But that\u0027s actually incorrect. This code is called from sendDnsAndHttpProbes, which doesn\u0027t do anything that checks or clears the interrupted status. That means the interrupted status is kept on, and then will interrupt the next DNS probe. Removed.",
+      "parentUuid": "8d57c51c_51381be1",
+      "range": {
+        "startLine": 1514,
+        "startChar": 12,
+        "endLine": 1514,
+        "endChar": 47
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "967397c6_4b73f46d",
         "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
         "patchSetId": 5
@@ -118,6 +190,30 @@
     },
     {
       "key": {
+        "uuid": "0ab66dcb_7e3c1b26",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-22T14:39:33Z",
+      "side": 1,
+      "message": "In tests \"throws Exception\" is often used as a catch-all when there are many different exceptions and listing them all would impact readability. But given that this can only throw one exception (UHE), I think it\u0027s OK to leave as is.\n\nIAE is not a checked exception thus does not need to be mentioned in throws clauses.",
+      "parentUuid": "967397c6_4b73f46d",
+      "range": {
+        "startLine": 168,
+        "startChar": 56,
+        "endLine": 168,
+        "endChar": 76
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "4dc79cae_ff455f8e",
         "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
         "patchSetId": 5
@@ -129,6 +225,30 @@
       "writtenOn": "2019-04-22T09:57:05Z",
       "side": 1,
       "message": "anything wrong with assertArrayEquals ?",
+      "range": {
+        "startLine": 722,
+        "startChar": 8,
+        "endLine": 722,
+        "endChar": 20
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1a5d8741_bf807193",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 722,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-22T14:39:33Z",
+      "side": 1,
+      "message": "Done. Nothing wrong except I never know where to find it.\n\nThe hand-rolled version has a slightly better error message:\n\njunit.framework.ComparisonFailure: Array of IP addresses differs expected:\u003c2001:db8::[1],192.0.2.1\u003e but was:\u003c2001:db8::[],192.0.2.1\u003e\n\nvs.\n\nArray of IP addresses differs: arrays first differed at element [0]; expected:\u003c2001:db8::[1]\u003e but was:\u003c2001:db8::[]\u003e\n\nbut it\u0027s probably better to use the library version for readability and correctness.",
+      "parentUuid": "4dc79cae_ff455f8e",
       "range": {
         "startLine": 722,
         "startChar": 8,
