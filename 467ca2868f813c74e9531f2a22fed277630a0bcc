@@ -71,6 +71,53 @@
     },
     {
       "key": {
+        "uuid": "8d57c51c_51381be1",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1514,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-04-22T11:19:13Z",
+      "side": 1,
+      "message": "+1 \nYou would like to stop sending http/https probe if we could not get dns result?",
+      "parentUuid": "0492502a_ff4af3b2",
+      "range": {
+        "startLine": 1514,
+        "startChar": 12,
+        "endLine": 1514,
+        "endChar": 47
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "967397c6_4b73f46d",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-04-22T11:19:13Z",
+      "side": 1,
+      "message": "Do we want to throw Exception?\nInetAddresses.parseNumericAddress may return IllegalArgumentException if that is not a numeric address. Though it may not happen here since we give the input.",
+      "range": {
+        "startLine": 168,
+        "startChar": 56,
+        "endLine": 168,
+        "endChar": 76
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "4dc79cae_ff455f8e",
         "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
         "patchSetId": 5
