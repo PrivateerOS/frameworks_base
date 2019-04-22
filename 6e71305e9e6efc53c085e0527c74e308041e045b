@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "f47ba0db_b8ff3716",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1454,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T09:57:05Z",
+      "side": 1,
+      "message": "No, there is no alternative in the framework. My understanding was that it\u0027s only discouraged for public API, but that makes sense. It\u0027s true that it\u0027s a very useful API, and that it\u0027s a shame that it comes with this huge surface.",
+      "parentUuid": "ca00d6a2_93dac992",
+      "range": {
+        "startLine": 1454,
+        "startChar": 14,
+        "endLine": 1454,
+        "endChar": 29
+      },
+      "revId": "6e71305e9e6efc53c085e0527c74e308041e045b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5cce2d6f_ae1c5e0d",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 3

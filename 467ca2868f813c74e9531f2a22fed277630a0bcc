@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "42fd3de4_506a37ba",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1198,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T09:57:05Z",
+      "side": 1,
+      "message": "Did you want to make use of this method, e.g. in line 1536 ?",
+      "range": {
+        "startLine": 1198,
+        "startChar": 16,
+        "endLine": 1198,
+        "endChar": 34
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "55b30d99_0f79a12f",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1209,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T09:57:05Z",
+      "side": 1,
+      "message": "Let\u0027s add a test that the resource is the right one when you install an overlay package.",
+      "range": {
+        "startLine": 1207,
+        "startChar": 7,
+        "endLine": 1209,
+        "endChar": 6
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0492502a_ff4af3b2",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1514,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T09:57:05Z",
+      "side": 1,
+      "message": "Suggest commenting about the purpose of this interrupt (IIUC it\u0027s to get out of latch.await() in sendParallelHttpProbe)",
+      "range": {
+        "startLine": 1514,
+        "startChar": 12,
+        "endLine": 1514,
+        "endChar": 47
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4dc79cae_ff455f8e",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 722,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T09:57:05Z",
+      "side": 1,
+      "message": "anything wrong with assertArrayEquals ?",
+      "range": {
+        "startLine": 722,
+        "startChar": 8,
+        "endLine": 722,
+        "endChar": 20
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
