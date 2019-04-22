@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c1ff2433_10fb1403",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-22T07:13:32Z",
+      "side": 1,
+      "message": "Per discussion: I\u0027m not sure this is correct.\n\nIn the common case when the default network switches from type X to type Y, the connected broadcast is sent immediately after this remove() completes. See the \"if (isNewDefault)\" statement in rematchNetworkAndRequests. So if there are two networks for any given type (say, TYPE_SUPL), and the second one is the default and disconnects, we\u0027d end up with three broadcasts (disconnect, connect, connect) instead of two. Worse, the second broadcast would be a connect for a network that isn\u0027t actually the default.\n\nArguably, the \"if (wasFirstNetwork || wasDefault)\" in the existing code is already incorrect. Per in-person discussion, it doesn\u0027t seem that there is a way to fix that without telling LTT \"these (0, 1, 7, 9) are the types that can be in the lists because they are the default network, and these (2, 3, 4, 5, 6, ...) are the types that can be in the lists because they are requested by apps.",
+      "range": {
+        "startLine": 744,
+        "startChar": 52,
+        "endLine": 744,
+        "endChar": 65
+      },
+      "revId": "1e9629fba490020af2b0a69eade68a9f0bfdfbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
