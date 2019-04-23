@@ -20,10 +20,13 @@ import android.annotation.Nullable;
 import android.annotation.UserIdInt;
 import android.content.Context;
 import android.os.UserHandle;
+import android.util.ArraySet;
 import android.util.SparseArray;
 
 import com.android.internal.R;
 import com.android.internal.annotations.GuardedBy;
+
+import java.util.Arrays;
 
 /**
  * Manages package names that need special protection.
@@ -47,14 +50,23 @@ public class ProtectedPackages {
 
     @Nullable
     @GuardedBy("this")
-    private final String mDeviceProvisioningPackage;
+    private final ArraySet<String> mDeviceProtectedPackages;
 
     private final Context mContext;
 
     public ProtectedPackages(Context context) {
         mContext = context;
-        mDeviceProvisioningPackage = mContext.getResources().getString(
+        mDeviceProtectedPackages = new ArraySet();
+        final String[] whiteList = mContext.getResources().getStringArray(
+                R.array.config_protectedPackageWhiteList);
+        if (whiteList != null && whiteList.length > 0) {
+            mDeviceProtectedPackages.addAll(Arrays.asList(whiteList));
+        }
+        final String deviceProvisioningPackage = mContext.getResources().getString(
                 R.string.config_deviceProvisioningPackage);
+        if (deviceProvisioningPackage != null && !deviceProvisioningPackage.isEmpty()) {
+            mDeviceProtectedPackages.add(deviceProvisioningPackage);
+        }
     }
 
     /**
@@ -102,7 +114,7 @@ public class ProtectedPackages {
      * can modify its data or package state.
      */
     private synchronized boolean isProtectedPackage(String packageName) {
-        return packageName != null && packageName.equals(mDeviceProvisioningPackage);
+        return mDeviceProtectedPackages.indexOf(packageName) >= 0;
     }
 
     /**

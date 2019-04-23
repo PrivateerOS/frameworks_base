@@ -3222,6 +3222,11 @@
     <!-- Package name for the device provisioning package. -->
     <string name="config_deviceProvisioningPackage"></string>
 
+    <!-- Package name white list for protected packages. -->
+    <string-array translatable="false" name="config_protectedPackageWhiteList">
+        <item>com.android.networkstack</item>
+    </string-array>
+
     <!-- Colon separated list of package names that should be granted DND access -->
     <string name="config_defaultDndAccessPackages" translatable="false">com.android.camera2</string>
 
