@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "7d094f20_67863590",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1198,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-23T09:25:32Z",
+      "side": 1,
+      "message": "Resolving",
+      "parentUuid": "d8c5e502_1cb22c1c",
+      "range": {
+        "startLine": 1198,
+        "startChar": 16,
+        "endLine": 1198,
+        "endChar": 34
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "55b30d99_0f79a12f",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 5
@@ -93,6 +117,30 @@
       "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f426208_df3b85af",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1209,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-23T09:25:32Z",
+      "side": 1,
+      "message": "Fair enough.",
+      "parentUuid": "f37c8127_fa247ba7",
+      "range": {
+        "startLine": 1207,
+        "startChar": 7,
+        "endLine": 1209,
+        "endChar": 6
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -164,6 +212,30 @@
       "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4557a850_8ccf583c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1514,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-23T09:25:32Z",
+      "side": 1,
+      "message": "To be pendantic, it\u0027s not completely true that it has no other effects ; interrupt() also will move threads blocked on latches, sleep() calls, join() and the like out of the wait with an InterruptedException, therefore it would unblock a thread waiting in line 1686 for example. I am not positive the synchronous HTTP calls that implement our probes don\u0027t react the same way (though I doubt it). It may not cancel the next DNS probe depending on the timing, because all methods that exits with InterruptedException will clear the interrupted flag, but as the timeout for this is 12.5s I agree it\u0027s likely.\n\nThat being said, no objection to removing this. Thread#interrupt() is confusing enough that it\u0027s almost always a code smell. Many developers advocate that in modern Java you\u0027d implement your own interrupt mechanism (an example of that in RegularMaintenanceService.java and IpMemoryStoreService.java). Concretely in this case all it serves is to shave a few deciseconds out of a 3-second wait on a worker thread that would soon terminate anyway, and throw them into a barely-tested code path.",
+      "parentUuid": "460ba0ce_54b2b14c",
+      "range": {
+        "startLine": 1514,
+        "startChar": 12,
+        "endLine": 1514,
+        "endChar": 47
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -258,6 +330,30 @@
       "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "55cc0689_0dffc7f0",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 722,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-23T09:25:32Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1a5d8741_bf807193",
+      "range": {
+        "startLine": 722,
+        "startChar": 8,
+        "endLine": 722,
+        "endChar": 20
+      },
+      "revId": "467ca2868f813c74e9531f2a22fed277630a0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
