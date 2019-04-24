@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b483379f_d23fd03f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-24T14:15:29Z",
+      "side": 1,
+      "message": "Took a different approach and instead uploaded aosp/950359 and ag/7175289 to give the apps the CONNECTIVITY_USE_RESTRICTED_NETWORKS permission.",
+      "parentUuid": "5be03b56_a15d335e",
+      "revId": "3482caf70f537e96ee2e3def2b36ebce1a18c76f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ebb7b9d9_d9f2dc6d",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 1
