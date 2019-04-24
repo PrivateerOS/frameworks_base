@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5be03b56_a15d335e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-04-24T00:15:32Z",
+      "side": 1,
+      "message": "Sorry for lack of context,\n do we need to explain why add CONNECTIVITY_USE_RESTRICTED_NETWORKS don\u0027t fix your problem (or why can\u0027t we add CONNECTIVITY_USE_RESTRICTED_NETWORKS)?",
+      "revId": "3482caf70f537e96ee2e3def2b36ebce1a18c76f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
