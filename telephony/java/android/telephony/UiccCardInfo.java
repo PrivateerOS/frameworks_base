@@ -126,7 +126,7 @@ public final class UiccCardInfo implements Parcelable {
     }
 
     /**
-     * Gets the slot index for the slot that the UICC is currently inserted in.
+     * Gets the physical slot index that the UICC is currently inserted in.
      */
     public int getSlotIndex() {
         return mSlotIndex;
