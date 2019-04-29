@@ -1041,8 +1041,20 @@ public class ActivityManager {
      */
     @TestApi
     static public boolean supportsSplitScreenMultiWindow(Context context) {
+        boolean isDpSupportSplit = false;
+        DisplayMetrics displayMetrics = Resources.getSystem().getDisplayMetrics();
+        float screenWidthDP = displayMetrics.widthPixels / displayMetrics.density;
+        float screenHeightDP = displayMetrics.heightPixels / displayMetrics.density;
+
+        // According to the Android CDD,
+        // device MUST NOT offer split-screen if the screen height < 440 dp and
+        // the the screen width < 440 dp.
+        if (screenWidthDP >= 440 || screenHeightDP >= 440) {
+            isDpSupportSplit = true;
+        }
+
         return supportsMultiWindow(context)
-                && Resources.getSystem().getBoolean(
+                && isDpSupportSplit && Resources.getSystem().getBoolean(
                     com.android.internal.R.bool.config_supportsSplitScreenMultiWindow);
     }
 
