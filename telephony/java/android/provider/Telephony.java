@@ -3058,6 +3058,10 @@ public final class Telephony {
 
         /**
          * Message send rate table.
+         * <p>
+         * Used to evaluate SMS send Rate limit exceeded or not. When value is inserted, all values
+         * where sent_time is older than one hour before the newly inserted rows sent_time will be
+         * removed.</p>
          */
         public static final class Rate {
 
