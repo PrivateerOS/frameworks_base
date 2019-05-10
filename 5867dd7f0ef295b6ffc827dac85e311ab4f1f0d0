@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0b6a81ac_be6140ef",
+        "filename": "tests/net/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2019-05-10T18:02:55Z",
+      "side": 1,
+      "message": "nit: replace tab with space\n\n(or run bpfmt)",
+      "range": {
+        "startLine": 32,
+        "startChar": 0,
+        "endLine": 32,
+        "endChar": 1
+      },
+      "revId": "5867dd7f0ef295b6ffc827dac85e311ab4f1f0d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
