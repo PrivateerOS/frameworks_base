@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7f371e82_56fb9038",
+        "filename": "core/java/android/os/BatteryStats.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 7741,
+      "author": {
+        "id": 1059872
+      },
+      "writtenOn": "2019-05-13T15:20:36Z",
+      "side": 1,
+      "message": "helper.create() is not needed. It\u0027s already called earlier.",
+      "range": {
+        "startLine": 7741,
+        "startChar": 8,
+        "endLine": 7741,
+        "endChar": 28
+      },
+      "revId": "66301a1f6b73a63a3b51fde4d0f87d86f0ae69ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

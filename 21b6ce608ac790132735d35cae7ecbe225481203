@@ -46,6 +46,29 @@
       "revId": "21b6ce608ac790132735d35cae7ecbe225481203",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86efb13b_663bb642",
+        "filename": "core/java/android/os/BatteryStats.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 7744,
+      "author": {
+        "id": 1059872
+      },
+      "writtenOn": "2019-05-13T15:20:36Z",
+      "side": 1,
+      "message": "Please add this comment line back.",
+      "range": {
+        "startLine": 7744,
+        "startChar": 8,
+        "endLine": 7744,
+        "endChar": 38
+      },
+      "revId": "21b6ce608ac790132735d35cae7ecbe225481203",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
