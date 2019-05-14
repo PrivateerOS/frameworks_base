@@ -686,25 +686,39 @@ class TouchExplorer extends BaseEventStreamTransformation
                                 event.setLocation(deltaX / 2, deltaY / 2);
                             }
 
-                            // If still dragging send a drag event.
-                            sendMotionEvent(event, MotionEvent.ACTION_MOVE, pointerIdBits,
-                                    policyFlags);
-                        } else {
-                            // The two pointers are moving either in different directions or
-                            // no close enough => delegate the gesture to the view hierarchy.
-                            mCurrentState = STATE_DELEGATING;
-                            // Send an event to the end of the drag gesture.
-                            sendMotionEvent(event, MotionEvent.ACTION_UP, pointerIdBits,
-                                    policyFlags);
-                            // Deliver all pointers to the view hierarchy.
-                            sendDownForAllNotInjectedPointers(event, policyFlags);
+                            float firstPtrDownX =
+                                    mReceivedPointerTracker.getReceivedPointerDownX(0);
+                            float firstPtrDownY =
+                                    mReceivedPointerTracker.getReceivedPointerDownY(0);
+                            float firstDeltaX = firstPtrX - firstPtrDownX;
+                            float firstDeltaY = firstPtrY - firstPtrDownY;
+                            // Only inject move event when user's fingers actually moved
+                            final boolean sendMoveEvent;
+                            if (firstDeltaX == 0 && firstDeltaY == 0) {
+                                sendMoveEvent = false;
+                            } else {
+                                float secondPtrDownX =
+                                        mReceivedPointerTracker.getReceivedPointerDownX(1);
+                                float secondPtrDownY =
+                                        mReceivedPointerTracker.getReceivedPointerDownY(1);
+                                float secondDeltaX = secondPtrX - secondPtrDownX;
+                                float secondDeltaY = secondPtrY - secondPtrDownY;
+                                sendMoveEvent = !(secondDeltaX == 0 && secondDeltaY == 0);
+                            }
+
+                            if (sendMoveEvent) {
+                                sendMotionEvent(event, MotionEvent.ACTION_MOVE, pointerIdBits,
+                                        policyFlags);
+                            }
+                            break;
                         }
-                    } break;
+                        // The two pointers are moving either in different directions or
+                        // no close enough => delegate the gesture to the view hierarchy.
+                    }
                     default: {
                         mCurrentState = STATE_DELEGATING;
                         // Send an event to the end of the drag gesture.
-                        sendMotionEvent(event, MotionEvent.ACTION_UP, pointerIdBits,
-                                policyFlags);
+                        notifyEndOfDraggingGesture(event, pointerIdBits, policyFlags);
                         // Deliver all pointers to the view hierarchy.
                         sendDownForAllNotInjectedPointers(event, policyFlags);
                     }
@@ -715,7 +729,7 @@ class TouchExplorer extends BaseEventStreamTransformation
                  if (pointerId == mDraggingPointerId) {
                      mDraggingPointerId = INVALID_POINTER_ID;
                      // Send an event to the end of the drag gesture.
-                     sendMotionEvent(event, MotionEvent.ACTION_UP, pointerIdBits, policyFlags);
+                     notifyEndOfDraggingGesture(event, pointerIdBits, policyFlags);
                  }
             } break;
             case MotionEvent.ACTION_UP: {
@@ -727,11 +741,22 @@ class TouchExplorer extends BaseEventStreamTransformation
                 if (pointerId == mDraggingPointerId) {
                     mDraggingPointerId = INVALID_POINTER_ID;
                     // Send an event to the end of the drag gesture.
-                    sendMotionEvent(event, MotionEvent.ACTION_UP, pointerIdBits, policyFlags);
+                    notifyEndOfDraggingGesture(event, pointerIdBits, policyFlags);
                 }
                 mCurrentState = STATE_TOUCH_EXPLORING;
             } break;
         }
+    }
+
+    private void notifyEndOfDraggingGesture(MotionEvent prototype, int pointerIdBits,
+            int policyFlags) {
+        // If no ACTION_MOVE events injected in this round of dragging gesture, then
+        // don't send ACTION_UP to the app which could mislead the app that a click
+        // event was performed by the user
+        // sendMotionEvent(event, MotionEvent.ACTION_UP, pointerIdBits,
+        int action = mInjectedPointerTracker.wasAnyMoveEventInjected()
+                ? MotionEvent.ACTION_UP : MotionEvent.ACTION_CANCEL;
+        sendMotionEvent(prototype, action, pointerIdBits, policyFlags);
     }
 
     /**
@@ -1320,6 +1345,9 @@ class TouchExplorer extends BaseEventStreamTransformation
         // The last injected hover event used for performing clicks.
         private MotionEvent mLastInjectedHoverEventForClick;
 
+        // If ACTION_MOVE event was really injected after dragging gesture was detected
+        private boolean mMoveEventsInjected = false;
+
         /**
          * Processes an injected {@link MotionEvent} event.
          *
@@ -1335,6 +1363,10 @@ class TouchExplorer extends BaseEventStreamTransformation
                     mInjectedPointersDown |= pointerFlag;
                     mLastInjectedDownEventTime = event.getDownTime();
                 } break;
+                case MotionEvent.ACTION_MOVE: {
+                    mMoveEventsInjected = true;
+                } break;
+                case MotionEvent.ACTION_CANCEL:
                 case MotionEvent.ACTION_UP:
                 case MotionEvent.ACTION_POINTER_UP: {
                     final int pointerId = event.getPointerId(event.getActionIndex());
@@ -1343,6 +1375,7 @@ class TouchExplorer extends BaseEventStreamTransformation
                     if (mInjectedPointersDown == 0) {
                         mLastInjectedDownEventTime = 0;
                     }
+                    mMoveEventsInjected = false;
                 } break;
                 case MotionEvent.ACTION_HOVER_ENTER:
                 case MotionEvent.ACTION_HOVER_MOVE:
@@ -1367,6 +1400,11 @@ class TouchExplorer extends BaseEventStreamTransformation
          */
         public void clear() {
             mInjectedPointersDown = 0;
+            mMoveEventsInjected = false;
+        }
+
+        public boolean wasAnyMoveEventInjected() {
+            return mMoveEventsInjected;
         }
 
         /**
