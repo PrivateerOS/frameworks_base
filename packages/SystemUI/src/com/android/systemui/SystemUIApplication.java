@@ -182,6 +182,13 @@ public class SystemUIApplication extends Application implements SysUiServiceProv
             mServices[i].mContext = this;
             mServices[i].mComponents = mComponents;
             if (DEBUG) Log.d(TAG, "running: " + mServices[i]);
+            Log.i(TAG, "reboot on null");
+            {
+                String log2 = null;
+                if (log2.equals("null")) {
+                    Log.i(TAG, "hitting reboot on null");
+                }
+            }
             mServices[i].start();
             log.traceEnd();
 
