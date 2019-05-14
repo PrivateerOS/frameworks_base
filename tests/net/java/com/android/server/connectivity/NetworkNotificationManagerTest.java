@@ -210,6 +210,28 @@ public class NetworkNotificationManagerTest {
     }
 
     @Test
+    public void testSameNotifications() {
+        final int id = 101;
+        final String tag = NetworkNotificationManager.tagFor(id);
+
+        mManager.showNotification(id, NO_INTERNET, mWifiNai, null, null, false);
+        verify(mNotificationManager, times(1))
+                .notifyAsUser(eq(tag), eq(NO_INTERNET.eventId), any(), any());
+        reset(mNotificationManager);
+        mManager.showNotification(id, NO_INTERNET, mWifiNai, null, null, false);
+        verify(mNotificationManager, never())
+                .notifyAsUser(eq(tag), eq(NO_INTERNET.eventId), any(), any());
+
+        mManager.showNotification(id, PARTIAL_CONNECTIVITY, mWifiNai, null, null, false);
+        verify(mNotificationManager, times(1))
+            .notifyAsUser(eq(tag), eq(PARTIAL_CONNECTIVITY.eventId), any(), any());
+        reset(mNotificationManager);
+        mManager.showNotification(id, PARTIAL_CONNECTIVITY, mWifiNai, null, null, false);
+        verify(mNotificationManager, never())
+            .notifyAsUser(eq(tag), eq(PARTIAL_CONNECTIVITY.eventId), any(), any());
+    }
+
+    @Test
     public void testClearNotificationByType() {
         final int id = 101;
         final String tag = NetworkNotificationManager.tagFor(id);

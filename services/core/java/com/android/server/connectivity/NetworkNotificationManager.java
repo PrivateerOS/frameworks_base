@@ -32,7 +32,6 @@ import android.net.StringNetworkSpecifier;
 import android.net.wifi.WifiInfo;
 import android.os.UserHandle;
 import android.telephony.AccessNetworkConstants.TransportType;
-import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 import android.text.TextUtils;
 import android.util.Slog;
@@ -152,10 +151,15 @@ public class NetworkNotificationManager {
             name = null;
         }
 
-        // Clear any previous notification with lower priority, otherwise return. http://b/63676954.
-        // A new SIGN_IN notification with a new intent should override any existing one.
         final int previousEventId = mNotificationTypeMap.get(id);
         final NotificationType previousNotifyType = NotificationType.getFromId(previousEventId);
+        // Ignore the same notifiication.
+        if ((notifyType != null) && notifyType.equals(previousNotifyType)) {
+            return;
+        }
+
+        // Clear any previous notification with lower priority, otherwise return. http://b/63676954.
+        // A new SIGN_IN notification with a new intent should override any existing one.
         if (priority(previousNotifyType) > priority(notifyType)) {
             Slog.d(TAG, String.format(
                     "ignoring notification %s for network %s with existing notification %s",
@@ -200,7 +204,7 @@ public class NetworkNotificationManager {
                     // TODO: Change this to pull from NetworkInfo once a printable
                     // name has been added to it
                     NetworkSpecifier specifier = nai.networkCapabilities.getNetworkSpecifier();
-                    int subId = SubscriptionManager.DEFAULT_SUBSCRIPTION_ID;
+                    int subId = DEFAULT_SUBSCRIPTION_ID;
                     if (specifier instanceof StringNetworkSpecifier) {
                         try {
                             subId = Integer.parseInt(
