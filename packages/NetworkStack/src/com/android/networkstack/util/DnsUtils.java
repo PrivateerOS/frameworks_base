@@ -17,7 +17,6 @@
 package com.android.networkstack.util;
 
 import static android.net.DnsResolver.FLAG_NO_CACHE_LOOKUP;
-import static android.net.DnsResolver.TYPE_A;
 import static android.net.DnsResolver.TYPE_AAAA;
 
 import android.annotation.NonNull;
@@ -27,15 +26,16 @@ import android.net.TrafficStats;
 import android.util.Log;
 
 import com.android.internal.util.TrafficStatsConstants;
+import com.android.server.util.ArrayUtils;
 
 import java.net.InetAddress;
 import java.net.UnknownHostException;
-import java.util.ArrayList;
-import java.util.Arrays;
+import java.util.Collections;
 import java.util.List;
-import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.ExecutionException;
 import java.util.concurrent.TimeUnit;
-import java.util.concurrent.atomic.AtomicReference;
+import java.util.concurrent.TimeoutException;
 
 /**
  * Collection of utilities for dns query.
@@ -47,59 +47,77 @@ public class DnsUtils {
 
     /**
      * Return both A and AAAA query results regardless the ip address type of the giving network.
-     * Used for probing in NetworkMonitor.
+     * Used for probing in NetworkMonitor. The timeout is for each request, so this methody may
+     * take up to 2 * timeoutMs milliseconds.
      */
     @NonNull
     public static InetAddress[] getAllByName(@NonNull final DnsResolver dnsResolver,
-            @NonNull final Network network, @NonNull String host, int timeout)
+            @NonNull final Network network, @NonNull String host, int timeoutMs)
             throws UnknownHostException {
-        final List<InetAddress> result = new ArrayList<InetAddress>();
 
+        final CompletableFuture<List<InetAddress>> aaaaFuture =
+                getAllByName(dnsResolver, network, host, TYPE_AAAA, FLAG_NO_CACHE_LOOKUP);
+        final CompletableFuture<List<InetAddress>> aFuture =
+                getAllByName(dnsResolver, network, host, TYPE_AAAA, FLAG_NO_CACHE_LOOKUP);
+
+        List<InetAddress> aaaaResults = Collections.EMPTY_LIST;
+        List<InetAddress> aResults = Collections.EMPTY_LIST;
         try {
-            result.addAll(Arrays.asList(
-                    getAllByName(dnsResolver, network, host, TYPE_AAAA, FLAG_NO_CACHE_LOOKUP,
-                    timeout)));
-        } catch (UnknownHostException e) {
-            // Might happen if the host is v4-only, still need to query TYPE_A
+            aaaaResults = aaaaFuture.get(timeoutMs, TimeUnit.MILLISECONDS);
+            aResults = aFuture.get(timeoutMs, TimeUnit.MILLISECONDS);
+        } catch (InterruptedException | ExecutionException | TimeoutException e) {
         }
-        try {
-            result.addAll(Arrays.asList(
-                    getAllByName(dnsResolver, network, host, TYPE_A, FLAG_NO_CACHE_LOOKUP,
-                    timeout)));
-        } catch (UnknownHostException e) {
-            // Might happen if the host is v6-only, still need to return AAAA answers
-        }
-        if (result.size() == 0) {
+
+        final int totalSize = aaaaResults.size() + aResults.size();
+        if (totalSize == 0) {
             throw new UnknownHostException(host);
         }
-        return result.toArray(new InetAddress[0]);
+        final InetAddress[] arrayResults = new InetAddress[totalSize];
+        return ArrayUtils.mergeCollectionsIntoArray(arrayResults, aaaaResults, aResults);
     }
 
     /**
      * Return dns query result based on the given QueryType(TYPE_A, TYPE_AAAA) or TYPE_ADDRCONFIG.
      * Used for probing in NetworkMonitor.
      */
-    @NonNull
     public static InetAddress[] getAllByName(@NonNull final DnsResolver dnsResolver,
             @NonNull final Network network, @NonNull final String host, int type, int flag,
             int timeoutMs) throws UnknownHostException {
-        final CountDownLatch latch = new CountDownLatch(1);
-        final AtomicReference<List<InetAddress>> resultRef = new AtomicReference<>();
+        final CompletableFuture<List<InetAddress>> result =
+                getAllByName(dnsResolver, network, host, type, flag);
+
+        final List<InetAddress> list;
+        try {
+            list = result.get(timeoutMs, TimeUnit.MILLISECONDS);
+        } catch (InterruptedException | ExecutionException | TimeoutException e) {
+            throw new UnknownHostException(host);
+        }
+        if (list.size() == 0) {
+            throw new UnknownHostException(host);
+        }
+        return list.toArray(new InetAddress[0]);
+    }
+
+    /**
+     * Returns a future that will complete with DNS results.
+     */
+    @NonNull
+    public static CompletableFuture<List<InetAddress>> getAllByName(
+            @NonNull final DnsResolver dnsResolver, @NonNull final Network network,
+            @NonNull final String host, int type, int flag) {
+        final CompletableFuture<List<InetAddress>> result = new CompletableFuture<>();
 
         final DnsResolver.Callback<List<InetAddress>> callback =
                 new DnsResolver.Callback<List<InetAddress>>() {
             @Override
             public void onAnswer(List<InetAddress> answer, int rcode) {
-                if (rcode == 0) {
-                    resultRef.set(answer);
-                }
-                latch.countDown();
+                result.complete(rcode == 0 ? answer : Collections.EMPTY_LIST);
             }
 
             @Override
             public void onError(@NonNull DnsResolver.DnsException e) {
                 Log.d(TAG, "DNS error resolving " + host + ": " + e.getMessage());
-                latch.countDown();
+                result.completeExceptionally(e);
             }
         };
         final int oldTag = TrafficStats.getAndSetThreadStatsTag(
@@ -115,16 +133,6 @@ public class DnsUtils {
 
         TrafficStats.setThreadStatsTag(oldTag);
 
-        try {
-            latch.await(timeoutMs, TimeUnit.MILLISECONDS);
-        } catch (InterruptedException e) {
-        }
-
-        final List<InetAddress> result = resultRef.get();
-        if (result == null || result.size() == 0) {
-            throw new UnknownHostException(host);
-        }
-
-        return result.toArray(new InetAddress[0]);
+        return result;
     }
 }
