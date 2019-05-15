@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "3b0991f3_96c14317",
+        "filename": "core/java/android/os/BatteryStats.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 7741,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2019-05-15T01:47:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2bc8dd7c_f4517342",
+      "range": {
+        "startLine": 7740,
+        "startChar": 8,
+        "endLine": 7741,
+        "endChar": 56
+      },
+      "revId": "21b6ce608ac790132735d35cae7ecbe225481203",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "86efb13b_663bb642",
         "filename": "core/java/android/os/BatteryStats.java",
         "patchSetId": 3
@@ -69,6 +93,30 @@
       "revId": "21b6ce608ac790132735d35cae7ecbe225481203",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "72c9b897_1e358729",
+        "filename": "core/java/android/os/BatteryStats.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 7744,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2019-05-15T01:47:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86efb13b_663bb642",
+      "range": {
+        "startLine": 7744,
+        "startChar": 8,
+        "endLine": 7744,
+        "endChar": 38
+      },
+      "revId": "21b6ce608ac790132735d35cae7ecbe225481203",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

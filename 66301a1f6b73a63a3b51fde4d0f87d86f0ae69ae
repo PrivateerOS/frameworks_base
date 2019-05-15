@@ -22,6 +22,30 @@
       "revId": "66301a1f6b73a63a3b51fde4d0f87d86f0ae69ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f6cb383_fe146b97",
+        "filename": "core/java/android/os/BatteryStats.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 7741,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2019-05-15T01:47:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7f371e82_56fb9038",
+      "range": {
+        "startLine": 7741,
+        "startChar": 8,
+        "endLine": 7741,
+        "endChar": 28
+      },
+      "revId": "66301a1f6b73a63a3b51fde4d0f87d86f0ae69ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
