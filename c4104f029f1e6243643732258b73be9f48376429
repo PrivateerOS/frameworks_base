@@ -22,6 +22,30 @@
       "revId": "c4104f029f1e6243643732258b73be9f48376429",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34e5ea72_a88a89e3",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-05-15T08:53:08Z",
+      "side": 0,
+      "message": "class NattKeepaliveResponse is an inner class. If it is declared with static modifier, we will get the following build error:\n\nframeworks/base/packages/NetworkStack/src/android/net/apf/ApfFilter.java:905: error: Illegal static declaration in inner class ApfFilter.NattKeepaliveResponse\n        static byte[] generatePortFingerprint(int srcPort, int dstPort) {\n                      ^\n  modifier \u0027static\u0027 is only allowed in constant variable declarations\n\nHere\u0027s more detail description,\nhttps://docs.oracle.com/javase/tutorial/java/javaOO/nested.html",
+      "parentUuid": "f5d14a9e_b3690b73",
+      "range": {
+        "startLine": 906,
+        "startChar": 8,
+        "endLine": 906,
+        "endChar": 14
+      },
+      "revId": "c4104f029f1e6243643732258b73be9f48376429",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
