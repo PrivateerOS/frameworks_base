@@ -3996,23 +3996,28 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
         // First step: define the new rule based on user restrictions and foreground state.
         if (isRestrictedByAdmin) {
             newRule = RULE_REJECT_METERED;
-        } else if (isForeground) {
-            if (isBlacklisted || (mRestrictBackground && !isWhitelisted)) {
-                newRule = RULE_TEMPORARY_ALLOW_METERED;
-            } else if (isWhitelisted) {
-                newRule = RULE_ALLOW_METERED;
-            }
         } else {
+            //UidRule priority: whitelist < backlist < temporary allow for foreground
+            //Whatever in any restrictBackground or not, Always mark items in Whitelist with ALLOW
+            if (isWhitelisted) {
+                newRule  = RULE_ALLOW_METERED;
+            }
+            //Mark REJECT to itmes in Blacklist.
+            //it overwrite previous ALLOW if item in both whitelist and backlist
             if (isBlacklisted) {
-                newRule = RULE_REJECT_METERED;
-            } else if (mRestrictBackground && isWhitelisted) {
-                newRule = RULE_ALLOW_METERED;
+                newRule  = RULE_REJECT_METERED;
+            }
+            //Mark temporary allow for foreground in some cases
+            //it may overwirte previous RULE_REJECT_METERED or RULE_NONE
+            if (isForeground && (isBlacklisted || (mRestrictBackground && !isWhitelisted))) {
+                newRule = RULE_TEMPORARY_ALLOW_METERED;
             }
         }
         final int newUidRules = newRule | (oldUidRules & MASK_ALL_NETWORKS);
 
         if (LOGV) {
             Log.v(TAG, "updateRuleForRestrictBackgroundUL(" + uid + ")"
+                    + ": mRestrictBackground=" + mRestrictBackground
                     + ": isForeground=" +isForeground
                     + ", isBlacklisted=" + isBlacklisted
                     + ", isWhitelisted=" + isWhitelisted
