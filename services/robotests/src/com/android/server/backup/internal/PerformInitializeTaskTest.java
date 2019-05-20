@@ -117,7 +117,7 @@ public class PerformInitializeTaskTest {
         performInitializeTask.run();
 
         verify(mBackupManagerService)
-                .recordInitPending(false, mTransportName, mTransport.transportDirName);
+                .recordInitPending(true, mTransportName, mTransport.transportDirName);
         verify(mBackupManagerService)
                 .resetBackupState(eq(new File(mBaseStateDir, mTransport.transportDirName)));
     }
