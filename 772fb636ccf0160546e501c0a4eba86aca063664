@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b1b7f733_2d2a8a34",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreDatabase.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T03:22:55Z",
+      "side": 1,
+      "message": "For correctness you want these two in a transaction that you\u0027ll retry until it\u0027s successful.",
+      "range": {
+        "startLine": 439,
+        "startChar": 11,
+        "endLine": 439,
+        "endChar": 17
+      },
+      "revId": "772fb636ccf0160546e501c0a4eba86aca063664",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "76055577_32baf942",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreServiceTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 684,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T03:22:55Z",
+      "side": 1,
+      "message": "I think it\u0027s time to write a helper method to just write some NA and some blob into the database for the uses of this test, and stop with the copy-paste",
+      "range": {
+        "startLine": 666,
+        "startChar": 7,
+        "endLine": 684,
+        "endChar": 29
+      },
+      "revId": "772fb636ccf0160546e501c0a4eba86aca063664",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6c22bd6e_93bc62a0",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T03:22:55Z",
+      "side": 1,
+      "message": "Member unused, please delete.\n\nAlso generally, please try to never add any non-final member anywhere",
+      "range": {
+        "startLine": 318,
+        "startChar": 26,
+        "endLine": 318,
+        "endChar": 40
+      },
+      "revId": "772fb636ccf0160546e501c0a4eba86aca063664",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
