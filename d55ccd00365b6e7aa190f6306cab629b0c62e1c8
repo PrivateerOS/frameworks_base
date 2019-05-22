@@ -118,6 +118,30 @@
       "revId": "d55ccd00365b6e7aa190f6306cab629b0c62e1c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2570da06_aa0f5e4a",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1168,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2019-05-22T20:37:54Z",
+      "side": 1,
+      "message": "Oh hmm. If I were doing it I\u0027d probably: keep patchset #2, run bpfmt, and add a blank line above the \"--replace-documentation\" line, but any of the options that we\u0027re considering seem +2-worthy to me.",
+      "parentUuid": "14fd252a_7a152d9a",
+      "range": {
+        "startLine": 1165,
+        "startChar": 4,
+        "endLine": 1168,
+        "endChar": 92
+      },
+      "revId": "d55ccd00365b6e7aa190f6306cab629b0c62e1c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
