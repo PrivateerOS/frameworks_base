@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f28cc26e_85f2f567",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1168,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2019-05-22T20:00:30Z",
+      "side": 1,
+      "message": "That\u0027s interesting. I don\u0027t have a super strong opinion although normally I\u0027d be inclined to move the comments closer to their arguments or to split the individual arguments into named variables to make it that much easier to match them up. Maybe one of:\n\n  metalava_framework_docs_args \u003d [...] +\n  // http://b/129765390 Rewrite links to \"platform\" or \"technotes\" folders\n  // which are siblings (and thus outside of) {@docRoot}.\n  //\n  // We have to escape \\ as \\\\ and $ as $$ here because they get resolved by\n  // different layers of the build tooling. The arguments are wrapped in \u0027\u0027 so\n  // that the shell doesn\u0027t add yet another level of escaping\n  \"--replace-documentation \" +\n  // Packages for which to apply this replacement (all packages from\n  //    libcore/ojluni/src/main/java that contribute to documentation).\n  \"com.sun:java:javax:jdk.net:sun \" +\n  // Regex of the string to replace\n  \"\u0027(\u003ca\\\\s+href\\\\s?\u003d[\\\\*\\\\s]*\\\")(?:(?:\\\\{@docRoot\\\\}/\\\\.\\\\./)|(?:(?:\\\\.\\\\./)+))((?:platform|technotes).+)\\\"\u003e\u0027 \" +\n  // Replacement string (with backreferences $1 and $2 to the Regex\u0027s matching groups).\n  \"\u0027$$1https://docs.oracle.com/javase/8/docs/$$2\\\"\u003e\u0027 \"\n\nor\n\n  metalava_packages_to_replace_docs_in \u003d \"com.sun:java:javax:jdk.net:sun\"\n  metalava_docs_replacement_regex \u003d \"\u0027(\u003ca\\\\s+href\\\\s?\u003d[\\\\*\\\\s]*\\\")(?:(?:\\\\{@docRoot\\\\}/\\\\.\\\\./)|(?:(?:\\\\.\\\\./)+))((?:platform|technotes).+)\\\"\u003e\u0027\"\n  metalava_docs_replacement_result \u003d \"\u0027$$1https://docs.oracle.com/javase/8/docs/$$2\\\"\u003e\u0027\"\n\n  metalava_framework_docs_args \u003d [...] + \"--replace-documentation \" + packages_to_replace_in + \" \" + regex + \" \" + replacement + \" \"",
+      "range": {
+        "startLine": 1165,
+        "startChar": 4,
+        "endLine": 1168,
+        "endChar": 92
+      },
+      "revId": "d55ccd00365b6e7aa190f6306cab629b0c62e1c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
