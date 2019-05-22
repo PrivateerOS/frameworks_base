@@ -46,6 +46,30 @@
       "revId": "d55ccd00365b6e7aa190f6306cab629b0c62e1c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "236f4b91_83f96432",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1168,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2019-05-22T20:25:19Z",
+      "side": 1,
+      "message": "There used to be a `bpfmt` command that was available (after running `m blueprint_tools`) for autoformatting .bp files. It looks to me like it\u0027s not been moved into `bpfix`:\n\nhttps://android.googlesource.com/platform/build/soong/+/d6989f2e5225145a26af0844c11b310dfbe76483/bpfix/cmd/bpfix.go#38",
+      "parentUuid": "9863306d_17e840a4",
+      "range": {
+        "startLine": 1165,
+        "startChar": 4,
+        "endLine": 1168,
+        "endChar": 92
+      },
+      "revId": "d55ccd00365b6e7aa190f6306cab629b0c62e1c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
