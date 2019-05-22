@@ -70,6 +70,30 @@
       "revId": "d55ccd00365b6e7aa190f6306cab629b0c62e1c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ea5daaa4_9f2f0257",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1168,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2019-05-22T20:29:38Z",
+      "side": 1,
+      "message": "Oops, nevermind; bpfmt still exists too: https://android.googlesource.com/platform/build/blueprint/+/c1d878159c6ee53026fd4f7f42a9d2b1f4780037/bpfmt/bpfmt.go",
+      "parentUuid": "236f4b91_83f96432",
+      "range": {
+        "startLine": 1165,
+        "startChar": 4,
+        "endLine": 1168,
+        "endChar": 92
+      },
+      "revId": "d55ccd00365b6e7aa190f6306cab629b0c62e1c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
