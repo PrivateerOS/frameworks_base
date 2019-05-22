@@ -22,6 +22,30 @@
       "revId": "d55ccd00365b6e7aa190f6306cab629b0c62e1c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9863306d_17e840a4",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1168,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-05-22T20:16:59Z",
+      "side": 1,
+      "message": "Done. (Adding Colin in case he has opinions on how .bp files should be indented).",
+      "parentUuid": "f28cc26e_85f2f567",
+      "range": {
+        "startLine": 1165,
+        "startChar": 4,
+        "endLine": 1168,
+        "endChar": 92
+      },
+      "revId": "d55ccd00365b6e7aa190f6306cab629b0c62e1c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
