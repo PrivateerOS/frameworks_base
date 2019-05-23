@@ -142,6 +142,30 @@
       "revId": "d55ccd00365b6e7aa190f6306cab629b0c62e1c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7afd8b85_ca8ea598",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1168,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-05-23T15:18:59Z",
+      "side": 1,
+      "message": "How about what I\u0027ve done in patch set #3?\n\nI\u0027m happy to follow your suggestion about the comments living with the arguments but I didn\u0027t really want to introduce a blank line in the middle of a statement but I guess +\u003d should be fine; that said, I haven\u0027t found other uses of +\u003d in .bp files and was initially not even sure whether it\u0027d work. I\u0027ve added an extra space in front of \"--replace-documentation\" just in case a future edit changes the string above to not end in a space.\n\nI\u0027ve confirmed that bpfmpt is happy with the lines I touched; it\u0027d make a bunch of changes elsewhere in this file but that\u0027s out of scope for this CL.\n\nI suggest we don\u0027t make any further changes unless you want me to go back to patch set #1 or Colin weighs in; it feels like we\u0027re going around in circles over a mere layout nit.",
+      "parentUuid": "2570da06_aa0f5e4a",
+      "range": {
+        "startLine": 1165,
+        "startChar": 4,
+        "endLine": 1168,
+        "endChar": 92
+      },
+      "revId": "d55ccd00365b6e7aa190f6306cab629b0c62e1c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
