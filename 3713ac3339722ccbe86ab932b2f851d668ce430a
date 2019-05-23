@@ -121,6 +121,30 @@
     },
     {
       "key": {
+        "uuid": "04c9ed47_11051c0a",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1163,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-05-23T21:19:16Z",
+      "side": 1,
+      "message": "Ah, I get it now. It has pros and cons. I suggest we discuss it over the email that I just sent and leave it to as a potential refactoring in a follow-up CL.\n\nHow likely do you think it is that the escaping semantics in soong might accidentally change, breaking this regex? That\u0027s the main motivation to me adopting that sort of change (JSON also needs to be escaped, but at least the escaping semantics are well-defined/stable).",
+      "parentUuid": "332335af_3603d448",
+      "range": {
+        "startLine": 1163,
+        "startChar": 33,
+        "endLine": 1163,
+        "endChar": 41
+      },
+      "revId": "3713ac3339722ccbe86ab932b2f851d668ce430a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c7e261cb_de89c45f",
         "filename": "Android.bp",
         "patchSetId": 4
