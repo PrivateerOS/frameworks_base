@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3c31ef75_5bdaa31a",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1163,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-05-23T18:18:13Z",
+      "side": 1,
+      "message": "Is there any action for me to take here and below as part of this CL? (It sounds to me like there isn\u0027t because it sounds like an unrelated bug, but you\u0027ve marked both of your comments as unresolved / requiring actions).",
+      "parentUuid": "9507ccc7_2ebc87ef",
+      "range": {
+        "startLine": 1163,
+        "startChar": 33,
+        "endLine": 1163,
+        "endChar": 41
+      },
+      "revId": "3713ac3339722ccbe86ab932b2f851d668ce430a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c7e261cb_de89c45f",
         "filename": "Android.bp",
         "patchSetId": 4
