@@ -117,8 +117,8 @@ static Maybe<ResourcePathData> ExtractResourcePathData(const std::string& path,
     }
   }
 
-  return ResourcePathData{Source(path),          dir_str.to_string(),    name.to_string(),
-                          extension.to_string(), config_str.to_string(), config};
+  return ResourcePathData{Source(path),           std::string(dir_str),    std::string(name),
+                          std::string(extension), std::string(config_str), config};
 }
 
 struct CompileOptions {

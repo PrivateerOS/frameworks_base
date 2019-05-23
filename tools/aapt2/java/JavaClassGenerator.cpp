@@ -64,7 +64,7 @@ static bool IsValidSymbol(const StringPiece& symbol) {
 // Java symbols can not contain . or -, but those are valid in a resource name.
 // Replace those with '_'.
 std::string JavaClassGenerator::TransformToFieldName(const StringPiece& symbol) {
-  std::string output = symbol.to_string();
+  std::string output = std::string(symbol);
   for (char& c : output) {
     if (c == '.' || c == '-') {
       c = '_';

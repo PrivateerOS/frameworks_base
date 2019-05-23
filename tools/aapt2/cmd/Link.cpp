@@ -170,7 +170,7 @@ class LinkContext : public IAaptContext {
   }
 
   void SetCompilationPackage(const StringPiece& package_name) {
-    compilation_package_ = package_name.to_string();
+    compilation_package_ = std::string(package_name);
   }
 
   uint8_t GetPackageId() override {
@@ -293,14 +293,14 @@ static bool FlattenXml(IAaptContext* context, const xml::XmlResource& xml_res,
       }
 
       io::BigBufferInputStream input_stream(&buffer);
-      return io::CopyInputStreamToArchive(context, &input_stream, path.to_string(),
+      return io::CopyInputStreamToArchive(context, &input_stream, std::string(path),
                                           ArchiveEntry::kCompress, writer);
     } break;
 
     case OutputFormat::kProto: {
       pb::XmlNode pb_node;
       SerializeXmlResourceToPb(xml_res, &pb_node);
-      return io::CopyProtoToArchive(context, &pb_node, path.to_string(), ArchiveEntry::kCompress,
+      return io::CopyProtoToArchive(context, &pb_node, std::string(path), ArchiveEntry::kCompress,
                                     writer);
     } break;
   }
@@ -1558,7 +1558,7 @@ class LinkCommand {
 
     for (auto& entry : merged_assets) {
       uint32_t compression_flags = ArchiveEntry::kCompress;
-      std::string extension = file::GetExtension(entry.first).to_string();
+      std::string extension = std::string(file::GetExtension(entry.first));
       if (options_.extensions_to_not_compress.count(extension) > 0) {
         compression_flags = 0u;
       }
@@ -2296,14 +2296,14 @@ int Link(const std::vector<StringPiece>& args, IDiagnostics* diagnostics) {
   for (std::string& extra_package : extra_java_packages) {
     // A given package can actually be a colon separated list of packages.
     for (StringPiece package : util::Split(extra_package, ':')) {
-      options.extra_java_packages.insert(package.to_string());
+      options.extra_java_packages.insert(std::string(package));
     }
   }
 
   if (product_list) {
     for (StringPiece product : util::Tokenize(product_list.value(), ',')) {
       if (product != "" && product != "default") {
-        options.products.insert(product.to_string());
+        options.products.insert(std::string(product));
       }
     }
   }

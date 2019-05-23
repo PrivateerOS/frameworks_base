@@ -65,11 +65,11 @@ IFile* FileCollectionIterator::Next() {
 }
 
 IFile* FileCollection::InsertFile(const StringPiece& path) {
-  return (files_[path.to_string()] = util::make_unique<RegularFile>(Source(path))).get();
+  return (files_[std::string(path)] = util::make_unique<RegularFile>(Source(path))).get();
 }
 
 IFile* FileCollection::FindFile(const StringPiece& path) {
-  auto iter = files_.find(path.to_string());
+  auto iter = files_.find(std::string(path));
   if (iter != files_.end()) {
     return iter->second.get();
   }

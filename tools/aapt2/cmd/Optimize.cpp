@@ -295,7 +295,7 @@ bool ExtractWhitelistFromConfig(const std::string& path, OptimizeContext* contex
     return false;
   }
   for (const StringPiece& resource_name : util::Tokenize(contents, ',')) {
-    options->table_flattener_options.whitelisted_resources.insert(resource_name.to_string());
+    options->table_flattener_options.whitelisted_resources.insert(std::string(resource_name));
   }
   return true;
 }
@@ -408,7 +408,7 @@ int Optimize(const std::vector<StringPiece>& args) {
     if (!kept_artifacts.empty()) {
       for (const std::string& artifact_str : kept_artifacts) {
         for (const StringPiece& artifact : util::Tokenize(artifact_str, ',')) {
-          options.kept_artifacts.insert(artifact.to_string());
+          options.kept_artifacts.insert(std::string(artifact));
         }
       }
     }

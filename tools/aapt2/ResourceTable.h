@@ -75,7 +75,7 @@ class ResourceConfigValue {
   std::unique_ptr<Value> value;
 
   ResourceConfigValue(const android::ConfigDescription& config, const android::StringPiece& product)
-      : config(config), product(product.to_string()) {}
+      : config(config), product(std::string(product)) {}
 
  private:
   DISALLOW_COPY_AND_ASSIGN(ResourceConfigValue);
@@ -101,7 +101,7 @@ class ResourceEntry {
   // The resource's values for each configuration.
   std::vector<std::unique_ptr<ResourceConfigValue>> values;
 
-  explicit ResourceEntry(const android::StringPiece& name) : name(name.to_string()) {}
+  explicit ResourceEntry(const android::StringPiece& name) : name(std::string(name)) {}
 
   ResourceConfigValue* FindValue(const android::ConfigDescription& config);
 

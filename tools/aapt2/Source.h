@@ -34,11 +34,11 @@ struct Source {
 
   Source() = default;
 
-  inline Source(const android::StringPiece& path) : path(path.to_string()) {  // NOLINT(implicit)
+  inline Source(const android::StringPiece& path) : path(std::string(path)) {  // NOLINT(implicit)
   }
 
   inline Source(const android::StringPiece& path, size_t line)
-      : path(path.to_string()), line(line) {}
+      : path(std::string(path)), line(line) {}
 
   inline Source WithLine(size_t line) const {
     return Source(path, line);
