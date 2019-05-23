@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "5a03c5dc_18242177",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1163,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-05-23T20:43:11Z",
+      "side": 1,
+      "message": "I\u0027m not sure how the thing you are suggestion would work. Where would I put that file and how would I append the contents of that file to this value here?\n\nI can\u0027t think of a way that\u0027d be easy to understand/follow so I\u0027ll resolve this comment thread for now, but if you can guide me with more specific instructions towards what you had in mind, then feel free to!\n\n(I believe the @filename syntax to expand the contents of a file onto a command line is specific to javac as opposed to expanded by the shell, is that correct?)",
+      "parentUuid": "968bf732_5ac6c153",
+      "range": {
+        "startLine": 1163,
+        "startChar": 33,
+        "endLine": 1163,
+        "endChar": 41
+      },
+      "revId": "3713ac3339722ccbe86ab932b2f851d668ce430a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c7e261cb_de89c45f",
         "filename": "Android.bp",
         "patchSetId": 4
