@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "332335af_3603d448",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1163,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-05-23T20:47:53Z",
+      "side": 1,
+      "message": "@file support is specific to each tool, but what I\u0027m suggesting is making metalava expect a file as the replace-documentation argument.  You can then pass the file with something like:\n\n    args: [\"--replace-documentation $(location metalava_replace_documentation.json)\"],\n    arg_files: [\"metalava_replace_documentation.json\"],",
+      "parentUuid": "5a03c5dc_18242177",
+      "range": {
+        "startLine": 1163,
+        "startChar": 33,
+        "endLine": 1163,
+        "endChar": 41
+      },
+      "revId": "3713ac3339722ccbe86ab932b2f851d668ce430a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c7e261cb_de89c45f",
         "filename": "Android.bp",
         "patchSetId": 4
