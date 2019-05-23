@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "968bf732_5ac6c153",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1163,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-05-23T18:20:37Z",
+      "side": 1,
+      "message": "Actually this may not be a bug, the args are expanded to allow references to files listed in arg_files, which requires $$.\n\nMaybe it would be better to put these arguments into a file that metalava can read instead of on the command line?  If not, feel free to mark this resolved.",
+      "parentUuid": "3c31ef75_5bdaa31a",
+      "range": {
+        "startLine": 1163,
+        "startChar": 33,
+        "endLine": 1163,
+        "endChar": 41
+      },
+      "revId": "3713ac3339722ccbe86ab932b2f851d668ce430a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c7e261cb_de89c45f",
         "filename": "Android.bp",
         "patchSetId": 4
@@ -69,6 +93,30 @@
       "revId": "3713ac3339722ccbe86ab932b2f851d668ce430a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ddcd628e_5e7e23ba",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1164,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-05-23T18:20:37Z",
+      "side": 1,
+      "message": "This is currently necessary",
+      "parentUuid": "c7e261cb_de89c45f",
+      "range": {
+        "startLine": 1164,
+        "startChar": 71,
+        "endLine": 1164,
+        "endChar": 73
+      },
+      "revId": "3713ac3339722ccbe86ab932b2f851d668ce430a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
