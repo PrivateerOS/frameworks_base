@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "847a3c31_ac8ca9f8",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreDatabase.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-05-27T03:48:34Z",
+      "side": 1,
+      "message": "I think this can be easily solved by just calling:\nmExecutor.execute(() -\u003e wipeDataUponNetworkReset(mDb))\nfrom IpMemoryStoreService, instead of calling the method directly.\n\nWith that done, I think the checks for getCount() \u003d\u003d 0 should be unnecessary (but maybe I missed something)",
+      "parentUuid": "cf7cfa96_d5af3ec1",
+      "range": {
+        "startLine": 438,
+        "startChar": 4,
+        "endLine": 438,
+        "endChar": 76
+      },
+      "revId": "f1597ac583f7ef7b51387f3044669a5cc5e4b17c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c7af4e88_519ae5db",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreDatabase.java",
         "patchSetId": 6
