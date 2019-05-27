@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cf7cfa96_d5af3ec1",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreDatabase.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-05-27T03:44:16Z",
+      "side": 1,
+      "message": "Should this not be thread-safe, or called with a lock from IpMemoryStoreService ? I\u0027m thinking of a scenario where:\n - Thread A calls db.beginTransaction()\n - Thread B calls db.beginTransaction() (so this SQL connection is in a nested transaction)\n - Thread A completes and calls db.setTransactionSuccessful() and db.endTransaction() -\u003e This completes the transaction started by thread B, which may not be what we want ?",
+      "range": {
+        "startLine": 438,
+        "startChar": 4,
+        "endLine": 438,
+        "endChar": 76
+      },
+      "revId": "f1597ac583f7ef7b51387f3044669a5cc5e4b17c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c7af4e88_519ae5db",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreDatabase.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-05-27T03:44:16Z",
+      "side": 1,
+      "message": "Not really a blocker for this change, but is this really necessary if we don\u0027t have concurrent operations on this db object ? db.beginTransaction() starts an EXCLUSIVE transaction, meaning that no other connection can add stuff to the table, except if using the same db object.\nI\u0027m not sure we should allow concurrent usage of the db object (which is a single SQLite connection): this creates tricky nested transactions.",
+      "range": {
+        "startLine": 444,
+        "startChar": 16,
+        "endLine": 458,
+        "endChar": 17
+      },
+      "revId": "f1597ac583f7ef7b51387f3044669a5cc5e4b17c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
