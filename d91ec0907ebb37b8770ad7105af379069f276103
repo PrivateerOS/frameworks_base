@@ -22,6 +22,30 @@
       "revId": "d91ec0907ebb37b8770ad7105af379069f276103",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c3864cb1_053ece8c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-05-27T09:42:15Z",
+      "side": 1,
+      "message": "Oops, looks like that executor was not doing what I thought at all, sorry about that.\n+1 to making the executor run on a single thread: I don\u0027t think we\u0027d be losing much, and this seems easier to maintain than having one db object per thread.",
+      "parentUuid": "464f43bc_c135421c",
+      "range": {
+        "startLine": 418,
+        "startChar": 8,
+        "endLine": 418,
+        "endChar": 25
+      },
+      "revId": "d91ec0907ebb37b8770ad7105af379069f276103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
