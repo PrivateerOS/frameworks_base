@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "464f43bc_c135421c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-27T09:31:55Z",
+      "side": 1,
+      "message": "I understand you\u0027ve done that at Rémi\u0027s behest, but this is actually making things far more dangerous ; this executor is by design heavily concurrent.\n\nThis raises the question of what to do for other functions. If full maintenance or wipe is in progress and some other thread inserts something, then that insert might get rolled back. I\u0027m not too concerned about wipe as it\u0027s a wipe anyway, but full maintenance is problematic.\n\nIn fact, probably this should be a serial executor running on a single thread. Or maybe each thread should have its own db object.",
+      "range": {
+        "startLine": 418,
+        "startChar": 8,
+        "endLine": 418,
+        "endChar": 25
+      },
+      "revId": "d91ec0907ebb37b8770ad7105af379069f276103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

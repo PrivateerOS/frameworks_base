@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "bbbb9847_4bc88a31",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreDatabase.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-27T09:31:55Z",
+      "side": 1,
+      "message": "Thanks for spotting this Rémi, I should have thought of it.\n\nHowever I don\u0027t see how the suggested solution solves the issue. mExecutor is a WorkStealingExecutor with 4 threads which will happily do stuff as concurrently as it can (kind of by design). In fact, it makes things worse, because the caller is no longer synchronous.",
+      "parentUuid": "b510658d_1b350cb3",
+      "range": {
+        "startLine": 438,
+        "startChar": 4,
+        "endLine": 438,
+        "endChar": 76
+      },
+      "revId": "f1597ac583f7ef7b51387f3044669a5cc5e4b17c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c7af4e88_519ae5db",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreDatabase.java",
         "patchSetId": 6
