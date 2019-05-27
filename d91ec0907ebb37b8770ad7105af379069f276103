@@ -46,6 +46,30 @@
       "revId": "d91ec0907ebb37b8770ad7105af379069f276103",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1ae38242_391f1103",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-27T10:00:07Z",
+      "side": 1,
+      "message": "Makes sense.\n\nIn that case, I believe that fix should be in another patch. I will prepare that.\n\nXiao : with this, it means your patch does not need further revision on this line.",
+      "parentUuid": "c3864cb1_053ece8c",
+      "range": {
+        "startLine": 418,
+        "startChar": 8,
+        "endLine": 418,
+        "endChar": 25
+      },
+      "revId": "d91ec0907ebb37b8770ad7105af379069f276103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
