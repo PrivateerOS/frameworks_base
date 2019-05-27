@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "b510658d_1b350cb3",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreDatabase.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2019-05-27T06:12:00Z",
+      "side": 1,
+      "message": "Yes, we should be aware of concurrent situation. Updated, thanks.",
+      "parentUuid": "847a3c31_ac8ca9f8",
+      "range": {
+        "startLine": 438,
+        "startChar": 4,
+        "endLine": 438,
+        "endChar": 76
+      },
+      "revId": "f1597ac583f7ef7b51387f3044669a5cc5e4b17c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c7af4e88_519ae5db",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreDatabase.java",
         "patchSetId": 6
@@ -69,6 +93,30 @@
       "revId": "f1597ac583f7ef7b51387f3044669a5cc5e4b17c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fea85a82_684eb378",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/ipmemorystore/IpMemoryStoreDatabase.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2019-05-27T06:12:00Z",
+      "side": 1,
+      "message": "As in-person discussion, we add db.query() to query the value in the column(e.g. \"l2key\" column), to double check if the table has been erased successfully. If getCount() !\u003d 0, rollback and retry the wipe operation.",
+      "parentUuid": "c7af4e88_519ae5db",
+      "range": {
+        "startLine": 444,
+        "startChar": 16,
+        "endLine": 458,
+        "endChar": 17
+      },
+      "revId": "f1597ac583f7ef7b51387f3044669a5cc5e4b17c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
