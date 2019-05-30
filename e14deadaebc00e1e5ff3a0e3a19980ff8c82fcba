@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4fab991b_a4ee0c2a",
+        "filename": "telephony/java/android/telephony/PhoneNumberUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2019-05-30T23:06:28Z",
+      "side": 1,
+      "message": "- Let\u0027s extract it into a function.\n- Let\u0027s cache the result in a static field as well. (i.e. something like \"if the cached value is 0, load it\". You don\u0027t need any synchronization around it.)\n- The line-breaking is weird -- could you try to reduce line breaks?",
+      "revId": "e14deadaebc00e1e5ff3a0e3a19980ff8c82fcba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
