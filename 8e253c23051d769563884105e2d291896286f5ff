@@ -22,6 +22,30 @@
       "revId": "8e253c23051d769563884105e2d291896286f5ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fda3847b_e31a7864",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3026,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-30T06:10:52Z",
+      "side": 1,
+      "message": "Updated as discussed offline.",
+      "parentUuid": "08c84e15_9ac8d702",
+      "range": {
+        "startLine": 3026,
+        "startChar": 16,
+        "endLine": 3026,
+        "endChar": 41
+      },
+      "revId": "8e253c23051d769563884105e2d291896286f5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
