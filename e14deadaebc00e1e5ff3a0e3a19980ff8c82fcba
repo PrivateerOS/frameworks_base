@@ -16,6 +16,24 @@
       "revId": "e14deadaebc00e1e5ff3a0e3a19980ff8c82fcba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5ad6b85f_920e0d55",
+        "filename": "telephony/java/android/telephony/PhoneNumberUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1121603
+      },
+      "writtenOn": "2019-05-30T23:38:00Z",
+      "side": 1,
+      "message": "Thanks. I will check those three things,\nActually, google-java-format converts the code like this...",
+      "parentUuid": "4fab991b_a4ee0c2a",
+      "revId": "e14deadaebc00e1e5ff3a0e3a19980ff8c82fcba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
