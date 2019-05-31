@@ -34,6 +34,24 @@
       "revId": "e14deadaebc00e1e5ff3a0e3a19980ff8c82fcba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e8b9af53_806d2f0e",
+        "filename": "telephony/java/android/telephony/PhoneNumberUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1121603
+      },
+      "writtenOn": "2019-05-31T01:18:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5ad6b85f_920e0d55",
+      "revId": "e14deadaebc00e1e5ff3a0e3a19980ff8c82fcba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
