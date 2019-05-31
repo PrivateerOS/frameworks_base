@@ -9109,7 +9109,7 @@ public class TelephonyManager {
             if (service != null) {
                 return service.getServiceStateForSubscriber(subId, getOpPackageName());
             }
-        } catch (RemoteException e) {
+        } catch (RemoteException | NullPointerException e) {
             Log.e(TAG, "Error calling ITelephony#getServiceStateForSubscriber", e);
         }
         return null;
