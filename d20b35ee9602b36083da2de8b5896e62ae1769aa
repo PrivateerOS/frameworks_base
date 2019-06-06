@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "57602209_6ee9e5dd",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-06T13:28:08Z",
+      "side": 1,
+      "message": "How about this one weird trick :\n\n  l.342 :\n  final DeviceConfigTrick DeviceConfig \u003d new DeviceConfigTrick(context);\n\n  l.346~350 no changes at all\n\n  l.535 :\n  private static class DeviceConfigTrick {\n    private final Context mContext;\n    public DeviceConfigTrick(final Context context) {\n      mContext \u003d context;\n    }\n    public getLog(@NonNull String namespace, @NonNull String key, long defaultVal) {\n      // Your current getLongConfigValue implementation\n    }\n  }\n\nThis may reduce the chance of conflict. WDYT ?",
+      "range": {
+        "startLine": 346,
+        "startChar": 40,
+        "endLine": 346,
+        "endChar": 58
+      },
+      "revId": "d20b35ee9602b36083da2de8b5896e62ae1769aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
