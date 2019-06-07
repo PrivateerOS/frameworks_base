@@ -46,6 +46,30 @@
       "revId": "4de662579566481c138d05e36f97a530cc513fbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3719fd4b_110affed",
+        "filename": "core/java/com/android/internal/os/Zygote.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2019-06-07T08:22:16Z",
+      "side": 1,
+      "message": "I meant, maybe rename the variable to:\nDEBUG_ENABLE_IGNORE_APP_SIGNAL_HANDLER\n?",
+      "parentUuid": "1df75e94_ff37c3a0",
+      "range": {
+        "startLine": 103,
+        "startChar": 48,
+        "endLine": 103,
+        "endChar": 54
+      },
+      "revId": "4de662579566481c138d05e36f97a530cc513fbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
