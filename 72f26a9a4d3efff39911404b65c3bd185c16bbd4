@@ -46,6 +46,30 @@
       "revId": "72f26a9a4d3efff39911404b65c3bd185c16bbd4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fc5f3e00_ad62d47f",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 4312,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2019-06-07T09:01:40Z",
+      "side": 1,
+      "message": "I meant, could we rename the property to:\ndebug.skip.appsignalhandler ?",
+      "parentUuid": "2e2d21cc_f5ab644b",
+      "range": {
+        "startLine": 4312,
+        "startChar": 60,
+        "endLine": 4312,
+        "endChar": 69
+      },
+      "revId": "72f26a9a4d3efff39911404b65c3bd185c16bbd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
