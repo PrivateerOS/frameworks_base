@@ -22,6 +22,30 @@
       "revId": "d20b35ee9602b36083da2de8b5896e62ae1769aa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "77da1ee8_1aa5ab86",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-07T04:42:48Z",
+      "side": 1,
+      "message": "I do like the suggestion: implemented that.\nAlso simplified getBoolean to reuse getLong.",
+      "parentUuid": "57602209_6ee9e5dd",
+      "range": {
+        "startLine": 346,
+        "startChar": 40,
+        "endLine": 346,
+        "endChar": 58
+      },
+      "revId": "d20b35ee9602b36083da2de8b5896e62ae1769aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
