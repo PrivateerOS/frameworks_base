@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5237b061_c613c277",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-07T04:57:04Z",
+      "side": 1,
+      "message": "You can move this up a few lines, in l.343 : would this reduce further merge conflicts risks ? You have a change in imports exactly in that line (and nothing you can do about it because you have to add Settings anyway). Moving to l.343 would save conflicts if we have to touch l.348 without touching imports, but hurt if we have to touch l.342. Which do you estimate is bigger ?",
+      "range": {
+        "startLine": 347,
+        "startChar": 8,
+        "endLine": 347,
+        "endChar": 76
+      },
+      "revId": "64fef59bde6736a5fceecd22887b0406caec5f89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
