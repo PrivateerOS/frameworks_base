@@ -22,6 +22,30 @@
       "revId": "64fef59bde6736a5fceecd22887b0406caec5f89",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8948eb2d_6dd87ba6",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-07T05:40:07Z",
+      "side": 1,
+      "message": "343 might be better, although this probably won\u0027t see changes either. Moved there just in case.",
+      "parentUuid": "5237b061_c613c277",
+      "range": {
+        "startLine": 347,
+        "startChar": 8,
+        "endLine": 347,
+        "endChar": 76
+      },
+      "revId": "64fef59bde6736a5fceecd22887b0406caec5f89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
