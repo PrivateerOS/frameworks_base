@@ -22,6 +22,30 @@
       "revId": "4de662579566481c138d05e36f97a530cc513fbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1df75e94_ff37c3a0",
+        "filename": "core/java/com/android/internal/os/Zygote.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1083259
+      },
+      "writtenOn": "2019-06-07T08:20:37Z",
+      "side": 1,
+      "message": "Yes, to skip signal which is handled by app",
+      "parentUuid": "c2fdde7c_cf8c3f66",
+      "range": {
+        "startLine": 103,
+        "startChar": 48,
+        "endLine": 103,
+        "endChar": 54
+      },
+      "revId": "4de662579566481c138d05e36f97a530cc513fbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
