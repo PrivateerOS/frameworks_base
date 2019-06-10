@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d30d91e8_56c2c669",
+        "filename": "core/java/com/android/internal/os/Zygote.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2019-06-10T11:00:45Z",
+      "side": 1,
+      "message": "I\u0027d prefer a more descriptive comment here.",
+      "range": {
+        "startLine": 102,
+        "startChar": 4,
+        "endLine": 102,
+        "endChar": 57
+      },
+      "revId": "9deee562ffd687ca003de888c29ee7d8b571bda8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
