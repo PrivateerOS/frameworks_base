@@ -22,12 +22,14 @@ import android.annotation.Nullable;
 import android.annotation.RequiresPermission;
 import android.annotation.SystemApi;
 import android.content.Context;
+import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.graphics.Canvas;
 import android.graphics.PorterDuff;
 import android.graphics.Rect;
 import android.graphics.RectF;
 import android.graphics.Region;
+import android.media.IMediaResourceMonitor;
 import android.media.PlaybackParams;
 import android.media.tv.TvInputManager.Session;
 import android.media.tv.TvInputManager.Session.FinishedInputEventCallback;
@@ -35,6 +37,10 @@ import android.media.tv.TvInputManager.SessionCallback;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
+import android.os.IBinder;
+import android.os.Process;
+import android.os.RemoteException;
+import android.os.ServiceManager;
 import android.text.TextUtils;
 import android.util.AttributeSet;
 import android.util.Log;
@@ -1091,6 +1097,18 @@ public class TvView extends ViewGroup {
                     if (hasWindowFocus() && TvView.this == sMainTvView.get()
                             && checkChangeHdmiCecActiveSourcePermission()) {
                         mSession.setMain();
+                    }
+
+                    // Send notification that this application get resource
+                    if (TvView.this == sMainTvView.get()) {
+                        IBinder b = ServiceManager.getService("media_resource_monitor");
+                        IMediaResourceMonitor service = IMediaResourceMonitor.Stub.asInterface(b);
+                        try {
+                            service.notifyResourceGranted(Process.myPid(),
+                                Intent.EXTRA_MEDIA_RESOURCE_TYPE_VIDEO_CODEC);
+                        } catch (RemoteException e) {
+                            throw e.rethrowFromSystemServer();
+                        }
                     }
                 }
                 // mSurface may not be ready yet as soon as starting an application.
