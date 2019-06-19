@@ -4878,6 +4878,12 @@ class ActivityStack<T extends StackWindowController> extends ConfigurationContai
             for (int activityNdx = activities.size() - 1; activityNdx >= 0; --activityNdx) {
                 final ActivityRecord r = activities.get(activityNdx);
                 if ((r.info.flags&ActivityInfo.FLAG_FINISH_ON_CLOSE_SYSTEM_DIALOGS) != 0) {
+                    if (mService.getLockTaskController().isTaskLocked(r.getTask())
+                        && r.getTask().mActivities.indexOf(r) <= 0) {
+                        Slog.i(TAG, "closeSystemDialogsLocked: task = "
+                                + r.getTask() + " under Lock Mode");
+                        continue;
+                    }
                     finishActivityLocked(r, Activity.RESULT_CANCELED, null, "close-sys", true);
                 }
             }
