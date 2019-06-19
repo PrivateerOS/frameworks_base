@@ -126,12 +126,12 @@ public class CachedBluetoothDeviceManager {
         } else {
             synchronized (this) {
                 mCachedDevices.add(newDevice);
-                if (newDevice.getHiSyncId() != BluetoothHearingAid.HI_SYNC_ID_INVALID
-                    && !mCachedDevicesMapForHearingAids.containsKey(newDevice.getHiSyncId())) {
-                    mCachedDevicesMapForHearingAids.put(newDevice.getHiSyncId(), newDevice);
-                }
-                mBtManager.getEventManager().dispatchDeviceAdded(newDevice);
             }
+            if (newDevice.getHiSyncId() != BluetoothHearingAid.HI_SYNC_ID_INVALID
+                && !mCachedDevicesMapForHearingAids.containsKey(newDevice.getHiSyncId())) {
+                mCachedDevicesMapForHearingAids.put(newDevice.getHiSyncId(), newDevice);
+            }
+            mBtManager.getEventManager().dispatchDeviceAdded(newDevice);
         }
 
         return newDevice;

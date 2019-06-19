@@ -308,7 +308,6 @@ public class BluetoothEventManager {
                             ", but we have no record of that device.");
 
                     cachedDevice = mDeviceManager.addDevice(mLocalAdapter, mProfileManager, device);
-                    dispatchDeviceAdded(cachedDevice);
                 }
             }
 
@@ -415,7 +414,6 @@ public class BluetoothEventManager {
             CachedBluetoothDevice cachedDevice = mDeviceManager.findDevice(device);
             if (cachedDevice == null) {
                 cachedDevice = mDeviceManager.addDevice(mLocalAdapter, mProfileManager, device);
-                dispatchDeviceAdded(cachedDevice);
                 deviceAdded = true;
             }
         }
