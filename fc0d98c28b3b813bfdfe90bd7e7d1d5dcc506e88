@@ -22,6 +22,30 @@
       "revId": "fc0d98c28b3b813bfdfe90bd7e7d1d5dcc506e88",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cddbfd3a_cf1dd477",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2019-06-20T21:57:13Z",
+      "side": 1,
+      "message": "There is a convention of using \"Manager\" for @SystemService stuff and RcsMessageStoreManager sounded very verbose... We can use RcsMessageStoreManager if that would be more appropriate.\n\n@tgunn: What would you prefer from an API standpoint?",
+      "parentUuid": "646caf7b_47dd8092",
+      "range": {
+        "startLine": 10,
+        "startChar": 33,
+        "endLine": 10,
+        "endChar": 67
+      },
+      "revId": "fc0d98c28b3b813bfdfe90bd7e7d1d5dcc506e88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
