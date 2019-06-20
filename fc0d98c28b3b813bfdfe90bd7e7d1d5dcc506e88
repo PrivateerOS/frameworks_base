@@ -70,6 +70,30 @@
       "revId": "fc0d98c28b3b813bfdfe90bd7e7d1d5dcc506e88",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3e666b0d_2a125e98",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2019-06-20T22:02:15Z",
+      "side": 1,
+      "message": "Technical RcsMessageStore is a bit of a snowflake anyways; we usually talk about providers when it comes to data stores.\n\nRcsMessageManager would be my preference; its pretty clear from the javadocs what it does.  Unless we feel strongly that we need to say, \"This is for storing the messages versus sending/receiving them?\".  \n\nWhat color should this shed be?",
+      "parentUuid": "2d42777b_bef23ef7",
+      "range": {
+        "startLine": 10,
+        "startChar": 33,
+        "endLine": 10,
+        "endChar": 67
+      },
+      "revId": "fc0d98c28b3b813bfdfe90bd7e7d1d5dcc506e88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
