@@ -46,6 +46,30 @@
       "revId": "fc0d98c28b3b813bfdfe90bd7e7d1d5dcc506e88",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2d42777b_bef23ef7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2019-06-20T21:58:58Z",
+      "side": 1,
+      "message": "If the \"Manager\" convention is not a hard requirement, i am okay with keeping it RcsMessageStore",
+      "parentUuid": "cddbfd3a_cf1dd477",
+      "range": {
+        "startLine": 10,
+        "startChar": 33,
+        "endLine": 10,
+        "endChar": 67
+      },
+      "revId": "fc0d98c28b3b813bfdfe90bd7e7d1d5dcc506e88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
