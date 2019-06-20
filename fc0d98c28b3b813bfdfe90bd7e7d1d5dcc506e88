@@ -94,6 +94,30 @@
       "revId": "fc0d98c28b3b813bfdfe90bd7e7d1d5dcc506e88",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6486d301_20142e49",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1318036
+      },
+      "writtenOn": "2019-06-20T22:38:42Z",
+      "side": 1,
+      "message": "If Tyler\u0027s okay then I am okay :)",
+      "parentUuid": "3e666b0d_2a125e98",
+      "range": {
+        "startLine": 10,
+        "startChar": 33,
+        "endLine": 10,
+        "endChar": 67
+      },
+      "revId": "fc0d98c28b3b813bfdfe90bd7e7d1d5dcc506e88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
