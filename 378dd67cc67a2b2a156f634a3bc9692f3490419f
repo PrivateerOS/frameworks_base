@@ -25,6 +25,29 @@
     },
     {
       "key": {
+        "uuid": "34e35b8e_1cd261f8",
+        "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-06-21T20:56:23Z",
+      "side": 1,
+      "message": "Is this racey? Only waits a few seconds? What happens if the service isn\u0027t up yet (consider adding like an hour of sleep into suspend_control to sanity check behavior)?",
+      "range": {
+        "startLine": 71,
+        "startChar": 31,
+        "endLine": 71,
+        "endChar": 48
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "47a57dd4_34c283a1",
         "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
         "patchSetId": 1
@@ -48,6 +71,29 @@
     },
     {
       "key": {
+        "uuid": "25a34a05_fca05fce",
+        "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-06-21T20:56:23Z",
+      "side": 1,
+      "message": "what if activeCount is \u003e INT32_MAX?",
+      "range": {
+        "startLine": 172,
+        "startChar": 43,
+        "endLine": 172,
+        "endChar": 46
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8e9c85ab_c31bf25b",
         "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
         "patchSetId": 1
@@ -64,6 +110,29 @@
         "startChar": 37,
         "endLine": 180,
         "endChar": 44
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6e0c9134_5208287b",
+        "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-06-21T20:56:23Z",
+      "side": 1,
+      "message": "Intentional to kill the process?",
+      "range": {
+        "startLine": 180,
+        "startChar": 17,
+        "endLine": 180,
+        "endChar": 20
       },
       "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
