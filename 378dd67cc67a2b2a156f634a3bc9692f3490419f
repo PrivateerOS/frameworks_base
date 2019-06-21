@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0c0c9773_4854d058",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2019-06-21T20:44:40Z",
+      "side": 1,
+      "message": "fyi, SystemSuspend is not a HAL, since it doesn\u0027t abstract hardware. It lives in system.img and happens to use HIDL due to Treble restrictions. SystemSuspend service is a more appropriate description.",
+      "range": {
+        "startLine": 19,
+        "startChar": 22,
+        "endLine": 19,
+        "endChar": 25
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "47a57dd4_34c283a1",
+        "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2019-06-21T20:44:40Z",
+      "side": 1,
+      "message": "Do you mean \"Only update stats if lock was ever active\"?",
+      "range": {
+        "startLine": 170,
+        "startChar": 0,
+        "endLine": 170,
+        "endChar": 64
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e9c85ab_c31bf25b",
+        "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2019-06-21T20:44:40Z",
+      "side": 1,
+      "message": "obtain",
+      "range": {
+        "startLine": 180,
+        "startChar": 37,
+        "endLine": 180,
+        "endChar": 44
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
