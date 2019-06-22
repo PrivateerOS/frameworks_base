@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d2194219_93f7e3be",
+        "filename": "tests/permission/src/com/android/framework/permission/tests/ServiceManagerPermissionTests.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-06-22T01:49:30Z",
+      "side": 0,
+      "message": "this hits ServiceManager:\n06-22 01:44:18.879   591   591 E ServiceManager: unknown code 6\n\nthis returns -1 which is PERMISSION_DENIED (-EPERM).\n\n\nI\u0027m just going to delete this whole test...",
+      "range": {
+        "startLine": 79,
+        "startChar": 21,
+        "endLine": 79,
+        "endChar": 44
+      },
+      "revId": "3feab1b4744111f97f86b8b98a6d17f9796622c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
