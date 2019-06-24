@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ee696fdc_aa0fe0f6",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1628,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-06-24T14:31:26Z",
+      "side": 1,
+      "message": "It is unclear why we are throwing an IllegalStateException (here and below)? It seems that that is what we did in NMS. \nThe way I look at this is - if there is an IOException in reading NetworkStats, then does it make sense to crash i.e., throw an IllegalStateException? Would it be better if we were to return an empty NetworkStats?\nThere already seems to be a precedent for doing so in following places: \n- http://cs/aosp-master/frameworks/base/services/core/java/com/android/server/net/NetworkStatsService.java?l\u003d808\n- http://cs/aosp-master/frameworks/base/services/core/java/com/android/server/net/NetworkStatsService.java?l\u003d1705",
+      "range": {
+        "startLine": 1628,
+        "startChar": 12,
+        "endLine": 1628,
+        "endChar": 47
+      },
+      "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e6d63677_783a720b",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1640,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-06-24T14:31:26Z",
+      "side": 1,
+      "message": "It appears this is always TAG_ALL. Perhaps can be removed?",
+      "range": {
+        "startLine": 1640,
+        "startChar": 75,
+        "endLine": 1640,
+        "endChar": 84
+      },
+      "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
