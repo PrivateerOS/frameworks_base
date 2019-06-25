@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4a4e0aff_658594ee",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/HttpResponse.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-06-25T08:00:21Z",
+      "side": 1,
+      "message": "A stupid question. Can\u0027t these two methods be wrote to below style? It should be simpler.\n\noverride fun createFromParcel(source: Parcel): HttpResponse \u003d HttpResponse(source)\n\noverride fun newArray(size: Int): Array\u003cHttpResponse?\u003e \u003d arrayOfNulls(size)",
+      "range": {
+        "startLine": 46,
+        "startChar": 8,
+        "endLine": 52,
+        "endChar": 9
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
