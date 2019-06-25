@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "94ba9292_7ee6f4d0",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 758,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2019-06-25T17:47:28Z",
+      "side": 1,
+      "message": "This is probably not needed anymore, now that we\u0027re not going through NetworkManager?\n\nIf this is needed, the below line (l.759) probably needs to be in a try/finally block for the restoring of the calling identity, otherwise we could end up with a security bug.",
+      "range": {
+        "startLine": 758,
+        "startChar": 34,
+        "endLine": 758,
+        "endChar": 54
+      },
+      "revId": "ea6c7836b8d35f18a575c53b10df00b3d5841ac7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ccc48a00_37a9fc45",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1220,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2019-06-25T17:47:28Z",
+      "side": 1,
+      "message": "Nit/bikeshed: Should this be getNetworkStatsSummaryDev() for consistency with the methods above (getNetworkStatsUidDetail() and getNetworkStatsXt())?\n\nFor me, read implies that the implementation of networks stats gathering is off disk (as opposed to get, which could be pulling from a cached push system).\n\nI don\u0027t have a strong opinion on this.",
+      "range": {
+        "startLine": 1220,
+        "startChar": 41,
+        "endLine": 1220,
+        "endChar": 67
+      },
+      "revId": "ea6c7836b8d35f18a575c53b10df00b3d5841ac7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
