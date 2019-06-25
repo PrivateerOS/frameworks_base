@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "094721c9_91358f19",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1628,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-25T08:03:36Z",
+      "side": 1,
+      "message": "If this sort of failure is already causing the system to crash, I\u0027d prefer to keep it that way. Crashes are a lot easier to detect and debug than random data corruption, and because this code has been in the field for a long time, we\u0027re can be reasonably sure this is not happening very often.",
+      "parentUuid": "ee696fdc_aa0fe0f6",
+      "range": {
+        "startLine": 1628,
+        "startChar": 12,
+        "endLine": 1628,
+        "endChar": 47
+      },
+      "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e6d63677_783a720b",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 3
@@ -59,6 +83,30 @@
       "writtenOn": "2019-06-25T05:40:04Z",
       "side": 1,
       "message": "If this is true then maybe we could remove a bunch of tag filtering code in native?\nhttps://cs.corp.google.com/aosp-master/frameworks/base/services/core/jni/com_android_server_net_NetworkStatsFactory.cpp?type\u003dcs\u0026q\u003dreadNetworkStatsDetail\u0026sq\u003dpackage:aosp-master\u0026g\u003d0\u0026l\u003d284",
+      "parentUuid": "e6d63677_783a720b",
+      "range": {
+        "startLine": 1640,
+        "startChar": 75,
+        "endLine": 1640,
+        "endChar": 84
+      },
+      "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ecd4512d_0fff67f1",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1640,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-25T08:03:36Z",
+      "side": 1,
+      "message": "It could, yes. I found it confusing that some methods take uid and interfaces, some take uid tag and interfaces, etc. I thought it would be clearer if they either took no arguments or all three arguments.",
       "parentUuid": "e6d63677_783a720b",
       "range": {
         "startLine": 1640,
