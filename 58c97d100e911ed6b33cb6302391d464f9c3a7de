@@ -120,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "aff740ba_df9f5a38",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1640,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-25T09:28:11Z",
+      "side": 1,
+      "message": "It doesn\u0027t seem that removing support for the limit tag would simplify the code that much. If so, perhaps it\u0027s best to keep it until we\u0027re sure that we don\u0027t need it.",
+      "parentUuid": "ecd4512d_0fff67f1",
+      "range": {
+        "startLine": 1640,
+        "startChar": 75,
+        "endLine": 1640,
+        "endChar": 84
+      },
+      "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6d386a4d_be9b2bea",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 3
@@ -131,6 +155,30 @@
       "writtenOn": "2019-06-25T05:40:04Z",
       "side": 1,
       "message": "Given that after this CL we only have this caller in NetworkStatsService to NMS.\nDo we want to deal with it?",
+      "range": {
+        "startLine": 1708,
+        "startChar": 19,
+        "endLine": 1708,
+        "endChar": 34
+      },
+      "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "40458e6a_40994236",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1708,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-25T09:28:11Z",
+      "side": 1,
+      "message": "I think that would be a good idea, but it\u0027s sort of beyond the scope of this patchset, which is to remove static accesses to NetworkStatsFactory. It\u0027s probably a good thing we should do before we define the APIs to mainline tethering.",
+      "parentUuid": "6d386a4d_be9b2bea",
       "range": {
         "startLine": 1708,
         "startChar": 19,
