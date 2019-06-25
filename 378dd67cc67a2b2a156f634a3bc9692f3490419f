@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "125bfad9_30716a60",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2019-06-25T01:48:11Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "0c0c9773_4854d058",
+      "range": {
+        "startLine": 19,
+        "startChar": 22,
+        "endLine": 19,
+        "endChar": 25
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "34e35b8e_1cd261f8",
         "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "87135ded_27eeb27c",
+        "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2019-06-25T01:48:11Z",
+      "side": 1,
+      "message": "You\u0027re right. Callers won\u0027t be expecting an exception from the constructor. Initialized in getNativeWakeLockStats() instead. This should be consistent with the current behavior.",
+      "parentUuid": "34e35b8e_1cd261f8",
+      "range": {
+        "startLine": 71,
+        "startChar": 31,
+        "endLine": 71,
+        "endChar": 48
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "e02e5891_8c62c138",
+        "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2019-06-25T01:48:11Z",
+      "side": 1,
+      "message": "Unecessary. Removed this check, as discussed offline.",
+      "parentUuid": "47a57dd4_34c283a1",
+      "range": {
+        "startLine": 170,
+        "startChar": 0,
+        "endLine": 170,
+        "endChar": 64
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "25a34a05_fca05fce",
         "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
         "patchSetId": 1
@@ -91,6 +163,30 @@
       "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0ea6ca5_f2769f72",
+        "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2019-06-25T01:48:11Z",
+      "side": 1,
+      "message": "Current behavior is that KernelWakelockStats expects this to be an int. It seems safe to assume that there won\u0027t be this many active instances of the same wakelock, since the locks are released when they go out of scope. Unless there is some rogue process intentionally trying to drain the user\u0027s battery.",
+      "parentUuid": "25a34a05_fca05fce",
+      "range": {
+        "startLine": 172,
+        "startChar": 43,
+        "endLine": 172,
+        "endChar": 46
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -137,6 +233,54 @@
       "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c2bf2e33_16d5a805",
+        "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2019-06-25T01:48:11Z",
+      "side": 1,
+      "message": "To be be consistent, readKernelWakeLockStats() does the same if it failed to read from /d/wakeup_sources or /proc/wakelcoks.",
+      "parentUuid": "6e0c9134_5208287b",
+      "range": {
+        "startLine": 180,
+        "startChar": 17,
+        "endLine": 180,
+        "endChar": 20
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "94ab28fc_b072d059",
+        "filename": "core/java/com/android/internal/os/KernelWakelockReader.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2019-06-25T01:48:11Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8e9c85ab_c31bf25b",
+      "range": {
+        "startLine": 180,
+        "startChar": 37,
+        "endLine": 180,
+        "endChar": 44
+      },
+      "revId": "378dd67cc67a2b2a156f634a3bc9692f3490419f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
