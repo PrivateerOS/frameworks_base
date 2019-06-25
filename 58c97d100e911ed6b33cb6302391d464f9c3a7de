@@ -45,6 +45,53 @@
       "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "27b50952_70ebe784",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1640,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-06-25T05:40:04Z",
+      "side": 1,
+      "message": "If this is true then maybe we could remove a bunch of tag filtering code in native?\nhttps://cs.corp.google.com/aosp-master/frameworks/base/services/core/jni/com_android_server_net_NetworkStatsFactory.cpp?type\u003dcs\u0026q\u003dreadNetworkStatsDetail\u0026sq\u003dpackage:aosp-master\u0026g\u003d0\u0026l\u003d284",
+      "parentUuid": "e6d63677_783a720b",
+      "range": {
+        "startLine": 1640,
+        "startChar": 75,
+        "endLine": 1640,
+        "endChar": 84
+      },
+      "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6d386a4d_be9b2bea",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1708,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-06-25T05:40:04Z",
+      "side": 1,
+      "message": "Given that after this CL we only have this caller in NetworkStatsService to NMS.\nDo we want to deal with it?",
+      "range": {
+        "startLine": 1708,
+        "startChar": 19,
+        "endLine": 1708,
+        "endChar": 34
+      },
+      "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
