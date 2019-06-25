@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "508d3b07_5cd75aa1",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1628,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-06-25T17:56:43Z",
+      "side": 1,
+      "message": "SGTM - I don\u0027t have a strong preference. Just wanted to see if this was something you considered. As for detection - an alternative that comes to mind is dropbox.",
+      "parentUuid": "094721c9_91358f19",
+      "range": {
+        "startLine": 1628,
+        "startChar": 12,
+        "endLine": 1628,
+        "endChar": 47
+      },
+      "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e6d63677_783a720b",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 3
@@ -144,6 +168,30 @@
     },
     {
       "key": {
+        "uuid": "5a5169d7_61765e8c",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1640,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-06-25T17:56:43Z",
+      "side": 1,
+      "message": "Definitely makes sense to keep the native code around. I think though param \u0027tag\u0027 could be removed from this method since its an invariant (not a big deal if you kept it; just would seem a bit cleaner).",
+      "parentUuid": "aff740ba_df9f5a38",
+      "range": {
+        "startLine": 1640,
+        "startChar": 75,
+        "endLine": 1640,
+        "endChar": 84
+      },
+      "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6d386a4d_be9b2bea",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 3
@@ -179,6 +227,30 @@
       "side": 1,
       "message": "I think that would be a good idea, but it\u0027s sort of beyond the scope of this patchset, which is to remove static accesses to NetworkStatsFactory. It\u0027s probably a good thing we should do before we define the APIs to mainline tethering.",
       "parentUuid": "6d386a4d_be9b2bea",
+      "range": {
+        "startLine": 1708,
+        "startChar": 19,
+        "endLine": 1708,
+        "endChar": 34
+      },
+      "revId": "58c97d100e911ed6b33cb6302391d464f9c3a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2265b918_b7d2da96",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1708,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-06-25T17:56:43Z",
+      "side": 1,
+      "message": "+1 - would be good to remove these calls (separate CL sounds good)",
+      "parentUuid": "40458e6a_40994236",
       "range": {
         "startLine": 1708,
         "startChar": 19,
