@@ -22,6 +22,30 @@
       "revId": "8f487893ddb4232e35bbfe34d06f016d32025cd5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "18a85e07_afeb0381",
+        "filename": "core/java/android/os/INetworkManagementService.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-26T10:29:17Z",
+      "side": 0,
+      "message": "I think a few years ago everything in the system server was AIDL just in case it needed to be accessed from a separate process. I think we later learned that that had downsides, and more recent code prefers local-only interfaces that directly talk to the service implementation classes themselves.",
+      "parentUuid": "38f7b770_f294b3b7",
+      "range": {
+        "startLine": 252,
+        "startChar": 17,
+        "endLine": 252,
+        "endChar": 42
+      },
+      "revId": "8f487893ddb4232e35bbfe34d06f016d32025cd5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

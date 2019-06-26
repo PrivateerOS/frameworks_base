@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "05bb5fd4_d2abf504",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 758,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-26T10:29:17Z",
+      "side": 1,
+      "message": "Oh dear. Removed.",
+      "parentUuid": "94ba9292_7ee6f4d0",
+      "range": {
+        "startLine": 758,
+        "startChar": 34,
+        "endLine": 758,
+        "endChar": 54
+      },
+      "revId": "ea6c7836b8d35f18a575c53b10df00b3d5841ac7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ccc48a00_37a9fc45",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 4
@@ -59,6 +83,30 @@
       "writtenOn": "2019-06-25T17:47:28Z",
       "side": 1,
       "message": "Nit/bikeshed: Should this be getNetworkStatsSummaryDev() for consistency with the methods above (getNetworkStatsUidDetail() and getNetworkStatsXt())?\n\nFor me, read implies that the implementation of networks stats gathering is off disk (as opposed to get, which could be pulling from a cached push system).\n\nI don\u0027t have a strong opinion on this.",
+      "range": {
+        "startLine": 1220,
+        "startChar": 41,
+        "endLine": 1220,
+        "endChar": 67
+      },
+      "revId": "ea6c7836b8d35f18a575c53b10df00b3d5841ac7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "43b3dd5b_d5d5d12e",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1220,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-26T10:29:17Z",
+      "side": 1,
+      "message": "I\u0027d prefer to leave as is. The idea is that the getXyz methods perform some computation or prep-work, but the readXyz methods just read directly from networkStatsFactory and do nothing else.",
+      "parentUuid": "ccc48a00_37a9fc45",
       "range": {
         "startLine": 1220,
         "startChar": 41,
