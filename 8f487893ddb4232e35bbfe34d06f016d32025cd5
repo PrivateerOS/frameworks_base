@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "38f7b770_f294b3b7",
+        "filename": "core/java/android/os/INetworkManagementService.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-26T01:28:53Z",
+      "side": 0,
+      "message": "Curious : why did we even have those AIDL methods if they were only used by a class in the same process ?",
+      "range": {
+        "startLine": 252,
+        "startChar": 17,
+        "endLine": 252,
+        "endChar": 42
+      },
+      "revId": "8f487893ddb4232e35bbfe34d06f016d32025cd5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
