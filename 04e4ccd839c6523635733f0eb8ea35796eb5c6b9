@@ -2,6 +2,305 @@
   "comments": [
     {
       "key": {
+        "uuid": "7b9c792c_0931b15a",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "@VisibleForTesting ?",
+      "range": {
+        "startLine": 117,
+        "startChar": 4,
+        "endLine": 117,
+        "endChar": 13
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b58e2d6_51620acd",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "While this is fine for now considering your usage, you may want to switch to TrackRecord for more expressive checks later",
+      "range": {
+        "startLine": 34,
+        "startChar": 33,
+        "endLine": 34,
+        "endChar": 40
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f64c051d_60ceb85d",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "Style guide says no prefix",
+      "range": {
+        "startLine": 34,
+        "startChar": 16,
+        "endLine": 34,
+        "endChar": 30
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "43a9f71e_1cbdf306",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "I think we wanted to get rid of this phrase because it\u0027s confusing ?",
+      "range": {
+        "startLine": 37,
+        "startChar": 57,
+        "endLine": 37,
+        "endChar": 71
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3aebb266_b3336b58",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "Use ?: return null on the previous line instead, or ?: fail(\"some error message more useful than NullPointerException\")",
+      "range": {
+        "startLine": 40,
+        "startChar": 74,
+        "endLine": 40,
+        "endChar": 76
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6e1e0251_3015aab0",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "\u0027base\u0027 ?",
+      "range": {
+        "startLine": 47,
+        "startChar": 7,
+        "endLine": 47,
+        "endChar": 9
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "20e23c99_8e1feb1d",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "As discussed offline : let\u0027s write a justification.\n\n\u0027lateinit\u0027 for mocks as they need to be reinitialized and it\u0027s definitely a bug that should crash to use one before it\u0027s initialized.",
+      "range": {
+        "startLine": 77,
+        "startChar": 12,
+        "endLine": 77,
+        "endChar": 20
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e72f37fd_78658530",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "Here too, style guide says no prefix",
+      "range": {
+        "startLine": 91,
+        "startChar": 25,
+        "endLine": 91,
+        "endChar": 40
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f5d6e794_bc1e2c37",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "Can you make this val by calling spy() directly on the thing ?",
+      "range": {
+        "startLine": 93,
+        "startChar": 12,
+        "endLine": 93,
+        "endChar": 15
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2c8ff631_0ea91e88",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "\u0027lateinit\u0027 for these two classes under test, as this member should point to a different instance for every test but should always be initialized before any use (and if not, the test should crash)",
+      "range": {
+        "startLine": 98,
+        "startChar": 12,
+        "endLine": 98,
+        "endChar": 20
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5488e9e9_454c99f5",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "\u0027lateinit\u0027 for this binder, as it needs to be asynchronously gotten, but must be initialized before any test code runs and any use of it before init should definitely crash.",
+      "range": {
+        "startLine": 103,
+        "startChar": 16,
+        "endLine": 103,
+        "endChar": 24
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2ae1f587_20cd90e8",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "Did you check this is crashing the test in the way you expect ? AIUI it\u0027s running on a random binder thread and the error you\u0027ll get from atest might be pretty cryptic.",
+      "range": {
+        "startLine": 110,
+        "startChar": 41,
+        "endLine": 110,
+        "endChar": 45
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fe8ee22b_a2321e1d",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "(not for this change but) this should really be a Dependencies object",
+      "range": {
+        "startLine": 135,
+        "startChar": 21,
+        "endLine": 135,
+        "endChar": 36
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e1a342ba_78dc311d",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
         "patchSetId": 2
@@ -48,6 +347,29 @@
     },
     {
       "key": {
+        "uuid": "a4ffd931_ccf8888f",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/HttpResponse.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "This has a (String, int), an int, a long and a String. Can\u0027t it be a stable parcelable ? Not feeling strongly, I\u0027m happy about the vals here",
+      "range": {
+        "startLine": 22,
+        "startChar": 11,
+        "endLine": 22,
+        "endChar": 23
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "4a4e0aff_658594ee",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/HttpResponse.kt",
         "patchSetId": 2
@@ -71,6 +393,75 @@
     },
     {
       "key": {
+        "uuid": "cd88b86d_11e55988",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "Maybe this can be a const val ?",
+      "range": {
+        "startLine": 48,
+        "startChar": 8,
+        "endLine": 48,
+        "endChar": 11
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "42346668_497c7845",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "As we spoke offline : let\u0027s simplify this by having the checks in a check phase, rather than in a mocking phase. Just give this what you need it to do with something like \"when\", and then have in order checks if you want to check the order.\n\nGenerally speaking, it sounds like this class would benefit to have a mockito-like interface. Maybe just what you need now, and we can add what we\u0027ll need as we go, but I mean as a general guideline.",
+      "range": {
+        "startLine": 56,
+        "startChar": 33,
+        "endLine": 56,
+        "endChar": 62
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7ede6a80_8608bdcd",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "This is going to return a different object every time getSystemService is called right ?",
+      "range": {
+        "startLine": 67,
+        "startChar": 17,
+        "endLine": 67,
+        "endChar": 42
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "56bcbd1a_d5c57286",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 2
@@ -87,6 +478,98 @@
         "startChar": 12,
         "endLine": 81,
         "endChar": 64
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fdb1ccf7_4cfbb98e",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "\u003d privateDnsBypassNetwork",
+      "range": {
+        "startLine": 95,
+        "startChar": 66,
+        "endLine": 95,
+        "endChar": 77
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f79db256_dc287fc7",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "Can we split this out of this class ? We have multiple files describing it, I think it\u0027s pretty difficult to understand that it\u0027s just an inner class in here.\n\nAlso I think this class needs heavy comments on what it is for and what it\u0027s meant to do. IIUC this is a channel to control a remote, instrumented network stack in an ad-hoc manner from the test process. It governs where it should be used, shapes what kind of API it needs to have, and therefore should be well explained.",
+      "range": {
+        "startLine": 117,
+        "startChar": 24,
+        "endLine": 117,
+        "endChar": 60
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be166151_621290e6",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "mHttpResponses.getOrPut(queueId) { ResponseQueue() }.add(response)",
+      "range": {
+        "startLine": 150,
+        "startChar": 16,
+        "endLine": 151,
+        "endChar": 55
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8a087b13_758d3cb2",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-28T08:09:13Z",
+      "side": 1,
+      "message": "That\u0027s a plural, \u0027criterion\u0027 is singular",
+      "range": {
+        "startLine": 157,
+        "startChar": 52,
+        "endLine": 157,
+        "endChar": 60
       },
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
