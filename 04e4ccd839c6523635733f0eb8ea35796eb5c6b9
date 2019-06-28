@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "fc0292fa_8d753351",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7b9c792c_0931b15a",
+      "range": {
+        "startLine": 117,
+        "startChar": 4,
+        "endLine": 117,
+        "endChar": 13
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8b58e2d6_51620acd",
         "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
         "patchSetId": 2
@@ -71,6 +95,54 @@
     },
     {
       "key": {
+        "uuid": "8d6eb86d_ace49b99",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f64c051d_60ceb85d",
+      "range": {
+        "startLine": 34,
+        "startChar": 16,
+        "endLine": 34,
+        "endChar": 30
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8ecdebb8_df334c15",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Added TODO so it\u0027s considered when more checks are added here",
+      "parentUuid": "8b58e2d6_51620acd",
+      "range": {
+        "startLine": 34,
+        "startChar": 33,
+        "endLine": 34,
+        "endChar": 40
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "43a9f71e_1cbdf306",
         "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
         "patchSetId": 2
@@ -91,6 +163,30 @@
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1afad759_c14174e1",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Bad habits die hard :(\nDone",
+      "parentUuid": "43a9f71e_1cbdf306",
+      "range": {
+        "startLine": 37,
+        "startChar": 57,
+        "endLine": 37,
+        "endChar": 71
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "f08b8c2b_510c366e",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3aebb266_b3336b58",
+      "range": {
+        "startLine": 40,
+        "startChar": 74,
+        "endLine": 40,
+        "endChar": 76
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6e1e0251_3015aab0",
         "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
         "patchSetId": 2
@@ -137,6 +257,30 @@
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b8442886_d757de71",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6e1e0251_3015aab0",
+      "range": {
+        "startLine": 47,
+        "startChar": 7,
+        "endLine": 47,
+        "endChar": 9
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "1bdaa27b_5b2d3335",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "20e23c99_8e1feb1d",
+      "range": {
+        "startLine": 77,
+        "startChar": 12,
+        "endLine": 77,
+        "endChar": 20
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e72f37fd_78658530",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
         "patchSetId": 2
@@ -183,6 +351,30 @@
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f534a607_c43079c3",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e72f37fd_78658530",
+      "range": {
+        "startLine": 91,
+        "startChar": 25,
+        "endLine": 91,
+        "endChar": 40
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "20ad4fec_7dd0236a",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done in setUp to make sure state is cleared in TestNetworkStackClient (it tracks some callbacks)",
+      "parentUuid": "f5d6e794_bc1e2c37",
+      "range": {
+        "startLine": 93,
+        "startChar": 12,
+        "endLine": 93,
+        "endChar": 15
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2c8ff631_0ea91e88",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
         "patchSetId": 2
@@ -232,6 +448,30 @@
     },
     {
       "key": {
+        "uuid": "1996cd54_a0cb21b1",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c8ff631_0ea91e88",
+      "range": {
+        "startLine": 98,
+        "startChar": 12,
+        "endLine": 98,
+        "endChar": 20
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5488e9e9_454c99f5",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
         "patchSetId": 2
@@ -252,6 +492,30 @@
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d2129a34_55e86307",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5488e9e9_454c99f5",
+      "range": {
+        "startLine": 103,
+        "startChar": 16,
+        "endLine": 103,
+        "endChar": 24
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -301,6 +565,30 @@
     },
     {
       "key": {
+        "uuid": "bc4c1fdb_394f7c29",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fe8ee22b_a2321e1d",
+      "range": {
+        "startLine": 135,
+        "startChar": 21,
+        "endLine": 135,
+        "endChar": 36
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e1a342ba_78dc311d",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
         "patchSetId": 2
@@ -321,6 +609,30 @@
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5fa1e8c_1c24c7e8",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e1a342ba_78dc311d",
+      "range": {
+        "startLine": 177,
+        "startChar": 17,
+        "endLine": 177,
+        "endChar": 56
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -347,6 +659,30 @@
     },
     {
       "key": {
+        "uuid": "69947810_39957f61",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Wow big miss, so this test was not testing anything - thanks for catching !\nVerified that the network is validated and the test passes",
+      "parentUuid": "af8ba632_98c9e1ff",
+      "range": {
+        "startLine": 195,
+        "startChar": 4,
+        "endLine": 195,
+        "endChar": 5
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a4ffd931_ccf8888f",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/HttpResponse.kt",
         "patchSetId": 2
@@ -367,6 +703,30 @@
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1adc087b_81ca4e89",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/HttpResponse.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "I went back and forth between the two, but eventually noticed that we only use mBypassPrivateDnsNetwork for the HTTP requests (as you noted earlier), so RequestInfo is not really necessary - replaced with the URL String.\nWith that, I prefer keeping the data class as it\u0027s simple and more robust",
+      "parentUuid": "a4ffd931_ccf8888f",
+      "range": {
+        "startLine": 22,
+        "startChar": 11,
+        "endLine": 22,
+        "endChar": 23
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -393,6 +753,30 @@
     },
     {
       "key": {
+        "uuid": "cbd0eceb_6b2afdac",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/HttpResponse.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4a4e0aff_658594ee",
+      "range": {
+        "startLine": 46,
+        "startChar": 8,
+        "endLine": 52,
+        "endChar": 9
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd88b86d_11e55988",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 2
@@ -413,6 +797,30 @@
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c39349ae_abde883e",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Apparently no, looks like ::class.qualifiedName can\u0027t be in a const",
+      "parentUuid": "cd88b86d_11e55988",
+      "range": {
+        "startLine": 48,
+        "startChar": 8,
+        "endLine": 48,
+        "endChar": 11
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -439,6 +847,30 @@
     },
     {
       "key": {
+        "uuid": "0e6111ba_e95a2631",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "42346668_497c7845",
+      "range": {
+        "startLine": 56,
+        "startChar": 33,
+        "endLine": 56,
+        "endChar": 62
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7ede6a80_8608bdcd",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 2
@@ -459,6 +891,30 @@
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "29ac19d1_ceecdd12",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "No, mock() is only called once here so only one object is created",
+      "parentUuid": "7ede6a80_8608bdcd",
+      "range": {
+        "startLine": 67,
+        "startChar": 17,
+        "endLine": 67,
+        "endChar": 42
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -485,6 +941,30 @@
     },
     {
       "key": {
+        "uuid": "2965d384_005c4710",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Retried running the test after my last edits, and it passes for me, returning the expected responseCode below",
+      "parentUuid": "56bcbd1a_d5c57286",
+      "range": {
+        "startLine": 81,
+        "startChar": 12,
+        "endLine": 81,
+        "endChar": 64
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fdb1ccf7_4cfbb98e",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 2
@@ -505,6 +985,30 @@
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "43312f52_07d2695e",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fdb1ccf7_4cfbb98e",
+      "range": {
+        "startLine": 95,
+        "startChar": 66,
+        "endLine": 95,
+        "endChar": 77
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -531,6 +1035,30 @@
     },
     {
       "key": {
+        "uuid": "f08dce9a_9e5c20aa",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f79db256_dc287fc7",
+      "range": {
+        "startLine": 117,
+        "startChar": 24,
+        "endLine": 117,
+        "endChar": 60
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "be166151_621290e6",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 2
@@ -554,6 +1082,30 @@
     },
     {
       "key": {
+        "uuid": "27096b94_36fd48bc",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Removed this code",
+      "parentUuid": "be166151_621290e6",
+      "range": {
+        "startLine": 150,
+        "startChar": 16,
+        "endLine": 151,
+        "endChar": 55
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8a087b13_758d3cb2",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 2
@@ -574,6 +1126,30 @@
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3bc8cc0f_2ebc040d",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 1,
+      "message": "Removed this code",
+      "parentUuid": "8a087b13_758d3cb2",
+      "range": {
+        "startLine": 157,
+        "startChar": 52,
+        "endLine": 157,
+        "endChar": 60
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

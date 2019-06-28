@@ -22,6 +22,30 @@
       "revId": "0926406dd628c661a2ebd3e39ea0e5ad3f0ad513",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "14f80560_64fe027a",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-06-28T13:08:37Z",
+      "side": 0,
+      "message": "A PID check is done in NetworkStackService so I think this is obsolete now.",
+      "parentUuid": "1204ede5_0805d3ab",
+      "range": {
+        "startLine": 489,
+        "startChar": 9,
+        "endLine": 489,
+        "endChar": 27
+      },
+      "revId": "0926406dd628c661a2ebd3e39ea0e5ad3f0ad513",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
