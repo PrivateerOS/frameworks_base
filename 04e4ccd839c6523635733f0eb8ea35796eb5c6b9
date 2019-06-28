@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "e1a342ba_78dc311d",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-06-28T02:43:43Z",
+      "side": 1,
+      "message": "This is non requestable capability.",
+      "range": {
+        "startLine": 177,
+        "startChar": 17,
+        "endLine": 177,
+        "endChar": 56
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "af8ba632_98c9e1ff",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-06-28T02:43:43Z",
+      "side": 1,
+      "message": "Actually, in my local test, validation doesn\u0027t finish by stucking in TestNetwork#openConnection. Maybe add a check to ensure na has completed the validation and has NET_CAPABILITY_VALIDATED capability.",
+      "range": {
+        "startLine": 195,
+        "startChar": 4,
+        "endLine": 195,
+        "endChar": 5
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "4a4e0aff_658594ee",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/HttpResponse.kt",
         "patchSetId": 2
@@ -18,6 +64,29 @@
         "startChar": 8,
         "endLine": 52,
         "endChar": 9
+      },
+      "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "56bcbd1a_d5c57286",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-06-28T02:43:43Z",
+      "side": 1,
+      "message": "I have run FrameworksNetIntegrationTests locally and found openConnection() would stuck here by unknown reason. Seems HttpURLConnection is not mockable. However, I tried to spy HttpURLConnection but it got same result either. Only creating a real HttpURLConnection object can let openConnection() keeps going.",
+      "range": {
+        "startLine": 81,
+        "startChar": 12,
+        "endLine": 81,
+        "endChar": 64
       },
       "revId": "04e4ccd839c6523635733f0eb8ea35796eb5c6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
