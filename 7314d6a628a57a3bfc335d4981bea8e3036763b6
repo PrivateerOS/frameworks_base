@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d334b180_67df6d37",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-01T03:31:03Z",
+      "side": 1,
+      "message": "Not possible now",
+      "range": {
+        "startLine": 42,
+        "startChar": 73,
+        "endLine": 42,
+        "endChar": 76
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b9c15a19_2612b78e",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-01T03:31:03Z",
+      "side": 1,
+      "message": "What does the error look like ? Is it reasonably readable ?",
+      "range": {
+        "startLine": 120,
+        "startChar": 41,
+        "endLine": 120,
+        "endChar": 45
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f96cf120_e525c807",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-01T03:31:03Z",
+      "side": 1,
+      "message": "The fact that you have to synchronize this on httpResponses is kind of a code smell ; you should probably use a concurrent data structure instead. Here again, I think TrackRecord is the right structure for you : it remembers the stuff, lets you keep a mark in clearAllState (or expose methods for the client to know about it), and it\u0027s already concurrent ; it\u0027s exactly what you need.",
+      "range": {
+        "startLine": 31,
+        "startChar": 34,
+        "endLine": 31,
+        "endChar": 43
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "98f64d46_6341d128",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-01T03:31:03Z",
+      "side": 1,
+      "message": "is ?",
+      "range": {
+        "startLine": 34,
+        "startChar": 35,
+        "endLine": 34,
+        "endChar": 40
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "807fea66_79a92025",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-01T03:31:03Z",
+      "side": 1,
+      "message": "You never remove anything from httpResponses. To get the behavior you have here, httpResponses should just be a ConcurrentHashMap.\n\nBut I think this does not implement the behavior you want ; IIRC when we spoke offline you wanted to be able to enqueue multiple responses for a given request URL, in which case you keep the ArrayList but you have to remove the object you found.",
+      "range": {
+        "startLine": 41,
+        "startChar": 26,
+        "endLine": 41,
+        "endChar": 37
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "21b760c2_966e96a1",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-01T03:31:03Z",
+      "side": 1,
+      "message": "Optional (only if you find that more readable) :\n\n  ...onBind(...) \u003d if (INSTRUMENTATION_ACTION \u003d\u003d intent.action) {\n    instrumentationConnector.asBinder()\n  } else {\n    TestNetworkStackConnector(makeTestContext())\n  }",
+      "range": {
+        "startLine": 51,
+        "startChar": 50,
+        "endLine": 51,
+        "endChar": 51
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6e297aa3_35564c97",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-01T03:31:03Z",
+      "side": 1,
+      "message": "Optional (only if you find that more readable :\n\n  ...makeTestContext() \u003d spy(applicationContext).also {\n    doReturn(...)\n  }",
+      "range": {
+        "startLine": 58,
+        "startChar": 43,
+        "endLine": 58,
+        "endChar": 44
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
