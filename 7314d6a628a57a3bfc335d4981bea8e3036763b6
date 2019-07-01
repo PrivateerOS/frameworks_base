@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3081b9e9_20c34b6e",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-01T10:36:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d334b180_67df6d37",
+      "range": {
+        "startLine": 42,
+        "startChar": 73,
+        "endLine": 42,
+        "endChar": 76
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b9c15a19_2612b78e",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
         "patchSetId": 3
@@ -45,6 +69,30 @@
       "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9da5826a_9e8ed30c",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-01T10:36:28Z",
+      "side": 1,
+      "message": "The top-level message is not great but the fail message is here with the stacktrace, so I think it\u0027s acceptable\n\nSTACKTRACE:\nTest failed to run to completion. Reason: \u0027Instrumentation run failed due to \u0027Process crashed.\u0027\u0027. Check device logcat for details\nCrash Message:Error binding to NetworkStack instrumentation\njava.lang.AssertionError: Error binding to NetworkStack instrumentation\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat kotlin.test.junit.JUnitAsserter.fail(JUnitSupport.kt:56)\n\tat kotlin.test.AssertionsKt__AssertionsKt.fail(Assertions.kt:92)\n\tat kotlin.test.AssertionsKt.fail(Unknown Source:1)\n\tat com.android.server.net.integrationtests.ConnectivityServiceIntegrationTest$Companion$InstrumentationServiceConnection.onServiceConnected(ConnectivityServiceIntegrationTest.kt:122)\n\tat android.app.LoadedApk$ServiceDispatcher.doConnected(LoadedApk.java:1889)\n\tat android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1921)\n\tat android.os.Handler.handleCallback(Handler.java:880)\n\tat android.os.Handler.dispatchMessage(Handler.java:100)\n\tat android.os.Looper.loop(Looper.java:198)\n\tat android.app.ActivityThread.main(ActivityThread.java:6756)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:495)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:949)",
+      "parentUuid": "b9c15a19_2612b78e",
+      "range": {
+        "startLine": 120,
+        "startChar": 41,
+        "endLine": 120,
+        "endChar": 45
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "448b381f_bcc96372",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-01T10:36:28Z",
+      "side": 1,
+      "message": "As per in-person discussion, switched to Collections.synchronizedList because there is no .clear() on the TrackRecord (although a ReadHead would work too if taking a mark instead of clearing contents every time).\nI noticed that synchronizedList doesn\u0027t protect iterating though, so had to leave synchronized blocks just at those locations.\n\nI looked at adding clear() to TrackRecord as an alternative but this would break newReadHead, poll, and iterator as they all assume that the collection is add-only - so I gave up on that.\nLet me know if you prefer the ReadHead solution instead.",
+      "parentUuid": "f96cf120_e525c807",
+      "range": {
+        "startLine": 31,
+        "startChar": 34,
+        "endLine": 31,
+        "endChar": 43
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "98f64d46_6341d128",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
         "patchSetId": 3
@@ -91,6 +163,30 @@
       "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "04b53caf_cb808e36",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-01T10:36:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "98f64d46_6341d128",
+      "range": {
+        "startLine": 34,
+        "startChar": 35,
+        "endLine": 34,
+        "endChar": 40
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "287cc092_da3f800b",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-01T10:36:28Z",
+      "side": 1,
+      "message": "Switched to the behavior that allows queuing multiple different responses for the same URL.",
+      "parentUuid": "807fea66_79a92025",
+      "range": {
+        "startLine": 41,
+        "startChar": 26,
+        "endLine": 41,
+        "endChar": 37
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "21b760c2_966e96a1",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 3
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "a4313c60_4ae048fd",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-01T10:36:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "21b760c2_966e96a1",
+      "range": {
+        "startLine": 51,
+        "startChar": 50,
+        "endLine": 51,
+        "endChar": 51
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6e297aa3_35564c97",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 3
@@ -160,6 +304,30 @@
       "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "01a06e69_4c684ac2",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-01T10:36:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6e297aa3_35564c97",
+      "range": {
+        "startLine": 58,
+        "startChar": 43,
+        "endLine": 58,
+        "endChar": 44
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
