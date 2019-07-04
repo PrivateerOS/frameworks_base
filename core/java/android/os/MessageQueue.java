@@ -50,9 +50,8 @@ public final class MessageQueue {
     @SuppressWarnings("unused")
     private long mPtr; // used by native code
 
-    @UnsupportedAppUsage
     Message mMessages;
-    @UnsupportedAppUsage
+    @UnsupportedAppUsage(publicAlternatives  = "{@code foo}")
     private final ArrayList<IdleHandler> mIdleHandlers = new ArrayList<IdleHandler>();
     private SparseArray<FileDescriptorRecord> mFileDescriptorRecords;
     private IdleHandler[] mPendingIdleHandlers;
