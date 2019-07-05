@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e44f4337_7fed392d",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2756,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-07-05T05:45:18Z",
+      "side": 1,
+      "message": "Define TYPE_NCM and start ncm tethering by startTethering(TYPE_NCM) ??",
+      "range": {
+        "startLine": 2756,
+        "startChar": 15,
+        "endLine": 2756,
+        "endChar": 30
+      },
+      "revId": "28443ec6f8c931418111fb8aa9276c481215eb85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "167f3b07_e2edd544",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 566,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-07-05T05:45:18Z",
+      "side": 1,
+      "message": "It seems ncm is local only ?? If yes, it should be added into localOnlyList at line.562",
+      "range": {
+        "startLine": 566,
+        "startChar": 25,
+        "endLine": 566,
+        "endChar": 52
+      },
+      "revId": "28443ec6f8c931418111fb8aa9276c481215eb85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "33b1d17b_abea36be",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 971,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-07-05T05:45:18Z",
+      "side": 1,
+      "message": "Since setNcmTethering and setUsbTethering is similar and they all just use UsbManager. We can combine tem to one function ex: private int setNcmTethering(boolean enable, int type).",
+      "range": {
+        "startLine": 971,
+        "startChar": 15,
+        "endLine": 971,
+        "endChar": 30
+      },
+      "revId": "28443ec6f8c931418111fb8aa9276c481215eb85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "73b68be8_3f1d0aa8",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1179,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-07-05T05:45:18Z",
+      "side": 1,
+      "message": "You can reference upstreamWanted() related code which is currently use for local only hotspot to  skip forwarding.",
+      "range": {
+        "startLine": 1179,
+        "startChar": 20,
+        "endLine": 1179,
+        "endChar": 61
+      },
+      "revId": "28443ec6f8c931418111fb8aa9276c481215eb85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
