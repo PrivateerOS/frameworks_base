@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "46abe2ea_9aa8162d",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-08T04:36:11Z",
+      "side": 1,
+      "message": "Maybe you need to reword this now that there is no such context in this method",
+      "range": {
+        "startLine": 528,
+        "startChar": 12,
+        "endLine": 528,
+        "endChar": 87
+      },
+      "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fc728493_dc6ee66b",
+        "filename": "tests/net/integration/AndroidManifest.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-08T04:36:11Z",
+      "side": 1,
+      "message": "Can you have a comment to explain where this node comes from and why it needs to be removed here",
+      "range": {
+        "startLine": 30,
+        "startChar": 83,
+        "endLine": 30,
+        "endChar": 89
+      },
+      "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9d760c76_7c89650a",
+        "filename": "tests/net/integration/AndroidManifest.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-08T04:36:11Z",
+      "side": 1,
+      "message": "I don\u0027t know what the condoned style is for attributes in our code but I observe this file is new and written with two different styles (one with the first attribute immediately after the tag and the others aligned like here, another with a new line before the first attribute and a 4-space continuation indent like in l.47)",
+      "range": {
+        "startLine": 40,
+        "startChar": 17,
+        "endLine": 40,
+        "endChar": 30
+      },
+      "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60eb29e0_32105361",
+        "filename": "tests/net/integration/res/values/config.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-08T04:36:11Z",
+      "side": 1,
+      "message": "Do you actually need to override this ? Why ?",
+      "range": {
+        "startLine": 6,
+        "startChar": 60,
+        "endLine": 6,
+        "endChar": 65
+      },
+      "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "92c5b788_78fc5fff",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 4
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-08T04:36:11Z",
+      "side": 1,
+      "message": "Looks like you uploaded your local test for the error message",
+      "range": {
+        "startLine": 121,
+        "startChar": 20,
+        "endLine": 121,
+        "endChar": 21
+      },
+      "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "e9ffd9ed_577e5cee",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-08T04:36:11Z",
+      "side": 1,
+      "message": "Ah, that\u0027s fine. Thanks.",
+      "parentUuid": "9da5826a_9e8ed30c",
+      "range": {
+        "startLine": 120,
+        "startChar": 41,
+        "endLine": 120,
+        "endChar": 45
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f96cf120_e525c807",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
         "patchSetId": 3
@@ -140,6 +164,30 @@
       "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7b751384_43f3ce38",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-08T04:36:11Z",
+      "side": 1,
+      "message": "I don\u0027t think your suggested solution works ; you\u0027re synchronizing on the object as if that\u0027s what the synchronizedList is synchronizing on, but of course that\u0027s not what it\u0027s doing (it would be a terrible break of encapsulation, so of course it\u0027s not doing that). So the clear() or the add() going at the same time as the iteration would break it. Indeed, you certainly can have clear() in l.52 happening between l.40 and 43, with a nice OOB in 43.\n\nI don\u0027t think any more that TrackRecord is what you want here because on top of what we\u0027ve discussed offline, now that you have the remove in l.43 and it\u0027s fundamental to what you\u0027re trying to accomplish. You do need to keep a list of requests, but to serve the first that matches SOME url even if you\u0027ve already served a request for some other url that happened to have been enqueued later. That\u0027s very messy to implement with TrackRecord, which bakes in the assumption of linearity, which makes it not-what-you-want here.\n\nWhat about something like the following scheme ?\n\nprivate val httpResponses \u003d Collections.synchronizedMap(MutableHashMap\u003cString, LinkedList\u003cHttpResponse\u003e\u003e()).withDefault { Collections.synchronizedList(LinkedList\u003cHttpResponse\u003e()) }\nprivate val httpRequestUrls \u003d Collections.synchronizedList(ArrayList\u003cString\u003e())\n\nfun processRequest(url: URL): HttpResponse {\n  httpRequestUrls.add(url)\n  return httpResponses.get(url).removeFirst()\n}\n\nfun addHttpResponse(response: HttpResponse) \u003d httpResponses.get(response.requestUrl).add(response)",
+      "parentUuid": "448b381f_bcc96372",
+      "range": {
+        "startLine": 31,
+        "startChar": 34,
+        "endLine": 31,
+        "endChar": 43
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     },
     {
       "key": {
