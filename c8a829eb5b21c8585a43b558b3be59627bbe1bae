@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "be0bda99_de6d345f",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-09T10:27:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "46abe2ea_9aa8162d",
+      "range": {
+        "startLine": 528,
+        "startChar": 12,
+        "endLine": 528,
+        "endChar": 87
+      },
+      "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc728493_dc6ee66b",
         "filename": "tests/net/integration/AndroidManifest.xml",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e647ae17_f8b355db",
+        "filename": "tests/net/integration/AndroidManifest.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-09T10:27:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc728493_dc6ee66b",
+      "range": {
+        "startLine": 30,
+        "startChar": 83,
+        "endLine": 30,
+        "endChar": 89
+      },
+      "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "d1aca208_63096161",
+        "filename": "tests/net/integration/AndroidManifest.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-09T10:27:52Z",
+      "side": 1,
+      "message": "Good point; I think having the android:name on the same line as the opening tag looks better, so changed to this style on L47.",
+      "parentUuid": "9d760c76_7c89650a",
+      "range": {
+        "startLine": 40,
+        "startChar": 17,
+        "endLine": 40,
+        "endChar": 30
+      },
+      "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "60eb29e0_32105361",
         "filename": "tests/net/integration/res/values/config.xml",
         "patchSetId": 4
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "4e678e3b_e21adcce",
+        "filename": "tests/net/integration/res/values/config.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-09T10:27:52Z",
+      "side": 1,
+      "message": "The device could have DeviceConfig flags, which could mess up with the test results, so I\u0027m overriding these settings to get a clean state.\nThis particular flag is probably fine for now, but I\u0027m overriding all settings for future-proofness.",
+      "parentUuid": "60eb29e0_32105361",
+      "range": {
+        "startLine": 6,
+        "startChar": 60,
+        "endLine": 6,
+        "endChar": 65
+      },
+      "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "92c5b788_78fc5fff",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
         "patchSetId": 4
@@ -114,6 +210,30 @@
       "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce79611c_ccf1c6f0",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 4
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-09T10:27:52Z",
+      "side": 1,
+      "message": "oops...",
+      "parentUuid": "92c5b788_78fc5fff",
+      "range": {
+        "startLine": 121,
+        "startChar": 20,
+        "endLine": 121,
+        "endChar": 21
+      },
+      "revId": "c8a829eb5b21c8585a43b558b3be59627bbe1bae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

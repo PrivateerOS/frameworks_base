@@ -191,6 +191,30 @@
     },
     {
       "key": {
+        "uuid": "67b9efb1_661d1a00",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-09T10:27:52Z",
+      "side": 1,
+      "message": "Actually that\u0027s what it\u0027s doing (SynchronizedList extends SynchronizedCollection, which sets \"mutex \u003d this\"), and it even recommends synchronizing on the returned instance for iterating in the javadoc:\n\n\"\nIt is imperative that the user manually synchronize on the returned list when iterating over it:\n\n  List list \u003d Collections.synchronizedList(new ArrayList());\n      ...\n  synchronized (list) {\n      Iterator i \u003d list.iterator(); // Must be in synchronized block\n      while (i.hasNext())\n          foo(i.next());\n  }\n\"\n\nYes, it\u0027s a terrible break of encapsulation; I\u0027m also surprised I didn\u0027t write a better comment to explain I\u0027m using that documented behavior. In any case your solution is much cleaner so switched to that, with 2 variations:\n - had to use ConcurrentLinkedQueue since .synchronizedList returns a List that doesn\u0027t have a removeFirst())\n - I was enthusiastic about withDefault (good to know !), but turns out it did not put the value back in the map when it returns it, so I went for computeIfAbsent at the call site instead.",
+      "parentUuid": "7b751384_43f3ce38",
+      "range": {
+        "startLine": 31,
+        "startChar": 34,
+        "endLine": 31,
+        "endChar": 43
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "98f64d46_6341d128",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
         "patchSetId": 3
