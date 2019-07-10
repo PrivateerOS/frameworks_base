@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1ce8ba27_5a5b86c4",
+        "filename": "tests/net/integration/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-07-10T06:31:03Z",
+      "side": 1,
+      "message": "I can\u0027t mock final class in the test although bp file has included this static_libs. Because frameworks-net-integration-testutils included static_libs \"mockito-target-minus-junit4\" and that static_libs seems conflict with this. In fact, frameworks-net-integration-testutils doesn\u0027t require \"mockito-target-minus-junit4\", I have tried to remove that static_libs and still can build pass. After removed that static_libs, I can mock final class as well. So please remove \"mockito-target-minus-junit4\" in previous commit.",
+      "range": {
+        "startLine": 33,
+        "startChar": 8,
+        "endLine": 33,
+        "endChar": 47
+      },
+      "revId": "0887eaff9a51fd25ed8943a74567f5a0e02bb650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be61d69b_e10a59e9",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 5
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-07-10T06:31:03Z",
+      "side": 1,
+      "message": "more?",
+      "range": {
+        "startLine": 34,
+        "startChar": 51,
+        "endLine": 34,
+        "endChar": 54
+      },
+      "revId": "0887eaff9a51fd25ed8943a74567f5a0e02bb650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
