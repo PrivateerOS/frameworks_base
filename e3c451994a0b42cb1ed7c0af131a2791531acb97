@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a89bba64_b7de0a62",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/SmsMessage.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 946,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2019-07-10T21:41:46Z",
+      "side": 1,
+      "message": "Does this really need to be a completely new function? Can getSubmitPdu() or createPdu() be reused?",
+      "revId": "e3c451994a0b42cb1ed7c0af131a2791531acb97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9992f9b6_f32f1340",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/SmsMessage.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1558,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2019-07-10T21:41:46Z",
+      "side": 1,
+      "message": "Same here. Can getSubmitPdu be reused with modifications to avoid code duplication?",
+      "revId": "e3c451994a0b42cb1ed7c0af131a2791531acb97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
