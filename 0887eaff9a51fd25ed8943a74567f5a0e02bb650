@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e46c6239_d760a320",
+        "filename": "tests/net/integration/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-11T10:15:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1ce8ba27_5a5b86c4",
+      "range": {
+        "startLine": 33,
+        "startChar": 8,
+        "endLine": 33,
+        "endChar": 47
+      },
+      "revId": "0887eaff9a51fd25ed8943a74567f5a0e02bb650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "be61d69b_e10a59e9",
         "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
         "patchSetId": 5
@@ -45,6 +69,30 @@
       "revId": "0887eaff9a51fd25ed8943a74567f5a0e02bb650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e06cab99_40baf2ab",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 5
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-11T10:15:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be61d69b_e10a59e9",
+      "range": {
+        "startLine": 34,
+        "startChar": 51,
+        "endLine": 34,
+        "endChar": 54
+      },
+      "revId": "0887eaff9a51fd25ed8943a74567f5a0e02bb650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
