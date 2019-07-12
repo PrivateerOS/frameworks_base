@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a8adb406_1b0de638",
+        "filename": "telephony/java/android/telephony/PhoneNumberUtils.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2019-07-12T07:32:07Z",
+      "side": 1,
+      "message": "Could you 1) add @TestApi to this and the next one 2) run \"m update-api\", which should update current-test.txt (or something like that) and 3) add that to this CL? That\u0027s the formal way to access hidden APIs from CTS.",
+      "revId": "d07dbf07f3dfc190658721747db4f63f78b1b0bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
