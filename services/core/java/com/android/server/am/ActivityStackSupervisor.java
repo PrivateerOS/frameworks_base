@@ -594,7 +594,7 @@ public class ActivityStackSupervisor extends ConfigurationContainer implements D
 
         void sendErrorResult(String message) {
             try {
-                if (callerApp.thread != null) {
+                if (callerApp != null && callerApp.thread != null) {
                     callerApp.thread.scheduleCrash(message);
                 }
             } catch (RemoteException e) {
