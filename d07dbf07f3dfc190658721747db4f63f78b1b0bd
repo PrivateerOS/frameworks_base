@@ -16,6 +16,24 @@
       "revId": "d07dbf07f3dfc190658721747db4f63f78b1b0bd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e253925e_78aecc95",
+        "filename": "telephony/java/android/telephony/PhoneNumberUtils.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1121603
+      },
+      "writtenOn": "2019-07-12T07:54:59Z",
+      "side": 1,
+      "message": "Ok. I wlll replace @VisibleForTesting with @TestApi next week.",
+      "parentUuid": "a8adb406_1b0de638",
+      "revId": "d07dbf07f3dfc190658721747db4f63f78b1b0bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
