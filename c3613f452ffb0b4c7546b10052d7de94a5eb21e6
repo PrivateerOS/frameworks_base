@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b5ffd9b0_51df4d61",
+        "filename": "tools/preload2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2019-07-12T16:44:35Z",
+      "side": 1,
+      "message": "Should technically go inside in front of ddmlib-prebuilt. But let\u0027s ignore.",
+      "range": {
+        "startLine": 20,
+        "startChar": 4,
+        "endLine": 20,
+        "endChar": 52
+      },
+      "revId": "c3613f452ffb0b4c7546b10052d7de94a5eb21e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
