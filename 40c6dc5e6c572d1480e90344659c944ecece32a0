@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bad5a10e_73d2d418",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 883,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-07-15T09:24:50Z",
+      "side": 0,
+      "message": "Can you add a comment here explaining that there is no need to adjust traffic in the base interface, since that is dropped by the rules in the clat_raw_PREROUTING chain inbound, and not counted outbound due to...?",
+      "range": {
+        "startLine": 883,
+        "startChar": 79,
+        "endLine": 883,
+        "endChar": 80
+      },
+      "revId": "40c6dc5e6c572d1480e90344659c944ecece32a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
