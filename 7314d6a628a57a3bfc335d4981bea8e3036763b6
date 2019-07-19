@@ -215,6 +215,30 @@
     },
     {
       "key": {
+        "uuid": "b44023fc_b8a5ad8a",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-07-19T08:10:05Z",
+      "side": 1,
+      "message": "What about something like\n\n.withDefault { key -\u003e getOrPut(Collections.synchronizedList(LinkedList\u003cHttpResponse\u003e())) }",
+      "parentUuid": "67b9efb1_661d1a00",
+      "range": {
+        "startLine": 31,
+        "startChar": 34,
+        "endLine": 31,
+        "endChar": 43
+      },
+      "revId": "7314d6a628a57a3bfc335d4981bea8e3036763b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "98f64d46_6341d128",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
         "patchSetId": 3
