@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ac104cfb_d2916bc3",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2168,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "Makes sense - changed to \"initialize remaining components\".",
+      "parentUuid": "bea6f2cf_7e634091",
+      "range": {
+        "startLine": 2168,
+        "startChar": 67,
+        "endLine": 2168,
+        "endChar": 86
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e5686e22_ab245ee0",
         "filename": "services/net/java/android/net/NetworkStackClient.java",
         "patchSetId": 9
@@ -45,6 +69,30 @@
       "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52d25ed2_9391b8b5",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "Added a comment pointing to PermissionUtil.\nFor the phone process, this was originally added to let phone use IpMemoryStore, but then removed in PermissionUtil as it was not done in Q. Removing from here as it\u0027s unclear when phone may start using IpMemoryStore.",
+      "parentUuid": "e5686e22_ab245ee0",
+      "range": {
+        "startLine": 527,
+        "startChar": 16,
+        "endLine": 527,
+        "endChar": 70
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "9dd22830_17f8d7d3",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d66605a6_88c399a5",
+      "range": {
+        "startLine": 528,
+        "startChar": 38,
+        "endLine": 528,
+        "endChar": 64
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b53b30eb_78528563",
         "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
         "patchSetId": 9
@@ -91,6 +163,30 @@
       "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5f16220_2ceae05c",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 9
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "getNetworkStackIntent actually resolves the service to return an intent with the right component name, and returns null if it\u0027s not found. If the in-system-process NetworkStack is not installed (as simulated here), it should return null. The comment was not clear at all so fixed it.",
+      "parentUuid": "b53b30eb_78528563",
+      "range": {
+        "startLine": 38,
+        "startChar": 44,
+        "endLine": 38,
+        "endChar": 56
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "da2ab9d1_3b5f5cd8",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 9
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "Apparently it can be null \"if the class is local or it is an anonymous object literal\". So it can\u0027t really happen here; maybe I could use !! instead ?",
+      "parentUuid": "489c74ca_a2fa0801",
+      "range": {
+        "startLine": 41,
+        "startChar": 19,
+        "endLine": 41,
+        "endChar": 65
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9cd68962_dbb0f45b",
         "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
         "patchSetId": 9
@@ -137,6 +257,30 @@
       "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48c14070_6ad240dc",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 9
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "Added a comment: the class needs to have its own implementation of asBinder(), otherwise asBinder() will return a token for \"base\" instead of its own token.",
+      "parentUuid": "9cd68962_dbb0f45b",
+      "range": {
+        "startLine": 52,
+        "startChar": 12,
+        "endLine": 52,
+        "endChar": 43
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "0d5d856a_02802f87",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 9
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "847e7d4f_fcebb694",
+      "range": {
+        "startLine": 111,
+        "startChar": 20,
+        "endLine": 111,
+        "endChar": 21
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9dbe7204_1ff2e50b",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
         "patchSetId": 9
@@ -183,6 +351,30 @@
       "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0eb8e3ed_75d84d06",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 9
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9dbe7204_1ff2e50b",
+      "range": {
+        "startLine": 115,
+        "startChar": 20,
+        "endLine": 115,
+        "endChar": 21
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "8b53f87e_e7b1851e",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 9
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "Changed to logging the keys when there is no queue.\npoll() is non-blocking on ConcurrentLinkedQueue and returns an element or null if empty; considering this I think it should be treated the same as no queue (even though it\u0027s going to happen very rarely between the time the queue is added and the time it gets its first element).",
+      "parentUuid": "8e2d0f69_aecbf1f5",
+      "range": {
+        "startLine": 42,
+        "startChar": 66,
+        "endLine": 42,
+        "endChar": 95
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b8bed640_e4014340",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
         "patchSetId": 9
@@ -229,6 +445,30 @@
       "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86418e29_36058416",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 9
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b8bed640_e4014340",
+      "range": {
+        "startLine": 61,
+        "startChar": 22,
+        "endLine": 61,
+        "endChar": 37
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -255,6 +495,30 @@
     },
     {
       "key": {
+        "uuid": "3b4b5340_cd3ffd50",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 9
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2202a409_de5f82a3",
+      "range": {
+        "startLine": 27,
+        "startChar": 27,
+        "endLine": 27,
+        "endChar": 36
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6c8260c4_5c00e89e",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 9
@@ -275,6 +539,30 @@
       "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "371524e8_df92e1a8",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 9
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-22T12:03:02Z",
+      "side": 1,
+      "message": "Done - interesting that this was not caught by the preupload linter",
+      "parentUuid": "6c8260c4_5c00e89e",
+      "range": {
+        "startLine": 39,
+        "startChar": 19,
+        "endLine": 39,
+        "endChar": 23
+      },
+      "revId": "b97da1d2b0b1373afe94fc88fe443f6a43545b6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
