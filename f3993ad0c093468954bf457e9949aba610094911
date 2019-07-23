@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bbffbaaa_ca5cff64",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-07-23T06:47:31Z",
+      "side": 1,
+      "message": "can we use ConcurrentHashMap\u003c...\u003e().withDefault { ConcurrentLinkedQueue() } ?",
+      "range": {
+        "startLine": 31,
+        "startChar": 32,
+        "endLine": 34,
+        "endChar": 13
+      },
+      "revId": "f3993ad0c093468954bf457e9949aba610094911",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc913d4d_7c9c3c90",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-07-23T06:47:31Z",
+      "side": 1,
+      "message": "IIUC precisely speaking this should be \"keys of responses\", right?\nmaybe \"Keys are: ${...}\" or \"Mocked keys are ...\" will be better?",
+      "range": {
+        "startLine": 46,
+        "startChar": 25,
+        "endLine": 46,
+        "endChar": 34
+      },
+      "revId": "f3993ad0c093468954bf457e9949aba610094911",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9486eec3_2e74d28e",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-07-23T06:47:31Z",
+      "side": 1,
+      "message": "nit: maybe it is more general to use {@link or @code} syntax?",
+      "range": {
+        "startLine": 41,
+        "startChar": 37,
+        "endLine": 41,
+        "endChar": 38
+      },
+      "revId": "f3993ad0c093468954bf457e9949aba610094911",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
