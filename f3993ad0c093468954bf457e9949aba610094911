@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7344bd43_7d790681",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-24T08:01:39Z",
+      "side": 1,
+      "message": "I missed that we generally use the opposite syntax - changed to testValidation.",
+      "parentUuid": "22f1ea5e_c31d3576",
+      "range": {
+        "startLine": 189,
+        "startChar": 8,
+        "endLine": 189,
+        "endChar": 22
+      },
+      "revId": "f3993ad0c093468954bf457e9949aba610094911",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bbffbaaa_ca5cff64",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
         "patchSetId": 11
@@ -45,6 +69,30 @@
       "revId": "f3993ad0c093468954bf457e9949aba610094911",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4b601bc9_e2ac665d",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-24T08:01:39Z",
+      "side": 1,
+      "message": "This would not put the values in the map when returning them with getValue(), so this is not enough (see earlier comments).",
+      "parentUuid": "bbffbaaa_ca5cff64",
+      "range": {
+        "startLine": 31,
+        "startChar": 32,
+        "endLine": 34,
+        "endChar": 13
+      },
+      "revId": "f3993ad0c093468954bf457e9949aba610094911",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "2019e24e_13bdf7d3",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-24T08:01:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bc913d4d_7c9c3c90",
+      "range": {
+        "startLine": 46,
+        "startChar": 25,
+        "endLine": 46,
+        "endChar": 34
+      },
+      "revId": "f3993ad0c093468954bf457e9949aba610094911",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9486eec3_2e74d28e",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 11
@@ -91,6 +163,30 @@
       "revId": "f3993ad0c093468954bf457e9949aba610094911",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "39201ecc_00352f72",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-24T08:01:39Z",
+      "side": 1,
+      "message": "For inline markup Kotlin uses square brackets instead of the javadoc syntax (see https://kotlinlang.org/docs/reference/kotlin-doc.html)",
+      "parentUuid": "9486eec3_2e74d28e",
+      "range": {
+        "startLine": 41,
+        "startChar": 37,
+        "endLine": 41,
+        "endChar": 38
+      },
+      "revId": "f3993ad0c093468954bf457e9949aba610094911",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
