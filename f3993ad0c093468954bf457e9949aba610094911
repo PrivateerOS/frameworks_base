@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "22f1ea5e_c31d3576",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-07-24T02:21:51Z",
+      "side": 1,
+      "message": "question: what naming style do we prefer in future integration tests?\ndo we want to use the testXyz style?",
+      "range": {
+        "startLine": 189,
+        "startChar": 8,
+        "endLine": 189,
+        "endChar": 22
+      },
+      "revId": "f3993ad0c093468954bf457e9949aba610094911",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bbffbaaa_ca5cff64",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
         "patchSetId": 11
