@@ -42,6 +42,30 @@
     },
     {
       "key": {
+        "uuid": "953060a0_b935c317",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2019-07-25T17:49:57Z",
+      "side": 1,
+      "message": "This is supporting any file that ends with CONFIG_FILE_SUFFIX (for a quick fix that doesn\u0027t merge the files). Once we merge them I\u0027ll do that.",
+      "parentUuid": "dce18a48_63e4de54",
+      "range": {
+        "startLine": 58,
+        "startChar": 66,
+        "endLine": 58,
+        "endChar": 67
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "147eb5fd_03c1d55a",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 1
@@ -65,6 +89,30 @@
     },
     {
       "key": {
+        "uuid": "03bb4b02_ddd37131",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2019-07-25T17:49:57Z",
+      "side": 1,
+      "message": "I separated it this way for easy test-ability",
+      "parentUuid": "147eb5fd_03c1d55a",
+      "range": {
+        "startLine": 62,
+        "startChar": 0,
+        "endLine": 62,
+        "endChar": 88
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c5494bcd_e41c724f",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 1
@@ -76,6 +124,24 @@
       "writtenOn": "2019-07-25T17:37:44Z",
       "side": 1,
       "message": "do we want to throw an error? how often would we not be able to read a file? should we just ignore it?",
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8de6b69f_271eb551",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2019-07-25T17:49:57Z",
+      "side": 1,
+      "message": "Wasn\u0027t sure what to do. Perhaps +mathewi@google.com can advise?",
+      "parentUuid": "c5494bcd_e41c724f",
       "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -105,6 +171,30 @@
     },
     {
       "key": {
+        "uuid": "6370622a_f35e6551",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2019-07-25T17:49:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a1baee9f_2e684e44",
+      "range": {
+        "startLine": 67,
+        "startChar": 37,
+        "endLine": 67,
+        "endChar": 48
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ddcd394b_ba3dc26a",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 1
@@ -128,6 +218,30 @@
     },
     {
       "key": {
+        "uuid": "9d1ef68e_23a5d7c9",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2019-07-25T17:49:57Z",
+      "side": 1,
+      "message": "I think it\u0027s confusing with CompatChange.",
+      "parentUuid": "ddcd394b_ba3dc26a",
+      "range": {
+        "startLine": 203,
+        "startChar": 11,
+        "endLine": 203,
+        "endChar": 45
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fdd8b61d_c7cd5996",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 1
@@ -139,6 +253,30 @@
       "writtenOn": "2019-07-25T17:37:44Z",
       "side": 1,
       "message": "nit: kinda wasteful to create almost the same object here.",
+      "range": {
+        "startLine": 206,
+        "startChar": 37,
+        "endLine": 206,
+        "endChar": 49
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "64f61a5c_443f2fdd",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2019-07-25T17:49:57Z",
+      "side": 1,
+      "message": "Do you mean like com.android.server.compat.config.Change? I think it\u0027s reasonable considering that one is auto generated. It\u0027s like moving from a proto to a class, which is recommended.",
+      "parentUuid": "fdd8b61d_c7cd5996",
       "range": {
         "startLine": 206,
         "startChar": 37,
