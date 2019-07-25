@@ -1,0 +1,153 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "63028cf7_55453fe9",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2019-07-25T17:37:44Z",
+      "side": 1,
+      "message": "Mathew, is it okay to do disk i/o in ctors?",
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dce18a48_63e4de54",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2019-07-25T17:37:44Z",
+      "side": 1,
+      "message": "just add CONFIG_FILENAME here as well, instead of traversing directory, you just get a path to a file",
+      "range": {
+        "startLine": 58,
+        "startChar": 66,
+        "endLine": 58,
+        "endChar": 67
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "147eb5fd_03c1d55a",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2019-07-25T17:37:44Z",
+      "side": 1,
+      "message": "put all of this logic in readConfig? just keep readConfig() in ctor",
+      "range": {
+        "startLine": 62,
+        "startChar": 0,
+        "endLine": 62,
+        "endChar": 88
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c5494bcd_e41c724f",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2019-07-25T17:37:44Z",
+      "side": 1,
+      "message": "do we want to throw an error? how often would we not be able to read a file? should we just ignore it?",
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a1baee9f_2e684e44",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2019-07-25T17:37:44Z",
+      "side": 1,
+      "message": "I think this would already include a good enough message.",
+      "range": {
+        "startLine": 67,
+        "startChar": 37,
+        "endLine": 67,
+        "endChar": 48
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ddcd394b_ba3dc26a",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2019-07-25T17:37:44Z",
+      "side": 1,
+      "message": "import these?",
+      "range": {
+        "startLine": 203,
+        "startChar": 11,
+        "endLine": 203,
+        "endChar": 45
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fdd8b61d_c7cd5996",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2019-07-25T17:37:44Z",
+      "side": 1,
+      "message": "nit: kinda wasteful to create almost the same object here.",
+      "range": {
+        "startLine": 206,
+        "startChar": 37,
+        "endLine": 206,
+        "endChar": 49
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
