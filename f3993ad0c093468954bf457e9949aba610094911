@@ -49,6 +49,29 @@
     },
     {
       "key": {
+        "uuid": "71f9dbf9_028fd805",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/HttpResponse.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-07-25T03:49:27Z",
+      "side": 1,
+      "message": "stupid question: can this be structured parcelable?",
+      "range": {
+        "startLine": 22,
+        "startChar": 11,
+        "endLine": 22,
+        "endChar": 23
+      },
+      "revId": "f3993ad0c093468954bf457e9949aba610094911",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bbffbaaa_ca5cff64",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
         "patchSetId": 11
