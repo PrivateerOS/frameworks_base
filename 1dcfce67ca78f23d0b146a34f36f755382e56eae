@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bec4e0cf_999c115c",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-07-26T09:42:44Z",
+      "side": 1,
+      "message": "It would be better not to include this in the default constructor, as it may complicate testing. As is, the unit tests are no longer hermetic, and would start failing if there happened to be any config present at test time.\n\nPerhaps better to add a new constructor that takes \"File libraryDir\" as a parameter, and pass that in when instantiating CompatConfig above?\n\nAlternatively, you could add an instance method like:\n\n  private CompatConfig readConfigFrom(File dir) {\n    // as  below\n    return this;\n  }\n\nThen:\n\n  private static final CompatConfig sInstance \u003d new CompatConfig().readConfigFrom(Environment.etc...);\n\nThen you can also test the logic below in the unit test, by passing in a different directory for it to read from.",
+      "range": {
+        "startLine": 56,
+        "startChar": 11,
+        "endLine": 56,
+        "endChar": 23
+      },
+      "revId": "1dcfce67ca78f23d0b146a34f36f755382e56eae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "984a15b0_2539a7c5",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-07-26T09:42:44Z",
+      "side": 1,
+      "message": "import this class to avoid fully qualifying it?",
+      "range": {
+        "startLine": 202,
+        "startChar": 53,
+        "endLine": 202,
+        "endChar": 62
+      },
+      "revId": "1dcfce67ca78f23d0b146a34f36f755382e56eae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54505b98_31e61022",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-07-26T09:42:44Z",
+      "side": 1,
+      "message": "import?",
+      "range": {
+        "startLine": 203,
+        "startChar": 50,
+        "endLine": 203,
+        "endChar": 56
+      },
+      "revId": "1dcfce67ca78f23d0b146a34f36f755382e56eae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ee478197_88e4dc59",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-07-26T09:42:44Z",
+      "side": 1,
+      "message": "you could also add a CompatChange constructor that takes Change as its parameter",
+      "range": {
+        "startLine": 204,
+        "startChar": 43,
+        "endLine": 205,
+        "endChar": 78
+      },
+      "revId": "1dcfce67ca78f23d0b146a34f36f755382e56eae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0bea040f_98747789",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-07-26T09:42:44Z",
+      "side": 1,
+      "message": "I feel that re-throwing these as a RuntimeException may be better - it would cuase the device to fail to boot, but would indicate a bug in the configuration so failing silently may be more damaging?",
+      "range": {
+        "startLine": 207,
+        "startChar": 31,
+        "endLine": 207,
+        "endChar": 88
+      },
+      "revId": "1dcfce67ca78f23d0b146a34f36f755382e56eae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
