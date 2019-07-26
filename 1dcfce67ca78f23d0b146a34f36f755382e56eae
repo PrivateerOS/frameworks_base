@@ -114,6 +114,30 @@
       "revId": "1dcfce67ca78f23d0b146a34f36f755382e56eae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d8d0edb2_3bddb8f7",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2019-07-26T12:00:33Z",
+      "side": 1,
+      "message": "Back in AGSA I remember occasional faulty disk reads. Do you have a sense how often that could happen in this case? A random bit flip in xml preventing it from parsing?",
+      "parentUuid": "0bea040f_98747789",
+      "range": {
+        "startLine": 207,
+        "startChar": 31,
+        "endLine": 207,
+        "endChar": 88
+      },
+      "revId": "1dcfce67ca78f23d0b146a34f36f755382e56eae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }

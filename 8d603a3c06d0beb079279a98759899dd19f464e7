@@ -242,6 +242,30 @@
     },
     {
       "key": {
+        "uuid": "b4c67b3a_2e3b7a54",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2019-07-26T12:00:33Z",
+      "side": 1,
+      "message": "Sure.. maybe we should refactor CompatChange out at some point.",
+      "parentUuid": "9d1ef68e_23a5d7c9",
+      "range": {
+        "startLine": 203,
+        "startChar": 11,
+        "endLine": 203,
+        "endChar": 45
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fdd8b61d_c7cd5996",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 1
@@ -277,6 +301,30 @@
       "side": 1,
       "message": "Do you mean like com.android.server.compat.config.Change? I think it\u0027s reasonable considering that one is auto generated. It\u0027s like moving from a proto to a class, which is recommended.",
       "parentUuid": "fdd8b61d_c7cd5996",
+      "range": {
+        "startLine": 206,
+        "startChar": 37,
+        "endLine": 206,
+        "endChar": 49
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fe621835_5c5f09b9",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2019-07-26T12:00:33Z",
+      "side": 1,
+      "message": "Client side is a bit different though, as you want to minimize number of Objects you create at runtime to not impact RAM as much. If it\u0027s pure data object, then proto should be sufficient usually.",
+      "parentUuid": "64f61a5c_443f2fdd",
       "range": {
         "startLine": 206,
         "startChar": 37,
