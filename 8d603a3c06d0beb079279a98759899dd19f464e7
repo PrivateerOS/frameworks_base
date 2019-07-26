@@ -148,6 +148,24 @@
     },
     {
       "key": {
+        "uuid": "976ffd55_123cb8fd",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2019-07-26T13:49:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8de6b69f_271eb551",
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a1baee9f_2e684e44",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 1
@@ -325,6 +343,30 @@
       "side": 1,
       "message": "Client side is a bit different though, as you want to minimize number of Objects you create at runtime to not impact RAM as much. If it\u0027s pure data object, then proto should be sufficient usually.",
       "parentUuid": "64f61a5c_443f2fdd",
+      "range": {
+        "startLine": 206,
+        "startChar": 37,
+        "endLine": 206,
+        "endChar": 49
+      },
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7f0a3ffd_668085d7",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2019-07-26T13:49:07Z",
+      "side": 1,
+      "message": "CompatChange is more than a data object (handles overrides etc)\nI could make Compat object be it\u0027s private field instead of the other fields, but I don\u0027t think it matters enough, and will hurt readability.",
+      "parentUuid": "fe621835_5c5f09b9",
       "range": {
         "startLine": 206,
         "startChar": 37,
