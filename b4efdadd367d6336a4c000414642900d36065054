@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1c7c5653_3e1922a5",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 13
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-07-26T02:52:39Z",
+      "side": 1,
+      "message": "Do we need to spy TestNetworkStackClient? I don\u0027t see any mock operation on TestNetworkStackClient.",
+      "range": {
+        "startLine": 152,
+        "startChar": 29,
+        "endLine": 152,
+        "endChar": 32
+      },
+      "revId": "b4efdadd367d6336a4c000414642900d36065054",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
