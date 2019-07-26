@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b1ab67f5_0b8d195f",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2019-07-26T14:11:04Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "63028cf7_55453fe9",
+      "revId": "8d603a3c06d0beb079279a98759899dd19f464e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dce18a48_63e4de54",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 1
