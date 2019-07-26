@@ -138,6 +138,30 @@
       "revId": "1dcfce67ca78f23d0b146a34f36f755382e56eae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "19415fe7_8e478346",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-07-26T12:03:44Z",
+      "side": 1,
+      "message": "It\u0027s possible, maybe we should be resilient. What does the other XML parsing code in system server do? (e.g. SystemConfig)",
+      "parentUuid": "d8d0edb2_3bddb8f7",
+      "range": {
+        "startLine": 207,
+        "startChar": 31,
+        "endLine": 207,
+        "endChar": 88
+      },
+      "revId": "1dcfce67ca78f23d0b146a34f36f755382e56eae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
