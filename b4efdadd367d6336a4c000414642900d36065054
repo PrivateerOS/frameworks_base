@@ -22,6 +22,30 @@
       "revId": "b4efdadd367d6336a4c000414642900d36065054",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f9970613_6b69b98d",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 13
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-29T05:58:08Z",
+      "side": 1,
+      "message": "Oh right, that\u0027s a remaining artifact from a previous version.",
+      "parentUuid": "1c7c5653_3e1922a5",
+      "range": {
+        "startLine": 152,
+        "startChar": 29,
+        "endLine": 152,
+        "endChar": 32
+      },
+      "revId": "b4efdadd367d6336a4c000414642900d36065054",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

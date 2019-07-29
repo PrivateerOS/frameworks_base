@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "7685c06f_2f34cf2d",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/HttpResponse.kt",
+        "patchSetId": 11
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-07-29T05:58:08Z",
+      "side": 1,
+      "message": "Yes, but I don\u0027t find it very valuable since:\n - The current AIDL is not versioned AIDL, you\u0027d need new build rules for just this parcelable\n - With structured parcelables you get a bag of mutable, nullable fields with limited data types and no constructor, which is not as clean as a well defined data class\n - For evolution of this class, being able to add methods sounds convenient\n - It\u0027s not that big in Kotlin\n\nLet me know if you\u0027d really prefer a structured parcelable though.",
+      "parentUuid": "71f9dbf9_028fd805",
+      "range": {
+        "startLine": 22,
+        "startChar": 11,
+        "endLine": 22,
+        "endChar": 23
+      },
+      "revId": "f3993ad0c093468954bf457e9949aba610094911",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bbffbaaa_ca5cff64",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationConnector.kt",
         "patchSetId": 11
