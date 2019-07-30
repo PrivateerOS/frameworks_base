@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d585f353_53dd0287",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-07-30T23:35:16Z",
+      "side": 1,
+      "message": "nit: AFAIR the style is to not use final on local variables.",
+      "range": {
+        "startLine": 337,
+        "startChar": 12,
+        "endLine": 337,
+        "endChar": 17
+      },
+      "revId": "61452c3f287797f9575cff1ae4e15862e057119c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8f55b0c9_5d856417",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-07-30T23:35:16Z",
+      "side": 1,
+      "message": "I think it will be slightly cleaner if you do this before \"if (shouldDowngrade)\"",
+      "range": {
+        "startLine": 353,
+        "startChar": 20,
+        "endLine": 354,
+        "endChar": 84
+      },
+      "revId": "61452c3f287797f9575cff1ae4e15862e057119c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
