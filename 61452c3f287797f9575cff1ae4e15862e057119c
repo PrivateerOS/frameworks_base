@@ -93,6 +93,30 @@
       "revId": "61452c3f287797f9575cff1ae4e15862e057119c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "55b60503_fb9da155",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-07-31T18:03:42Z",
+      "side": 1,
+      "message": "We don\u0027t have timing but it\u0027s essentially a file check, so it will be a small fraction compared to dexopt.",
+      "parentUuid": "0490751e_f877ca6f",
+      "range": {
+        "startLine": 353,
+        "startChar": 20,
+        "endLine": 354,
+        "endChar": 84
+      },
+      "revId": "61452c3f287797f9575cff1ae4e15862e057119c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
