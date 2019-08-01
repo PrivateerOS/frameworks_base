@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d7851809_dce8922c",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2393,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-08-01T10:00:20Z",
+      "side": 1,
+      "message": "Lets change to @SystemApi",
+      "range": {
+        "startLine": 2393,
+        "startChar": 5,
+        "endLine": 2393,
+        "endChar": 24
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc9ebfdb_a1a42ad9",
+        "filename": "core/java/android/net/IConnectivityManager.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-08-01T10:00:20Z",
+      "side": 1,
+      "message": "Remove it.",
+      "range": {
+        "startLine": 103,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 24
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce9de388_523b132d",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 373,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-08-01T10:00:20Z",
+      "side": 1,
+      "message": "style: each line is limited in 100 char(include space).\nPlease change line between \"this\" and \"should\"\nethernet interfaces.  If the device doesn\u0027t want to support tethering over ethernet this\nshould be empty. --\u003e",
+      "range": {
+        "startLine": 373,
+        "startChar": 98,
+        "endLine": 373,
+        "endChar": 100
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d799a3fb_c934f009",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-08-01T10:00:20Z",
+      "side": 1,
+      "message": "I assume you want to add a trigger point to cover the flow that interfaceAdded() is called after #startethering() ??\nBut setEthernetTethering here looks strange to me. We shouldn\u0027t provide the chance to start EtherNetTethering without calling startTethering(). This may let non-privilege application easy to start EthernetTethering to share cellular network without performing entitlement check.",
+      "range": {
+        "startLine": 384,
+        "startChar": 12,
+        "endLine": 384,
+        "endChar": 32
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fea34283_0fff07ba",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1002,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-08-01T10:00:20Z",
+      "side": 1,
+      "message": "What is the purpose of updateConfiguration ??\nYou shouldn\u0027t call updateConfiguration here. updateConfiguration() is not thread-safe function. It must only be use under the mLooper thread.",
+      "range": {
+        "startLine": 1002,
+        "startChar": 12,
+        "endLine": 1002,
+        "endChar": 31
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c99e0e99_fa7d5253",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1005,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-08-01T10:00:20Z",
+      "side": 1,
+      "message": "It seems you expect Ethernet iface would be ready before calling #setEthernetTethering(). How the the case that switching Ethernet default network to Ethernet Tethering ?? Maybe we need a API(e.g. setEthernetTethering or startEthernetTethering or simialr name in EthernetManager) to tell Ethernet stack that it is tethering mode now. And have a way to callback to tethering(maybe intent ??) that Ethernet iface is ready to configure tethering. if so, you can remove the code in line. 383 ~385.",
+      "range": {
+        "startLine": 1004,
+        "startChar": 16,
+        "endLine": 1005,
+        "endChar": 72
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
