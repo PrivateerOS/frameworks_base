@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "842bb2a1_41f6225d",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 16
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-08-07T07:52:57Z",
+      "side": 1,
+      "message": "question: since the service serves dual purpose by returning different binder, this still worries me whether it is easy to understand or not when future users look at it.\nIs it usual in other services?",
+      "revId": "4ae1539dff50eece303211602b558d6b20aff3f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed72aa43_880216e4",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 16
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-08-07T07:52:57Z",
+      "side": 1,
+      "message": "Nit: is it better if we use Test{Connector}PermissionChecker or something else to indicate that this is only for test?",
+      "range": {
+        "startLine": 64,
+        "startChar": 18,
+        "endLine": 64,
+        "endChar": 44
+      },
+      "revId": "4ae1539dff50eece303211602b558d6b20aff3f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
