@@ -25,7 +25,6 @@ import android.app.ActivityManager;
 import android.app.DownloadManager;
 import android.app.admin.DevicePolicyManager;
 import android.companion.CompanionDeviceManager;
-import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ApplicationInfo;
@@ -53,7 +52,6 @@ import android.provider.ContactsContract;
 import android.provider.MediaStore;
 import android.provider.Telephony.Sms.Intents;
 import android.security.Credentials;
-import android.service.textclassifier.TextClassifierService;
 import android.telephony.TelephonyManager;
 import android.text.TextUtils;
 import android.util.ArrayMap;
@@ -976,11 +974,29 @@ public final class DefaultPermissionGrantPolicy {
             PackageParser.Package imsServicePackage = getSystemPackage(packageName);
             if (imsServicePackage != null
                     && doesPackageSupportRuntimePermissions(imsServicePackage)) {
-                grantRuntimePermissions(imsServicePackage, PHONE_PERMISSIONS, userId);
-                grantRuntimePermissions(imsServicePackage, MICROPHONE_PERMISSIONS, userId);
-                grantRuntimePermissions(imsServicePackage, LOCATION_PERMISSIONS, userId);
-                grantRuntimePermissions(imsServicePackage, CAMERA_PERMISSIONS, userId);
-                grantRuntimePermissions(imsServicePackage, CONTACTS_PERMISSIONS, userId);
+                grantRuntimePermissions(imsServicePackage, PHONE_PERMISSIONS, true, userId);
+                grantRuntimePermissions(imsServicePackage, MICROPHONE_PERMISSIONS, true, userId);
+                grantRuntimePermissions(imsServicePackage, LOCATION_PERMISSIONS, true, userId);
+                grantRuntimePermissions(imsServicePackage, CAMERA_PERMISSIONS, true, userId);
+                grantRuntimePermissions(imsServicePackage, CONTACTS_PERMISSIONS, true, userId);
+            }
+        }
+    }
+
+    public void revokeDefaultPermissionsFromEnabledImsServices(String[] packageNames, int userId) {
+        Log.i(TAG, "Revoking permissions from enabled ImsServices for user:" + userId);
+        if (packageNames == null) {
+            return;
+        }
+        for (String packageName : packageNames) {
+            PackageParser.Package imsServicePackage = getSystemPackage(packageName);
+            if (imsServicePackage != null
+                    && doesPackageSupportRuntimePermissions(imsServicePackage)) {
+                revokeRuntimePermissions(imsServicePackage, PHONE_PERMISSIONS, true, userId);
+                revokeRuntimePermissions(imsServicePackage, MICROPHONE_PERMISSIONS, true, userId);
+                revokeRuntimePermissions(imsServicePackage, LOCATION_PERMISSIONS, true, userId);
+                revokeRuntimePermissions(imsServicePackage, CAMERA_PERMISSIONS, true, userId);
+                revokeRuntimePermissions(imsServicePackage, CONTACTS_PERMISSIONS, true, userId);
             }
         }
     }
