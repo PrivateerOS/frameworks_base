@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "36537fc6_8a568101",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 16
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-08-08T05:43:59Z",
+      "side": 1,
+      "message": "Moved to a different service, NetworkStackInstrumentationService.\nI put them both in here as the instrumentation service and this service need to work together. But since the instrumentation connector can just be a singleton that has no dependency, and the test service can easily depend on it, splitting it in two classes was easier than I thought (and cleaner).",
+      "parentUuid": "842bb2a1_41f6225d",
+      "revId": "4ae1539dff50eece303211602b558d6b20aff3f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ed72aa43_880216e4",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 16
@@ -39,6 +57,30 @@
       "revId": "4ae1539dff50eece303211602b558d6b20aff3f4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c2297468_77463aaa",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 16
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-08-08T05:43:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ed72aa43_880216e4",
+      "range": {
+        "startLine": 64,
+        "startChar": 18,
+        "endLine": 64,
+        "endChar": 44
+      },
+      "revId": "4ae1539dff50eece303211602b558d6b20aff3f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
