@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9f1f6291_5b4ba7f9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 17
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-08-12T10:21:02Z",
+      "side": 1,
+      "message": "IIUC this needs to be updated?",
+      "range": {
+        "startLine": 15,
+        "startChar": 64,
+        "endLine": 17,
+        "endChar": 64
+      },
+      "revId": "7e4bf902ed9c37b54a42116cf5755ede6feb316b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "539f524b_9739bcb3",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 17
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-08-12T10:21:02Z",
+      "side": 1,
+      "message": "nit: Is it a good place to use scope function e.g. let, with, also?",
+      "range": {
+        "startLine": 137,
+        "startChar": 12,
+        "endLine": 137,
+        "endChar": 25
+      },
+      "revId": "7e4bf902ed9c37b54a42116cf5755ede6feb316b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6560c0d5_776fd952",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationService.kt",
+        "patchSetId": 17
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-08-12T10:21:02Z",
+      "side": 1,
+      "message": "Classes are name\u003cspace\u003e:\u003cspace\u003e while funs are name:\u003cspace\u003e\nThe rules look strange to me.\nBut it turns out that this is correct.",
+      "range": {
+        "startLine": 35,
+        "startChar": 35,
+        "endLine": 35,
+        "endChar": 38
+      },
+      "revId": "7e4bf902ed9c37b54a42116cf5755ede6feb316b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cff55945_358b3d3b",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationService.kt",
+        "patchSetId": 17
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-08-12T10:21:02Z",
+      "side": 1,
+      "message": "style: looks like over 100 chars limit.\nAlso for javadocs below.",
+      "range": {
+        "startLine": 43,
+        "startChar": 98,
+        "endLine": 43,
+        "endChar": 102
+      },
+      "revId": "7e4bf902ed9c37b54a42116cf5755ede6feb316b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

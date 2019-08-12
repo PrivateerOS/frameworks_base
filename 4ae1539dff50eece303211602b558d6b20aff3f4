@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "db8320cd_47c84383",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 16
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-08-12T10:21:02Z",
+      "side": 1,
+      "message": "Thanks, it\u0027s really cleaner now. \nThe balance of the universe is restored, I feel we have a bright future ahead.",
+      "parentUuid": "36537fc6_8a568101",
+      "revId": "4ae1539dff50eece303211602b558d6b20aff3f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ed72aa43_880216e4",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
         "patchSetId": 16
