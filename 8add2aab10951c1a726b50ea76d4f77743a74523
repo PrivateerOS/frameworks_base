@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3e13f53b_d6710d64",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecLocalDeviceTv.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1655,
+      "author": {
+        "id": 1345588
+      },
+      "writtenOn": "2019-08-12T21:41:32Z",
+      "side": 1,
+      "message": "Sorry for the late reply. \nI agree that we can turn SAM off in this case. But this call is an internal SAM off call. Which means the AVR does not know that SAM is off when the TV disables SAM here.\nThis could cause some out of sync issue.\n\nBut if we send System Audio Mode off command to the AVR, it might cause some unexpected AVR muting. Since AVR is supposed to be mute when SAM is off.\n\nCan I know the broken user case that requires SAM to be off here?",
+      "range": {
+        "startLine": 1655,
+        "startChar": 8,
+        "endLine": 1655,
+        "endChar": 34
+      },
+      "revId": "8add2aab10951c1a726b50ea76d4f77743a74523",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
