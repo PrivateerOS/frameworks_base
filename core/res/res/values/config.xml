@@ -2436,6 +2436,10 @@
     -->
     <bool name="config_wifiDisplaySupportsProtectedBuffers">false</bool>
 
+    <!-- Whether wifi should remain active even when higher priority networks are active.
+         This is the default value for Settings.Global.WIFI_ALWAYS_REQUESTED. -->
+    <integer name="config_wifiAlwaysRequested">0</integer>
+
     <!-- Whether camera shutter sound is forced or not  (country specific). -->
     <bool name="config_camera_sound_forced">false</bool>
 

@@ -1198,7 +1198,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         handleAlwaysOnNetworkRequest(
                 mDefaultMobileDataRequest,Settings.Global.MOBILE_DATA_ALWAYS_ON, true);
         handleAlwaysOnNetworkRequest(mDefaultWifiRequest, Settings.Global.WIFI_ALWAYS_REQUESTED,
-                false);
+                toBool(mContext.getResources().getInteger(R.integer.config_wifiAlwaysRequested)));
     }
 
     private void registerSettingsCallbacks() {
