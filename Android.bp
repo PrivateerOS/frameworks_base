@@ -1498,13 +1498,16 @@ java_genrule {
       "zip2zip",
       "merge_zips",
     ],
-    srcs: [":ds-docs-java", ":ds-docs-kt"],
+    srcs: [
+      ":ds-docs-java{.docs.zip}",
+      ":ds-docs-kt{.docs.zip}",
+    ],
     out: ["ds-docs.zip"],
     dist: {
         targets: ["docs"],
     },
-    cmd: "$(location zip2zip) -i $$(dirname $(location :ds-docs-kt))/ds-docs-kt-docs.zip -o $(genDir)/ds-docs-kt-moved.zip **/*:en/reference/kotlin &&" +
-         " $(location merge_zips) $(out) $$(dirname $(location :ds-docs-java))/ds-docs-java-docs.zip $(genDir)/ds-docs-kt-moved.zip",
+    cmd: "$(location zip2zip) -i $(location :ds-docs-kt{.docs.zip}) -o $(genDir)/ds-docs-kt-moved.zip **/*:en/reference/kotlin &&" +
+         " $(location merge_zips) $(out) $(location :ds-docs-java{.docs.zip}) $(genDir)/ds-docs-kt-moved.zip",
 }
 
 
