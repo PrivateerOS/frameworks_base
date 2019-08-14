@@ -238,6 +238,30 @@
     },
     {
       "key": {
+        "uuid": "ded683bf_df6a11d7",
+        "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-08-14T06:30:07Z",
+      "side": 1,
+      "message": "I\u0027m slightly prefer to align with Settings, given that\n when setting is shown and explicitly disabled by user, but the feature is not enabled since default data SIM is not VZW.\n It might be hard for user to figure out what was happening and how to deal with it, where the true reason is point #2 described above but without any explanation or notification.\nBut given that you are both agree current design, and Settings is aiming for R to improve UX. Thus I don\u0027t have strong opinion for this.",
+      "parentUuid": "0bfed259_d5725e1b",
+      "range": {
+        "startLine": 137,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 79
+      },
+      "revId": "7c57f83b18035ea079db4b72d86d698b876bb76a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0165c6c8_00262e68",
         "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
         "patchSetId": 1
