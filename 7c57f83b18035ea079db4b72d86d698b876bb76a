@@ -166,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "2a5d5bfc_b4c6381b",
+        "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-08-14T03:21:38Z",
+      "side": 1,
+      "message": "The ideal design for avoiding switch bad wifi design should be limited to specific operator. That\u0027s the design thought for this logic. But given that there is only one setting in the UI, user may not aware that the feature is only for specific sim. Probably we need to align with the logic in Settings.\n\n@Jean,\nHow about your idea about that?",
+      "parentUuid": "3e328504_3b46880d",
+      "range": {
+        "startLine": 137,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 79
+      },
+      "revId": "7c57f83b18035ea079db4b72d86d698b876bb76a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0165c6c8_00262e68",
         "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
         "patchSetId": 1
