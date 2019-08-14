@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "bdc824da_11c4ce5c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-08-14T03:15:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1d37d1e9_7d85e543",
+      "range": {
+        "startLine": 7,
+        "startChar": 4,
+        "endLine": 7,
+        "endChar": 11
+      },
+      "revId": "7c57f83b18035ea079db4b72d86d698b876bb76a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c79128a7_b1a71ffb",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "dd2e180a_ec8a1ed7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-08-14T03:15:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c79128a7_b1a71ffb",
+      "range": {
+        "startLine": 11,
+        "startChar": 26,
+        "endLine": 11,
+        "endChar": 32
+      },
+      "revId": "7c57f83b18035ea079db4b72d86d698b876bb76a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cc1e7c02_575636ac",
         "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
         "patchSetId": 1
@@ -68,6 +116,30 @@
       "revId": "7c57f83b18035ea079db4b72d86d698b876bb76a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6c5a0688_dd45b28d",
+        "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-08-14T03:15:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cc1e7c02_575636ac",
+      "range": {
+        "startLine": 137,
+        "startChar": 4,
+        "endLine": 137,
+        "endChar": 11
+      },
+      "revId": "7c57f83b18035ea079db4b72d86d698b876bb76a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -105,6 +177,30 @@
       "writtenOn": "2019-08-14T02:48:23Z",
       "side": 1,
       "message": "nit: do we also need to consider this?\nbut given that this is short-term solution maybe leave it as is.",
+      "range": {
+        "startLine": 168,
+        "startChar": 15,
+        "endLine": 168,
+        "endChar": 47
+      },
+      "revId": "7c57f83b18035ea079db4b72d86d698b876bb76a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db3f1648_95437ee0",
+        "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-08-14T03:15:35Z",
+      "side": 1,
+      "message": "Yes, I think we need to review all other resource usage. This is feature specific patch. Let\u0027s use other commits to so.",
+      "parentUuid": "0165c6c8_00262e68",
       "range": {
         "startLine": 168,
         "startChar": 15,
