@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3e328504_3b46880d",
+        "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1356080
+      },
+      "writtenOn": "2019-08-14T02:45:38Z",
+      "side": 1,
+      "message": "If we binds this feature with default data SIM, users may be frustrated when default\ndata SIM is an unsupported SIM. Because users may not understand this feature binds\nto default data SIM.\n\nI will discuss with designer to improve the UX and binds this feature to default data\nSIM for android R.\n\nWould you follow my design to check all SIM? Thank you.\n\nhttps://googleplex-android-review.git.corp.google.com/c/platform/packages/apps/Settings/+/9182559/3/src/com/android/settings/wifi/CellularFallbackPreferenceController.java#62",
+      "range": {
+        "startLine": 137,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 79
+      },
+      "revId": "7c57f83b18035ea079db4b72d86d698b876bb76a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
