@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dc4f8f27_158fca25",
+        "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-14T04:05:56Z",
+      "side": 1,
+      "message": "mAvoidBadWifi is authoritative here (getAvoidBadWifi() returns mAvoidBadWifi). What that means is you need the member to be updated at the right time with the right value, and here you\u0027re only changing the fetching code to retrieve the correct value at the time it\u0027s called.\n\nIn this case, you first have a problem that it\u0027s not updated at the right time. The right time is when the active subscription changes. I think you probably need to arrange for this updateAvoidBadWifi to be called when the active subscription changes, and ISTM the easiest way to do this is to add a listener in the constructor, around l.99, something like :\n\n  mPhoneStateListener \u003d new PhoneStateListener(mLooper) {\n      @Override\n      public void onActiveDataSubscriptionIdChanged(int subId) {\n          reevaluate();\n      }\n  }\n  TelephonyManager.from(ctx).listen(mPhoneStateListener,\n          PhoneStateListener.LISTEN_ACTIVE_DATA_SUBSCRIPTION_ID_CHANGE);\n\nNow when you do that, the other problem you are is, it\u0027s not clear whether the synchronous method will return the correct subId, so you probably should use and pass the subId in the callback. Which means you\u0027ll have to arrange for the subId to be passed whenever reevaluate() is called from other places. You can of course call getActiveDataSubscriptionId() but this is making a two-way binder call into the telephony process so we have to be careful when we do it. Maybe the safest way to do this is to store the active sub in a member and update it with the listener so that we never have to query it synchronously.",
+      "range": {
+        "startLine": 134,
+        "startChar": 19,
+        "endLine": 134,
+        "endChar": 46
+      },
+      "revId": "f9d3658776263c0c8ee5ddc5994f43faf0290cd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

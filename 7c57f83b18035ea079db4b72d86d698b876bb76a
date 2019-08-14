@@ -190,6 +190,30 @@
     },
     {
       "key": {
+        "uuid": "54c1d3a6_97735bb5",
+        "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-14T04:05:56Z",
+      "side": 1,
+      "message": "I think the needs for CellularFallbackPreferenceController and the needs in this place are completely different. In Settings, it makes sense that we look at all SIMs, because we want to know whether to display the settings.\n\nBut here, this setting is used to figure out whether the bad wifi avoidance is disabled. Unless required by external forces, we don\u0027t think users want this behavior disabled. Therefore if it is required only for one subscription, we want to apply it only when that subscription is the active one. Hence, I think Chiachang\u0027s version is the correct one for this place.",
+      "parentUuid": "2a5d5bfc_b4c6381b",
+      "range": {
+        "startLine": 137,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 79
+      },
+      "revId": "7c57f83b18035ea079db4b72d86d698b876bb76a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0165c6c8_00262e68",
         "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
         "patchSetId": 1
