@@ -22,6 +22,30 @@
       "revId": "f9d3658776263c0c8ee5ddc5994f43faf0290cd3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f9878f68_0d93c4b3",
+        "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-08-14T05:20:47Z",
+      "side": 1,
+      "message": "Thanks for review. I update that accordingly.",
+      "parentUuid": "dc4f8f27_158fca25",
+      "range": {
+        "startLine": 134,
+        "startChar": 19,
+        "endLine": 134,
+        "endChar": 46
+      },
+      "revId": "f9d3658776263c0c8ee5ddc5994f43faf0290cd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
