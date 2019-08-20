@@ -22,6 +22,30 @@
       "revId": "8add2aab10951c1a726b50ea76d4f77743a74523",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2f703040_9e8c5eff",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecLocalDeviceTv.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1655,
+      "author": {
+        "id": 1345588
+      },
+      "writtenOn": "2019-08-20T23:06:09Z",
+      "side": 1,
+      "message": "Ack. When CEC is turned off, the TV is not able to unmute itself unless we turn off SAM internally. Since CEC is turned off in this case, we should not communicate with the AVR any more. The AVR can still be SAM on to remain unmute.",
+      "parentUuid": "3e13f53b_d6710d64",
+      "range": {
+        "startLine": 1655,
+        "startChar": 8,
+        "endLine": 1655,
+        "endChar": 34
+      },
+      "revId": "8add2aab10951c1a726b50ea76d4f77743a74523",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
