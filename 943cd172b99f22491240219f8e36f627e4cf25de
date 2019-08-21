@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "52259c20_27d712e1",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecLocalDeviceTv.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1655,
+      "author": {
+        "id": 1345588
+      },
+      "writtenOn": "2019-08-21T01:01:02Z",
+      "side": 1,
+      "message": "Maybe we can do \n\nif(!mService.isControlEnabled()) {\n    setSystemAudioMode(false);\n}",
+      "range": {
+        "startLine": 1655,
+        "startChar": 8,
+        "endLine": 1655,
+        "endChar": 34
+      },
+      "revId": "943cd172b99f22491240219f8e36f627e4cf25de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
