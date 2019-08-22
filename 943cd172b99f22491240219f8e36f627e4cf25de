@@ -70,6 +70,30 @@
       "revId": "943cd172b99f22491240219f8e36f627e4cf25de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8673ee0e_adbe3211",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecLocalDeviceTv.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1655,
+      "author": {
+        "id": 1345588
+      },
+      "writtenOn": "2019-08-22T17:26:41Z",
+      "side": 1,
+      "message": "If we also disable SAM when the TV is turned off, we also need to add some logic to restore the previous SAM status before power off.\n\nThat is to say, if the user chooses the AVR as the speaker and turns off the TV, they might not expect the TV to make sound again next time when they boot up the TV.",
+      "parentUuid": "4e505f30_0c634c06",
+      "range": {
+        "startLine": 1655,
+        "startChar": 8,
+        "endLine": 1655,
+        "endChar": 34
+      },
+      "revId": "943cd172b99f22491240219f8e36f627e4cf25de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
