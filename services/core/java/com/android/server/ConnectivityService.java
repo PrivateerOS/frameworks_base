@@ -5387,6 +5387,10 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
     private void handleRegisterNetworkFactory(NetworkFactoryInfo nfi) {
         if (DBG) log("Got NetworkFactory Messenger for " + nfi.name);
+        if (TextUtils.isEmpty(nfi.name)) {
+            loge("Failed to find Name in unregisterNetworkFactory");
+            return;
+        }
         mNetworkFactoryInfos.put(nfi.messenger, nfi);
         nfi.asyncChannel.connect(mContext, mTrackerHandler, nfi.messenger);
     }
