@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "cb230e5e_bc2b0c1c",
+        "filename": "core/java/android/hardware/usb/UsbManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T12:20:59Z",
+      "side": 1,
+      "message": "Don\u0027t you need some code in UsbConnectionBroadcastReceiver for this to work at all ? Is it in some other patch ?",
+      "range": {
+        "startLine": 270,
+        "startChar": 31,
+        "endLine": 270,
+        "endChar": 47
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1401b01a_fb37299c",
+        "filename": "core/java/android/hardware/usb/UsbManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T12:20:59Z",
+      "side": 1,
+      "message": "Shouldn\u0027t this be in GadgetFunction like all the other constants ?",
+      "range": {
+        "startLine": 363,
+        "startChar": 44,
+        "endLine": 363,
+        "endChar": 52
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d7851809_dce8922c",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 4
@@ -71,6 +117,52 @@
     },
     {
       "key": {
+        "uuid": "806a97a1_d6cab421",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3999,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T12:20:59Z",
+      "side": 1,
+      "message": "Why ignore this global setting in the case of NCM ?",
+      "range": {
+        "startLine": 3999,
+        "startChar": 36,
+        "endLine": 3999,
+        "endChar": 80
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "23841bbb_a0513994",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T12:20:59Z",
+      "side": 1,
+      "message": "This is fine but you can simplify to :\n\nmEthernetManager \u003d context.getSystemService(EthernetManager.class);",
+      "range": {
+        "startLine": 221,
+        "startChar": 0,
+        "endLine": 222,
+        "endChar": 27
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d799a3fb_c934f009",
         "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
         "patchSetId": 4
@@ -133,6 +225,98 @@
         "startChar": 16,
         "endLine": 1005,
         "endChar": 72
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0477ae7a_7fdb4a22",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1011,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T12:20:59Z",
+      "side": 1,
+      "message": "It seems strange to me that it\u0027s possible to stop USB tethering by calling setNcmTethering(false). Presumably there should be at the very least some comments on setNcmTethering and setUsbTethering to explain that they are exclusive but no check is performed, but ideally setNcmTethering should return an error if USB tethering is active and vice-versa.\n\nAlso, I can\u0027t tell what your implementation of NCM does since I don\u0027t have the code, but what happens if USB tethering is active and setNcmTethering(true) is called ? I get this is not supposed to happen as Settings probably won\u0027t do that, but this code should still be resilient to this kind of thing.",
+      "range": {
+        "startLine": 1011,
+        "startChar": 16,
+        "endLine": 1011,
+        "endChar": 31
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c36996b5_0b5e6d93",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1060,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T12:20:59Z",
+      "side": 1,
+      "message": "I think you can replace this with\n\nimport com.android.internal.util.CollectionUtils;\n\npublic String[] getLocalOnlyIfaces() {\n  final List\u003cString\u003e list;\n  synchronized(mPublicSync) {\n    list \u003d CollectionUtils.filter(mTetherStates, state -\u003e state.lastState \u003d\u003d IpServer.STATE_LOCAL_ONLY));\n  }\n  return list.toArray(new String[0]);\n}\n\n(note that passing a new String[0] is typically faster than passing a new String[list.size()] thanks to intrinsics, but it\u0027s really marginal)",
+      "range": {
+        "startLine": 1052,
+        "startChar": 8,
+        "endLine": 1060,
+        "endChar": 9
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f30f3326_0c5b8e9e",
+        "filename": "services/net/java/android/net/ip/IpServer.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T12:20:59Z",
+      "side": 1,
+      "message": "Just \"else if {\"",
+      "range": {
+        "startLine": 433,
+        "startChar": 23,
+        "endLine": 434,
+        "endChar": 22
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d316ec7b_36559fd2",
+        "filename": "services/net/java/android/net/ip/IpServer.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T12:20:59Z",
+      "side": 1,
+      "message": "Can you explain why down() is not necessary for ethernet, but up() is ?",
+      "range": {
+        "startLine": 434,
+        "startChar": 24,
+        "endLine": 434,
+        "endChar": 80
       },
       "revId": "cc814132084d237eca895325709e34c343101733",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
