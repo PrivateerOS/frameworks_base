@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "359c2e55_c9b68996",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 17
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-08-26T10:11:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9f1f6291_5b4ba7f9",
+      "range": {
+        "startLine": 15,
+        "startChar": 64,
+        "endLine": 17,
+        "endChar": 64
+      },
+      "revId": "7e4bf902ed9c37b54a42116cf5755ede6feb316b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "539f524b_9739bcb3",
         "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
         "patchSetId": 17
@@ -45,6 +69,30 @@
       "revId": "7e4bf902ed9c37b54a42116cf5755ede6feb316b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "79075167_2f694a60",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 17
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-08-26T10:11:25Z",
+      "side": 1,
+      "message": "Tried with with:\n\nwith (Intent(realContext, NetworkStackInstrumentationService::class.java)) {\n    it.action \u003d INetworkStackInstrumentation::class.qualifiedName\n    assertTrue(realContext.bindService(intent, InstrumentationServiceConnection(),\n            BIND_AUTO_CREATE or BIND_IMPORTANT),\n            \"Error binding to instrumentation service\")\n}\n\nAnd also:\nval intent \u003d Intent(realContext, NetworkStackInstrumentationService::class.java).also {\n    it.action \u003d INetworkStackInstrumentation::class.qualifiedName\n}\nassertTrue(realContext.bindService(intent, InstrumentationServiceConnection(),\n        BIND_AUTO_CREATE or BIND_IMPORTANT),\n        \"Error binding to instrumentation service\")\n\nBut I don\u0027t find them to be better than the current code (maybe actually less clear), so left it as is.\nLet me know if there\u0027s another construct you were thinking about.",
+      "parentUuid": "539f524b_9739bcb3",
+      "range": {
+        "startLine": 137,
+        "startChar": 12,
+        "endLine": 137,
+        "endChar": 25
+      },
+      "revId": "7e4bf902ed9c37b54a42116cf5755ede6feb316b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -91,6 +139,30 @@
       "revId": "7e4bf902ed9c37b54a42116cf5755ede6feb316b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "244a5b9a_89913402",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/NetworkStackInstrumentationService.kt",
+        "patchSetId": 17
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-08-26T10:11:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cff55945_358b3d3b",
+      "range": {
+        "startLine": 43,
+        "startChar": 98,
+        "endLine": 43,
+        "endChar": 102
+      },
+      "revId": "7e4bf902ed9c37b54a42116cf5755ede6feb316b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
