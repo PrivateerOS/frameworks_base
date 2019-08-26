@@ -1,0 +1,257 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "90ae531e_6b0553ee",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T10:54:19Z",
+      "side": 1,
+      "message": "You do realize this gives access to this constructor to all classes in the same package, in this case android.net. This sounds a bit dangerous to me.\n\nAn alternative would be to make the client an interface, and move getInstance() to the concrete implementation. IntelliJ\u0027s \"Refactor ▶ Extract interface\" is your friend. With that, TestNetworkStackClient can just implement it with :\n\nclass TestNetworkStackClient implements NetworkStackClient by NetworkStackClientImpl.getInstance()\n\n\nAnother alternative is to give up the singleton here, and instead implement that behavior outside of the class.\n\n\nNow I won\u0027t oppose your current code if you think the risk is not very high.",
+      "range": {
+        "startLine": 118,
+        "startChar": 4,
+        "endLine": 118,
+        "endChar": 13
+      },
+      "revId": "2fbd05c8e853f5d585627a302bb95ae42fcb4770",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db4fcf49_3f1d192a",
+        "filename": "services/net/java/android/net/NetworkStackClient.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T10:54:19Z",
+      "side": 1,
+      "message": "I\u0027m not super hot on replacing selectively inner parts of the implementation in tests like this. The standard solution for this is a dependencies object, or mocks. Do we have the Mockito version that allows you to mock static methods ?\n\nLikewise below.",
+      "range": {
+        "startLine": 245,
+        "startChar": 19,
+        "endLine": 245,
+        "endChar": 38
+      },
+      "revId": "2fbd05c8e853f5d585627a302bb95ae42fcb4770",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "04e3b40d_de7f51b7",
+        "filename": "tests/net/integration/AndroidManifest.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T10:54:19Z",
+      "side": 1,
+      "message": "These are really dangerous permissions ; can you document here why you need each of them ?",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 0
+      },
+      "revId": "2fbd05c8e853f5d585627a302bb95ae42fcb4770",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0aca7aa9_995d2f86",
+        "filename": "tests/net/integration/src/android/net/TestNetworkStackClient.kt",
+        "patchSetId": 18
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T10:54:19Z",
+      "side": 1,
+      "message": "Does this need to be open ?",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 33,
+        "endChar": 4
+      },
+      "revId": "2fbd05c8e853f5d585627a302bb95ae42fcb4770",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "af3cdef5_8ee5dcf1",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 18
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T10:54:19Z",
+      "side": 1,
+      "message": "Are you sure this context will never change ? I think it\u0027s safer to just say\n\nprivate val realContext get() \u003d InstrumentationRegistry.getInstrumentation().getContext()\n\n\nThis is especially true with you @Spy implementation. If you want to reset the spy every time, I think we should not depend on the return value of this being cached. Or if you don\u0027t want to reset the spy, then just remove the @Spy, make the property a val, and just say spy(...).",
+      "range": {
+        "startLine": 113,
+        "startChar": 21,
+        "endLine": 113,
+        "endChar": 33
+      },
+      "revId": "2fbd05c8e853f5d585627a302bb95ae42fcb4770",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cf849082_0a081f68",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 18
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T10:54:19Z",
+      "side": 1,
+      "message": "Suggest also saying if (::nsInstrumentation.isInitialized) fail(\"Service already connected\")",
+      "range": {
+        "startLine": 124,
+        "startChar": 20,
+        "endLine": 124,
+        "endChar": 37
+      },
+      "revId": "2fbd05c8e853f5d585627a302bb95ae42fcb4770",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "77941c86_fd70225b",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 18
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T10:54:19Z",
+      "side": 1,
+      "message": "Maybe SERVICE_BIND_TIMEOUT_MS",
+      "range": {
+        "startLine": 141,
+        "startChar": 46,
+        "endLine": 141,
+        "endChar": 49
+      },
+      "revId": "2fbd05c8e853f5d585627a302bb95ae42fcb4770",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d589e626_6b9dfc9c",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 18
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T10:54:19Z",
+      "side": 1,
+      "message": "Wait how do you make sure the messages sent to this looper are ever actually processed ? You never seem to call loop(). The code that needs this may fail in unexpected and spectacular ways through no fault of their own ; they may make legitimate changes to their code that will fail your test.\n\nAlso this will fail on the second test. At the very least you need to say\n    if (null \u003d\u003d Looper.myLooper()) Looper.prepare();\n\n\nI\u0027m not sure what the best thing to do is here. You could start a handler thread if there\u0027s any way to direct stuff on that. Otherwise you may want to at least run the messages at the start and end of every test (which is annoying but I did once in my previous life, in com.android.inputmethod.latin.InputTestsBase#runMessages())",
+      "range": {
+        "startLine": 161,
+        "startChar": 15,
+        "endLine": 161,
+        "endChar": 22
+      },
+      "revId": "2fbd05c8e853f5d585627a302bb95ae42fcb4770",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "077c6437_6a32e39c",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/ConnectivityServiceIntegrationTest.kt",
+        "patchSetId": 18
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T10:54:19Z",
+      "side": 1,
+      "message": "Any reason not to do this now ? I think it would both simplify your code and make it more resilient.",
+      "range": {
+        "startLine": 189,
+        "startChar": 8,
+        "endLine": 189,
+        "endChar": 52
+      },
+      "revId": "2fbd05c8e853f5d585627a302bb95ae42fcb4770",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "394d6228_029ab37a",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 18
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T10:54:19Z",
+      "side": 1,
+      "message": "Just import it, or at least import NetworkStackConnector",
+      "range": {
+        "startLine": 55,
+        "startChar": 11,
+        "endLine": 55,
+        "endChar": 71
+      },
+      "revId": "2fbd05c8e853f5d585627a302bb95ae42fcb4770",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb49525e_1068fefd",
+        "filename": "tests/net/integration/src/com/android/server/net/integrationtests/TestNetworkStackService.kt",
+        "patchSetId": 18
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-26T10:54:19Z",
+      "side": 1,
+      "message": "private",
+      "range": {
+        "startLine": 59,
+        "startChar": 37,
+        "endLine": 59,
+        "endChar": 40
+      },
+      "revId": "2fbd05c8e853f5d585627a302bb95ae42fcb4770",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
