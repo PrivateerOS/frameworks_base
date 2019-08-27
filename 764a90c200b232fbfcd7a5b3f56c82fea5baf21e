@@ -22,6 +22,30 @@
       "revId": "764a90c200b232fbfcd7a5b3f56c82fea5baf21e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "24b7b0ba_63ba3d33",
+        "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-08-27T13:04:24Z",
+      "side": 0,
+      "message": "The alternative is to set this as @VisibleForTesting, having an empty visible constructor and subclassing it in the test I think. I\u0027m not a fan of @VisibleForTesting because it does not expose a clear interface for testing, and having an empty constructor with large visibility is error-prone.\nHaving the dependencies object ensures that clients don\u0027t use the wrong constructor by mistake - Jean had comments on largely visible empty constructors on NetworkStackConnector.",
+      "parentUuid": "b5145664_0746e84c",
+      "range": {
+        "startLine": 223,
+        "startChar": 19,
+        "endLine": 223,
+        "endChar": 41
+      },
+      "revId": "764a90c200b232fbfcd7a5b3f56c82fea5baf21e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

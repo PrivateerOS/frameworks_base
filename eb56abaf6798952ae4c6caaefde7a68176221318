@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "977dd7d5_ff88ee55",
+        "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-08-27T13:04:24Z",
+      "side": 1,
+      "message": "Done in aosp/1109914",
+      "parentUuid": "09ea98fe_ef6dfe13",
+      "range": {
+        "startLine": 51,
+        "startChar": 13,
+        "endLine": 51,
+        "endChar": 40
+      },
+      "revId": "eb56abaf6798952ae4c6caaefde7a68176221318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2745f622_f3d7d932",
         "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
         "patchSetId": 19
@@ -45,6 +69,30 @@
       "revId": "eb56abaf6798952ae4c6caaefde7a68176221318",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f616826_c99b319c",
+        "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-08-27T13:04:24Z",
+      "side": 1,
+      "message": "No we can\u0027t do that because ModuleServiceIntentProviderImpl is not a static class, so it can\u0027t be instanciated before calling the constructor (so this(new ModuleServiceIntentProviderImpl()); won\u0027t compile).\nI can\u0027t make it static and pass a reference to ConnectivityModuleConnector either, because references can\u0027t be passed before this() was called.\nIf you can think of another way to write this that would compile I\u0027d prefer to make it NonNull though.",
+      "parentUuid": "2745f622_f3d7d932",
+      "range": {
+        "startLine": 82,
+        "startChar": 4,
+        "endLine": 90,
+        "endChar": 5
+      },
+      "revId": "eb56abaf6798952ae4c6caaefde7a68176221318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
