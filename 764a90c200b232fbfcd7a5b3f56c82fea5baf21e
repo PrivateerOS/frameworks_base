@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b5145664_0746e84c",
+        "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-08-27T11:50:31Z",
+      "side": 0,
+      "message": "stupid question: what is the reason that we need to provide 2 implementations and 1 interface to mock the intent, instead of just mocking this function in the test?",
+      "range": {
+        "startLine": 223,
+        "startChar": 19,
+        "endLine": 223,
+        "endChar": 41
+      },
+      "revId": "764a90c200b232fbfcd7a5b3f56c82fea5baf21e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
