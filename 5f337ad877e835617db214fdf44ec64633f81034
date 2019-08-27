@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a346cfc7_a8a88d8a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-27T09:49:01Z",
+      "side": 1,
+      "message": "Oh. Didn\u0027t expect that to show up.\n\nThis is because I made it in one tree locally and CP to another tree locally. It shouldn\u0027t be here. Thanks.",
+      "parentUuid": "b4e0e452_f9bc492d",
+      "range": {
+        "startLine": 16,
+        "startChar": 27,
+        "endLine": 16,
+        "endChar": 67
+      },
+      "revId": "5f337ad877e835617db214fdf44ec64633f81034",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "298113fa_939bf491",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "5f337ad877e835617db214fdf44ec64633f81034",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f767a58_ad9cf808",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1049,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-27T09:49:01Z",
+      "side": 1,
+      "message": "The expression \" \" + address gets compiled into :\n\n\u003c\u003cstart pseudo func\u003e\u003e\n  final StringBuilder temp \u003d new StringBuilder(\" \");\n  temp.append(address);\n  return temp.toString();\n\u003c\u003cend pseudo func\u003e\u003e\n\nIt\u0027s very wasteful, so the IDE produces a warning.",
+      "parentUuid": "298113fa_939bf491",
+      "range": {
+        "startLine": 1048,
+        "startChar": 15,
+        "endLine": 1049,
+        "endChar": 40
+      },
+      "revId": "5f337ad877e835617db214fdf44ec64633f81034",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
