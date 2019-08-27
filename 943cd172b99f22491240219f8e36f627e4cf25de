@@ -94,6 +94,30 @@
       "revId": "943cd172b99f22491240219f8e36f627e4cf25de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d24a4155_fc47f21d",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecLocalDeviceTv.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1655,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2019-08-27T12:27:59Z",
+      "side": 1,
+      "message": "I think SystemAudioAutoInitiationAction covers the mentioned restoring SAM part.\n\u003e If we also disable SAM when the TV is turned off, we also need to add some logic to restore the previous SAM status before power off.\nI agree with this one. \nSystemAudioAutoInitiationAction will be started and resume SAM status according to line 801.\n\u003e That is to say, if the user chooses the AVR as the speaker and turns off the TV, they might not expect the TV to make sound again next time when they boot up the TV.\nYes, in this scenario, when users boot up the TV, the flow goes to handleSystemAudioModeStatusMessage of SystemAudioAutoInitiationAction, and SystemAudioActionFromTv action will be started. This will set SAM back to true as long as tv().isSystemAudioControlFeatureEnabled() is true ( TV select external speaker ).",
+      "parentUuid": "8673ee0e_adbe3211",
+      "range": {
+        "startLine": 1655,
+        "startChar": 8,
+        "endLine": 1655,
+        "endChar": 34
+      },
+      "revId": "943cd172b99f22491240219f8e36f627e4cf25de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
