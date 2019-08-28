@@ -118,6 +118,30 @@
       "revId": "943cd172b99f22491240219f8e36f627e4cf25de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1cd7761f_bc1c22e1",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecLocalDeviceTv.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1655,
+      "author": {
+        "id": 1345588
+      },
+      "writtenOn": "2019-08-28T21:09:20Z",
+      "side": 1,
+      "message": "The real concern I have here is, if we disable the SAM when the TV powers off and re-enables it when powers on, we bring in a lot more CEC message traffic on these two stages, especially on the boot up. When the CEC bus becomes busy, some initialization might fail unexpectedly.\n\nIf currently the SAM on power on/off user case is not broken, we can focus on fixing the HDMI enabling/disabling case first. In case the change breaks other scenario.\n\nDaren, what do you think?",
+      "parentUuid": "d24a4155_fc47f21d",
+      "range": {
+        "startLine": 1655,
+        "startChar": 8,
+        "endLine": 1655,
+        "endChar": 34
+      },
+      "revId": "943cd172b99f22491240219f8e36f627e4cf25de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
