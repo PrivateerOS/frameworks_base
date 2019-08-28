@@ -46,6 +46,30 @@
       "revId": "764a90c200b232fbfcd7a5b3f56c82fea5baf21e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7f0d51fc_7f25fe28",
+        "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-08-28T05:31:58Z",
+      "side": 0,
+      "message": "Ack, point taken.",
+      "parentUuid": "24b7b0ba_63ba3d33",
+      "range": {
+        "startLine": 223,
+        "startChar": 19,
+        "endLine": 223,
+        "endChar": 41
+      },
+      "revId": "764a90c200b232fbfcd7a5b3f56c82fea5baf21e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
