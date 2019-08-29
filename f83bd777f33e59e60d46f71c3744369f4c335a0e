@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "039feff1_9ec95cb1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-08-29T09:28:35Z",
+      "side": 1,
+      "message": "Quite surprised by this:\n\nBeing in commonInit(), which I think runs during boot, I\u0027d only expect your change to affect boot time (and, most likely, not even then). I didn\u0027t see your classes referenced in preloaded-classes, either, which occasionally causes problems when we rename things.\n\nThe only real change I can see is that you\u0027ve moved some classes from one part of the boot classpath to another. Perhaps there\u0027s ART-efficiency effects from that.",
+      "range": {
+        "startLine": 11,
+        "startChar": 54,
+        "endLine": 11,
+        "endChar": 58
+      },
+      "revId": "f83bd777f33e59e60d46f71c3744369f4c335a0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2f835b5f_1e1d1132",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-08-29T09:28:35Z",
+      "side": 1,
+      "message": "Suggestion for this and the other reverts:\n\nReference the bug associated with the commit you\u0027re reverting here and any bug associated with app startup time you\u0027ve received. Then there\u0027s a clearer end-to-end record in the issue tracker of action taken and why.",
+      "range": {
+        "startLine": 13,
+        "startChar": 6,
+        "endLine": 13,
+        "endChar": 7
+      },
+      "revId": "f83bd777f33e59e60d46f71c3744369f4c335a0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
