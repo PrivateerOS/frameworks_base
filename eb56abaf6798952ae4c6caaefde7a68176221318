@@ -164,6 +164,30 @@
       "revId": "eb56abaf6798952ae4c6caaefde7a68176221318",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b8091c4c_d10fb3ea",
+        "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-08-30T03:55:42Z",
+      "side": 1,
+      "message": "I also had a problem with logWtf, but noticed that since the code will throw anyway, I could just throw the error instead of logging then throwing.\nThanks for the other alternative, completely missed I could also do just that.",
+      "parentUuid": "cf4cf535_f9224eee",
+      "range": {
+        "startLine": 82,
+        "startChar": 4,
+        "endLine": 90,
+        "endChar": 5
+      },
+      "revId": "eb56abaf6798952ae4c6caaefde7a68176221318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
