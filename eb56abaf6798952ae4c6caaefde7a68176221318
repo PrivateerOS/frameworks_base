@@ -188,6 +188,30 @@
       "revId": "eb56abaf6798952ae4c6caaefde7a68176221318",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8a222ac2_1cecc2a9",
+        "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-08-30T04:38:14Z",
+      "side": 1,
+      "message": "we should suggest to have upvote button for review comments :)",
+      "parentUuid": "b8091c4c_d10fb3ea",
+      "range": {
+        "startLine": 82,
+        "startChar": 4,
+        "endLine": 90,
+        "endChar": 5
+      },
+      "revId": "eb56abaf6798952ae4c6caaefde7a68176221318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
