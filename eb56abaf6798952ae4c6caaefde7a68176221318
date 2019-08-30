@@ -49,6 +49,29 @@
     },
     {
       "key": {
+        "uuid": "e4dd1651_6ac890e1",
+        "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-30T03:39:42Z",
+      "side": 1,
+      "message": "@NonNull",
+      "range": {
+        "startLine": 80,
+        "startChar": 4,
+        "endLine": 80,
+        "endChar": 11
+      },
+      "revId": "eb56abaf6798952ae4c6caaefde7a68176221318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2745f622_f3d7d932",
         "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
         "patchSetId": 19
@@ -108,6 +131,30 @@
       "side": 1,
       "message": "Ack, fail to find a way, too.",
       "parentUuid": "9f616826_c99b319c",
+      "range": {
+        "startLine": 82,
+        "startChar": 4,
+        "endLine": 90,
+        "endChar": 5
+      },
+      "revId": "eb56abaf6798952ae4c6caaefde7a68176221318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cf4cf535_f9224eee",
+        "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-30T03:39:42Z",
+      "side": 1,
+      "message": "Maybe you\u0027d have a stronger case if ModuleServiceIntentProviderImpl was using anything that can\u0027t be made static. Right now you can just make this class static and make checkModuleServicePermission static and everything is swimming. Please do this here.\n\n\nFor the more general question, I prefer this :\n\n  private ConnectivityModuleConnector() {\n      mIntentProvider \u003d new ModuleServiceIntentProviderImpl();\n  }\n\n  @VisibleForTesting\n  ConnectivityModuleConnector(@NonNull ModuleServiceIntentProvider intentProvider) {\n      mIntentProvider \u003d intentProvider;\n  }\n\n\nThe compiler will still check that mIntentProvider is indeed initialized by all constructors, and that it\u0027s non-null everywhere. This scheme might become annoying if we start having a lot of members. But honestly at that point you have a design problem (it requires you have both a large class and a large inner class with a fundamental need to use members and/or non-static functions).",
+      "parentUuid": "252cf369_df244d96",
       "range": {
         "startLine": 82,
         "startChar": 4,
