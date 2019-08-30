@@ -212,6 +212,30 @@
       "revId": "eb56abaf6798952ae4c6caaefde7a68176221318",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3eeaa95e_1a17f32b",
+        "filename": "services/net/java/android/net/ConnectivityModuleConnector.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-08-30T05:03:22Z",
+      "side": 1,
+      "message": "Done : b/140274368",
+      "parentUuid": "8a222ac2_1cecc2a9",
+      "range": {
+        "startLine": 82,
+        "startChar": 4,
+        "endLine": 90,
+        "endChar": 5
+      },
+      "revId": "eb56abaf6798952ae4c6caaefde7a68176221318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
