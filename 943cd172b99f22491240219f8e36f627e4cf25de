@@ -142,6 +142,30 @@
       "revId": "943cd172b99f22491240219f8e36f627e4cf25de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "047da3ef_9ec54abd",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecLocalDeviceTv.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1655,
+      "author": {
+        "id": 1538561
+      },
+      "writtenOn": "2019-08-30T10:34:40Z",
+      "side": 1,
+      "message": "After discussion, we agree that we focus on fixing CEC enabling/disabling case to add this. Thanks for help!\nif(!mService.isControlEnabled()) {\n    setSystemAudioMode(false);\n}",
+      "parentUuid": "1cd7761f_bc1c22e1",
+      "range": {
+        "startLine": 1655,
+        "startChar": 8,
+        "endLine": 1655,
+        "endChar": 34
+      },
+      "revId": "943cd172b99f22491240219f8e36f627e4cf25de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
