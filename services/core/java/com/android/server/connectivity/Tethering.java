@@ -48,9 +48,6 @@ import static android.telephony.SubscriptionManager.INVALID_SUBSCRIPTION_ID;
 
 import static com.android.server.ConnectivityService.SHORT_ARG;
 
-import android.app.Notification;
-import android.app.NotificationManager;
-import android.app.PendingIntent;
 import android.bluetooth.BluetoothAdapter;
 import android.bluetooth.BluetoothPan;
 import android.bluetooth.BluetoothProfile;
@@ -59,7 +56,6 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
-import android.content.res.Resources;
 import android.hardware.usb.UsbManager;
 import android.net.INetworkPolicyManager;
 import android.net.INetworkStatsService;
@@ -83,6 +79,7 @@ import android.os.Handler;
 import android.os.INetworkManagementService;
 import android.os.Looper;
 import android.os.Message;
+import android.os.PowerManager;
 import android.os.RemoteCallbackList;
 import android.os.RemoteException;
 import android.os.ResultReceiver;
@@ -99,7 +96,6 @@ import android.util.SparseArray;
 
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.messages.nano.SystemMessageProto.SystemMessage;
-import com.android.internal.notification.SystemNotificationChannels;
 import com.android.internal.util.DumpUtils;
 import com.android.internal.util.IndentingPrintWriter;
 import com.android.internal.util.MessageUtils;
@@ -113,6 +109,8 @@ import com.android.server.connectivity.tethering.OffloadController;
 import com.android.server.connectivity.tethering.TetheringConfiguration;
 import com.android.server.connectivity.tethering.TetheringDependencies;
 import com.android.server.connectivity.tethering.TetheringInterfaceUtils;
+import com.android.server.connectivity.tethering.TetheringNotification;
+import com.android.server.connectivity.tethering.TetheringStateListener;
 import com.android.server.connectivity.tethering.UpstreamNetworkMonitor;
 import com.android.server.net.BaseNetworkObserver;
 
@@ -122,7 +120,9 @@ import java.net.InetAddress;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
+import java.util.Collections;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 
 /**
@@ -131,7 +131,7 @@ import java.util.Set;
  * This class holds much of the business logic to allow Android devices
  * to act as IP gateways via USB, BT, and WiFi interfaces.
  */
-public class Tethering extends BaseNetworkObserver {
+public class Tethering extends BaseNetworkObserver implements WifiManager.SoftApCallback {
 
     private final static String TAG = Tethering.class.getSimpleName();
     private final static boolean DBG = false;
@@ -190,12 +190,11 @@ public class Tethering extends BaseNetworkObserver {
     private final RemoteCallbackList<ITetheringEventCallback> mTetheringEventCallbacks =
             new RemoteCallbackList<>();
     private final PhoneStateListener mPhoneStateListener;
+    private final List<TetheringStateListener> mTetheringStateListeners;
     private int mActiveDataSubId = INVALID_SUBSCRIPTION_ID;
 
     private volatile TetheringConfiguration mConfig;
     private InterfaceSet mCurrentUpstreamIfaceSet;
-    private Notification.Builder mTetheredNotificationBuilder;
-    private int mLastNotificationId;
 
     private boolean mRndisEnabled;       // track the RNDIS function enabled state
     // True iff. WiFi tethering should be started when soft AP is ready.
@@ -229,6 +228,8 @@ public class Tethering extends BaseNetworkObserver {
         mUpstreamNetworkMonitor = deps.getUpstreamNetworkMonitor(mContext, mTetherMasterSM, mLog,
                 TetherMasterSM.EVENT_UPSTREAM_CALLBACK);
         mForwardedDownstreams = new HashSet<>();
+
+        mTetheringStateListeners = Collections.singletonList(new TetheringNotification(context));
 
         IntentFilter filter = new IntentFilter();
         filter.addAction(ACTION_CARRIER_CONFIG_CHANGED);
@@ -621,85 +622,12 @@ public class Tethering extends BaseNetworkObserver {
         showTetheredNotification(id, true);
     }
 
+    // TODO : migrate the tests and remove these two methods
     @VisibleForTesting
-    protected void showTetheredNotification(int id, boolean tetheringOn) {
-        NotificationManager notificationManager =
-                (NotificationManager) mContext.getSystemService(Context.NOTIFICATION_SERVICE);
-        if (notificationManager == null) {
-            return;
-        }
-        int icon = 0;
-        switch(id) {
-          case SystemMessage.NOTE_TETHER_USB:
-            icon = com.android.internal.R.drawable.stat_sys_tether_usb;
-            break;
-          case SystemMessage.NOTE_TETHER_BLUETOOTH:
-            icon = com.android.internal.R.drawable.stat_sys_tether_bluetooth;
-            break;
-          case SystemMessage.NOTE_TETHER_GENERAL:
-          default:
-            icon = com.android.internal.R.drawable.stat_sys_tether_general;
-            break;
-        }
-
-        if (mLastNotificationId != 0) {
-            if (mLastNotificationId == icon) {
-                return;
-            }
-            notificationManager.cancelAsUser(null, mLastNotificationId,
-                    UserHandle.ALL);
-            mLastNotificationId = 0;
-        }
-
-        Intent intent = new Intent();
-        intent.setClassName("com.android.settings", "com.android.settings.TetherSettings");
-        intent.setFlags(Intent.FLAG_ACTIVITY_NO_HISTORY);
-
-        PendingIntent pi = PendingIntent.getActivityAsUser(mContext, 0, intent, 0,
-                null, UserHandle.CURRENT);
-
-        Resources r = Resources.getSystem();
-        final CharSequence title;
-        final CharSequence message;
-
-        if (tetheringOn) {
-            title = r.getText(com.android.internal.R.string.tethered_notification_title);
-            message = r.getText(com.android.internal.R.string.tethered_notification_message);
-        } else {
-            title = r.getText(com.android.internal.R.string.disable_tether_notification_title);
-            message = r.getText(com.android.internal.R.string.disable_tether_notification_message);
-        }
-
-        if (mTetheredNotificationBuilder == null) {
-            mTetheredNotificationBuilder =
-                    new Notification.Builder(mContext, SystemNotificationChannels.NETWORK_STATUS);
-            mTetheredNotificationBuilder.setWhen(0)
-                    .setOngoing(true)
-                    .setColor(mContext.getColor(
-                            com.android.internal.R.color.system_notification_accent_color))
-                    .setVisibility(Notification.VISIBILITY_PUBLIC)
-                    .setCategory(Notification.CATEGORY_STATUS);
-        }
-        mTetheredNotificationBuilder.setSmallIcon(icon)
-                .setContentTitle(title)
-                .setContentText(message)
-                .setContentIntent(pi);
-        mLastNotificationId = id;
-
-        notificationManager.notifyAsUser(null, mLastNotificationId,
-                mTetheredNotificationBuilder.buildInto(new Notification()), UserHandle.ALL);
-    }
+    protected void showTetheredNotification(int id, boolean tetheringOn) {}
 
     @VisibleForTesting
-    protected void clearTetheredNotification() {
-        NotificationManager notificationManager =
-            (NotificationManager) mContext.getSystemService(Context.NOTIFICATION_SERVICE);
-        if (notificationManager != null && mLastNotificationId != 0) {
-            notificationManager.cancelAsUser(null, mLastNotificationId,
-                    UserHandle.ALL);
-            mLastNotificationId = 0;
-        }
-    }
+    protected void clearTetheredNotification() {}
 
     private class StateReceiver extends BroadcastReceiver {
         @Override
@@ -1680,6 +1608,9 @@ public class Tethering extends BaseNetworkObserver {
     public void systemReady() {
         mUpstreamNetworkMonitor.startTrackDefaultNetwork(mDeps.getDefaultNetworkRequest(),
                 mEntitlementMgr);
+        getWifiManager().registerSoftApCallback(this, mHandler);
+        mContext.registerReceiver(new PowerSaveModeListener(),
+                new IntentFilter(PowerManager.ACTION_POWER_SAVE_MODE_CHANGING));
     }
 
     /** Get the latest value of the tethering entitlement check. */
@@ -1850,10 +1781,12 @@ public class Tethering extends BaseNetworkObserver {
             case IpServer.STATE_UNAVAILABLE:
             case IpServer.STATE_AVAILABLE:
                 which = TetherMasterSM.EVENT_IFACE_SERVING_STATE_INACTIVE;
+                notifyDownstreamStopped(ifaceNameToType(iface));
                 break;
             case IpServer.STATE_TETHERED:
             case IpServer.STATE_LOCAL_ONLY:
                 which = TetherMasterSM.EVENT_IFACE_SERVING_STATE_ACTIVE;
+                notifyDownstreamStarted(ifaceNameToType(iface));
                 break;
             default:
                 Log.wtf(TAG, "Unknown interface state: " + state);
@@ -1922,5 +1855,43 @@ public class Tethering extends BaseNetworkObserver {
 
     private static String[] copy(String[] strarray) {
         return Arrays.copyOf(strarray, strarray.length);
+    }
+
+    // Called by wifi when the number of soft AP clients changed. TODO : implement something
+    // similar for other downstreams.
+    @Override
+    public void onNumClientsChanged(final int numClients) {
+        for (final TetheringStateListener listener : mTetheringStateListeners) {
+            listener.onClientNumChanged(numClients);
+        }
+    }
+
+    // Wifi listener for state change of the soft AP
+    @Override
+    public void onStateChanged(final int state, final int failureReason) {
+        // Nothing
+    }
+
+    private void notifyDownstreamStarted(final int type) {
+        for (final TetheringStateListener listener : mTetheringStateListeners) {
+            listener.onDownstreamStarted(type);
+        }
+    }
+
+    private void notifyDownstreamStopped(final int type) {
+        for (final TetheringStateListener listener : mTetheringStateListeners) {
+            listener.onDownstreamStopped(type);
+        }
+    }
+
+    class PowerSaveModeListener extends BroadcastReceiver {
+        @Override
+        public void onReceive(Context context, Intent intent) {
+            if (!PowerManager.ACTION_POWER_SAVE_MODE_CHANGING.equals(intent.getAction())) return;
+            final boolean save = intent.getBooleanExtra(PowerManager.EXTRA_POWER_SAVE_MODE, false);
+            for (final TetheringStateListener listener : mTetheringStateListeners) {
+                listener.onPowerSavingChanged(save);
+            }
+        }
     }
 }
