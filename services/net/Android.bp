@@ -63,7 +63,10 @@ aidl_interface {
 
 java_library_static {
     name: "services.net",
-    srcs: ["java/**/*.java"],
+    srcs: [
+        "java/**/*.java",
+        ":tethering-module-library",
+    ],
     static_libs: [
         "dnsresolver_aidl_interface-V2-java",
         "ipmemorystore-client",
