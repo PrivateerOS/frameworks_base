@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5be9f1de_e33ab6a2",
+        "filename": "core/tests/ConnectivityManagerTest/AndroidManifest.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 0,
+      "message": "If you\u0027re removing this permission, it suggests that it\u0027s no longer necessary... but what is this test need to use instead?",
+      "range": {
+        "startLine": 76,
+        "startChar": 0,
+        "endLine": 77,
+        "endChar": 79
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "95dd79cf_0b478eb6",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 0,
+      "message": "What does this app use CONNECTIVITY_INTERNAL for? What will it use instead? I see this CL removing the permission but not adding another one in its pace. Was the permission unneeded?",
+      "range": {
+        "startLine": 69,
+        "startChar": 45,
+        "endLine": 69,
+        "endChar": 66
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5059f6c1_bda258fa",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 0,
+      "message": "Ditto. Was this unneeded?",
+      "range": {
+        "startLine": 106,
+        "startChar": 8,
+        "endLine": 106,
+        "endChar": 69
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "af4f6675_e9d57648",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 0,
+      "message": "Ditto. Was this unused?",
+      "range": {
+        "startLine": 252,
+        "startChar": 8,
+        "endLine": 252,
+        "endChar": 69
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ff2d30ae_0b5456cf",
+        "filename": "packages/CarrierDefaultApp/AndroidManifest.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 0,
+      "message": "Ditto, was this unused?",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 79
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "38f8cb27_359b7ac7",
+        "filename": "packages/VpnDialogs/AndroidManifest.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 0,
+      "message": "This is surprising. Was this really unused?",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 79
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

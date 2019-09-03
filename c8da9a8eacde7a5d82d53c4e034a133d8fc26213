@@ -2,6 +2,374 @@
   "comments": [
     {
       "key": {
+        "uuid": "0fcfa77f_f2d2bb04",
+        "filename": "core/java/android/app/job/JobInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "Is NETWORK_STACK the right permission to check here? The network stack itself doesn\u0027t really need this ability, since it is always running. And there are things other than the network stack (possibly including priv-apps, which cannot get NETWORK_STACK) that might need this ability.",
+      "range": {
+        "startLine": 242,
+        "startChar": 42,
+        "endLine": 242,
+        "endChar": 55
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c8999712_c25b7dd1",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1126,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "@UnsupportedAppUsage suggests that this might be use by applications. (Because CONNECTIVITY_INTERNAL is a privileged permission, it cannot be in use by third party apps, only privileged apps.)\n\nIf those apps are not signed by the same key as the system, then they will no longer be able to call this method and will break.\n\nDo we know which apps use it? If they are clearly OEM apps (e.g., com.oem.xyz), then that\u0027s probably fine because the OEM can sign those apps with the platform key.",
+      "range": {
+        "startLine": 1126,
+        "startChar": 4,
+        "endLine": 1126,
+        "endChar": 24
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eefbb03e_698185c1",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1367,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "Why change this? If we change it, we will need to give NETWORK_STACK to whatever app is calling this today. I don\u0027t think that is a good idea.",
+      "range": {
+        "startLine": 1367,
+        "startChar": 52,
+        "endLine": 1367,
+        "endChar": 65
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2308a4ec_f31571bf",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2395,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "Should this require NETWORK_SETTINGS instead? It\u0027s really only for getting network configuration.",
+      "range": {
+        "startLine": 2395,
+        "startChar": 52,
+        "endLine": 2395,
+        "endChar": 65
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "979aca6c_d615531a",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3121,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "This is called by telephony. Maybe check for NETWORK_SETTINGS instead?",
+      "range": {
+        "startLine": 3121,
+        "startChar": 18,
+        "endLine": 3121,
+        "endChar": 42
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2552b6cb_5d636a63",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3166,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "Ditto. Do we know who is calling this?",
+      "range": {
+        "startLine": 3166,
+        "startChar": 4,
+        "endLine": 3166,
+        "endChar": 24
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7314a730_254dca58",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 4129,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "Should this be NETWORK_SETTINGS instead?",
+      "range": {
+        "startLine": 4129,
+        "startChar": 52,
+        "endLine": 4129,
+        "endChar": 65
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4da98ec0_ed31fee5",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 4245,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "NETWORK_SETTINGS?",
+      "range": {
+        "startLine": 4245,
+        "startChar": 52,
+        "endLine": 4245,
+        "endChar": 65
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c69bad1b_2f6c3562",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1738,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "It seems more correct for this to check for CONNECTIVITY_USE_RESTRICTED_NETWORKS instead.",
+      "range": {
+        "startLine": 1738,
+        "startChar": 25,
+        "endLine": 1738,
+        "endChar": 52
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ccff7959_aeb6dd37",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3513,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "Check for NETWORK_SETTINGS instead?",
+      "range": {
+        "startLine": 3513,
+        "startChar": 21,
+        "endLine": 3513,
+        "endChar": 48
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1432e8c0_70292b59",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3999,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "NETWORK_SETTINGS?",
+      "range": {
+        "startLine": 3999,
+        "startChar": 21,
+        "endLine": 3999,
+        "endChar": 48
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4f21ca3a_7141a3f9",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 4768,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "NETWORK_SETTINGS?",
+      "range": {
+        "startLine": 4768,
+        "startChar": 21,
+        "endLine": 4768,
+        "endChar": 48
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "83933008_d1e4cb8f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 6942,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "NETWORK_SETTINGS?",
+      "range": {
+        "startLine": 6942,
+        "startChar": 21,
+        "endLine": 6942,
+        "endChar": 48
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ffed323e_61381327",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "IIRC Remi mentioned that this is used by other applications as well. Do we know who calls this? If it used by apps that are not signed with the platform key, we can\u0027t use NETWORK_STACK; we\u0027ll need to use a permission that those apps can have.",
+      "range": {
+        "startLine": 312,
+        "startChar": 16,
+        "endLine": 312,
+        "endChar": 32
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "72f1f323_f5a6dcde",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 832,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "Nit: these can probably be deleted and replaced with direct IPC to netd. That\u0027s true of the next few methods as well. We don\u0027t have to do taht in this CL, obviously.",
+      "range": {
+        "startLine": 817,
+        "startChar": 0,
+        "endLine": 832,
+        "endChar": 0
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0ee99e99_fb0439b5",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-09-03T14:57:03Z",
+      "side": 1,
+      "message": "Now that CONNECTIVITY_INTERNAL does not allow use of restricted networks any more, do we need to give CONNECTIVITY_USE_RESTRICTED_NETWORKS to any apps. An app that has CONNECTIVITY_INTERNAL today will no longer be able to use restricted networks unless it we give it CONNECTIVITY_USE_RESTRICTED_NETWORKS.",
+      "range": {
+        "startLine": 261,
+        "startChar": 34,
+        "endLine": 261,
+        "endChar": 70
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1917ba5c_a567a88f",
         "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
         "patchSetId": 7
