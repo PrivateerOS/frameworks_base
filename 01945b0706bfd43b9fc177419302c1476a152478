@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d2e11f6_4607c1f0",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 929,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-09-04T06:24:11Z",
+      "side": 1,
+      "message": "Sorry to impose, but for my peace of mind, can this stay protected ? Then you have a subclass in the test that makes the constructor public.\n\nAny objections to that ?",
+      "range": {
+        "startLine": 929,
+        "startChar": 4,
+        "endLine": 929,
+        "endChar": 10
+      },
+      "revId": "01945b0706bfd43b9fc177419302c1476a152478",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
