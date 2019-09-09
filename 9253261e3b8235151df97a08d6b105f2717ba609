@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "af05bf1a_449f52e4",
+        "filename": "packages/Tethering/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-09-09T13:55:47Z",
+      "side": 1,
+      "message": "Tab",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 1
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "977272ec_f2de500b",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-09-09T13:55:47Z",
+      "side": 1,
+      "message": "Question: why this file is not a file replacement like aosp/858675 to move NetworkMonitor to frameworks/base/package/NetworkStack? suppose it\u0027s moved from frameworks/base/services/core/java/com/android/server/connectivity/tethering/ to here?\nOr do I miss something?",
+      "range": {
+        "startLine": 1,
+        "startChar": 1,
+        "endLine": 1,
+        "endChar": 2
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6fa45e4d_e7982f64",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-09-09T13:55:47Z",
+      "side": 1,
+      "message": "Nit:Do we have plan to remove the usage for those TYPE_MOBILE_* since they\u0027re makred as deprecated? We suppose to have alternative way to replace it. But given it looks like a code movement in this commit, maybe add a TODO if we would like to do that.",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 64
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "12d164bd_f11a4845",
+        "filename": "packages/Tethering/tests/unit/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-09-09T13:55:47Z",
+      "side": 1,
+      "message": "Nit: Do you like to add kotlin support?",
+      "range": {
+        "startLine": 20,
+        "startChar": 12,
+        "endLine": 20,
+        "endChar": 25
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aa729d13_0eaf7d05",
+        "filename": "packages/Tethering/tests/unit/AndroidTest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-09-09T13:55:47Z",
+      "side": 1,
+      "message": "Question: why we need to set this as false? IIUC, the flag is used to temporarily exempt the hidden api check. I know it\u0027s similar design as NetworkStack. Suppose we will not able to use hidden api in our code, why we do so? for testing convenient?",
+      "range": {
+        "startLine": 26,
+        "startChar": 22,
+        "endLine": 26,
+        "endChar": 39
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
