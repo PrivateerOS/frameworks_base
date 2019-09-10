@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "629baf33_1fdb95ba",
+        "filename": "packages/Tethering/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-09-10T11:34:54Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "af05bf1a_449f52e4",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 1
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "977272ec_f2de500b",
         "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2019-09-09T13:55:47Z",
       "side": 1,
       "message": "Question: why this file is not a file replacement like aosp/858675 to move NetworkMonitor to frameworks/base/package/NetworkStack? suppose it\u0027s moved from frameworks/base/services/core/java/com/android/server/connectivity/tethering/ to here?\nOr do I miss something?",
+      "range": {
+        "startLine": 1,
+        "startChar": 1,
+        "endLine": 1,
+        "endChar": 2
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "18f2fac5_60579334",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-09-10T11:34:54Z",
+      "side": 1,
+      "message": "As today\u0027s meeting, I would change this.",
+      "parentUuid": "977272ec_f2de500b",
       "range": {
         "startLine": 1,
         "startChar": 1,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "5ebe7910_846c1c73",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-09-10T11:34:54Z",
+      "side": 1,
+      "message": "These deprecated type would be removed in follow up refactor, this CL just try to have less modification and keep the same logic as previous.",
+      "parentUuid": "6fa45e4d_e7982f64",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 64
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "12d164bd_f11a4845",
         "filename": "packages/Tethering/tests/unit/Android.bp",
         "patchSetId": 3
@@ -82,6 +154,30 @@
       "writtenOn": "2019-09-09T13:55:47Z",
       "side": 1,
       "message": "Nit: Do you like to add kotlin support?",
+      "range": {
+        "startLine": 20,
+        "startChar": 12,
+        "endLine": 20,
+        "endChar": 25
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb726910_2931a965",
+        "filename": "packages/Tethering/tests/unit/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-09-10T11:34:54Z",
+      "side": 1,
+      "message": "Yes, but now there is no kotlion code so far.",
+      "parentUuid": "12d164bd_f11a4845",
       "range": {
         "startLine": 20,
         "startChar": 12,
@@ -114,6 +210,30 @@
       "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "269a2487_22e3d523",
+        "filename": "packages/Tethering/tests/unit/AndroidTest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-09-10T11:34:54Z",
+      "side": 1,
+      "message": "This is test app, the test function may behind hidden api and we should test it.",
+      "parentUuid": "aa729d13_0eaf7d05",
+      "range": {
+        "startLine": 26,
+        "startChar": 22,
+        "endLine": 26,
+        "endChar": 39
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
