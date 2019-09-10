@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e658c477_e66ee723",
+        "filename": "core/java/android/app/job/JobInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Thanks for your reminder, you are right, downloadprovider is the only user who is scheduling job with FLAG_WILL_BE_FOREGROUND. But downloadprovider can\u0027t get NETWORK_STACK permission. But I can\u0027t find another proper permission for this. After discussed with Jean, send a email to Jeff who added this for advice.",
+      "parentUuid": "0fcfa77f_f2d2bb04",
+      "range": {
+        "startLine": 242,
+        "startChar": 42,
+        "endLine": 242,
+        "endChar": 55
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c8999712_c25b7dd1",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 7
@@ -36,6 +60,30 @@
       "writtenOn": "2019-09-03T14:57:03Z",
       "side": 1,
       "message": "@UnsupportedAppUsage suggests that this might be use by applications. (Because CONNECTIVITY_INTERNAL is a privileged permission, it cannot be in use by third party apps, only privileged apps.)\n\nIf those apps are not signed by the same key as the system, then they will no longer be able to call this method and will break.\n\nDo we know which apps use it? If they are clearly OEM apps (e.g., com.oem.xyz), then that\u0027s probably fine because the OEM can sign those apps with the platform key.",
+      "range": {
+        "startLine": 1126,
+        "startChar": 4,
+        "endLine": 1126,
+        "endChar": 24
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d6170f8_8833d1dc",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1126,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "After searched all apps in device and also did code search, I can\u0027t find any app is using this API.",
+      "parentUuid": "c8999712_c25b7dd1",
       "range": {
         "startLine": 1126,
         "startChar": 4,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "d8640e24_3b1e0045",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1367,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "The @RequiresPermission for this API is wrong, the real permission that checks for using this API is CONNECTIVITY_INTERNAL. I think NETWORK_SETTINGS maybe more suitable here, because returning URI just like a setting value.",
+      "parentUuid": "eefbb03e_698185c1",
+      "range": {
+        "startLine": 1367,
+        "startChar": 52,
+        "endLine": 1367,
+        "endChar": 65
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2308a4ec_f31571bf",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 7
@@ -91,6 +163,30 @@
       "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ffc4fde8_1343a466",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2395,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2308a4ec_f31571bf",
+      "range": {
+        "startLine": 2395,
+        "startChar": 52,
+        "endLine": 2395,
+        "endChar": 65
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "80f9e098_7d6b7b0d",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3121,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "979aca6c_d615531a",
+      "range": {
+        "startLine": 3121,
+        "startChar": 18,
+        "endLine": 3121,
+        "endChar": 42
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2552b6cb_5d636a63",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 7
@@ -128,6 +248,30 @@
       "writtenOn": "2019-09-03T14:57:03Z",
       "side": 1,
       "message": "Ditto. Do we know who is calling this?",
+      "range": {
+        "startLine": 3166,
+        "startChar": 4,
+        "endLine": 3166,
+        "endChar": 24
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "69ed06c4_8cfdddb7",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3166,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "WiFi, Telephony, BT, Ethernet. All of them have their own NetworkFactory and will call this API after created their NetworkFactory.",
+      "parentUuid": "2552b6cb_5d636a63",
       "range": {
         "startLine": 3166,
         "startChar": 4,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "01ff85fe_01e53e86",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 4129,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7314a730_254dca58",
+      "range": {
+        "startLine": 4129,
+        "startChar": 52,
+        "endLine": 4129,
+        "endChar": 65
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4da98ec0_ed31fee5",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 7
@@ -183,6 +351,30 @@
       "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e1f2211_320bd81c",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 4245,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4da98ec0_ed31fee5",
+      "range": {
+        "startLine": 4245,
+        "startChar": 52,
+        "endLine": 4245,
+        "endChar": 65
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "1e0d0258_47292a6a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1738,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c69bad1b_2f6c3562",
+      "range": {
+        "startLine": 1738,
+        "startChar": 25,
+        "endLine": 1738,
+        "endChar": 52
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ccff7959_aeb6dd37",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 7
@@ -229,6 +445,30 @@
       "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d58c151c_c97fb2ab",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3513,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ccff7959_aeb6dd37",
+      "range": {
+        "startLine": 3513,
+        "startChar": 21,
+        "endLine": 3513,
+        "endChar": 48
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -255,6 +495,30 @@
     },
     {
       "key": {
+        "uuid": "6f61ccfa_1b3897e5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3999,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1432e8c0_70292b59",
+      "range": {
+        "startLine": 3999,
+        "startChar": 21,
+        "endLine": 3999,
+        "endChar": 48
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4f21ca3a_7141a3f9",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 7
@@ -275,6 +539,30 @@
       "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ed0f8566_954fe7ef",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 4768,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f21ca3a_7141a3f9",
+      "range": {
+        "startLine": 4768,
+        "startChar": 21,
+        "endLine": 4768,
+        "endChar": 48
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -301,6 +589,30 @@
     },
     {
       "key": {
+        "uuid": "79e823ba_406c64a9",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 6942,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "83933008_d1e4cb8f",
+      "range": {
+        "startLine": 6942,
+        "startChar": 21,
+        "endLine": 6942,
+        "endChar": 48
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffed323e_61381327",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 7
@@ -312,6 +624,30 @@
       "writtenOn": "2019-09-03T14:57:03Z",
       "side": 1,
       "message": "IIRC Remi mentioned that this is used by other applications as well. Do we know who calls this? If it used by apps that are not signed with the platform key, we can\u0027t use NETWORK_STACK; we\u0027ll need to use a permission that those apps can have.",
+      "range": {
+        "startLine": 312,
+        "startChar": 16,
+        "endLine": 312,
+        "endChar": 32
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "58cfe737_49f9cb15",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "I searched the code base only Nat464Xlat, WifiNative and EthernetTracker call this API. No app is using this API.",
+      "parentUuid": "ffed323e_61381327",
       "range": {
         "startLine": 312,
         "startChar": 16,
@@ -347,6 +683,30 @@
     },
     {
       "key": {
+        "uuid": "7ce2dd24_64621fc8",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 832,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Created b/140705886 to follow up.",
+      "parentUuid": "72f1f323_f5a6dcde",
+      "range": {
+        "startLine": 817,
+        "startChar": 0,
+        "endLine": 832,
+        "endChar": 0
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0ee99e99_fb0439b5",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 7
@@ -358,6 +718,30 @@
       "writtenOn": "2019-09-03T14:57:03Z",
       "side": 1,
       "message": "Now that CONNECTIVITY_INTERNAL does not allow use of restricted networks any more, do we need to give CONNECTIVITY_USE_RESTRICTED_NETWORKS to any apps. An app that has CONNECTIVITY_INTERNAL today will no longer be able to use restricted networks unless it we give it CONNECTIVITY_USE_RESTRICTED_NETWORKS.",
+      "range": {
+        "startLine": 261,
+        "startChar": 34,
+        "endLine": 261,
+        "endChar": 70
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c5e03ae1_f106c933",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "In fact, we have check those apps who really needs to grant CONNECTIVITY_USE_RESTRICTED_NETWORKS permission on Android P and gave them permission(go/networkpermissions).",
+      "parentUuid": "0ee99e99_fb0439b5",
       "range": {
         "startLine": 261,
         "startChar": 34,
@@ -393,6 +777,30 @@
     },
     {
       "key": {
+        "uuid": "56a3ab59_dc6bcba1",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1917ba5c_a567a88f",
+      "range": {
+        "startLine": 211,
+        "startChar": 8,
+        "endLine": 211,
+        "endChar": 12
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "56ff323f_37bcab8c",
         "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
         "patchSetId": 7
@@ -413,6 +821,30 @@
       "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dc067a9b_037a89b5",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "56ff323f_37bcab8c",
+      "range": {
+        "startLine": 218,
+        "startChar": 8,
+        "endLine": 218,
+        "endChar": 12
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "68d496d9_6b9848b3",
+        "filename": "core/tests/ConnectivityManagerTest/AndroidManifest.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 0,
+      "message": "The required permission for setAirplaneMode() is NETWORK_SETTINGS, just replace the permission to the right one.",
+      "parentUuid": "5be9f1de_e33ab6a2",
+      "range": {
+        "startLine": 76,
+        "startChar": 0,
+        "endLine": 77,
+        "endChar": 79
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "95dd79cf_0b478eb6",
         "filename": "data/etc/privapp-permissions-platform.xml",
         "patchSetId": 7
@@ -36,6 +60,30 @@
       "writtenOn": "2019-09-03T14:57:03Z",
       "side": 0,
       "message": "What does this app use CONNECTIVITY_INTERNAL for? What will it use instead? I see this CL removing the permission but not adding another one in its pace. Was the permission unneeded?",
+      "range": {
+        "startLine": 69,
+        "startChar": 45,
+        "endLine": 69,
+        "endChar": 66
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3ca4d520_7793e86c",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 0,
+      "message": "I think so. Tracked the history of adding this permsision, this permission was added for using WifiManager#addNetwork()(ag/408924). However, design was changed by ag/1738617 w/o use the WifiManager#addNetwork(), but the permission didn\u0027t remove with that commit. So CONNECTIVITY_INTERNAL is no longer needed for managedprovisioning and can be removed.",
+      "parentUuid": "95dd79cf_0b478eb6",
       "range": {
         "startLine": 69,
         "startChar": 45,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "102b3d9d_680b9f99",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 0,
+      "message": "OMADM service needs CONNECTIVITY_USE_RESTRICTED_NETWORKS instead of CONNECTIVITY_INTERNAL. Because this app have to request FOTA connection. In fact, we just added CONNECTIVITY_USE_RESTRICTED_NETWORKS to this app on Android P. Before that, this app was using CONNECTIVITY_INTERNAL for requesting FOTA connection. Hence, we should remove this redundant permission.",
+      "parentUuid": "5059f6c1_bda258fa",
+      "range": {
+        "startLine": 106,
+        "startChar": 8,
+        "endLine": 106,
+        "endChar": 69
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "af4f6675_e9d57648",
         "filename": "data/etc/privapp-permissions-platform.xml",
         "patchSetId": 7
@@ -82,6 +154,30 @@
       "writtenOn": "2019-09-03T14:57:03Z",
       "side": 0,
       "message": "Ditto. Was this unused?",
+      "range": {
+        "startLine": 252,
+        "startChar": 8,
+        "endLine": 252,
+        "endChar": 69
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96e41a54_24fd9e51",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 0,
+      "message": "I don\u0027t know actually. I have ran the CtsNetTestCases w/o this permission but no test is failed by no permission.",
+      "parentUuid": "af4f6675_e9d57648",
       "range": {
         "startLine": 252,
         "startChar": 8,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "88a42fa7_a69f806e",
+        "filename": "packages/CarrierDefaultApp/AndroidManifest.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 0,
+      "message": "Yes, carrierdefaultapp requires this permission for using ConnectivityManager#getCaptivePortalServerUrl(). Since the API is going to deprecate and we alreay notify app owner to use their own url, this app doesn\u0027t need this permission anymore.",
+      "parentUuid": "ff2d30ae_0b5456cf",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 79
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "38f8cb27_359b7ac7",
         "filename": "packages/VpnDialogs/AndroidManifest.xml",
         "patchSetId": 7
@@ -128,6 +248,30 @@
       "writtenOn": "2019-09-03T14:57:03Z",
       "side": 0,
       "message": "This is surprising. Was this really unused?",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 79
+      },
+      "revId": "1566e18657f89410c2f4d248209863cb6cd9b460",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b96462a7_800b09c0",
+        "filename": "packages/VpnDialogs/AndroidManifest.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-10T03:51:18Z",
+      "side": 0,
+      "message": "Yes. vpndialogs needs this permission to call ConnectivityService#getAlwaysOnVpnPackage() before but this API changed the permission from CONNECTIVITY_INTERNAL to CONTROL_ALWAYS_ON_VPN(aosp/886073). Again, the permission forgot to remove from vpndialogs. So we should remove this redundant permission.",
+      "parentUuid": "38f8cb27_359b7ac7",
       "range": {
         "startLine": 24,
         "startChar": 4,
