@@ -2100,7 +2100,7 @@ public final class ProcessList {
             if (lrui <= mLruProcessActivityStart) {
                 mLruProcessActivityStart--;
             }
-            if (lrui <= mLruProcessServiceStart) {
+            if (lrui <= mLruProcessServiceStart && mLruProcessServiceStart > 0) {
                 mLruProcessServiceStart--;
             }
             mLruProcesses.remove(lrui);
