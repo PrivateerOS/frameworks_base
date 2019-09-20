@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c0a668ca_162cad04",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 889,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2019-09-20T23:23:18Z",
+      "side": 1,
+      "message": "from inside AudioService no need to create an AudioManager instance: directly call internal methods:\nsetMicrophoneMute(im.isMicMuted());",
+      "range": {
+        "startLine": 888,
+        "startChar": 8,
+        "endLine": 889,
+        "endChar": 51
+      },
+      "revId": "ebd73c71ba46c6f9d5f1fe7135ec72a2131148a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bd503e95_9668975b",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1031,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2019-09-20T23:23:18Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 1031,
+        "startChar": 0,
+        "endLine": 1031,
+        "endChar": 87
+      },
+      "revId": "ebd73c71ba46c6f9d5f1fe7135ec72a2131148a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
