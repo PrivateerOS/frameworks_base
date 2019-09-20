@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "d2c4d984_ff607210",
+        "filename": "core/java/android/app/job/JobInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-09-20T09:17:28Z",
+      "side": 1,
+      "message": "Use aosp/1126541 to follow up this part.",
+      "parentUuid": "e658c477_e66ee723",
+      "range": {
+        "startLine": 242,
+        "startChar": 42,
+        "endLine": 242,
+        "endChar": 55
+      },
+      "revId": "c8da9a8eacde7a5d82d53c4e034a133d8fc26213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c8999712_c25b7dd1",
         "filename": "core/java/android/net/ConnectivityManager.java",
         "patchSetId": 7
