@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b1c4428b_54f6ce4b",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 889,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2019-09-24T18:29:48Z",
+      "side": 1,
+      "message": "nit: 8-space hanging indent, not alignment",
+      "revId": "9d4941478aeea058f2467ee90d1a99cd6b28b7c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bf9e24e7_cbced782",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1031,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2019-09-24T18:29:48Z",
+      "side": 1,
+      "message": "Presumably we only want to set this if we actually know the physical switch state? i.e:\n\n  final int isMicMuted \u003d im.isMicMuted();\n  if (isMicMuted !\u003d InputManager.SWITCH_STATE_UNKNOWN) {\n      setMicrophoneMuteNoCallerCheck(im.isMicMuted() !\u003d InputManager.SWITCH_STATE_OFF,\n              getCurrentUserId());\n  }",
+      "range": {
+        "startLine": 1031,
+        "startChar": 8,
+        "endLine": 1031,
+        "endChar": 87
+      },
+      "revId": "9d4941478aeea058f2467ee90d1a99cd6b28b7c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6acf4a9f_d89af359",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1032,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2019-09-24T18:29:48Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "9d4941478aeea058f2467ee90d1a99cd6b28b7c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
