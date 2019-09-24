@@ -3000,6 +3000,9 @@
          empty string is passed in -->
     <string name="config_wlan_data_service_class" translatable="false"></string>
 
+    <!-- Flag specifying whether IWLAN data service is enabled on device -->
+    <bool name="config_device_iwlan_data_service_enabled">false</bool>
+
     <bool name="config_networkSamplingWakesDevice">true</bool>
 
     <!--From SmsMessage-->
