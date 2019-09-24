@@ -991,6 +991,23 @@ public final class ObjectAnimator extends ValueAnimator {
         }
     }
 
+    /**
+     * true if this animator has been canceled.
+     */
+    @CallSuper
+    @Override
+    boolean animateBasedOnTime(long currentTime) {
+	boolean done = super.animateBasedOnTime(currentTime);
+        final Object target = getTarget();
+
+        if (mTarget != null && target == null) {
+            // cancel has been called through animateValue
+            done = true;
+        }
+        return done;
+    }
+
+
     @Override
     boolean isInitialized() {
         return mInitialized;
