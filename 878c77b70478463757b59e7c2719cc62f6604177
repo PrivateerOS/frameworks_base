@@ -16,6 +16,24 @@
       "revId": "878c77b70478463757b59e7c2719cc62f6604177",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "58f4e5f0_90830ebc",
+        "filename": "Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-09-30T09:08:00Z",
+      "side": 1,
+      "message": "You\u0027re suggesting I *move* it there, right?\n\nWhat are the semantics of \"non-updatable\" vs. \"updatable\" here? Is this about mainline? (MimeMap is not currently a separate module, although it\u0027s reasonably likely that it will become one in the medium term future, which is aided by my setting it up as a fairly separate component).\n\n\n(Either way, I don\u0027t plan to hold up this CL topic for this; I\u0027m happy to tweak in a follow-up CL, though).",
+      "parentUuid": "8009c837_4f1d0750",
+      "revId": "878c77b70478463757b59e7c2719cc62f6604177",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
