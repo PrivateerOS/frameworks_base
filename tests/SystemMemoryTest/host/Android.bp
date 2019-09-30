@@ -16,5 +16,4 @@ java_test_host {
     name: "system-memory-test",
     srcs: ["src/**/*.java"],
     libs: ["tradefed"],
-    test_suites: ["general-tests"],
 }
