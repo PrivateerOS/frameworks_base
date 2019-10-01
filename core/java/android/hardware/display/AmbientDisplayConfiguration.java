@@ -22,9 +22,12 @@ import android.os.Build;
 import android.os.SystemProperties;
 import android.provider.Settings;
 import android.text.TextUtils;
+import android.util.ArrayMap;
 
 import com.android.internal.R;
 import com.android.internal.util.ArrayUtils;
+
+import java.util.Map;
 
 /**
  * AmbientDisplayConfiguration encapsulates reading access to the configuration of ambient display.
@@ -36,6 +39,25 @@ public class AmbientDisplayConfiguration {
     private static final String TAG = "AmbientDisplayConfig";
     private final Context mContext;
     private final boolean mAlwaysOnByDefault;
+
+    /** Copied from android.provider.Settings.Secure since these keys are hidden. */
+    private static final String[] DOZE_SETTINGS = {
+            Settings.Secure.DOZE_ENABLED,
+            Settings.Secure.DOZE_ALWAYS_ON,
+            Settings.Secure.DOZE_PICK_UP_GESTURE,
+            Settings.Secure.DOZE_PULSE_ON_LONG_PRESS,
+            Settings.Secure.DOZE_DOUBLE_TAP_GESTURE,
+            Settings.Secure.DOZE_WAKE_LOCK_SCREEN_GESTURE,
+            Settings.Secure.DOZE_WAKE_DISPLAY_GESTURE,
+            Settings.Secure.DOZE_TAP_SCREEN_GESTURE
+    };
+
+    /** Non-user editable doze settings */
+    private static final String[] NON_USER_EDITABLE_DOZE_SETTINGS = {
+            Settings.Secure.DOZE_QUICK_PICKUP_GESTURE
+    };
+
+    final Map<String, String> mInitialValues = new ArrayMap<>();
 
     /** {@hide} */
     @TestApi
@@ -258,5 +280,49 @@ public class AmbientDisplayConfiguration {
 
     private boolean boolSetting(String name, int user, int def) {
         return Settings.Secure.getIntForUser(mContext.getContentResolver(), name, def, user) != 0;
+    }
+
+    /** {@hide} */
+    @TestApi
+    public void disableDozeSettings() {
+        disableDozeSettings(false);
+    }
+
+    /** {@hide} */
+    @TestApi
+    public void disableDozeSettings(boolean nonUserEditable) {
+        if (!mInitialValues.isEmpty()) {
+            throw new IllegalStateException("Don't call #disableDozeSettings more than once," +
+                    "without first calling #restoreDozeSettings");
+        }
+        for (String name : DOZE_SETTINGS) {
+            mInitialValues.put(name, getDozeSetting(name));
+            putDozeSetting(name, "0");
+        }
+        if (nonUserEditable) {
+            for (String name : NON_USER_EDITABLE_DOZE_SETTINGS) {
+                mInitialValues.put(name, getDozeSetting(name));
+                putDozeSetting(name, "0");
+            }
+        }
+    }
+
+    /** {@hide} */
+    @TestApi
+    public void restoreDozeSettings() {
+        if (!mInitialValues.isEmpty()) {
+            for (String name : DOZE_SETTINGS) {
+                putDozeSetting(name, mInitialValues.get(name));
+            }
+            mInitialValues.clear();
+        }
+    }
+
+    private String getDozeSetting(String name) {
+        return Settings.Secure.getString(mContext.getContentResolver(), name);
+    }
+
+    private void putDozeSetting(String name, String value) {
+        Settings.Secure.putString(mContext.getContentResolver(), name, value);
     }
 }
