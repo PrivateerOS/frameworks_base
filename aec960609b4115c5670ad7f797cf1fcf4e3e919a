@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9184897f_a3cb6066",
+        "filename": "mime/java/android/content/type/DefaultMimeMapFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-10-01T07:54:53Z",
+      "side": 1,
+      "message": "@VisibleForTesting ?",
+      "range": {
+        "startLine": 60,
+        "startChar": 4,
+        "endLine": 60,
+        "endChar": 10
+      },
+      "revId": "aec960609b4115c5670ad7f797cf1fcf4e3e919a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ab0cd785_b931240c",
+        "filename": "mime/java/android/content/type/DefaultMimeMapFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-10-01T07:54:53Z",
+      "side": 1,
+      "message": "Suggestion: IMO it would be more obvious to pass the ClassLoader to use.\n\nThe other alternative is to use the context classloader, but I think passing the ClassLoader is better in this case / less prone to problems.",
+      "range": {
+        "startLine": 60,
+        "startChar": 33,
+        "endLine": 60,
+        "endChar": 38
+      },
+      "revId": "aec960609b4115c5670ad7f797cf1fcf4e3e919a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
