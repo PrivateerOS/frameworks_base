@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "4b496a6b_613e7609",
+        "filename": "mime/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-10-01T19:59:54Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 46,
+        "startChar": 23,
+        "endLine": 46,
+        "endChar": 35
+      },
+      "revId": "adeea59b4dbdc65ea9b479c3d613a1e933fb9fb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "184a0aed_d45ce4a5",
         "filename": "mime/Android.bp",
         "patchSetId": 3
@@ -46,6 +69,23 @@
       "revId": "adeea59b4dbdc65ea9b479c3d613a1e933fb9fb0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "33305cf6_47115208",
+        "filename": "mime/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-10-01T19:59:54Z",
+      "side": 1,
+      "message": "This could also be:\n\n  echo $(in) \u003e $(genDir)/list \u0026\u0026 $(location soong_zip) -o $(out) -j -P res/ -l $(genDir)/list\n\n-j throws away the input path, -P sets the path in the zip file to be res/",
+      "revId": "adeea59b4dbdc65ea9b479c3d613a1e933fb9fb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
