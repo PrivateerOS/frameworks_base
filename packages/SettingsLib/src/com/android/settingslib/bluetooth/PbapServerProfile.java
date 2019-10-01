@@ -29,6 +29,7 @@ import android.util.Log;
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.settingslib.R;
 
+import java.util.List;
 /**
  * PBAPServer Profile
  */
@@ -37,7 +38,8 @@ public class PbapServerProfile implements LocalBluetoothProfile {
 
     private BluetoothPbap mService;
     private boolean mIsProfileReady;
-
+    private final CachedBluetoothDeviceManager mDeviceManager;
+    private final LocalBluetoothProfileManager mProfileManager;
     @VisibleForTesting
     public static final String NAME = "PBAP Server";
 
@@ -58,6 +60,21 @@ public class PbapServerProfile implements LocalBluetoothProfile {
         @Override
         public void onServiceConnected(int profile, BluetoothProfile proxy) {
             mService = (BluetoothPbap) proxy;
+            // We just bound to the service, so refresh the UI for any connected PBAP devices.
+            List<BluetoothDevice> deviceList = mService.getConnectedDevices();
+            while (!deviceList.isEmpty()) {
+                BluetoothDevice nextDevice = deviceList.remove(0);
+                CachedBluetoothDevice device = mDeviceManager.findDevice(nextDevice);
+                // we may add a new device here, but generally this should not happen
+                if (device == null) {
+                    Log.w(TAG, "PbapServerProfile found new device: " + nextDevice);
+                    device = mDeviceManager.addDevice(nextDevice);
+                }
+                device.onProfileStateChanged(PbapServerProfile.this,
+                        BluetoothProfile.STATE_CONNECTED);
+                device.refresh();
+            }
+            mProfileManager.callServiceConnectedListeners();
             mIsProfileReady=true;
         }
 
@@ -76,7 +93,11 @@ public class PbapServerProfile implements LocalBluetoothProfile {
         return BluetoothProfile.PBAP;
     }
 
-    PbapServerProfile(Context context) {
+    PbapServerProfile(Context context,
+            CachedBluetoothDeviceManager deviceManager,
+            LocalBluetoothProfileManager profileManager) {
+        mDeviceManager = deviceManager;
+        mProfileManager = profileManager;
         BluetoothAdapter.getDefaultAdapter().getProfileProxy(context, new PbapServiceListener(),
                 BluetoothProfile.PBAP);
     }

@@ -196,13 +196,13 @@ public class LocalBluetoothProfileManager {
         }
         if (mPanProfile == null && supportedList.contains(BluetoothProfile.PAN)) {
             if (DEBUG) Log.d(TAG, "Adding local PAN profile");
-            mPanProfile = new PanProfile(mContext);
+            mPanProfile = new PanProfile(mContext, mDeviceManager, this);
             addPanProfile(mPanProfile, PanProfile.NAME,
                     BluetoothPan.ACTION_CONNECTION_STATE_CHANGED);
         }
         if (mPbapProfile == null && supportedList.contains(BluetoothProfile.PBAP)) {
             if (DEBUG) Log.d(TAG, "Adding local PBAP profile");
-            mPbapProfile = new PbapServerProfile(mContext);
+            mPbapProfile = new PbapServerProfile(mContext, mDeviceManager, this);
             addProfile(mPbapProfile, PbapServerProfile.NAME,
                     BluetoothPbap.ACTION_CONNECTION_STATE_CHANGED);
         }

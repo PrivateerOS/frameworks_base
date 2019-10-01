@@ -37,7 +37,8 @@ public class PanProfile implements LocalBluetoothProfile {
 
     private BluetoothPan mService;
     private boolean mIsProfileReady;
-
+    private final CachedBluetoothDeviceManager mDeviceManager;
+    private final LocalBluetoothProfileManager mProfileManager;
     // Tethering direction for each device
     private final HashMap<BluetoothDevice, Integer> mDeviceRoleMap =
             new HashMap<BluetoothDevice, Integer>();
@@ -53,6 +54,21 @@ public class PanProfile implements LocalBluetoothProfile {
 
         public void onServiceConnected(int profile, BluetoothProfile proxy) {
             mService = (BluetoothPan) proxy;
+            // We just bound to the service, so refresh the UI for any connected PAN devices.
+            List<BluetoothDevice> deviceList = mService.getConnectedDevices();
+            if (!deviceList.isEmpty()) {
+                BluetoothDevice nextDevice = deviceList.remove(0);
+                CachedBluetoothDevice device = mDeviceManager.findDevice(nextDevice);
+                // we may add a new device here, but generally this should not happen
+                if (device == null) {
+                    Log.w(TAG, "PanProfile found new device: " + nextDevice);
+                    device = mDeviceManager.addDevice(nextDevice);
+                }
+                device.onProfileStateChanged(PanProfile.this,
+                        BluetoothProfile.STATE_CONNECTED);
+                device.refresh();
+            }
+            mProfileManager.callServiceConnectedListeners();
             mIsProfileReady=true;
         }
 
@@ -70,7 +86,11 @@ public class PanProfile implements LocalBluetoothProfile {
         return BluetoothProfile.PAN;
     }
 
-    PanProfile(Context context) {
+    PanProfile(Context context,
+            CachedBluetoothDeviceManager deviceManager,
+            LocalBluetoothProfileManager profileManager) {
+        mDeviceManager = deviceManager;
+        mProfileManager = profileManager;
         BluetoothAdapter.getDefaultAdapter().getProfileProxy(context, new PanServiceListener(),
             BluetoothProfile.PAN);
     }
