@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "184a0aed_d45ce4a5",
+        "filename": "mime/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-10-01T16:39:14Z",
+      "side": 1,
+      "message": "Might be worth getting Colin or Dan to give this a once-over in case there\u0027s an easier way (perhaps after submission if you don\u0027t want to hang around).",
+      "range": {
+        "startLine": 59,
+        "startChar": 0,
+        "endLine": 59,
+        "endChar": 12
+      },
+      "revId": "adeea59b4dbdc65ea9b479c3d613a1e933fb9fb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
