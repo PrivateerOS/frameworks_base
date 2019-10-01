@@ -34,6 +34,24 @@
       "revId": "878c77b70478463757b59e7c2719cc62f6604177",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "58b023f3_5740a326",
+        "filename": "Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2019-10-01T03:59:14Z",
+      "side": 1,
+      "message": "yes, i suggested moving.\n\nI know mimemap is not a separate module currently, but if you put its source files here, then you will end up compiling it twice; once for the \u0027framework\u0027 library, and once for the \u0027mimemap\u0027 library.",
+      "parentUuid": "58f4e5f0_90830ebc",
+      "revId": "878c77b70478463757b59e7c2719cc62f6604177",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
