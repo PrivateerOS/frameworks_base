@@ -8531,6 +8531,7 @@ public final class Settings {
          * {@link Display.STATE_OFF} and {@link Display.STATE_DOZE}.
          * @hide
          */
+        @Readable
         public static final String DOZE_QUICK_PICKUP_GESTURE = "doze_quick_pickup_gesture";
 
         /**
