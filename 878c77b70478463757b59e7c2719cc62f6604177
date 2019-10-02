@@ -52,6 +52,24 @@
       "revId": "878c77b70478463757b59e7c2719cc62f6604177",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ee14e4ff_509acde4",
+        "filename": "Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-10-02T20:17:38Z",
+      "side": 1,
+      "message": "My understanding is that because\n\n(a) we need a static_lib .jar so that we can bundle the java_resources in addition to the classes, and\n(b) targets other than \"framework.jar\" might need to depend on the sources, e.g. to generate API docs or stubs,\n\nthe only way we could avoid double compilation is if we had the static_lib *only* contain the resources, but I\u0027m not sure if that is better (separating the sources from the resources seems a bit weird?).\n\n\u003d\u003d\u003d\n\nRegarding your concrete suggestion of moving it here: If we do that, then framework-doc-stubs-default won\u0027t depend on it (which works, but only by accident because framework-mime-sources happens to not contribute to an API surface). Right?\n\n\u003d\u003d\u003d\n\nI\u0027d still like to know what the semantics of \"non-updatable\" vs. \"updatable\" here are; does updatable mean part of a module?",
+      "parentUuid": "58b023f3_5740a326",
+      "revId": "878c77b70478463757b59e7c2719cc62f6604177",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
