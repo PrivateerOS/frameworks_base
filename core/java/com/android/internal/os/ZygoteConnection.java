@@ -305,6 +305,7 @@ class ZygoteConnection {
     }
 
     private void handleBootCompleted() {
+        mSocketOutStream.writeInt(0);
         VMRuntime.bootCompleted();
     }
 
