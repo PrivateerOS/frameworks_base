@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6cca71d2_9fd0a3f8",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1278,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2019-10-02T13:05:41Z",
+      "side": 1,
+      "message": "No need for this comment; it\u0027s enough to have that in the changelist summary",
+      "range": {
+        "startLine": 1277,
+        "startChar": 24,
+        "endLine": 1278,
+        "endChar": 59
+      },
+      "revId": "cffa14dc330938e88b3c330b6fa1034d39993468",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
