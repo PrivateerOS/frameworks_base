@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d49b81d1_f912d0de",
+        "filename": "mime/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-10-02T19:58:30Z",
+      "side": 1,
+      "message": "Sorry, forgot to address this before submitting. Addressed (slightly differently from how you had suggested because that would still have yielded broken grammar) by \n\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/1132715",
+      "parentUuid": "4b496a6b_613e7609",
+      "range": {
+        "startLine": 46,
+        "startChar": 23,
+        "endLine": 46,
+        "endChar": 35
+      },
+      "revId": "adeea59b4dbdc65ea9b479c3d613a1e933fb9fb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "184a0aed_d45ce4a5",
         "filename": "mime/Android.bp",
         "patchSetId": 3
@@ -86,6 +110,24 @@
       "revId": "adeea59b4dbdc65ea9b479c3d613a1e933fb9fb0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9189d8c2_c174966f",
+        "filename": "mime/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-10-02T19:58:30Z",
+      "side": 1,
+      "message": "Not done.\n\nAs discussed, this doesn\u0027t work because soong_zip -l expects the filenames to be separated by newline rather than any whitespace. It\u0027d work if we made the following change in build/soong, but that would break any filenames that contain whitespace:\n\ndiff --git a/zip/zip.go b/zip/zip.go\nindex 707c4ef1..3c710a78 100644\n--- a/zip/zip.go\n+++ b/zip/zip.go\n@@ -145,7 +145,7 @@ func (b *FileArgsBuilder) List(name string) *FileArgsBuilder {\n        }\n \n        arg :\u003d b.state\n-       arg.SourceFiles \u003d strings.Split(string(list), \"\\n\")\n+       arg.SourceFiles \u003d strings.Fields(string(list))\n        b.fileArgs \u003d append(b.fileArgs, arg)\n        return b\n }",
+      "parentUuid": "33305cf6_47115208",
+      "revId": "adeea59b4dbdc65ea9b479c3d613a1e933fb9fb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
