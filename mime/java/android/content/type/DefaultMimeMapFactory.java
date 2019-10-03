@@ -27,6 +27,7 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
 import java.util.function.Function;
+import java.util.function.Supplier;
 import java.util.regex.Pattern;
 
 /**
@@ -51,6 +52,15 @@ public class DefaultMimeMapFactory {
         Class c = DefaultMimeMapFactory.class;
         // The resources are placed into the res/ path by the "mimemap-res.jar" genrule.
         return create(resourceName -> c.getResourceAsStream("/res/" + resourceName));
+    }
+
+    /**
+     * Returns a memoizing supplier that {@link #create() creates} the default
+     * {@link MimeMap} instance lazily the first time {@link Supplier#get()} is
+     * called, and then keeps returning the same instance in future.
+     */
+    public static Supplier<MimeMap> createSupplier() {
+        return new MemoizingSupplier<>(DefaultMimeMapFactory::create);
     }
 
     private static final Pattern SPLIT_PATTERN = Pattern.compile("\\s+");
@@ -108,4 +118,27 @@ public class DefaultMimeMapFactory {
         return result;
     }
 
+    static final class MemoizingSupplier<T> implements Supplier<T> {
+        private volatile Supplier<T> mDelegate;
+        private volatile T mInstance;
+        private volatile boolean mInitialized = false;
+
+        public MemoizingSupplier(Supplier<T> delegate) {
+            this.mDelegate = Objects.requireNonNull(delegate);
+        }
+
+        @Override
+        public T get() {
+            if (!mInitialized) {
+                synchronized (this) {
+                    if (!mInitialized) {
+                        mInstance = mDelegate.get();
+                        mDelegate = null;
+                        mInitialized = true;
+                    }
+                }
+            }
+            return mInstance;
+        }
+    }
 }
