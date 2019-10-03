@@ -1761,7 +1761,6 @@ public class IpSecService extends IIpSecService.Stub {
             socketRecord =
                     userRecord.mEncapSocketRecords.getResourceOrThrow(c.getEncapSocketResourceId());
         }
-        SpiRecord spiRecord = userRecord.mSpiRecords.getResourceOrThrow(c.getSpiResourceId());
 
         int mark =
                 (direction == IpSecManager.DIRECTION_OUT)
@@ -1814,7 +1813,8 @@ public class IpSecService extends IIpSecService.Stub {
             }
 
             // Update SA with tunnel mark (ikey or okey based on direction)
-            createOrUpdateTransform(c, transformResourceId, spiRecord, socketRecord);
+            createOrUpdateTransform(c, transformResourceId, transformInfo.getSpiRecord(),
+                    socketRecord);
         } catch (ServiceSpecificException e) {
             if (e.errorCode == EINVAL) {
                 throw new IllegalArgumentException(e.toString());
