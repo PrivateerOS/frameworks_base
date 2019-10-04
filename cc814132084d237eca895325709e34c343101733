@@ -140,6 +140,30 @@
     },
     {
       "key": {
+        "uuid": "18ceaaea_64616d5e",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3999,
+      "author": {
+        "id": 1520437
+      },
+      "writtenOn": "2019-10-04T10:36:04Z",
+      "side": 1,
+      "message": "As you might know, NCM tethering is for our Mirrorlink function.\n\nMirrorlink: Our Carkit solution which works via Tethering with ncm0 interface.\n\nSo NCM Tethering should work regardless of supporting Tethering. (NCM Tethering is just local network configuration)\n\nThat is why we ignore the global settings for NCM.",
+      "parentUuid": "806a97a1_d6cab421",
+      "range": {
+        "startLine": 3999,
+        "startChar": 36,
+        "endLine": 3999,
+        "endChar": 80
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "23841bbb_a0513994",
         "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
         "patchSetId": 4
@@ -186,6 +210,30 @@
     },
     {
       "key": {
+        "uuid": "088649f3_64bd7093",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1520437
+      },
+      "writtenOn": "2019-10-04T10:36:04Z",
+      "side": 1,
+      "message": "I get your point.\n\nOur app provides a switch which is maintained regardless the cable connection. (Different concept with USB Tethering)\n - Switch on : Ethernet Tethering\n - Switch off : Ethernet as a default network.\n\n\nSo there are 2 ways enabling Ethernet Tethering\n\n1) If users connect a LAN which is connected to PC in the state of switch on, we should handle this when interfaceAdded() is called. (eth0 interface is added as soon as we connect it)\n2) If users connect a LAN which is connected to PC in the state of switch off, and try to switch on, then the app calls startTethering(TETHERING_ETHERNET)\n\n\nIn case of #1, what is better way to do that? Just call entitlement method in interfaceAdded()?",
+      "parentUuid": "d799a3fb_c934f009",
+      "range": {
+        "startLine": 384,
+        "startChar": 12,
+        "endLine": 384,
+        "endChar": 32
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "fea34283_0fff07ba",
         "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
         "patchSetId": 4
@@ -197,6 +245,30 @@
       "writtenOn": "2019-08-01T10:00:20Z",
       "side": 1,
       "message": "What is the purpose of updateConfiguration ??\nYou shouldn\u0027t call updateConfiguration here. updateConfiguration() is not thread-safe function. It must only be use under the mLooper thread.",
+      "range": {
+        "startLine": 1002,
+        "startChar": 12,
+        "endLine": 1002,
+        "endChar": 31
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "033ece3f_2cc1e3fc",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1002,
+      "author": {
+        "id": 1520437
+      },
+      "writtenOn": "2019-10-04T10:36:04Z",
+      "side": 1,
+      "message": "My mistake. Will be deleted.",
+      "parentUuid": "fea34283_0fff07ba",
       "range": {
         "startLine": 1002,
         "startChar": 12,
@@ -243,6 +315,30 @@
       "writtenOn": "2019-08-26T12:20:59Z",
       "side": 1,
       "message": "It seems strange to me that it\u0027s possible to stop USB tethering by calling setNcmTethering(false). Presumably there should be at the very least some comments on setNcmTethering and setUsbTethering to explain that they are exclusive but no check is performed, but ideally setNcmTethering should return an error if USB tethering is active and vice-versa.\n\nAlso, I can\u0027t tell what your implementation of NCM does since I don\u0027t have the code, but what happens if USB tethering is active and setNcmTethering(true) is called ? I get this is not supposed to happen as Settings probably won\u0027t do that, but this code should still be resilient to this kind of thing.",
+      "range": {
+        "startLine": 1011,
+        "startChar": 16,
+        "endLine": 1011,
+        "endChar": 31
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "245e97de_c3399a50",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1011,
+      "author": {
+        "id": 1520437
+      },
+      "writtenOn": "2019-10-04T10:36:04Z",
+      "side": 1,
+      "message": "Actually, We have a menu \"Mirrorlink\" which is our carkit solution. (Settings \u003e Connections \u003e More \u003e MirrorLink).\n\nFYI) MirrorLink works via Tethering with ncm interface\n\nSo we grayed-out USB Tethering menu when NCM Tethering is on, and grayed-out NCM Tethering when USB Tethering is on. (Settings app checks it by calling getTetheredIfaces())\n\nWhat do you think about this? As there is no Mirrorlink on other OEM\u0027s devices.",
+      "parentUuid": "0477ae7a_7fdb4a22",
       "range": {
         "startLine": 1011,
         "startChar": 16,
