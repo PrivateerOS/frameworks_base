@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b587ab59_d9726008",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 779,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-10-07T23:46:25Z",
+      "side": 1,
+      "message": "not anymore",
+      "range": {
+        "startLine": 779,
+        "startChar": 39,
+        "endLine": 779,
+        "endChar": 50
+      },
+      "revId": "31c9e13cd6327b626e4e8d20b3611e512baadfe8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
