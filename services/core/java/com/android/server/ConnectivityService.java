@@ -566,8 +566,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
     // A helper object to track the current default HTTP proxy. ConnectivityService needs to tell
     // the world when it changes.
-    @VisibleForTesting
-    protected final ProxyTracker mProxyTracker;
+    private final ProxyTracker mProxyTracker;
 
     final private SettingsObserver mSettingsObserver;
 
@@ -1175,6 +1174,11 @@ public class ConnectivityService extends IConnectivityManager.Stub
     @VisibleForTesting
     void updatePrivateDnsSettings() {
         mHandler.sendEmptyMessage(EVENT_PRIVATE_DNS_SETTINGS_CHANGED);
+    }
+
+    @VisibleForTesting
+    void updateProxyInfoForPac(@NonNull final ProxyInfo proxyInfo) {
+        Message.obtain(mHandler, EVENT_PROXY_HAS_CHANGED, proxyInfo).sendToTarget();
     }
 
     private void handleAlwaysOnNetworkRequest(
