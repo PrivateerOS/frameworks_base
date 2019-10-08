@@ -46,7 +46,14 @@
     <uses-permission android:name="android.permission.INSTALL_PACKAGES" />
     <uses-permission android:name="android.permission.NETWORK_STACK" />
 
-    <application>
+    <!--
+        android:debuggable="true" is required to load jvmti dependencies,
+        otherwise it gets the following error message at runtime.
+
+        Openjdkjvmti plugin was loaded on a non-debuggable Runtime.
+        Plugin was loaded too late to change runtime state to DEBUGGABLE.
+    -->
+    <application android:label="FrameworksNetTests" android:debuggable="true">
         <uses-library android:name="android.test.runner" />
     </application>
 

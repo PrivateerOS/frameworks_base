@@ -58,7 +58,7 @@ android_test {
         "frameworks-base-testutils",
         "frameworks-net-integration-testutils",
         "framework-protos",
-        "mockito-target-minus-junit4",
+        "mockito-target-inline-minus-junit4",
         "net-tests-utils",
         "platform-test-annotations",
         "services.core",
@@ -68,5 +68,10 @@ android_test {
         "android.test.runner",
         "android.test.base",
         "android.test.mock",
+    ],
+
+    jni_libs: [
+        // For mockito inline
+        "libdexmakerjvmtiagent",
     ],
 }
