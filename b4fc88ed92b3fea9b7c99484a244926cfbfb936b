@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4c0a8edc_eaee2e6c",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 992,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-10-08T14:45:29Z",
+      "side": 1,
+      "message": "I think elsewhere in core libraries we use \"-source\" (without \u0027s\u0027)?\n\nIt\u0027s annoying though that line 988 uses -sources and the other ones use -srcs. Gah :-/",
+      "range": {
+        "startLine": 992,
+        "startChar": 29,
+        "endLine": 992,
+        "endChar": 36
+      },
+      "revId": "b4fc88ed92b3fea9b7c99484a244926cfbfb936b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
