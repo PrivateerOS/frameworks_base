@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "86de8169_78231e53",
+        "filename": "core/java/android/net/MacAddress.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-09T06:21:45Z",
+      "side": 1,
+      "message": "Did you miss this comment ?",
+      "range": {
+        "startLine": 57,
+        "startChar": 10,
+        "endLine": 57,
+        "endChar": 88
+      },
+      "revId": "9cf32d8096f941f000241c8da189255516861496",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a9ceb467_36f47672",
+        "filename": "core/java/android/net/MacAddress.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-09T06:21:45Z",
+      "side": 1,
+      "message": "I don\u0027t think you can make this SystemApi because it\u0027s not subject to a permission check. There is no usage of it in this class : can the users of this constant be updated to use their own constant ?",
+      "range": {
+        "startLine": 61,
+        "startChar": 35,
+        "endLine": 61,
+        "endChar": 52
+      },
+      "revId": "9cf32d8096f941f000241c8da189255516861496",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f9cb3551_ada6977a",
+        "filename": "core/java/android/net/MacAddress.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-09T06:21:45Z",
+      "side": 1,
+      "message": "Just make this public",
+      "range": {
+        "startLine": 422,
+        "startChar": 5,
+        "endLine": 422,
+        "endChar": 14
+      },
+      "revId": "9cf32d8096f941f000241c8da189255516861496",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0147b866_d12b9052",
+        "filename": "core/java/android/net/MacAddress.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-09T06:21:45Z",
+      "side": 1,
+      "message": "Same",
+      "range": {
+        "startLine": 437,
+        "startChar": 5,
+        "endLine": 437,
+        "endChar": 14
+      },
+      "revId": "9cf32d8096f941f000241c8da189255516861496",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
