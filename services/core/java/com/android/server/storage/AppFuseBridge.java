@@ -57,7 +57,6 @@ public class AppFuseBridge implements Runnable {
     public ParcelFileDescriptor addBridge(MountScope mountScope)
             throws FuseUnavailableMountException, NativeDaemonConnectorException {
         try {
-            synchronized (this) {
                 Preconditions.checkArgument(mScopes.indexOfKey(mountScope.mountId) < 0);
                 if (mNativeLoop == 0) {
                     throw new FuseUnavailableMountException(mountScope.mountId);
@@ -71,7 +70,6 @@ public class AppFuseBridge implements Runnable {
                 mScopes.put(mountScope.mountId, mountScope);
                 mountScope = null;
                 return result;
-            }
         } finally {
             IoUtils.closeQuietly(mountScope);
         }
