@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f4db9629_63203b1c",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/EntitlementManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-12T07:11:40Z",
+      "side": 1,
+      "message": "Blank",
+      "range": {
+        "startLine": 90,
+        "startChar": 0,
+        "endLine": 91,
+        "endChar": 6
+      },
+      "revId": "2cd5812d36824fc128d95a2e0be824be4451f7d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93564339_14d3a80e",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/EntitlementManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-12T07:11:40Z",
+      "side": 1,
+      "message": "Blank",
+      "range": {
+        "startLine": 115,
+        "startChar": 0,
+        "endLine": 115,
+        "endChar": 8
+      },
+      "revId": "2cd5812d36824fc128d95a2e0be824be4451f7d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ef152053_6e56d26c",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/EntitlementManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-12T07:11:40Z",
+      "side": 1,
+      "message": "Space",
+      "range": {
+        "startLine": 139,
+        "startChar": 29,
+        "endLine": 139,
+        "endChar": 30
+      },
+      "revId": "2cd5812d36824fc128d95a2e0be824be4451f7d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b987ef5b_63398199",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/EntitlementManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 664,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-12T07:11:40Z",
+      "side": 1,
+      "message": "Blank",
+      "range": {
+        "startLine": 664,
+        "startChar": 0,
+        "endLine": 664,
+        "endChar": 8
+      },
+      "revId": "2cd5812d36824fc128d95a2e0be824be4451f7d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85621260_dff0f43a",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/EntitlementManagerTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-12T07:11:40Z",
+      "side": 1,
+      "message": "Blank",
+      "range": {
+        "startLine": 82,
+        "startChar": 0,
+        "endLine": 82,
+        "endChar": 4
+      },
+      "revId": "2cd5812d36824fc128d95a2e0be824be4451f7d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
