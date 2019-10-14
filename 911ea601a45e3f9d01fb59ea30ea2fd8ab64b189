@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5dcbbdaf_651d7c88",
+        "filename": "core/java/android/app/NotificationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1641,
+      "author": {
+        "id": 1278152
+      },
+      "writtenOn": "2019-10-14T13:48:58Z",
+      "side": 1,
+      "message": "add state to hashCode",
+      "range": {
+        "startLine": 1640,
+        "startChar": 12,
+        "endLine": 1641,
+        "endChar": 45
+      },
+      "revId": "911ea601a45e3f9d01fb59ea30ea2fd8ab64b189",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
