@@ -234,6 +234,30 @@
     },
     {
       "key": {
+        "uuid": "cc90d3c8_f9798918",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-14T12:38:35Z",
+      "side": 1,
+      "message": "I think the better way is the App handle case#1. There is a new added ethernet state change intent added by your another change. App should also listen this intent to aware ethernet is availabe. If the ethernet tethering setting is ON, then the App call startTethering to setup ethernet tethering. if ethernet tethering setting is OFF, App can do nothing(maybe ??) and ethernet should be atomically setup by original ethernet flow.",
+      "parentUuid": "088649f3_64bd7093",
+      "range": {
+        "startLine": 384,
+        "startChar": 12,
+        "endLine": 384,
+        "endChar": 32
+      },
+      "revId": "cc814132084d237eca895325709e34c343101733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "fea34283_0fff07ba",
         "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
         "patchSetId": 4

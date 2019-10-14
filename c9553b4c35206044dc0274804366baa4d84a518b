@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c25e0367_1cb923eb",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-14T12:38:35Z",
+      "side": 1,
+      "message": "This looks strange to me. I think tethering should not start itself automatically, it would let the logic be complexity(e.g. Entitlement). The better way is let settings call startTethering to enable/disable tethering. All of existing tethering follow this way, Ethernet tethering should not be special unless there is strong reason.\nAccording your comment, the use case is users connect a LAN which is connected to PC in the state of switch on. I think the settings should aware this case and call startTethering.",
+      "range": {
+        "startLine": 385,
+        "startChar": 0,
+        "endLine": 387,
+        "endChar": 9
+      },
+      "revId": "c9553b4c35206044dc0274804366baa4d84a518b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f9f61cd5_1caaf02f",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 747,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-14T12:38:35Z",
+      "side": 1,
+      "message": "Like other tethering type, have a function hadleEthernetAction(Intent intent) and call tetherMatchingInterfaces instead of setEtherentTethering.",
+      "range": {
+        "startLine": 745,
+        "startChar": 0,
+        "endLine": 747,
+        "endChar": 72
+      },
+      "revId": "c9553b4c35206044dc0274804366baa4d84a518b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b149946_71eea545",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1028,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-14T12:38:35Z",
+      "side": 1,
+      "message": "Lets simply the call flow and let it be similar as usb tethering.\nEthernet controller settings -\u003e ConnectivityManager#startTethering -\u003e Tethering#setEthernetTethering -\u003e Ethernetmanager#setEthernetTethering -\u003e EthernetTracker send callback or intent notify ethernet state change -\u003e Tethering#onRecieve receive ethernet change intent -\u003e tetherMatchingInterfaces(IpServer.STATE_TETHERED or IpServer.STATE_AVAILABLE, TETHERING_ETHERNET);",
+      "range": {
+        "startLine": 1018,
+        "startChar": 0,
+        "endLine": 1028,
+        "endChar": 9
+      },
+      "revId": "c9553b4c35206044dc0274804366baa4d84a518b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "57aaf389_f59f92b0",
+        "filename": "services/net/java/android/net/ip/IpServer.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-14T12:38:35Z",
+      "side": 1,
+      "message": "Question: why ignore setInterfaceDown for ethernet tethering.",
+      "revId": "c9553b4c35206044dc0274804366baa4d84a518b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
