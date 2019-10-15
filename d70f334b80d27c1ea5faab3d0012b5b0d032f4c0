@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a5f03bf_41a35c20",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/OffloadController.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-15T01:37:22Z",
+      "side": 1,
+      "message": "linkproperties?",
+      "range": {
+        "startLine": 364,
+        "startChar": 39,
+        "endLine": 364,
+        "endChar": 53
+      },
+      "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8d567a7e_a44247a1",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/OffloadController.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-15T01:37:22Z",
+      "side": 1,
+      "message": "linkproperties?",
+      "range": {
+        "startLine": 391,
+        "startChar": 34,
+        "endLine": 391,
+        "endChar": 48
+      },
+      "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "92da9b81_bb109e08",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/OffloadController.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-15T01:37:22Z",
+      "side": 1,
+      "message": "Could we print an error log here?",
+      "range": {
+        "startLine": 641,
+        "startChar": 47,
+        "endLine": 641,
+        "endChar": 50
+      },
+      "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "493af8c0_ea70c9d8",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-15T01:37:22Z",
+      "side": 1,
+      "message": "nat? NAT?",
+      "range": {
+        "startLine": 80,
+        "startChar": 31,
+        "endLine": 80,
+        "endChar": 34
+      },
+      "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a08bf702_d6addda6",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/OffloadControllerTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-15T01:37:22Z",
+      "side": 1,
+      "message": "You can use assertThrows instead as below.\n\nassertThrows(SettingNotFoundException.class, () -\u003e\n        Settings.Global.getInt(mContentResolver, TETHER_OFFLOAD_DISABLED));",
+      "range": {
+        "startLine": 151,
+        "startChar": 8,
+        "endLine": 155,
+        "endChar": 0
+      },
+      "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "426a4571_d44ac0bc",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/OffloadControllerTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-15T01:37:22Z",
+      "side": 1,
+      "message": "Ditto",
+      "range": {
+        "startLine": 171,
+        "startChar": 8,
+        "endLine": 175,
+        "endChar": 0
+      },
+      "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
