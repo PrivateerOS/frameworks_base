@@ -58,6 +58,8 @@ public final class NetworkCapabilities implements Parcelable {
     private static final int INVALID_UID = -1;
 
     /**
+     * The caller should prevent to repeat adding the network capabilities which
+     * DEFAULT_CAPABILITIES already included.
      * @hide
      */
     @UnsupportedAppUsage
