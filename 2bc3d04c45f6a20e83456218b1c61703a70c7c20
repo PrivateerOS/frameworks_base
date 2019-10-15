@@ -22,6 +22,30 @@
       "revId": "2bc3d04c45f6a20e83456218b1c61703a70c7c20",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4e9a4fb4_d4ecab58",
+        "filename": "packages/Tethering/tests/unit/AndroidManifest.xml",
+        "patchSetId": 12
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-15T11:43:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "93b9513b_da149a43",
+      "range": {
+        "startLine": 19,
+        "startChar": 4,
+        "endLine": 19,
+        "endChar": 79
+      },
+      "revId": "2bc3d04c45f6a20e83456218b1c61703a70c7c20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
