@@ -9305,8 +9305,8 @@ public class PackageManagerService extends IPackageManager.Stub
                     throws PackageManagerException {
         final boolean scanSystemPartition = (parseFlags & PackageParser.PARSE_IS_SYSTEM_DIR) != 0;
         final String renamedPkgName;
-        final PackageSetting disabledPkgSetting;
-        final boolean isSystemPkgUpdated;
+        PackageSetting disabledPkgSetting;
+        boolean isSystemPkgUpdated;
         final boolean pkgAlreadyExists;
         PackageSetting pkgSetting;
 
@@ -9351,6 +9351,18 @@ public class PackageManagerService extends IPackageManager.Stub
                 Log.d(TAG, "Shared UserID " + pkg.mSharedUserId
                         + " (uid=" + sharedUserSetting.userId + "):"
                         + " packages=" + sharedUserSetting.packages);
+            }
+
+            if (scanSystemPartition && isSystemPkgUpdated && !pkgAlreadyExists) {
+                // The updated-package data for /system apk remains inconsistently
+                // after the package data for /data apk is lost accidentally.
+                // To recover it, enable /system apk and install it as non-updated system app.
+                Slog.w(TAG, "Inconsistent package setting of updated system app for "
+                        + disabledPkgName + ". To recover it, enable the system app"
+                        + "and install it as non-updated system app.");
+                mSettings.removeDisabledSystemPackageLPw(disabledPkgName);
+                disabledPkgSetting = mSettings.getDisabledSystemPkgLPr(disabledPkgName);
+                isSystemPkgUpdated = disabledPkgSetting != null;
             }
 
             if (scanSystemPartition) {
