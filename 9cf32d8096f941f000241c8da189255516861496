@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "442ded77_e63bbb34",
+        "filename": "core/java/android/net/MacAddress.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-10-15T09:31:55Z",
+      "side": 1,
+      "message": "Already notified wifi team to create their own constant for this purpose.",
+      "parentUuid": "a9ceb467_36f47672",
+      "range": {
+        "startLine": 61,
+        "startChar": 35,
+        "endLine": 61,
+        "endChar": 52
+      },
+      "revId": "9cf32d8096f941f000241c8da189255516861496",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f9cb3551_ada6977a",
         "filename": "core/java/android/net/MacAddress.java",
         "patchSetId": 3
@@ -71,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "5be20be4_58f93e08",
+        "filename": "core/java/android/net/MacAddress.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-10-15T09:31:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f9cb3551_ada6977a",
+      "range": {
+        "startLine": 422,
+        "startChar": 5,
+        "endLine": 422,
+        "endChar": 14
+      },
+      "revId": "9cf32d8096f941f000241c8da189255516861496",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0147b866_d12b9052",
         "filename": "core/java/android/net/MacAddress.java",
         "patchSetId": 3
@@ -91,6 +139,30 @@
       "revId": "9cf32d8096f941f000241c8da189255516861496",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aa24e212_7336905c",
+        "filename": "core/java/android/net/MacAddress.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-10-15T09:31:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0147b866_d12b9052",
+      "range": {
+        "startLine": 437,
+        "startChar": 5,
+        "endLine": 437,
+        "endChar": 14
+      },
+      "revId": "9cf32d8096f941f000241c8da189255516861496",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
