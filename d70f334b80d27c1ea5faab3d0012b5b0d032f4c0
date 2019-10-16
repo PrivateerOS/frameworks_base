@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b2a22e40_2c079d89",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/OffloadController.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-16T10:49:35Z",
+      "side": 1,
+      "message": "I think LinkProperties is better which is fully match the class name.",
+      "parentUuid": "3a5f03bf_41a35c20",
+      "range": {
+        "startLine": 364,
+        "startChar": 39,
+        "endLine": 364,
+        "endChar": 53
+      },
+      "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d567a7e_a44247a1",
         "filename": "packages/Tethering/src/com/android/server/connectivity/OffloadController.java",
         "patchSetId": 5
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "a49e4980_11a6cffe",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/OffloadController.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-16T10:49:35Z",
+      "side": 1,
+      "message": "I think LinkProperties is better which is fully match the class name.",
+      "parentUuid": "8d567a7e_a44247a1",
+      "range": {
+        "startLine": 391,
+        "startChar": 34,
+        "endLine": 391,
+        "endChar": 48
+      },
+      "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "92da9b81_bb109e08",
         "filename": "packages/Tethering/src/com/android/server/connectivity/OffloadController.java",
         "patchSetId": 5
@@ -68,6 +116,30 @@
       "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "27a3d82d_07640646",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/OffloadController.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-16T10:49:35Z",
+      "side": 1,
+      "message": "In current usage, I prefer don\u0027t add the log here. If exception happen, the return value would be null and the caller already print the error log(see l.585 and l.596).\nIllegalArgumentException is throw from https://cs.corp.google.com/aosp-master/libcore/luni/src/main/java/libcore/net/InetAddressUtils.java?q\u003dparseNumericAddress\u0026g\u003d0\u0026l\u003d76\nIt is very similar with log print by caller.",
+      "parentUuid": "92da9b81_bb109e08",
+      "range": {
+        "startLine": 641,
+        "startChar": 47,
+        "endLine": 641,
+        "endChar": 50
+      },
+      "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +189,30 @@
     },
     {
       "key": {
+        "uuid": "4904617f_41c63925",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/OffloadControllerTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-16T10:49:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a08bf702_d6addda6",
+      "range": {
+        "startLine": 151,
+        "startChar": 8,
+        "endLine": 155,
+        "endChar": 0
+      },
+      "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "426a4571_d44ac0bc",
         "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/OffloadControllerTest.java",
         "patchSetId": 5
@@ -137,6 +233,30 @@
       "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8d7b4212_d96972c9",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/OffloadControllerTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-16T10:49:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "426a4571_d44ac0bc",
+      "range": {
+        "startLine": 171,
+        "startChar": 8,
+        "endLine": 175,
+        "endChar": 0
+      },
+      "revId": "d70f334b80d27c1ea5faab3d0012b5b0d032f4c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
