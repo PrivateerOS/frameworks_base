@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e048e41f_0659021c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 11
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-10-16T08:12:05Z",
+      "side": 1,
+      "message": "ditto as Tether03. I cannot get the meaning of the note here. Are you trying to say the file is moved from frameworks/base/services/core/java/com/android/server/conectivity/tethering/EntitlementManager.java?\n\nsuppose it\u0027s able to see from the diff?\n\nand why only note the file but not EntitlementManagerTest.java?",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 33
+      },
+      "revId": "6d93afddecbce80acf1227d7009999a4f7060e2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b9c784bb_fb9e9f5d",
+        "filename": "services/core/Android.bp",
+        "patchSetId": 11
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-10-16T08:12:05Z",
+      "side": 1,
+      "message": "If it\u0027s an independent task, would it be better to have a bug to track these TODOs in *.bp? If you could remember where to remove, it\u0027s also fine.\n\nBtw, it\u0027s hard to figure out the purpose of the TODO but probably the other reviewers have better insight on it.",
+      "range": {
+        "startLine": 86,
+        "startChar": 3,
+        "endLine": 86,
+        "endChar": 7
+      },
+      "revId": "6d93afddecbce80acf1227d7009999a4f7060e2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
