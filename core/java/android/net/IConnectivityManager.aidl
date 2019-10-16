@@ -94,6 +94,8 @@ interface IConnectivityManager
             + "as Alternative")
     String[] getTetheringErroredIfaces();
 
+    String[] getLocalOnlyIfaces();
+
     @UnsupportedAppUsage(maxTargetSdk = 29,
             publicAlternatives = "Use {@code TetheringManager#getTetherableUsbRegexs} as alternative")
     String[] getTetherableUsbRegexs();

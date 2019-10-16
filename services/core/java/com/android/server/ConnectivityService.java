@@ -3996,6 +3996,14 @@ public class ConnectivityService extends IConnectivityManager.Stub
     }
 
     @Override
+    public String[] getLocalOnlyIfaces() {
+        final TetheringManager tm = (TetheringManager) mContext.getSystemService(
+                Context.TETHERING_SERVICE);
+
+        return tm.getLocalOnlyIfaces();
+    }
+
+    @Override
     @Deprecated
     public String[] getTetherableUsbRegexs() {
         final TetheringManager tm = (TetheringManager) mContext.getSystemService(
