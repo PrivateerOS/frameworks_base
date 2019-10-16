@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "107d6e56_5a970847",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-10-16T18:20:47Z",
+      "side": 1,
+      "message": "It\u0027s not clear from the bug or this description exactly why this is OK, but from discussion it\u0027s the right thing to do. Can you clarify what\u0027s actually happening in this scenario to explain why we don\u0027t need a valid SpiRecord when applying a transform?",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 12
+      },
+      "revId": "e741aee1b3f732de67755e31ffffb551322fe4e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
