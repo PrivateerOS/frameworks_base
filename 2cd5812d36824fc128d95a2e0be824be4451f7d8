@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "21bba09b_dbc51cb3",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/EntitlementManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-16T06:58:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f24ff0d6_ba7b4e25",
+      "range": {
+        "startLine": 90,
+        "startChar": 0,
+        "endLine": 91,
+        "endChar": 6
+      },
+      "revId": "2cd5812d36824fc128d95a2e0be824be4451f7d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "93564339_14d3a80e",
         "filename": "packages/Tethering/src/com/android/server/connectivity/EntitlementManager.java",
         "patchSetId": 8
@@ -93,6 +117,30 @@
       "revId": "2cd5812d36824fc128d95a2e0be824be4451f7d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9346dd2_b5655d71",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/EntitlementManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-16T06:58:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12f705ed_c63321a5",
+      "range": {
+        "startLine": 115,
+        "startChar": 0,
+        "endLine": 115,
+        "endChar": 8
+      },
+      "revId": "2cd5812d36824fc128d95a2e0be824be4451f7d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -187,6 +235,30 @@
       "revId": "2cd5812d36824fc128d95a2e0be824be4451f7d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fadc7409_229ebac8",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/EntitlementManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 664,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-16T06:58:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "76324d02_30d6ddf0",
+      "range": {
+        "startLine": 664,
+        "startChar": 0,
+        "endLine": 664,
+        "endChar": 8
+      },
+      "revId": "2cd5812d36824fc128d95a2e0be824be4451f7d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
