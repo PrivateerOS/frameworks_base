@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a2d52700_dc4d09d4",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 12
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-16T07:44:30Z",
+      "side": 0,
+      "message": "I am surprised the vpndialogs package could function without this, is it not using anything guarded by this permission ?",
+      "range": {
+        "startLine": 341,
+        "startChar": 45,
+        "endLine": 341,
+        "endChar": 66
+      },
+      "revId": "04665dbfccd9705172caf2d283651499d6dacd25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "89f6f58f_0f04f01e",
+        "filename": "packages/SystemUI/tests/AndroidManifest.xml",
+        "patchSetId": 12
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-16T07:44:30Z",
+      "side": 0,
+      "message": "You did run the test after making this change right ? It\u0027s surprising the sysui tests don\u0027t need this but also don\u0027t need OBSERVE_NETWORK_POLICY instead. Maybe NETWORK_SETTINGS now covers everything they test ?",
+      "range": {
+        "startLine": 38,
+        "startChar": 54,
+        "endLine": 38,
+        "endChar": 75
+      },
+      "revId": "04665dbfccd9705172caf2d283651499d6dacd25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "53550710_e33d6652",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-16T07:44:30Z",
+      "side": 0,
+      "message": "Hopefully this test still works right ? Are you sure we want to remove it ? If nothing is using this permission any more then maybe indeed we want to remove it.",
+      "range": {
+        "startLine": 210,
+        "startChar": 58,
+        "endLine": 210,
+        "endChar": 79
+      },
+      "revId": "04665dbfccd9705172caf2d283651499d6dacd25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

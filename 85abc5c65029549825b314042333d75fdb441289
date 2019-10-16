@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7e3c0bd0_490b08a3",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1362,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-16T07:44:30Z",
+      "side": 1,
+      "message": "As we seem to have no CTS for this, it might even return null or an empty URL for all we know.",
+      "range": {
+        "startLine": 1362,
+        "startChar": 36,
+        "endLine": 1362,
+        "endChar": 39
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "98f1abf3_b0bd3b20",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 12
+      },
+      "lineNbr": 1706,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-16T07:44:30Z",
+      "side": 1,
+      "message": "I suggest adding a few comments about why it\u0027s deprecated and what to do instead of using this. Tentative wording :\n\n\n  This permission used to allow too broad access to sensitive methods and all its uses have been replaced by a more appropriate permission. Most uses have been replaced with a NETWORK_STACK or NETWORK_SETTINGS check. Please look up the documentation of the individual functions to figure out what permission now protects the individual function.",
+      "range": {
+        "startLine": 1706,
+        "startChar": 10,
+        "endLine": 1706,
+        "endChar": 20
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f43fec3b_5cd58dd1",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1661,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-16T07:44:30Z",
+      "side": 1,
+      "message": "Maybe keep a bit of the comment :\n\n// This contains IMSI details, so make sure the caller is privileged",
+      "range": {
+        "startLine": 1661,
+        "startChar": 21,
+        "endLine": 1661,
+        "endChar": 48
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2c746961_6234ed49",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 2010,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-16T07:44:30Z",
+      "side": 1,
+      "message": "I don\u0027t think we need this. The network stack does not register a factory or an agent. If it does in the future then it should secure the NETWORK_FACTORY permission. So I think here just enforcing NETWORK_FACTORY is what we want.",
+      "range": {
+        "startLine": 2010,
+        "startChar": 29,
+        "endLine": 2010,
+        "endChar": 62
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0171ae59_7c85c28b",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-16T07:44:30Z",
+      "side": 1,
+      "message": "Ouch CONNECTIVITY_ACTION. Can you please :\n• File a bug saying this should be migrated to network callback\n• Assign the bug to me and cc sudheersai@\n• Leave a TODO in this place with a reference to the bug",
+      "range": {
+        "startLine": 825,
+        "startChar": 61,
+        "endLine": 825,
+        "endChar": 80
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "753e89e9_e4f68047",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 4941,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-16T07:44:30Z",
+      "side": 1,
+      "message": "I think we wanted network settings for this",
+      "range": {
+        "startLine": 4941,
+        "startChar": 21,
+        "endLine": 4941,
+        "endChar": 48
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32e98584_2753a188",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1025,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-16T07:44:30Z",
+      "side": 1,
+      "message": "above ? Where above ?",
+      "range": {
+        "startLine": 1025,
+        "startChar": 26,
+        "endLine": 1025,
+        "endChar": 31
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
