@@ -45,6 +45,30 @@
       "revId": "6d93afddecbce80acf1227d7009999a4f7060e2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d4384d7d_2b970153",
+        "filename": "services/core/Android.bp",
+        "patchSetId": 11
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-16T17:21:22Z",
+      "side": 1,
+      "message": "These to be removed groups is used to let framework static include these file groups before we switch flow from framework to independent service.\nThey are removed in patch 7(https://android-review.googlesource.com/c/platform/frameworks/base/+/1131002)",
+      "parentUuid": "b9c784bb_fb9e9f5d",
+      "range": {
+        "startLine": 86,
+        "startChar": 3,
+        "endLine": 86,
+        "endChar": 7
+      },
+      "revId": "6d93afddecbce80acf1227d7009999a4f7060e2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
