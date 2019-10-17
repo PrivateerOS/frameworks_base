@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bd4e7812_cda094ef",
+        "filename": "packages/Tethering/Android.bp",
+        "patchSetId": 16
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-17T09:34:05Z",
+      "side": 1,
+      "message": "Nit : \"will\" or \"should\"",
+      "range": {
+        "startLine": 66,
+        "startChar": 14,
+        "endLine": 66,
+        "endChar": 19
+      },
+      "revId": "6a8bb6fe112074294a6e9d207182500be643e78c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "765fc6f6_4c85a010",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-17T09:34:05Z",
+      "side": 1,
+      "message": "Are you sure you want to move this to this new package ? I understand that because this is in the tethering module \"tethering\" is baseline here, but the same thing can be said of connectivity or server. At least I don\u0027t see why \"com.android.server.connectivity\" makes more sense than \"com.android.server.connectivity.tethering\".\n\nI think keeping the old package name is probably best. If you have any good reason to change, maybe change it to something shorter and simpler now that it\u0027s local ?",
+      "range": {
+        "startLine": 17,
+        "startChar": 27,
+        "endLine": 17,
+        "endChar": 39
+      },
+      "revId": "6a8bb6fe112074294a6e9d207182500be643e78c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0981fb9d_98fba0f8",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/TetheringConfigurationTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-17T09:34:05Z",
+      "side": 1,
+      "message": "This is fine for now but if my recollection is correct this won\u0027t work once you build separately",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 79
+      },
+      "revId": "6a8bb6fe112074294a6e9d207182500be643e78c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
