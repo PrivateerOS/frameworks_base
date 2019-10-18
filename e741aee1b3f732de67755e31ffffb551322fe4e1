@@ -22,6 +22,30 @@
       "revId": "e741aee1b3f732de67755e31ffffb551322fe4e1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9aac1aaf_4c7c8ea4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2019-10-18T21:05:42Z",
+      "side": 1,
+      "message": "Done. added more context.",
+      "parentUuid": "107d6e56_5a970847",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 12
+      },
+      "revId": "e741aee1b3f732de67755e31ffffb551322fe4e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
