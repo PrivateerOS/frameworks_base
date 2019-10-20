@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1710ccd7_c7a5ffdb",
+        "filename": "core/java/android/os/Build.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1088,
+      "author": {
+        "id": 1130703
+      },
+      "writtenOn": "2019-10-20T13:38:08Z",
+      "side": 1,
+      "message": "This would always end up with \"Required  is empty\", wouldn\u0027t it? at least there is an \"isEmpty\" check right above it. Should make it \"Required ro.system.build.fingerprint is empty!\"",
+      "revId": "3c865f4dbe0fc9a84574bb393c858bfadcb29095",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
