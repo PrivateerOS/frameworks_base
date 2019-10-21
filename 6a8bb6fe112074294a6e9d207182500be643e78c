@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "675330cf_8491b460",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-21T12:39:08Z",
+      "side": 1,
+      "message": "So you intend to do this for every file in tethering/ ? Then the main reason to not move them out of connectivity and/or server is because Tethering.java is here ? Let me offer a bit of perspective here : Tethering.java is in server/connectivity/ so that it\u0027s in the same package as other same-level files, however the tethering functionality is essentially implemented in the tethering/ directory. This mimics what other services do : ConnectivityService.java is just in server/ while the functionality is in server/connectivity/ and server/net/.\n\nI agree this is not necessarily very easy to understand ; really my preference would be to move Tethering.java under tethering/. I\u0027m not sure if that causes any package-private visibility problems.\n\n\nOther reviewers, can you please chime in ? +lorenzo, +reminv, +chiachangwang, +paulhu, +junyulai, +lucaslin : any of you with an opinion, can you please weigh in here ? I\u0027m happy to keep what Mark has done if one or two other people agree this new package is better.",
+      "parentUuid": "f54fb2dd_16932085",
+      "range": {
+        "startLine": 17,
+        "startChar": 27,
+        "endLine": 17,
+        "endChar": 39
+      },
+      "revId": "6a8bb6fe112074294a6e9d207182500be643e78c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0981fb9d_98fba0f8",
         "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/TetheringConfigurationTest.java",
         "patchSetId": 16
@@ -131,6 +155,30 @@
       "side": 1,
       "message": "Currently tethering would build as InProcessTethering(running the same process and share the same uid with system server) before we cut off dependencies as system server. Yes, it won\u0027t work  because tethering build as \"Tethering\" package which would run in network stack process and it should be replaced as tethering internal resource in the following entitlement refactor.",
       "parentUuid": "0981fb9d_98fba0f8",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 79
+      },
+      "revId": "6a8bb6fe112074294a6e9d207182500be643e78c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c1531c8c_e5d03de6",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/TetheringConfigurationTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-21T12:39:08Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "19571f82_2e7a70f4",
       "range": {
         "startLine": 27,
         "startChar": 0,
