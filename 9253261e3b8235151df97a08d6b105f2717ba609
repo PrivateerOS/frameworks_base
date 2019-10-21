@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "ab89a1fb_b4a29617",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-21T08:47:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "18f2fac5_60579334",
+      "range": {
+        "startLine": 1,
+        "startChar": 1,
+        "endLine": 1,
+        "endChar": 2
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6fa45e4d_e7982f64",
         "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
         "patchSetId": 3

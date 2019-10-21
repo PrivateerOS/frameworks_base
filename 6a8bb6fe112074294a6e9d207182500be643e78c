@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b22a1661_4ed36484",
+        "filename": "packages/Tethering/Android.bp",
+        "patchSetId": 16
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-21T08:47:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd4e7812_cda094ef",
+      "range": {
+        "startLine": 66,
+        "startChar": 14,
+        "endLine": 66,
+        "endChar": 19
+      },
+      "revId": "6a8bb6fe112074294a6e9d207182500be643e78c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "765fc6f6_4c85a010",
         "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
         "patchSetId": 16
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "f54fb2dd_16932085",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-21T08:47:18Z",
+      "side": 1,
+      "message": "Yes, there are some reasons that I want to change its package name:\n1. consistent file path and package name that Tethering.java is in  com.android.server.connectivity but others are in com.android.server.connectivity.tethering\n2. Shorter path.\n3. They already placed in tethering app, it sees be redundant to have a tethering folder to these tethering files.",
+      "parentUuid": "765fc6f6_4c85a010",
+      "range": {
+        "startLine": 17,
+        "startChar": 27,
+        "endLine": 17,
+        "endChar": 39
+      },
+      "revId": "6a8bb6fe112074294a6e9d207182500be643e78c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0981fb9d_98fba0f8",
         "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/TetheringConfigurationTest.java",
         "patchSetId": 16
@@ -59,6 +107,30 @@
       "writtenOn": "2019-10-17T09:34:05Z",
       "side": 1,
       "message": "This is fine for now but if my recollection is correct this won\u0027t work once you build separately",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 79
+      },
+      "revId": "6a8bb6fe112074294a6e9d207182500be643e78c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "19571f82_2e7a70f4",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/TetheringConfigurationTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-21T08:47:18Z",
+      "side": 1,
+      "message": "Currently tethering would build as InProcessTethering(running the same process and share the same uid with system server) before we cut off dependencies as system server. Yes, it won\u0027t work  because tethering build as \"Tethering\" package which would run in network stack process and it should be replaced as tethering internal resource in the following entitlement refactor.",
+      "parentUuid": "0981fb9d_98fba0f8",
       "range": {
         "startLine": 27,
         "startChar": 0,
