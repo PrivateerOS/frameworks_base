@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cd48c455_7cff0187",
+        "filename": "packages/Tethering/Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-21T12:44:41Z",
+      "side": 1,
+      "message": "\"will\" like in the previous change",
+      "range": {
+        "startLine": 78,
+        "startChar": 14,
+        "endLine": 78,
+        "endChar": 19
+      },
+      "revId": "e4d7cf52f6cb47f926c1aa21b9e10fec94ef03ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
