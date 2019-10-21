@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5e7676fc_2972e621",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1362,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-21T07:01:38Z",
+      "side": 1,
+      "message": "Update the comments",
+      "parentUuid": "7e3c0bd0_490b08a3",
+      "range": {
+        "startLine": 1362,
+        "startChar": 36,
+        "endLine": 1362,
+        "endChar": 39
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "98f1abf3_b0bd3b20",
         "filename": "core/res/AndroidManifest.xml",
         "patchSetId": 12
@@ -45,6 +69,30 @@
       "revId": "85abc5c65029549825b314042333d75fdb441289",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6dc3150e_4c80c334",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 12
+      },
+      "lineNbr": 1706,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-21T07:01:38Z",
+      "side": 1,
+      "message": "Take your comments. Thanks.",
+      "parentUuid": "98f1abf3_b0bd3b20",
+      "range": {
+        "startLine": 1706,
+        "startChar": 10,
+        "endLine": 1706,
+        "endChar": 20
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "aa4cbbe6_3eba2373",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1661,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-21T07:01:38Z",
+      "side": 1,
+      "message": "Sure, it\u0027s useful comment.",
+      "parentUuid": "f43fec3b_5cd58dd1",
+      "range": {
+        "startLine": 1661,
+        "startChar": 21,
+        "endLine": 1661,
+        "endChar": 48
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2c746961_6234ed49",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 12
@@ -91,6 +163,30 @@
       "revId": "85abc5c65029549825b314042333d75fdb441289",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e1a793ba_b51f7908",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 2010,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-21T07:01:38Z",
+      "side": 1,
+      "message": "Make sense. Remove it.",
+      "parentUuid": "2c746961_6234ed49",
+      "range": {
+        "startLine": 2010,
+        "startChar": 29,
+        "endLine": 2010,
+        "endChar": 62
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "3f3ba215_14722d7f",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-21T07:01:38Z",
+      "side": 1,
+      "message": "Created b/143034208 and assigned to you.",
+      "parentUuid": "0171ae59_7c85c28b",
+      "range": {
+        "startLine": 825,
+        "startChar": 61,
+        "endLine": 825,
+        "endChar": 80
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "753e89e9_e4f68047",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 12
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "43d4ebe3_08e6912a",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 4941,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-21T07:01:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "753e89e9_e4f68047",
+      "range": {
+        "startLine": 4941,
+        "startChar": 21,
+        "endLine": 4941,
+        "endChar": 48
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "32e98584_2753a188",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 12
@@ -160,6 +304,30 @@
       "revId": "85abc5c65029549825b314042333d75fdb441289",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e77574df_a26c1ba8",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1025,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-21T07:01:38Z",
+      "side": 1,
+      "message": "It means permission will be checked on Line 411 based on ag/135950. But permssion has been removed by ag/544632 due to it\u0027s not worked. So I think we should remove this redundant comments.",
+      "parentUuid": "32e98584_2753a188",
+      "range": {
+        "startLine": 1025,
+        "startChar": 26,
+        "endLine": 1025,
+        "endChar": 31
+      },
+      "revId": "85abc5c65029549825b314042333d75fdb441289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "78463d4f_104fdd75",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 12
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-21T07:01:38Z",
+      "side": 0,
+      "message": "Yes. vpndialogs needs this permission to call ConnectivityService#getAlwaysOnVpnPackage() before but this API changed the permission from CONNECTIVITY_INTERNAL to CONTROL_ALWAYS_ON_VPN(aosp/886073).",
+      "parentUuid": "a2d52700_dc4d09d4",
+      "range": {
+        "startLine": 341,
+        "startChar": 45,
+        "endLine": 341,
+        "endChar": 66
+      },
+      "revId": "04665dbfccd9705172caf2d283651499d6dacd25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "89f6f58f_0f04f01e",
         "filename": "packages/SystemUI/tests/AndroidManifest.xml",
         "patchSetId": 12
@@ -59,6 +83,30 @@
       "writtenOn": "2019-10-16T07:44:30Z",
       "side": 0,
       "message": "Hopefully this test still works right ? Are you sure we want to remove it ? If nothing is using this permission any more then maybe indeed we want to remove it.",
+      "range": {
+        "startLine": 210,
+        "startChar": 58,
+        "endLine": 210,
+        "endChar": 79
+      },
+      "revId": "04665dbfccd9705172caf2d283651499d6dacd25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e8858ea3_f0366bea",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-10-21T07:01:38Z",
+      "side": 0,
+      "message": "You are right, we should keep CONNECTIVITY_INTERNAL in the test to verify the behavior that is met our expection after we deprecated it.",
+      "parentUuid": "53550710_e33d6652",
       "range": {
         "startLine": 210,
         "startChar": 58,
