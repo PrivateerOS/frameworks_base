@@ -120,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "aff5adf6_012f9042",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-10-22T03:53:51Z",
+      "side": 1,
+      "message": "Don\u0027t have enough context for this, but after offline discuss with Mark.\nGiven that the package name should be globally recognizable, also there are many tethering related files.\nI\u0027ll prefer keep its old package name, also prefer move Tethering.java under tethering/ if possible.",
+      "parentUuid": "675330cf_8491b460",
+      "range": {
+        "startLine": 17,
+        "startChar": 27,
+        "endLine": 17,
+        "endChar": 39
+      },
+      "revId": "6a8bb6fe112074294a6e9d207182500be643e78c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0981fb9d_98fba0f8",
         "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/TetheringConfigurationTest.java",
         "patchSetId": 16
