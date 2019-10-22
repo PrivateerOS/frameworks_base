@@ -22,6 +22,30 @@
       "revId": "e4d7cf52f6cb47f926c1aa21b9e10fec94ef03ca",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc556961_8d1fc06b",
+        "filename": "packages/Tethering/Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-22T08:26:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd48c455_7cff0187",
+      "range": {
+        "startLine": 78,
+        "startChar": 14,
+        "endLine": 78,
+        "endChar": 19
+      },
+      "revId": "e4d7cf52f6cb47f926c1aa21b9e10fec94ef03ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
