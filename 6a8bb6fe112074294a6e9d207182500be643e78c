@@ -144,6 +144,30 @@
     },
     {
       "key": {
+        "uuid": "6b2a42c6_a78d4638",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/TetheringConfiguration.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-22T03:56:49Z",
+      "side": 1,
+      "message": "Ack. Since both of you and Jean have the same opinion, I\u0027ll keep old package name and move Tethering.java to tethering folder.",
+      "parentUuid": "aff5adf6_012f9042",
+      "range": {
+        "startLine": 17,
+        "startChar": 27,
+        "endLine": 17,
+        "endChar": 39
+      },
+      "revId": "6a8bb6fe112074294a6e9d207182500be643e78c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0981fb9d_98fba0f8",
         "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/TetheringConfigurationTest.java",
         "patchSetId": 16
