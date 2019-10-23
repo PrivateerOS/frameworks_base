@@ -214,6 +214,23 @@
     },
     {
       "key": {
+        "uuid": "58ff6278_d6e197da",
+        "filename": "packages/Tethering/tests/unit/AndroidTest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-10-23T03:35:58Z",
+      "side": 1,
+      "message": "I think this file should not be necessary anymore if using Android.bp and the right folder structure",
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "aa729d13_0eaf7d05",
         "filename": "packages/Tethering/tests/unit/AndroidTest.xml",
         "patchSetId": 3
@@ -258,6 +275,30 @@
       "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7c2c1e5e_9c6bc178",
+        "filename": "packages/Tethering/tests/unit/AndroidTest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-10-23T03:35:58Z",
+      "side": 1,
+      "message": "Unit tests can typically use hidden APIs (not CTS and GTS in theory though). But this should be automatic when using android_test in Android.bp.",
+      "parentUuid": "aa729d13_0eaf7d05",
+      "range": {
+        "startLine": 26,
+        "startChar": 22,
+        "endLine": 26,
+        "endChar": 39
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
