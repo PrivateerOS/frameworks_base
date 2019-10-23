@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3ccb42c7_39f8406c",
+        "filename": "tests/net/common/java/android/net/MacAddressTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-23T02:58:58Z",
+      "side": 1,
+      "message": "Why is this change needed ?\n\nAlso if you\u0027re going to make this change, can you please make them final (and add a constructor) ? Ignore this if you end up reverting.",
+      "range": {
+        "startLine": 40,
+        "startChar": 8,
+        "endLine": 40,
+        "endChar": 14
+      },
+      "revId": "5bd52d31016ec4fb5faa30479220b3bab103650d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30f5c8fa_ce55c42e",
+        "filename": "tests/net/common/java/android/net/MacAddressTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-23T02:58:58Z",
+      "side": 1,
+      "message": "This is @hide : I don\u0027t think this should be used in CTS. Partners are entitled to change this implementation detail.",
+      "range": {
+        "startLine": 54,
+        "startChar": 32,
+        "endLine": 54,
+        "endChar": 55
+      },
+      "revId": "5bd52d31016ec4fb5faa30479220b3bab103650d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "323c97be_8f937c9e",
+        "filename": "tests/net/common/java/android/net/MacAddressTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-23T02:58:58Z",
+      "side": 1,
+      "message": "Likewise",
+      "range": {
+        "startLine": 129,
+        "startChar": 33,
+        "endLine": 129,
+        "endChar": 51
+      },
+      "revId": "5bd52d31016ec4fb5faa30479220b3bab103650d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
