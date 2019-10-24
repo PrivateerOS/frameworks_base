@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "53e4550d_6d77191c",
+        "filename": "services/core/java/com/android/server/wm/RecentTasks.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2019-10-24T14:43:40Z",
+      "side": 1,
+      "message": "I think it isn\u0027t change the real task/stack, unlike previous case, it only changes the records in recents. So notifyTaskStackChanged doesn\u0027t seems appropriate.\n\nIs it possible to do something in the callback onRecentTaskListUpdated?",
+      "revId": "32c9251e0091202a55daece805d24df18d151650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
