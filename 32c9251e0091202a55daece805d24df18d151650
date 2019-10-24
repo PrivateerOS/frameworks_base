@@ -16,6 +16,24 @@
       "revId": "32c9251e0091202a55daece805d24df18d151650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ee13690b_c8b0b6d2",
+        "filename": "services/core/java/com/android/server/wm/RecentTasks.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2019-10-24T14:58:28Z",
+      "side": 1,
+      "message": "Sorry, please ignore previous comment.\n\nWill it work by changing the order of \"mTasks.remove(i)\" and notifyTaskRemoved?\nIt it better to fix the case that \"tr is null\" in removeTaskByIdLocked, because expect the process should be killed.",
+      "parentUuid": "53e4550d_6d77191c",
+      "revId": "32c9251e0091202a55daece805d24df18d151650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
