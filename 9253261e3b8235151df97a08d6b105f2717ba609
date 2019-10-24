@@ -231,6 +231,24 @@
     },
     {
       "key": {
+        "uuid": "59fe8c93_1bfd2e8f",
+        "filename": "packages/Tethering/tests/unit/AndroidTest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-24T06:05:53Z",
+      "side": 1,
+      "message": "Thanks. Don\u0027t know about this. You are right, unittest still work fine after removing this AndroidTest.xml.",
+      "parentUuid": "58ff6278_d6e197da",
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "aa729d13_0eaf7d05",
         "filename": "packages/Tethering/tests/unit/AndroidTest.xml",
         "patchSetId": 3
@@ -299,6 +317,30 @@
       "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1e2ac067_ef5a230f",
+        "filename": "packages/Tethering/tests/unit/AndroidTest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-10-24T06:05:53Z",
+      "side": 1,
+      "message": "Ack, this file is not necessary anymore.",
+      "parentUuid": "7c2c1e5e_9c6bc178",
+      "range": {
+        "startLine": 26,
+        "startChar": 22,
+        "endLine": 26,
+        "endChar": 39
+      },
+      "revId": "9253261e3b8235151df97a08d6b105f2717ba609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
