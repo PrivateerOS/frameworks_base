@@ -70,6 +70,24 @@
       "revId": "878c77b70478463757b59e7c2719cc62f6604177",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "de0180c3_dabb757a",
+        "filename": "Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2019-10-28T05:55:17Z",
+      "side": 1,
+      "message": "I am sorry that I didn\u0027t reply here. For the distinction between non-updatable and updatable, yes, I meant that updatable would be for modules. \n\n\u003e Regarding your concrete suggestion of moving it here: If we do that, then framework-doc-stubs-default won\u0027t depend on it (which works, but only by accident because framework-mime-sources happens to not contribute to an API surface). Right?\n\nRight. So, it is also suggested to add framework-mime-sources to the srcs property of framework-doc-stubs-default. Please notice that things like updatable-media-srcs are already there.\n\n\u003e the only way we could avoid double compilation is if we had the static_lib *only* contain the resources, but I\u0027m not sure if that is better (separating the sources from the resources seems a bit weird?).\n\nNo. I am not suggesting to have a resource-only jar. To be clear, these are my suggestions:\n\n1) remove framework-mime-sources from framework-non-updatable-sources. (this is because you don\u0027t want to actually compile it for \u0027framework.jar\u0027. you are statically linking to the mimemap library built from the sources)\n2) add framework-mime-sources to framework-all-sources, and srcs property of framework-doc-stubs-default. so that any API (either public or private) from the sources could be exposed to others.\n3) move the static dependency to \u0027mimemap\u0027 library from \u0027framework-defaults\u0027 to \u0027frameworks\u0027. framework-defaults is shared between framework and other buildtime-only libraries. What you really need is to include it (along with resources) only to frameworks.jar but not to others.",
+      "parentUuid": "ee14e4ff_509acde4",
+      "revId": "878c77b70478463757b59e7c2719cc62f6604177",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
