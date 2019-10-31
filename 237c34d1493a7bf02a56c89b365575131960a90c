@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "572038fd_85808045",
+        "filename": "startop/view_compiler/dex_builder.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1335232
+      },
+      "writtenOn": "2019-10-31T16:06:27Z",
+      "side": 1,
+      "message": "Do we need a ToBits here too?",
+      "revId": "237c34d1493a7bf02a56c89b365575131960a90c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
