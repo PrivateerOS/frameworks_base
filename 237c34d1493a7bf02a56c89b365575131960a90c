@@ -16,6 +16,24 @@
       "revId": "237c34d1493a7bf02a56c89b365575131960a90c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b3c9448_7995235f",
+        "filename": "startop/view_compiler/dex_builder.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1071150
+      },
+      "writtenOn": "2019-10-31T16:19:36Z",
+      "side": 1,
+      "message": "Oops, good spot. I pushed that through for consistency...mea culpa! The compiler only errors with Encode10X so PS2 just fixes that and reduces the size/scope of the diff. Happy to go the other way if you prefer. Thanks!",
+      "parentUuid": "572038fd_85808045",
+      "revId": "237c34d1493a7bf02a56c89b365575131960a90c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
