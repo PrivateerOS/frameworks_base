@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0b239eee_630b86d6",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2019-11-01T16:30:55Z",
+      "side": 1,
+      "message": "If it could only use public APIs then there would be no reason for having the library provided on Android as it could be provided by the support library. I did a lot of work to ensure that android.test.runner and android.test.base both only depended on public APIs (as they should be part of the support library) but this one could not, not without expanding the public API or removing functionality.",
+      "range": {
+        "startLine": 38,
+        "startChar": 30,
+        "endLine": 38,
+        "endChar": 73
+      },
+      "revId": "00ea0b1f91210a3e195a2106d18589a0048c95a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
