@@ -34,6 +34,24 @@
       "revId": "237c34d1493a7bf02a56c89b365575131960a90c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7fe94481_6aade1b8",
+        "filename": "startop/view_compiler/dex_builder.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1335232
+      },
+      "writtenOn": "2019-11-01T15:23:06Z",
+      "side": 1,
+      "message": "Sounds good. I like the consistency, but maybe we can do that as followup. Keeping the diff smaller sounds good to me.",
+      "parentUuid": "0b3c9448_7995235f",
+      "revId": "237c34d1493a7bf02a56c89b365575131960a90c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
