@@ -22,6 +22,30 @@
       "revId": "00ea0b1f91210a3e195a2106d18589a0048c95a3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f8d5ba53_47757a1b",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2019-11-02T04:15:18Z",
+      "side": 1,
+      "message": "Thanks for the clarification.",
+      "parentUuid": "0b239eee_630b86d6",
+      "range": {
+        "startLine": 38,
+        "startChar": 30,
+        "endLine": 38,
+        "endChar": 73
+      },
+      "revId": "00ea0b1f91210a3e195a2106d18589a0048c95a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
