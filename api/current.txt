@@ -47958,8 +47958,8 @@ package android.util {
     field @Deprecated public static final boolean RELEASE = true;
   }
 
-  public class DebugUtils {
-    method public static boolean isObjectSelected(Object);
+  @Deprecated public class DebugUtils {
+    method @Deprecated public static boolean isObjectSelected(Object);
   }
 
   public class DisplayMetrics {

@@ -29,6 +29,7 @@ import java.util.Locale;
 /**
  * <p>Various utilities for debugging and logging.</p>
  */
+@Deprecated
 public class DebugUtils {
     /** @hide */ public DebugUtils() {}
 
