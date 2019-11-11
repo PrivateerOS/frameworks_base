@@ -93,9 +93,12 @@ public class StagedRollbackTest extends BaseHostJUnit4Test {
         // Reduce health check deadline
         getDevice().executeShellCommand("device_config put rollback "
                 + "watchdog_request_timeout_millis 300000");
+        // Find NetworkStack path (can be NetworkStack.apk or NetworkStackNext.apk)
+        final String networkStackApk = getDevice().executeShellCommand(
+                "ls /system/priv-app/NetworkStack*/*.apk");
         // Simulate re-installation of new NetworkStack with rollbacks enabled
         getDevice().executeShellCommand("pm install -r --staged --enable-rollback "
-                + "/system/priv-app/NetworkStack/NetworkStack.apk");
+                + networkStackApk);
 
         // Sleep to allow writes to disk before reboot
         Thread.sleep(5000);
