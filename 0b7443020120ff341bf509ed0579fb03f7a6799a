@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1166b2df_a99ead2c",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2019-11-12T20:44:06Z",
+      "side": 1,
+      "message": "Do you see any issues without this? MmsService runs as phone uid, so it\u0027d be surprising if it didn\u0027t already have this permission.",
+      "revId": "0b7443020120ff341bf509ed0579fb03f7a6799a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
