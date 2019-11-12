@@ -4342,6 +4342,11 @@ package android.net.ipsec.ike {
     field @NonNull public final byte[] keyId;
   }
 
+  public final class IkeManager {
+    ctor public IkeManager(@NonNull android.content.Context);
+    method @NonNull public android.net.ipsec.ike.IkeSession openIkeSession(@NonNull android.net.ipsec.ike.IkeSessionOptions, @NonNull android.net.ipsec.ike.ChildSessionOptions, @NonNull java.util.concurrent.Executor, @NonNull android.net.ipsec.ike.IkeSessionCallback, @NonNull android.net.ipsec.ike.ChildSessionCallback);
+  }
+
   public final class IkeRfc822AddrIdentification extends android.net.ipsec.ike.IkeIdentification {
     ctor public IkeRfc822AddrIdentification(@NonNull String);
     field @NonNull public final String rfc822Name;
@@ -4357,6 +4362,13 @@ package android.net.ipsec.ike {
     method @NonNull public android.net.ipsec.ike.IkeSaProposal.Builder addIntegrityAlgorithm(int);
     method @NonNull public android.net.ipsec.ike.IkeSaProposal.Builder addPseudorandomFunction(int);
     method @NonNull public android.net.ipsec.ike.IkeSaProposal build();
+  }
+
+  public final class IkeSession implements java.lang.AutoCloseable {
+    method public void close();
+    method public void closeChildSession(@NonNull android.net.ipsec.ike.ChildSessionCallback);
+    method public void kill();
+    method public void openChildSession(@NonNull android.net.ipsec.ike.ChildSessionOptions, @NonNull android.net.ipsec.ike.ChildSessionCallback);
   }
 
   public interface IkeSessionCallback {
