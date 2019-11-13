@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2f4d36c1_ab0c6678",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-13T21:47:26Z",
+      "side": 1,
+      "message": "Maybe I\u0027m missing something else but what I observed is:\n- This pattern is consistent with NativeHandle.\n- If I remove these annotations, but autogen code using \u0027memory\u0027 doesn\u0027t compile (can\u0027t find the symbols), or at least not in the context of .../test/java_test/src/com/android/commands/hidl_test_java/HidlTestJava.java.\n\nI don\u0027t know enough about the build system to understand the inner workings of this, maybe there\u0027s another way.",
+      "parentUuid": "8171c417_6af39d0f",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 8
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "37179608_c2d4979a",
         "filename": "core/java/android/os/HidlMemory.java",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "a960db27_a3f315be",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-13T21:47:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37179608_c2d4979a",
+      "range": {
+        "startLine": 41,
+        "startChar": 4,
+        "endLine": 41,
+        "endChar": 17
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e0ae6925_4218c6e0",
         "filename": "core/java/android/os/HidlMemory.java",
         "patchSetId": 2
@@ -59,6 +107,30 @@
       "writtenOn": "2019-11-13T01:42:56Z",
       "side": 1,
       "message": "NativeHandle already has mOwn",
+      "range": {
+        "startLine": 45,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 31
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f2038028_11980582",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-13T21:47:26Z",
+      "side": 1,
+      "message": "This has to do with whether the HidlMemory owns the NativeHandle, not whether the NativeHandle owns the FileDescriptor.",
+      "parentUuid": "e0ae6925_4218c6e0",
       "range": {
         "startLine": 45,
         "startChar": 0,
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "2617e472_706a88a6",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-13T21:47:26Z",
+      "side": 1,
+      "message": "I don\u0027t understand the question. Seems like a good practice to validate the arguments, no?",
+      "parentUuid": "30521fcd_48af0ff8",
+      "range": {
+        "startLine": 60,
+        "startChar": 16,
+        "endLine": 60,
+        "endChar": 43
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6936b193_2bb71e67",
         "filename": "core/java/android/os/HidlMemory.java",
         "patchSetId": 2
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "2dafaca2_8d74ba7a",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-13T21:47:26Z",
+      "side": 1,
+      "message": "Requiring the client to call close() makes sharing scenarios very complicated and leads us to having to define a single owner that\u0027s responsible for closing once all other users have finished using the object.\nHaving this option allows either a shared ownership model (nobody calls close, it gets called automatically on destruction) or unique ownership model (owner can call close explicitly when done).",
+      "parentUuid": "6936b193_2bb71e67",
+      "range": {
+        "startLine": 134,
+        "startChar": 12,
+        "endLine": 134,
+        "endChar": 22
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a0215d02_f66e57ba",
         "filename": "core/java/android/os/HwBlob.java",
         "patchSetId": 2
@@ -128,6 +248,24 @@
       "writtenOn": "2019-11-13T01:42:56Z",
       "side": 1,
       "message": "and these would also be @hide",
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a1dc18ee_95ec399c",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-13T21:47:26Z",
+      "side": 1,
+      "message": "The entire class is @hide",
+      "parentUuid": "a0215d02_f66e57ba",
       "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -180,6 +318,54 @@
     },
     {
       "key": {
+        "uuid": "3512ca5f_f9694f60",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-13T21:47:26Z",
+      "side": 1,
+      "message": "As advertised: IndexOutOfBoundsException",
+      "parentUuid": "aee8e5e4_d54052e8",
+      "range": {
+        "startLine": 109,
+        "startChar": 20,
+        "endLine": 109,
+        "endChar": 28
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e5a1ae0_f301af43",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-13T21:47:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f8b2e940_655af33a",
+      "range": {
+        "startLine": 109,
+        "startChar": 38,
+        "endLine": 109,
+        "endChar": 40
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ff16e99f_76a81ca8",
         "filename": "core/java/android/os/HwBlob.java",
         "patchSetId": 2
@@ -200,6 +386,30 @@
       "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c5db8abf_002995d1",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-13T21:47:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ff16e99f_76a81ca8",
+      "range": {
+        "startLine": 342,
+        "startChar": 26,
+        "endLine": 342,
+        "endChar": 28
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -226,6 +436,30 @@
     },
     {
       "key": {
+        "uuid": "89906cb9_705ea23b",
+        "filename": "core/jni/android_os_HidlMemory.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-13T21:47:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea58b085_b7063431",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 40
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "14f4e5ae_e6bacee3",
         "filename": "core/jni/android_os_HidlMemory.cpp",
         "patchSetId": 2
@@ -237,6 +471,30 @@
       "writtenOn": "2019-11-13T01:42:56Z",
       "side": 1,
       "message": "should we be doing this in close instead? it\u0027s not a lot of memory, but for hwbinders, we had an issue at one point where data wasn\u0027t getting deleted quickly enough and so we moved the deletion of the native data to before finalize",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 53,
+        "endChar": 1
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db024734_18186a3b",
+        "filename": "core/jni/android_os_HidlMemory.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-13T21:47:26Z",
+      "side": 1,
+      "message": "This is a 40B struct attached to the Java object, representing its C++ counterpart. If you delete it on close(), you\u0027re have to recreate it if the HidlMemory instance is parceled again, which might be the case if a client hangs on to a single buffer that it uses for multiple transactions. So I don\u0027t know that there\u0027s actually one way that\u0027s better and the difference is tiny.",
+      "parentUuid": "14f4e5ae_e6bacee3",
       "range": {
         "startLine": 49,
         "startChar": 0,
