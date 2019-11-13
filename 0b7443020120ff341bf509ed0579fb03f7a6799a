@@ -16,6 +16,24 @@
       "revId": "0b7443020120ff341bf509ed0579fb03f7a6799a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "945e5d2e_f664b93e",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1121603
+      },
+      "writtenOn": "2019-11-13T01:03:34Z",
+      "side": 1,
+      "message": "I thought READ_PRIVILEGED_PHONE_STATE should be added in AndroidManifest.xml for MmsService to receive ACTION_SIM_CARD_STATE_CHANGED.\nThank you for the correction. I will abandon it and update CL:1115032 as well.",
+      "parentUuid": "1166b2df_a99ead2c",
+      "revId": "0b7443020120ff341bf509ed0579fb03f7a6799a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
