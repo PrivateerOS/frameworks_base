@@ -1,0 +1,251 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8171c417_6af39d0f",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-13T01:42:56Z",
+      "side": 1,
+      "message": "I think we want to avoid exposing this as APIs for apps (make it just @hide). Since this is just a stopgap solution to write soundtrigger in Java. Otherwise, you\u0027ll need to write GTS tests and go through API council review.",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 8
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "37179608_c2d4979a",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-13T01:42:56Z",
+      "side": 1,
+      "message": "no newline before this, same elsewhere",
+      "range": {
+        "startLine": 41,
+        "startChar": 4,
+        "endLine": 41,
+        "endChar": 17
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e0ae6925_4218c6e0",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-13T01:42:56Z",
+      "side": 1,
+      "message": "NativeHandle already has mOwn",
+      "range": {
+        "startLine": 45,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 31
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "30521fcd_48af0ff8",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-13T01:42:56Z",
+      "side": 1,
+      "message": "is this typical?",
+      "range": {
+        "startLine": 60,
+        "startChar": 16,
+        "endLine": 60,
+        "endChar": 43
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6936b193_2bb71e67",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-13T01:42:56Z",
+      "side": 1,
+      "message": "this is great to prevent leaks, but it\u0027s also dangerous because finalize isn\u0027t guaranteed to run quickly enough, and if code forgets to close, we might be closing the handle only in some cases. Would it make sense to always throw a hard error in this case? (I noticed we are missing a check like this in NativeHandle finalize)",
+      "range": {
+        "startLine": 134,
+        "startChar": 12,
+        "endLine": 134,
+        "endChar": 22
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0215d02_f66e57ba",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-13T01:42:56Z",
+      "side": 1,
+      "message": "and these would also be @hide",
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f8b2e940_655af33a",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-13T01:42:56Z",
+      "side": 1,
+      "message": "comment what these are",
+      "range": {
+        "startLine": 109,
+        "startChar": 38,
+        "endLine": 109,
+        "endChar": 40
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aee8e5e4_d54052e8",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-13T01:42:56Z",
+      "side": 1,
+      "message": "what will be the behavior if there is not enough data available?",
+      "range": {
+        "startLine": 109,
+        "startChar": 20,
+        "endLine": 109,
+        "endChar": 28
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ff16e99f_76a81ca8",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-13T01:42:56Z",
+      "side": 1,
+      "message": "same",
+      "range": {
+        "startLine": 342,
+        "startChar": 26,
+        "endLine": 342,
+        "endChar": 28
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ea58b085_b7063431",
+        "filename": "core/jni/android_os_HidlMemory.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-13T01:42:56Z",
+      "side": 1,
+      "message": "FYI: there is ScopedUtfChars which you might like :)",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 40
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "14f4e5ae_e6bacee3",
+        "filename": "core/jni/android_os_HidlMemory.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-13T01:42:56Z",
+      "side": 1,
+      "message": "should we be doing this in close instead? it\u0027s not a lot of memory, but for hwbinders, we had an issue at one point where data wasn\u0027t getting deleted quickly enough and so we moved the deletion of the native data to before finalize",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 53,
+        "endChar": 1
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
