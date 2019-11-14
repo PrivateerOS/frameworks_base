@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "307fd8b6_574ae154",
+        "filename": "services/core/java/com/android/server/wm/ActivityStackSupervisor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1924,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2019-11-14T21:51:03Z",
+      "side": 1,
+      "message": "Nit, can you move this into the removedFromRecents() call below?",
+      "range": {
+        "startLine": 1924,
+        "startChar": 17,
+        "endLine": 1924,
+        "endChar": 88
+      },
+      "revId": "2e9c76200d48c2fe3c08dbd6e85d063da2e42f91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
