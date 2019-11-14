@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9db921fe_7d0c8e61",
+        "filename": "api/system-current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 4274,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-14T09:44:32Z",
+      "side": 1,
+      "message": "https://g3doc.corp.google.com/company/teams/android-api-council/guidelines.md?cl\u003dhead#builders\n\nPlease have getters for stuff that is set by the setters",
+      "range": {
+        "startLine": 4274,
+        "startChar": 21,
+        "endLine": 4274,
+        "endChar": 37
+      },
+      "revId": "92e5b3230adcd3109b06b46cd22d2eb941e71515",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5daba241_49f4b2a9",
+        "filename": "api/system-current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 4395,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-14T09:44:32Z",
+      "side": 1,
+      "message": "Intdefs must be hidden.\n\nhttps://docs.google.com/document/d/1LtR7mSHWOESKBH0GEgLSUZnnt4gDplCm3WoSJuJmbbI/edit?disco\u003dAAAAC2AYYLU",
+      "range": {
+        "startLine": 4394,
+        "startChar": 2,
+        "endLine": 4395,
+        "endChar": 3
+      },
+      "revId": "92e5b3230adcd3109b06b46cd22d2eb941e71515",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
