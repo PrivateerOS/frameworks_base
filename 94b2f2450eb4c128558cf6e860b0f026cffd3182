@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "77a9b421_be375329",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-15T02:01:12Z",
+      "side": 1,
+      "message": "Hmmm, I\u0027m not sure what\u0027s easier. Adding these to SystemApi will require additional review (API Council review) and additional process, since they will have to be kept around ~forever. Getting this to work would involve messing around w/ sdk_version options somewhere, not sure just where now. I\u0027m not opposed to doing these APIs 100%, but it\u0027s probably easier to change the API options.",
+      "parentUuid": "2f4d36c1_ab0c6678",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 8
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "37179608_c2d4979a",
         "filename": "core/java/android/os/HidlMemory.java",
         "patchSetId": 2
@@ -143,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "f3a55a54_252bcf25",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-15T02:01:12Z",
+      "side": 1,
+      "message": "Sorry, I don\u0027t understand why these are different concepts.\n\nFour states (own handle, handle owns FD):\nT, T: own fd\nT, F: doesn\u0027t make sense\nF, T: could just be not owning fd?\nF, F: could just be not owning fd?\n\nCan you explain a situation where we need to distinguish the last two? I might just be not thinking creatively.",
+      "parentUuid": "f2038028_11980582",
+      "range": {
+        "startLine": 45,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 31
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "30521fcd_48af0ff8",
         "filename": "core/java/android/os/HidlMemory.java",
         "patchSetId": 2
@@ -187,6 +235,30 @@
       "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "876b44f5_47f37e3b",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-15T02:01:12Z",
+      "side": 1,
+      "message": "I\u0027m just curious. I don\u0027t want to write a novel on the pros and cons of defensive programming, and I\u0027m not sure what the policy is (why I\u0027m curious), but:\n- con: linter will try to enforce \u0027@NonNull\u0027 so programmer mistakes should be caught\n- con: checks increase code size (this matters in aggregate)\n- con: for NPE, other things should be throwing this when the class is used, so it should get caught\n- con: for negative size, things will break as well, so this will get noticed\n- pro: flexibility, if client calls method getSize only but passes null name, and if you needed to check the name in getSize for some awful reason, you\u0027d have to handle the possibility it was null if you wanted to avoid breaking clients.\n\nmaybe it\u0027s worth it here. hmmm",
+      "parentUuid": "2617e472_706a88a6",
+      "range": {
+        "startLine": 60,
+        "startChar": 16,
+        "endLine": 60,
+        "endChar": 43
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -237,6 +309,30 @@
     },
     {
       "key": {
+        "uuid": "c583040e_a8577339",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-15T02:01:12Z",
+      "side": 1,
+      "message": "this is inconsistent w/ most closable usages I\u0027ve seen. if we go the SystemApi route, very curious michaelwr@ opinion here",
+      "parentUuid": "2dafaca2_8d74ba7a",
+      "range": {
+        "startLine": 134,
+        "startChar": 12,
+        "endLine": 134,
+        "endChar": 22
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a0215d02_f66e57ba",
         "filename": "core/java/android/os/HwBlob.java",
         "patchSetId": 2
@@ -266,6 +362,24 @@
       "side": 1,
       "message": "The entire class is @hide",
       "parentUuid": "a0215d02_f66e57ba",
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7c2f56d7_625c70bb",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-15T02:01:12Z",
+      "side": 1,
+      "message": "I mean, this shouldn\u0027t be @SystemApi/@TestApi (like any of the other APIs, this is the same as the other comment, if we want to update sdk_version). I believe you do that by adding another \u0027@hide\u0027 here. metalava :)",
+      "parentUuid": "a1dc18ee_95ec399c",
       "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -359,6 +473,30 @@
         "startChar": 38,
         "endLine": 109,
         "endChar": 40
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6d03868b_10b4509e",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-15T02:01:12Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "3512ca5f_f9694f60",
+      "range": {
+        "startLine": 109,
+        "startChar": 20,
+        "endLine": 109,
+        "endChar": 28
       },
       "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
@@ -504,6 +642,30 @@
       "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4419300c_eb085eb1",
+        "filename": "core/jni/android_os_HidlMemory.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-15T02:01:12Z",
+      "side": 1,
+      "message": "Hmmm. Ack.",
+      "parentUuid": "db024734_18186a3b",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 53,
+        "endChar": 1
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

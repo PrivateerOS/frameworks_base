@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6d8346c3_7a3b99a7",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-15T02:01:12Z",
+      "side": 1,
+      "message": "why not put these on the type itself? I thought it was more common. Do you run preupload hooks? Curious if linter would comment this.",
+      "range": {
+        "startLine": 93,
+        "startChar": 4,
+        "endLine": 93,
+        "endChar": 12
+      },
+      "revId": "b2e06e4f111b080ea1d9b7229a79c5be6d006ebb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
