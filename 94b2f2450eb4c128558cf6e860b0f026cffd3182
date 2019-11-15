@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "c1c10492_216757bd",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-15T19:05:05Z",
+      "side": 1,
+      "message": "Would you be willing to patch this change + the follow-up change to hidl-gen and see if you can get the autogen code to build without these annotations? I wasn\u0027t able to.",
+      "parentUuid": "77a9b421_be375329",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 8
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "37179608_c2d4979a",
         "filename": "core/java/android/os/HidlMemory.java",
         "patchSetId": 2
@@ -191,6 +215,30 @@
     },
     {
       "key": {
+        "uuid": "da8b8d9d_032ba6df",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-15T19:05:05Z",
+      "side": 1,
+      "message": "OK, I\u0027m convinced. We should always assume ownership of the handle then.",
+      "parentUuid": "f3a55a54_252bcf25",
+      "range": {
+        "startLine": 45,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 31
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "30521fcd_48af0ff8",
         "filename": "core/java/android/os/HidlMemory.java",
         "patchSetId": 2
@@ -250,6 +298,30 @@
       "side": 1,
       "message": "I\u0027m just curious. I don\u0027t want to write a novel on the pros and cons of defensive programming, and I\u0027m not sure what the policy is (why I\u0027m curious), but:\n- con: linter will try to enforce \u0027@NonNull\u0027 so programmer mistakes should be caught\n- con: checks increase code size (this matters in aggregate)\n- con: for NPE, other things should be throwing this when the class is used, so it should get caught\n- con: for negative size, things will break as well, so this will get noticed\n- pro: flexibility, if client calls method getSize only but passes null name, and if you needed to check the name in getSize for some awful reason, you\u0027d have to handle the possibility it was null if you wanted to avoid breaking clients.\n\nmaybe it\u0027s worth it here. hmmm",
       "parentUuid": "2617e472_706a88a6",
+      "range": {
+        "startLine": 60,
+        "startChar": 16,
+        "endLine": 60,
+        "endChar": 43
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4533547_872b3394",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-15T19:05:05Z",
+      "side": 1,
+      "message": "pro: this code is self documenting.\npro: if a client has a bug and tries to create a HidlMemory with invalid arguments, they will notice this immediately. If we didn\u0027t check here what might happen is:\n  - An exception might be thrown some time later, in a different context and may be hard to associate with the creation event, which is the root cause. It will look like an internal fault of this module rather than a client bug.\n  - Whether and when the exception gets thrown is now a function of how the object gets used, so may be inconsistent and hard to notice.\n\nIdeally, this would be an assert of some sort, so can be disabled at compile-time and we get the best of both worlds. However, I don\u0027t believe we actually use Java assertions for anything in the codebase, correct me if I\u0027m wrong.",
+      "parentUuid": "876b44f5_47f37e3b",
       "range": {
         "startLine": 60,
         "startChar": 16,
@@ -333,6 +405,30 @@
     },
     {
       "key": {
+        "uuid": "8c3c8cd8_95edf626",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-15T19:05:05Z",
+      "side": 1,
+      "message": "I think it would be useful to enable clients to share a single HidlMemory instance without having to manually manage its ownership, but if that\u0027s against the API conventions, I\u0027m fine with removing it (and am curious about what the convention is and how/whether we enforce it).",
+      "parentUuid": "c583040e_a8577339",
+      "range": {
+        "startLine": 134,
+        "startChar": 12,
+        "endLine": 134,
+        "endChar": 22
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a0215d02_f66e57ba",
         "filename": "core/java/android/os/HwBlob.java",
         "patchSetId": 2
@@ -380,6 +476,24 @@
       "side": 1,
       "message": "I mean, this shouldn\u0027t be @SystemApi/@TestApi (like any of the other APIs, this is the same as the other comment, if we want to update sdk_version). I believe you do that by adding another \u0027@hide\u0027 here. metalava :)",
       "parentUuid": "a1dc18ee_95ec399c",
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "104d2d72_f7551710",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-15T19:05:05Z",
+      "side": 1,
+      "message": "I\u0027m open to either option, but technically, I couldn\u0027t find a way to make this work without exposing it. Notice that specifically this method got removed in a later revision, but there\u0027s a new one with the same properties. Personally, I don\u0027t see why this should be any different than any other method in this class - they\u0027re all used for the exact same purpose.",
+      "parentUuid": "7c2f56d7_625c70bb",
       "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
