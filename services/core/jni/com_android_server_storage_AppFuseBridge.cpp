@@ -54,6 +54,14 @@ public:
             mEnv->ExceptionClear();
         }
     }
+
+    void OnGetlock() override {
+        mEnv->CallVoidMethod(mSelf, gAppFuseOnGetlock);
+        if (mEnv->ExceptionCheck()) {
+            LOGE_EX(mEnv, nullptr);
+            mEnv->ExceptionClear();
+        }
+    }
 };
 
 class MonitorScope final {
