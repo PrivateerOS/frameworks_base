@@ -429,6 +429,30 @@
     },
     {
       "key": {
+        "uuid": "830f460c_6190c0bc",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2019-11-15T20:55:55Z",
+      "side": 1,
+      "message": "I decided to remove it for other reasons (it created a dependency mess).",
+      "parentUuid": "8c3c8cd8_95edf626",
+      "range": {
+        "startLine": 134,
+        "startChar": 12,
+        "endLine": 134,
+        "endChar": 22
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a0215d02_f66e57ba",
         "filename": "core/java/android/os/HwBlob.java",
         "patchSetId": 2
