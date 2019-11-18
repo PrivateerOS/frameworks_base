@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "b3899cd4_14dfab8e",
+        "filename": "core/java/android/os/SystemProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1130394
+      },
+      "writtenOn": "2019-11-18T19:17:26Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "972118e9_342b1a4b",
+      "revId": "cf59987e9101d2206398ea8f91e73433dfc9434e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9f429aaf_ec59d2af",
         "filename": "core/jni/android_os_SystemProperties.cpp",
         "patchSetId": 1
