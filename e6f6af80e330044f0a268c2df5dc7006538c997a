@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ee011217_297264fe",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2019-11-18T19:12:25Z",
+      "side": 1,
+      "message": "What are the allowable values for serviceClass?  Since this is an API, the value constants should be available and an @IntDef should be created for them.",
+      "range": {
+        "startLine": 182,
+        "startChar": 16,
+        "endLine": 182,
+        "endChar": 28
+      },
+      "revId": "e6f6af80e330044f0a268c2df5dc7006538c997a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
