@@ -22,6 +22,30 @@
       "revId": "e6f6af80e330044f0a268c2df5dc7006538c997a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ebeefcd8_5f657487",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2019-11-18T19:24:19Z",
+      "side": 1,
+      "message": "Hmm, actually don\u0027t worry, the rest of this file has a bunch of missing stuff.  We will have to swing back at this later.",
+      "parentUuid": "ee011217_297264fe",
+      "range": {
+        "startLine": 182,
+        "startChar": 16,
+        "endLine": 182,
+        "endChar": 28
+      },
+      "revId": "e6f6af80e330044f0a268c2df5dc7006538c997a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
