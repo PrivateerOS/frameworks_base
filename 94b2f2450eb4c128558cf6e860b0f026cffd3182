@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "6c9e9bdb_045512b7",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-18T19:43:14Z",
+      "side": 1,
+      "message": "ack, we can avoid hacks.",
+      "parentUuid": "c1c10492_216757bd",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 8
+      },
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37179608_c2d4979a",
         "filename": "core/java/android/os/HidlMemory.java",
         "patchSetId": 2
@@ -521,6 +545,24 @@
       "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "00f5d97c_d81b2773",
+        "filename": "core/java/android/os/HwBlob.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-18T19:43:14Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "104d2d72_f7551710",
+      "revId": "94b2f2450eb4c128558cf6e860b0f026cffd3182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {

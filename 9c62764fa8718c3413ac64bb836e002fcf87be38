@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "20fb46e3_e2e65a3c",
+        "filename": "core/java/android/os/HidlMemory.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2019-11-18T19:43:14Z",
+      "side": 1,
+      "message": "Michael, particularly curious what you think of this",
+      "revId": "9c62764fa8718c3413ac64bb836e002fcf87be38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
