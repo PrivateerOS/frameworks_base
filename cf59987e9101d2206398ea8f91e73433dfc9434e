@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7ef29ebf_41ccbbab",
+        "filename": "core/java/android/os/SystemProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2019-11-18T18:55:29Z",
+      "side": 1,
+      "message": "nit: We usually put members at the top of the class.",
+      "revId": "cf59987e9101d2206398ea8f91e73433dfc9434e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f429aaf_ec59d2af",
+        "filename": "core/jni/android_os_SystemProperties.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2019-11-18T18:55:29Z",
+      "side": 1,
+      "message": "Then how would it work when someone calls it on a non-bionic environment??\n\nWhen would that even happen??",
+      "revId": "cf59987e9101d2206398ea8f91e73433dfc9434e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
