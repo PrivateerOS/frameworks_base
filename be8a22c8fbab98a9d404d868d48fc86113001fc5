@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cb79897d_0f08bddc",
+        "filename": "core/jni/android_os_SystemProperties.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2019-11-18T18:56:03Z",
+      "side": 1,
+      "message": "Can you add a comment somewhere to explain why we have two different implementations? (with __BIONIC__ and without)",
+      "revId": "be8a22c8fbab98a9d404d868d48fc86113001fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fed59e9e_2ee30069",
+        "filename": "core/jni/android_os_SystemProperties.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2019-11-18T18:56:03Z",
+      "side": 1,
+      "message": "Can we rename it to avoid accidentally calling it in non-bionic environment?",
+      "range": {
+        "startLine": 45,
+        "startChar": 5,
+        "endLine": 45,
+        "endChar": 17
+      },
+      "revId": "be8a22c8fbab98a9d404d868d48fc86113001fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "57d12600_35f52b67",
+        "filename": "core/jni/android_os_SystemProperties.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2019-11-18T18:56:03Z",
+      "side": 1,
+      "message": "(nit: maybe remove \"SS\" now that there\u0027s only one get?)",
+      "range": {
+        "startLine": 79,
+        "startChar": 25,
+        "endLine": 79,
+        "endChar": 30
+      },
+      "revId": "be8a22c8fbab98a9d404d868d48fc86113001fc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
