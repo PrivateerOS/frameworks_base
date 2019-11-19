@@ -6474,7 +6474,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
         for (NetworkRequestInfo nri : addedRequests) notifyNetworkAvailable(newNetwork, nri);
 
         // Second pass: process all listens.
-        if (wasBackgroundNetwork != newNetwork.isBackgroundNetwork()) {
+        final boolean backgroundChanged = wasBackgroundNetwork != newNetwork.isBackgroundNetwork();
+        if (backgroundChanged) {
             final NetworkCapabilities newNc = mixInCapabilities(newNetwork,
                     newNetwork.networkCapabilities);
             if (Objects.equals(newNetwork.networkCapabilities, newNc)) return;
@@ -6492,13 +6493,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
             synchronized (newNetwork) {
                 newNetwork.setNetworkCapabilities(newNc);
             }
-
-            // The requestable capabilities and the score can't have changed, therefore the change
-            // in background can't affect any requests. Only processing the listens is fine.
-            processListenRequests(newNetwork, true);
-        } else {
-            processListenRequests(newNetwork, false);
         }
+        processListenRequests(newNetwork, backgroundChanged);
     }
 
     /**
