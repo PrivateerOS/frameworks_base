@@ -1889,6 +1889,9 @@ public class CarrierConfigManager {
      */
     public static final String KEY_ALLOW_HOLD_IN_IMS_CALL_BOOL = "allow_hold_in_ims_call";
 
+    public static final String KEY_DISCONNECT_OTHER_CALL_FOR_EMERGENCY_CALL =
+            "config_disconnect_other_call_for_emergency_call";
+
     /**
      * Flag indicating whether the carrier supports call deflection for an incoming IMS call.
      * @hide
@@ -3266,6 +3269,7 @@ public class CarrierConfigManager {
         sDefaults = new PersistableBundle();
         sDefaults.putString(KEY_CARRIER_CONFIG_VERSION_STRING, "");
         sDefaults.putBoolean(KEY_ALLOW_HOLD_IN_IMS_CALL_BOOL, true);
+        sDefaults.putBoolean(KEY_DISCONNECT_OTHER_CALL_FOR_EMERGENCY_CALL, true);
         sDefaults.putBoolean(KEY_CARRIER_ALLOW_DEFLECT_IMS_CALL_BOOL, false);
         sDefaults.putBoolean(KEY_ALWAYS_PLAY_REMOTE_HOLD_TONE_BOOL, false);
         sDefaults.putBoolean(KEY_AUTO_RETRY_FAILED_WIFI_EMERGENCY_CALL, false);
