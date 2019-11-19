@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b23cb745_235fcd3e",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1233564
+      },
+      "writtenOn": "2019-11-19T11:20:02Z",
+      "side": 1,
+      "message": "Good idea! I have removed this list in Patchset 8.",
+      "parentUuid": "85ab9afe_bee6261d",
+      "range": {
+        "startLine": 220,
+        "startChar": 0,
+        "endLine": 253,
+        "endChar": 46
+      },
+      "revId": "b360e0b10491a87dfa08d859c44984491407d6b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f380fe28_6dc02d55",
         "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
         "patchSetId": 7
@@ -36,6 +60,30 @@
       "writtenOn": "2019-11-18T23:37:15Z",
       "side": 1,
       "message": "public/system as this will be accessed by Settings",
+      "range": {
+        "startLine": 255,
+        "startChar": 7,
+        "endLine": 255,
+        "endChar": 12
+      },
+      "revId": "b360e0b10491a87dfa08d859c44984491407d6b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c7d8115d_5921fb3e",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1233564
+      },
+      "writtenOn": "2019-11-19T11:20:02Z",
+      "side": 1,
+      "message": "Got it! I have removed \"@hide\" and added KEY_NETWORK_MODE_VISIBLE_OPTIONS_INT_ARRAY in api/current.txt in patchset 8.",
+      "parentUuid": "f380fe28_6dc02d55",
       "range": {
         "startLine": 255,
         "startChar": 7,
