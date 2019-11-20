@@ -4536,9 +4536,6 @@ public class Notification implements Parcelable
             return this;
         }
 
-        /**
-         * @hide
-         */
         @NonNull
         public Builder setFlag(int mask, boolean value) {
             if (value) {
