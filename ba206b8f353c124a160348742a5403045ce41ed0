@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "db2dcac5_afdc016c",
+        "filename": "services/tests/servicestests/test-apps/ConnTestApp/AndroidManifest.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-20T11:38:00Z",
+      "side": 0,
+      "message": "Do we know why this was here? Do these tests still pass?",
+      "range": {
+        "startLine": 22,
+        "startChar": 54,
+        "endLine": 22,
+        "endChar": 75
+      },
+      "revId": "ba206b8f353c124a160348742a5403045ce41ed0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0c7c470b_5781f32b",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 1371,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-20T11:38:00Z",
+      "side": 1,
+      "message": "This seems like a poor justification; we could add CTS tests for this. I think the real reason this API is deprecated is that it is not guaranteed to be one of the URLs used by the system.",
+      "range": {
+        "startLine": 1371,
+        "startChar": 69,
+        "endLine": 1371,
+        "endChar": 74
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32cf05b2_56e84ca7",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-20T11:38:00Z",
+      "side": 1,
+      "message": "Should this say NETWORK_SETTINGS instead? It looks like Settings sends this broadcast, and settings doesn\u0027t have NETWORK_STACK, does it?",
+      "range": {
+        "startLine": 511,
+        "startChar": 39,
+        "endLine": 511,
+        "endChar": 52
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "329b763d_d4609ce1",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-20T11:38:00Z",
+      "side": 1,
+      "message": "I suspect there may be callers of this method that don\u0027t have NETWORK_STACK. But I don\u0027t know for sure. Have you tested this change on real devices, and checked that a representative set of functions (USB tethering, wifi tethering, IMS, wifi calling, tethering offload, MMS) to see if things are working as expected?",
+      "range": {
+        "startLine": 314,
+        "startChar": 21,
+        "endLine": 314,
+        "endChar": 48
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "553ec89b_a8eb078c",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 1508,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-20T11:38:00Z",
+      "side": 1,
+      "message": "Let\u0027s just remove this permissions check since all this function does is return true.\n\nPerhaps we could try to remove this entirely in a separate commit.",
+      "range": {
+        "startLine": 1508,
+        "startChar": 8,
+        "endLine": 1508,
+        "endChar": 59
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2233988c_f47a71ec",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-20T11:38:00Z",
+      "side": 1,
+      "message": "It looks like NetworkStack does not have CONNECTIVITY_USE_RESTRICTED_NETWORKS, so it will lose the ability to do validation on restricted networks. ISTM that we should either check for MAINLINE_NETWORK_STACK here or add CONNECTIVITY_USE_RESTRICTED_NETWORKS to the NetworkStack manifest.",
+      "range": {
+        "startLine": 261,
+        "startChar": 34,
+        "endLine": 261,
+        "endChar": 70
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "458500e8_16155ec5",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 2736,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-20T11:38:00Z",
+      "side": 1,
+      "message": ". and remove the *AnyPermissionOf methods above.",
+      "range": {
+        "startLine": 2736,
+        "startChar": 97,
+        "endLine": 2736,
+        "endChar": 98
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dac5f067_fb9230a4",
+        "filename": "tests/net/AndroidManifest.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-20T11:38:00Z",
+      "side": 1,
+      "message": "Why do we need this if we already have NETWORK_STACK? I thought that NETWORK_STACK was a superset of NETWORK_SETTINGS. Are there operations that are granted by NETWORK_SETTINGS that are not granted by NETWORK_STACK?",
+      "range": {
+        "startLine": 47,
+        "startChar": 4,
+        "endLine": 47,
+        "endChar": 74
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
