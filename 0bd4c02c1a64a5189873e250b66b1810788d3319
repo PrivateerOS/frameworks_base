@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "324078fe_dcea2dc8",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 1371,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-11-22T10:47:45Z",
+      "side": 1,
+      "message": "Update description accordingly.",
+      "parentUuid": "0c7c470b_5781f32b",
+      "range": {
+        "startLine": 1371,
+        "startChar": 69,
+        "endLine": 1371,
+        "endChar": 74
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "32cf05b2_56e84ca7",
         "filename": "core/res/res/values/config.xml",
         "patchSetId": 18
@@ -36,6 +60,30 @@
       "writtenOn": "2019-11-20T11:38:00Z",
       "side": 1,
       "message": "Should this say NETWORK_SETTINGS instead? It looks like Settings sends this broadcast, and settings doesn\u0027t have NETWORK_STACK, does it?",
+      "range": {
+        "startLine": 511,
+        "startChar": 39,
+        "endLine": 511,
+        "endChar": 52
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48425717_c0207967",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-11-22T10:47:45Z",
+      "side": 1,
+      "message": "This should be TETHER_PRIVILEGED as aosp/1108175.",
+      "parentUuid": "32cf05b2_56e84ca7",
       "range": {
         "startLine": 511,
         "startChar": 39,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "789dd73c_942b0c9a",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-11-22T10:47:45Z",
+      "side": 1,
+      "message": "I verified USB tethering, wifi tethering, MMS and they worked normally. As I commented in pactchset 7, code serch result shows only framework modules(Nat464Xlat, WifiNative, EthernetTracker, VPN) are calling this API. But I can\u0027t promise that there is no OEM apps will call this API but can\u0027t grant NETWORK_STACK. If so, maybe we can create another \"signature|privileged\" permission only for this API.",
+      "parentUuid": "329b763d_d4609ce1",
+      "range": {
+        "startLine": 314,
+        "startChar": 21,
+        "endLine": 314,
+        "endChar": 48
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "553ec89b_a8eb078c",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 18
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "1942ffe3_f5734b52",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 1508,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-11-22T10:47:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "553ec89b_a8eb078c",
+      "range": {
+        "startLine": 1508,
+        "startChar": 8,
+        "endLine": 1508,
+        "endChar": 59
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2233988c_f47a71ec",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 18
@@ -105,6 +201,30 @@
       "writtenOn": "2019-11-20T11:38:00Z",
       "side": 1,
       "message": "It looks like NetworkStack does not have CONNECTIVITY_USE_RESTRICTED_NETWORKS, so it will lose the ability to do validation on restricted networks. ISTM that we should either check for MAINLINE_NETWORK_STACK here or add CONNECTIVITY_USE_RESTRICTED_NETWORKS to the NetworkStack manifest.",
+      "range": {
+        "startLine": 261,
+        "startChar": 34,
+        "endLine": 261,
+        "endChar": 70
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a162b5d9_3aab34b4",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-11-22T10:47:45Z",
+      "side": 1,
+      "message": "I think checking MAINLINE_NETWORK_STACK should be more reasonable due to we have checked NETWORK_STACK here in aosp/1158607.",
+      "parentUuid": "2233988c_f47a71ec",
       "range": {
         "startLine": 261,
         "startChar": 34,
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "14877b7b_30921eae",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 2736,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-11-22T10:47:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "458500e8_16155ec5",
+      "range": {
+        "startLine": 2736,
+        "startChar": 97,
+        "endLine": 2736,
+        "endChar": 98
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dac5f067_fb9230a4",
         "filename": "tests/net/AndroidManifest.xml",
         "patchSetId": 18
@@ -151,6 +295,30 @@
       "writtenOn": "2019-11-20T11:38:00Z",
       "side": 1,
       "message": "Why do we need this if we already have NETWORK_STACK? I thought that NETWORK_STACK was a superset of NETWORK_SETTINGS. Are there operations that are granted by NETWORK_SETTINGS that are not granted by NETWORK_STACK?",
+      "range": {
+        "startLine": 47,
+        "startChar": 4,
+        "endLine": 47,
+        "endChar": 74
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "79ce2b27_8fbb8b2e",
+        "filename": "tests/net/AndroidManifest.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-11-22T10:47:45Z",
+      "side": 1,
+      "message": "Because ConnectivityService#startCaptivePortalApp are checking NETWORK_SETTINGS. Without this permission, all captive portal tests will fail.",
+      "parentUuid": "dac5f067_fb9230a4",
       "range": {
         "startLine": 47,
         "startChar": 4,

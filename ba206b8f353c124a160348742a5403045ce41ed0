@@ -22,6 +22,30 @@
       "revId": "ba206b8f353c124a160348742a5403045ce41ed0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1c28d65a_9281002e",
+        "filename": "services/tests/servicestests/test-apps/ConnTestApp/AndroidManifest.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-11-22T10:47:45Z",
+      "side": 0,
+      "message": "ConnTestActivity#checkNetworkStatus needs this permission to call NetworkManagementService#isNetworkRestricted(). Since we have replace permission to NETWORK_STACK in NetworkManagementService, we should replace CONNECTIVITY_INTERNAL to NETWORK_STACK.",
+      "parentUuid": "db2dcac5_afdc016c",
+      "range": {
+        "startLine": 22,
+        "startChar": 54,
+        "endLine": 22,
+        "endChar": 75
+      },
+      "revId": "ba206b8f353c124a160348742a5403045ce41ed0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
