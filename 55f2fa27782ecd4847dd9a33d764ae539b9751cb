@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5acf774c_a47777a6",
+        "filename": "services/core/java/com/android/server/StorageManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2811,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2019-11-22T16:37:43Z",
+      "side": 1,
+      "message": "Hmm, I don\u0027t know if this works.  Consider the case where the device has runtime restarted before the user has unlocked the device for the first time.",
+      "range": {
+        "startLine": 2811,
+        "startChar": 27,
+        "endLine": 2811,
+        "endChar": 45
+      },
+      "revId": "55f2fa27782ecd4847dd9a33d764ae539b9751cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
