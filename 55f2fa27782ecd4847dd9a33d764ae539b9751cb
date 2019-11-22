@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "c985483e_b1d0ee10",
+        "filename": "services/core/java/com/android/server/StorageManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2808,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2019-11-22T16:44:13Z",
+      "side": 1,
+      "message": "Actually, per chat, it\u0027s likely safe to remove this entire block, since it was only in place for our very early FBE development work when we didn\u0027t have real hardware, and where we emulated it using chmod. 😊\n\nI\u0027d say try removing the block entirely.",
+      "range": {
+        "startLine": 2808,
+        "startChar": 0,
+        "endLine": 2808,
+        "endChar": 64
+      },
+      "revId": "55f2fa27782ecd4847dd9a33d764ae539b9751cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5acf774c_a47777a6",
         "filename": "services/core/java/com/android/server/StorageManagerService.java",
         "patchSetId": 2
