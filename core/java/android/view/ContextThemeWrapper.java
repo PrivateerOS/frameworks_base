@@ -29,7 +29,11 @@ import android.os.Build;
 /**
  * A context wrapper that allows you to modify or replace the theme of the
  * wrapped context.
+ *
+ * @deprecated Use AndroidX's {@link androidx.appcompat.view.ContextThemeWrapper}, which includes
+ * fixes for device-specific issues and backports of bugfixes.
  */
+@Deprecated
 public class ContextThemeWrapper extends ContextWrapper {
     @UnsupportedAppUsage
     private int mThemeResource;
