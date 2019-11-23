@@ -106,6 +106,24 @@
       "revId": "878c77b70478463757b59e7c2719cc62f6604177",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "00e402bf_fbe02965",
+        "filename": "Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2019-11-23T05:39:34Z",
+      "side": 1,
+      "message": "Yes, you did it right. When I commented, there wasn\u0027t framework-minus-apex. \n\nThe module framework-minus-apex is the one that is installed to the device and its file name is set to framework.jar via the \u0027stem\u0027 property.",
+      "parentUuid": "0177bee4_506358e0",
+      "revId": "878c77b70478463757b59e7c2719cc62f6604177",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
