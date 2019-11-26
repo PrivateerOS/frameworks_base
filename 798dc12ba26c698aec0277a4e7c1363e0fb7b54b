@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "27d1f407_a26c13a0",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 4180,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-26T08:05:40Z",
+      "side": 1,
+      "message": "I think the intended usage is to create an entry then call this on NetworkStats right ? If that\u0027s the case maybe \"combine\" is not the best name, we may want to say \"addValues\" or \"addEntry\". I know we already have \"addValues\" but I think \"combineValues\" is only easy to understand in contrast to \"addValues\" which is not public here.\n\nAlternatively we could name it \"plus\" or similar and have it return a new instance containing the sum, though I expect this might be a little more expensive than we\u0027d like.\n\nWhat do you think ? Any better name, or maybe ideas of an easier to use API ?",
+      "range": {
+        "startLine": 4180,
+        "startChar": 52,
+        "endLine": 4180,
+        "endChar": 65
+      },
+      "revId": "798dc12ba26c698aec0277a4e7c1363e0fb7b54b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f12f961_773bcf41",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-26T08:05:40Z",
+      "side": 1,
+      "message": "Please make sure to carefully document this mutates the object and returns a mutated \"this\", to avoid the intuitive thinking that this returns a new instance.",
+      "range": {
+        "startLine": 586,
+        "startChar": 57,
+        "endLine": 586,
+        "endChar": 58
+      },
+      "revId": "798dc12ba26c698aec0277a4e7c1363e0fb7b54b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cd9391ca_781ec83b",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1207,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-26T08:05:40Z",
+      "side": 1,
+      "message": "I can see this family of function being useful for stats providers to debug. (though maybe they belong in a helper class or a static library rather than here)",
+      "range": {
+        "startLine": 1207,
+        "startChar": 25,
+        "endLine": 1207,
+        "endChar": 40
+      },
+      "revId": "798dc12ba26c698aec0277a4e7c1363e0fb7b54b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
