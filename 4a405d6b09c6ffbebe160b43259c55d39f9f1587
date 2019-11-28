@@ -46,6 +46,30 @@
       "revId": "4a405d6b09c6ffbebe160b43259c55d39f9f1587",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "67bcdc9a_f3ac6209",
+        "filename": "services/tests/servicestests/test-apps/ConnTestApp/AndroidManifest.xml",
+        "patchSetId": 22
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-11-28T16:20:54Z",
+      "side": 1,
+      "message": "Yes, thanks for Sudheer\u0027s explaining.",
+      "parentUuid": "a0c9a82e_f3be205e",
+      "range": {
+        "startLine": 22,
+        "startChar": 54,
+        "endLine": 22,
+        "endChar": 67
+      },
+      "revId": "4a405d6b09c6ffbebe160b43259c55d39f9f1587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

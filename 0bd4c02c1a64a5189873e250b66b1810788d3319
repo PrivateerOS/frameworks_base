@@ -167,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "705719f2_ab4160b3",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-11-28T16:20:54Z",
+      "side": 1,
+      "message": "I have tested wifi calling and indeed wifi calling didn\u0027t work normally. Some carrier/oem apps couldn\u0027t request ims connection as usual due to no CONNECTIVITY_USE_RESTRICTED_NETWORKS permission. Because we remove the CONNECTIVITY_INTERNAL from  ConnectivityService#enforceConnectivityRestrictedNetworksPermission and those apps didn\u0027t request CONNECTIVITY_USE_RESTRICTED_NETWORKS before. However, I think it\u0027s not easy to ask those apps to add permission immediately for wifi calling function. So I add CONNECTIVITY_INTERNAL back to #enforceConnectivityRestrictedNetworksPermission and have a todo item as well. After that, wifi calling can work normally. And I also verified the cts and gts tests, only one permission problem that Aaron has addressed it on aosp/1123220.",
+      "parentUuid": "b7dc6bf6_3f989799",
+      "range": {
+        "startLine": 314,
+        "startChar": 21,
+        "endLine": 314,
+        "endChar": 48
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "553ec89b_a8eb078c",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 18
@@ -376,6 +400,30 @@
       "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ad1a26f1_c61febeb",
+        "filename": "tests/net/AndroidManifest.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-11-28T16:20:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6403a995_3f53475d",
+      "range": {
+        "startLine": 47,
+        "startChar": 4,
+        "endLine": 47,
+        "endChar": 74
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
