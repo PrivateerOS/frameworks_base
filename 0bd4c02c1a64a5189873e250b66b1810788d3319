@@ -191,6 +191,30 @@
     },
     {
       "key": {
+        "uuid": "1cb7e3a3_f648bcb3",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-28T23:51:39Z",
+      "side": 1,
+      "message": "Thanks for testing. Can you file a bug for this, so we can investigate and ask partners to fix it?",
+      "parentUuid": "705719f2_ab4160b3",
+      "range": {
+        "startLine": 314,
+        "startChar": 21,
+        "endLine": 314,
+        "endChar": 48
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "553ec89b_a8eb078c",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 18

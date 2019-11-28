@@ -70,6 +70,30 @@
       "revId": "4a405d6b09c6ffbebe160b43259c55d39f9f1587",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a215a8d4_7f3f007a",
+        "filename": "services/tests/servicestests/test-apps/ConnTestApp/AndroidManifest.xml",
+        "patchSetId": 22
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-28T23:51:39Z",
+      "side": 1,
+      "message": "I see. Should those methods (isNetworkRestricted, isUidNetworkingBlocked) check for OBSERVE_NETWORK_POLICY instead of, or in addition to, NETWORK_STACK?",
+      "parentUuid": "67bcdc9a_f3ac6209",
+      "range": {
+        "startLine": 22,
+        "startChar": 54,
+        "endLine": 22,
+        "endChar": 67
+      },
+      "revId": "4a405d6b09c6ffbebe160b43259c55d39f9f1587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
