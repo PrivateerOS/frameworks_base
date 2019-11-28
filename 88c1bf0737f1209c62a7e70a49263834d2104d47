@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e9aa09c3_ab96c720",
+        "filename": "core/java/android/os/Build.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1047,
+      "author": {
+        "id": 1080813
+      },
+      "writtenOn": "2019-11-28T03:48:49Z",
+      "side": 1,
+      "message": "IS_TREBLE_ENABLED is \"ro.treble.enabled\".",
+      "range": {
+        "startLine": 1047,
+        "startChar": 37,
+        "endLine": 1047,
+        "endChar": 54
+      },
+      "revId": "88c1bf0737f1209c62a7e70a49263834d2104d47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "070015f7_7dde903c",
+        "filename": "core/java/android/os/Build.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1066,
+      "author": {
+        "id": 1080813
+      },
+      "writtenOn": "2019-11-28T03:48:49Z",
+      "side": 1,
+      "message": "Devices launched in O and after will be Treble-enabled, which will return at L1076.",
+      "range": {
+        "startLine": 1066,
+        "startChar": 12,
+        "endLine": 1066,
+        "endChar": 29
+      },
+      "revId": "88c1bf0737f1209c62a7e70a49263834d2104d47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
