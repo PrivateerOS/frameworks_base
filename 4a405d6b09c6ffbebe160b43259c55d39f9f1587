@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2fa92abf_be5aa31f",
+        "filename": "services/tests/servicestests/test-apps/ConnTestApp/AndroidManifest.xml",
+        "patchSetId": 22
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-28T02:22:46Z",
+      "side": 1,
+      "message": "Why does this app need the NETWORK_STACK permission? A quick look at the source code suggests it might only need permission to observe network policy?",
+      "range": {
+        "startLine": 22,
+        "startChar": 54,
+        "endLine": 22,
+        "endChar": 67
+      },
+      "revId": "4a405d6b09c6ffbebe160b43259c55d39f9f1587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

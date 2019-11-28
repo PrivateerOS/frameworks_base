@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "b7dc6bf6_3f989799",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-28T02:22:46Z",
+      "side": 1,
+      "message": "Ack, thanks! Please test wifi calling as well, that is very complex and easy to break unintentionally.",
+      "parentUuid": "789dd73c_942b0c9a",
+      "range": {
+        "startLine": 314,
+        "startChar": 21,
+        "endLine": 314,
+        "endChar": 48
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "553ec89b_a8eb078c",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 18
@@ -319,6 +343,30 @@
       "side": 1,
       "message": "Because ConnectivityService#startCaptivePortalApp are checking NETWORK_SETTINGS. Without this permission, all captive portal tests will fail.",
       "parentUuid": "dac5f067_fb9230a4",
+      "range": {
+        "startLine": 47,
+        "startChar": 4,
+        "endLine": 47,
+        "endChar": 74
+      },
+      "revId": "0bd4c02c1a64a5189873e250b66b1810788d3319",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6403a995_3f53475d",
+        "filename": "tests/net/AndroidManifest.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-11-28T02:22:46Z",
+      "side": 1,
+      "message": "Seems like we should allow NETWORK_STACK (and MAINLINE_NETWORK_STACK, while we\u0027re at it) to call ConnectivityService#startCaptivePortalApp as well, then?",
+      "parentUuid": "79ce2b27_8fbb8b2e",
       "range": {
         "startLine": 47,
         "startChar": 4,
