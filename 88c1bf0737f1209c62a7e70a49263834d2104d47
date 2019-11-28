@@ -45,6 +45,29 @@
       "revId": "88c1bf0737f1209c62a7e70a49263834d2104d47",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "01113abf_dc986748",
+        "filename": "core/java/android/os/Build.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1069,
+      "author": {
+        "id": 1080813
+      },
+      "writtenOn": "2019-11-28T04:00:47Z",
+      "side": 1,
+      "message": "VintfObject check is more relevant for Treble-enabled devices.",
+      "range": {
+        "startLine": 1069,
+        "startChar": 25,
+        "endLine": 1069,
+        "endChar": 36
+      },
+      "revId": "88c1bf0737f1209c62a7e70a49263834d2104d47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
