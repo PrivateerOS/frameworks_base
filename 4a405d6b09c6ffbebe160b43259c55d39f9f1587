@@ -22,6 +22,30 @@
       "revId": "4a405d6b09c6ffbebe160b43259c55d39f9f1587",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0c9a82e_f3be205e",
+        "filename": "services/tests/servicestests/test-apps/ConnTestApp/AndroidManifest.xml",
+        "patchSetId": 22
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2019-11-28T02:25:31Z",
+      "side": 1,
+      "message": "It also calls into NetworkManagementService: http://cs/android/frameworks/base/services/tests/servicestests/test-apps/ConnTestApp/src/com/android/servicestests/apps/conntestapp/ConnTestActivity.java?l\u003d135\u0026rcl\u003d8b5662b5f7d282a66837ca1e7fe2fab2a07500cc",
+      "parentUuid": "2fa92abf_be5aa31f",
+      "range": {
+        "startLine": 22,
+        "startChar": 54,
+        "endLine": 22,
+        "endChar": 67
+      },
+      "revId": "4a405d6b09c6ffbebe160b43259c55d39f9f1587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
