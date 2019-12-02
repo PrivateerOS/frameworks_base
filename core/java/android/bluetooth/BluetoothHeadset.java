@@ -611,11 +611,11 @@ public final class BluetoothHeadset implements BluetoothProfile {
                 return service.getPriority(device);
             } catch (RemoteException e) {
                 Log.e(TAG, Log.getStackTraceString(new Throwable()));
-                return PRIORITY_OFF;
+                return PRIORITY_UNDEFINED;
             }
         }
         if (service == null) Log.w(TAG, "Proxy not attached to service");
-        return PRIORITY_OFF;
+        return PRIORITY_UNDEFINED;
     }
 
     /**

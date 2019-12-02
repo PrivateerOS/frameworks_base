@@ -368,11 +368,11 @@ public final class BluetoothA2dpSink implements BluetoothProfile {
                 return service.getPriority(device);
             } catch (RemoteException e) {
                 Log.e(TAG, "Stack:" + Log.getStackTraceString(new Throwable()));
-                return BluetoothProfile.PRIORITY_OFF;
+                return BluetoothProfile.PRIORITY_UNDEFINED;
             }
         }
         if (service == null) Log.w(TAG, "Proxy not attached to service");
-        return BluetoothProfile.PRIORITY_OFF;
+        return BluetoothProfile.PRIORITY_UNDEFINED;
     }
 
     /**
