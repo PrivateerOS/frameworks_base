@@ -4,4 +4,69 @@
     OEMs that wish to change the below settings must do so via a runtime resource overlay package
     and *NOT* by changing this file. This file is part of the tethering mainline module.
     -->
+
+    <!-- Default tethering notification -->
+    <!-- Icons for showing tether enable notification.
+         Empty array means disable this notification. Empty item means not show notification for
+         this downstream type.
+         Can customize for each downstream types or just one icon for all downstream types. -->
+    <!-- Hotspot doesn't show notification due to status bar already has an icon -->
+    <array name="tethering_notification_icons">
+        <item></item>
+        <item></item>
+        <item>@drawable/stat_sys_tether_usb</item>
+        <item>@drawable/stat_sys_tether_general</item>
+        <item>@drawable/stat_sys_tether_bluetooth</item>
+        <item>@drawable/stat_sys_tether_general</item>
+        <item>@drawable/stat_sys_tether_general</item>
+        <item>@drawable/stat_sys_tether_general</item>
+    </array>
+    <!-- Strings for tether enable notification title. -->
+    <string name="tethering_notification_title_noclients">@string/tethered_notification_title</string>
+    <!-- Strings for tether enable notification message. -->
+    <string name="tethering_notification_text_noclients">@string/tethered_notification_message</string>
+    <!-- Strings for tether enable notification message when power saving mode is on. -->
+    <string name="tethering_notification_text_power_saving_noclients">@string/tethered_notification_message</string>
+
+    <!-- Tethering notification with connected client number. -->
+    <!-- Icons for showing tether enable notification with client number.
+         Empty array means disable this notification. Empty item means not show notification for
+         this downstream type.
+         Can customize for each downstream types or just one icon for all downstream types. -->
+    <array name="tethering_notification_number_icons">
+    </array>
+    <!-- Strings for tether enable notification title with client number info.
+         Basically, the customization should be two items one for single client one for multiple
+         clients as below.
+         <item quantity="one">%1$d device connected</item>
+         <item quantity="other">%1$d devices connected</item>
+         -->
+    <plurals name="tethering_notification_title">
+    </plurals>
+    <!-- Strings for tether enable notification message with client number info. -->
+    <plurals name="tethering_notification_text">
+    </plurals>
+    <!-- Strings for tether enable notification message with client number info when power saving
+         mode is on. -->
+    <plurals name="tethering_notification_text_power_saving">
+    </plurals>
+
+    <!-- Strings for combination downstream info.
+         Empty array means no customization. Empty item means no info for this downstream type.
+         Can customize for each downstream types or just one string for all downstream types. -->
+    <string-array name="tethering_downstream_combinations">
+    </string-array>
+
+    <!-- Tethering pause notification is shown when upstream is suspended such as SRLTE call is in
+         progress. -->
+    <!-- Icons for showing tether pause notification.
+         Empty array means disable this notification. Empty item means not show notification for
+         this downstream type.
+         Can customize for each downstream types or just one icon for all downstream types. -->
+    <array name="tethering_notification_pause_icons">
+    </array>
+    <!-- Strings for tether pause notification title -->
+    <string name="tethering_notification_pause_title"></string>
+    <!-- Strings for tether pause notification message -->
+    <string name="tethering_notification_pause_text"></string>
 </resources>
