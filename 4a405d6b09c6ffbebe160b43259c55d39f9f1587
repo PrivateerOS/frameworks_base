@@ -94,6 +94,30 @@
       "revId": "4a405d6b09c6ffbebe160b43259c55d39f9f1587",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fb4fd707_f327c06e",
+        "filename": "services/tests/servicestests/test-apps/ConnTestApp/AndroidManifest.xml",
+        "patchSetId": 22
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-12-03T03:13:49Z",
+      "side": 1,
+      "message": "I think these two APIs has protected with proper permissions.\nNetworkManagementService#isNetworkRestricted -\u003e NETWORK_STACK\nNetworkPolicyManagerService#isUidNetworkingBlocked -\u003e MANAGE_NETWORK_POLICY",
+      "parentUuid": "a215a8d4_7f3f007a",
+      "range": {
+        "startLine": 22,
+        "startChar": 54,
+        "endLine": 22,
+        "endChar": 67
+      },
+      "revId": "4a405d6b09c6ffbebe160b43259c55d39f9f1587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
