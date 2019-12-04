@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9109c3d4_f92f7fae",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 4180,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-12-04T15:05:46Z",
+      "side": 1,
+      "message": "IIUC it will merge entry into existing entry if possible, see:\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/1166770/2/core/java/android/net/NetworkStats.java#588\nIf so maybe combineValues is still better here?",
+      "parentUuid": "27d1f407_a26c13a0",
+      "range": {
+        "startLine": 4180,
+        "startChar": 52,
+        "endLine": 4180,
+        "endChar": 65
+      },
+      "revId": "798dc12ba26c698aec0277a4e7c1363e0fb7b54b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7f12f961_773bcf41",
         "filename": "core/java/android/net/NetworkStats.java",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "23d2c51c_98db3909",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-12-04T15:05:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7f12f961_773bcf41",
+      "range": {
+        "startLine": 586,
+        "startChar": 57,
+        "endLine": 586,
+        "endChar": 58
+      },
+      "revId": "798dc12ba26c698aec0277a4e7c1363e0fb7b54b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd9391ca_781ec83b",
         "filename": "core/java/android/net/NetworkStats.java",
         "patchSetId": 2
@@ -68,6 +116,30 @@
       "revId": "798dc12ba26c698aec0277a4e7c1363e0fb7b54b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "75483583_73e1fc22",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1207,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-12-04T15:05:46Z",
+      "side": 1,
+      "message": "Given that we don\u0027t export metered or other fields, also we don\u0027t have getter for them.\nExport Entry.toString() instead, see if it works for you.",
+      "parentUuid": "cd9391ca_781ec83b",
+      "range": {
+        "startLine": 1207,
+        "startChar": 25,
+        "endLine": 1207,
+        "endChar": 40
+      },
+      "revId": "798dc12ba26c698aec0277a4e7c1363e0fb7b54b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
