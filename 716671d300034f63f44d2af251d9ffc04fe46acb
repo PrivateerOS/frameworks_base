@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1a61abb1_4f9da249",
+        "filename": "core/java/android/app/admin/SecurityLog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2019-12-04T17:10:57Z",
+      "side": 1,
+      "message": "This one can potentially be of high frequency, right?",
+      "range": {
+        "startLine": 442,
+        "startChar": 28,
+        "endLine": 442,
+        "endChar": 55
+      },
+      "revId": "716671d300034f63f44d2af251d9ffc04fe46acb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc922a2a_716b9ece",
+        "filename": "core/java/android/app/admin/SecurityLog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2019-12-04T17:10:57Z",
+      "side": 1,
+      "message": "Is this limited to TLS handshake? If so, maybe prefix it with TAG_TLS_SESSION_?",
+      "range": {
+        "startLine": 469,
+        "startChar": 28,
+        "endLine": 469,
+        "endChar": 62
+      },
+      "revId": "716671d300034f63f44d2af251d9ffc04fe46acb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
