@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "47db44ef_5e544744",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6303,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-12-04T11:26:17Z",
+      "side": 1,
+      "message": "Note: mOldNetwork will be used in [NS A30] and [NS A38].",
+      "range": {
+        "startLine": 6303,
+        "startChar": 52,
+        "endLine": 6303,
+        "endChar": 63
+      },
+      "revId": "cefeef148609bfaae7f202c00850bfe0f35640e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db28628d_d84795f5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6315,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-12-04T11:26:17Z",
+      "side": 1,
+      "message": "nit: I think it\u0027s fine to name it as \"mRequestReassignments\", it\u0027s more clear than mReassignments.",
+      "range": {
+        "startLine": 6315,
+        "startChar": 57,
+        "endLine": 6315,
+        "endChar": 71
+      },
+      "revId": "cefeef148609bfaae7f202c00850bfe0f35640e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
