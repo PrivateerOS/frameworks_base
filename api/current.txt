@@ -44399,8 +44399,9 @@ package android.telephony {
     field @NonNull public static final android.os.Parcelable.Creator<android.telephony.CellInfoWcdma> CREATOR;
   }
 
-  public abstract class CellLocation {
+  public abstract class CellLocation implements android.os.Parcelable {
     ctor public CellLocation();
+    method public final int describeContents();
     method public static android.telephony.CellLocation getEmpty();
     method public static void requestLocationUpdate();
   }
@@ -45373,7 +45374,7 @@ package android.telephony {
 
 package android.telephony.cdma {
 
-  public class CdmaCellLocation extends android.telephony.CellLocation {
+  public class CdmaCellLocation extends android.telephony.CellLocation implements android.os.Parcelable {
     ctor public CdmaCellLocation();
     ctor public CdmaCellLocation(android.os.Bundle);
     method public static double convertQuartSecToDecDegrees(int);
@@ -45386,6 +45387,7 @@ package android.telephony.cdma {
     method public void setCellLocationData(int, int, int);
     method public void setCellLocationData(int, int, int, int, int);
     method public void setStateInvalid();
+    method public final void writeToParcel(android.os.Parcel, int);
   }
 
 }
@@ -45552,7 +45554,7 @@ package android.telephony.euicc {
 
 package android.telephony.gsm {
 
-  public class GsmCellLocation extends android.telephony.CellLocation {
+  public class GsmCellLocation extends android.telephony.CellLocation implements android.os.Parcelable {
     ctor public GsmCellLocation();
     ctor public GsmCellLocation(android.os.Bundle);
     method public void fillInNotifierBundle(android.os.Bundle);
@@ -45561,6 +45563,7 @@ package android.telephony.gsm {
     method public int getPsc();
     method public void setLacAndCid(int, int);
     method public void setStateInvalid();
+    method public final void writeToParcel(android.os.Parcel, int);
   }
 
   @Deprecated public final class SmsManager {
