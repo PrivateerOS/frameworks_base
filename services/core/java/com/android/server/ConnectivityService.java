@@ -5858,7 +5858,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 && !nai.networkMisc.allowBypass
                 && nc.getEstablishingVpnAppUid() != Process.SYSTEM_UID
                 && lp.getInterfaceName() != null
-                && (lp.hasIPv4DefaultRoute() || lp.hasIPv6DefaultRoute());
+                && (lp.hasIPv4DefaultRoute() || lp.hasIpv4ProhibitRoute())
+                && (lp.hasIPv6DefaultRoute() || lp.hasIpv6ProhibitRoute());
     }
 
     private void updateUids(NetworkAgentInfo nai, NetworkCapabilities prevNc,

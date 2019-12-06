@@ -16,6 +16,8 @@
 
 package android.net;
 
+import static android.net.RouteInfo.RTN_UNREACHABLE;
+
 import static com.android.testutils.ParcelUtilsKt.assertParcelSane;
 import static com.android.testutils.ParcelUtilsKt.assertParcelingIsLossless;
 import static com.android.testutils.ParcelUtilsKt.parcelingRoundTrip;
@@ -38,6 +40,8 @@ import androidx.test.runner.AndroidJUnit4;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 
+import java.net.Inet4Address;
+import java.net.Inet6Address;
 import java.net.InetAddress;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -1097,5 +1101,24 @@ public class LinkPropertiesTest {
 
         lp.clear();
         assertFalse(lp.isWakeOnLanSupported());
+    }
+
+    @Test
+    public void testHasIpv4ProhibitRoute() {
+        final LinkProperties lp = makeTestObject();
+        assertFalse(lp.hasIpv4ProhibitRoute());
+
+        lp.addRoute(new RouteInfo(new IpPrefix(Inet4Address.ANY, 0), RTN_UNREACHABLE));
+        assertTrue(lp.hasIpv4ProhibitRoute());
+    }
+
+    @Test
+    public void testHasIpv6ProhibitRoute() {
+        final LinkProperties lp = makeTestObject();
+        assertFalse(lp.hasIpv6ProhibitRoute());
+
+        lp.addRoute(new RouteInfo(new IpPrefix(Inet6Address.ANY, 0), RTN_UNREACHABLE));
+        assertTrue(lp.hasIpv6ProhibitRoute());
+
     }
 }
