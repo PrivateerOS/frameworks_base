@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "498e395f_2bdd2db4",
+        "filename": "media/java/android/media/tv/TvInputService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1060286
+      },
+      "writtenOn": "2019-12-06T15:31:05Z",
+      "side": 1,
+      "message": "* Called when {@code deviceInfo} is updated.\n     * \n     * \u003cp\u003eThe changes are usually cuased by the corresponding HDMI-CEC logical device.\n     * \n     * \u003cp\u003eThe default behavior ignores all changes.",
+      "range": {
+        "startLine": 267,
+        "startChar": 1,
+        "endLine": 269,
+        "endChar": 20
+      },
+      "revId": "c9918cce319d4fb633aa61c928b99ce61173d102",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c38814e2_ee0484ec",
+        "filename": "media/java/android/media/tv/TvInputService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1060286
+      },
+      "writtenOn": "2019-12-06T15:31:05Z",
+      "side": 1,
+      "message": "@param deviceInfo the updated {@link HdmiDeviceInfo} object.",
+      "range": {
+        "startLine": 275,
+        "startChar": 7,
+        "endLine": 275,
+        "endChar": 68
+      },
+      "revId": "c9918cce319d4fb633aa61c928b99ce61173d102",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
