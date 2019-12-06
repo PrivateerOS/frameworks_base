@@ -14,6 +14,12 @@
  * limitations under the License.
  */
 
+#include <dlfcn.h>
+#include <pthread.h>
+
+#include <chrono>
+#include <thread>
+
 #include <jni.h>
 #include <nativehelper/JNIHelp.h>
 
@@ -68,7 +74,39 @@ static void android_server_SystemServer_startHidlServices(JNIEnv* env, jobject /
 
 static void android_server_SystemServer_initZygoteChildHeapProfiling(JNIEnv* /* env */,
                                                                      jobject /* clazz */) {
-   android_mallopt(M_INIT_ZYGOTE_CHILD_PROFILING, nullptr, 0);
+    android_mallopt(M_INIT_ZYGOTE_CHILD_PROFILING, nullptr, 0);
+}
+
+static int get_current_max_fd() {
+    // Not actually guaranteed to be the max, but close enough for our purposes.
+    int fd = open("/dev/null", O_RDONLY | O_CLOEXEC);
+    LOG_ALWAYS_FATAL_IF(fd == -1, "failed to open /dev/null: %s", strerror(errno));
+    close(fd);
+    return fd;
+}
+
+static constexpr int kFdLeakDetectThreshold = 2048;
+static constexpr int kFdLeakAbortThreshold = 4096;
+
+static void android_server_SystemServer_spawnFdLeakCheckThread(JNIEnv*, jobject) {
+    std::thread([]() {
+        pthread_setname_np(pthread_self(), "FdLeakCheck");
+        bool loaded = false;
+        while (true) {
+            std::this_thread::sleep_for(std::chrono::minutes(5));
+            int max_fd = get_current_max_fd();
+            if (max_fd > kFdLeakDetectThreshold && !loaded) {
+                loaded = true;
+                ALOGE("fd count above threshold of %d, starting fd backtraces",
+                      kFdLeakDetectThreshold);
+                dlopen("libfdtrack.so", RTLD_GLOBAL);
+            } else if (max_fd > kFdLeakAbortThreshold) {
+                raise(39);
+                std::this_thread::sleep_for(std::chrono::seconds(5));
+                LOG_ALWAYS_FATAL("aborting due to fd leak: check logs for fd backtraces");
+            }
+        }
+    }).detach();
 }
 
 /*
@@ -80,6 +118,9 @@ static const JNINativeMethod gMethods[] = {
     { "startHidlServices", "()V", (void*) android_server_SystemServer_startHidlServices },
     { "initZygoteChildHeapProfiling", "()V",
       (void*) android_server_SystemServer_initZygoteChildHeapProfiling },
+    { "spawnFdLeakCheckThread", "()V",
+      (void*) android_server_SystemServer_spawnFdLeakCheckThread },
+
 };
 
 int register_android_server_SystemServer(JNIEnv* env)
