@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "dfbe8892_e010ad28",
+        "filename": "core/java/com/android/internal/compat/IAndroidBuildClassifier.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-09T17:15:30Z",
+      "side": 1,
+      "message": "Why does the dev UI need this?\n\nOr: given that it\u0027s just some simple logic, why not put it in a regular class somewhere? There should be no need to call into the system server to check what build type we\u0027re running on?",
+      "parentUuid": "6fddcf73_51db2018",
+      "range": {
+        "startLine": 24,
+        "startChar": 10,
+        "endLine": 24,
+        "endChar": 33
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "01f3e6a0_85360e49",
         "filename": "services/core/java/com/android/server/compat/AndroidBuildClassifierImpl.java",
         "patchSetId": 4
