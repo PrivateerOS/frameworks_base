@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6fddcf73_51db2018",
+        "filename": "core/java/com/android/internal/compat/IAndroidBuildClassifier.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2019-12-09T17:13:11Z",
+      "side": 1,
+      "message": "Developer UI",
+      "parentUuid": "111dba54_a53c6b75",
+      "range": {
+        "startLine": 24,
+        "startChar": 10,
+        "endLine": 24,
+        "endChar": 33
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "01f3e6a0_85360e49",
         "filename": "services/core/java/com/android/server/compat/AndroidBuildClassifierImpl.java",
         "patchSetId": 4
