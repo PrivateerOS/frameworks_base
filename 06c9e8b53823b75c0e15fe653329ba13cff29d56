@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "361e7fb9_d3644a40",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2019-12-09T09:59:34Z",
+      "side": 1,
+      "message": "This isn\u0027t the reason you need to whitelist - you need to whitelist because you\u0027re not now part of the \"jars in /system/framework are automatically whitelisted\" rule (line 84 of your CL).",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 5
+      },
+      "revId": "06c9e8b53823b75c0e15fe653329ba13cff29d56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
