@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "111dba54_a53c6b75",
+        "filename": "core/java/com/android/internal/compat/IAndroidBuildClassifier.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-09T16:55:33Z",
+      "side": 1,
+      "message": "Why does this need to be an AIDL interface? Woulg a regular Java interface not do the trick?\n\nOr to put in another way: what outside of system server needs this?",
+      "range": {
+        "startLine": 24,
+        "startChar": 10,
+        "endLine": 24,
+        "endChar": 33
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "01f3e6a0_85360e49",
+        "filename": "services/core/java/com/android/server/compat/AndroidBuildClassifierImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-09T16:55:33Z",
+      "side": 1,
+      "message": "would it make sense in merge this with the override validator?",
+      "range": {
+        "startLine": 27,
+        "startChar": 13,
+        "endLine": 27,
+        "endChar": 39
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "12fe5a72_82a44b03",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-09T16:55:33Z",
+      "side": 1,
+      "message": "I feel like this is not the right behaviour in this instance.\n\nFor example, If I\u0027m using the adb command to try and override a change that is not allowed, I want to know:\n1. it\u0027s not allowed\n2. why it\u0027s not allowed (e.g. \u0027app is not debuggable\u0027)\n\nWould throwing a security exception be better?",
+      "range": {
+        "startLine": 170,
+        "startChar": 16,
+        "endLine": 170,
+        "endChar": 36
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aadc190a_cedc06d7",
+        "filename": "services/core/java/com/android/server/compat/OverrideValidatorImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-09T16:55:33Z",
+      "side": 1,
+      "message": "(see comment about using security exceptions)\n\nIn all cases where we return false here, it might be good to throw instead with a message\n\n\"Could not find application info for package %s\"",
+      "range": {
+        "startLine": 65,
+        "startChar": 19,
+        "endLine": 65,
+        "endChar": 24
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1769612f_31ecf85f",
+        "filename": "services/core/java/com/android/server/compat/PlatformCompat.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-09T16:55:33Z",
+      "side": 1,
+      "message": "can we make this a member of CompatConfig instead of passing it in every time?",
+      "range": {
+        "startLine": 151,
+        "startChar": 59,
+        "endLine": 151,
+        "endChar": 77
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
