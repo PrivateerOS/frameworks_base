@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4a8018d8_0033ad66",
+        "filename": "services/core/java/com/android/server/location/GnssNetworkConnectivityHandler.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2019-12-10T18:59:56Z",
+      "side": 1,
+      "message": "Remove. We have take care of that in SST.",
+      "range": {
+        "startLine": 605,
+        "startChar": 0,
+        "endLine": 606,
+        "endChar": 70
+      },
+      "revId": "695a2d6134a7e480e1f69e2394f2dac5f6e9c401",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
