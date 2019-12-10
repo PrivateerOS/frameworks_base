@@ -45,6 +45,30 @@
       "revId": "cefeef148609bfaae7f202c00850bfe0f35640e1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3a221c52_b0e933bb",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6315,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-10T13:44:44Z",
+      "side": 1,
+      "message": "I don\u0027t think it brings much – after all, this is already inside a class called RequestReassignment.",
+      "parentUuid": "db28628d_d84795f5",
+      "range": {
+        "startLine": 6315,
+        "startChar": 57,
+        "endLine": 6315,
+        "endChar": 71
+      },
+      "revId": "cefeef148609bfaae7f202c00850bfe0f35640e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
