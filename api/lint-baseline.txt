@@ -511,6 +511,8 @@ MissingNullability: android.icu.util.VersionInfo#UNICODE_12_0:
     
 MissingNullability: android.icu.util.VersionInfo#UNICODE_12_1:
     
+MissingNullability: android.telephony.SubscriptionManager.OnSubscriptionsChangedListener#OnSubscriptionsChangedListener(java.util.concurrent.Executor) parameter #0:
+    Missing nullability on parameter `executor` in method `OnSubscriptionsChangedListener`
 
 
 RequiresPermission: android.accounts.AccountManager#getAccountsByTypeAndFeatures(String, String[], android.accounts.AccountManagerCallback<android.accounts.Account[]>, android.os.Handler):
