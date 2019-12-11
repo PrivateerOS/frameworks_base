@@ -626,7 +626,8 @@ public class JobInfo implements Parcelable {
     }
 
     private static boolean kindofEqualsBundle(BaseBundle a, BaseBundle b) {
-        return (a == b) || (a != null && a.kindofEquals(b));
+        return (a == b) || (a != null && a.kindofEquals(b))
+                || (a != null && b != null && a.maybeIsEmpty() && b.maybeIsEmpty());
     }
 
     @Override
