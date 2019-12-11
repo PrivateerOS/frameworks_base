@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "b6cb7ed5_eb374750",
+        "filename": "core/java/com/android/internal/compat/IAndroidBuildClassifier.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-11T17:00:06Z",
+      "side": 1,
+      "message": "Made it a regular class.",
+      "parentUuid": "dfbe8892_e010ad28",
+      "range": {
+        "startLine": 24,
+        "startChar": 10,
+        "endLine": 24,
+        "endChar": 33
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "01f3e6a0_85360e49",
         "filename": "services/core/java/com/android/server/compat/AndroidBuildClassifierImpl.java",
         "patchSetId": 4
@@ -93,6 +117,30 @@
       "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1cc808b6_b9f5c1a8",
+        "filename": "services/core/java/com/android/server/compat/AndroidBuildClassifierImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-11T17:00:06Z",
+      "side": 1,
+      "message": "Made it a regular class, since Settings has access to platform apis, and it\u0027s still going to be overrideable for tests.",
+      "parentUuid": "01f3e6a0_85360e49",
+      "range": {
+        "startLine": 27,
+        "startChar": 13,
+        "endLine": 27,
+        "endChar": 39
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -119,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "41a5ddf6_e9036ea0",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-11T17:00:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12fe5a72_82a44b03",
+      "range": {
+        "startLine": 170,
+        "startChar": 16,
+        "endLine": 170,
+        "endChar": 36
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "aadc190a_cedc06d7",
         "filename": "services/core/java/com/android/server/compat/OverrideValidatorImpl.java",
         "patchSetId": 4
@@ -142,6 +214,30 @@
     },
     {
       "key": {
+        "uuid": "846d8d99_fb03b584",
+        "filename": "services/core/java/com/android/server/compat/OverrideValidatorImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-11T17:00:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aadc190a_cedc06d7",
+      "range": {
+        "startLine": 65,
+        "startChar": 19,
+        "endLine": 65,
+        "endChar": 24
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1769612f_31ecf85f",
         "filename": "services/core/java/com/android/server/compat/PlatformCompat.java",
         "patchSetId": 4
@@ -162,6 +258,30 @@
       "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "697ce9bc_ad219e00",
+        "filename": "services/core/java/com/android/server/compat/PlatformCompat.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-11T17:00:06Z",
+      "side": 1,
+      "message": "No, because there\u0027s a mutual dependency between CompatConfig and OverrideValidator.",
+      "parentUuid": "1769612f_31ecf85f",
+      "range": {
+        "startLine": 151,
+        "startChar": 59,
+        "endLine": 151,
+        "endChar": 77
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
