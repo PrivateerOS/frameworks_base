@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "24994779_1b53c3ea",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-12T17:11:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d550be37_555b4ff8",
+      "range": {
+        "startLine": 31,
+        "startChar": 28,
+        "endLine": 31,
+        "endChar": 35
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9742c737_4cd4ac7c",
         "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
         "patchSetId": 5
@@ -45,6 +69,30 @@
       "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e76d84c9_328c33f2",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-12T17:11:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9742c737_4cd4ac7c",
+      "range": {
+        "startLine": 54,
+        "startChar": 12,
+        "endLine": 54,
+        "endChar": 34
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "81f6f730_af2d84c7",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-12T17:11:49Z",
+      "side": 1,
+      "message": "Changed to only be used in tests.",
+      "parentUuid": "96c79705_f4b642d7",
+      "range": {
+        "startLine": 68,
+        "startChar": 5,
+        "endLine": 68,
+        "endChar": 22
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0003eff2_28db36e4",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 5
@@ -91,6 +163,30 @@
       "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eaef5d80_ecccec83",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-12T17:11:49Z",
+      "side": 1,
+      "message": "The rule of thumb is to do as little (preferably no) work in the constructor as possible; also, in our particular case, I\u0027d prefer to keep the init work away from the constructor.\nI know the recommended way to do this is to add a factory method or a builder, so I did that - fixing encapsulation; let me know if you prefer it this way.",
+      "parentUuid": "0003eff2_28db36e4",
+      "range": {
+        "startLine": 363,
+        "startChar": 9,
+        "endLine": 363,
+        "endChar": 26
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "e24a39e9_d2d9e6fa",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 390,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-12T17:11:49Z",
+      "side": 1,
+      "message": "In the past, I\u0027ve been told that the rule for Framework is to just break whenever you\u0027re about to overflow. But I definitely prefer breaking the way you suggested, so unless the linter stops me, I\u0027ll do it your way.",
+      "parentUuid": "18c87bb9_916a4e74",
+      "range": {
+        "startLine": 390,
+        "startChar": 83,
+        "endLine": 390,
+        "endChar": 94
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dea3e2f3_9093c3b2",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 5
@@ -137,6 +257,30 @@
       "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d7b589d1_7ed96e8c",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-12T17:11:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dea3e2f3_9093c3b2",
+      "range": {
+        "startLine": 391,
+        "startChar": 12,
+        "endLine": 391,
+        "endChar": 52
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "c7306481_b9224483",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-12T17:11:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "574085e3_cf8f348b",
+      "range": {
+        "startLine": 396,
+        "startChar": 55,
+        "endLine": 396,
+        "endChar": 58
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b5f446f2_76d85cce",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 5
@@ -186,6 +354,30 @@
     },
     {
       "key": {
+        "uuid": "f1c465b0_9d4b0b90",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-12T17:11:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b5f446f2_76d85cce",
+      "range": {
+        "startLine": 401,
+        "startChar": 30,
+        "endLine": 401,
+        "endChar": 47
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ca865ce8_b9c02662",
         "filename": "services/java/com/android/server/SystemServer.java",
         "patchSetId": 5
@@ -206,6 +398,30 @@
       "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "045dce41_2c9aedfc",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 656,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-12T17:11:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ca865ce8_b9c02662",
+      "range": {
+        "startLine": 656,
+        "startChar": 23,
+        "endLine": 656,
+        "endChar": 35
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
