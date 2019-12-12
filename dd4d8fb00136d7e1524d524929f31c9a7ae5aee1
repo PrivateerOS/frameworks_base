@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9742c737_4cd4ac7c",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:15:08Z",
+      "side": 1,
+      "message": "(Not sure if parcels work like this, but...)\n\nIf you were to pass the Parcel instance in here and merge this with initFromParcel(), you could then make all the fields final (and public too if you want to avoid having getters, but up to you).",
+      "range": {
+        "startLine": 54,
+        "startChar": 12,
+        "endLine": 54,
+        "endChar": 34
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96c79705_f4b642d7",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:15:08Z",
+      "side": 1,
+      "message": "this constructor is no longer used just for testing (but see comment below too).",
+      "range": {
+        "startLine": 68,
+        "startChar": 5,
+        "endLine": 68,
+        "endChar": 22
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0003eff2_28db36e4",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:15:08Z",
+      "side": 1,
+      "message": "given the other changes, would it be better just to move this logic into the constructor? As it is, you\u0027ve broken encapsulation by moving the knowledge about where the config lives outside of this class (the Environment.buildPath stuff).",
+      "range": {
+        "startLine": 363,
+        "startChar": 9,
+        "endLine": 363,
+        "endChar": 26
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "18c87bb9_916a4e74",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 390,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:15:08Z",
+      "side": 1,
+      "message": "More usual style would be to break after the \u003d\n\n  OverrideAllowedState allowedState \u003d\n          validator.getOverrideAllowedState(changeId, packageName);",
+      "range": {
+        "startLine": 390,
+        "startChar": 83,
+        "endLine": 390,
+        "endChar": 94
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dea3e2f3_9093c3b2",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:15:08Z",
+      "side": 1,
+      "message": "consider moving this logic into class OverrideAllowedState?\n\nallowedState.enforce(changeId, packageName) ?",
+      "range": {
+        "startLine": 391,
+        "startChar": 12,
+        "endLine": 391,
+        "endChar": 52
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "574085e3_cf8f348b",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:15:08Z",
+      "side": 1,
+      "message": "\"on a\" ?",
+      "range": {
+        "startLine": 396,
+        "startChar": 55,
+        "endLine": 396,
+        "endChar": 58
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5f446f2_76d85cce",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:15:08Z",
+      "side": 1,
+      "message": "Maybe better not align follow-on lines with the ( - more readable to to use +8 indent? \n\nAlso, consider using String.format when you have many component parts like this.",
+      "range": {
+        "startLine": 401,
+        "startChar": 30,
+        "endLine": 401,
+        "endChar": 47
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ca865ce8_b9c02662",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 656,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:15:08Z",
+      "side": 1,
+      "message": "why not do this in the PlatformCompat constructor?",
+      "range": {
+        "startLine": 656,
+        "startChar": 23,
+        "endLine": 656,
+        "endChar": 35
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

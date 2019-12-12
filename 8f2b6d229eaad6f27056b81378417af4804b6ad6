@@ -282,6 +282,30 @@
       "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f124c5ed_1cb7472d",
+        "filename": "services/core/java/com/android/server/compat/PlatformCompat.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:15:08Z",
+      "side": 1,
+      "message": "Ok, but there are plenty of other options:\n\n1. make OverrideValidator member of CompatConfig (and instantiated in it\u0027s constructor so you can pass \"this\" in\n2. add a setOverrideValidator method to CompatConfig\n3. Remove the dep from OverrideValidator on CompatConfig - looks like it\u0027s only used to check if a change is targetSdk gated? You could pass that info into each call to getOverrideAllowedState?\n\n1 may allow you to reinstate the static self-instantiating behaviour in CompatConfig too (though you may need to pass content in there)\n\nYou could also merge CompatConfig and OverrideValidator into 1 class (making it implement IOverrideValidator), but not clear if that\u0027s any better.",
+      "parentUuid": "697ce9bc_ad219e00",
+      "range": {
+        "startLine": 151,
+        "startChar": 59,
+        "endLine": 151,
+        "endChar": 77
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
