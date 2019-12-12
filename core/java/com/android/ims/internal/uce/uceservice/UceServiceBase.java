@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.ims.internal.uce;
+package com.android.ims.internal.uce.uceservice;
 
 import com.android.ims.internal.uce.uceservice.IUceService;
 import com.android.ims.internal.uce.uceservice.IUceListener;
