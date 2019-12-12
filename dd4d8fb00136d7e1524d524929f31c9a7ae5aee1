@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "d550be37_555b4ff8",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:19:09Z",
+      "side": 1,
+      "message": "consider using @IntDef here (gives you some of the properties of enums without being an enum which the android platform considers too expensive).\n\nhttps://developer.android.com/reference/androidx/annotation/IntDef\n\nbut I think we should use android.annotation.IntDef here, not the androidx version.",
+      "range": {
+        "startLine": 31,
+        "startChar": 28,
+        "endLine": 31,
+        "endChar": 35
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "9742c737_4cd4ac7c",
         "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
         "patchSetId": 5
