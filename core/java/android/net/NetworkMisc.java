@@ -36,6 +36,13 @@ public class NetworkMisc implements Parcelable {
     public boolean allowBypass;
 
     /**
+     * If the {@link Network} is a VPN, whether the VPN is started by carrier apps without user
+     * consent. This is set by a {@link VpnService} and used by {@link ConnectivityManager} when
+     * creating a VPN.
+     */
+    public boolean isCarrierVPN;
+
+    /**
      * Set if the network was manually/explicitly connected to by the user either from settings
      * or a 3rd party app.  For example, turning on cell data is not explicit but tapping on a wifi
      * ap in the wifi settings to trigger a connection is explicit.  A 3rd party app asking to
@@ -89,6 +96,7 @@ public class NetworkMisc implements Parcelable {
     public NetworkMisc(NetworkMisc nm) {
         if (nm != null) {
             allowBypass = nm.allowBypass;
+            isCarrierVPN = nm.isCarrierVPN;
             explicitlySelected = nm.explicitlySelected;
             acceptUnvalidated = nm.acceptUnvalidated;
             subscriberId = nm.subscriberId;
@@ -105,6 +113,7 @@ public class NetworkMisc implements Parcelable {
     @Override
     public void writeToParcel(Parcel out, int flags) {
         out.writeInt(allowBypass ? 1 : 0);
+        out.writeInt(isCarrierVPN ? 1 : 0);
         out.writeInt(explicitlySelected ? 1 : 0);
         out.writeInt(acceptUnvalidated ? 1 : 0);
         out.writeString(subscriberId);
@@ -117,6 +126,7 @@ public class NetworkMisc implements Parcelable {
         public NetworkMisc createFromParcel(Parcel in) {
             NetworkMisc networkMisc = new NetworkMisc();
             networkMisc.allowBypass = in.readInt() != 0;
+            networkMisc.isCarrierVPN = in.readInt() != 0;
             networkMisc.explicitlySelected = in.readInt() != 0;
             networkMisc.acceptUnvalidated = in.readInt() != 0;
             networkMisc.subscriberId = in.readString();

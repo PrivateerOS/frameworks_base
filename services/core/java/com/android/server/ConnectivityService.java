@@ -39,6 +39,7 @@ import static android.net.NetworkCapabilities.NET_CAPABILITY_NOT_SUSPENDED;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_NOT_VPN;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_PARTIAL_CONNECTIVITY;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_VALIDATED;
+import static android.net.NetworkCapabilities.TRANSPORT_CELLULAR;
 import static android.net.NetworkCapabilities.TRANSPORT_VPN;
 import static android.net.NetworkPolicyManager.RULE_NONE;
 import static android.net.NetworkPolicyManager.uidRulesToString;
@@ -1616,7 +1617,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 if (nai.networkCapabilities != null) {
                     return networkCapabilitiesRestrictedForCallerPermissions(
                             nai.networkCapabilities,
-                            Binder.getCallingPid(), Binder.getCallingUid());
+                            Binder.getCallingPid(), Binder.getCallingUid(),
+                            (nai.networkMisc != null && nai.networkMisc.isCarrierVPN));
                 }
             }
         }
@@ -1629,8 +1631,9 @@ public class ConnectivityService extends IConnectivityManager.Stub
         return getNetworkCapabilitiesInternal(getNetworkAgentInfoForNetwork(network));
     }
 
-    private NetworkCapabilities networkCapabilitiesRestrictedForCallerPermissions(
-            NetworkCapabilities nc, int callerPid, int callerUid) {
+    @VisibleForTesting
+    protected NetworkCapabilities networkCapabilitiesRestrictedForCallerPermissions(
+            NetworkCapabilities nc, int callerPid, int callerUid, boolean isCarrierVpn) {
         final NetworkCapabilities newNc = new NetworkCapabilities(nc);
         if (!checkSettingsPermission(callerPid, callerUid)) {
             newNc.setUids(null);
@@ -1638,6 +1641,13 @@ public class ConnectivityService extends IConnectivityManager.Stub
         }
         if (newNc.getNetworkSpecifier() != null) {
             newNc.setNetworkSpecifier(newNc.getNetworkSpecifier().redact());
+        }
+        if (isCarrierVpn) {
+            newNc.removeTransportType(TRANSPORT_VPN);
+            if (newNc.getTransportTypes().length == 0) {
+                newNc.addTransportType(TRANSPORT_CELLULAR);
+            }
+            newNc.addCapability(NET_CAPABILITY_NOT_VPN);
         }
         return newNc;
     }
@@ -6169,10 +6179,12 @@ public class ConnectivityService extends IConnectivityManager.Stub
         if (notificationType != ConnectivityManager.CALLBACK_UNAVAIL) {
             putParcelable(bundle, networkAgent.network);
         }
+        boolean isCarrierVpn = networkAgent != null
+                && networkAgent.networkMisc != null && networkAgent.networkMisc.isCarrierVPN;
         switch (notificationType) {
             case ConnectivityManager.CALLBACK_AVAILABLE: {
                 putParcelable(bundle, networkCapabilitiesRestrictedForCallerPermissions(
-                        networkAgent.networkCapabilities, nri.mPid, nri.mUid));
+                        networkAgent.networkCapabilities, nri.mPid, nri.mUid, isCarrierVpn));
                 putParcelable(bundle, new LinkProperties(networkAgent.linkProperties));
                 // For this notification, arg1 contains the blocked status.
                 msg.arg1 = arg1;
@@ -6185,7 +6197,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
             case ConnectivityManager.CALLBACK_CAP_CHANGED: {
                 // networkAgent can't be null as it has been accessed a few lines above.
                 final NetworkCapabilities nc = networkCapabilitiesRestrictedForCallerPermissions(
-                        networkAgent.networkCapabilities, nri.mPid, nri.mUid);
+                        networkAgent.networkCapabilities, nri.mPid, nri.mUid, isCarrierVpn);
                 putParcelable(bundle, nc);
                 break;
             }

@@ -6227,6 +6227,21 @@ public class ConnectivityServiceTest {
         assertEquals(wifiLp, mService.getActiveLinkProperties());
     }
 
+    @Test
+    public void testUpdateReturnedNetworkCapabilitiesForCarrierVpn() {
+        NetworkCapabilities nc = new NetworkCapabilities();
+        nc.addTransportType(TRANSPORT_VPN);
+        nc.removeCapability(NET_CAPABILITY_NOT_VPN);
+        NetworkCapabilities newNc = mService.networkCapabilitiesRestrictedForCallerPermissions(
+                nc, APP1_UID, APP2_UID, true /* isCarrierVpn */);
+        assertContainsExactly(new int[] {TRANSPORT_CELLULAR}, newNc.getTransportTypes());
+        assertTrue(newNc.hasCapability(NET_CAPABILITY_NOT_VPN));
+
+        nc.addTransportType(TRANSPORT_WIFI);
+        newNc = mService.networkCapabilitiesRestrictedForCallerPermissions(
+                nc, APP1_UID, APP2_UID, true /* isCarrierVpn */);
+        assertContainsExactly(new int[] {TRANSPORT_WIFI}, newNc.getTransportTypes());
+    }
 
     private TestNetworkAgentWrapper establishVpn(LinkProperties lp, int establishingUid,
             Set<UidRange> vpnRange) throws Exception {
