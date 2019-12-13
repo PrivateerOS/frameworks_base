@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "857633e8_53af829f",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-13T08:39:10Z",
+      "side": 1,
+      "message": "It\u0027s also used from create() (line 365)?\n\nGiven you now have a static creator, it would be cleaner to make the constructor it uses private, along with a @VisibleForTesting one, but I realise they would be the same method. You could also have a @VisibleForTesting static constructor, or just leaving as is seems fine too :)",
+      "parentUuid": "81f6f730_af2d84c7",
+      "range": {
+        "startLine": 68,
+        "startChar": 5,
+        "endLine": 68,
+        "endChar": 22
+      },
+      "revId": "dd4d8fb00136d7e1524d524929f31c9a7ae5aee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0003eff2_28db36e4",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 5
