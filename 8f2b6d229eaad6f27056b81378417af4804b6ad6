@@ -306,6 +306,30 @@
       "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dbf90bbc_66ae2205",
+        "filename": "services/core/java/com/android/server/compat/PlatformCompat.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-13T08:39:55Z",
+      "side": 1,
+      "message": "(just making sure you saw this, since I left it resolved before)",
+      "parentUuid": "f124c5ed_1cb7472d",
+      "range": {
+        "startLine": 151,
+        "startChar": 59,
+        "endLine": 151,
+        "endChar": 77
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
