@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "57392bb1_a5f8acd9",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1121,
+      "author": {
+        "id": 1609833
+      },
+      "writtenOn": "2019-12-14T02:36:58Z",
+      "side": 1,
+      "message": "Tiny: mThreshold, baseline and WINDOW_SIZE names are not super clear when reading the code. mThreshold is the temp that will get normalized to 1.0. \"baseline\" is the temp that will get normalized to 0.0. Maybe just mMinThermalHeadroomTemperature, mMaxThermalHeadroomTemperature.",
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4550117c_d69e6d87",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1133,
+      "author": {
+        "id": 1609833
+      },
+      "writtenOn": "2019-12-14T02:36:58Z",
+      "side": 1,
+      "message": "Unlikely: if our thread stops here for 10 seconds OR if skinTemperature.get() returns -1 in some cases, then it looks like updateTemperature could return an empty mSamples. That seems pretty unlikely but if it did then we\u0027d have an ArrayList access exception below which looks like it would generate an exception. If such an exception would kill anything important, we might armor against that.",
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ff1515ea_438976d5",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1142,
+      "author": {
+        "id": 1609833
+      },
+      "writtenOn": "2019-12-14T02:36:58Z",
+      "side": 1,
+      "message": "Clamp this value?   Projecting the negative trend by forecastSeconds looks like it could return a negative value forecast (including -1.0f). In other places it looks like we initialize getForecast to return -1.0f as a sentinel value. I think another reviewer suggested using NaN for the sentinel value which would also address this. FWIW, it kind of seems like we could also return values greater than 1.0.",
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
