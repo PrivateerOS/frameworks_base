@@ -232,6 +232,7 @@ filegroup {
         ":framework-wifi-sources",
         ":PacProcessor-aidl-sources",
         ":ProxyHandler-aidl-sources",
+        ":framework-net-common-srcs",
 
         // AIDL from frameworks/base/native/
         ":platform-compat-native-aidl",
