@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0b5c02ae_2f0baadd",
+        "filename": "core/java/android/net/IcmpException.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-16T20:13:55Z",
+      "side": 1,
+      "message": "There\u0027s a third option, which is to leave it the way it is. I think having Icmpv4Exception is better than an inheritance hierarchy, so let\u0027s either leave it to match the underlying standard names or rename to Icmpv4Exception since ICMP and ICMPv6 are roughly-analogous protocols but do not have a parent:child relationship.\n\nLet\u0027s get a preference from lorenzo@ and just do whatever that is (presuming that jchalard is out and can\u0027t respond).",
+      "parentUuid": "ed355c70_162e06fd",
+      "range": {
+        "startLine": 32,
+        "startChar": 13,
+        "endLine": 32,
+        "endChar": 26
+      },
+      "revId": "454ade1f3ee50d61facd0886f9bb21557d6de99c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "334c611e_543be097",
         "filename": "core/java/android/net/Icmpv6PacketTooBigException.java",
         "patchSetId": 2
