@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "533b9821_a6cacc97",
+        "filename": "core/java/android/net/Icmpv6PacketTooBigException.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2019-12-16T22:43:12Z",
+      "side": 1,
+      "message": "Updated to clarify that this is thrown when an MTU smaller than the transmitted ICMPv6 packet is encountered.",
+      "parentUuid": "334c611e_543be097",
+      "range": {
+        "startLine": 27,
+        "startChar": 8,
+        "endLine": 27,
+        "endChar": 24
+      },
+      "revId": "454ade1f3ee50d61facd0886f9bb21557d6de99c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "03a97592_8a973bff",
         "filename": "core/java/android/net/Icmpv6PacketTooBigException.java",
         "patchSetId": 2
@@ -92,6 +116,30 @@
       "revId": "454ade1f3ee50d61facd0886f9bb21557d6de99c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cd6a916f_50e46554",
+        "filename": "core/java/android/net/Icmpv6PacketTooBigException.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2019-12-16T22:43:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "03a97592_8a973bff",
+      "range": {
+        "startLine": 32,
+        "startChar": 65,
+        "endLine": 32,
+        "endChar": 66
+      },
+      "revId": "454ade1f3ee50d61facd0886f9bb21557d6de99c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
