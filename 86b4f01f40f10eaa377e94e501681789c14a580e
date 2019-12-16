@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6253670e_7df0828d",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-16T15:50:00Z",
+      "side": 1,
+      "message": "// TODO : xxx\n\nor explain how subclasses use this",
+      "range": {
+        "startLine": 151,
+        "startChar": 20,
+        "endLine": 151,
+        "endChar": 21
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6fcf9af9_8721051b",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/PlatformVpnConfirmDialog.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-16T15:50:00Z",
+      "side": 1,
+      "message": "I don\u0027t know what you\u0027re going to do with this but can\u0027t that just be a final field in ConfirmDialog ?",
+      "range": {
+        "startLine": 25,
+        "startChar": 15,
+        "endLine": 25,
+        "endChar": 19
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa395c33_7a26b42e",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-16T15:50:00Z",
+      "side": 1,
+      "message": "Wouldn\u0027t using whether there is a profile prevent apps from having both platform and service VPNs, because it would cause them to only get the weaker privilege ?",
+      "range": {
+        "startLine": 512,
+        "startChar": 59,
+        "endLine": 512,
+        "endChar": 70
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "63d5ee3e_6b63e4ab",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 787,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-16T15:50:00Z",
+      "side": 1,
+      "message": "Every time you add a boolean like this consider whether some other higher abstraction makes sense, e.g. pass a VpnConfig here instead of the 1st and 3rd args or something",
+      "range": {
+        "startLine": 787,
+        "startChar": 52,
+        "endLine": 787,
+        "endChar": 59
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a6b17aa8_7cdb7f5f",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 799,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-16T15:50:00Z",
+      "side": 1,
+      "message": "final (and while you\u0027re here, add it on token and uid)\nalso on appOpMgr and appOp below",
+      "range": {
+        "startLine": 799,
+        "startChar": 12,
+        "endLine": 799,
+        "endChar": 16
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
