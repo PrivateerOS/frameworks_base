@@ -117,7 +117,9 @@ public class ConnectivityDiagnosticsManager {
          * @param network The Network on which the route diagnostics were collected
          * @param host The InetAddress to which route diagnostics were collected
          * @param probeResponses The ProbeResponses representing the result of the route
-         *     diagnostics. ProbeResponses may not be arranged in order of TTL.
+         *     diagnostics. ProbeResponses may not be arranged in order of TTL. {@code
+         *     ProbeResponses} may be incomplete if a route diagnostics timeout is set via {@link
+         *     RouteDiagnosticsParams.Builder#setDiagnosticsTimeoutMillis}.
          */
         public void onRouteDiagnosticsComplete(
                 @NonNull Network network,
