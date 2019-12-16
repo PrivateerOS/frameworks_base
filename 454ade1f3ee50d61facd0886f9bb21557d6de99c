@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ed355c70_162e06fd",
+        "filename": "core/java/android/net/IcmpException.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-16T06:53:40Z",
+      "side": 1,
+      "message": "Is this IcmpV4 ?\n\nI think one of two things should be true :\n• Icmpv6Exception inherits from IcmpException\n• This is called Icmpv4Exception",
+      "range": {
+        "startLine": 32,
+        "startChar": 13,
+        "endLine": 32,
+        "endChar": 26
+      },
+      "revId": "454ade1f3ee50d61facd0886f9bb21557d6de99c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "334c611e_543be097",
+        "filename": "core/java/android/net/Icmpv6PacketTooBigException.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-16T06:53:40Z",
+      "side": 1,
+      "message": "Not sure what you mean : the MTU is a number in bytes. Can you rephrase ?",
+      "range": {
+        "startLine": 27,
+        "startChar": 8,
+        "endLine": 27,
+        "endChar": 24
+      },
+      "revId": "454ade1f3ee50d61facd0886f9bb21557d6de99c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03a97592_8a973bff",
+        "filename": "core/java/android/net/Icmpv6PacketTooBigException.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-16T06:53:40Z",
+      "side": 1,
+      "message": "Can you also have versions that take a cause ?",
+      "range": {
+        "startLine": 32,
+        "startChar": 65,
+        "endLine": 32,
+        "endChar": 66
+      },
+      "revId": "454ade1f3ee50d61facd0886f9bb21557d6de99c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
