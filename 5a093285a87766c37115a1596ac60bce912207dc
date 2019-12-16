@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "d07cf3d5_6d312f46",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1030,
+      "author": {
+        "id": 1105075
+      },
+      "writtenOn": "2019-12-16T22:02:10Z",
+      "side": 1,
+      "message": "besides my previous comments, we also need reset the samples when we crossed severity where the throttling policy changes so the projection and samples will be off.",
+      "range": {
+        "startLine": 1030,
+        "startChar": 17,
+        "endLine": 1030,
+        "endChar": 34
+      },
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "57392bb1_a5f8acd9",
         "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
         "patchSetId": 1
