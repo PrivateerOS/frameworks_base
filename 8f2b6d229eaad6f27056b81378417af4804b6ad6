@@ -330,6 +330,30 @@
       "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc357f17_5d70726f",
+        "filename": "services/core/java/com/android/server/compat/PlatformCompat.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-17T11:42:42Z",
+      "side": 1,
+      "message": "Ack.\nI am really against 2 (due to extra synchronization and null checks that would need to be added; even though this isn\u0027t a performance sensitive call, it would add unnecessary complication) and 3 (would add an unnecessary burden to callers), but 1 seemed sensible, so I did that.",
+      "parentUuid": "dbf90bbc_66ae2205",
+      "range": {
+        "startLine": 151,
+        "startChar": 59,
+        "endLine": 151,
+        "endChar": 77
+      },
+      "revId": "8f2b6d229eaad6f27056b81378417af4804b6ad6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
