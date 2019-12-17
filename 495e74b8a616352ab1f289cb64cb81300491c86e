@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1b5af451_1c1375b6",
+        "filename": "services/core/java/com/android/server/compat/PlatformCompat.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-17T13:48:25Z",
+      "side": 1,
+      "message": "you could also move instantiation of this into the constructor/creator and just pass Context in here",
+      "range": {
+        "startLine": 57,
+        "startChar": 44,
+        "endLine": 57,
+        "endChar": 72
+      },
+      "revId": "495e74b8a616352ab1f289cb64cb81300491c86e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
