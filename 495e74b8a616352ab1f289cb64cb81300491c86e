@@ -22,6 +22,30 @@
       "revId": "495e74b8a616352ab1f289cb64cb81300491c86e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "87aaa236_fa46b0aa",
+        "filename": "services/core/java/com/android/server/compat/PlatformCompat.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-17T13:57:32Z",
+      "side": 1,
+      "message": "That would make it more cumbersome to test (tho obviously not impossible). I\u0027d prefer to keep it as is for now, unless you\u0027re strongly against it.",
+      "parentUuid": "1b5af451_1c1375b6",
+      "range": {
+        "startLine": 57,
+        "startChar": 44,
+        "endLine": 57,
+        "endChar": 72
+      },
+      "revId": "495e74b8a616352ab1f289cb64cb81300491c86e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
