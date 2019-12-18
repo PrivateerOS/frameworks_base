@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "50512bde_909666e1",
+        "filename": "core/java/android/app/admin/SecurityLog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2019-12-18T11:45:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "27bc15c8_8fcf9785",
+      "range": {
+        "startLine": 442,
+        "startChar": 28,
+        "endLine": 442,
+        "endChar": 55
+      },
+      "revId": "716671d300034f63f44d2af251d9ffc04fe46acb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bc922a2a_716b9ece",
         "filename": "core/java/android/app/admin/SecurityLog.java",
         "patchSetId": 3
@@ -108,6 +132,30 @@
       "side": 1,
       "message": "My understanding is that, at least initially, it\u0027d be specific to hostname verification failure, but I\u0027m not 100% sure if that will remain the case.\n\nSee also the design draft that I shared.\n\nI don\u0027t want to change the name because it matches the Mobile Device Fundamentals name. Does that convince you?",
       "parentUuid": "4f48a19b_2bf319fb",
+      "range": {
+        "startLine": 469,
+        "startChar": 28,
+        "endLine": 469,
+        "endChar": 62
+      },
+      "revId": "716671d300034f63f44d2af251d9ffc04fe46acb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "31f06c62_195e7299",
+        "filename": "core/java/android/app/admin/SecurityLog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2019-12-18T11:45:06Z",
+      "side": 1,
+      "message": "I still want them to have the same prefix to group them together within SecurityLog. There are other things in SecurityLog which were requirements from MDFPP but not named verbatim according to the standards I believe.",
+      "parentUuid": "1953b8aa_b84e0859",
       "range": {
         "startLine": 469,
         "startChar": 28,
