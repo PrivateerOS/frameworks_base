@@ -94,6 +94,30 @@
       "revId": "495e74b8a616352ab1f289cb64cb81300491c86e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e2b1b46_acf5eba4",
+        "filename": "services/core/java/com/android/server/compat/PlatformCompat.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-19T15:26:37Z",
+      "side": 1,
+      "message": "I don\u0027t understand the comment...",
+      "parentUuid": "be1b27b8_79df4eeb",
+      "range": {
+        "startLine": 57,
+        "startChar": 44,
+        "endLine": 57,
+        "endChar": 72
+      },
+      "revId": "495e74b8a616352ab1f289cb64cb81300491c86e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
