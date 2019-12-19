@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a3ad4644_471c6514",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2019-12-19T17:24:33Z",
+      "side": 1,
+      "message": "nit: Telephony APIs do not provide any resource management for opened logical channels, so it\u0027s easy for apps to open channels and never close them. Secure Element Service does provide resource management, so we are directing apps to use those APIs instead.",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 37
+      },
+      "revId": "3a6bc8f60f0953376b8cd3583780c5b94bc4040a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
