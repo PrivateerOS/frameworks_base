@@ -118,6 +118,30 @@
       "revId": "495e74b8a616352ab1f289cb64cb81300491c86e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "66ae90c8_68429b7d",
+        "filename": "services/core/java/com/android/server/compat/PlatformCompat.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-19T15:29:53Z",
+      "side": 1,
+      "message": "Which one? My last one was just to make sure you saw/acknowledged this since it was resolved before.",
+      "parentUuid": "8e2b1b46_acf5eba4",
+      "range": {
+        "startLine": 57,
+        "startChar": 44,
+        "endLine": 57,
+        "endChar": 72
+      },
+      "revId": "495e74b8a616352ab1f289cb64cb81300491c86e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
