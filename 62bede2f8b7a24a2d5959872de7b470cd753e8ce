@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7594fa72_d83fc6cf",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-12-20T23:27:44Z",
+      "side": 1,
+      "message": "Don\u0027t you need to check whether priority-1 is between 0 and NICE_VALUES.length - 1?",
+      "range": {
+        "startLine": 239,
+        "startChar": 39,
+        "endLine": 239,
+        "endChar": 51
+      },
+      "revId": "62bede2f8b7a24a2d5959872de7b470cd753e8ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ea392a26_96d5e819",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-12-20T23:27:44Z",
+      "side": 1,
+      "message": "if you find that this is too late, consider moving to for example after line 208?",
+      "range": {
+        "startLine": 255,
+        "startChar": 0,
+        "endLine": 255,
+        "endChar": 80
+      },
+      "revId": "62bede2f8b7a24a2d5959872de7b470cd753e8ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
