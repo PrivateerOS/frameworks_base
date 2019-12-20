@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "64d2495b_77455966",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2019-12-20T06:21:02Z",
+      "side": 1,
+      "message": "Done, made it into a final field for clariy.",
+      "parentUuid": "6253670e_7df0828d",
+      "range": {
+        "startLine": 151,
+        "startChar": 20,
+        "endLine": 151,
+        "endChar": 21
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6fcf9af9_8721051b",
         "filename": "packages/VpnDialogs/src/com/android/vpndialogs/PlatformVpnConfirmDialog.java",
         "patchSetId": 9
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "556a275d_015bfda6",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/PlatformVpnConfirmDialog.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2019-12-20T06:21:02Z",
+      "side": 1,
+      "message": "Changed to a final field.",
+      "parentUuid": "6fcf9af9_8721051b",
+      "range": {
+        "startLine": 25,
+        "startChar": 15,
+        "endLine": 25,
+        "endChar": 19
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fa395c33_7a26b42e",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 9
@@ -59,6 +107,30 @@
       "writtenOn": "2019-12-16T15:50:00Z",
       "side": 1,
       "message": "Wouldn\u0027t using whether there is a profile prevent apps from having both platform and service VPNs, because it would cause them to only get the weaker privilege ?",
+      "range": {
+        "startLine": 512,
+        "startChar": 59,
+        "endLine": 512,
+        "endChar": 70
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e0ae0ef_117c5989",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2019-12-20T06:21:02Z",
+      "side": 1,
+      "message": "Yeah; it\u0027s currently a todo because it requires pluming the keystore in. Here\u0027s a WIP CL that does that; I need to write more tests to make sure it chooses properly.\n\nWould you prefer me collapse these two CLs?",
+      "parentUuid": "fa395c33_7a26b42e",
       "range": {
         "startLine": 512,
         "startChar": 59,
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "445005c4_ba6c3eba",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 787,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2019-12-20T06:21:02Z",
+      "side": 1,
+      "message": "Unfortunately the callers don\u0027t always have full VpnConfig instances. This is transitively called by Settings (through ConnectivityService).",
+      "parentUuid": "63d5ee3e_6b63e4ab",
+      "range": {
+        "startLine": 787,
+        "startChar": 52,
+        "endLine": 787,
+        "endChar": 59
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a6b17aa8_7cdb7f5f",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 9
@@ -114,6 +210,30 @@
       "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b873d54f_c5e2b360",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 799,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2019-12-20T06:21:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a6b17aa8_7cdb7f5f",
+      "range": {
+        "startLine": 799,
+        "startChar": 12,
+        "endLine": 799,
+        "endChar": 16
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
