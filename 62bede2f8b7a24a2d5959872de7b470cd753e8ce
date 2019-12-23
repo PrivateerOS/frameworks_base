@@ -45,6 +45,30 @@
       "revId": "62bede2f8b7a24a2d5959872de7b470cd753e8ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "46e4c05d_3bdd05d3",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1324603
+      },
+      "writtenOn": "2019-12-23T11:07:43Z",
+      "side": 1,
+      "message": "Yes, that actually works. Thanks for the suggestion :)",
+      "parentUuid": "ea392a26_96d5e819",
+      "range": {
+        "startLine": 255,
+        "startChar": 0,
+        "endLine": 255,
+        "endChar": 80
+      },
+      "revId": "62bede2f8b7a24a2d5959872de7b470cd753e8ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
