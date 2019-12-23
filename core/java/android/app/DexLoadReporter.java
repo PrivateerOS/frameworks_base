@@ -16,6 +16,8 @@
 
 package android.app;
 
+import static dalvik.system.BaseDexClassLoader.ClassLoaderContext;
+
 import android.os.FileUtils;
 import android.os.RemoteException;
 import android.os.SystemProperties;
@@ -28,9 +30,9 @@ import dalvik.system.VMRuntime;
 
 import java.io.File;
 import java.io.IOException;
-import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.HashSet;
-import java.util.List;
+import java.util.Map;
 import java.util.Set;
 
 /**
@@ -49,6 +51,9 @@ import java.util.Set;
     private static final DexLoadReporter INSTANCE = new DexLoadReporter();
 
     private static final boolean DEBUG = false;
+
+    // Keep in sync with DexManager#UNSUPPORTED_CLASS_LOADER
+    private static final String UNSUPPORTED_CLASS_LOADER = "=UnsupportedClassLoader=";
 
     // We must guard the access to the list of data directories because
     // we might have concurrent accesses. Apps might load dex files while
@@ -87,50 +92,39 @@ import java.util.Set;
     }
 
     @Override
-    public void report(List<ClassLoader> classLoadersChain, List<String> classPaths) {
-        if (classLoadersChain.size() != classPaths.size()) {
-            Slog.wtf(TAG, "Bad call to DexLoadReporter: argument size mismatch");
-            return;
-        }
-        if (classPaths.isEmpty()) {
+    public void report(Map<String, ClassLoaderContext> classLoaderContextMap) {
+        if (classLoaderContextMap.isEmpty()) {
             Slog.wtf(TAG, "Bad call to DexLoadReporter: empty dex paths");
-            return;
-        }
-
-        // The first element of classPaths is the list of dex files that should be registered.
-        // The classpath is represented as a list of dex files separated by File.pathSeparator.
-        String[] dexPathsForRegistration = classPaths.get(0).split(File.pathSeparator);
-        if (dexPathsForRegistration.length == 0) {
-            // No dex files to register.
             return;
         }
 
         // Notify the package manager about the dex loads unconditionally.
         // The load might be for either a primary or secondary dex file.
-        notifyPackageManager(classLoadersChain, classPaths);
+        notifyPackageManager(classLoaderContextMap);
         // Check for secondary dex files and register them for profiling if possible.
         // Note that we only register the dex paths belonging to the first class loader.
-        registerSecondaryDexForProfiling(dexPathsForRegistration);
+        registerSecondaryDexForProfiling(classLoaderContextMap.keySet());
     }
 
-    private void notifyPackageManager(List<ClassLoader> classLoadersChain,
-            List<String> classPaths) {
+    private void notifyPackageManager(Map<String, ClassLoaderContext> classLoaderContextMap) {
         // Get the class loader names for the binder call.
-        List<String> classLoadersNames = new ArrayList<>(classPaths.size());
-        for (ClassLoader classLoader : classLoadersChain) {
-            classLoadersNames.add(classLoader.getClass().getName());
-        }
         String packageName = ActivityThread.currentPackageName();
         try {
-            ActivityThread.getPackageManager().notifyDexLoad(
-                    packageName, classLoadersNames, classPaths,
-                    VMRuntime.getRuntime().vmInstructionSet());
+            Map<String, String> stringContextMap =
+                    new HashMap<String, String>(classLoaderContextMap.size());
+            for (Map.Entry<String, ClassLoaderContext> entry : classLoaderContextMap.entrySet()) {
+                String context = entry.getValue().getEncodedContext();
+                stringContextMap.put(entry.getKey(),
+                        context != null ? context : UNSUPPORTED_CLASS_LOADER);
+            }
+            ActivityThread.getPackageManager().notifyDexLoad(packageName,
+                    stringContextMap, VMRuntime.getRuntime().vmInstructionSet());
         } catch (RemoteException re) {
             Slog.e(TAG, "Failed to notify PM about dex load for package " + packageName, re);
         }
     }
 
-    private void registerSecondaryDexForProfiling(String[] dexPaths) {
+    private void registerSecondaryDexForProfiling(Set<String> dexPaths) {
         if (!SystemProperties.getBoolean("dalvik.vm.dexopt.secondary", false)) {
             return;
         }
