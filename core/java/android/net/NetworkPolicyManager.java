@@ -18,8 +18,10 @@ package android.net;
 
 import static android.content.pm.PackageManager.GET_SIGNATURES;
 
+import android.annotation.IntDef;
 import android.annotation.NonNull;
 import android.annotation.Nullable;
+import android.annotation.RequiresPermission;
 import android.annotation.SystemApi;
 import android.annotation.SystemService;
 import android.app.ActivityManager;
@@ -41,6 +43,8 @@ import android.util.Range;
 
 import com.google.android.collect.Sets;
 
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
 import java.time.ZonedDateTime;
 import java.util.HashSet;
 import java.util.Iterator;
@@ -48,28 +52,36 @@ import java.util.Iterator;
 /**
  * Manager for creating and modifying network policy rules.
  *
- * {@hide}
+ * @hide
  */
-@SystemService(Context.NETWORK_POLICY_SERVICE)
 @SystemApi
+@SystemService(Context.NETWORK_POLICY_SERVICE)
 public class NetworkPolicyManager {
 
     /* POLICY_* are masks and can be ORed, although currently they are not.*/
     /**
      * No specific network policy, use system default.
-     * @hide
      */
     public static final int POLICY_NONE = 0x0;
     /**
      * Reject network usage on metered networks when application in background.
-     * @hide
      */
     public static final int POLICY_REJECT_METERED_BACKGROUND = 0x1;
     /**
      * Allow metered network use in the background even when in data usage save mode.
-     * @hide
      */
     public static final int POLICY_ALLOW_METERED_BACKGROUND = 0x4;
+
+    /**
+     * @hide
+     */
+    @Retention(RetentionPolicy.SOURCE)
+    @IntDef(flag = true, prefix = { "POLICY_" }, value = {
+        POLICY_NONE,
+        POLICY_REJECT_METERED_BACKGROUND,
+        POLICY_ALLOW_METERED_BACKGROUND
+    })
+    public @interface Policy {}
 
     /*
      * Rules defining whether an uid has access to a network given its type (metered / non-metered).
@@ -87,37 +99,49 @@ public class NetworkPolicyManager {
      *
      * See network-policy-restrictions.md for more info.
      */
+
     /**
      * No specific rule was set
-     * @hide
      */
     public static final int RULE_NONE = 0;
     /**
      * Allow traffic on metered networks.
-     * @hide
      */
     public static final int RULE_ALLOW_METERED = 1 << 0;
     /**
      * Temporarily allow traffic on metered networks because app is on foreground.
-     * @hide
      */
     public static final int RULE_TEMPORARY_ALLOW_METERED = 1 << 1;
     /**
      * Reject traffic on metered networks.
-     * @hide
      */
     public static final int RULE_REJECT_METERED = 1 << 2;
     /**
      * Network traffic should be allowed on all networks (metered or non-metered), although
      * metered-network restrictions could still apply.
-     * @hide
      */
     public static final int RULE_ALLOW_ALL = 1 << 5;
     /**
      * Reject traffic on all networks.
-     * @hide
      */
     public static final int RULE_REJECT_ALL = 1 << 6;
+
+    /**
+     * Per-UID network traffic rules.
+     *
+     * @hide
+     */
+    @Retention(RetentionPolicy.SOURCE)
+    @IntDef(flag = true, prefix = { "RULE_" }, value = {
+        RULE_NONE,
+        RULE_ALLOW_METERED,
+        RULE_TEMPORARY_ALLOW_METERED,
+        RULE_REJECT_METERED,
+        RULE_ALLOW_ALL,
+        RULE_REJECT_ALL
+    })
+    public @interface Rule {}
+
     /**
      * Mask used to get the {@code RULE_xxx_METERED} rules
      * @hide
@@ -131,7 +155,6 @@ public class NetworkPolicyManager {
 
     /** @hide */
     public static final int FIREWALL_RULE_DEFAULT = 0;
-
     /** @hide */
     public static final String FIREWALL_CHAIN_NAME_NONE = "none";
     /** @hide */
@@ -156,6 +179,16 @@ public class NetworkPolicyManager {
 
     public static final int OVERRIDE_UNMETERED = 1 << 0;
     public static final int OVERRIDE_CONGESTED = 1 << 1;
+
+    /**
+     * @hide
+     */
+    @Retention(RetentionPolicy.SOURCE)
+    @IntDef(flag = true, prefix = { "OVERRIDE_" }, value = {
+        OVERRIDE_UNMETERED,
+        OVERRIDE_CONGESTED
+    })
+    public @interface OverrideMask {}
 
     private final Context mContext;
     @UnsupportedAppUsage
@@ -264,6 +297,30 @@ public class NetworkPolicyManager {
         } catch (RemoteException e) {
             throw e.rethrowFromSystemServer();
         }
+    }
+
+    /** @hide */
+    @RequiresPermission(android.Manifest.permission.OBSERVE_NETWORK_POLICY)
+    @SystemApi
+    public void addNetworkPolicyListener(@NonNull NetworkPolicyListener listener) {
+        if (listener == null) {
+            throw new IllegalArgumentException("listener cannot be null.");
+        }
+
+        final NetworkPolicyListenerProxy proxyListener = new NetworkPolicyListenerProxy(listener);
+        listener.setListener(proxyListener);
+        registerListener(proxyListener);
+    }
+
+    /** @hide */
+    @RequiresPermission(android.Manifest.permission.OBSERVE_NETWORK_POLICY)
+    @SystemApi
+    public void removeNetworkPolicyListener(@NonNull NetworkPolicyListener listener) {
+        if (listener == null) {
+            throw new IllegalArgumentException("listener cannot be null.");
+        }
+
+        unregisterListener(listener.getListener());
     }
 
     /** @hide */
@@ -463,6 +520,40 @@ public class NetworkPolicyManager {
         return WifiInfo.removeDoubleQuotes(ssid);
     }
 
+    /**
+     * NetworkPolicyListener proxy for NetworkPolicyListener object.
+     * @hide
+     */
+    public class NetworkPolicyListenerProxy extends Listener {
+        private final NetworkPolicyListener mListener;
+
+        NetworkPolicyListenerProxy(NetworkPolicyListener listener) {
+            mListener = listener;
+        }
+        @Override
+        public void onUidRulesChanged(int uid, @Rule int uidRules) {
+            mListener.onUidRulesChanged(uid, uidRules);
+        }
+        @Override
+        public void onMeteredIfacesChanged(@NonNull String[] meteredIfaces) {
+            mListener.onMeteredIfacesChanged(meteredIfaces);
+        }
+        @Override
+        public void onRestrictBackgroundChanged(boolean restrictBackground) {
+            mListener.onRestrictBackgroundChanged(restrictBackground);
+        }
+        @Override
+        public void onUidPoliciesChanged(int uid, @Policy int uidPolicies) {
+            mListener.onUidPoliciesChanged(uid, uidPolicies);
+        }
+        @Override
+        public void onSubscriptionOverride(int subId, @OverrideMask int overrideMask,
+                int overrideValue) {
+            mListener.onSubscriptionOverride(subId, overrideMask, overrideValue);
+        }
+    }
+
+    // TODO: Remove this class and should use android.net.NetworkPolicyListener instead.
     /** {@hide} */
     public static class Listener extends INetworkPolicyListener.Stub {
         @Override public void onUidRulesChanged(int uid, int uidRules) { }

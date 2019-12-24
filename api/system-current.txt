@@ -4478,11 +4478,31 @@ package android.net {
     field public final android.net.WifiKey wifiKey;
   }
 
+  public class NetworkPolicyListener {
+    ctor public NetworkPolicyListener();
+    method public void onMeteredIfacesChanged(@NonNull String[]);
+    method public void onRestrictBackgroundChanged(boolean);
+    method public void onSubscriptionOverride(int, int, int);
+    method public void onUidPoliciesChanged(int, int);
+    method public void onUidRulesChanged(int, int);
+  }
+
   public class NetworkPolicyManager {
+    method @RequiresPermission(android.Manifest.permission.OBSERVE_NETWORK_POLICY) public void addNetworkPolicyListener(@NonNull android.net.NetworkPolicyListener);
     method @Nullable public String getSubscriptionPlansOwner(int);
+    method @RequiresPermission(android.Manifest.permission.OBSERVE_NETWORK_POLICY) public void removeNetworkPolicyListener(@NonNull android.net.NetworkPolicyListener);
     method public void setSubscriptionOverride(int, int, int, long, @NonNull String);
     field public static final int OVERRIDE_CONGESTED = 2; // 0x2
     field public static final int OVERRIDE_UNMETERED = 1; // 0x1
+    field public static final int POLICY_ALLOW_METERED_BACKGROUND = 4; // 0x4
+    field public static final int POLICY_NONE = 0; // 0x0
+    field public static final int POLICY_REJECT_METERED_BACKGROUND = 1; // 0x1
+    field public static final int RULE_ALLOW_ALL = 32; // 0x20
+    field public static final int RULE_ALLOW_METERED = 1; // 0x1
+    field public static final int RULE_NONE = 0; // 0x0
+    field public static final int RULE_REJECT_ALL = 64; // 0x40
+    field public static final int RULE_REJECT_METERED = 4; // 0x4
+    field public static final int RULE_TEMPORARY_ALLOW_METERED = 2; // 0x2
   }
 
   public class NetworkProvider {
