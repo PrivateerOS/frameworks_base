@@ -22,6 +22,30 @@
       "revId": "40a49802683195341d949d90c8898382a142c8e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "edfab25a_70fc60f7",
+        "filename": "packages/DynamicSystemInstallationService/src/com/android/dynsystem/InstallationAsyncTask.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1337669
+      },
+      "writtenOn": "2019-12-24T05:05:00Z",
+      "side": 1,
+      "message": "I think this makes DynamicSystemInstallationService more maintainable, because the Intent Bundle contains installation configurations such as system size and we are adding more options later (dsu_slot, pub_key). These values only makes sense to InstallationAsyncTask but not DynamicSystemInstallationService.",
+      "parentUuid": "3fee6fb2_1f81ffce",
+      "range": {
+        "startLine": 121,
+        "startChar": 38,
+        "endLine": 121,
+        "endChar": 44
+      },
+      "revId": "40a49802683195341d949d90c8898382a142c8e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
