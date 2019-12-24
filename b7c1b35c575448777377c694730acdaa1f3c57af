@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6f610932_051b260a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 10
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-12-24T05:55:43Z",
+      "side": 1,
+      "message": "nit: given that atest is already public and can be run by any user,\nmaybe it is ok to specify the test suite for user to reference?\nhttps://source.android.com/compatibility/tests/development/atest",
+      "range": {
+        "startLine": 17,
+        "startChar": 5,
+        "endLine": 17,
+        "endChar": 6
+      },
+      "revId": "b7c1b35c575448777377c694730acdaa1f3c57af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
