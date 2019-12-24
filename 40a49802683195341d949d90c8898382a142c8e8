@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3fee6fb2_1f81ffce",
+        "filename": "packages/DynamicSystemInstallationService/src/com/android/dynsystem/InstallationAsyncTask.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1120915
+      },
+      "writtenOn": "2019-12-24T02:10:20Z",
+      "side": 1,
+      "message": "I would suggest keeping InstallationAsyncTask from knowing details in the Intent.",
+      "range": {
+        "startLine": 121,
+        "startChar": 38,
+        "endLine": 121,
+        "endChar": 44
+      },
+      "revId": "40a49802683195341d949d90c8898382a142c8e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
