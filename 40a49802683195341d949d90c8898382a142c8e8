@@ -46,6 +46,30 @@
       "revId": "40a49802683195341d949d90c8898382a142c8e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9ec80e1_b1463fb7",
+        "filename": "packages/DynamicSystemInstallationService/src/com/android/dynsystem/InstallationAsyncTask.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1120915
+      },
+      "writtenOn": "2019-12-25T01:43:29Z",
+      "side": 1,
+      "message": "The installation service would need to know dsu_slot as it triggers notifications and UI. As for keys, the installation service should know it too. IMHO, the AsyncTask should only focus on its task, and should be kept from the outside world when it\u0027s possible.",
+      "parentUuid": "edfab25a_70fc60f7",
+      "range": {
+        "startLine": 121,
+        "startChar": 38,
+        "endLine": 121,
+        "endChar": 44
+      },
+      "revId": "40a49802683195341d949d90c8898382a142c8e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
