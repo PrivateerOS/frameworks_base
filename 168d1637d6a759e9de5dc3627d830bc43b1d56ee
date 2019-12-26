@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "38931bf1_40dbe23e",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 6013,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-26T18:02:59Z",
+      "side": 1,
+      "message": "@ckesting, this has a slightly different format, but I\u0027m not seeing why we want to maintain these APIs either. ISTM that it\u0027s a combination of a select and a transmit. Can we deprecate and just point people to select + transmit? We could always add a static convenience method on top of the SEService API. I feel like it would be cleaner to try and deprecate everything all at once.",
+      "range": {
+        "startLine": 6013,
+        "startChar": 18,
+        "endLine": 6013,
+        "endChar": 34
+      },
+      "revId": "168d1637d6a759e9de5dc3627d830bc43b1d56ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
