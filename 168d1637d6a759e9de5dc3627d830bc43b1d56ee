@@ -22,6 +22,76 @@
       "revId": "168d1637d6a759e9de5dc3627d830bc43b1d56ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ff571cd2_27de1d7a",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 6013,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2019-12-26T23:43:53Z",
+      "side": 1,
+      "message": "According to CommandsInterface, this method is analogous to +CRSM AT command. This AT Command can be used for reading binaries, reading records, getting responses, updating binaries, updating records, getting the status, retrieving data, and setting data (TS 127 007#8.18).\n\nEach of these options has an APDU equivalent, so it should be possible to deprecate this command and instruct applications to use the APDU-equivalent with SEService. I\u0027ll double check with @tauer to make sure there\u0027s no gap in functionality.\n\nhttps://www.etsi.org/deliver/etsi_ts/127000_127099/127007/15.03.00_60/ts_127007v150300p.pdf",
+      "parentUuid": "38931bf1_40dbe23e",
+      "range": {
+        "startLine": 6013,
+        "startChar": 18,
+        "endLine": 6013,
+        "endChar": 34
+      },
+      "revId": "168d1637d6a759e9de5dc3627d830bc43b1d56ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ef5a9972_32aa3b4a",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 6061,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2019-12-26T23:43:53Z",
+      "side": 1,
+      "message": "Based on some preliminary testing, this can be sent as an APDU command (ENVELOPE) over the basic channel. It would be fairly straightforward to also offer a static util in SEService that offers similar functionality.",
+      "range": {
+        "startLine": 6061,
+        "startChar": 18,
+        "endLine": 6061,
+        "endChar": 40
+      },
+      "revId": "168d1637d6a759e9de5dc3627d830bc43b1d56ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60de3aed_1dc6e144",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 6717,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2019-12-26T23:43:53Z",
+      "side": 1,
+      "message": "It may be possible to migrate this command to use the basic channel. This would require using the basic channel to send the AUTHENTICATE APDU:\n\ncla: 0x0X or 0x4X or 0x6X\nins: 0x88 (even instruction option)\np1: 0x00\np2: 0x80 for EAP-SIM, 0x81 for EAP-AKA\np3: len(challenge)\ndata: challenge\n\nHowever, this may only be possible after selecting an app type-specific AID. It\u0027s not immediately clear what these AIDs would be for USIM, SIM, etc.\n\nhttps://osscs.corp.google.com/android/platform/superproject/+/master:frameworks/opt/telephony/src/java/com/android/internal/telephony/uicc/IccRecords.java;l\u003d1204",
+      "range": {
+        "startLine": 6717,
+        "startChar": 18,
+        "endLine": 6717,
+        "endChar": 38
+      },
+      "revId": "168d1637d6a759e9de5dc3627d830bc43b1d56ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
