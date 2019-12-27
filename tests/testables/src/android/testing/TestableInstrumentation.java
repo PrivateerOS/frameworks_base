@@ -36,12 +36,13 @@ public class TestableInstrumentation extends AndroidJUnitRunner {
 
     private static final int MAX_CRASHES = 5;
     private static MainLooperManager sManager;
+    private Log.TerribleFailureHandler mOldFailureHandler;
 
     @Override
     public void onCreate(Bundle arguments) {
         if (TestableLooper.HOLD_MAIN_THREAD) {
             sManager = new MainLooperManager();
-            Log.setWtfHandler((tag, what, system) -> {
+            mOldFailureHandler = Log.setWtfHandler((tag, what, system) -> {
                 if (system) {
                     Log.e(TAG, "WTF!!", what);
                 } else {
@@ -58,6 +59,7 @@ public class TestableInstrumentation extends AndroidJUnitRunner {
     public void finish(int resultCode, Bundle results) {
         if (TestableLooper.HOLD_MAIN_THREAD) {
             sManager.destroy();
+            Log.setWtfHandler(mOldFailureHandler);
         }
         super.finish(resultCode, results);
     }
