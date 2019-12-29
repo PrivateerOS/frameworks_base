@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6d876d10_7d36b925",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2921,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2019-12-29T23:08:45Z",
+      "side": 1,
+      "message": "what is the expected format of this? I.e. the method doesn\u0027t actually verify whether \u0027address\u0027 is an email address. Rather it seems to extract something from it and verifies whether that extracted piece is an email address. \n\nShould the method be renamed based on that? E.g. doesContainEmailAddress(.)?",
+      "range": {
+        "startLine": 2921,
+        "startChar": 26,
+        "endLine": 2921,
+        "endChar": 51
+      },
+      "revId": "64238ee8d88ab5a15f67917b17336f0d9223705c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
