@@ -22,6 +22,29 @@
       "revId": "3421c06ca917fa97d2523468123790cbb20b1697",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d9ff89c5_91ced2e0",
+        "filename": "tests/net/common/java/android/net/CaptivePortalTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-12-30T08:48:21Z",
+      "side": 1,
+      "message": "Should be reevaluateNetwork()?",
+      "range": {
+        "startLine": 84,
+        "startChar": 71,
+        "endLine": 84,
+        "endChar": 81
+      },
+      "revId": "3421c06ca917fa97d2523468123790cbb20b1697",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
