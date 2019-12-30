@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "700a583d_26324b2d",
+        "filename": "core/java/android/net/CaptivePortal.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-12-30T08:38:42Z",
+      "side": 1,
+      "message": "Don\u0027t we add usage of this method in CaptivePortalLogin? Or you have following commit to do it?",
+      "range": {
+        "startLine": 154,
+        "startChar": 16,
+        "endLine": 154,
+        "endChar": 35
+      },
+      "revId": "3421c06ca917fa97d2523468123790cbb20b1697",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
