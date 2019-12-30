@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "1214ac36_062026ef",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2137,
+      "author": {
+        "id": 1002682
+      },
+      "writtenOn": "2019-12-30T16:06:37Z",
+      "side": 1,
+      "message": "propagate",
+      "range": {
+        "startLine": 2137,
+        "startChar": 30,
+        "endLine": 2137,
+        "endChar": 37
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41a264e1_8ffa0722",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2162,
+      "author": {
+        "id": 1002682
+      },
+      "writtenOn": "2019-12-30T16:06:37Z",
+      "side": 1,
+      "message": "not needed, and in general better to avoid so you don\u0027t get an NPE if the object is null (I know it\u0027s not supposed to be the case here but... ;-)",
+      "range": {
+        "startLine": 2162,
+        "startChar": 87,
+        "endLine": 2162,
+        "endChar": 98
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "af61c099_a7cf7943",
         "filename": "services/core/java/com/android/server/audio/AudioService.java",
         "patchSetId": 2
@@ -18,6 +64,29 @@
         "startChar": 50,
         "endLine": 4490,
         "endChar": 60
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6277eb68_fcd06fc5",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4517,
+      "author": {
+        "id": 1002682
+      },
+      "writtenOn": "2019-12-30T16:06:37Z",
+      "side": 1,
+      "message": "static",
+      "range": {
+        "startLine": 4517,
+        "startChar": 12,
+        "endLine": 4517,
+        "endChar": 17
       },
       "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
