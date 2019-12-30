@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "af61c099_a7cf7943",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4490,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2019-12-30T09:52:41Z",
+      "side": 1,
+      "message": "unused, please removed",
+      "range": {
+        "startLine": 4490,
+        "startChar": 50,
+        "endLine": 4490,
+        "endChar": 60
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d4672fed_54159afb",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4547,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2019-12-30T09:52:41Z",
+      "side": 1,
+      "message": "should honor min and max set by properties.\nsee lines 673- 735. Try to factorize this code and reuse here",
+      "range": {
+        "startLine": 4546,
+        "startChar": 0,
+        "endLine": 4547,
+        "endChar": 65
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce56014f_6736494d",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4667,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2019-12-30T09:52:41Z",
+      "side": 1,
+      "message": "please update comment on locking order at line 4560",
+      "range": {
+        "startLine": 4667,
+        "startChar": 0,
+        "endLine": 4667,
+        "endChar": 42
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "94b16e8b_9a312aac",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4678,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2019-12-30T09:52:41Z",
+      "side": 1,
+      "message": "this bit field based logic needs to be updated with new audio device format allowing more than one bit set per device.\niterate on AudioSystem.DEVICE_OUT_ALL_SET",
+      "range": {
+        "startLine": 4678,
+        "startChar": 0,
+        "endLine": 4678,
+        "endChar": 65
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d4324edd_0f246500",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4757,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2019-12-30T09:52:41Z",
+      "side": 1,
+      "message": "same remark on device representation",
+      "range": {
+        "startLine": 4757,
+        "startChar": 0,
+        "endLine": 4757,
+        "endChar": 73
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
