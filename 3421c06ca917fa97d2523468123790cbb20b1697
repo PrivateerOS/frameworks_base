@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e1596cf2_97f6c8a9",
+        "filename": "core/java/android/net/CaptivePortal.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-12-31T02:24:21Z",
+      "side": 1,
+      "message": "yes, there will other commits in CaptivePortalLogin and NetworkStack. I am still working on the test.",
+      "parentUuid": "700a583d_26324b2d",
+      "range": {
+        "startLine": 154,
+        "startChar": 16,
+        "endLine": 154,
+        "endChar": 35
+      },
+      "revId": "3421c06ca917fa97d2523468123790cbb20b1697",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d9ff89c5_91ced2e0",
         "filename": "tests/net/common/java/android/net/CaptivePortalTest.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2019-12-30T08:48:21Z",
       "side": 1,
       "message": "Should be reevaluateNetwork()?",
+      "range": {
+        "startLine": 84,
+        "startChar": 71,
+        "endLine": 84,
+        "endChar": 81
+      },
+      "revId": "3421c06ca917fa97d2523468123790cbb20b1697",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "788861c3_992d3078",
+        "filename": "tests/net/common/java/android/net/CaptivePortalTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-12-31T02:24:21Z",
+      "side": 1,
+      "message": "yes, it is. typo.",
+      "parentUuid": "d9ff89c5_91ced2e0",
       "range": {
         "startLine": 84,
         "startChar": 71,
