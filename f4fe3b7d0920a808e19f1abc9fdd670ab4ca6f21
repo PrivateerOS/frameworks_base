@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "8fc2408f_f94d2197",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1324603
+      },
+      "writtenOn": "2020-01-02T11:55:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aff1c127_6049c1b8",
+      "range": {
+        "startLine": 209,
+        "startChar": 0,
+        "endLine": 209,
+        "endChar": 94
+      },
+      "revId": "f4fe3b7d0920a808e19f1abc9fdd670ab4ca6f21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2efba5d0_acadb1c4",
         "filename": "core/java/com/android/internal/os/RuntimeInit.java",
         "patchSetId": 9
@@ -36,6 +60,30 @@
       "writtenOn": "2019-12-31T15:06:04Z",
       "side": 1,
       "message": "It\u0027s not a coincidence that the length of this array is exactly\n\n1 + Thread.MAX_PRIORITY - Thread.MIN_PRIORITY\n\nIf that assumption doesn\u0027t hold, then setPriority() could run into an ArrayIndexOutOfBoundsException.\n\nTo ensure this can\u0027t happen, can you please add a test to ensure that setPriority() for all values between MIN_PRIORITY and MAX_PRIORITY succeeds?\n\n\nI don\u0027t know if setting a priority on an unstarted or finished thread is supposed to succeed, but if yes then you could do something like:\n\n    public void testSetPriority() throws Exception {\n        Thread unstartedThread \u003d new Thread();\n        checkSetPriority(unstartedThread);\n\n        final CountDownLatch latch \u003d new CountDownLatch(1);\n        Thread startedThread \u003d new Thread(\"started thread\") {\n            @Override public void run() { try { latch.await(); } catch (Exception e) { } }\n        };\n        startedThread.start();\n        checkSetPriority(startedThread);\n        latch.countDown();\n        startedThread.join();\n\n        checkSetPriority(startedThread);\n    }\n\n    private static void checkSetPriority(Thread thread) {\n        int oldPriority \u003d thread.getPriority();\n        try {\n            thread.setPriority(Thread.MIN_PRIORITY - 1);\n            fail();\n        } catch (IllegalArgumentException expected) {\n        }\n        assertEquals(oldPriority, thread.getPriority()); // priority shouldn\u0027t have changed\n        try {\n            thread.setPriority(Thread.MAX_PRIORITY + 1);\n            fail();\n        } catch (IllegalArgumentException expected) {\n        }\n        assertEquals(oldPriority, thread.getPriority()); // priority shouldn\u0027t have changed\n        try {\n            for (int priority \u003d Thread.MIN_PRIORITY; priority \u003c\u003d Thread.MAX_PRIORITY; priority++) {\n                thread.setPriority(priority);\n                assertEquals(priority, thread.getPriority());\n            }\n        } finally {\n            thread.setPriority(oldPriority);\n        }\n    }",
+      "range": {
+        "startLine": 227,
+        "startChar": 0,
+        "endLine": 227,
+        "endChar": 50
+      },
+      "revId": "f4fe3b7d0920a808e19f1abc9fdd670ab4ca6f21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "45bd13d9_ef15412f",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1324603
+      },
+      "writtenOn": "2020-01-02T11:55:18Z",
+      "side": 1,
+      "message": "The array is basically the same as kNiceValues[] in [1], which has exactly 10 elements for thread priority 1 to 10 (MIN_PRIORITY to MAX_PRIORITY). While we will throw IllegalArgumentException if the priority passed in is not in this range, I think we are safe for the array boundary :)\n\nI think it\u0027s good idea to add a test for it. However, IIUC, it seems setpriority will fail for \nunstarted thread from the setPriority() in Thread.java.\n\n            // Android-changed: Avoid native call if Thread is not yet started.\n            // setPriority0(priority \u003d newPriority);\n            synchronized(this) {\n                this.priority \u003d newPriority;\n                if (isAlive()) {\n                    setPriority0(newPriority);\n                }\n            }\n\nAlso, it seems that thread.setPriority() and thread.getPriority() check will always succeed, because they just set/get the thread\u0027s priority variable but not the real priority(nice value) of the native thread. I think we need a way to get the nice value of the thread.\n\n    public final int getPriority() {\n        return priority;\n    } \n\n\n[1] https://cs.corp.google.com/android/system/libartpalette/palette_android.cc?type\u003dcs\u0026q\u003dkNiceValues\u0026g\u003d0\u0026l\u003d50",
+      "parentUuid": "2efba5d0_acadb1c4",
       "range": {
         "startLine": 227,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "631cd568_45be45bb",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1324603
+      },
+      "writtenOn": "2020-01-02T11:55:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c3749650_3840ee67",
+      "range": {
+        "startLine": 243,
+        "startChar": 11,
+        "endLine": 247,
+        "endChar": 13
+      },
+      "revId": "f4fe3b7d0920a808e19f1abc9fdd670ab4ca6f21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "96ceaac6_a4550070",
         "filename": "core/java/com/android/internal/os/RuntimeInit.java",
         "patchSetId": 9
@@ -91,6 +163,30 @@
       "revId": "f4fe3b7d0920a808e19f1abc9fdd670ab4ca6f21",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2ffa6ec1_e8d13887",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1324603
+      },
+      "writtenOn": "2020-01-02T11:55:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "96ceaac6_a4550070",
+      "range": {
+        "startLine": 249,
+        "startChar": 61,
+        "endLine": 249,
+        "endChar": 62
+      },
+      "revId": "f4fe3b7d0920a808e19f1abc9fdd670ab4ca6f21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
