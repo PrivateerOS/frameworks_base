@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "ba24323d_180981bf",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2020-01-02T12:31:35Z",
+      "side": 1,
+      "message": "\u003e The array is basically the same as kNiceValues[] in [1], which has exactly 10 elements for thread priority 1 to 10 (MIN_PRIORITY to MAX_PRIORITY). While we will throw \n\u003e IllegalArgumentException if the priority passed in is not in this range,\n\u003e I think we are safe for the array boundary :)\n\u003e \n\u003e I think it\u0027s good idea to add a test for it. \n\nOne point of adding the test was to ensure that Thread.setPriority() doesn\u0027t throw. For example, you say that \"we are safe for the array boundary\", but if a future CL increased the value of Thread.MAX_PRIORITY then Thread.setPriority(Thread.MAX_PRIORITY) would start throwing ArrayIndexOutOfBoundsException. The test coverage that I\u0027m adding in https://r.android.com/1198098 will catch this kind of bug.\n\nI think it\u0027d also be reasonable to add this code after line 236 of patchset 10:\n\nif (NICE_VALUES.length !\u003d (1 + Thread.MAX_PRIORITY - Thread.MIN_PRIORITY)) {\n   throw new AssertionError();\n}\n\nso that we at least fail on the first invocation regardless of passed value. Up to you.\n\n\u003e However, IIUC, it seems setpriority will fail for \n\u003e unstarted thread from the setPriority() in Thread.java.\n\nI don\u0027t think it\u0027s true that setPriority() will \"fail\" for unstarted threads; the value returned by getPriority() will still be updated, it\u0027s just that setting the priority of an unstarted thread will only come into effect once that thread is started.\n\n\u003e Also, it seems that thread.setPriority() and thread.getPriority() check will always succeed, \n\u003e because they just set/get the thread\u0027s priority variable but not the real priority(nice value) \n\u003e of the native thread. I think we need a way to get the nice value of the thread.\n\nThat\u0027s just a limitation of Thread.getPriority(). Theoretically we could change Thread.getPriority() for started threads to query some lower-level (native) state, but it\u0027s probably fine for now.\n\n\u003e [1] https://cs.corp.google.com/android/system/libartpalette/palette_android.cc?type\u003dcs\u0026q\u003dkNiceValues\u0026g\u003d0\u0026l\u003d50\n\nNote that this review thread is publicly accessible so it\u0027s not usually useful to post internal-only URLs. In this particular case, the referenced resources is publicly accessible so it\u0027s fine to link to it, but better to use a publicly accessible link:\n\nhttps://android.googlesource.com/platform/system/libartpalette/+/master/palette_android.cc#50\n\nSince you are duplicating values that also exist there, mind documenting that, e.g. by adding:\n\n// Should remain consistent with system/libartpalette/palette_android.cc\n\nbefore line 222 of patchset 10? (And perhaps put a similar comment in palette_android.cc as part of a separate CL).",
+      "parentUuid": "45bd13d9_ef15412f",
+      "range": {
+        "startLine": 227,
+        "startChar": 0,
+        "endLine": 227,
+        "endChar": 50
+      },
+      "revId": "f4fe3b7d0920a808e19f1abc9fdd670ab4ca6f21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c3749650_3840ee67",
         "filename": "core/java/com/android/internal/os/RuntimeInit.java",
         "patchSetId": 9
