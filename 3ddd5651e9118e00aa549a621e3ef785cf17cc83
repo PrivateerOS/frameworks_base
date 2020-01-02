@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a13a4b42_f90f5399",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2020-01-02T16:58:13Z",
+      "side": 1,
+      "message": "Since you\u0027re duplicating these values from elsewhere, please add:\n\n// Should remain consistent with system/libartpalette/palette_android.cc\n\nor similar above this line (and, in a separate CL, add a similar comment cross-referencing this piece of code here to palette_android.cc).",
+      "range": {
+        "startLine": 222,
+        "startChar": 0,
+        "endLine": 222,
+        "endChar": 50
+      },
+      "revId": "3ddd5651e9118e00aa549a621e3ef785cf17cc83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
