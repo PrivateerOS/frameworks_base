@@ -34,6 +34,24 @@
       "revId": "c0be27c0dfb2049d2ba4316dacaf38f71998f972",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0d7610dc_15b8c527",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-01-03T19:47:30Z",
+      "side": 1,
+      "message": "Something like https://android-review.googlesource.com/c/platform/frameworks/base/+/1199158/",
+      "parentUuid": "51e07a18_b6bf2035",
+      "revId": "c0be27c0dfb2049d2ba4316dacaf38f71998f972",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
