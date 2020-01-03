@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f4b92c33_304918b8",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2020-01-03T17:36:40Z",
+      "side": 1,
+      "message": "How about quoting the offending value:\n\n\"Unexpected NICE_VALUES.length\u003d\" + NICE_VALUES.length\n\n?",
+      "range": {
+        "startLine": 240,
+        "startChar": 42,
+        "endLine": 240,
+        "endChar": 77
+      },
+      "revId": "9b1a9773b913c6767178563e780a8aa03cf6ff15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

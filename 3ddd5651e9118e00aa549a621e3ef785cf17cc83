@@ -22,6 +22,30 @@
       "revId": "3ddd5651e9118e00aa549a621e3ef785cf17cc83",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d4d6c18f_3f468c85",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2020-01-03T17:36:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a13a4b42_f90f5399",
+      "range": {
+        "startLine": 222,
+        "startChar": 0,
+        "endLine": 222,
+        "endChar": 50
+      },
+      "revId": "3ddd5651e9118e00aa549a621e3ef785cf17cc83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
