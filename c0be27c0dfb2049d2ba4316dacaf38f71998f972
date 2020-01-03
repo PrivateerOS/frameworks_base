@@ -16,6 +16,24 @@
       "revId": "c0be27c0dfb2049d2ba4316dacaf38f71998f972",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "51e07a18_b6bf2035",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1199008
+      },
+      "writtenOn": "2020-01-03T18:36:16Z",
+      "side": 1,
+      "message": "Do you have an example for the test lines?",
+      "parentUuid": "bb102d8d_399c5015",
+      "revId": "c0be27c0dfb2049d2ba4316dacaf38f71998f972",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
