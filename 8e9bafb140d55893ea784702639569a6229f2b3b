@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "83f9bc09_9ac16b58",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2020-01-03T21:07:16Z",
+      "side": 1,
+      "message": "I hit the following error if I expose it as a @SystemApi (as in PS1):\n\nframeworks/base/core/java/android/os/UpdateEngine.java:163: error: Don\u0027t expose @IntDef: ErrorCode must be hidden. [PublicTypedef]\n\nI can only fix it with @hide here to hide it from System API, but then it is not part of the API below. On the other hand, HdmiControlManager.ControlCallbackResult has the exact same setup but succeeds (and it is not in the baseline file). Why?",
+      "range": {
+        "startLine": 178,
+        "startChar": 4,
+        "endLine": 178,
+        "endChar": 10
+      },
+      "revId": "8e9bafb140d55893ea784702639569a6229f2b3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
