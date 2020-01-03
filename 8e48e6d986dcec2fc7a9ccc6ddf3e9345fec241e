@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "55726b77_332e9b84",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2020-01-03T21:11:43Z",
+      "side": 1,
+      "message": "Added this to prevent it to be in @SystemApi. Although, I don\u0027t know if this is correct.",
+      "range": {
+        "startLine": 161,
+        "startChar": 0,
+        "endLine": 161,
+        "endChar": 16
+      },
+      "revId": "8e48e6d986dcec2fc7a9ccc6ddf3e9345fec241e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
