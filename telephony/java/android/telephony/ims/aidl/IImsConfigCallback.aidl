@@ -25,4 +25,5 @@ package android.telephony.ims.aidl;
 oneway interface IImsConfigCallback {
     void onIntConfigChanged(int item, int value);
     void onStringConfigChanged(int item, String value);
+    void onRcsAutoConfigurationReceived(in byte[] config, boolean isCompressed);
 }

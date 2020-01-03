@@ -358,6 +358,16 @@ public class ImsConfigImplBase {
      * @hide
      */
     public void notifyRcsAutoConfigurationReceived(byte[] config, boolean isCompressed) {
+        if (mCallbacks == null) {
+            return;
+        }
+        mCallbacks.broadcast(c -> {
+            try {
+                c.onRcsAutoConfigurationReceived(config, isCompressed);
+            } catch (RemoteException e) {
+                Log.w(TAG, "notifyConfigChanged(string): dead binder in notify, skipping.");
+            }
+        });
     }
 
     /**

@@ -149,6 +149,18 @@ public class ProvisioningManager {
                                         value)));
             }
 
+            @Override
+            public final void onRcsAutoConfigurationReceived(byte[] config, boolean isCompressed) {
+                long callingIdentity = Binder.clearCallingIdentity();
+                try {
+                    mExecutor.execute(() ->
+                            mLocalConfigurationCallback.onProvisioningAutoConfigurationReceived(
+                                    config, isCompressed));
+                } finally {
+                    restoreCallingIdentity(callingIdentity);
+                }
+            }
+
             private void setExecutor(Executor executor) {
                 mExecutor = executor;
             }
@@ -171,6 +183,19 @@ public class ProvisioningManager {
          * @param value the new String value of the IMS configuration constant.
          */
         public void onProvisioningStringChanged(int item, @NonNull String value) {
+            // Base Implementation
+        }
+
+        /**
+         * Called when RCS auto config has been received.
+         *
+         * @param config       The XML file to be read, if not compressed, it should be in
+         *                     ASCII/UTF8 format.
+         * @param isCompressed The XML file is compressed in gzip format and must be decompressed
+         *                     before being read.
+         */
+        public void onProvisioningAutoConfigurationReceived(@Nullable byte[] config,
+                boolean isCompressed) {
             // Base Implementation
         }
 

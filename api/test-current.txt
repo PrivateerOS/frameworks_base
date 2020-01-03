@@ -3582,6 +3582,7 @@ package android.telephony.ims {
 
   public static class ProvisioningManager.Callback {
     ctor public ProvisioningManager.Callback();
+    method public void onProvisioningAutoConfigurationReceived(@Nullable byte[], boolean);
     method public void onProvisioningIntChanged(int, int);
     method public void onProvisioningStringChanged(int, @NonNull String);
   }
