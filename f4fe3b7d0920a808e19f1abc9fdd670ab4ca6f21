@@ -120,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "3c60dd00_bbd3d7b2",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1324603
+      },
+      "writtenOn": "2020-01-03T06:32:52Z",
+      "side": 1,
+      "message": "Thanks for your detailed explanation, I know the purpose of the test better now :) I have added the related changes as you suggested.",
+      "parentUuid": "ba24323d_180981bf",
+      "range": {
+        "startLine": 227,
+        "startChar": 0,
+        "endLine": 227,
+        "endChar": 50
+      },
+      "revId": "f4fe3b7d0920a808e19f1abc9fdd670ab4ca6f21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c3749650_3840ee67",
         "filename": "core/java/com/android/internal/os/RuntimeInit.java",
         "patchSetId": 9
