@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "bc46f0c7_b3b20697",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2137,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-06T14:25:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1214ac36_062026ef",
+      "range": {
+        "startLine": 2137,
+        "startChar": 30,
+        "endLine": 2137,
+        "endChar": 37
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "41a264e1_8ffa0722",
         "filename": "services/core/java/com/android/server/audio/AudioService.java",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "39a1a93e_48c2a58f",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2162,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-06T14:25:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "41a264e1_8ffa0722",
+      "range": {
+        "startLine": 2162,
+        "startChar": 87,
+        "endLine": 2162,
+        "endChar": 98
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "aca96d40_77031c64",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4490,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-06T14:25:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af61c099_a7cf7943",
+      "range": {
+        "startLine": 4490,
+        "startChar": 50,
+        "endLine": 4490,
+        "endChar": 60
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6277eb68_fcd06fc5",
         "filename": "services/core/java/com/android/server/audio/AudioService.java",
         "patchSetId": 2
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "5185d96a_d07e7823",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4517,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-06T14:25:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6277eb68_fcd06fc5",
+      "range": {
+        "startLine": 4517,
+        "startChar": 12,
+        "endLine": 4517,
+        "endChar": 17
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d4672fed_54159afb",
         "filename": "services/core/java/com/android/server/audio/AudioService.java",
         "patchSetId": 2
@@ -105,6 +201,30 @@
       "writtenOn": "2019-12-30T09:52:41Z",
       "side": 1,
       "message": "should honor min and max set by properties.\nsee lines 673- 735. Try to factorize this code and reuse here",
+      "range": {
+        "startLine": 4546,
+        "startChar": 0,
+        "endLine": 4547,
+        "endChar": 65
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "56c49ab9_8ae09d9f",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4547,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-06T14:25:30Z",
+      "side": 1,
+      "message": "The MIN / MAX STREAM VOLUME arrays are already uptodate according to the prio Property \u003e AudioPolicyService \u003e Default Value.\nThe VolumeGroupState objets are created once the MIX/MAX has been initialized (and overwritten if necessary according to the prio).",
+      "parentUuid": "d4672fed_54159afb",
       "range": {
         "startLine": 4546,
         "startChar": 0,
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "74f4c016_4df38f97",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4667,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-06T14:25:30Z",
+      "side": 1,
+      "message": "Removed the mSettingsLock as no access to any member protected by this lock. Done",
+      "parentUuid": "ce56014f_6736494d",
+      "range": {
+        "startLine": 4667,
+        "startChar": 0,
+        "endLine": 4667,
+        "endChar": 42
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "94b16e8b_9a312aac",
         "filename": "services/core/java/com/android/server/audio/AudioService.java",
         "patchSetId": 2
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "1ab96171_9cee3863",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4678,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-06T14:25:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "94b16e8b_9a312aac",
+      "range": {
+        "startLine": 4678,
+        "startChar": 0,
+        "endLine": 4678,
+        "endChar": 65
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d4324edd_0f246500",
         "filename": "services/core/java/com/android/server/audio/AudioService.java",
         "patchSetId": 2
@@ -183,6 +351,30 @@
       "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60bd7f48_a3043aac",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4757,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-06T14:25:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d4324edd_0f246500",
+      "range": {
+        "startLine": 4757,
+        "startChar": 0,
+        "endLine": 4757,
+        "endChar": 73
+      },
+      "revId": "9c9c0baf5345d9d55ed169dede2070ed0964524b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
