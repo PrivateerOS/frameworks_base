@@ -22,6 +22,30 @@
       "revId": "8e48e6d986dcec2fc7a9ccc6ddf3e9345fec241e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a3b3a8ce_5a54f232",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2020-01-06T17:39:45Z",
+      "side": 1,
+      "message": "Yes, this is correct.",
+      "parentUuid": "55726b77_332e9b84",
+      "range": {
+        "startLine": 161,
+        "startChar": 0,
+        "endLine": 161,
+        "endChar": 16
+      },
+      "revId": "8e48e6d986dcec2fc7a9ccc6ddf3e9345fec241e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
