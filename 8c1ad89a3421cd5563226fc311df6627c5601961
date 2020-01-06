@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "949fb64d_f8e6e3b5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1226222
+      },
+      "writtenOn": "2020-01-06T16:03:47Z",
+      "side": 1,
+      "message": "147208571",
+      "range": {
+        "startLine": 23,
+        "startChar": 5,
+        "endLine": 23,
+        "endChar": 29
+      },
+      "revId": "8c1ad89a3421cd5563226fc311df6627c5601961",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
