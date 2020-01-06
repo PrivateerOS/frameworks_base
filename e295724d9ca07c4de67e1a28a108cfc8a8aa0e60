@@ -22,6 +22,30 @@
       "revId": "e295724d9ca07c4de67e1a28a108cfc8a8aa0e60",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b2860179_5f584c5f",
+        "filename": "telephony/common/com/android/internal/telephony/PackageChangeReceiver.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-01-06T22:53:55Z",
+      "side": 1,
+      "message": "Fixed in the top-level CL in the stack.",
+      "parentUuid": "70c9fabb_cf060bc5",
+      "range": {
+        "startLine": 60,
+        "startChar": 27,
+        "endLine": 60,
+        "endChar": 43
+      },
+      "revId": "e295724d9ca07c4de67e1a28a108cfc8a8aa0e60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
