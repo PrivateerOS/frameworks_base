@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "70c9fabb_cf060bc5",
+        "filename": "telephony/common/com/android/internal/telephony/PackageChangeReceiver.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-01-06T22:37:47Z",
+      "side": 1,
+      "message": "the receiver will be unregistered when the context goes out of scope. This has led me to need to keep an instance of this context around for as long as the receiver is needed (unfortunately).",
+      "range": {
+        "startLine": 60,
+        "startChar": 27,
+        "endLine": 60,
+        "endChar": 43
+      },
+      "revId": "e295724d9ca07c4de67e1a28a108cfc8a8aa0e60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
