@@ -22,6 +22,29 @@
       "revId": "8c1ad89a3421cd5563226fc311df6627c5601961",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c3fb7f22_41eef464",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2162,
+      "author": {
+        "id": 1002682
+      },
+      "writtenOn": "2020-01-06T18:06:51Z",
+      "side": 1,
+      "message": "Sorry I didn\u0027t mean to remove attr, only the toString(), it\u0027s still valuable to know which AudioAttributes caused the issue, but since the class has a toString() method, there is no need to call it explicitly.",
+      "range": {
+        "startLine": 2162,
+        "startChar": 78,
+        "endLine": 2162,
+        "endChar": 79
+      },
+      "revId": "8c1ad89a3421cd5563226fc311df6627c5601961",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
