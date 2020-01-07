@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7ff9f40f_f75a7bfd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-01-07T01:09:11Z",
+      "side": 1,
+      "message": "Let\u0027s update this list to include the newly deprecated APIs",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 46
+      },
+      "revId": "ac8a66bc72517940f336e0042065ff44ac2da33c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
