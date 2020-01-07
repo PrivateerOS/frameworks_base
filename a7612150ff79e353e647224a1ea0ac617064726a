@@ -46,6 +46,30 @@
       "revId": "a7612150ff79e353e647224a1ea0ac617064726a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f567af59_aedad0a6",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1071150
+      },
+      "writtenOn": "2020-01-07T14:39:40Z",
+      "side": 1,
+      "message": "art::Thread::SetNativePriority() and art::Thread::GetTid() are non-static methods of the C++ art::Thread class. The call to PaletteSchedSetPriority() is made in SetNativePriority() so GetTid() corresponds to the target thread.\n\nProcess.setThreadPriority() is a static method that isn\u0027t being passed the target thread id and so is always affecting the calling thread.",
+      "parentUuid": "5817abc2_f435514b",
+      "range": {
+        "startLine": 246,
+        "startChar": 12,
+        "endLine": 246,
+        "endChar": 83
+      },
+      "revId": "a7612150ff79e353e647224a1ea0ac617064726a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
