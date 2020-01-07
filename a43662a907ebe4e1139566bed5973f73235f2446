@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f6ca8cd9_704fb4a7",
+        "filename": "api/system-current.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 4260,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T11:45:52Z",
+      "side": 1,
+      "message": "So combineValues mutates the object and returns it, but subtract creates a new object and returns it.\n\nThis is too heterogeneous for an API I think. The easiest way to fix this is to have combineValues return a new object, but that\u0027s unlikely to be feasible in the timeframe we have. The next easiest thing would be to make combineValues return void instead. That way it\u0027s clear it mutates the thing. WDYT ?",
+      "range": {
+        "startLine": 4260,
+        "startChar": 39,
+        "endLine": 4260,
+        "endChar": 51
+      },
+      "revId": "a43662a907ebe4e1139566bed5973f73235f2446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0171160f_394da76c",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T11:45:52Z",
+      "side": 1,
+      "message": "Is the plan to have ImsPhoneCallTracker reference NetworkStats.IFACE_VT directly ?\n\nCan we live with the string being copied until VT moves to the new interface ?",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 216,
+        "endChar": 68
+      },
+      "revId": "a43662a907ebe4e1139566bed5973f73235f2446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

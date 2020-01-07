@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "30dc006e_ac80043a",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 4180,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T11:45:52Z",
+      "side": 1,
+      "message": "Still, if the caller should do\n\n  entry \u003d new Entry(x, y, z);\n  stats.combineValues(entry);\n\n...then I think combineValues is not very clear. To me the fact that it may or may not merge the Entry is an implementation detail and the name of the method should not particularly reflect that.\n\nA suggestion of another name would be \"mergeValues\". Another, maybe better option is to rename the current \"addValues\" to \"addEntry\" (because that\u0027s what it does) and rename this to \"addValues\"\n\n\nWith that said I leave it to you. If you still think combineValue is better, then keep it.",
+      "parentUuid": "9109c3d4_f92f7fae",
+      "range": {
+        "startLine": 4180,
+        "startChar": 52,
+        "endLine": 4180,
+        "endChar": 65
+      },
+      "revId": "798dc12ba26c698aec0277a4e7c1363e0fb7b54b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7f12f961_773bcf41",
         "filename": "core/java/android/net/NetworkStats.java",
         "patchSetId": 2
