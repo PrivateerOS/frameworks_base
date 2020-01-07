@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7c56e081_8a541b93",
+        "filename": "core/java/android/net/CaptivePortal.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T15:11:22Z",
+      "side": 1,
+      "message": "Well no : that isn\u0027t called in response to this. See the comment below.",
+      "range": {
+        "startLine": 67,
+        "startChar": 40,
+        "endLine": 67,
+        "endChar": 70
+      },
+      "revId": "0e30d43a60c6e5b53c858dd345ddf8add339bc31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ff43fd8b_4f9c4fe8",
+        "filename": "core/java/android/net/CaptivePortal.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T15:11:22Z",
+      "side": 1,
+      "message": "This is not really a return value – as opposed to other values, this is not the result of the evaluation by the captive portal app but a request to do something and continue running.\n\nSo I think this should have a different name, and maybe even a different constant space. It could be something like :\n\n  private static final int APP_REQUEST_BASE \u003d 100;\n  public static final int APP_REQUEST_REEVALUATE_NETWORK \u003d APP_REQUEST_BASE + 1;\n\nYou could even actually define APP_RETURN_CODE_MIN and APP_RETURN_CODE_MAX and have ConnectivityService check for the range to know if it should call notifyCaptivePortalAppFinished. Maybe it\u0027s a bit over-specified though.\n\n\nYou could also do a cleaner desing and add an \"appRequest\" method to ICaptivePortal, so that you don\u0027t have to send this to \"appResponse\" as if it was a response.",
+      "range": {
+        "startLine": 72,
+        "startChar": 28,
+        "endLine": 72,
+        "endChar": 38
+      },
+      "revId": "0e30d43a60c6e5b53c858dd345ddf8add339bc31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
