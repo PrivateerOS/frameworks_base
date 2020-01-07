@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c157995a_be3f4ecb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-07T15:02:23Z",
+      "side": 1,
+      "message": "thanks!",
+      "parentUuid": "949fb64d_f8e6e3b5",
+      "range": {
+        "startLine": 23,
+        "startChar": 5,
+        "endLine": 23,
+        "endChar": 29
+      },
+      "revId": "8c1ad89a3421cd5563226fc311df6627c5601961",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c3fb7f22_41eef464",
         "filename": "services/core/java/com/android/server/audio/AudioService.java",
         "patchSetId": 4
@@ -41,6 +65,53 @@
         "startChar": 78,
         "endLine": 2162,
         "endChar": 79
+      },
+      "revId": "8c1ad89a3421cd5563226fc311df6627c5601961",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eba513a6_98d8da68",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2162,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-07T15:02:23Z",
+      "side": 1,
+      "message": "my bad, did not catch your first comment, focus on NPE. Restoring attr in the exception msg.",
+      "parentUuid": "c3fb7f22_41eef464",
+      "range": {
+        "startLine": 2162,
+        "startChar": 78,
+        "endLine": 2162,
+        "endChar": 79
+      },
+      "revId": "8c1ad89a3421cd5563226fc311df6627c5601961",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "962aaf7e_323984b3",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4520,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-07T15:02:23Z",
+      "side": 1,
+      "message": "oops, cannot be static inner since using non static methods \u0026 members of AudioService",
+      "range": {
+        "startLine": 4520,
+        "startChar": 12,
+        "endLine": 4520,
+        "endChar": 18
       },
       "revId": "8c1ad89a3421cd5563226fc311df6627c5601961",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
