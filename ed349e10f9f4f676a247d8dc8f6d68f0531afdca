@@ -1,0 +1,234 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7bee8640_9d3ec209",
+        "filename": "core/java/android/net/IConnectivityManager.aidl",
+        "patchSetId": 11
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T01:09:56Z",
+      "side": 1,
+      "message": "Let\u0027s have an enum-behaved int instead, this is after all a different type",
+      "range": {
+        "startLine": 118,
+        "startChar": 88,
+        "endLine": 118,
+        "endChar": 95
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d55de634_39845736",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T01:09:56Z",
+      "side": 1,
+      "message": "This ties in to a comment on a previous patch on stopVpn() asking whether VpnManager is destined to also manage service VPNs",
+      "range": {
+        "startLine": 56,
+        "startChar": 61,
+        "endLine": 56,
+        "endChar": 69
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5bdc058_7005a048",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 11
+      },
+      "lineNbr": 2718,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T01:09:56Z",
+      "side": 1,
+      "message": "Update this comment to highlight the difference",
+      "range": {
+        "startLine": 2718,
+        "startChar": 74,
+        "endLine": 2718,
+        "endChar": 77
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "675f3d1b_6474e3a9",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T01:09:56Z",
+      "side": 1,
+      "message": "Likewise let\u0027s have an int for the type",
+      "range": {
+        "startLine": 46,
+        "startChar": 18,
+        "endLine": 46,
+        "endChar": 25
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71568d36_845afc50",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T01:09:56Z",
+      "side": 1,
+      "message": "Can we dispense with this constructor and require the one that takes the arg ?",
+      "range": {
+        "startLine": 52,
+        "startChar": 4,
+        "endLine": 52,
+        "endChar": 28
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e1146309_e21fb2a1",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/PlatformVpnConfirmDialog.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T01:09:56Z",
+      "side": 1,
+      "message": "Now that we have the type in a final field do we need this class at all ?",
+      "range": {
+        "startLine": 23,
+        "startChar": 13,
+        "endLine": 23,
+        "endChar": 37
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5cc5658f_36211e3f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 4276,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T01:09:56Z",
+      "side": 1,
+      "message": "I don\u0027t understand the grammar of this comment, can you please clarify ?",
+      "range": {
+        "startLine": 4276,
+        "startChar": 19,
+        "endLine": 4276,
+        "endChar": 26
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c6eb51ed_482685cb",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T01:09:56Z",
+      "side": 1,
+      "message": "Question : what prevents us from doing this in this patch ?",
+      "range": {
+        "startLine": 512,
+        "startChar": 15,
+        "endLine": 512,
+        "endChar": 19
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "616d0153_0810d8fa",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 811,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T01:09:56Z",
+      "side": 1,
+      "message": "Nit : I tend to prefer the following style for less moving parts\n\n  final int[] toChange;\n\n  if (!authorized) {\n    toChange \u003d { VPN, PLATFORM_VPN };\n  } else if (isPlatform) {\n    toChange \u003d { PLATFORM_VPN };\n  } else {\n    toChange \u003d { VPN };\n  }\n\n...or a variation thereof with List.of() or something.\n\n(obviously, only do this if you agree that it\u0027s better)",
+      "range": {
+        "startLine": 811,
+        "startChar": 32,
+        "endLine": 811,
+        "endChar": 40
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d79c4564_e4244495",
+        "filename": "tests/net/java/android/net/VpnManagerTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-07T01:09:56Z",
+      "side": 1,
+      "message": "final here and below",
+      "range": {
+        "startLine": 82,
+        "startChar": 8,
+        "endLine": 82,
+        "endChar": 14
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
