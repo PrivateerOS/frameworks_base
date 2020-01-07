@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "7849759e_8b04dc61",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 6013,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2020-01-07T01:04:38Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ff571cd2_27de1d7a",
+      "range": {
+        "startLine": 6013,
+        "startChar": 18,
+        "endLine": 6013,
+        "endChar": 34
+      },
+      "revId": "168d1637d6a759e9de5dc3627d830bc43b1d56ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ef5a9972_32aa3b4a",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 3
@@ -72,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "26b8d5e0_73e1dcfa",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 6061,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2020-01-07T01:04:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ef5a9972_32aa3b4a",
+      "range": {
+        "startLine": 6061,
+        "startChar": 18,
+        "endLine": 6061,
+        "endChar": 40
+      },
+      "revId": "168d1637d6a759e9de5dc3627d830bc43b1d56ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "60de3aed_1dc6e144",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 3
@@ -92,6 +140,30 @@
       "revId": "168d1637d6a759e9de5dc3627d830bc43b1d56ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ccecf0c2_dc01801f",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 6717,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2020-01-07T01:04:38Z",
+      "side": 1,
+      "message": "After discuss with Tim Auer \u0026 Hamid Dabir, we will skip this API which need more time to investigate.",
+      "parentUuid": "60de3aed_1dc6e144",
+      "range": {
+        "startLine": 6717,
+        "startChar": 18,
+        "endLine": 6717,
+        "endChar": 38
+      },
+      "revId": "168d1637d6a759e9de5dc3627d830bc43b1d56ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
