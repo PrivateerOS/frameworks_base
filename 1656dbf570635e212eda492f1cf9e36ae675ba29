@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d7d42e3_095572e2",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-07T04:36:24Z",
+      "side": 1,
+      "message": "question: sorry for lacking of context.\n about devices that uses xt_qtaguid?\nwhat is the behavior of getting snapshot of removed uid?",
+      "range": {
+        "startLine": 493,
+        "startChar": 12,
+        "endLine": 493,
+        "endChar": 24
+      },
+      "revId": "1656dbf570635e212eda492f1cf9e36ae675ba29",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
