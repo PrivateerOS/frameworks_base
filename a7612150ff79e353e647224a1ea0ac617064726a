@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "410d4fdc_83e0c6e2",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1071150
+      },
+      "writtenOn": "2020-01-07T09:46:00Z",
+      "side": 1,
+      "message": "Shouldn\u0027t it be using the setThreadPriority(tid, priority) overload for when thread A sets the priority of thread B?\n\nNo CTS failure might be indicative that the tests we have are not adequate for this CL.",
+      "range": {
+        "startLine": 246,
+        "startChar": 12,
+        "endLine": 246,
+        "endChar": 83
+      },
+      "revId": "a7612150ff79e353e647224a1ea0ac617064726a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
