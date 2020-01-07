@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c2b4dadd_68194935",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.aidl",
+        "patchSetId": 9
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2020-01-07T13:28:11Z",
+      "side": 1,
+      "message": "nit: the name makes it sound like the override is always allowed.\nMaybe  OverridePermissionState?",
+      "range": {
+        "startLine": 19,
+        "startChar": 11,
+        "endLine": 19,
+        "endChar": 31
+      },
+      "revId": "465b214383aca1cfa67de844d30c8d89fef3f777",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "481bea94_10158862",
+        "filename": "services/core/java/com/android/server/compat/OverrideValidatorImpl.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2020-01-07T13:28:11Z",
+      "side": 1,
+      "message": "This should go before the previous check - no?\nAFAIU disabling non target gated changes in a beta build should be allowed.\nhttps://docs.google.com/document/d/1OBoBAlAIn8YRxVPePOs0EWEmkDKVxVBYug4vi7x-gwQ/edit?ts\u003d5dbc5dea#",
+      "range": {
+        "startLine": 84,
+        "startChar": 0,
+        "endLine": 87,
+        "endChar": 9
+      },
+      "revId": "465b214383aca1cfa67de844d30c8d89fef3f777",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
