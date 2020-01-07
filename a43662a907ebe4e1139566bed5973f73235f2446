@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c2a7f19c_f9603ff4",
+        "filename": "api/system-current.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 4260,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-07T15:12:17Z",
+      "side": 1,
+      "message": "Done.\nIn pratice, the NetworkStats object is working under performance constrain.\nSubtract is often used to diff two snapshot, so creating a new object is useful\nwhen reporting diff but keeps snapshot locally.\nWhile combineValues are useful when accumulate diffs into the snapshot.\nThus, considering now it is backended by int arrays, mutate the original object\ninstead of creating new ojbect is one way to avoid memory copy for performance consideration.\nThat\u0027s where the heterogeneous comes from.\n\nI don\u0027t find a clear way to fix this, unless we use the new parcelable(aosp/1198804)\n might be a way out if we want? Given that it uses list of reference of Entries instead of int arrays, memory copy might be cheaper.\n\nBut yes return void is feasible.",
+      "parentUuid": "f6ca8cd9_704fb4a7",
+      "range": {
+        "startLine": 4260,
+        "startChar": 39,
+        "endLine": 4260,
+        "endChar": 51
+      },
+      "revId": "a43662a907ebe4e1139566bed5973f73235f2446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0171160f_394da76c",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 6
@@ -45,6 +69,30 @@
       "revId": "a43662a907ebe4e1139566bed5973f73235f2446",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3183baf0_24111051",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-07T15:12:17Z",
+      "side": 1,
+      "message": "Done\nBut TBH I\u0027m not clear about why.",
+      "parentUuid": "0171160f_394da76c",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 216,
+        "endChar": 68
+      },
+      "revId": "a43662a907ebe4e1139566bed5973f73235f2446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

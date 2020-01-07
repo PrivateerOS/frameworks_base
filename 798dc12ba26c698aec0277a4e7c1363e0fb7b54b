@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "2c109334_cea10a6e",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 4180,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-07T15:12:17Z",
+      "side": 1,
+      "message": "Point taken~\nunfortunately this has to be at the same topic with telephony change.\nSee aosp/1202702",
+      "parentUuid": "30dc006e_ac80043a",
+      "range": {
+        "startLine": 4180,
+        "startChar": 52,
+        "endLine": 4180,
+        "endChar": 65
+      },
+      "revId": "798dc12ba26c698aec0277a4e7c1363e0fb7b54b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7f12f961_773bcf41",
         "filename": "core/java/android/net/NetworkStats.java",
         "patchSetId": 2
