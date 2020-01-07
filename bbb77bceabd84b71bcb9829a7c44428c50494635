@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "95ea6135_70707e57",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1199,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-07T05:21:11Z",
+      "side": 1,
+      "message": "nit: ditto",
+      "range": {
+        "startLine": 1199,
+        "startChar": 69,
+        "endLine": 1199,
+        "endChar": 71
+      },
+      "revId": "bbb77bceabd84b71bcb9829a7c44428c50494635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d51cccd2_6c596c4a",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1203,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-07T05:21:11Z",
+      "side": 1,
+      "message": "nit: go/avoidwe",
+      "range": {
+        "startLine": 1203,
+        "startChar": 26,
+        "endLine": 1203,
+        "endChar": 28
+      },
+      "revId": "bbb77bceabd84b71bcb9829a7c44428c50494635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c7371c5e_f86ff9a5",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1206,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-07T05:21:11Z",
+      "side": 1,
+      "message": "1. What are the corresponding parts of this change?\nDo we want to make them as the same topic or tag?\n\n2. IIUC you have iptables rule blocking egress accouting on v4- interfaces.\nwill the iptables rules also affects UID stats accounting?\nE.g. no TX traffic will show up for per-UID xlat464 traffic.",
+      "range": {
+        "startLine": 1205,
+        "startChar": 81,
+        "endLine": 1206,
+        "endChar": 51
+      },
+      "revId": "bbb77bceabd84b71bcb9829a7c44428c50494635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
