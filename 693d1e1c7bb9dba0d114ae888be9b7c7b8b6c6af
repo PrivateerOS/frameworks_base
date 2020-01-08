@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cba2ede9_c8a0e2cd",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-01-08T02:21:22Z",
+      "side": 1,
+      "message": "Do we need @Nullable here? Since IFACE_ALL is final and has been assigned to null.",
+      "range": {
+        "startLine": 60,
+        "startChar": 24,
+        "endLine": 60,
+        "endChar": 33
+      },
+      "revId": "693d1e1c7bb9dba0d114ae888be9b7c7b8b6c6af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "84e7b6f2_3a1982e3",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-01-08T02:21:22Z",
+      "side": 1,
+      "message": "You should add @IntDef for these arguments.",
+      "range": {
+        "startLine": 266,
+        "startChar": 72,
+        "endLine": 267,
+        "endChar": 35
+      },
+      "revId": "693d1e1c7bb9dba0d114ae888be9b7c7b8b6c6af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "21d88c6e_13922858",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-01-08T02:21:22Z",
+      "side": 1,
+      "message": "Maybe also add a comment to tell user they should use NetworkStats.IFACE_VT instead.",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 215,
+        "endChar": 50
+      },
+      "revId": "693d1e1c7bb9dba0d114ae888be9b7c7b8b6c6af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
