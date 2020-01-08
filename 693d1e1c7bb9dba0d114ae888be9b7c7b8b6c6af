@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "319f3a1d_d79b1890",
+        "filename": "api/system-current.txt",
+        "patchSetId": 7
+      },
+      "lineNbr": 4258,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-08T09:11:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "89f9d0ca_f200ef65",
+      "range": {
+        "startLine": 4258,
+        "startChar": 18,
+        "endLine": 4258,
+        "endChar": 22
+      },
+      "revId": "693d1e1c7bb9dba0d114ae888be9b7c7b8b6c6af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cba2ede9_c8a0e2cd",
         "filename": "core/java/android/net/NetworkStats.java",
         "patchSetId": 7
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "df4ef525_3cd87460",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-08T09:11:56Z",
+      "side": 1,
+      "message": "Keep it as is.\nLint error: Missing nullability on field `IFACE_ALL` in class `class android.net.NetworkStats` [MissingNullability]",
+      "parentUuid": "cba2ede9_c8a0e2cd",
+      "range": {
+        "startLine": 60,
+        "startChar": 24,
+        "endLine": 60,
+        "endChar": 33
+      },
+      "revId": "693d1e1c7bb9dba0d114ae888be9b7c7b8b6c6af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "84e7b6f2_3a1982e3",
         "filename": "core/java/android/net/NetworkStats.java",
         "patchSetId": 7
@@ -59,6 +107,30 @@
       "writtenOn": "2020-01-08T02:21:22Z",
       "side": 1,
       "message": "You should add @IntDef for these arguments.",
+      "range": {
+        "startLine": 266,
+        "startChar": 72,
+        "endLine": 267,
+        "endChar": 35
+      },
+      "revId": "693d1e1c7bb9dba0d114ae888be9b7c7b8b6c6af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8bd70be5_ee966372",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-08T09:11:56Z",
+      "side": 1,
+      "message": "This will be addressed in follow-up patches.\nKeep this open for tracking.",
+      "parentUuid": "84e7b6f2_3a1982e3",
       "range": {
         "startLine": 266,
         "startChar": 72,
@@ -91,6 +163,30 @@
       "revId": "693d1e1c7bb9dba0d114ae888be9b7c7b8b6c6af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d87b1e2a_919e23d5",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-08T09:11:56Z",
+      "side": 1,
+      "message": "External modules will not get build pass with this one soon.\nThus I\u0027ll leave it as is for now.",
+      "parentUuid": "21d88c6e_13922858",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 215,
+        "endChar": 50
+      },
+      "revId": "693d1e1c7bb9dba0d114ae888be9b7c7b8b6c6af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

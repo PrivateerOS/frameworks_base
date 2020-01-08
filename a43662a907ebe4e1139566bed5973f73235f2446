@@ -117,6 +117,30 @@
       "revId": "a43662a907ebe4e1139566bed5973f73235f2446",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4af2065b_6b6d23cf",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-08T09:11:56Z",
+      "side": 1,
+      "message": "Done\nAfter revisting again. \nIIUC There is no hope to remove it shortly.",
+      "parentUuid": "86dba67f_153e9aed",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 216,
+        "endChar": 68
+      },
+      "revId": "a43662a907ebe4e1139566bed5973f73235f2446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
