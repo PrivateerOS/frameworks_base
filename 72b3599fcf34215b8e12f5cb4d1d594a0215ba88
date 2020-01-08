@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "612bf87b_1b63128b",
+        "filename": "core/java/android/app/ActivityManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4241,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-01-08T00:03:04Z",
+      "side": 1,
+      "message": "reword as follows:\n\nthe current user includes a profile corresponding to the given user ID",
+      "range": {
+        "startLine": 4241,
+        "startChar": 46,
+        "endLine": 4241,
+        "endChar": 96
+      },
+      "revId": "72b3599fcf34215b8e12f5cb4d1d594a0215ba88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c553537c_6817dd8c",
+        "filename": "core/java/android/app/ActivityManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4242,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-01-08T00:03:04Z",
+      "side": 1,
+      "message": "add documentation for this param and a @return clause as well",
+      "range": {
+        "startLine": 4242,
+        "startChar": 0,
+        "endLine": 4242,
+        "endChar": 17
+      },
+      "revId": "72b3599fcf34215b8e12f5cb4d1d594a0215ba88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c5010b8_9f8eb2e6",
+        "filename": "core/java/android/app/ActivityManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4244,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-01-08T00:03:04Z",
+      "side": 1,
+      "message": "this look like a public api -- did you run `m update-api` before committing? I don\u0027t see a corresponding change in api/current.txt",
+      "range": {
+        "startLine": 4244,
+        "startChar": 19,
+        "endLine": 4244,
+        "endChar": 35
+      },
+      "revId": "72b3599fcf34215b8e12f5cb4d1d594a0215ba88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c00a459d_5d8137d3",
+        "filename": "core/java/android/app/ActivityManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4244,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-01-08T00:03:04Z",
+      "side": 1,
+      "message": "parameter should be named userId -- uid and userId are different concepts. uid refers to the unix uid that an app runs under, whereas userId refers to the Android concept of user.",
+      "range": {
+        "startLine": 4244,
+        "startChar": 51,
+        "endLine": 4244,
+        "endChar": 54
+      },
+      "revId": "72b3599fcf34215b8e12f5cb4d1d594a0215ba88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
