@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b5dcb890_24095c65",
+        "filename": "core/java/android/app/ActivityManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 4242,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-01-08T00:20:11Z",
+      "side": 1,
+      "message": "you need some documentation after userId that describes what it means. Something like \"the user ID to check\" is sufficient.",
+      "range": {
+        "startLine": 4242,
+        "startChar": 14,
+        "endLine": 4242,
+        "endChar": 20
+      },
+      "revId": "8071f0f4d3c5913068215dece8d1a195115e5e6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
