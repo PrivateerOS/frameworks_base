@@ -22,6 +22,30 @@
       "revId": "8071f0f4d3c5913068215dece8d1a195115e5e6a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6e53cedf_4277e83f",
+        "filename": "core/java/android/app/ActivityManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 4242,
+      "author": {
+        "id": 1570596
+      },
+      "writtenOn": "2020-01-08T00:24:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b5dcb890_24095c65",
+      "range": {
+        "startLine": 4242,
+        "startChar": 14,
+        "endLine": 4242,
+        "endChar": 20
+      },
+      "revId": "8071f0f4d3c5913068215dece8d1a195115e5e6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
