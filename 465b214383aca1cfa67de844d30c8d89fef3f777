@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "497fe3f2_f5e41847",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.aidl",
+        "patchSetId": 9
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2020-01-08T12:39:13Z",
+      "side": 1,
+      "message": "Will address in a subsequent CL, alongside the change mentioned in the other comment.",
+      "parentUuid": "c2b4dadd_68194935",
+      "range": {
+        "startLine": 19,
+        "startChar": 11,
+        "endLine": 19,
+        "endChar": 31
+      },
+      "revId": "465b214383aca1cfa67de844d30c8d89fef3f777",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "481bea94_10158862",
         "filename": "services/core/java/com/android/server/compat/OverrideValidatorImpl.java",
         "patchSetId": 9
@@ -45,6 +69,30 @@
       "revId": "465b214383aca1cfa67de844d30c8d89fef3f777",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68e2fd71_db6a52fe",
+        "filename": "services/core/java/com/android/server/compat/OverrideValidatorImpl.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2020-01-08T12:39:13Z",
+      "side": 1,
+      "message": "Yeah, you\u0027re right; since this version is more restrictive than the actual policy, I\u0027ll submit it as is and then fix it in a subsequent CL.",
+      "parentUuid": "481bea94_10158862",
+      "range": {
+        "startLine": 84,
+        "startChar": 0,
+        "endLine": 87,
+        "endChar": 9
+      },
+      "revId": "465b214383aca1cfa67de844d30c8d89fef3f777",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
