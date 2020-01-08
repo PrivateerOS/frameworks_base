@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9ed5ba54_8ca9deb2",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 829,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-01-08T10:43:48Z",
+      "side": 1,
+      "message": "No, it should determine by both newlyDisallowed \u0026\u0026 isTetheringActiveOnDevice. You can refer to orignal design that notification only shows when these two value are true.\nhttps://cs.corp.google.com/aosp-master/frameworks/base/packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java?l\u003d934-941",
+      "parentUuid": "f8a185d5_3dda9971",
+      "range": {
+        "startLine": 829,
+        "startChar": 59,
+        "endLine": 829,
+        "endChar": 78
+      },
+      "revId": "d45fcb7c47f9dacd531829ac11eabb48f96f0207",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c8fe0094_5e42cf48",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 3
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "528be038_2be692a8",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-01-08T10:43:48Z",
+      "side": 1,
+      "message": "Update accordingly.",
+      "parentUuid": "c8fe0094_5e42cf48",
+      "range": {
+        "startLine": 64,
+        "startChar": 20,
+        "endLine": 64,
+        "endChar": 37
+      },
+      "revId": "d45fcb7c47f9dacd531829ac11eabb48f96f0207",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ed2461e3_61b8230a",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 3
@@ -68,6 +116,30 @@
       "revId": "d45fcb7c47f9dacd531829ac11eabb48f96f0207",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0c840286_d72c7441",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-01-08T10:43:48Z",
+      "side": 1,
+      "message": "Rename to restricted.",
+      "parentUuid": "ed2461e3_61b8230a",
+      "range": {
+        "startLine": 97,
+        "startChar": 56,
+        "endLine": 97,
+        "endChar": 62
+      },
+      "revId": "d45fcb7c47f9dacd531829ac11eabb48f96f0207",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
