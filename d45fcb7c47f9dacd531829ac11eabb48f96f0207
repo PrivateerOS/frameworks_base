@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "56efe191_a67d92d3",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 829,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-08T11:58:57Z",
+      "side": 1,
+      "message": "Now the argument is called \"restricted\", but the value is \"tethering is disallowed and it was active the last time that user restrictions changed\"; this is not obvious when looking at TetheringNotificationUpdater.\n\nThe problem is that this notification is a one-off, so keeping a steady-state variable to indicate whether it should be shown does not work well.\n\nFor example if user restrictions change and tethering is disabled, the notification will be shown. But if immediately after another non-tethering restrictions change, disallowedTethering will be false here (because !isTetheringActiveOnDevice), so onUserRestrictionsChanged is called with false, and the notification is cleared immediately - or do I read this wrong ?\n\nI think the solution would be to change onTetheringRestrictionsChanged to be more like a one-off \"showTetheringRestrictedNotification\", and only call it when disallowedTethering \u003d\u003d true - not trying to keep a mTetheringRestricted state because the notification is a one-off.",
+      "parentUuid": "9ed5ba54_8ca9deb2",
+      "range": {
+        "startLine": 829,
+        "startChar": 59,
+        "endLine": 829,
+        "endChar": 78
+      },
+      "revId": "d45fcb7c47f9dacd531829ac11eabb48f96f0207",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c8fe0094_5e42cf48",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 3
