@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "42465172_cd8ee0e0",
+        "filename": "core/java/android/app/ActivityManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 4242,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-01-08T00:25:28Z",
+      "side": 1,
+      "message": "The grammar\u0027s a bit wonky here -- would suggest just copying what I wrote in my last comment verbatim",
+      "range": {
+        "startLine": 4242,
+        "startChar": 21,
+        "endLine": 4242,
+        "endChar": 47
+      },
+      "revId": "f8055eb3f48196551bb4945f053032747f48724d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
