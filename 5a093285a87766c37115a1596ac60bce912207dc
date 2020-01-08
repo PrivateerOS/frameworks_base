@@ -60,6 +60,24 @@
     },
     {
       "key": {
+        "uuid": "d0d8d33c_9ff1bb8f",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1115,
+      "author": {
+        "id": 1105075
+      },
+      "writtenOn": "2020-01-08T17:20:38Z",
+      "side": 1,
+      "message": "another concern is what if the sampling delayed, what about keep the timing when sampling also.",
+      "parentUuid": "22280daa_307c2866",
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "57392bb1_a5f8acd9",
         "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
         "patchSetId": 1
