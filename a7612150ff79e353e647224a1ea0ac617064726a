@@ -118,6 +118,30 @@
       "revId": "a7612150ff79e353e647224a1ea0ac617064726a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5d6f0ca_778332b0",
+        "filename": "core/java/com/android/internal/os/RuntimeInit.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1324603
+      },
+      "writtenOn": "2020-01-08T12:46:10Z",
+      "side": 1,
+      "message": "I have updated new patches and added both of you as reviewers. I also ran CtsLibcoreTestCases again and the result seems fine. Thanks.",
+      "parentUuid": "950f4500_6c8b4d01",
+      "range": {
+        "startLine": 246,
+        "startChar": 12,
+        "endLine": 246,
+        "endChar": 83
+      },
+      "revId": "a7612150ff79e353e647224a1ea0ac617064726a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
