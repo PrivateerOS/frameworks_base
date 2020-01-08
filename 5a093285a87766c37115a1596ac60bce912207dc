@@ -42,6 +42,24 @@
     },
     {
       "key": {
+        "uuid": "22280daa_307c2866",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1115,
+      "author": {
+        "id": 1240546
+      },
+      "writtenOn": "2020-01-08T16:04:02Z",
+      "side": 1,
+      "message": "Actually, looking at the code I just submitted, the sampleVariance loop can be simplified further:\n\n    static float getSlopeOf(List\u003cFloat\u003e elements) {\n        float meanX \u003d (elements.size() + 1.0f) / 2.0f;\n    \n        float sumY \u003d 0.0f;\n        for (float element : elements) {\n            sumY +\u003d element;\n        }\n        float meanY \u003d sumY / elements.size();\n    \n        float sampleVariance \u003d (elements.size() - 1) * elements.size() * (elements.size() + 1) / 12.0f;\n    \n        float sampleCovariance \u003d 0.0f;\n        int index \u003d 1;\n        for (float element : elements) {\n            float x \u003d index - meanX;\n            float y \u003d element - meanY;\n            sampleCovariance +\u003d x * y;\n            index +\u003d 1;\n        }\n    \n        return sampleCovariance / sampleVariance;\n    }",
+      "parentUuid": "e7a589bd_a93a8ffc",
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "57392bb1_a5f8acd9",
         "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
         "patchSetId": 1
