@@ -25,6 +25,23 @@
     },
     {
       "key": {
+        "uuid": "e7a589bd_a93a8ffc",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1115,
+      "author": {
+        "id": 1240546
+      },
+      "writtenOn": "2020-01-08T15:13:54Z",
+      "side": 1,
+      "message": "You have mixed formulas to calculate the slope using a linear regression. It\u0027s either (covariance / variance) or (correlation_coefficient * sdY / sdX).\n\nFor why this formula doesn\u0027t work, see https://colab.research.google.com/drive/1ueqtrBl_njTAx3qxg4hePMHBkwgrjMK1#scrollTo\u003dZ8b-dvyTlQvm\n\nThis is a correct implementation:\n\n    static float getSlopeOf(List\u003cFloat\u003e elements) {\n        float meanX \u003d (elements.size() + 1.0f) / 2.0f;\n    \n        float sumY \u003d 0.0f;\n        for (float element : elements) {\n            sumY +\u003d element;\n        }\n        float meanY \u003d sumY / elements.size();\n    \n        float sampleVariance \u003d 0.0f;\n        for (int i \u003d 1; i \u003c\u003d elements.size(); ++i) {\n            float delta \u003d i - meanX;\n            sampleVariance +\u003d delta * delta;\n        }\n    \n        float sampleCovariance \u003d 0.0f;\n        int index \u003d 1;\n        for (float element : elements) {\n            float x \u003d index - meanX;\n            float y \u003d element - meanY;\n            sampleCovariance +\u003d x * y;\n            index +\u003d 1;\n        }\n    \n        return sampleCovariance / sampleVariance;\n    }",
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "57392bb1_a5f8acd9",
         "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
         "patchSetId": 1
