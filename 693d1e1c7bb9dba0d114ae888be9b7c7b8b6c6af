@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "89f9d0ca_f200ef65",
+        "filename": "api/system-current.txt",
+        "patchSetId": 7
+      },
+      "lineNbr": 4258,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-08T06:38:44Z",
+      "side": 1,
+      "message": "As discussed offline, let\u0027s have the public API create a new object similarly to subtract. There can continue to be the mutating version for performance-critical internal use, but providers should be happy with only the version that creates a new object.",
+      "range": {
+        "startLine": 4258,
+        "startChar": 18,
+        "endLine": 4258,
+        "endChar": 22
+      },
+      "revId": "693d1e1c7bb9dba0d114ae888be9b7c7b8b6c6af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "cba2ede9_c8a0e2cd",
         "filename": "core/java/android/net/NetworkStats.java",
         "patchSetId": 7

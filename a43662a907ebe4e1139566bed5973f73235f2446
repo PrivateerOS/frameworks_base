@@ -93,6 +93,30 @@
       "revId": "a43662a907ebe4e1139566bed5973f73235f2446",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "86dba67f_153e9aed",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-08T06:38:44Z",
+      "side": 1,
+      "message": "Ah sorry that\u0027s not what I meant. I meant a copy here and one in telephony, and that way there is no public API for this.\n\nThis is only meaningful if future changes will let us remove the value of this string from either Telephony or NetworkStatsService. If there is no hope of doing this in the future, then we do need the API and what you wrote originally is best.",
+      "parentUuid": "3183baf0_24111051",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 216,
+        "endChar": 68
+      },
+      "revId": "a43662a907ebe4e1139566bed5973f73235f2446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
