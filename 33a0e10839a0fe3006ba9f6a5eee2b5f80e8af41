@@ -1,0 +1,389 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b4f801bb_0f60a1f1",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 17579,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "Unsure if this is needed, I\u0027m open if you do have customer.  Maybe it\u0027s fine for symmetry purposes to keep consistent with other data stored inside.\n\nWould also be good to confirm this design with jaggies@ to see if it passes a smell test.",
+      "range": {
+        "startLine": 17579,
+        "startChar": 0,
+        "endLine": 17579,
+        "endChar": 115
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d6e72c2e_479a9f63",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 40983,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "@hide to force builder usage",
+      "range": {
+        "startLine": 40983,
+        "startChar": 0,
+        "endLine": 40983,
+        "endChar": 39
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fdccd8d6_509bfdce",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 40987,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "Talked about using a typedef style object to wrap these int\u0027s.  (Making type safety easier to verify.)",
+      "range": {
+        "startLine": 40987,
+        "startChar": 45,
+        "endLine": 40987,
+        "endChar": 48
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d373a140_c71eb49d",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 40990,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "Consider looking at using this spectrum of options, since we have support for both weak/strong bio sensors:\n\nhttps://cs.corp.google.com/android/frameworks/base/core/java/android/hardware/biometrics/BiometricManager.java?type\u003dcs\u0026q\u003dBiometricManager.Authenticators\u0026g\u003d0\u0026l\u003d76",
+      "range": {
+        "startLine": 40990,
+        "startChar": 0,
+        "endLine": 40990,
+        "endChar": 121
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "94ac1db3_f5d18706",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 40991,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "long millis",
+      "range": {
+        "startLine": 40991,
+        "startChar": 111,
+        "endLine": 40991,
+        "endChar": 114
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "27a4d57f_aa185d6d",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41019,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "Do these methods create \"repeated\" fields?  (Add is fine if it\u0027s repeated; if it\u0027s overwritten by a second invocation, I\u0027m thinking something like \"set\"?)",
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "deb0f105_933da08a",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41019,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "Collcetion\u003cTypeDefThingy\u003e",
+      "range": {
+        "startLine": 41019,
+        "startChar": 139,
+        "endLine": 41019,
+        "endChar": 156
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "78a853a0_4d5cb1e5",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41020,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "Recommend javadoc to describe the size limits (0.5MiB?).",
+      "range": {
+        "startLine": 41020,
+        "startChar": 171,
+        "endLine": 41020,
+        "endChar": 178
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2fbbc7c5_29bc87fa",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41020,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "If two words in standard, ByteString",
+      "range": {
+        "startLine": 41020,
+        "startChar": 79,
+        "endLine": 41020,
+        "endChar": 89
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "879fe92e_be3d00d0",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41021,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "ZonedDateTime",
+      "range": {
+        "startLine": 41021,
+        "startChar": 186,
+        "endLine": 41021,
+        "endChar": 194
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ba09f336_8ab2deb0",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41022,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "Tending to recommend only surfacing raw CBOR in/out from the platform PoV.  I\u0027m fine with the  jetpack library offering these helper methods.",
+      "range": {
+        "startLine": 41022,
+        "startChar": 0,
+        "endLine": 41022,
+        "endChar": 169
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d87c54a6_09e60bf9",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41034,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "@hide",
+      "range": {
+        "startLine": 41034,
+        "startChar": 0,
+        "endLine": 41034,
+        "endChar": 37
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9af38ce8_66dd3441",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41041,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "Smells like a build() style method.",
+      "range": {
+        "startLine": 41041,
+        "startChar": 0,
+        "endLine": 41041,
+        "endChar": 182
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0cacd0d_c379c837",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41049,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "\"Entries\" to match method name?",
+      "range": {
+        "startLine": 41049,
+        "startChar": 44,
+        "endLine": 41049,
+        "endChar": 49
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f4b82028_fa5b06c2",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41100,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "Looking for a better name that indicates that it\u0027s not \"device signed\"; it\u0027s still probably authenticated by the issuing authority?",
+      "range": {
+        "startLine": 41100,
+        "startChar": 90,
+        "endLine": 41100,
+        "endChar": 106
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a9e7c0eb_e04c3acb",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41130,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "@hide",
+      "range": {
+        "startLine": 41130,
+        "startChar": 0,
+        "endLine": 41130,
+        "endChar": 45
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5d73e736_a3b0413d",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41131,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-09T22:23:11Z",
+      "side": 1,
+      "message": "Open question here: are we okay letting developers mint billions of these certs for themselves?  (Do we need to rate limit here to prevent leaking signing private key information from out of the TEE?)",
+      "range": {
+        "startLine": 41131,
+        "startChar": 76,
+        "endLine": 41131,
+        "endChar": 91
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
