@@ -45,6 +45,30 @@
       "revId": "0e30d43a60c6e5b53c858dd345ddf8add339bc31",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bd17211c_9ed3be15",
+        "filename": "core/java/android/net/CaptivePortal.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-01-09T05:54:45Z",
+      "side": 1,
+      "message": "Updated. See if it works better.",
+      "parentUuid": "ff43fd8b_4f9c4fe8",
+      "range": {
+        "startLine": 72,
+        "startChar": 28,
+        "endLine": 72,
+        "endChar": 38
+      },
+      "revId": "0e30d43a60c6e5b53c858dd345ddf8add339bc31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
