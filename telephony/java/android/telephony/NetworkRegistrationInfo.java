@@ -360,6 +360,8 @@ public final class NetworkRegistrationInfo implements Parcelable {
      * @hide
      * @return {@code true} if in service.
      */
+    @SystemApi
+    @TestApi
     public boolean isInService() {
         return mRegistrationState == REGISTRATION_STATE_HOME
                 || mRegistrationState == REGISTRATION_STATE_ROAMING;

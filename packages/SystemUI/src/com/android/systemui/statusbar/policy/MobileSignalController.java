@@ -374,7 +374,9 @@ public class MobileSignalController extends SignalController<
     }
 
     public boolean isEmergencyOnly() {
-        return (mServiceState != null && mServiceState.isEmergencyOnly());
+        return (mServiceState != null && mServiceState.getNetworkRegistrationInfoList().stream()
+                .filter(NetworkRegistrationInfo::isInService)
+                .allMatch(NetworkRegistrationInfo::isEmergencyEnabled));
     }
 
     private boolean isRoaming() {

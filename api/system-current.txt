@@ -8755,6 +8755,7 @@ package android.telephony {
     method public int getRoamingType();
     method public int getTransportType();
     method public boolean isEmergencyEnabled();
+    method public boolean isInService();
     method public boolean isRoaming();
     method public void writeToParcel(android.os.Parcel, int);
     field @NonNull public static final android.os.Parcelable.Creator<android.telephony.NetworkRegistrationInfo> CREATOR;
