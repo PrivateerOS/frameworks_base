@@ -10391,6 +10391,9 @@ public class TelephonyManager {
      * @return Snapshot of video call data usage
      * @hide
      */
+    @SystemApi
+    @RequiresPermission(android.Manifest.permission.READ_NETWORK_USAGE_HISTORY)
+    @Nullable
     public NetworkStats getVtDataUsage(int how) {
         boolean perUidStats = (how == NetworkStats.STATS_PER_UID);
         try {
