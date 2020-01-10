@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "be7e63ef_3d334349",
+        "filename": "core/java/android/net/CaptivePortal.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-10T15:48:19Z",
+      "side": 1,
+      "message": "Do you want to document what this is for with some javadoc ?",
+      "range": {
+        "startLine": 64,
+        "startChar": 29,
+        "endLine": 64,
+        "endChar": 45
+      },
+      "revId": "55e0cc4fc79b58836f47895079cdfdb171a43cde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4e49c8b6_fe5679ec",
+        "filename": "core/java/android/net/CaptivePortal.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-10T15:48:19Z",
+      "side": 1,
+      "message": "have",
+      "range": {
+        "startLine": 67,
+        "startChar": 7,
+        "endLine": 67,
+        "endChar": 9
+      },
+      "revId": "55e0cc4fc79b58836f47895079cdfdb171a43cde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5ad9719d_07ffc7b0",
+        "filename": "core/java/android/net/CaptivePortal.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-10T15:48:19Z",
+      "side": 1,
+      "message": "How about \"Request that the system reevaluate the captive portal status\"",
+      "range": {
+        "startLine": 151,
+        "startChar": 7,
+        "endLine": 151,
+        "endChar": 18
+      },
+      "revId": "55e0cc4fc79b58836f47895079cdfdb171a43cde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "017265f1_be0409f3",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3629,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-10T15:48:19Z",
+      "side": 1,
+      "message": "Suggest just\n\n  return nai.networkMonitor();\n\n(Optionally, you can also say nm.forceReevaluation(Binder.getCallingUid()); above, only if you like it better)",
+      "range": {
+        "startLine": 3629,
+        "startChar": 12,
+        "endLine": 3629,
+        "endChar": 18
+      },
+      "revId": "55e0cc4fc79b58836f47895079cdfdb171a43cde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
