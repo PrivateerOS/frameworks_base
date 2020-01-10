@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "49b73db4_8178f129",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 6812,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-01-10T19:01:16Z",
+      "side": 1,
+      "message": "A few things:\n1. We should refer to slotId as slotIndex for consistency.\n2. Is this operation blocking or asynchronous?   If its blocking we should add the @WorkerThread annotation so API consumers know to do the operation on a worker thread.\n3. I recommend a slightly different name resetIms.\n4. Need API docs for the method.\n\n/**\n * Resets the {@link ImsService} associated with the specified sim slot.  Used by diagnostic\n * apps to force the IMS stack to be disabled and re-enabled in an effort to recover from\n * scenarios where the {@link ImsService} gets into a bad state.\n *\n * @param slotIndex the Sim slot to reset the IMS stack on.\n */\npublic void resetIms(int slotIndex)",
+      "range": {
+        "startLine": 6812,
+        "startChar": 16,
+        "endLine": 6812,
+        "endChar": 42
+      },
+      "revId": "e8b0a1d4dab21596c06950b3c0788d90e3a7774a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
