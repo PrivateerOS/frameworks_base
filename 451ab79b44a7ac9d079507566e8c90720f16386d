@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "85de0b52_50a0a882",
+        "filename": "core/java/android/app/SystemServiceRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-10T08:41:16Z",
+      "side": 1,
+      "message": "Netd uses IBinder, although that seems to be the only other.\nUnfortunately NetworkStack can\u0027t do that yet as it does not have an APEX to put a wrapper class. In S if we can switch to APK-in-APEX (with the API updatability problems fixed) we would be able to use one.\nINetworkStackConnector can\u0027t be used here either because it\u0027s not (should not be) in the bootclasspath.",
+      "parentUuid": "9343152e_96c964cf",
+      "range": {
+        "startLine": 345,
+        "startChar": 41,
+        "endLine": 345,
+        "endChar": 48
+      },
+      "revId": "451ab79b44a7ac9d079507566e8c90720f16386d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "553cd1ed_9748e50f",
         "filename": "core/java/android/app/SystemServiceRegistry.java",
         "patchSetId": 1
