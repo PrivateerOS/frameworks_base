@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "9343152e_96c964cf",
+        "filename": "core/java/android/app/SystemServiceRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-10T06:19:10Z",
+      "side": 1,
+      "message": "All the other services in this class have a concrete class referring to the real thing. Can\u0027t we do this for the network stack ?",
+      "range": {
+        "startLine": 345,
+        "startChar": 41,
+        "endLine": 345,
+        "endChar": 48
+      },
+      "revId": "451ab79b44a7ac9d079507566e8c90720f16386d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "553cd1ed_9748e50f",
+        "filename": "core/java/android/app/SystemServiceRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 348,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-10T06:19:10Z",
+      "side": 1,
+      "message": "From comments in this file ISTM getService() should be used for optional services while getServiceOrThrow() should be used for mandatory services. I think the network stack is a mandatory service.",
+      "range": {
+        "startLine": 348,
+        "startChar": 46,
+        "endLine": 348,
+        "endChar": 56
+      },
+      "revId": "451ab79b44a7ac9d079507566e8c90720f16386d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "fa4dc0ec_4d00ec90",
         "filename": "core/java/android/content/Context.java",
         "patchSetId": 1
