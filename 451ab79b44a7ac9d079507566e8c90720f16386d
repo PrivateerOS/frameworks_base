@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "72fcdf42_4d05cc13",
+        "filename": "core/java/android/app/SystemServiceRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 348,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-10T07:00:25Z",
+      "side": 1,
+      "message": "But there is no loop here. I don\u0027t understand how that\u0027s relevant.",
+      "parentUuid": "b3e88a5f_044ff221",
+      "range": {
+        "startLine": 348,
+        "startChar": 46,
+        "endLine": 348,
+        "endChar": 56
+      },
+      "revId": "451ab79b44a7ac9d079507566e8c90720f16386d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "fa4dc0ec_4d00ec90",
         "filename": "core/java/android/content/Context.java",
         "patchSetId": 1
