@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "520f0633_1b8b924f",
+        "filename": "api/system-current.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 9055,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-01-10T21:47:15Z",
+      "side": 1,
+      "message": "Need to run make update-api again; this didn\u0027t update.",
+      "range": {
+        "startLine": 9055,
+        "startChar": 79,
+        "endLine": 9055,
+        "endChar": 111
+      },
+      "revId": "52b93ef8b31933e033a3a1ee5511b3ced2c29465",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9474c119_76bb2242",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 6810,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-01-10T21:47:15Z",
+      "side": 1,
+      "message": "the\n(yes, I realize I probably made that typo :))",
+      "range": {
+        "startLine": 6810,
+        "startChar": 14,
+        "endLine": 6810,
+        "endChar": 17
+      },
+      "revId": "52b93ef8b31933e033a3a1ee5511b3ced2c29465",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
