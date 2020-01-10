@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "6f85bc96_3bb098c6",
+        "filename": "core/java/android/app/SystemServiceRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 348,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-10T07:59:09Z",
+      "side": 1,
+      "message": "Currently all clients(Tethering, wifi, bluetooth(maybe ?), and ethernet(maybe ?)) use NetworkStackClient instead of getSystemService(NETWORK_STACK). And here is how NetworkStackClient get network stack binder. It poll in a loop.\n\nhttps://android-review.googlesource.com/c/platform/packages/modules/NetworkStack/+/1202302/2/common/networkstackclient/src/android/net/networkstack/ModuleNetworkStackClient.java#81",
+      "parentUuid": "72fcdf42_4d05cc13",
+      "range": {
+        "startLine": 348,
+        "startChar": 46,
+        "endLine": 348,
+        "endChar": 56
+      },
+      "revId": "451ab79b44a7ac9d079507566e8c90720f16386d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "fa4dc0ec_4d00ec90",
         "filename": "core/java/android/content/Context.java",
         "patchSetId": 1
