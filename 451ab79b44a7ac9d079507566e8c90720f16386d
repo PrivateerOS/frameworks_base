@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "b3e88a5f_044ff221",
+        "filename": "core/java/android/app/SystemServiceRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 348,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-10T06:46:33Z",
+      "side": 1,
+      "message": "The problem is network stack is created when boot complete, it is more late than normal system service. To deal with this, network stack(and tethering) provide a util function for polling network stack binder(by Context.getSystemSerivce). For that util, a loop of try-catch may be more expensive than a loop of check whether return value is null ?",
+      "parentUuid": "553cd1ed_9748e50f",
+      "range": {
+        "startLine": 348,
+        "startChar": 46,
+        "endLine": 348,
+        "endChar": 56
+      },
+      "revId": "451ab79b44a7ac9d079507566e8c90720f16386d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "fa4dc0ec_4d00ec90",
         "filename": "core/java/android/content/Context.java",
         "patchSetId": 1
