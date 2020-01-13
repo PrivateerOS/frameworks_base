@@ -167,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "50c60721_21031cf0",
+        "filename": "core/java/android/net/CaptivePortal.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-01-13T06:29:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1d3aa194_173272cb",
+      "range": {
+        "startLine": 151,
+        "startChar": 7,
+        "endLine": 151,
+        "endChar": 18
+      },
+      "revId": "55e0cc4fc79b58836f47895079cdfdb171a43cde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "017265f1_be0409f3",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 4
