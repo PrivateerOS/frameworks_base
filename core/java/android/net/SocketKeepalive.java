@@ -53,7 +53,7 @@ import java.util.concurrent.Executor;
 public abstract class SocketKeepalive implements AutoCloseable {
     static final String TAG = "SocketKeepalive";
 
-    /** @hide */
+    /** No errors. */
     public static final int SUCCESS = 0;
 
     /** @hide */

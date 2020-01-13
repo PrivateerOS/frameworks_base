@@ -29256,6 +29256,7 @@ package android.net {
     field public static final int ERROR_INVALID_SOCKET = -25; // 0xffffffe7
     field public static final int ERROR_SOCKET_NOT_IDLE = -26; // 0xffffffe6
     field public static final int ERROR_UNSUPPORTED = -30; // 0xffffffe2
+    field public static final int SUCCESS = 0; // 0x0
   }
 
   public static class SocketKeepalive.Callback {
