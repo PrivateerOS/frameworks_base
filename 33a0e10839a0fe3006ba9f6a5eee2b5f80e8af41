@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "28e59961_3ad3b64d",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 17579,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "It\u0027s there for symmetry. I can easily remove it if needed.",
+      "parentUuid": "b4f801bb_0f60a1f1",
+      "range": {
+        "startLine": 17579,
+        "startChar": 0,
+        "endLine": 17579,
+        "endChar": 115
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d6e72c2e_479a9f63",
         "filename": "api/current.txt",
         "patchSetId": 14
@@ -45,6 +69,30 @@
       "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bbbb48a2_63a1f386",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 40983,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6e72c2e_479a9f63",
+      "range": {
+        "startLine": 40983,
+        "startChar": 0,
+        "endLine": 40983,
+        "endChar": 39
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "ae4f6c38_37f1c7ad",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 40987,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fdccd8d6_509bfdce",
+      "range": {
+        "startLine": 40987,
+        "startChar": 45,
+        "endLine": 40987,
+        "endChar": 48
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d373a140_c71eb49d",
         "filename": "api/current.txt",
         "patchSetId": 14
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "1253c7f0_7cb351ae",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 40990,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "Will do - swillden@ and I will be reaching out to the biometric team for this.",
+      "parentUuid": "d373a140_c71eb49d",
+      "range": {
+        "startLine": 40990,
+        "startChar": 0,
+        "endLine": 40990,
+        "endChar": 121
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "94ac1db3_f5d18706",
         "filename": "api/current.txt",
         "patchSetId": 14
@@ -114,6 +210,30 @@
       "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5a33343e_35e364dc",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 40991,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "94ac1db3_f5d18706",
+      "range": {
+        "startLine": 40991,
+        "startChar": 111,
+        "endLine": 40991,
+        "endChar": 114
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -154,6 +274,48 @@
       "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "027d8ae0_b6775f87",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41019,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "deb0f105_933da08a",
+      "range": {
+        "startLine": 41019,
+        "startChar": 139,
+        "endLine": 41019,
+        "endChar": 156
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "31f4ad2d_be6907a4",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41019,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "It\u0027s overwritten. Replaced addFoo() with setFoo(), agree it\u0027s nicer that way.",
+      "parentUuid": "27a4d57f_aa185d6d",
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -203,6 +365,54 @@
     },
     {
       "key": {
+        "uuid": "22e87180_5c2ed842",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41020,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "It is. Changed.",
+      "parentUuid": "2fbbc7c5_29bc87fa",
+      "range": {
+        "startLine": 41020,
+        "startChar": 79,
+        "endLine": 41020,
+        "endChar": 89
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6a4a3940_4052a047",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41020,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "I would like to leave this undefined for now. Reason is that we actually don\u0027t have any size limits, except for implementation details (and our currently implementation limits it at the binder transaction size) and I can see use-cases (it\u0027s a pretty generic API after all) where e.g. 0.5 MiB may not be enough.",
+      "parentUuid": "78a853a0_4d5cb1e5",
+      "range": {
+        "startLine": 41020,
+        "startChar": 171,
+        "endLine": 41020,
+        "endChar": 178
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "879fe92e_be3d00d0",
         "filename": "api/current.txt",
         "patchSetId": 14
@@ -223,6 +433,30 @@
       "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0380a24d_8ea96be6",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41021,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "No longer relevant since we only have setEntry() now (as per the comment below about only the Jetpack offering the helper/convenience methods.)",
+      "parentUuid": "879fe92e_be3d00d0",
+      "range": {
+        "startLine": 41021,
+        "startChar": 186,
+        "endLine": 41021,
+        "endChar": 194
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -249,6 +483,30 @@
     },
     {
       "key": {
+        "uuid": "6b857c5c_ae36963a",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41022,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "OK,  makes sense to me. Removing all the convenience/helper addEntryFoo() methods.",
+      "parentUuid": "ba09f336_8ab2deb0",
+      "range": {
+        "startLine": 41022,
+        "startChar": 0,
+        "endLine": 41022,
+        "endChar": 169
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d87c54a6_09e60bf9",
         "filename": "api/current.txt",
         "patchSetId": 14
@@ -269,6 +527,30 @@
       "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4161ede3_a74c595f",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41034,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d87c54a6_09e60bf9",
+      "range": {
+        "startLine": 41034,
+        "startChar": 0,
+        "endLine": 41034,
+        "endChar": 37
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -295,6 +577,30 @@
     },
     {
       "key": {
+        "uuid": "013437ff_83be0ec5",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41041,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "OK, so this was here since it would give the caller an early way of knowing whether an authentication key was available or not. Which isn\u0027t really all that useful, the caller will eventually get to know this when they call getEntries() (and, really, they should periodically check anyway). Removed, now the caller gets the CryptoObject the normal way by e.g. new BiometricPrompt.CryptoObject(someIdentityCredential).",
+      "parentUuid": "9af38ce8_66dd3441",
+      "range": {
+        "startLine": 41041,
+        "startChar": 0,
+        "endLine": 41041,
+        "endChar": 182
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a0cacd0d_c379c837",
         "filename": "api/current.txt",
         "patchSetId": 14
@@ -315,6 +621,30 @@
       "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f0c8f96c_51b528c4",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41049,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "This is now in a ResultData class.",
+      "parentUuid": "a0cacd0d_c379c837",
+      "range": {
+        "startLine": 41049,
+        "startChar": 44,
+        "endLine": 41049,
+        "endChar": 49
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -364,6 +694,30 @@
     },
     {
       "key": {
+        "uuid": "3d990b2a_0754d9dd",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41104,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "Done. I\u0027ve renamed ResultNamespace -\u003e ResultData (and it now includes the GetEntryResult as well) and flattened it. Renamed EntryNamespace -\u003e PersonalizationData, also flattened it.",
+      "parentUuid": "be2a3088_d08c3340",
+      "range": {
+        "startLine": 41104,
+        "startChar": 15,
+        "endLine": 41104,
+        "endChar": 30
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a9e7c0eb_e04c3acb",
         "filename": "api/current.txt",
         "patchSetId": 14
@@ -387,6 +741,30 @@
     },
     {
       "key": {
+        "uuid": "33b6992e_2e2bf019",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41130,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a9e7c0eb_e04c3acb",
+      "range": {
+        "startLine": 41130,
+        "startChar": 0,
+        "endLine": 41130,
+        "endChar": 45
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5d73e736_a3b0413d",
         "filename": "api/current.txt",
         "patchSetId": 14
@@ -398,6 +776,30 @@
       "writtenOn": "2020-01-09T22:23:11Z",
       "side": 1,
       "message": "Open question here: are we okay letting developers mint billions of these certs for themselves?  (Do we need to rate limit here to prevent leaking signing private key information from out of the TEE?)",
+      "range": {
+        "startLine": 41131,
+        "startChar": 76,
+        "endLine": 41131,
+        "endChar": 91
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1ad685e2_1838a838",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41131,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "swillden@, what are your thoughts on this?",
+      "parentUuid": "5d73e736_a3b0413d",
       "range": {
         "startLine": 41131,
         "startChar": 76,
@@ -454,6 +856,30 @@
       "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ea3c9d07_dfd7bb95",
+        "filename": "identity/java/android/security/identity/IdentityCredential.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-15T16:39:05Z",
+      "side": 1,
+      "message": "I\u0027ve implemented this in the latest patch-set, please take a look and let me know what you think.",
+      "parentUuid": "7d11022e_c134703a",
+      "range": {
+        "startLine": 253,
+        "startChar": 0,
+        "endLine": 253,
+        "endChar": 67
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
