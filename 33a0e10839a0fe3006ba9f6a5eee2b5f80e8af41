@@ -812,6 +812,30 @@
     },
     {
       "key": {
+        "uuid": "f3420e94_38074953",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41131,
+      "author": {
+        "id": 1043663
+      },
+      "writtenOn": "2020-01-15T20:29:30Z",
+      "side": 1,
+      "message": "Yes, we\u0027re fine with letting developers mint billions of certs.  They already can, via keystore.  If there are side-channel vulnerabilities, etc., that allow keys to leak, we have infrastructure in place to revoke the signing keys.",
+      "parentUuid": "1ad685e2_1838a838",
+      "range": {
+        "startLine": 41131,
+        "startChar": 76,
+        "endLine": 41131,
+        "endChar": 91
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "393d253e_8524d565",
         "filename": "identity/java/android/security/identity/IdentityCredential.java",
         "patchSetId": 14
