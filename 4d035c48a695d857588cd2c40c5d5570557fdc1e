@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e3bb0d6d_b09b05c6",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 820,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-01-15T02:38:24Z",
+      "side": 1,
+      "message": "Nit: maybe annotate nullability.",
+      "range": {
+        "startLine": 820,
+        "startChar": 16,
+        "endLine": 820,
+        "endChar": 17
+      },
+      "revId": "4d035c48a695d857588cd2c40c5d5570557fdc1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "26688492_5f7f6a0e",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-01-15T02:38:24Z",
+      "side": 1,
+      "message": "You may need to synchronize mUpdateLock here. You have already touch the notification stuff.",
+      "range": {
+        "startLine": 99,
+        "startChar": 7,
+        "endLine": 102,
+        "endChar": 9
+      },
+      "revId": "4d035c48a695d857588cd2c40c5d5570557fdc1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "900e8249_6f04a51f",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-01-15T02:38:24Z",
+      "side": 1,
+      "message": "Is that possible that tethering inactive but tethering restricted is updated to restrict? If yes, the logic here may be not correct?\n\nAnother question is that when tethering is inactive, should we still show notification? Is that wired that there is tethering restricted notification when I do not even enable tethering if I understand it correctly?",
+      "range": {
+        "startLine": 122,
+        "startChar": 12,
+        "endLine": 124,
+        "endChar": 43
+      },
+      "revId": "4d035c48a695d857588cd2c40c5d5570557fdc1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f3ec882_3fce6c7b",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-01-15T02:38:24Z",
+      "side": 1,
+      "message": "We do not have synchronized protection inside this function, If you would like to protect mUpdateLock from outside of this function, I think you may need to add a note to remind caller in the future to remember protect it.",
+      "range": {
+        "startLine": 140,
+        "startChar": 17,
+        "endLine": 140,
+        "endChar": 44
+      },
+      "revId": "4d035c48a695d857588cd2c40c5d5570557fdc1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
