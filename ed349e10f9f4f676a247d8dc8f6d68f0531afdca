@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b24188e5_87b241b0",
+        "filename": "core/java/android/net/IConnectivityManager.aidl",
+        "patchSetId": 11
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-15T03:10:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7bee8640_9d3ec209",
+      "range": {
+        "startLine": 118,
+        "startChar": 88,
+        "endLine": 118,
+        "endChar": 95
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d55de634_39845736",
         "filename": "core/java/android/net/VpnManager.java",
         "patchSetId": 11
@@ -36,6 +60,30 @@
       "writtenOn": "2020-01-07T01:09:56Z",
       "side": 1,
       "message": "This ties in to a comment on a previous patch on stopVpn() asking whether VpnManager is destined to also manage service VPNs",
+      "range": {
+        "startLine": 56,
+        "startChar": 61,
+        "endLine": 56,
+        "endChar": 69
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2075294d_e1b2b86a",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-15T03:10:47Z",
+      "side": 1,
+      "message": "For now, they\u0027re too different to merge in R, but since this is internal implementation, we should be able to change it easily when it does.",
+      "parentUuid": "d55de634_39845736",
       "range": {
         "startLine": 56,
         "startChar": 61,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "33223bd3_0bab430c",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 11
+      },
+      "lineNbr": 2718,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-15T03:10:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e5bdc058_7005a048",
+      "range": {
+        "startLine": 2718,
+        "startChar": 74,
+        "endLine": 2718,
+        "endChar": 77
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "675f3d1b_6474e3a9",
         "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
         "patchSetId": 11
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "0b796c67_261ead18",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-15T03:10:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "675f3d1b_6474e3a9",
+      "range": {
+        "startLine": 46,
+        "startChar": 18,
+        "endLine": 46,
+        "endChar": 25
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "71568d36_845afc50",
         "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
         "patchSetId": 11
@@ -105,6 +201,30 @@
       "writtenOn": "2020-01-07T01:09:56Z",
       "side": 1,
       "message": "Can we dispense with this constructor and require the one that takes the arg ?",
+      "range": {
+        "startLine": 52,
+        "startChar": 4,
+        "endLine": 52,
+        "endChar": 28
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f44c264c_abf7c691",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-15T03:10:47Z",
+      "side": 1,
+      "message": "My understanding is there needs to be a no-arg constructor so that when the intent is called, the system can create this without args.\n\nI didn\u0027t trust passing extras, since the user could theoretically override it.\n\nIf the user overrides the component name, that\u0027s more or less fine, since they\u0027ll get the permission that matches the warning (especially if we change the warning severity for VpnService)",
+      "parentUuid": "71568d36_845afc50",
       "range": {
         "startLine": 52,
         "startChar": 4,
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "6ef32d40_349b32be",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/PlatformVpnConfirmDialog.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-15T03:10:47Z",
+      "side": 1,
+      "message": "As per previous comment, need a way to initialize which argument this is.",
+      "parentUuid": "e1146309_e21fb2a1",
+      "range": {
+        "startLine": 23,
+        "startChar": 13,
+        "endLine": 23,
+        "endChar": 37
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5cc5658f_36211e3f",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 11
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "6b40c575_b33fc096",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 4276,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-15T03:10:47Z",
+      "side": 1,
+      "message": "Done. I don\u0027t understand it either",
+      "parentUuid": "5cc5658f_36211e3f",
+      "range": {
+        "startLine": 4276,
+        "startChar": 19,
+        "endLine": 4276,
+        "endChar": 26
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c6eb51ed_482685cb",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 11
@@ -174,6 +342,30 @@
       "writtenOn": "2020-01-07T01:09:56Z",
       "side": 1,
       "message": "Question : what prevents us from doing this in this patch ?",
+      "range": {
+        "startLine": 512,
+        "startChar": 15,
+        "endLine": 512,
+        "endChar": 19
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0667ad7e_ec873773",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-15T03:10:47Z",
+      "side": 1,
+      "message": "Since this is always-on VPN related, I\u0027d like to address that with all the other always-on pieces. (as per a comment in revision 9, this requires plumbing the keystore in)\n\nThat said, i\u0027m still debating with myself whether that todo is a good idea. If a user turns on always-on VPN while there is a profile, and then the app deletes the profile, the always-on toggle will be \"on\", but there will be no profile to start, and the app won\u0027t have permission to start the VpnService version.",
+      "parentUuid": "c6eb51ed_482685cb",
       "range": {
         "startLine": 512,
         "startChar": 15,
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "ad66dec9_ce4bc8b7",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 811,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-15T03:10:47Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "616d0153_0810d8fa",
+      "range": {
+        "startLine": 811,
+        "startChar": 32,
+        "endLine": 811,
+        "endChar": 40
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d79c4564_e4244495",
         "filename": "tests/net/java/android/net/VpnManagerTest.java",
         "patchSetId": 11
@@ -229,6 +445,30 @@
       "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4e3fceeb_26894fde",
+        "filename": "tests/net/java/android/net/VpnManagerTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-15T03:10:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d79c4564_e4244495",
+      "range": {
+        "startLine": 82,
+        "startChar": 8,
+        "endLine": 82,
+        "endChar": 14
+      },
+      "revId": "ed349e10f9f4f676a247d8dc8f6d68f0531afdca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
