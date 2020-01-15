@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "817d1ede_716ce4aa",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1030,
+      "author": {
+        "id": 1043625
+      },
+      "writtenOn": "2020-01-15T23:18:02Z",
+      "side": 1,
+      "message": "I think we can refine this if we discover that the temperatures are changing fast enough that a linear trend doesn\u0027t capture it",
+      "parentUuid": "d07cf3d5_6d312f46",
+      "range": {
+        "startLine": 1030,
+        "startChar": 17,
+        "endLine": 1030,
+        "endChar": 34
+      },
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e7a589bd_a93a8ffc",
         "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
         "patchSetId": 1
@@ -78,6 +102,24 @@
     },
     {
       "key": {
+        "uuid": "e1f072ea_2b5ad154",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1115,
+      "author": {
+        "id": 1043625
+      },
+      "writtenOn": "2020-01-15T23:18:02Z",
+      "side": 1,
+      "message": "I didn\u0027t adopt the above directly because I also added timing information (per Wei\u0027s comment). Javi, would you mind checking my work?",
+      "parentUuid": "d0d8d33c_9ff1bb8f",
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "57392bb1_a5f8acd9",
         "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
         "patchSetId": 1
@@ -92,6 +134,24 @@
       "revId": "5a093285a87766c37115a1596ac60bce912207dc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68c4d806_d25bc4a0",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1121,
+      "author": {
+        "id": 1043625
+      },
+      "writtenOn": "2020-01-15T23:18:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "57392bb1_a5f8acd9",
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -112,6 +172,24 @@
     },
     {
       "key": {
+        "uuid": "141f714a_55d23761",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1133,
+      "author": {
+        "id": 1043625
+      },
+      "writtenOn": "2020-01-15T23:18:02Z",
+      "side": 1,
+      "message": "Added a defensive check against this",
+      "parentUuid": "4550117c_d69e6d87",
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ff1515ea_438976d5",
         "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
         "patchSetId": 1
@@ -126,6 +204,24 @@
       "revId": "5a093285a87766c37115a1596ac60bce912207dc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d657669d_80eb6c84",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1142,
+      "author": {
+        "id": 1043625
+      },
+      "writtenOn": "2020-01-15T23:18:02Z",
+      "side": 1,
+      "message": "Normalize clamps to 0.0 if negative (effectively, anyway), and values greater than 1.0 are WAI. We have also moved to NaN, so this should probably not be a concern anyway.",
+      "parentUuid": "ff1515ea_438976d5",
+      "revId": "5a093285a87766c37115a1596ac60bce912207dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
