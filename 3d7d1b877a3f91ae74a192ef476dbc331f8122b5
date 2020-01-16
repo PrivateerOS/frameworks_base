@@ -70,6 +70,30 @@
       "revId": "3d7d1b877a3f91ae74a192ef476dbc331f8122b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b6f4f4a_559f2afe",
+        "filename": "core/java/android/telephony/CellBroadcastIntents.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1059882
+      },
+      "writtenOn": "2020-01-16T19:26:40Z",
+      "side": 1,
+      "message": "The name isn\u0027t the problem, it\u0027s the fact that this is an open API to send any Intent as a broadcast to manifest receivers.",
+      "parentUuid": "0c86a4bf_94593932",
+      "range": {
+        "startLine": 68,
+        "startChar": 23,
+        "endLine": 68,
+        "endChar": 65
+      },
+      "revId": "3d7d1b877a3f91ae74a192ef476dbc331f8122b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
