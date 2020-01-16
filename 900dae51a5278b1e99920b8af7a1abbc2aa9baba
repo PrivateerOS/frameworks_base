@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "116c5107_48a78d4e",
+        "filename": "services/core/java/com/android/server/wm/DisplayContent.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1881,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2020-01-16T00:11:46Z",
+      "side": 1,
+      "message": "remove displayCutout as an argument.",
+      "range": {
+        "startLine": 1881,
+        "startChar": 24,
+        "endLine": 1881,
+        "endChar": 51
+      },
+      "revId": "900dae51a5278b1e99920b8af7a1abbc2aa9baba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
