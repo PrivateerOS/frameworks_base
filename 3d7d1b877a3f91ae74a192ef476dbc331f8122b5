@@ -118,6 +118,30 @@
       "revId": "3d7d1b877a3f91ae74a192ef476dbc331f8122b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bf7717a1_7710d356",
+        "filename": "core/java/android/telephony/CellBroadcastIntents.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1059882
+      },
+      "writtenOn": "2020-01-16T19:29:11Z",
+      "side": 1,
+      "message": "Oh I see.  Then the name should be something like sendSmsCbReceivedBroadcast(), right?",
+      "parentUuid": "2abf34ed_4de87d95",
+      "range": {
+        "startLine": 68,
+        "startChar": 23,
+        "endLine": 68,
+        "endChar": 65
+      },
+      "revId": "3d7d1b877a3f91ae74a192ef476dbc331f8122b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
