@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1776f85c_910341b5",
+        "filename": "core/java/android/telephony/CellBroadcastIntents.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-01-17T18:47:18Z",
+      "side": 1,
+      "message": "One of the original issue raised was regarding this permission check; since its going to run in the caller\u0027s app space (and not across an IPC) its not really guaranteeing that the permission check occurs validly.  \n\nYou\u0027d need to do the actual sending of the intent from Telephony so that it can do the permission check there.",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 73,
+        "endChar": 86
+      },
+      "revId": "f16e7dc4b68349980cc8b7678fd1ffa23149c6e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
