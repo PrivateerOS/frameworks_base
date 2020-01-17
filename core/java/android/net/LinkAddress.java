@@ -34,6 +34,7 @@ import android.compat.annotation.UnsupportedAppUsage;
 import android.os.Build;
 import android.os.Parcel;
 import android.os.Parcelable;
+import android.os.SystemClock;
 import android.util.Pair;
 
 import java.net.Inet4Address;
@@ -41,6 +42,7 @@ import java.net.Inet6Address;
 import java.net.InetAddress;
 import java.net.InterfaceAddress;
 import java.net.UnknownHostException;
+import java.util.Objects;
 
 /**
  * Identifies an IP address on a network link.
@@ -58,6 +60,21 @@ import java.net.UnknownHostException;
  * </ul>
  */
 public class LinkAddress implements Parcelable {
+
+    /**
+     * Indicates the deprecation or expiration time is unknown
+     * @hide
+     */
+    @SystemApi
+    public static final long LIFETIME_UNKNOWN = -1;
+
+    /**
+     * Indicates this address is permanent.
+     * @hide
+     */
+    @SystemApi
+    public static final long LIFETIME_PERMANENT = Long.MAX_VALUE;
+
     /**
      * IPv4 or IPv6 address.
      */
@@ -79,6 +96,20 @@ public class LinkAddress implements Parcelable {
      * Address scope. One of the RT_SCOPE_* constants.
      */
     private int scope;
+
+    /**
+     * The elapsed time in milliseconds that this {@link LinkAddress} was deprecated.
+     * LIFETIME_UNKNOWN indicates this information is not available. LIFETIME_PERMANENT indicates
+     * the lifecycle of this {@link LinkAddress} is permanent.
+     */
+    private long deprecationTime;
+
+    /**
+     * The elapsed time in milliseconds that this {@link LinkAddress} will expire and be removed
+     * from the interface. LIFETIME_UNKNOWN indicates this information is not available.
+     * LIFETIME_PERMANENT indicates the lifecycle of this {@link LinkAddress} is permanent.
+     */
+    private long expirationTime;
 
     /**
      * Utility function to determines the scope of a unicast address. Per RFC 4291 section 2.5 and
@@ -152,7 +183,8 @@ public class LinkAddress implements Parcelable {
     /**
      * Utility function for the constructors.
      */
-    private void init(InetAddress address, int prefixLength, int flags, int scope) {
+    private void init(InetAddress address, int prefixLength, int flags, int scope,
+                      long deprecationTime, long expirationTime) {
         if (address == null ||
                 address.isMulticastAddress() ||
                 prefixLength < 0 ||
@@ -161,10 +193,58 @@ public class LinkAddress implements Parcelable {
             throw new IllegalArgumentException("Bad LinkAddress params " + address +
                     "/" + prefixLength);
         }
+
+        // deprecation time needs to be a positive value.
+        if (deprecationTime != LIFETIME_UNKNOWN && deprecationTime < 0) {
+            throw new IllegalArgumentException("invalid deprecation time " + deprecationTime);
+        }
+
+        // expiration time needs to be a positive value.
+        if (expirationTime != LIFETIME_UNKNOWN && expirationTime < 0) {
+            throw new IllegalArgumentException("invalid expiration time " + expirationTime);
+        }
+
+        // Deprecation time must be in the past.
+        if (deprecationTime != LIFETIME_UNKNOWN && deprecationTime != LIFETIME_PERMANENT
+                && deprecationTime > SystemClock.elapsedRealtime()) {
+            throw new IllegalArgumentException("deprecation time must be in the past. "
+                    + deprecationTime);
+        }
+
+        // If the deprecation time was provided, the deprecated flag needs to be set properly.
+        if (deprecationTime != LIFETIME_UNKNOWN && deprecationTime != LIFETIME_PERMANENT
+                && ((flags & IFA_F_DEPRECATED) == 0L)) {
+            throw new IllegalArgumentException("IFA_F_DEPRECATED is not set when deprecation time "
+                    + "is " + deprecationTime);
+        }
+
+        // For permanent address, the deprecated bit should not be set.
+        if (expirationTime == LIFETIME_PERMANENT && ((flags & IFA_F_DEPRECATED) != 0L)) {
+            throw new IllegalArgumentException("IFA_F_DEPRECATED should not be set on a permanent "
+                    + "address.");
+        }
+
+        // For permanent address, both time need to be LIFETIME_PERMANENT.
+        if ((deprecationTime == LIFETIME_PERMANENT && expirationTime != LIFETIME_PERMANENT)
+                || (deprecationTime != LIFETIME_PERMANENT
+                && expirationTime == LIFETIME_PERMANENT)) {
+            throw new IllegalArgumentException("invalid deprecation/expiration time ("
+                    + deprecationTime + ", " + expirationTime + ")");
+        }
+
+        // expiration time can't be earlier than deprecation time
+        if (deprecationTime != LIFETIME_UNKNOWN && expirationTime != LIFETIME_UNKNOWN
+                && expirationTime < deprecationTime) {
+            throw new IllegalArgumentException("expiration earlier than deprecation ("
+                    + deprecationTime + ", " + expirationTime + ")");
+        }
+
         this.address = address;
         this.prefixLength = prefixLength;
         this.flags = flags;
         this.scope = scope;
+        this.deprecationTime = deprecationTime;
+        this.expirationTime = expirationTime;
     }
 
     /**
@@ -181,7 +261,36 @@ public class LinkAddress implements Parcelable {
     @TestApi
     public LinkAddress(@NonNull InetAddress address, @IntRange(from = 0, to = 128) int prefixLength,
             int flags, int scope) {
-        init(address, prefixLength, flags, scope);
+        init(address, prefixLength, flags, scope, LIFETIME_PERMANENT, LIFETIME_PERMANENT);
+    }
+
+    /**
+     * Constructs a new {@code LinkAddress} from an {@code InetAddress}, prefix length, with
+     * the specified flags, scope, deprecation time, and expiration time. Flags and scope are not
+     * checked for validity.
+     *
+     * @param address The IP address.
+     * @param prefixLength The prefix length. Must be &gt;= 0 and &lt;= (32 or 128) (IPv4 or IPv6).
+     * @param flags A bitmask of {@code IFA_F_*} values representing properties of the address.
+     * @param scope An integer defining the scope in which the address is unique (e.g.,
+     *              {@link OsConstants#RT_SCOPE_LINK} or {@link OsConstants#RT_SCOPE_SITE}).
+     * @param deprecationTime The elapsed time in milliseconds that this {@link LinkAddress} was
+     *                        deprecated. This must be the time in the past. LIFETIME_UNKNOWN
+     *                        indicates this information is not available. At the time existing
+     *                        connections can still use this address until it expires, but new
+     *                        connections should use the new address. LIFETIME_PERMANENT indicates
+     *                        this {@link LinkAddress} is permanent.
+     * @param expirationTime The elapsed time in milliseconds that this {@link LinkAddress} will
+     *                       expire and be removed from the interface. LIFETIME_UNKNOWN indicates
+     *                       this information is not available. LIFETIME_PERMANENT indicates this
+     *                       {@link LinkAddress} is permanent.
+     * @hide
+     */
+    @SystemApi
+    @TestApi
+    public LinkAddress(@NonNull InetAddress address, @IntRange(from = 0, to = 128) int prefixLength,
+                       int flags, int scope, long deprecationTime, long expirationTime) {
+        init(address, prefixLength, flags, scope, deprecationTime, expirationTime);
     }
 
     /**
@@ -237,7 +346,7 @@ public class LinkAddress implements Parcelable {
         // This may throw an IllegalArgumentException; catching it is the caller's responsibility.
         // TODO: consider rejecting mapped IPv4 addresses such as "::ffff:192.0.2.5/24".
         Pair<InetAddress, Integer> ipAndMask = NetworkUtils.parseIpAndMask(address);
-        init(ipAndMask.first, ipAndMask.second, flags, scope);
+        init(ipAndMask.first, ipAndMask.second, flags, scope, LIFETIME_UNKNOWN, LIFETIME_UNKNOWN);
     }
 
     /**
@@ -265,10 +374,12 @@ public class LinkAddress implements Parcelable {
             return false;
         }
         LinkAddress linkAddress = (LinkAddress) obj;
-        return this.address.equals(linkAddress.address) &&
-            this.prefixLength == linkAddress.prefixLength &&
-            this.flags == linkAddress.flags &&
-            this.scope == linkAddress.scope;
+        return this.address.equals(linkAddress.address)
+                && this.prefixLength == linkAddress.prefixLength
+                && this.flags == linkAddress.flags
+                && this.scope == linkAddress.scope
+                && this.deprecationTime == linkAddress.deprecationTime
+                && this.expirationTime == linkAddress.expirationTime;
     }
 
     /**
@@ -276,7 +387,7 @@ public class LinkAddress implements Parcelable {
      */
     @Override
     public int hashCode() {
-        return address.hashCode() + 11 * prefixLength + 19 * flags + 43 * scope;
+        return Objects.hash(address, prefixLength, flags, scope, deprecationTime, expirationTime);
     }
 
     /**
@@ -340,6 +451,32 @@ public class LinkAddress implements Parcelable {
     }
 
     /**
+     * @return The time that this address will be deprecated. At the time the existing connection
+     * can still use this address until it expires, but the new connection should use the new
+     * address. This is the EPOCH time in milliseconds. 0 indicates this information is not
+     * available.
+     *
+     * @hide
+     */
+    @SystemApi
+    @TestApi
+    public long getDeprecationTime() {
+        return deprecationTime;
+    }
+
+    /**
+     * @return The time that this address will expire and will be no longer valid. This is the EPOCH
+     * time in milliseconds. 0 indicates this information is not available.
+     *
+     * @hide
+     */
+    @SystemApi
+    @TestApi
+    public long getExpirationTime() {
+        return expirationTime;
+    }
+
+    /**
      * Returns true if this {@code LinkAddress} is global scope and preferred.
      * @hide
      */
@@ -373,6 +510,8 @@ public class LinkAddress implements Parcelable {
         dest.writeInt(prefixLength);
         dest.writeInt(this.flags);
         dest.writeInt(scope);
+        dest.writeLong(deprecationTime);
+        dest.writeLong(expirationTime);
     }
 
     /**
@@ -392,7 +531,10 @@ public class LinkAddress implements Parcelable {
                 int prefixLength = in.readInt();
                 int flags = in.readInt();
                 int scope = in.readInt();
-                return new LinkAddress(address, prefixLength, flags, scope);
+                long deprecationTime = in.readLong();
+                long expirationTime = in.readLong();
+                return new LinkAddress(address, prefixLength, flags, scope, deprecationTime,
+                        expirationTime);
             }
 
             public LinkAddress[] newArray(int size) {
