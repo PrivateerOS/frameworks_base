@@ -46,6 +46,30 @@
       "revId": "f16e7dc4b68349980cc8b7678fd1ffa23149c6e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d6b544fb_69d1b417",
+        "filename": "core/java/android/telephony/CellBroadcastIntents.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1059882
+      },
+      "writtenOn": "2020-01-17T22:18:45Z",
+      "side": 1,
+      "message": "Local calls are not a security barrier.  This version of the method is for apps to use when they know that they can have internal calls happen into the same permission check code as an IPC and they want to allow those to pass.  (The default method always fails all permission checks if called outside of an IPC context, to protect you from making mistakes where you don\u0027t call it with the IPC state set.)",
+      "parentUuid": "f3b29f4c_17e1068a",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 73,
+        "endChar": 86
+      },
+      "revId": "f16e7dc4b68349980cc8b7678fd1ffa23149c6e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
