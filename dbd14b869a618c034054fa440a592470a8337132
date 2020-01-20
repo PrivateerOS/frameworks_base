@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d437fbb7_cef53c81",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-20T06:14:24Z",
+      "side": 1,
+      "message": "IIUC this does not set networkCapabilities.\nmaybe just setTransportsForNet ?",
+      "range": {
+        "startLine": 392,
+        "startChar": 16,
+        "endLine": 392,
+        "endChar": 45
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6581d8ce_7188e400",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-20T06:14:24Z",
+      "side": 1,
+      "message": "maybe @NonNull ?",
+      "range": {
+        "startLine": 392,
+        "startChar": 57,
+        "endLine": 392,
+        "endChar": 60
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c611776a_cf7e723c",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-20T06:14:24Z",
+      "side": 1,
+      "message": "maybe put them into the constructor?",
+      "range": {
+        "startLine": 394,
+        "startChar": 8,
+        "endLine": 396,
+        "endChar": 13
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d6a9e905_589cacfb",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-20T06:14:24Z",
+      "side": 1,
+      "message": "1.Did not see this class, is it in other CL?\n\n2. Is it useful?\nIf we there are only types and netId maybe we just send it to netd without wrapping?",
+      "range": {
+        "startLine": 397,
+        "startChar": 55,
+        "endLine": 397,
+        "endChar": 69
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6e314a4c_1fa712ab",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5756,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-20T06:14:24Z",
+      "side": 1,
+      "message": "besides this, maybe we need another test that verify the parameter passed to netd?",
+      "range": {
+        "startLine": 5756,
+        "startChar": 43,
+        "endLine": 5756,
+        "endChar": 80
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
