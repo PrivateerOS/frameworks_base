@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a96ca8c7_2f05d69a",
+        "filename": "api/current.txt",
+        "patchSetId": 20
+      },
+      "lineNbr": 41064,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-20T21:34:04Z",
+      "side": 1,
+      "message": "What did we think of using the BiometricManager int values here, as they seem more flexible than the boolean?",
+      "range": {
+        "startLine": 41064,
+        "startChar": 0,
+        "endLine": 41064,
+        "endChar": 121
+      },
+      "revId": "045b6de97564ef58e33890ae2f87b504c4c725d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eae62edb_e354be12",
+        "filename": "api/current.txt",
+        "patchSetId": 20
+      },
+      "lineNbr": 41181,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-01-20T21:34:04Z",
+      "side": 1,
+      "message": "Did you want this @hide?",
+      "range": {
+        "startLine": 41181,
+        "startChar": 0,
+        "endLine": 41181,
+        "endChar": 45
+      },
+      "revId": "045b6de97564ef58e33890ae2f87b504c4c725d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
