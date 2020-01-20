@@ -48,6 +48,54 @@
     },
     {
       "key": {
+        "uuid": "06338582_f52f0cf7",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-01-20T13:55:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6581d8ce_7188e400",
+      "range": {
+        "startLine": 392,
+        "startChar": 57,
+        "endLine": 392,
+        "endChar": 60
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a08a6487_5e5c5741",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-01-20T13:55:44Z",
+      "side": 1,
+      "message": "Change function name to setTransportTypesForNet.",
+      "parentUuid": "d437fbb7_cef53c81",
+      "range": {
+        "startLine": 392,
+        "startChar": 16,
+        "endLine": 392,
+        "endChar": 45
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c611776a_cf7e723c",
         "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
         "patchSetId": 2
@@ -59,6 +107,30 @@
       "writtenOn": "2020-01-20T06:14:24Z",
       "side": 1,
       "message": "maybe put them into the constructor?",
+      "range": {
+        "startLine": 394,
+        "startChar": 8,
+        "endLine": 396,
+        "endChar": 13
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a3c19352_e87a1213",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-01-20T13:55:44Z",
+      "side": 1,
+      "message": "remove wrapping.We don\u0027t need these lines.",
+      "parentUuid": "c611776a_cf7e723c",
       "range": {
         "startLine": 394,
         "startChar": 8,
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "386ca059_11b36dfb",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-01-20T13:55:44Z",
+      "side": 1,
+      "message": "1. aosp/1190656\n2. Thanks for advise, I use setTransportTypes without wrapping.",
+      "parentUuid": "d6a9e905_589cacfb",
+      "range": {
+        "startLine": 397,
+        "startChar": 55,
+        "endLine": 397,
+        "endChar": 69
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6e314a4c_1fa712ab",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 2
@@ -105,6 +201,30 @@
       "writtenOn": "2020-01-20T06:14:24Z",
       "side": 1,
       "message": "besides this, maybe we need another test that verify the parameter passed to netd?",
+      "range": {
+        "startLine": 5756,
+        "startChar": 43,
+        "endLine": 5756,
+        "endChar": 80
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a6412c52_3c5246a8",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5756,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-01-20T13:55:44Z",
+      "side": 1,
+      "message": "Yes, you are right. I will add one more test case for setDefaultNetworkCapabilities().",
+      "parentUuid": "6e314a4c_1fa712ab",
       "range": {
         "startLine": 5756,
         "startChar": 43,
