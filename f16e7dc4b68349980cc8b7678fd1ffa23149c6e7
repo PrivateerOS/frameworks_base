@@ -70,6 +70,30 @@
       "revId": "f16e7dc4b68349980cc8b7678fd1ffa23149c6e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6500aebe_39ba0025",
+        "filename": "core/java/android/telephony/CellBroadcastIntents.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2020-01-20T22:32:25Z",
+      "side": 1,
+      "message": "I see... is there a way to do the security check on a local call? An IPC won\u0027t work well for this because the resultReceiver needs to be supplied by the caller, and I don\u0027t believe BroadcastReceiver is typically passed over aidl (or if its even possible).",
+      "parentUuid": "d6b544fb_69d1b417",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 73,
+        "endChar": 86
+      },
+      "revId": "f16e7dc4b68349980cc8b7678fd1ffa23149c6e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
