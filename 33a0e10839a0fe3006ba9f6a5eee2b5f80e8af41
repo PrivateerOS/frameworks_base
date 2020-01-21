@@ -671,6 +671,30 @@
     },
     {
       "key": {
+        "uuid": "165b6958_289ef31b",
+        "filename": "api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 41100,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-01-21T14:38:00Z",
+      "side": 1,
+      "message": "(This method is gone but I forgot to follow up and resolve the comment.)",
+      "parentUuid": "f4b82028_fa5b06c2",
+      "range": {
+        "startLine": 41100,
+        "startChar": 90,
+        "endLine": 41100,
+        "endChar": 106
+      },
+      "revId": "33a0e10839a0fe3006ba9f6a5eee2b5f80e8af41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "be2a3088_d08c3340",
         "filename": "api/current.txt",
         "patchSetId": 14
