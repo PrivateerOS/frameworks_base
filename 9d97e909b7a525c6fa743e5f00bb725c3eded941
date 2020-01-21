@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a363a742_dd7575c1",
+        "filename": "services/core/java/com/android/server/audio/RecordingActivityMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-01-21T19:06:03Z",
+      "side": 1,
+      "message": "Please remove this and replace the calls to it with \u0027getDeathHandler() !\u003d null\u0027. In the code that handles AudioManager.RECORD_CONFIG_EVENT_STOP you can retrieve the death handler, and if it\u0027s not null call release on it.",
+      "range": {
+        "startLine": 81,
+        "startChar": 8,
+        "endLine": 84,
+        "endChar": 0
+      },
+      "revId": "9d97e909b7a525c6fa743e5f00bb725c3eded941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0a9d2ca9_006f6f67",
+        "filename": "services/core/java/com/android/server/audio/RecordingActivityMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-01-21T19:06:03Z",
+      "side": 1,
+      "message": "typo: getDeathHandler",
+      "range": {
+        "startLine": 85,
+        "startChar": 29,
+        "endLine": 85,
+        "endChar": 45
+      },
+      "revId": "9d97e909b7a525c6fa743e5f00bb725c3eded941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5b1b1f1a_7370c5ee",
+        "filename": "services/core/java/com/android/server/audio/RecordingActivityMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 531,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-01-21T19:06:03Z",
+      "side": 1,
+      "message": "Indentation must be 4 spaces.",
+      "range": {
+        "startLine": 531,
+        "startChar": 8,
+        "endLine": 531,
+        "endChar": 10
+      },
+      "revId": "9d97e909b7a525c6fa743e5f00bb725c3eded941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
