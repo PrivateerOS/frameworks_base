@@ -22,6 +22,30 @@
       "revId": "0a8ae5233b38e9ce2358d8677b2ba4d42e1fa3cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1061e080_ac796349",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1591497
+      },
+      "writtenOn": "2020-01-21T21:31:19Z",
+      "side": 1,
+      "message": "@Tyler, Could you please check the below comment you posted in patchset#1.\n\n\"Hmm, actually don\u0027t worry, the rest of this file has a bunch of missing stuff.  We will have to swing back at this later.\"\n\nHence, didn\u0027t add @IntDef",
+      "parentUuid": "44d7c8a1_6d8870bd",
+      "range": {
+        "startLine": 252,
+        "startChar": 14,
+        "endLine": 253,
+        "endChar": 28
+      },
+      "revId": "0a8ae5233b38e9ce2358d8677b2ba4d42e1fa3cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
