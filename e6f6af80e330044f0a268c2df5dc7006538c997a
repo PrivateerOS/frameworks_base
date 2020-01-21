@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "467b45be_18f5e10d",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-01-21T21:11:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b075f98f_d5bbac43",
+      "range": {
+        "startLine": 181,
+        "startChar": 65,
+        "endLine": 181,
+        "endChar": 73
+      },
+      "revId": "e6f6af80e330044f0a268c2df5dc7006538c997a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ee011217_297264fe",
         "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
         "patchSetId": 1
@@ -108,6 +132,30 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "ebeefcd8_5f657487",
+      "range": {
+        "startLine": 182,
+        "startChar": 16,
+        "endLine": 182,
+        "endChar": 28
+      },
+      "revId": "e6f6af80e330044f0a268c2df5dc7006538c997a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "19f64917_ea9120d1",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-01-21T21:11:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "66817f3d_05aa1ba3",
       "range": {
         "startLine": 182,
         "startChar": 16,

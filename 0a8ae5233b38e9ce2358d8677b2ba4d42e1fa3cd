@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "44d7c8a1_6d8870bd",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-01-21T21:11:02Z",
+      "side": 1,
+      "message": "Both condition and serviceClass need to have documented acceptable parameter values.  There should be an @IntDef defined with the allowed values for these.  Since I suspect these are some kind of internal constants, they should likely be defined in this class as new constants along with a matching @IntDef.",
+      "range": {
+        "startLine": 252,
+        "startChar": 14,
+        "endLine": 253,
+        "endChar": 28
+      },
+      "revId": "0a8ae5233b38e9ce2358d8677b2ba4d42e1fa3cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
