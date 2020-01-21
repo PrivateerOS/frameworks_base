@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1821fe44_7e827867",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-21T17:07:30Z",
+      "side": 1,
+      "message": "nit: consider starting this from 1 (non-zero). This helps avoid assuming the default value which is 0 in case of \u0027int\u0027.",
+      "range": {
+        "startLine": 54,
+        "startChar": 47,
+        "endLine": 54,
+        "endChar": 48
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f8882813_3316aafe",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-21T17:07:30Z",
+      "side": 1,
+      "message": "this(VpnManager.TYPE_VPN_SERVICE);",
+      "range": {
+        "startLine": 54,
+        "startChar": 8,
+        "endLine": 54,
+        "endChar": 47
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "648937a8_032df636",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-21T17:07:30Z",
+      "side": 1,
+      "message": "nit: annotate",
+      "range": {
+        "startLine": 153,
+        "startChar": 57,
+        "endLine": 153,
+        "endChar": 61
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1193b94f_114f30d7",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 7089,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-21T17:07:30Z",
+      "side": 1,
+      "message": "Is it correct to assume TYPE to be VPN_SERVICE? Why can\u0027t the type be PLATFORM_VPN?",
+      "range": {
+        "startLine": 7089,
+        "startChar": 71,
+        "endLine": 7089,
+        "endChar": 87
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c0f8a745_2c785c91",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 7113,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-21T17:07:30Z",
+      "side": 1,
+      "message": "same here.",
+      "range": {
+        "startLine": 7113,
+        "startChar": 74,
+        "endLine": 7113,
+        "endChar": 90
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4246c82b_02815e5a",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-21T17:07:30Z",
+      "side": 1,
+      "message": "Is this not used by settings VPN? I think what you had previously was more clear.",
+      "range": {
+        "startLine": 690,
+        "startChar": 38,
+        "endLine": 690,
+        "endChar": 47
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f769a8a_07b20f63",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 810,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-21T17:07:30Z",
+      "side": 1,
+      "message": "An app that supports both platform-VPN and VpnService based VPN, will it have 2 entries under VpnSettings, or just one?\n\nI\u0027m wondering what the expected behavior should be in case an app has both kinds of VPNs and let\u0027s say a user unauthorizes platform-VPN (or VpnService based one).",
+      "range": {
+        "startLine": 810,
+        "startChar": 34,
+        "endLine": 810,
+        "endChar": 89
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0778860_a7f57a70",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 785,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-21T17:07:30Z",
+      "side": 1,
+      "message": "annotate (in below tests as well)",
+      "range": {
+        "startLine": 785,
+        "startChar": 61,
+        "endLine": 785,
+        "endChar": 65
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
