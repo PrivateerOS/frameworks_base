@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ca5447dd_36296dcb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-21T10:51:46Z",
+      "side": 1,
+      "message": "IIUC this is not very useful, maybe remove this?",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c679201e_bba3ecbf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-21T10:51:46Z",
+      "side": 1,
+      "message": "Maybe little context about why this is needed for resolver?",
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e6d39757_3174af1a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 6108,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-21T10:51:46Z",
+      "side": 1,
+      "message": "1. IIUC this should be inside updateCapabilities()\n  because transport type is not relevant to whether the network is default or not.\n\n2. question: Is this info needed by Netd in future?\nIf that is possible, is the information can be shared with netd?\nOtherwise we might need to issue the same command to netd in future.\nThat would looks redundant to me.",
+      "range": {
+        "startLine": 6108,
+        "startChar": 20,
+        "endLine": 6108,
+        "endChar": 43
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9a3afda1_a80c2892",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 390,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-21T10:51:46Z",
+      "side": 1,
+      "message": "nit: Set?",
+      "range": {
+        "startLine": 390,
+        "startChar": 7,
+        "endLine": 390,
+        "endChar": 11
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f73a345_df82bca6",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-21T10:51:46Z",
+      "side": 1,
+      "message": "do we want to print netId and transports?",
+      "range": {
+        "startLine": 396,
+        "startChar": 60,
+        "endLine": 396,
+        "endChar": 63
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "07e36a88_6f2fb7ef",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 5756,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-21T10:51:46Z",
+      "side": 1,
+      "message": "IIUC this happens when network connects, not when we note BatteryStats.\nIf so, Can we move this below line.5737.\nAnd keep this line as the original version?",
+      "range": {
+        "startLine": 5756,
+        "startChar": 8,
+        "endLine": 5756,
+        "endChar": 83
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
