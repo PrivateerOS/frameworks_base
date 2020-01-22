@@ -118,6 +118,30 @@
       "revId": "f16e7dc4b68349980cc8b7678fd1ffa23149c6e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a1883c1a_9225e4b8",
+        "filename": "core/java/android/telephony/CellBroadcastIntents.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-01-22T19:02:04Z",
+      "side": 1,
+      "message": "Jordan, it sounds like you\u0027ve got a few options:\n1. You\u0027ll need to move this code somewhere that has access to the @hide sendOrderedBroadcast prototype you\u0027re using.\n2. That prototype of sendOrderedBroadcast would need to be made a system API; you\u0027ll need to check with the framework folks on this.",
+      "parentUuid": "5af6735a_ad6de636",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 73,
+        "endChar": 86
+      },
+      "revId": "f16e7dc4b68349980cc8b7678fd1ffa23149c6e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
