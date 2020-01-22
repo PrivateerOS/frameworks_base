@@ -70,6 +70,30 @@
       "revId": "0a8ae5233b38e9ce2358d8677b2ba4d42e1fa3cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2eb3cd88_b832cd6b",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-01-22T22:05:51Z",
+      "side": 1,
+      "message": "I\u0027m not sure what the comment was referring to then to be honest.  \n\nIn any case, both condition and serviceClass are using constants which are @hide, the API consumer needs a way of knowing what the valid values are to pass in for condition and service class.",
+      "parentUuid": "c998820e_2a64b185",
+      "range": {
+        "startLine": 252,
+        "startChar": 14,
+        "endLine": 253,
+        "endChar": 28
+      },
+      "revId": "0a8ae5233b38e9ce2358d8677b2ba4d42e1fa3cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
