@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a0646e01_17f3f891",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 40
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-22T18:13:22Z",
+      "side": 1,
+      "message": "Nit : maybe TYPE_NO_VPN ?",
+      "range": {
+        "startLine": 54,
+        "startChar": 28,
+        "endLine": 54,
+        "endChar": 40
+      },
+      "revId": "8767154efac7201e24bc9d78bf8f8b5f81ff6e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0dd015b0_5cdc5834",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 40
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-22T18:13:22Z",
+      "side": 1,
+      "message": "Nit : This double constructor scheme looks to me like what you\u0027d really want is to have a base (abstract, to avoid instantiation) class containing the code and only the constructor with a type and have both concrete classes call up to this constructor.\n\nDon\u0027t bother doing this in this patch though, it\u0027s not too bad.",
+      "range": {
+        "startLine": 57,
+        "startChar": 11,
+        "endLine": 57,
+        "endChar": 24
+      },
+      "revId": "8767154efac7201e24bc9d78bf8f8b5f81ff6e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d15ab3ee_a35ba173",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 40
+      },
+      "lineNbr": 4283,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-22T18:13:22Z",
+      "side": 1,
+      "message": "Is this really a good idea ? It\u0027s very counter-intuitive. I understand that changing that would require the callers to call the method twice when revoking, but if that\u0027s the price of clarity I\u0027ll take it.",
+      "range": {
+        "startLine": 4282,
+        "startChar": 42,
+        "endLine": 4283,
+        "endChar": 39
+      },
+      "revId": "8767154efac7201e24bc9d78bf8f8b5f81ff6e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "254df413_3e0a9872",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 40
+      },
+      "lineNbr": 4288,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-22T18:13:22Z",
+      "side": 1,
+      "message": "You may want to consider using something different from VpnType, as this is something slightly different. TYPE_VPN_SERVICE and TYPE_PLATFORM_VPN sound prefectly appropriate to describe the VPN types (you may even want to have a TYPE_LEGACY_VPN, though it doesn\u0027t sound like it\u0027s really needed anyway), but here you take them as permission types I question whether it\u0027s really appropriate to do that. The obvious symptom is that calling setVpnPackageAuthorization(VPN_IGNORED) revokes authorizations, which doesn\u0027t sound very intuitive.\n\nMaybe this can be solved simply by renaming TYPE_VPN_IGNORE into TYPE_VPN_REVOKE or TYPE_VPN_REVOKE_AUTHORIZATION or something. That being said I suggested TYPE_VPN_NONE in the other patch and it\u0027s true that TYPE_VPN_REVOKE really doesn\u0027t sound like a type.\n\nSo maybe the best thing to do is to have the real constant called TYPE_VPN_NONE, but then you also define an int TYPE_VPN_REVOKE \u003d TYPE_VPN_NONE and you pass that to setVpnPackageAuthorization.\nYou can also have a new list here with three types of authorizations, but of course that\u0027s kind of heavier.",
+      "range": {
+        "startLine": 4288,
+        "startChar": 88,
+        "endLine": 4288,
+        "endChar": 95
+      },
+      "revId": "8767154efac7201e24bc9d78bf8f8b5f81ff6e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c51fbae9_17e6e414",
+        "filename": "tests/net/java/android/net/VpnManagerTest.java",
+        "patchSetId": 40
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-22T18:13:22Z",
+      "side": 1,
+      "message": "Is this contractual ? Are OEMs not entitled to change the package name for these ?",
+      "range": {
+        "startLine": 89,
+        "startChar": 24,
+        "endLine": 89,
+        "endChar": 96
+      },
+      "revId": "8767154efac7201e24bc9d78bf8f8b5f81ff6e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

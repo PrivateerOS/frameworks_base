@@ -167,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "db06cfa4_68025e53",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-22T18:13:22Z",
+      "side": 1,
+      "message": "Was there any rewording ? ISTM that fixing the todo breaks the use case of apps that want to have both",
+      "parentUuid": "2251206d_69e7e0a3",
+      "range": {
+        "startLine": 512,
+        "startChar": 59,
+        "endLine": 512,
+        "endChar": 70
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "63d5ee3e_6b63e4ab",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 9
