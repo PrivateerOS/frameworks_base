@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6521558a_e4d2c23d",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-22T06:03:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1821fe44_7e827867",
+      "range": {
+        "startLine": 54,
+        "startChar": 47,
+        "endLine": 54,
+        "endChar": 48
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f8882813_3316aafe",
         "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
         "patchSetId": 36
@@ -45,6 +69,30 @@
       "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "747c9762_c172ab8f",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-22T06:03:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f8882813_3316aafe",
+      "range": {
+        "startLine": 54,
+        "startChar": 8,
+        "endLine": 54,
+        "endChar": 47
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "eff7c283_c032ea54",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-22T06:03:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "648937a8_032df636",
+      "range": {
+        "startLine": 153,
+        "startChar": 57,
+        "endLine": 153,
+        "endChar": 61
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1193b94f_114f30d7",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 36
@@ -91,6 +163,30 @@
       "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "35e7f00d_f8385b55",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 7089,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-22T06:03:50Z",
+      "side": 1,
+      "message": "This field is actually unused when revoking permissions. I can add a TYPE_IGNORED to make this clearer.",
+      "parentUuid": "1193b94f_114f30d7",
+      "range": {
+        "startLine": 7089,
+        "startChar": 71,
+        "endLine": 7089,
+        "endChar": 87
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "44dbea44_4dcf25e1",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 7113,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-22T06:03:50Z",
+      "side": 1,
+      "message": "ditto",
+      "parentUuid": "c0f8a745_2c785c91",
+      "range": {
+        "startLine": 7113,
+        "startChar": 74,
+        "endLine": 7113,
+        "endChar": 90
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4246c82b_02815e5a",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 36
@@ -128,6 +248,30 @@
       "writtenOn": "2020-01-21T17:07:30Z",
       "side": 1,
       "message": "Is this not used by settings VPN? I think what you had previously was more clear.",
+      "range": {
+        "startLine": 690,
+        "startChar": 38,
+        "endLine": 690,
+        "endChar": 47
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "10d10c41_65e4c582",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-22T06:03:50Z",
+      "side": 1,
+      "message": "This doesn\u0027t get used by settings VPNs, which is why it got changed. Also, since we moved to VPN types, this was updated to make it more future-proof\n\nSettings VPNs directly call prepareInternal, since they\u0027re fully privileged, and user-controlled.",
+      "parentUuid": "4246c82b_02815e5a",
       "range": {
         "startLine": 690,
         "startChar": 38,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "e26965dc_07a7a4ab",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 810,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-22T06:03:50Z",
+      "side": 1,
+      "message": "A app supporting both would have a single entry under VpnSettings, and forgetting the VPN will result in the loss of both appops. There\u0027s no good way to know what the user intends without exposing implementation detail (which would probably be too confusing)",
+      "parentUuid": "0f769a8a_07b20f63",
+      "range": {
+        "startLine": 810,
+        "startChar": 34,
+        "endLine": 810,
+        "endChar": 89
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a0778860_a7f57a70",
         "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
         "patchSetId": 36
@@ -183,6 +351,30 @@
       "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f945899d_c3403812",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 785,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-22T06:03:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a0778860_a7f57a70",
+      "range": {
+        "startLine": 785,
+        "startChar": 61,
+        "endLine": 785,
+        "endChar": 65
+      },
+      "revId": "a8ab56f61b4a305d02c651803b2a73a8351c2e0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
