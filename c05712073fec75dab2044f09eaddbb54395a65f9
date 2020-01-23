@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a882b89e_58c441ab",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-23T20:37:35Z",
+      "side": 1,
+      "message": "add TYPE_VPN_NONE",
+      "range": {
+        "startLine": 61,
+        "startChar": 20,
+        "endLine": 61,
+        "endChar": 21
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e9f810c4_07cc08c9",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 4292,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-23T20:37:35Z",
+      "side": 1,
+      "message": "nit: should match arg name",
+      "range": {
+        "startLine": 4292,
+        "startChar": 14,
+        "endLine": 4292,
+        "endChar": 21
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a67ed945_e8aeb7e2",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 4300,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-23T20:37:35Z",
+      "side": 1,
+      "message": "I think vpnType is a better named argument.",
+      "range": {
+        "startLine": 4300,
+        "startChar": 35,
+        "endLine": 4300,
+        "endChar": 49
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9dd2b983_a9f4c919",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 7171,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-23T20:37:35Z",
+      "side": 1,
+      "message": "TYPE_NONE? same below.\nPerhaps this CL is still WIP?",
+      "range": {
+        "startLine": 7171,
+        "startChar": 75,
+        "endLine": 7171,
+        "endChar": 83
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "23cc28ea_42e70164",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 795,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-23T20:37:35Z",
+      "side": 1,
+      "message": "quite an odd name that represents VpnType.\nWhat\u0027s wrong with \u0027vpnType\u0027?",
+      "range": {
+        "startLine": 795,
+        "startChar": 76,
+        "endLine": 795,
+        "endChar": 93
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "989ebe48_6a63cac9",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 843,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-23T20:37:35Z",
+      "side": 1,
+      "message": "static",
+      "range": {
+        "startLine": 843,
+        "startChar": 12,
+        "endLine": 843,
+        "endChar": 19
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
