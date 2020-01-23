@@ -94,6 +94,30 @@
       "revId": "0a8ae5233b38e9ce2358d8677b2ba4d42e1fa3cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1a06c122_51ddf591",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1591497
+      },
+      "writtenOn": "2020-01-23T20:08:20Z",
+      "side": 1,
+      "message": "Sure, the comment has been addressed in the next patchset.",
+      "parentUuid": "2eb3cd88_b832cd6b",
+      "range": {
+        "startLine": 252,
+        "startChar": 14,
+        "endLine": 253,
+        "endChar": 28
+      },
+      "revId": "0a8ae5233b38e9ce2358d8677b2ba4d42e1fa3cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
