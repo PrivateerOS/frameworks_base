@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "aa78fdb6_293445dc",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-24T04:03:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a882b89e_58c441ab",
+      "range": {
+        "startLine": 61,
+        "startChar": 20,
+        "endLine": 61,
+        "endChar": 21
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e9f810c4_07cc08c9",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 44
@@ -45,6 +69,30 @@
       "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "95720a04_774cb0e5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 4292,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-24T04:03:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e9f810c4_07cc08c9",
+      "range": {
+        "startLine": 4292,
+        "startChar": 14,
+        "endLine": 4292,
+        "endChar": 21
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "596a0d2f_adc3508a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 4300,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-24T04:03:33Z",
+      "side": 1,
+      "message": "As per other comment, Jean expressed a preference for something other than vpnType",
+      "parentUuid": "a67ed945_e8aeb7e2",
+      "range": {
+        "startLine": 4300,
+        "startChar": 35,
+        "endLine": 4300,
+        "endChar": 49
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9dd2b983_a9f4c919",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 44
@@ -91,6 +163,30 @@
       "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ddac7c6b_92bf96ac",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 7171,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-24T04:03:33Z",
+      "side": 1,
+      "message": "Done. forgot to change this during the rename, and removed the alias right before uploading",
+      "parentUuid": "9dd2b983_a9f4c919",
+      "range": {
+        "startLine": 7171,
+        "startChar": 75,
+        "endLine": 7171,
+        "endChar": 83
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "83aaad8e_50d2c986",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 795,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-24T04:03:33Z",
+      "side": 1,
+      "message": "Heh, I was trying to find a common ground for TYPE_NONE and the others. Since this maps to what the authorization that is granted/revoked, and does not have to be a 1:1 mapping, i used authorizationType.\n\nJean expressed a preference for not vpnType, but i\u0027m not sure if that still holds with TYPE_NONE",
+      "parentUuid": "23cc28ea_42e70164",
+      "range": {
+        "startLine": 795,
+        "startChar": 76,
+        "endLine": 795,
+        "endChar": 93
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "989ebe48_6a63cac9",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 44
@@ -128,6 +248,30 @@
       "writtenOn": "2020-01-23T20:37:35Z",
       "side": 1,
       "message": "static",
+      "range": {
+        "startLine": 843,
+        "startChar": 12,
+        "endLine": 843,
+        "endChar": 19
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68bf6764_7242fd8c",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 843,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-24T04:03:33Z",
+      "side": 1,
+      "message": "Changed in previous CL",
+      "parentUuid": "989ebe48_6a63cac9",
       "range": {
         "startLine": 843,
         "startChar": 12,

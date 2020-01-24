@@ -191,6 +191,30 @@
     },
     {
       "key": {
+        "uuid": "1e3a80f5_6f75193b",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-24T04:03:33Z",
+      "side": 1,
+      "message": "I haven\u0027t reworded this. I think that\u0027s working as intended - this method only grants permissions, but never takes them away.\n\nSo if an app wanted both, they could call VpnService.prepare(), along with VpnManager.provisionVpnProfile() separately, and that would give them both. (Although doing VpnService.prepare() allows them to start VPN profiles anyways...)",
+      "parentUuid": "db06cfa4_68025e53",
+      "range": {
+        "startLine": 512,
+        "startChar": 59,
+        "endLine": 512,
+        "endChar": 70
+      },
+      "revId": "86b4f01f40f10eaa377e94e501681789c14a580e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "63d5ee3e_6b63e4ab",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 9

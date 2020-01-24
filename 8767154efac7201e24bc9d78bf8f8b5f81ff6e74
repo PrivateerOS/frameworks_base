@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "34088439_2760a7fc",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 40
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-24T04:03:33Z",
+      "side": 1,
+      "message": "Changed to TYPE_VPN_NONE",
+      "parentUuid": "a0646e01_17f3f891",
+      "range": {
+        "startLine": 54,
+        "startChar": 28,
+        "endLine": 54,
+        "endChar": 40
+      },
+      "revId": "8767154efac7201e24bc9d78bf8f8b5f81ff6e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0dd015b0_5cdc5834",
         "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
         "patchSetId": 40
@@ -71,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "18f1bb50_0ec60f51",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 40
+      },
+      "lineNbr": 4283,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-24T04:03:33Z",
+      "side": 1,
+      "message": "I would think this makes future VPN types safer; with this, there\u0027s a single place where we need to ensure that any future appops are also revoked (Vpn.setPackageAuthorization). If this takes a single one, we\u0027d have at four callsites at current count (two in ConnectivityService, one in VpnDialogs, and one in Settings)\n\nAdditionally, there\u0027s no good way for a user to tell us which VPN type they want to revoke/forget (and nor should they care), so we do have to revoke all anyways.",
+      "parentUuid": "d15ab3ee_a35ba173",
+      "range": {
+        "startLine": 4282,
+        "startChar": 42,
+        "endLine": 4283,
+        "endChar": 39
+      },
+      "revId": "8767154efac7201e24bc9d78bf8f8b5f81ff6e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "254df413_3e0a9872",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 40
@@ -94,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "b10e248d_7df4d4e1",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 40
+      },
+      "lineNbr": 4288,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-24T04:03:33Z",
+      "side": 1,
+      "message": "Done; renamed this to authorizationType, and the constant to TYPE_NONE.\n\nThe TYPE_NONE is listed as a pseudo-type used for revoking.\n\nIf authorized is false, or the TYPE_NONE is passed, all permissions are cleared.",
+      "parentUuid": "254df413_3e0a9872",
+      "range": {
+        "startLine": 4288,
+        "startChar": 88,
+        "endLine": 4288,
+        "endChar": 95
+      },
+      "revId": "8767154efac7201e24bc9d78bf8f8b5f81ff6e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c51fbae9_17e6e414",
         "filename": "tests/net/java/android/net/VpnManagerTest.java",
         "patchSetId": 40
@@ -105,6 +177,30 @@
       "writtenOn": "2020-01-22T18:13:22Z",
       "side": 1,
       "message": "Is this contractual ? Are OEMs not entitled to change the package name for these ?",
+      "range": {
+        "startLine": 89,
+        "startChar": 24,
+        "endLine": 89,
+        "endChar": 96
+      },
+      "revId": "8767154efac7201e24bc9d78bf8f8b5f81ff6e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "80aa7589_a2a60682",
+        "filename": "tests/net/java/android/net/VpnManagerTest.java",
+        "patchSetId": 40
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-24T04:03:33Z",
+      "side": 1,
+      "message": "Since this is not CTS enforced, they\u0027re welcome to change this too :)\n\nIt\u0027s basically just making sure we\u0027re pulling the right value.",
+      "parentUuid": "c51fbae9_17e6e414",
       "range": {
         "startLine": 89,
         "startChar": 24,
