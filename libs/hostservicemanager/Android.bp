@@ -1,0 +1,15 @@
+cc_library_host_static {
+    name: "libhostservicemanager",
+
+    srcs: [
+        "ServiceManager.cpp",
+    ],
+
+    static_libs: [
+        "libbinder",
+    ],
+
+        cflags: [
+        "-Wno-unused-parameter",
+    ],
+}
