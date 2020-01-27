@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b2ef4d21_bf49f5db",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2403,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2020-01-27T23:12:00Z",
+      "side": 1,
+      "message": "overrideConfig",
+      "revId": "026819b2f9c65921f28de51abefb6fa42230e9da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "965cdca3_4b9db999",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2404,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2020-01-27T23:12:00Z",
+      "side": 1,
+      "message": "Remove this.\n\nIn createConfigurationContext, the override config is applied on top of the device configuration.  If all you want to do is change mnc, mcc, and locale, then those should be the only fields set in the override configuration.",
+      "range": {
+        "startLine": 2404,
+        "startChar": 8,
+        "endLine": 2404,
+        "endChar": 32
+      },
+      "revId": "026819b2f9c65921f28de51abefb6fa42230e9da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

@@ -22,6 +22,30 @@
       "revId": "00d0c52470a78cb87a9297b8c96541feddd170ec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ef5f0844_b034fac6",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2419,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2020-01-27T23:12:00Z",
+      "side": 0,
+      "message": "There should be no change since ContextImpl#createConfigurationContext uses the display the context is associated with to create the resources object.",
+      "parentUuid": "ab835cc7_92f86944",
+      "range": {
+        "startLine": 2417,
+        "startChar": 0,
+        "endLine": 2419,
+        "endChar": 34
+      },
+      "revId": "00d0c52470a78cb87a9297b8c96541feddd170ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
