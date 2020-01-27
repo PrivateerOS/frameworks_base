@@ -22,6 +22,30 @@
       "revId": "5d01693fececcc47257001edda2ffcfbd827c4b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3caa51b2_89ca6b2c",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 4566,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-27T07:36:22Z",
+      "side": 1,
+      "message": "There is one diff: calling directly AudioSystem.getDevicesForStream or calling internal getDevicesForStream that will use observeDevicesForStream_syncVSS on VolumeStreamState object and on all aliased streams. The only \"side\" effect would be to broadcast intent EXTRA_VOLUME_STREAM_DEVICES / EXTRA_PREV_VOLUME_STREAM_DEVICES. \nSo, I guess it is acceptable to use the internal getDevicesForStream method.",
+      "parentUuid": "d93e2c9a_fec9543c",
+      "range": {
+        "startLine": 4539,
+        "startChar": 12,
+        "endLine": 4566,
+        "endChar": 26
+      },
+      "revId": "5d01693fececcc47257001edda2ffcfbd827c4b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
