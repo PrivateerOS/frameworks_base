@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "769a3f16_7bcc85ba",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 46
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-28T19:26:07Z",
+      "side": 1,
+      "message": "nit: Constants representing unknown/none, iow, default state can start with 0. My previous comment for not starting TYPE_VPN_SERVICE with 0 still holds (since it is probably not right to assume VPN to be a VpnService type by default), but is no longer applicable here.",
+      "range": {
+        "startLine": 54,
+        "startChar": 44,
+        "endLine": 54,
+        "endChar": 46
+      },
+      "revId": "c6ea3dc9b38aa17d1b33ce9dfe89b26b04ecda97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8df9de91_2641b88d",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 46
+      },
+      "lineNbr": 688,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-28T19:26:07Z",
+      "side": 1,
+      "message": "vpnType",
+      "range": {
+        "startLine": 688,
+        "startChar": 14,
+        "endLine": 688,
+        "endChar": 27
+      },
+      "revId": "c6ea3dc9b38aa17d1b33ce9dfe89b26b04ecda97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d01c8718_c361d93a",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 46
+      },
+      "lineNbr": 820,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-28T19:26:07Z",
+      "side": 1,
+      "message": "wtf?",
+      "range": {
+        "startLine": 820,
+        "startChar": 20,
+        "endLine": 820,
+        "endChar": 21
+      },
+      "revId": "c6ea3dc9b38aa17d1b33ce9dfe89b26b04ecda97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
