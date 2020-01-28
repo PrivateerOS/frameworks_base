@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fbaec740_c0572d1e",
+        "filename": "services/core/java/com/android/server/om/OverlayManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 595,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2020-01-28T15:53:50Z",
+      "side": 1,
+      "message": "Should be part of a separate commit.",
+      "revId": "640cb3ba649bba34c3f5fd30b20538fde9921849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e186db2_ff16f238",
+        "filename": "services/core/java/com/android/server/om/OverlayManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 808,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2020-01-28T15:53:50Z",
+      "side": 1,
+      "message": "Important FIXME!",
+      "revId": "640cb3ba649bba34c3f5fd30b20538fde9921849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f86cff6a_f8a5986d",
+        "filename": "services/core/java/com/android/server/om/OverlayManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2020-01-28T15:53:50Z",
+      "side": 1,
+      "message": "The rest of this method should be broken into a `persist and inform everybody of results` method, where persistence is asynchronous and upon its completion the whole routine with pm and am is invoked.",
+      "revId": "640cb3ba649bba34c3f5fd30b20538fde9921849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f8489be_10cb0d56",
+        "filename": "services/core/java/com/android/server/om/OverlayManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 831,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2020-01-28T15:53:50Z",
+      "side": 1,
+      "message": "This is beautiful, I love streams, but the following uses less lines and is slightly more efficient (less allocations and less risk of autoboxing when moving user id to key of map):\n\n  updatedTargets \u003d new SparseArray\u003cList\u003cString\u003e\u003e();\n  for (r: results) {\n    if (!r.isOk() || !r.hasValue()) continue;\n    int uid \u003d r.getUserId();\n    if (updatedTargets.get(uid) \u003d\u003d null) {\n      updatedTargets.put(uid), new List\u003cString\u003e())\n    }\n    updatedTargets.get(uid).add(r.getTargetPackageName());\n  }",
+      "revId": "640cb3ba649bba34c3f5fd30b20538fde9921849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7eb3173e_7be6b740",
+        "filename": "services/core/java/com/android/server/om/OverlayManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 844,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2020-01-28T15:53:50Z",
+      "side": 1,
+      "message": "Hm, this routine looks like it could be folded into creation of updatedTargets (as seems like a one pass kind of operation), so the above would become:\n\n  updatedTargets \u003d new SparseArray\u003cSet\u003cString\u003e\u003e();\n  for (r: results) {\n    if (!r.isOk() || !r.hasValue()) continue;\n    int uid \u003d r.getUserId();\n    if (updatedTargets.get(uid) \u003d\u003d null) {\n      updatedTargets.put(uid), new Set\u003cString\u003e())\n    }\n    if (\"android\".equals(r.getTargetPackageName())) {\n      updatedTargets.get(uid).addAll(pm.getTargetPackageNames(uid));\n    } else {\n       updatedTargets.get(uid).add(r.getTargetPackageName());\n    }\n    final List\u003cString\u003e fwkOverlayPackageNames \u003d mImpl.getEnabled...\n    for (String t: updatedTargets.get(uid)) {\n      // etc. (calls to pm.setEnabledOverlayPackages...)\n    }\n  }\nOnly I\u0027m not sure how bad it would be to invoke pm.setX methods on different uid:s intermittently.",
+      "revId": "640cb3ba649bba34c3f5fd30b20538fde9921849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ed4a5d88_1734a4c8",
+        "filename": "services/core/java/com/android/server/om/OverlayManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 869,
+      "author": {
+        "id": 1010077
+      },
+      "writtenOn": "2020-01-28T15:53:50Z",
+      "side": 1,
+      "message": "Apropos the above, I guess this should be left out of the `updateTargets loop` above due to potential racing conditions between pm and am. (Iterating over SparseArray below would make no difference.)",
+      "revId": "640cb3ba649bba34c3f5fd30b20538fde9921849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
