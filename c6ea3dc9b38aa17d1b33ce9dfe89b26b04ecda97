@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e2d3a642_7a12ecc6",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 46
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-28T20:45:43Z",
+      "side": 1,
+      "message": "Yep. This was intentional; I\u0027m noticing the platform likes to use -1 as a \"INVALID\" or \"NONE\" value (eg AppOpsManager), so following that convention\n\nhttps://osscs.corp.google.com/android/platform/superproject/+/master:frameworks/base/core/java/android/app/AppOpsManager.java;bpv\u003d1;bpt\u003d1;l\u003d578?q\u003dappopsmanager\u0026ss\u003dandroid%2Fplatform%2Fsuperproject",
+      "parentUuid": "769a3f16_7bcc85ba",
+      "range": {
+        "startLine": 54,
+        "startChar": 44,
+        "endLine": 54,
+        "endChar": 46
+      },
+      "revId": "c6ea3dc9b38aa17d1b33ce9dfe89b26b04ecda97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8df9de91_2641b88d",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 46
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "6fd0252b_ac5e2770",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 46
+      },
+      "lineNbr": 688,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-28T20:45:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8df9de91_2641b88d",
+      "range": {
+        "startLine": 688,
+        "startChar": 14,
+        "endLine": 688,
+        "endChar": 27
+      },
+      "revId": "c6ea3dc9b38aa17d1b33ce9dfe89b26b04ecda97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d01c8718_c361d93a",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 46
@@ -68,6 +116,30 @@
       "revId": "c6ea3dc9b38aa17d1b33ce9dfe89b26b04ecda97",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc0c7943_d7d8b1fb",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 46
+      },
+      "lineNbr": 820,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-28T20:45:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d01c8718_c361d93a",
+      "range": {
+        "startLine": 820,
+        "startChar": 20,
+        "endLine": 820,
+        "endChar": 21
+      },
+      "revId": "c6ea3dc9b38aa17d1b33ce9dfe89b26b04ecda97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
