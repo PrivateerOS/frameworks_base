@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "961cb255_0e3511bc",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2403,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2020-01-29T21:58:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b2ef4d21_bf49f5db",
+      "revId": "026819b2f9c65921f28de51abefb6fa42230e9da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "965cdca3_4b9db999",
         "filename": "telephony/java/android/telephony/SubscriptionManager.java",
         "patchSetId": 1
@@ -39,6 +57,30 @@
       "revId": "026819b2f9c65921f28de51abefb6fa42230e9da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b598c6fa_c092eb8b",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2404,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2020-01-29T21:58:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "965cdca3_4b9db999",
+      "range": {
+        "startLine": 2404,
+        "startChar": 8,
+        "endLine": 2404,
+        "endChar": 32
+      },
+      "revId": "026819b2f9c65921f28de51abefb6fa42230e9da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
