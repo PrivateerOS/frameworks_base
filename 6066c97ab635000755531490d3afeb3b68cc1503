@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "521a6a91_ad39f15e",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 4530,
+      "author": {
+        "id": 1002682
+      },
+      "writtenOn": "2020-01-29T17:57:56Z",
+      "side": 1,
+      "message": "let me upstream the new \"List\u003cAudioDeviceAddress\u003e getDevicesForAttributes(@NonNull AudioAttributes attributes)\" method",
+      "range": {
+        "startLine": 4529,
+        "startChar": 8,
+        "endLine": 4530,
+        "endChar": 80
+      },
+      "revId": "6066c97ab635000755531490d3afeb3b68cc1503",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
