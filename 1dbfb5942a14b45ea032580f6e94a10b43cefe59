@@ -88,6 +88,29 @@
     },
     {
       "key": {
+        "uuid": "685b5b45_e22ac785",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2020-01-29T07:53:53Z",
+      "side": 1,
+      "message": "Instead of adding a separate binder call, could we set the transport type when we call setResolverConfiguration()?\n\nSee my other comment here:\nhttps://android-review.googlesource.com/c/platform/packages/modules/DnsResolver/+/1190656/11/binder/android/net/IDnsResolver.aidl#199",
+      "range": {
+        "startLine": 394,
+        "startChar": 12,
+        "endLine": 394,
+        "endChar": 66
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6f73a345_df82bca6",
         "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
         "patchSetId": 5
