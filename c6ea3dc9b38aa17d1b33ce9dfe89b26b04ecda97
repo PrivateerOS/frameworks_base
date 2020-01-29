@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "295fa5fd_2dfd6261",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 46
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-29T08:04:54Z",
+      "side": 1,
+      "message": "Thanks for pointing that out though.",
+      "parentUuid": "e2d3a642_7a12ecc6",
+      "range": {
+        "startLine": 54,
+        "startChar": 44,
+        "endLine": 54,
+        "endChar": 46
+      },
+      "revId": "c6ea3dc9b38aa17d1b33ce9dfe89b26b04ecda97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8df9de91_2641b88d",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 46
