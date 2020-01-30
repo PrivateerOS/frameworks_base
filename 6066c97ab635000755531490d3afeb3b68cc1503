@@ -22,6 +22,30 @@
       "revId": "6066c97ab635000755531490d3afeb3b68cc1503",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4fa2e212_4a40c992",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 4530,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-01-30T12:15:40Z",
+      "side": 1,
+      "message": "Great, good to hear that! It will help us for our CarAudioService, to set preferred device, and  so on...",
+      "parentUuid": "521a6a91_ad39f15e",
+      "range": {
+        "startLine": 4529,
+        "startChar": 8,
+        "endLine": 4530,
+        "endChar": 80
+      },
+      "revId": "6066c97ab635000755531490d3afeb3b68cc1503",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
