@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "31eac6b6_1a860b70",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 48
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-31T02:03:52Z",
+      "side": 1,
+      "message": "I don\u0027t think it\u0027s dummy. It represents \"no VPN\", or a VPN with type \"inexistent\". In both cases it makes sense that it\u0027s used to revoke permissions I guess, so I don\u0027t think we need to call that out.\nThis can also be used as a sentinel, which makes sense, and also makes in not dummy.",
+      "range": {
+        "startLine": 53,
+        "startChar": 8,
+        "endLine": 53,
+        "endChar": 13
+      },
+      "revId": "b4afadd385077bea876ee633d6ca522c4b5fbe6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "556ac42e_bbb4ff53",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 48
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-31T02:03:52Z",
+      "side": 1,
+      "message": "Nit : Because the null val is now TYPE_VPN_NONE (which I like), this should probably be TYPE_VPN_PLATFORM",
+      "range": {
+        "startLine": 58,
+        "startChar": 28,
+        "endLine": 58,
+        "endChar": 45
+      },
+      "revId": "b4afadd385077bea876ee633d6ca522c4b5fbe6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

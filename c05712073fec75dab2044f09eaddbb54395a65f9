@@ -261,6 +261,30 @@
     },
     {
       "key": {
+        "uuid": "964776e4_d5d9a2f1",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 795,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-31T02:03:52Z",
+      "side": 1,
+      "message": "Yes, with TYPE_NONE vpnType is fine (though I also don\u0027t mind authorizationType or just authType). VPN_IGNORE made it fairly unclear I think.",
+      "parentUuid": "0ce8d98e_d996a8a0",
+      "range": {
+        "startLine": 795,
+        "startChar": 76,
+        "endLine": 795,
+        "endChar": 93
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "989ebe48_6a63cac9",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 44

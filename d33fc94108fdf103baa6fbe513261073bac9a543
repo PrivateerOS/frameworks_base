@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c7f14905_2a0cf340",
+        "filename": "packages/VpnDialogs/AndroidManifest.xml",
+        "patchSetId": 52
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-31T02:03:52Z",
+      "side": 1,
+      "message": "I don\u0027t understand the differences betweet this and the above (which IIUC is the one for vpn service). In particular, how can you receive the intent if you don\u0027t have the filter like above ? Also wdo we need permission\u003d\"NETWORK_SETTINGS\" like below ?\n\nI feel I am missing something because I\u0027d expect the vpn service dialog to also have noHistory and excludeFromRecents and all. Is it because the class inherits ? I didn\u0027t think this worked.",
+      "range": {
+        "startLine": 42,
+        "startChar": 10,
+        "endLine": 42,
+        "endChar": 18
+      },
+      "revId": "d33fc94108fdf103baa6fbe513261073bac9a543",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "49e5357b_a2770887",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 52
+      },
+      "lineNbr": 824,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-31T02:03:52Z",
+      "side": 1,
+      "message": "What\u0027s wrong with calling setPackageAuthorization for both ops with false if you want to clear it ? It seems to make this code needlessly complex, and IIRC it\u0027s the only use of VPN_TYPE_NONE in the entire code.\n\nDo understand that the behavior is fairly peculiar. There are six combinations of calls and they don\u0027t behave consistently.\nfalse, PLATFORM → revoke PLATFORM_VPN (code path never used)\nfalse, SERVICE → revoke VPN (code path never used)\nfalse, NONE → revoke both\ntrue, PLATFORM → grant PLATFORM_VPN\ntrue, SERVICE → grant VPN\ntrue, NONE → no-op and wtf (code path never used)\n\nI think either you should remove NONE and have the \"revoke both\" codepath go through two calls, or alternatively remove the boolean and say that\n\nsetPackageAuthorization(PLATFORM) → grants PLATFORM\nsetPackageAuthorization(SERVICE) → grants VPN\nsetPackageAuthorization(NONE) → revokes both\n\n...which is a change from today but also looks fine as a contract I think.",
+      "range": {
+        "startLine": 821,
+        "startChar": 16,
+        "endLine": 824,
+        "endChar": 18
+      },
+      "revId": "d33fc94108fdf103baa6fbe513261073bac9a543",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32cc2544_d6e6f1b4",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 52
+      },
+      "lineNbr": 832,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-31T02:03:52Z",
+      "side": 1,
+      "message": "...or just return (though what you\u0027ve written is fine)",
+      "range": {
+        "startLine": 832,
+        "startChar": 16,
+        "endLine": 832,
+        "endChar": 40
+      },
+      "revId": "d33fc94108fdf103baa6fbe513261073bac9a543",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4a93b268_33c172a4",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 52
+      },
+      "lineNbr": 861,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-31T02:03:52Z",
+      "side": 1,
+      "message": "...wait does this pass ? I don\u0027t think it should.\n\ni \u003d 0, both revoked, both called once, fine.\ni \u003d 1, both revoked once, SERVICE revoked once, 2 for SERVICE is fine but 1 should fail for PLATFORM.\ni \u003d 2, both revoked twice, it should fail for both saying that expected \u003d 3 and actual \u003d 2",
+      "range": {
+        "startLine": 861,
+        "startChar": 34,
+        "endLine": 861,
+        "endChar": 39
+      },
+      "revId": "d33fc94108fdf103baa6fbe513261073bac9a543",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
