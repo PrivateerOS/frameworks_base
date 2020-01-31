@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9469b777_a1c39d94",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 48
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-31T05:50:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "31eac6b6_1a860b70",
+      "range": {
+        "startLine": 53,
+        "startChar": 8,
+        "endLine": 53,
+        "endChar": 13
+      },
+      "revId": "b4afadd385077bea876ee633d6ca522c4b5fbe6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "556ac42e_bbb4ff53",
         "filename": "core/java/android/net/VpnManager.java",
         "patchSetId": 48
@@ -45,6 +69,30 @@
       "revId": "b4afadd385077bea876ee633d6ca522c4b5fbe6c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8a67a326_1d7dcb7d",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 48
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-31T05:50:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "556ac42e_bbb4ff53",
+      "range": {
+        "startLine": 58,
+        "startChar": 28,
+        "endLine": 58,
+        "endChar": 45
+      },
+      "revId": "b4afadd385077bea876ee633d6ca522c4b5fbe6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

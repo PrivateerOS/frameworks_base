@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "52fe8cf4_dd1dff52",
+        "filename": "packages/VpnDialogs/AndroidManifest.xml",
+        "patchSetId": 52
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-31T05:50:03Z",
+      "side": 1,
+      "message": "I can\u0027t say I understand this well enough to answer why this works, but having tested this on a device, it does work properly. Without (at least) the exported flag, this dialog would not be found, and cause an app crash.\n\nMy suspicion is that the ConfirmDialog is the \"main\" class, so even without additional flags, it automatically get exported. \n\nRegarding the NETWORK_SETTINGS, those are fired from Settings, whereas the two ConfirmDialog activities are created by apps.",
+      "parentUuid": "c7f14905_2a0cf340",
+      "range": {
+        "startLine": 42,
+        "startChar": 10,
+        "endLine": 42,
+        "endChar": 18
+      },
+      "revId": "d33fc94108fdf103baa6fbe513261073bac9a543",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "49e5357b_a2770887",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 52
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "1761868a_f2ae4748",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 52
+      },
+      "lineNbr": 824,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-31T05:50:03Z",
+      "side": 1,
+      "message": "Done. changing to remove the authorized boolean.",
+      "parentUuid": "49e5357b_a2770887",
+      "range": {
+        "startLine": 821,
+        "startChar": 16,
+        "endLine": 824,
+        "endChar": 18
+      },
+      "revId": "d33fc94108fdf103baa6fbe513261073bac9a543",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "32cc2544_d6e6f1b4",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 52
@@ -59,6 +107,30 @@
       "writtenOn": "2020-01-31T02:03:52Z",
       "side": 1,
       "message": "...or just return (though what you\u0027ve written is fine)",
+      "range": {
+        "startLine": 832,
+        "startChar": 16,
+        "endLine": 832,
+        "endChar": 40
+      },
+      "revId": "d33fc94108fdf103baa6fbe513261073bac9a543",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2165d51e_b59a1028",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 52
+      },
+      "lineNbr": 832,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-31T05:50:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "32cc2544_d6e6f1b4",
       "range": {
         "startLine": 832,
         "startChar": 16,
@@ -91,6 +163,30 @@
       "revId": "d33fc94108fdf103baa6fbe513261073bac9a543",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d35f0732_4a4718ef",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 52
+      },
+      "lineNbr": 861,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-31T05:50:03Z",
+      "side": 1,
+      "message": "Removed all this code, since we changed setPackageAuthorization signature.\n\nPreviously, no matter what the type, it would revoke both (since there\u0027s no good way to ask the user which one they want to deactivate)",
+      "parentUuid": "4a93b268_33c172a4",
+      "range": {
+        "startLine": 861,
+        "startChar": 34,
+        "endLine": 861,
+        "endChar": 39
+      },
+      "revId": "d33fc94108fdf103baa6fbe513261073bac9a543",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

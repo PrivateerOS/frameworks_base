@@ -285,6 +285,30 @@
     },
     {
       "key": {
+        "uuid": "3789b2a2_02e80a09",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 44
+      },
+      "lineNbr": 795,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-31T05:50:03Z",
+      "side": 1,
+      "message": "Ack. Changed back to vpnType.",
+      "parentUuid": "964776e4_d5d9a2f1",
+      "range": {
+        "startLine": 795,
+        "startChar": 76,
+        "endLine": 795,
+        "endChar": 93
+      },
+      "revId": "c05712073fec75dab2044f09eaddbb54395a65f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "989ebe48_6a63cac9",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 44
