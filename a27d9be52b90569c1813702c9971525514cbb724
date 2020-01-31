@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b82afd88_e590b1e1",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 53
+      },
+      "lineNbr": 845,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-31T07:46:44Z",
+      "side": 1,
+      "message": "Let\u0027s clean this up (in a followup) with something like :\n\n  switch (vpnType) {\n    case TYPE_NONE:\n      appOpMgr.setMode(OP_ACTIVATE_PLATFORM_VPN, uid, packageName, MODE_IGNORED);\n      appOpMgr.setMode(OP_ACTIVATE_VPN, uid, packageName, MODE_IGNORED);\n      break;\n    case TYPE_PLATFORM:\n      appOpMgr.setMode(OP_ACTIVATE_PLATFORM_VPN, uid, packageName, MODE_ALLOWED);\n      break;\n    case TYPE_SERVICE:\n      appOpMgr.setMode(OP_ACTIVATE_VPN, uid, packageName, MODE_ALLOWED);\n      break;\n   }",
+      "range": {
+        "startLine": 839,
+        "startChar": 0,
+        "endLine": 845,
+        "endChar": 91
+      },
+      "revId": "a27d9be52b90569c1813702c9971525514cbb724",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
