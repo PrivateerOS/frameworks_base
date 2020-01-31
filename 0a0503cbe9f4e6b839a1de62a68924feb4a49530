@@ -45,6 +45,54 @@
       "revId": "0a0503cbe9f4e6b839a1de62a68924feb4a49530",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ca73cef4_12b53ff5",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-01-31T01:50:48Z",
+      "side": 1,
+      "message": "I agree. But not everybody reading the code knows this. There is also cts specifically testing whether mTimestamp is \u003c Long.MAX_VALUE. So I prefer still keeping it.",
+      "parentUuid": "fe6faa30_225cbaeb",
+      "range": {
+        "startLine": 86,
+        "startChar": 17,
+        "endLine": 86,
+        "endChar": 44
+      },
+      "revId": "0a0503cbe9f4e6b839a1de62a68924feb4a49530",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "44360b42_152b1572",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-01-31T01:50:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "981782cb_f366f914",
+      "range": {
+        "startLine": 86,
+        "startChar": 17,
+        "endLine": 86,
+        "endChar": 27
+      },
+      "revId": "0a0503cbe9f4e6b839a1de62a68924feb4a49530",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
