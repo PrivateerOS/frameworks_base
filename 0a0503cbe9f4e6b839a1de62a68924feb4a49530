@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "981782cb_f366f914",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1124543
+      },
+      "writtenOn": "2020-01-31T00:45:47Z",
+      "side": 1,
+      "message": "Give the base in the variable name: mTimestampNanos. Then personally I don\u0027t think we need to even have a comment here.",
+      "range": {
+        "startLine": 86,
+        "startChar": 17,
+        "endLine": 86,
+        "endChar": 27
+      },
+      "revId": "0a0503cbe9f4e6b839a1de62a68924feb4a49530",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fe6faa30_225cbaeb",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1124543
+      },
+      "writtenOn": "2020-01-31T00:45:47Z",
+      "side": 1,
+      "message": "This is always initialized by the constructor, we shouldn\u0027t need to default-init.",
+      "range": {
+        "startLine": 86,
+        "startChar": 17,
+        "endLine": 86,
+        "endChar": 44
+      },
+      "revId": "0a0503cbe9f4e6b839a1de62a68924feb4a49530",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
