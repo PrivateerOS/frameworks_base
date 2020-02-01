@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1a3dfaad_93688331",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1291102
+      },
+      "writtenOn": "2020-02-01T02:39:05Z",
+      "side": 1,
+      "message": "Maybe provide some insights about the structure of the data?",
+      "range": {
+        "startLine": 27,
+        "startChar": 3,
+        "endLine": 27,
+        "endChar": 27
+      },
+      "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "46001b43_8a416f7e",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1291102
+      },
+      "writtenOn": "2020-02-01T02:39:05Z",
+      "side": 1,
+      "message": "s/FRESHNESS/FRESHNESS_MS",
+      "range": {
+        "startLine": 30,
+        "startChar": 30,
+        "endLine": 30,
+        "endChar": 39
+      },
+      "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "39bbd29a_3344f528",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1291102
+      },
+      "writtenOn": "2020-02-01T02:39:05Z",
+      "side": 1,
+      "message": "Some comments about what the array holds?",
+      "range": {
+        "startLine": 68,
+        "startChar": 4,
+        "endLine": 68,
+        "endChar": 47
+      },
+      "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0aac571b_2b34468b",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1291102
+      },
+      "writtenOn": "2020-02-01T02:39:05Z",
+      "side": 1,
+      "message": "Is it by design that if it fails the first time, it will always fail? Cuz the original one tolerates 5 errors max.",
+      "range": {
+        "startLine": 86,
+        "startChar": 12,
+        "endLine": 86,
+        "endChar": 23
+      },
+      "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3df875fb_8e014eb3",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidTimeReader.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1291102
+      },
+      "writtenOn": "2020-02-01T02:39:05Z",
+      "side": 1,
+      "message": "why doing it twice?",
+      "range": {
+        "startLine": 86,
+        "startChar": 12,
+        "endLine": 93,
+        "endChar": 13
+      },
+      "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
