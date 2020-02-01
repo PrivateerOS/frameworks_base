@@ -48,6 +48,29 @@
     },
     {
       "key": {
+        "uuid": "8c304499_6fc4bc7b",
+        "filename": "services/core/java/com/android/server/audio/RecordingActivityMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2020-02-01T02:05:24Z",
+      "side": 1,
+      "message": "I don\u0027t think this is the correct place to do a release. Start / stop can happen multiple times for the same client. We probably need to do a release after receiving RECORD_CONFIG_EVENT_RELEASE.",
+      "range": {
+        "startLine": 420,
+        "startChar": 20,
+        "endLine": 422,
+        "endChar": 42
+      },
+      "revId": "9d97e909b7a525c6fa743e5f00bb725c3eded941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5b1b1f1a_7370c5ee",
         "filename": "services/core/java/com/android/server/audio/RecordingActivityMonitor.java",
         "patchSetId": 2
