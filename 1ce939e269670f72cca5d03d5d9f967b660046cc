@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2e649745_47f187a6",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2020-02-04T05:51:43Z",
+      "side": 1,
+      "message": "I think we should just use milliseconds when building it.",
+      "range": {
+        "startLine": 185,
+        "startChar": 15,
+        "endLine": 185,
+        "endChar": 36
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
