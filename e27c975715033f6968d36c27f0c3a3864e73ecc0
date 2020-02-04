@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "85578b7d_269f6b0a",
+        "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/PipToHomeTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2020-02-04T15:44:24Z",
+      "side": 1,
+      "message": "remove?",
+      "range": {
+        "startLine": 47,
+        "startChar": 0,
+        "endLine": 47,
+        "endChar": 74
+      },
+      "revId": "e27c975715033f6968d36c27f0c3a3864e73ecc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "09f29ac5_33a6abb5",
+        "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/PipToHomeTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2020-02-04T15:44:24Z",
+      "side": 1,
+      "message": "remove?",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 51
+      },
+      "revId": "e27c975715033f6968d36c27f0c3a3864e73ecc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d295c499_5b0d3b06",
+        "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/PipToHomeTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2020-02-04T15:44:24Z",
+      "side": 1,
+      "message": "remove?",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 56,
+        "endChar": 84
+      },
+      "revId": "e27c975715033f6968d36c27f0c3a3864e73ecc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
