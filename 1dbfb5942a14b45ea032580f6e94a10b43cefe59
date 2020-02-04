@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "cc0ebb92_7192024d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-04T13:40:16Z",
+      "side": 1,
+      "message": "Transport type is for experiment flag use.\nI think I should remove the description here. As you said we know  resolver doesn\u0027t know such information.\nI add a simple description that is \" Add transport types to a given network.\"",
+      "parentUuid": "47ac59c6_e8b78810",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c679201e_bba3ecbf",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -332,6 +356,30 @@
       "side": 1,
       "message": "Do we have enough debug information if this function calls failed?\ne.g. sets with int values with -1 in the array, or invalid netId\nOr we don\u0027t care about it?",
       "parentUuid": "fe747c68_8ac26ae4",
+      "range": {
+        "startLine": 396,
+        "startChar": 60,
+        "endLine": 396,
+        "endChar": 63
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f1933877_e6390163",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-04T13:40:16Z",
+      "side": 1,
+      "message": "we don\u0027t care about it.",
+      "parentUuid": "4f21b4c5_f4cc290e",
       "range": {
         "startLine": 396,
         "startChar": 60,
