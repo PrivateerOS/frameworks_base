@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "52243961_ef658082",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 53
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-02-04T10:50:16Z",
+      "side": 1,
+      "message": "Merged-In: Ia6f36207d43c3748f938430c2780dcf29e5623f3",
+      "range": {
+        "startLine": 19,
+        "startChar": 11,
+        "endLine": 19,
+        "endChar": 52
+      },
+      "revId": "a27d9be52b90569c1813702c9971525514cbb724",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b82afd88_e590b1e1",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 53
