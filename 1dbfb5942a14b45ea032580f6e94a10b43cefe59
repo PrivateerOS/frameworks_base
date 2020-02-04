@@ -249,6 +249,30 @@
     },
     {
       "key": {
+        "uuid": "36e0c6a7_b75743f5",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-04T10:23:37Z",
+      "side": 1,
+      "message": "Yes, an alternative way is add new parameter in\n setDnsConfigurationForNetwork(netId, newLp, isDefaultNetwork).\nIf so, we\u0027ll need to change the signature of it\u0027s caller:\n -updateDnses(newLp, oldLp, int netId)\n +updateDnses(newLp, oldLp, int netId, newNc, oldNc)\n\nAnd, the current callers of updateDnses are:\n updateLinkProperties\n updatePrivateDns\n handleFreshlyValidatedNetwork\nIf we add new parameter for it, then in \n updateCapabilities, we may call updateDnses(nai.linkProperties, null, nai.network.netId, newNc, oldNc);\n From others, we\u0027ll need to call updateDnses(x, y, z, nai.networkCapabilites, null);\n\nThus I think it is not better then current solution.",
+      "parentUuid": "8d097426_bd84eebd",
+      "range": {
+        "startLine": 394,
+        "startChar": 12,
+        "endLine": 394,
+        "endChar": 66
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6f73a345_df82bca6",
         "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
         "patchSetId": 5
@@ -284,6 +308,30 @@
       "side": 1,
       "message": "We just want to know setTransportTypes is work fine or not.",
       "parentUuid": "6f73a345_df82bca6",
+      "range": {
+        "startLine": 396,
+        "startChar": 60,
+        "endLine": 396,
+        "endChar": 63
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4f21b4c5_f4cc290e",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-04T10:23:37Z",
+      "side": 1,
+      "message": "Do we have enough debug information if this function calls failed?\ne.g. sets with int values with -1 in the array, or invalid netId\nOr we don\u0027t care about it?",
+      "parentUuid": "fe747c68_8ac26ae4",
       "range": {
         "startLine": 396,
         "startChar": 60,
