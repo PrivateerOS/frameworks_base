@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "47ac59c6_e8b78810",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-04T09:40:01Z",
+      "side": 1,
+      "message": "Not done?\nI mean we all know about resolver doesn\u0027t know such information.\nSo describe that in here is not very useful.\nWhat we don\u0027t know here is why/how you are going to use this information in resolver.",
+      "parentUuid": "797a171d_cb5a7893",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c679201e_bba3ecbf",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5

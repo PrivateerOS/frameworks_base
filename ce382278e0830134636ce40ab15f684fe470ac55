@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1669a717_730985f3",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 5995,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-04T09:40:01Z",
+      "side": 1,
+      "message": "IIUC we only need to call this whenever transport types changes.\nmaybe we want to compare them?",
+      "range": {
+        "startLine": 5995,
+        "startChar": 20,
+        "endLine": 5995,
+        "endChar": 43
+      },
+      "revId": "ce382278e0830134636ce40ab15f684fe470ac55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b31c25ad_38aa4af6",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 5835,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-04T09:40:01Z",
+      "side": 1,
+      "message": "Given that transport type should be set once after connect in this case.\nIIUC this should be only once if we make the design correct.",
+      "range": {
+        "startLine": 5835,
+        "startChar": 39,
+        "endLine": 5835,
+        "endChar": 40
+      },
+      "revId": "ce382278e0830134636ce40ab15f684fe470ac55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5e2b35a_e22e7fe2",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 5835,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-04T09:40:01Z",
+      "side": 1,
+      "message": "setTransportTypesForNet?",
+      "range": {
+        "startLine": 5835,
+        "startChar": 43,
+        "endLine": 5835,
+        "endChar": 60
+      },
+      "revId": "ce382278e0830134636ce40ab15f684fe470ac55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
