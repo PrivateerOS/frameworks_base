@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "06e69025_f7b7d271",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-02-04T18:31:42Z",
+      "side": 1,
+      "message": "Should be able to remove this lint suppression since you\u0027re using Millis now.",
+      "range": {
+        "startLine": 183,
+        "startChar": 19,
+        "endLine": 183,
+        "endChar": 34
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fce67f22_3a19b1eb",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-02-04T18:31:42Z",
+      "side": 1,
+      "message": "Add @ElapsedRealtimeLong annotation",
+      "range": {
+        "startLine": 184,
+        "startChar": 8,
+        "endLine": 184,
+        "endChar": 12
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2e649745_47f187a6",
         "filename": "telephony/java/android/telephony/CellInfo.java",
         "patchSetId": 5
@@ -18,6 +64,75 @@
         "startChar": 15,
         "endLine": 185,
         "endChar": 36
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8f37e474_9155a946",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-02-04T18:31:42Z",
+      "side": 1,
+      "message": "How about:\n@return timestamp for this {@link SignalStrength}.  Set when \u003cinsert when its set\u003e.  Can be used to compare the recency of {@link SignalStrength} instances.",
+      "range": {
+        "startLine": 342,
+        "startChar": 7,
+        "endLine": 342,
+        "endChar": 58
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9815b0ef_0c9738fa",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-02-04T18:31:42Z",
+      "side": 1,
+      "message": "Shouldn\u0027t need suppress lint.",
+      "range": {
+        "startLine": 344,
+        "startChar": 19,
+        "endLine": 344,
+        "endChar": 36
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0d264df0_2f7915e8",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-02-04T18:31:42Z",
+      "side": 1,
+      "message": "add @ElapsedRealtimeLong annotation",
+      "range": {
+        "startLine": 345,
+        "startChar": 8,
+        "endLine": 345,
+        "endChar": 15
       },
       "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
