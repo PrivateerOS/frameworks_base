@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "797a171d_cb5a7893",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-04T09:19:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ca5447dd_36296dcb",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c679201e_bba3ecbf",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "6f63f02c_3532eee5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-04T09:19:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c679201e_bba3ecbf",
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e6d39757_3174af1a",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 5
@@ -53,6 +95,30 @@
       "writtenOn": "2020-01-21T10:51:46Z",
       "side": 1,
       "message": "1. IIUC this should be inside updateCapabilities()\n  because transport type is not relevant to whether the network is default or not.\n\n2. question: Is this info needed by Netd in future?\nIf that is possible, is the information can be shared with netd?\nOtherwise we might need to issue the same command to netd in future.\nThat would looks redundant to me.",
+      "range": {
+        "startLine": 6108,
+        "startChar": 20,
+        "endLine": 6108,
+        "endChar": 43
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1db231d2_78dbf3b8",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 6108,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-04T09:19:15Z",
+      "side": 1,
+      "message": "Thanks for advise.\nRemoving setTransportTypesForNet() from makeDefault() funtion.\nWe use setTransportTypesForNet() in updateCapabilities() that will update transport types for each network if there is capability change. Becuase we call setTransportTypesForNet() here and each transport type in resolver will be update.",
+      "parentUuid": "e6d39757_3174af1a",
       "range": {
         "startLine": 6108,
         "startChar": 20,
@@ -88,6 +154,30 @@
     },
     {
       "key": {
+        "uuid": "8abb780d_aa681a0b",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 390,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-04T09:19:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9a3afda1_a80c2892",
+      "range": {
+        "startLine": 390,
+        "startChar": 7,
+        "endLine": 390,
+        "endChar": 11
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "685b5b45_e22ac785",
         "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
         "patchSetId": 5
@@ -99,6 +189,30 @@
       "writtenOn": "2020-01-29T07:53:53Z",
       "side": 1,
       "message": "Instead of adding a separate binder call, could we set the transport type when we call setResolverConfiguration()?\n\nSee my other comment here:\nhttps://android-review.googlesource.com/c/platform/packages/modules/DnsResolver/+/1190656/11/binder/android/net/IDnsResolver.aidl#199",
+      "range": {
+        "startLine": 394,
+        "startChar": 12,
+        "endLine": 394,
+        "endChar": 66
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8d097426_bd84eebd",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-04T09:19:15Z",
+      "side": 1,
+      "message": "After discussing with Junyu, it seems we can\u0027t  add the transport type to setResolverConfiguration() becuase we can\u0027t get the transport type from LinkProperties. Transport type is in NetworkCapabilities.\nWe use another way that adding transporttypes to NetConfig and setTransportTypes().\nWhen updateCapabilities() is called, it calls setTransportTypesForNet() to update the transport type for the specific network.",
+      "parentUuid": "685b5b45_e22ac785",
       "range": {
         "startLine": 394,
         "startChar": 12,
@@ -134,6 +248,30 @@
     },
     {
       "key": {
+        "uuid": "fe747c68_8ac26ae4",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-04T09:19:15Z",
+      "side": 1,
+      "message": "We just want to know setTransportTypes is work fine or not.",
+      "parentUuid": "6f73a345_df82bca6",
+      "range": {
+        "startLine": 396,
+        "startChar": 60,
+        "endLine": 396,
+        "endChar": 63
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "07e36a88_6f2fb7ef",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 5
@@ -154,6 +292,30 @@
       "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "74e474d9_ecec51cc",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 5756,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-04T09:19:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "07e36a88_6f2fb7ef",
+      "range": {
+        "startLine": 5756,
+        "startChar": 8,
+        "endLine": 5756,
+        "endChar": 83
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
