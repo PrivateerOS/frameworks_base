@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1c0a7ee1_9f6d4771",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-02-04T21:22:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "06e69025_f7b7d271",
+      "range": {
+        "startLine": 183,
+        "startChar": 19,
+        "endLine": 183,
+        "endChar": 34
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fce67f22_3a19b1eb",
         "filename": "telephony/java/android/telephony/CellInfo.java",
         "patchSetId": 5
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "cb302101_d0565e0a",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-02-04T21:22:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fce67f22_3a19b1eb",
+      "range": {
+        "startLine": 184,
+        "startChar": 8,
+        "endLine": 184,
+        "endChar": 12
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2e649745_47f187a6",
         "filename": "telephony/java/android/telephony/CellInfo.java",
         "patchSetId": 5
@@ -59,6 +107,30 @@
       "writtenOn": "2020-02-04T05:51:43Z",
       "side": 1,
       "message": "I think we should just use milliseconds when building it.",
+      "range": {
+        "startLine": 185,
+        "startChar": 15,
+        "endLine": 185,
+        "endChar": 36
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "24150241_5caabee9",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-02-04T21:22:01Z",
+      "side": 1,
+      "message": "Per offline discussion, Jack has agreed to keep it. Reason: If we use millisecond parameter, we need to add a new parameter throughout the Cellinfo and the class that sets the timestamp.",
+      "parentUuid": "2e649745_47f187a6",
       "range": {
         "startLine": 185,
         "startChar": 15,
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "7cead0ae_47665473",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-02-04T21:22:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8f37e474_9155a946",
+      "range": {
+        "startLine": 342,
+        "startChar": 7,
+        "endLine": 342,
+        "endChar": 58
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9815b0ef_0c9738fa",
         "filename": "telephony/java/android/telephony/SignalStrength.java",
         "patchSetId": 5
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "e85e0299_a84315f9",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-02-04T21:22:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9815b0ef_0c9738fa",
+      "range": {
+        "startLine": 344,
+        "startChar": 19,
+        "endLine": 344,
+        "endChar": 36
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0d264df0_2f7915e8",
         "filename": "telephony/java/android/telephony/SignalStrength.java",
         "patchSetId": 5
@@ -137,6 +257,30 @@
       "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "056bcbdd_e18e9083",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-02-04T21:22:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0d264df0_2f7915e8",
+      "range": {
+        "startLine": 345,
+        "startChar": 8,
+        "endLine": 345,
+        "endChar": 15
+      },
+      "revId": "1ce939e269670f72cca5d03d5d9f967b660046cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
