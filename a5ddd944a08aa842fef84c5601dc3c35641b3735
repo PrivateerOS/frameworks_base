@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dbbd6340_8cc69008",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-05T12:17:32Z",
+      "side": 1,
+      "message": "Is that possible to explain more why we need this? IIUC, power saving mode will not impact tethering. Why do we need to provide an extra notification since user should able to know both power saving mode on and tethering on from other system UI. Is this neccessary?",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 10
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8d3f7db7_7e583267",
+        "filename": "packages/Tethering/res/values/config.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-05T12:17:32Z",
+      "side": 1,
+      "message": "Nit: similar comment as what Jean\u0027s comment in TNU01.",
+      "range": {
+        "startLine": 174,
+        "startChar": 59,
+        "endLine": 174,
+        "endChar": 68
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a1d30ed0_504c1467",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 696,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-05T12:17:32Z",
+      "side": 1,
+      "message": "Nit: This may able to put in the Constructor to get it once only.",
+      "range": {
+        "startLine": 695,
+        "startChar": 16,
+        "endLine": 696,
+        "endChar": 88
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5b1dd51_2fff90c5",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1411,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-05T12:17:32Z",
+      "side": 1,
+      "message": "Nit: Initial as false a setUp()",
+      "range": {
+        "startLine": 1411,
+        "startChar": 8,
+        "endLine": 1411,
+        "endChar": 70
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "306ca724_ef2c2981",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1414,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-05T12:17:32Z",
+      "side": 1,
+      "message": "Will it flaky in cuttlefish because it\u0027s slow?",
+      "range": {
+        "startLine": 1413,
+        "startChar": 8,
+        "endLine": 1414,
+        "endChar": 85
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "562bfec5_5d4b1f17",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1418,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-05T12:17:32Z",
+      "side": 1,
+      "message": "Nit: maybe reset first to have a clean verify\n\nActually, should it reset first and verify never trigger onPowerSavingChanged?",
+      "range": {
+        "startLine": 1418,
+        "startChar": 15,
+        "endLine": 1418,
+        "endChar": 35
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
