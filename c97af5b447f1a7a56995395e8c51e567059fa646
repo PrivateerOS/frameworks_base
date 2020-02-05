@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9139015b_35c08c1b",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 6526,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T03:08:43Z",
+      "side": 1,
+      "message": "question: Is this still true after applying B04?\nIf not, what behavior is expected based on B04?\nI\u0027m wondering why we are relying on this assumption instead of assigning current satisfier to currentNetwork if there is no reassignment.",
+      "range": {
+        "startLine": 6526,
+        "startChar": 15,
+        "endLine": 6526,
+        "endChar": 45
+      },
+      "revId": "c97af5b447f1a7a56995395e8c51e567059fa646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
