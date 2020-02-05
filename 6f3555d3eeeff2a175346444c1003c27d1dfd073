@@ -22,6 +22,30 @@
       "revId": "6f3555d3eeeff2a175346444c1003c27d1dfd073",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9832d334_d08c88fa",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-05T10:44:53Z",
+      "side": 1,
+      "message": "ResolverParamsParcel adds a new member that is ResolverExperimentalOptionsParcel.(https://cs.corp.google.com/android/packages/modules/DnsResolver/binder/android/net/ResolverParamsParcel.aidl?type\u003dcs\u0026q\u003dResolverExperimentalOptionsParcel\u0026g\u003d0\u0026l\u003d106)\nTherefore when we modify dnsresolver_aidl_interface-V2-java to dnsresolver_aidl_interface-unstable-java for using the new aidl, we need to add this line. Or the systme will have NullPointerException like b/146100043.",
+      "parentUuid": "3a43cb8a_a572b6eb",
+      "range": {
+        "startLine": 342,
+        "startChar": 47,
+        "endLine": 342,
+        "endChar": 80
+      },
+      "revId": "6f3555d3eeeff2a175346444c1003c27d1dfd073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }

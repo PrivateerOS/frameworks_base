@@ -121,6 +121,30 @@
     },
     {
       "key": {
+        "uuid": "de63ae40_b0ed0d64",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-05T10:44:53Z",
+      "side": 1,
+      "message": "Or maybe I remove the description.\nPeople may not know what the experiment flag does becuae it\u0027s our internal feature. Just let them know we add more info to  to a given network.",
+      "parentUuid": "cfb17913_68825eaf",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c679201e_bba3ecbf",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -452,6 +476,30 @@
       "side": 1,
       "message": "nit: I would still prefer to print them if there is no harm.\nGiven that information might be helpful to debug what\u0027s going on.\nCould you briefly explain why we don\u0027t care about it?",
       "parentUuid": "f1933877_e6390163",
+      "range": {
+        "startLine": 396,
+        "startChar": 60,
+        "endLine": 396,
+        "endChar": 63
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71350cf7_5f349a61",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1343198
+      },
+      "writtenOn": "2020-02-05T10:44:53Z",
+      "side": 1,
+      "message": "We have following places for log printing.\nhttps://android-review.googlesource.com/c/platform/packages/modules/DnsResolver/+/1190656/12/ResolverController.cpp#205  \nhttps://android-review.googlesource.com/c/platform/packages/modules/DnsResolver/+/1190656/12/res_cache.cpp#1950",
+      "parentUuid": "51e18467_7e79ebb9",
       "range": {
         "startLine": 396,
         "startChar": 60,
