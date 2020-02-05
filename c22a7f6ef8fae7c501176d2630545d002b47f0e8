@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "af2881ec_53c3a8a6",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2020-02-05T03:49:20Z",
+      "side": 1,
+      "message": "The",
+      "range": {
+        "startLine": 181,
+        "startChar": 15,
+        "endLine": 181,
+        "endChar": 16
+      },
+      "revId": "c22a7f6ef8fae7c501176d2630545d002b47f0e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ff5c1d5e_82cee5c9",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2020-02-05T03:49:20Z",
+      "side": 1,
+      "message": "timestamp",
+      "range": {
+        "startLine": 181,
+        "startChar": 17,
+        "endLine": 181,
+        "endChar": 27
+      },
+      "revId": "c22a7f6ef8fae7c501176d2630545d002b47f0e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c179cb1a_70c7fec5",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2020-02-05T03:49:20Z",
+      "side": 1,
+      "message": "milliseconds",
+      "range": {
+        "startLine": 181,
+        "startChar": 31,
+        "endLine": 181,
+        "endChar": 37
+      },
+      "revId": "c22a7f6ef8fae7c501176d2630545d002b47f0e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a208b078_e0118207",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2020-02-05T03:49:20Z",
+      "side": 1,
+      "message": "TimeUnit.NANOSECONDS.toMillis(mTimeStamp)",
+      "range": {
+        "startLine": 185,
+        "startChar": 15,
+        "endLine": 185,
+        "endChar": 35
+      },
+      "revId": "c22a7f6ef8fae7c501176d2630545d002b47f0e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
