@@ -53,6 +53,20 @@ public class TestNetworkManager {
         }
     }
 
+    private void setupTestNetwork(
+            @NonNull String iface,
+            @NonNull LinkProperties lp,
+            boolean isMetered,
+            @NonNull IBinder binder,
+            @NonNull int[] administratorUids) {
+        Preconditions.checkNotNull(lp, "Invalid LinkProperties");
+        try {
+            mService.setupTestNetwork(iface, lp, isMetered, binder, administratorUids);
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
     /**
      * Sets up a capability-limited, testing-only network for a given interface
      *
@@ -65,12 +79,7 @@ public class TestNetworkManager {
      */
     public void setupTestNetwork(
             @NonNull LinkProperties lp, boolean isMetered, @NonNull IBinder binder) {
-        Preconditions.checkNotNull(lp, "Invalid LinkProperties");
-        try {
-            mService.setupTestNetwork(lp.getInterfaceName(), lp, isMetered, binder);
-        } catch (RemoteException e) {
-            throw e.rethrowFromSystemServer();
-        }
+        setupTestNetwork(lp.getInterfaceName(), lp, isMetered, binder, new int[0]);
     }
 
     /**
@@ -82,11 +91,22 @@ public class TestNetworkManager {
      */
     @TestApi
     public void setupTestNetwork(@NonNull String iface, @NonNull IBinder binder) {
-        try {
-            mService.setupTestNetwork(iface, null, true, binder);
-        } catch (RemoteException e) {
-            throw e.rethrowFromSystemServer();
-        }
+        setupTestNetwork(iface, null, true, binder, new int[0]);
+    }
+
+    /**
+     * Sets up a capability-limited, testing-only network for a given interface with the given
+     * administrator UIDs.
+     *
+     * @param iface the name of the interface to be used for the Network LinkProperties.
+     * @param binder A binder object guarding the lifecycle of this test network.
+     * @param administratorUids The administrator UIDs to be used for the the test-only network
+     * @hide
+     */
+    @NonNull
+    public void setupTestNetworkWithAdministrator(
+            @NonNull String iface, @NonNull IBinder binder, @NonNull int[] administratorUids) {
+        setupTestNetwork(iface, null, true, binder, administratorUids);
     }
 
     /**
