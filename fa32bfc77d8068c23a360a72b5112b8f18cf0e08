@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "38963fa2_93404b32",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1115183
+      },
+      "writtenOn": "2020-02-05T04:01:16Z",
+      "side": 1,
+      "message": "Added comments along the lines of the documentation of KernelCpuProcStringReader.",
+      "parentUuid": "1a3dfaad_93688331",
+      "range": {
+        "startLine": 27,
+        "startChar": 3,
+        "endLine": 27,
+        "endChar": 27
+      },
+      "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "46001b43_8a416f7e",
         "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
         "patchSetId": 2
@@ -94,6 +118,30 @@
     },
     {
       "key": {
+        "uuid": "d14cc085_57689871",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1115183
+      },
+      "writtenOn": "2020-02-05T04:01:16Z",
+      "side": 1,
+      "message": "No strong reason it shouldn\u0027t follow the same approach as the original one, I changed it so they match.",
+      "parentUuid": "0aac571b_2b34468b",
+      "range": {
+        "startLine": 86,
+        "startChar": 12,
+        "endLine": 86,
+        "endChar": 23
+      },
+      "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3df875fb_8e014eb3",
         "filename": "core/java/com/android/internal/os/KernelCpuUidTimeReader.java",
         "patchSetId": 2
@@ -114,6 +162,30 @@
       "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd034fbd_6955d67c",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidTimeReader.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1115183
+      },
+      "writtenOn": "2020-02-05T04:01:16Z",
+      "side": 1,
+      "message": "Fixed, thanks",
+      "parentUuid": "3df875fb_8e014eb3",
+      "range": {
+        "startLine": 86,
+        "startChar": 12,
+        "endLine": 93,
+        "endChar": 13
+      },
+      "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
