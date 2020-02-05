@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a43cb8a_a572b6eb",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T01:39:24Z",
+      "side": 1,
+      "message": "Is this used anywhere?\nIf not, maybe remove it?",
+      "range": {
+        "startLine": 342,
+        "startChar": 47,
+        "endLine": 342,
+        "endChar": 80
+      },
+      "revId": "6f3555d3eeeff2a175346444c1003c27d1dfd073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

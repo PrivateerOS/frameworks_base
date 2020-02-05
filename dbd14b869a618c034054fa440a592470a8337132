@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "743ef324_3cc208b2",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T01:39:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a08a6487_5e5c5741",
+      "range": {
+        "startLine": 392,
+        "startChar": 16,
+        "endLine": 392,
+        "endChar": 45
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c611776a_cf7e723c",
         "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
         "patchSetId": 2
@@ -140,6 +164,30 @@
       "revId": "dbd14b869a618c034054fa440a592470a8337132",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aa790b88_7d794fb8",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T01:39:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3c19352_e87a1213",
+      "range": {
+        "startLine": 394,
+        "startChar": 8,
+        "endLine": 396,
+        "endChar": 13
+      },
+      "revId": "dbd14b869a618c034054fa440a592470a8337132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {

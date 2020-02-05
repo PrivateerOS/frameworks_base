@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "cfb17913_68825eaf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T01:39:24Z",
+      "side": 1,
+      "message": "Sorry but I think it is still redundant since the title already said it.\nIf so, are we afforded to say something like:\nThe transport type is needed by Resolver to conduct experiment that would only be performed on specific type of network.",
+      "parentUuid": "cc0ebb92_7192024d",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c679201e_bba3ecbf",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -297,6 +321,30 @@
     },
     {
       "key": {
+        "uuid": "3d92aa2e_efa012ca",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T01:39:24Z",
+      "side": 1,
+      "message": "+jchalard@ for input",
+      "parentUuid": "36e0c6a7_b75743f5",
+      "range": {
+        "startLine": 394,
+        "startChar": 12,
+        "endLine": 394,
+        "endChar": 66
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6f73a345_df82bca6",
         "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
         "patchSetId": 5
@@ -380,6 +428,30 @@
       "side": 1,
       "message": "we don\u0027t care about it.",
       "parentUuid": "4f21b4c5_f4cc290e",
+      "range": {
+        "startLine": 396,
+        "startChar": 60,
+        "endLine": 396,
+        "endChar": 63
+      },
+      "revId": "1dbfb5942a14b45ea032580f6e94a10b43cefe59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "51e18467_7e79ebb9",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T01:39:24Z",
+      "side": 1,
+      "message": "nit: I would still prefer to print them if there is no harm.\nGiven that information might be helpful to debug what\u0027s going on.\nCould you briefly explain why we don\u0027t care about it?",
+      "parentUuid": "f1933877_e6390163",
       "range": {
         "startLine": 396,
         "startChar": 60,
