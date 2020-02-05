@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3439237c_cb04a670",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1115183
+      },
+      "writtenOn": "2020-02-05T20:39:49Z",
+      "side": 1,
+      "message": "Need to update this comment as it\u0027s not accurate (the actual numbers I\u0027ve observed are much lower)",
+      "range": {
+        "startLine": 36,
+        "startChar": 55,
+        "endLine": 37,
+        "endChar": 8
+      },
+      "revId": "349d0f3aaa2cd78663cd443d417701c0762f305a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
