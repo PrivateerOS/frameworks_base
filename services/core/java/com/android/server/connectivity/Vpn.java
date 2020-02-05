@@ -137,6 +137,7 @@ import java.util.TreeSet;
 import java.util.concurrent.Executor;
 import java.util.concurrent.Executors;
 import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.locks.ReentrantLock;
 
 /**
  * @hide
@@ -2047,6 +2048,17 @@ public class Vpn {
     class IkeV2VpnRunner extends VpnRunner implements IkeV2VpnRunnerCallback {
         @NonNull private static final String TAG = "IkeV2VpnRunner";
 
+        /**
+         * Internal lock used by Ikev2VpnRunner to prevent duplicate resource allocations.
+         *
+         * <p>This lock MUST always be acquired AFTER the broader Vpn.this lock is acquired.
+         *
+         * <p>This lock was added to prevent major computations being done with the VPN lock held.
+         * Holding the VPN lock could block synchronized VPN methods on other threads, which could
+         * block other critical threads (such as ConnectivityService).
+         */
+        @NonNull private final ReentrantLock mLockObject = new ReentrantLock();
+
         @NonNull private final IpSecManager mIpSecManager;
         @NonNull private final Ikev2VpnProfile mProfile;
         @NonNull private final Executor mExecutor = Executors.newSingleThreadExecutor();
@@ -2064,30 +2076,34 @@ public class Vpn {
             mNetworkCallback = new VpnIkev2Utils.Ikev2VpnNetworkCallback(TAG, this);
         }
 
+        @GuardedBy("mLockObject")
         private boolean isCurrentActiveNetwork(@Nullable Network network) {
             return Objects.equals(mActiveNetwork, network);
         }
 
         public void onChildOpened(
                 @NonNull Network network, @NonNull ChildSessionConfiguration childConfig) {
-            synchronized (Vpn.this) {
-                if (!isCurrentActiveNetwork(network)) {
-                    Log.d(TAG, "onOpened called for obsolete network " + network);
-
-                    // Do nothing; this signals that either: (1) a new/better Network was found,
-                    // the VPN has already switch to it, or (2) this IKE session was already shut
-                    // down (exited, or an error was encountered somewhere else). In both cases, all
-                    // resources and sessions are torn down via resetIkeStateLocked().
-                    return;
-                }
-
+            synchronized (Vpn.this) { // Touches mutable Vpn instance fields.
+                mLockObject.lock(); // Touches mutable Ikev2VpnRunner instance fields.
                 try {
+                    if (!isCurrentActiveNetwork(network)) {
+                        Log.d(TAG, "onOpened called for obsolete network " + network);
+
+                        // Do nothing; this signals that either: (1) a new/better Network was found,
+                        // the VPN has already switched to it, or (2) this IKE session was already
+                        // shut down (exited, or an error was encountered somewhere else). In both
+                        // cases, all resources and sessions are torn down via
+                        // resetIkeStateLocked().
+                        return;
+                    }
+
                     mInterface = mTunnelIface.getInterfaceName();
                     mConfig.mtu = mProfile.getMaxMtu();
 
                     mConfig.addresses.clear();
                     for (final LinkAddress address : childConfig.getInternalAddresses()) {
-                        mTunnelIface.addAddress(address.getAddress(), address.getPrefixLength());
+                        mTunnelIface.addAddress(
+                                address.getAddress(), address.getPrefixLength());
                         mConfig.addresses.add(address);
                     }
 
@@ -2109,32 +2125,44 @@ public class Vpn {
                     }
                 } catch (Exception e) {
                     Log.d(TAG, "Error in ChildOpened for network " + network, e);
+
+                    // Can be called outside of mLockObject-guarded section, since Vpn lock is
+                    // already held in the right order.
                     onSessionLost(network);
+                } finally {
+                    mLockObject.unlock();
                 }
             }
         }
 
         public void onChildTransformCreated(
                 @NonNull Network network, @NonNull IpSecTransform transform, int direction) {
-            synchronized (Vpn.this) {
-                if (!isCurrentActiveNetwork(network)) {
-                    Log.d(TAG, "ChildTransformCreated for obsolete network " + network);
-
-                    // Do nothing; this signals that either: (1) a new/better Network was found,
-                    // the VPN has already switch to it, or (2) this IKE session was already shut
-                    // down (exited, or an error was encountered somewhere else). In both cases, all
-                    // resources and sessions are torn down via resetIkeStateLocked().
-                    return;
-                }
-
+            try {
+                // No mutable Vpn instance fields used; no need to lock on Vpn instance.
+                mLockObject.lock(); // Touches mutable Ikev2VpnRunner instance fields.
                 try {
+                    if (!isCurrentActiveNetwork(network)) {
+                        Log.d(TAG, "ChildTransformCreated for obsolete network " + network);
+
+                        // Do nothing; this signals that either: (1) a new/better Network was found,
+                        // the VPN has already switched to it, or (2) this IKE session was already
+                        // shut down (exited, or an error was encountered somewhere else). In both
+                        // cases, all resources and sessions are torn down via
+                        // resetIkeStateLocked().
+                        return;
+                    }
+
                     // Transforms do not need to be persisted; the IkeSession will keep
                     // them alive for us
                     mIpSecManager.applyTunnelModeTransform(mTunnelIface, direction, transform);
-                } catch (IOException e) {
-                    Log.d(TAG, "Transform application failed for network " + network, e);
-                    onSessionLost(network);
+                } finally {
+                    mLockObject.unlock();
                 }
+            } catch (IOException e) {
+                Log.d(TAG, "Transform application failed for network " + network, e);
+
+                // MUST be called outside of mLockObject-guarded section due to lock ordering
+                onSessionLost(network);
             }
         }
 
@@ -2142,10 +2170,12 @@ public class Vpn {
             Log.d(TAG, "Starting IKEv2/IPsec session on new network: " + network);
 
             mExecutor.execute(() -> {
-                synchronized (Vpn.this) {
+                try {
+                    // No mutable Vpn instance fields used; no need to lock on Vpn instance.
+                    mLockObject.lock(); // Touches mutable Ikev2VpnRunner instance fields.
                     try {
-                        // Without MOBIKE, we have no way to seamlessly migrate. Close on old
-                        // (non-default) network, and start the new one.
+                        // Without MOBIKE, we have no way to seamlessly migrate. Close on
+                        // old (non-default) network, and start the new one.
                         resetIkeStateLocked();
                         mActiveNetwork = network;
 
@@ -2180,10 +2210,14 @@ public class Vpn {
                                         new VpnIkev2Utils.ChildSessionCallbackImpl(
                                                 TAG, IkeV2VpnRunner.this, network));
                         Log.d(TAG, "Ike Session started for network " + network);
-                    } catch (Exception e) {
-                        Log.i(TAG, "Setup failed for network " + network + ". Aborting", e);
-                        onFatal(network);
+                    } finally {
+                        mLockObject.unlock();
                     }
+                } catch (Exception e) {
+                    Log.i(TAG, "Setup failed for network " + network + ". Aborting", e);
+
+                    // MUST be called outside of mLockObject-guarded section due to lock ordering
+                    onFatal(network);
                 }
             });
         }
@@ -2198,62 +2232,76 @@ public class Vpn {
             cm.requestNetwork(cm.getDefaultRequest(), mNetworkCallback);
         }
 
-        public void onFatal(@NonNull Network network) {
+        private void onFatal(@NonNull Network network) {
             synchronized (Vpn.this) {
-                if (!isCurrentActiveNetwork(network)) {
-                    Log.d(TAG, "onFatal() called for obsolete network " + network);
+                mLockObject.lock(); // onFatalLocked() guarded by mLockObject
+                try {
+                    if (!isCurrentActiveNetwork(network)) {
+                        Log.d(TAG, "onFatal() called for obsolete network " + network);
 
-                    // Do nothing; this signals that either: (1) a new/better Network was found,
-                    // the VPN has already switch to it, or (2) this IKE session was already shut
-                    // down (exited, or an error was encountered somewhere else). In both cases, all
-                    // resources and sessions are torn down via resetIkeStateLocked().
-                    return;
+                        // Do nothing; this signals that either: (1) a new/better Network was found,
+                        // the VPN has already switched to it, or (2) this IKE session was already
+                        // shut down (exited, or an error was encountered somewhere else). In both
+                        // cases, all resources and sessions are torn down via
+                        // resetIkeStateLocked().
+                        return;
+                    }
+
+                    exitLocked();
+                } finally {
+                    mLockObject.unlock();
                 }
-
-                exitLocked();
             }
         }
 
-        public void onSessionLost(@NonNull Network network) {
+        private void onSessionLost(@NonNull Network network) {
             synchronized (Vpn.this) {
-                if (!isCurrentActiveNetwork(network)) {
-                    Log.d(TAG, "onSessionLost() called for obsolete network " + network);
+                mLockObject.lock(); // onSessionLostLocked() guarded by mLockObject
+                try {
+                    if (!isCurrentActiveNetwork(network)) {
+                        Log.d(TAG, "onSessionLost() called for obsolete network " + network);
 
-                    // Do nothing; this signals that either: (1) a new/better Network was found,
-                    // the VPN has already switch to it, or (2) this IKE session was already shut
-                    // down (exited, or an error was encountered somewhere else). In both cases, all
-                    // resources and sessions are torn down via resetIkeStateLocked().
-                    return;
-                }
-
-                mActiveNetwork = null;
-
-                // Close all obsolete state, but keep VPN alive incase a usable network comes up.
-                // (Mirrors VpnService behavior)
-                Log.d(TAG, "Resetting state for network: " + network);
-
-                // Since this method handles non-fatal errors only, set mInterface to null to
-                // prevent the NetworkManagementEventObserver from killing this VPN based on the
-                // interface going down (which we expect).
-                mInterface = null;
-
-                // Set as unroutable to prevent traffic leaking while the interface is down.
-                if (mConfig != null && mConfig.routes != null) {
-                    final List<RouteInfo> oldRoutes = new ArrayList<>(mConfig.routes);
-
-                    mConfig.routes.clear();
-                    for (final RouteInfo route : oldRoutes) {
-                        mConfig.routes.add(new RouteInfo(route.getDestination(), RTN_UNREACHABLE));
+                        // Do nothing; this signals that either: (1) a new/better Network was found,
+                        // the VPN has already switched to it, or (2) this IKE session was already
+                        // shut down (exited, or an error was encountered somewhere else). In both
+                        // cases, all resources and sessions are torn down via
+                        // resetIkeStateLocked().
+                        return;
                     }
-                    if (mNetworkAgent != null) {
-                        mNetworkAgent.sendLinkProperties(makeLinkProperties());
-                    }
-                }
 
-                resetIkeStateLocked();
+                    mActiveNetwork = null;
+
+                    // Close all obsolete state, but keep VPN alive incase a usable network comes
+                    // up. (Mirrors VpnService behavior)
+                    Log.d(TAG, "Resetting state for network: " + network);
+
+                    // Since this method handles non-fatal errors only, set mInterface to null to
+                    // prevent the NetworkManagementEventObserver from killing this VPN based on the
+                    // interface going down (which we expect).
+                    mInterface = null;
+
+                    // Set as unroutable to prevent traffic leaking while the interface is down.
+                    if (mConfig != null && mConfig.routes != null) {
+                        final List<RouteInfo> oldRoutes = new ArrayList<>(mConfig.routes);
+
+                        mConfig.routes.clear();
+                        for (final RouteInfo route : oldRoutes) {
+                            mConfig.routes.add(
+                                    new RouteInfo(route.getDestination(), RTN_UNREACHABLE));
+                        }
+                        if (mNetworkAgent != null) {
+                            mNetworkAgent.sendLinkProperties(makeLinkProperties());
+                        }
+                    }
+
+                    resetIkeStateLocked();
+                } finally {
+                    mLockObject.unlock();
+                }
             }
         }
 
+        @GuardedBy("mLockObject")
         private void resetIkeStateLocked() {
             if (mTunnelIface != null) {
                 mTunnelIface.close();
@@ -2273,9 +2321,8 @@ public class Vpn {
             }
         }
 
+        @GuardedBy("Vpn.this, mLockObject")
         private void exitLocked() {
-            mActiveNetwork = null;
-
             final ConnectivityManager cm = ConnectivityManager.from(mContext);
             cm.unregisterNetworkCallback(mNetworkCallback);
 
@@ -2288,7 +2335,12 @@ public class Vpn {
         @Override
         public void exit() {
             synchronized (Vpn.this) {
-                exitLocked();
+                mLockObject.lock();
+                try {
+                    exitLocked();
+                } finally {
+                    mLockObject.unlock();
+                }
             }
         }
     }
