@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "35a576b6_ae0f07f5",
+        "filename": "core/java/android/net/NetworkInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 541,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T06:59:26Z",
+      "side": 1,
+      "message": "nit: didn\u0027t see this annotation at first time.\nmaybe move to next line?\nquestion: not very sure when should we add @UnsupportedAppUsage? Is it suitable for this?",
+      "range": {
+        "startLine": 541,
+        "startChar": 63,
+        "endLine": 541,
+        "endChar": 69
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f7627101_0d9b8121",
+        "filename": "core/java/android/net/NetworkInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 544,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T06:59:26Z",
+      "side": 1,
+      "message": "nit: final",
+      "range": {
+        "startLine": 544,
+        "startChar": 12,
+        "endLine": 544,
+        "endChar": 25
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "31d4427d_850c83cf",
+        "filename": "core/java/android/net/NetworkInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T06:59:26Z",
+      "side": 1,
+      "message": "nit: lower case?\nno strong opinion.",
+      "range": {
+        "startLine": 548,
+        "startChar": 33,
+        "endLine": 548,
+        "endChar": 40
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d837894d_dded2aaa",
+        "filename": "core/java/android/net/NetworkInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T06:59:26Z",
+      "side": 1,
+      "message": "nit: want a comma like what we do in toString?",
+      "range": {
+        "startLine": 548,
+        "startChar": 31,
+        "endLine": 548,
+        "endChar": 32
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b3e826f_e4f0aea5",
+        "filename": "core/java/android/net/NetworkInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T06:59:26Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 551,
+        "startChar": 31,
+        "endLine": 551,
+        "endChar": 32
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "305d08d9_7bb00a18",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 631,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T06:59:26Z",
+      "side": 1,
+      "message": "missing +\"}\"?",
+      "range": {
+        "startLine": 631,
+        "startChar": 44,
+        "endLine": 631,
+        "endChar": 45
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9add2321_00046e5b",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 637,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T06:59:26Z",
+      "side": 1,
+      "message": "Is it better if we just say everPortal or lastPortal? just an idea.",
+      "range": {
+        "startLine": 637,
+        "startChar": 49,
+        "endLine": 637,
+        "endChar": 74
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fba7c988_c96328e5",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 639,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T06:59:26Z",
+      "side": 1,
+      "message": "\" captivePortalValidationPending\"?",
+      "range": {
+        "startLine": 639,
+        "startChar": 52,
+        "endLine": 639,
+        "endChar": 85
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
