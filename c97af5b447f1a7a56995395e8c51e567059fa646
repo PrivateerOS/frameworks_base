@@ -22,6 +22,30 @@
       "revId": "c97af5b447f1a7a56995395e8c51e567059fa646",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "192db9b1_a36ced0c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 6526,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-02-05T06:51:02Z",
+      "side": 1,
+      "message": "You are right : B04 stops calling computeInitialReassigment, which means when B04 is applied, \"the reassigmnent has been seeded with the initial assignment\" is not true any more.\nHowever, B04 also stops calling this code, and B05 removes it. Unless I\u0027ve gotten something terribly wrong, at B04 there isn\u0027t anywhere still used that is still relying on this assumption.",
+      "parentUuid": "9139015b_35c08c1b",
+      "range": {
+        "startLine": 6526,
+        "startChar": 15,
+        "endLine": 6526,
+        "endChar": 45
+      },
+      "revId": "c97af5b447f1a7a56995395e8c51e567059fa646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
