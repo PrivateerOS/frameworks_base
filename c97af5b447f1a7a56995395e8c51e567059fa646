@@ -46,6 +46,30 @@
       "revId": "c97af5b447f1a7a56995395e8c51e567059fa646",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2aee4d54_e51169e5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 6526,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-05T07:10:19Z",
+      "side": 1,
+      "message": "Ahh I see, you are right.\nconfused computeNetworkReassignment with computeRequestReassignmentForNetwork.\nThey are different thing.",
+      "parentUuid": "192db9b1_a36ced0c",
+      "range": {
+        "startLine": 6526,
+        "startChar": 15,
+        "endLine": 6526,
+        "endChar": 45
+      },
+      "revId": "c97af5b447f1a7a56995395e8c51e567059fa646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
