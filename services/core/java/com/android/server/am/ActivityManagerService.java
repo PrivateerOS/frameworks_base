@@ -346,6 +346,7 @@ import com.android.server.SystemConfig;
 import com.android.server.SystemService;
 import com.android.server.SystemServiceManager;
 import com.android.server.ThreadPriorityBooster;
+import com.android.server.UserspaceRebootLogger;
 import com.android.server.Watchdog;
 import com.android.server.am.ActivityManagerServiceDumpProcessesProto.UidObserverRegistrationProto;
 import com.android.server.appop.AppOpsService;
@@ -2240,6 +2241,8 @@ public class ActivityManagerService extends IActivityManager.Stub
                 mService.startBroadcastObservers();
             } else if (phase == PHASE_THIRD_PARTY_APPS_CAN_START) {
                 mService.mPackageWatchdog.onPackagesReady();
+            } else if (phase == PHASE_BOOT_COMPLETED) {
+                mService.maybeLogUserspaceRebootEvent();
             }
         }
 
@@ -2250,6 +2253,20 @@ public class ActivityManagerService extends IActivityManager.Stub
 
         public ActivityManagerService getService() {
             return mService;
+        }
+    }
+
+    private void maybeLogUserspaceRebootEvent() {
+        final int userId = mUserController.getCurrentUserId();
+        if (userId != UserHandle.USER_SYSTEM) {
+            // Only log for user0.
+            return;
+        }
+        final UserState userState = mUserController.getStartedUserState(userId);
+        UserspaceRebootLogger logger = UserspaceRebootLogger.create();
+        if (userState.state == UserState.STATE_RUNNING_UNLOCKED
+                && logger.shouldLogUserspaceRebootEvent()) {
+            logger.logEventAsync(false, BackgroundThread.getExecutor());
         }
     }
 
@@ -5308,6 +5325,9 @@ public class ActivityManagerService extends IActivityManager.Stub
             mHandler.sendMessageDelayed(nmsg, mConstants.POWER_CHECK_INTERVAL);
             // Tell anyone interested that we are done booting!
             SystemProperties.set("sys.boot_completed", "1");
+            if (SystemProperties.getBoolean("sys.userspace_reboot.in_progress", true)) {
+                UserspaceRebootLogger.noteUserspaceRebootFinished();
+            }
 
             // And trigger dev.bootcomplete if we are not showing encryption progress
             if (!"trigger_restart_min_framework".equals(VoldProperties.decrypt().orElse(""))
