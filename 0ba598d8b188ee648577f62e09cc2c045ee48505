@@ -25,6 +25,29 @@
     },
     {
       "key": {
+        "uuid": "86ad9eb7_c4c71b33",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-02-07T22:59:10Z",
+      "side": 1,
+      "message": "nit, while you\u0027re here, might as well make this final. :-)",
+      "range": {
+        "startLine": 86,
+        "startChar": 17,
+        "endLine": 86,
+        "endChar": 33
+      },
+      "revId": "0ba598d8b188ee648577f62e09cc2c045ee48505",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c88d48cc_18a868f9",
         "filename": "telephony/java/android/telephony/SignalStrength.java",
         "patchSetId": 9
@@ -36,6 +59,30 @@
       "writtenOn": "2020-02-07T22:50:07Z",
       "side": 1,
       "message": "suggest to remove this line.",
+      "range": {
+        "startLine": 343,
+        "startChar": 7,
+        "endLine": 343,
+        "endChar": 65
+      },
+      "revId": "0ba598d8b188ee648577f62e09cc2c045ee48505",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "51c28c47_5d43ef44",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-02-07T22:59:10Z",
+      "side": 1,
+      "message": "It\u0027s set at the time that the SS object is constructed, and it\u0027s not update-able, so I don\u0027t think we want to confuse users with the idea that this value might ever change.\n\nWe could say something like:\n\"This timestamp reports the approximate time that the signal was measured and reported by the modem.\"\n\nIf we want to provide a little more usage context then we can say something like:\n\n\"\u003cp\u003eThis timestamp should to evaluate the recency of the SignalStrength information\".",
+      "parentUuid": "c88d48cc_18a868f9",
       "range": {
         "startLine": 343,
         "startChar": 7,
