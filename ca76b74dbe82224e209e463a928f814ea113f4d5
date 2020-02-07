@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "031bc129_967dcbeb",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-02-07T22:42:58Z",
+      "side": 1,
+      "message": "This is an @hide method, so referring to it here isn\u0027t very helpful.  \nSet when {@link SignalStrength} is constructor or updated.",
+      "range": {
+        "startLine": 343,
+        "startChar": 57,
+        "endLine": 343,
+        "endChar": 78
+      },
+      "revId": "ca76b74dbe82224e209e463a928f814ea113f4d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
