@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "49bb0577_c4d5e481",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-02-07T22:50:07Z",
+      "side": 1,
+      "message": "nit this isn\u0027t javadoc-able.",
+      "range": {
+        "startLine": 82,
+        "startChar": 6,
+        "endLine": 82,
+        "endChar": 7
+      },
+      "revId": "0ba598d8b188ee648577f62e09cc2c045ee48505",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c88d48cc_18a868f9",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-02-07T22:50:07Z",
+      "side": 1,
+      "message": "suggest to remove this line.",
+      "range": {
+        "startLine": 343,
+        "startChar": 7,
+        "endLine": 343,
+        "endChar": 65
+      },
+      "revId": "0ba598d8b188ee648577f62e09cc2c045ee48505",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
