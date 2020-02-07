@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eb9a2787_48692494",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 6664,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-07T06:45:58Z",
+      "side": 1,
+      "message": "nit: If this does not be used immediately,\n how about move this to the above of assigning newDefaultNetwork?\nno strong opinion.",
+      "range": {
+        "startLine": 6664,
+        "startChar": 31,
+        "endLine": 6664,
+        "endChar": 48
+      },
+      "revId": "b4ca833b0aa1d84990ac8a774432fb9753bf59bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
