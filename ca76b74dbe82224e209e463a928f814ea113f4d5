@@ -22,6 +22,30 @@
       "revId": "ca76b74dbe82224e209e463a928f814ea113f4d5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8a2b37cf_102422c7",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-02-07T22:47:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "031bc129_967dcbeb",
+      "range": {
+        "startLine": 343,
+        "startChar": 57,
+        "endLine": 343,
+        "endChar": 78
+      },
+      "revId": "ca76b74dbe82224e209e463a928f814ea113f4d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
