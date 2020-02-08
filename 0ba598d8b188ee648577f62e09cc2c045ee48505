@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "793239b3_abc976f3",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-02-08T01:17:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "49bb0577_c4d5e481",
+      "range": {
+        "startLine": 82,
+        "startChar": 6,
+        "endLine": 82,
+        "endChar": 7
+      },
+      "revId": "0ba598d8b188ee648577f62e09cc2c045ee48505",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "86ad9eb7_c4c71b33",
         "filename": "telephony/java/android/telephony/SignalStrength.java",
         "patchSetId": 9
@@ -45,6 +69,30 @@
       "revId": "0ba598d8b188ee648577f62e09cc2c045ee48505",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "952c1c70_4d5bd6d6",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-02-08T01:17:03Z",
+      "side": 1,
+      "message": "Done. Per offline discussion, final will make copyFrom more complicated. Add comment of effectively fina.",
+      "parentUuid": "86ad9eb7_c4c71b33",
+      "range": {
+        "startLine": 86,
+        "startChar": 17,
+        "endLine": 86,
+        "endChar": 33
+      },
+      "revId": "0ba598d8b188ee648577f62e09cc2c045ee48505",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -92,6 +140,30 @@
       "revId": "0ba598d8b188ee648577f62e09cc2c045ee48505",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2617128b_f2301752",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-02-08T01:17:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "51c28c47_5d43ef44",
+      "range": {
+        "startLine": 343,
+        "startChar": 7,
+        "endLine": 343,
+        "endChar": 65
+      },
+      "revId": "0ba598d8b188ee648577f62e09cc2c045ee48505",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
