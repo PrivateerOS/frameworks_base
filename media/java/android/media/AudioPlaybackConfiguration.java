@@ -398,10 +398,10 @@ public final class AudioPlaybackConfiguration implements Parcelable {
      * Returns true if the player is considered "active", i.e. actively playing, and thus
      * in a state that should make it considered for the list public (sanitized) active playback
      * configurations
-     * @return true if active
+     * @return true if actively playing, false otherwise
      */
     @SystemApi
-    public boolean isActive() {
+    public boolean isPlaying() {
         switch (mPlayerState) {
             case PLAYER_STATE_STARTED:
                 return true;

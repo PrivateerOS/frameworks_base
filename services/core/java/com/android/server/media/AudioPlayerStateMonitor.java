@@ -227,7 +227,7 @@ class AudioPlayerStateMonitor {
                 ArrayMap<Integer, AudioPlaybackConfiguration> activeAudioPlaybackConfigs =
                         new ArrayMap<>();
                 for (AudioPlaybackConfiguration config : configs) {
-                    if (config.isActive()) {
+                    if (config.isPlaying()) {
                         mActiveAudioUids.add(config.getClientUid());
                         activeAudioPlaybackConfigs.put(config.getPlayerInterfaceId(), config);
                     }
@@ -277,7 +277,7 @@ class AudioPlayerStateMonitor {
                 for (AudioPlaybackConfiguration config : configs) {
                     final int pii = config.getPlayerInterfaceId();
                     boolean wasActive = mPrevActiveAudioPlaybackConfigs.remove(pii) != null;
-                    if (wasActive != config.isActive()) {
+                    if (wasActive != config.isPlaying()) {
                         sendAudioPlayerActiveStateChangedMessageLocked(
                                 config, /* isRemoved */ false);
                     }

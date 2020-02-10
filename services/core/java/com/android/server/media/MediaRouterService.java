@@ -128,7 +128,7 @@ public final class MediaRouterService extends IMediaRouterService.Stub
             @Override
             public void onAudioPlayerActiveStateChanged(
                     @NonNull AudioPlaybackConfiguration config, boolean isRemoved) {
-                final boolean active = !isRemoved && config.isActive();
+                final boolean active = !isRemoved && config.isPlaying();
                 final int pii = config.getPlayerInterfaceId();
                 final int uid = config.getClientUid();
 

@@ -410,7 +410,7 @@ public final class PlaybackActivityMonitor
                 new ArrayList<AudioPlaybackConfiguration>();
         // only add active anonymized configurations,
         for (AudioPlaybackConfiguration config : sysConfigs) {
-            if (config.isActive()) {
+            if (config.isPlaying()) {
                 publicConfigs.add(AudioPlaybackConfiguration.anonymizedCopy(config));
             }
         }
