@@ -46,6 +46,30 @@
       "revId": "385af0845f3bcec13b2e3a3f774789f275237b4d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "215045ea_9f3bd99e",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-02-11T21:56:01Z",
+      "side": 1,
+      "message": "If it makes no functional difference, let\u0027s defer to tgunn@ on style unless it\u0027s going to slow down getting this merged.",
+      "parentUuid": "4b5e0698_1bd26d22",
+      "range": {
+        "startLine": 184,
+        "startChar": 4,
+        "endLine": 184,
+        "endChar": 38
+      },
+      "revId": "385af0845f3bcec13b2e3a3f774789f275237b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
