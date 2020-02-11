@@ -22,6 +22,30 @@
       "revId": "385af0845f3bcec13b2e3a3f774789f275237b4d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4b5e0698_1bd26d22",
+        "filename": "telephony/java/android/telephony/CellInfo.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-02-11T21:41:08Z",
+      "side": 1,
+      "message": "It should not matter. Referring to @Nullable, it seems most cases are in separate line from the method. Here is one example: https://cs.android.com/android/platform/superproject/+/master:tools/idea/platform/util/src/com/intellij/openapi/util/VolatileNullableLazyValue.java?q\u003d@nullable.",
+      "parentUuid": "fd23ba74_8eaf19e5",
+      "range": {
+        "startLine": 184,
+        "startChar": 4,
+        "endLine": 184,
+        "endChar": 38
+      },
+      "revId": "385af0845f3bcec13b2e3a3f774789f275237b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
