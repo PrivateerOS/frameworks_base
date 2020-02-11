@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "73dd0f59_cc86474a",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-11T02:38:15Z",
+      "side": 1,
+      "message": "The message seems contains no messgae to notify disabled because of restriction. If we would like to provide such notification, would it better to notify it because of restriction?",
+      "range": {
+        "startLine": 138,
+        "startChar": 8,
+        "endLine": 138,
+        "endChar": 81
+      },
+      "revId": "e361ba600a8693bc187b47f95262f8e66f342995",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aeb9b1ab_53e26fb7",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringNotificationUpdaterTest.kt",
+        "patchSetId": 5
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-11T02:38:15Z",
+      "side": 1,
+      "message": "Nit: show?",
+      "range": {
+        "startLine": 223,
+        "startChar": 33,
+        "endLine": 223,
+        "endChar": 39
+      },
+      "revId": "e361ba600a8693bc187b47f95262f8e66f342995",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6be7936a_d32a9527",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringNotificationUpdaterTest.kt",
+        "patchSetId": 5
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-11T02:38:15Z",
+      "side": 1,
+      "message": "Nit: Combine with l.228. This can not actually test the actual behavior. E.g. I do not setup any downstream. l.224-225 will still be true, right?\n\nBetter way may test the bahavior from tethering but that may not the scope of this test file.",
+      "range": {
+        "startLine": 224,
+        "startChar": 8,
+        "endLine": 224,
+        "endChar": 57
+      },
+      "revId": "e361ba600a8693bc187b47f95262f8e66f342995",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a2077fe5_9de4ae2a",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringNotificationUpdaterTest.kt",
+        "patchSetId": 5
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-11T02:38:15Z",
+      "side": 1,
+      "message": "Optional: It may be more accurate to get the resource from activeDataSub. Test something like we have resource in other subId and it\u0027s different from what we have from active default data sub.",
+      "range": {
+        "startLine": 224,
+        "startChar": 7,
+        "endLine": 225,
+        "endChar": 62
+      },
+      "revId": "e361ba600a8693bc187b47f95262f8e66f342995",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
