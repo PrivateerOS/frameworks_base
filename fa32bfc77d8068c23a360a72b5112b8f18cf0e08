@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "926526cf_c015bea1",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1115183
+      },
+      "writtenOn": "2020-02-12T01:08:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "46001b43_8a416f7e",
+      "range": {
+        "startLine": 30,
+        "startChar": 30,
+        "endLine": 30,
+        "endChar": 39
+      },
+      "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "39bbd29a_3344f528",
         "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
         "patchSetId": 2
@@ -92,6 +116,30 @@
       "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ace7e56b_bcf44ec4",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1115183
+      },
+      "writtenOn": "2020-02-12T01:08:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "39bbd29a_3344f528",
+      "range": {
+        "startLine": 68,
+        "startChar": 4,
+        "endLine": 68,
+        "endChar": 47
+      },
+      "revId": "fa32bfc77d8068c23a360a72b5112b8f18cf0e08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
