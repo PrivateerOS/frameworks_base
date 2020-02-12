@@ -22,6 +22,30 @@
       "revId": "b4ca833b0aa1d84990ac8a774432fb9753bf59bd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03b0a437_279a5051",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 6664,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-02-12T07:07:02Z",
+      "side": 1,
+      "message": "Nice catch. I thought it would be wrong because of updateSatisfiers being called, but really it\u0027s makeDefault that controls this, which is a nicer invariant, and your suggestion enforces this. Done.",
+      "parentUuid": "eb9a2787_48692494",
+      "range": {
+        "startLine": 6664,
+        "startChar": 31,
+        "endLine": 6664,
+        "endChar": 48
+      },
+      "revId": "b4ca833b0aa1d84990ac8a774432fb9753bf59bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
