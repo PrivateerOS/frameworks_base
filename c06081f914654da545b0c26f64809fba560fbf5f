@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8616a4a3_ee16f795",
+        "filename": "tests/net/AndroidManifest.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-02-12T09:45:26Z",
+      "side": 1,
+      "message": "I think this is too short and unqualified a name for uses-library. Other libs always have a fully qualified name, AFAICT. How about android.net.ipsec.ike, or com.android.net.ipsec.ike, or com.android.net.ike ?",
+      "range": {
+        "startLine": 53,
+        "startChar": 36,
+        "endLine": 53,
+        "endChar": 39
+      },
+      "revId": "c06081f914654da545b0c26f64809fba560fbf5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
