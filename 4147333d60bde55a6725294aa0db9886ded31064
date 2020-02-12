@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "60f0bb45_3b514a6e",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1379,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-02-12T01:16:46Z",
+      "side": 1,
+      "message": "Looks like there are already usages of this API that are breaking when converting userId-\u003eUserHandle",
+      "range": {
+        "startLine": 1379,
+        "startChar": 51,
+        "endLine": 1379,
+        "endChar": 82
+      },
+      "revId": "4147333d60bde55a6725294aa0db9886ded31064",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
