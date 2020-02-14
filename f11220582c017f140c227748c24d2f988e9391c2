@@ -16,6 +16,24 @@
       "revId": "f11220582c017f140c227748c24d2f988e9391c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb607e02_2cb4d0d9",
+        "filename": "core/xsd/vts/vts_permission_validate_test.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2020-02-14T09:06:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12b6b491_d77916f8",
+      "revId": "f11220582c017f140c227748c24d2f988e9391c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
