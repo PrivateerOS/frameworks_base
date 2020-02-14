@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "add64935_c7b604ea",
+        "filename": "core/java/android/widget/TextView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 12808,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2020-02-14T01:14:35Z",
+      "side": 1,
+      "message": "getCall should not change the state of the object, why did you change the values of those variables?",
+      "range": {
+        "startLine": 12805,
+        "startChar": 12,
+        "endLine": 12808,
+        "endChar": 0
+      },
+      "revId": "5e305c07e51792c79512612755a1a338b183192f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
