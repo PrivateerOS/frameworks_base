@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6d23f147_3471003f",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1291102
+      },
+      "writtenOn": "2020-02-14T20:53:14Z",
+      "side": 1,
+      "message": "Does this still hold? We may need to revisit the locking mechanism if the reading life cycle takes significantly less than 25ms or less cpu cycles",
+      "range": {
+        "startLine": 36,
+        "startChar": 3,
+        "endLine": 37,
+        "endChar": 9
+      },
+      "revId": "62c2e6250ae70f75ee1aef9beeca4d8602ac4f7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "963b4518_783d9eb5",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidTimeReader.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1291102
+      },
+      "writtenOn": "2020-02-14T20:53:14Z",
+      "side": 1,
+      "message": "Maybe call it readFreqsThroughBpf() to differentiate from readFreqs(String line) below",
+      "range": {
+        "startLine": 423,
+        "startChar": 23,
+        "endLine": 423,
+        "endChar": 32
+      },
+      "revId": "62c2e6250ae70f75ee1aef9beeca4d8602ac4f7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
