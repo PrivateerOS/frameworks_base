@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "03006a90_4222a65c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-14T09:13:06Z",
+      "side": 1,
+      "message": "IIRC, this should be upsteam request. Indeed, power saving mode doesn\u0027t impat tethering on AOSP but we don\u0027t know the behavior on OEM side. I think it\u0027s nice to have this feature if OEM want to show different text when power saving mode on.\nJean, how do you think?",
+      "parentUuid": "dbbd6340_8cc69008",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 10
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8d3f7db7_7e583267",
         "filename": "packages/Tethering/res/values/config.xml",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a64a981a_ad9a00e2",
+        "filename": "packages/Tethering/res/values/config.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-14T09:13:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d3f7db7_7e583267",
+      "range": {
+        "startLine": 174,
+        "startChar": 59,
+        "endLine": 174,
+        "endChar": 68
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "a534caf3_cfdcb309",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 696,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-14T09:13:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a1d30ed0_504c1467",
+      "range": {
+        "startLine": 695,
+        "startChar": 16,
+        "endLine": 696,
+        "endChar": 88
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d5b1dd51_2fff90c5",
         "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
         "patchSetId": 1
@@ -91,6 +163,30 @@
       "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "31a4c6ed_67e0a8a7",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1411,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-14T09:13:06Z",
+      "side": 1,
+      "message": "No other test case needs to get power saving mode value. It\u0027s enough to initial value here.",
+      "parentUuid": "d5b1dd51_2fff90c5",
+      "range": {
+        "startLine": 1411,
+        "startChar": 8,
+        "endLine": 1411,
+        "endChar": 70
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "93181ef5_2fa7a5bb",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1414,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-14T09:13:06Z",
+      "side": 1,
+      "message": "I have ran this case 10 times and each run only took around 100ms. Even cuttlefish is 10 times slow, this test should not take more than 60s.",
+      "parentUuid": "306ca724_ef2c2981",
+      "range": {
+        "startLine": 1413,
+        "startChar": 8,
+        "endLine": 1414,
+        "endChar": 85
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "562bfec5_5d4b1f17",
         "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
         "patchSetId": 1
@@ -137,6 +257,30 @@
       "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c146b2ce_ef61a9c7",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1418,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-14T09:13:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "562bfec5_5d4b1f17",
+      "range": {
+        "startLine": 1418,
+        "startChar": 15,
+        "endLine": 1418,
+        "endChar": 35
+      },
+      "revId": "a5ddd944a08aa842fef84c5601dc3c35641b3735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
