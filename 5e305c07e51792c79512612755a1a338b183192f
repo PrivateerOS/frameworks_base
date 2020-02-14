@@ -2,6 +2,75 @@
   "comments": [
     {
       "key": {
+        "uuid": "89728210_2a34525d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2020-02-14T01:44:20Z",
+      "side": 1,
+      "message": "I recommend not to change this behavior. afaik, latin numbers have weak directionality therefore they stay on the right. they should not be on the left.",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 89
+      },
+      "revId": "5e305c07e51792c79512612755a1a338b183192f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "25ff6289_85ea73de",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2020-02-14T01:44:20Z",
+      "side": 1,
+      "message": "you mentioned that this is already fixed on another tracker. as far as i know the fix was not in textview.",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 100
+      },
+      "revId": "5e305c07e51792c79512612755a1a338b183192f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2fee5b03_d616bb4f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2020-02-14T01:44:20Z",
+      "side": 1,
+      "message": "i agree with this statement. an expert eye would be best but at the end of the day this might be the right choice.",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 57
+      },
+      "revId": "5e305c07e51792c79512612755a1a338b183192f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "add64935_c7b604ea",
         "filename": "core/java/android/widget/TextView.java",
         "patchSetId": 3
@@ -18,6 +87,29 @@
         "startChar": 12,
         "endLine": 12808,
         "endChar": 0
+      },
+      "revId": "5e305c07e51792c79512612755a1a338b183192f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3954f96a_fa239391",
+        "filename": "core/java/android/widget/TextView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 12839,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2020-02-14T01:44:20Z",
+      "side": 1,
+      "message": "this changes the meaning of FIRST_STRONG\n\nif layout direction which is based on locale is RTL this used to decide that the text direction should be RTL. \n\nIt might be the case that you solved multiple problems are once and I do not understand the changes. \n\nHowever changing API behavior cannot be accepted. FIRST_STRONG should work based on locale. \nFor example, if text is empty, and the locale is RTL, then the text direction should be RTL by default.",
+      "range": {
+        "startLine": 12839,
+        "startChar": 16,
+        "endLine": 12839,
+        "endChar": 67
       },
       "revId": "5e305c07e51792c79512612755a1a338b183192f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
