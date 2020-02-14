@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "12b6b491_d77916f8",
+        "filename": "core/xsd/vts/vts_permission_validate_test.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1088076
+      },
+      "writtenOn": "2020-02-14T05:56:50Z",
+      "side": 1,
+      "message": "just to confirm, no adb root needed? can we remove this preparer?",
+      "revId": "f11220582c017f140c227748c24d2f988e9391c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
