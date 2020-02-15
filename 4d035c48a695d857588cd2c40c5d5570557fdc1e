@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3db771a0_2565c6d5",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 820,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-15T05:29:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e3bb0d6d_b09b05c6",
+      "range": {
+        "startLine": 820,
+        "startChar": 16,
+        "endLine": 820,
+        "endChar": 17
+      },
+      "revId": "4d035c48a695d857588cd2c40c5d5570557fdc1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "26688492_5f7f6a0e",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "4d035c48a695d857588cd2c40c5d5570557fdc1e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d343316_53799d26",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-15T05:29:05Z",
+      "side": 1,
+      "message": "This code was gone.",
+      "parentUuid": "26688492_5f7f6a0e",
+      "range": {
+        "startLine": 99,
+        "startChar": 7,
+        "endLine": 102,
+        "endChar": 9
+      },
+      "revId": "4d035c48a695d857588cd2c40c5d5570557fdc1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "cb878ff2_d9594a77",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-15T05:29:05Z",
+      "side": 1,
+      "message": "Ouch! you are right. Remove the design here...",
+      "parentUuid": "900e8249_6f04a51f",
+      "range": {
+        "startLine": 122,
+        "startChar": 12,
+        "endLine": 124,
+        "endChar": 43
+      },
+      "revId": "4d035c48a695d857588cd2c40c5d5570557fdc1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3f3ec882_3fce6c7b",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 4
@@ -91,6 +163,30 @@
       "revId": "4d035c48a695d857588cd2c40c5d5570557fdc1e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f2141a38_694e1c38",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-15T05:29:05Z",
+      "side": 1,
+      "message": "Add the synchronized protection inside.",
+      "parentUuid": "3f3ec882_3fce6c7b",
+      "range": {
+        "startLine": 140,
+        "startChar": 17,
+        "endLine": 140,
+        "endChar": 44
+      },
+      "revId": "4d035c48a695d857588cd2c40c5d5570557fdc1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
