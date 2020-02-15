@@ -69,6 +69,30 @@
       "revId": "62c2e6250ae70f75ee1aef9beeca4d8602ac4f7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "78a451bf_78eebe5c",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidTimeReader.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1115183
+      },
+      "writtenOn": "2020-02-15T04:49:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "963b4518_783d9eb5",
+      "range": {
+        "startLine": 423,
+        "startChar": 23,
+        "endLine": 423,
+        "endChar": 32
+      },
+      "revId": "62c2e6250ae70f75ee1aef9beeca4d8602ac4f7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
