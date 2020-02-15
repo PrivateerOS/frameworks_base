@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "903a2c47_10cb40d0",
+        "filename": "core/java/com/android/internal/os/KernelCpuUidBpfMapReader.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1115183
+      },
+      "writtenOn": "2020-02-15T02:38:11Z",
+      "side": 1,
+      "message": "Yes, in my testing (on pixel 4) it takes a lot to even get it up to 25 ms, that only happens if I create hundreds of extra UIDs and then force them all to run in between 2 consecutive reads.\nNot sure I understand what you mean RE: the locking mechanism, could you elaborate?",
+      "parentUuid": "6d23f147_3471003f",
+      "range": {
+        "startLine": 36,
+        "startChar": 3,
+        "endLine": 37,
+        "endChar": 9
+      },
+      "revId": "62c2e6250ae70f75ee1aef9beeca4d8602ac4f7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "963b4518_783d9eb5",
         "filename": "core/java/com/android/internal/os/KernelCpuUidTimeReader.java",
         "patchSetId": 7
