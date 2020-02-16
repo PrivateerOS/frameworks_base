@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f30bf784_0db72cba",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1604868
+      },
+      "writtenOn": "2020-02-16T14:26:13Z",
+      "side": 1,
+      "message": "we checked in LG device and Pixel device by selecting Italiano language and could not find latin number in keyboard.can you please let us know how can we find latin number in keyboard. ?",
+      "parentUuid": "89728210_2a34525d",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 89
+      },
+      "revId": "5e305c07e51792c79512612755a1a338b183192f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "25ff6289_85ea73de",
         "filename": "/COMMIT_MSG",
         "patchSetId": 3
@@ -105,6 +129,30 @@
       "writtenOn": "2020-02-14T01:44:20Z",
       "side": 1,
       "message": "this changes the meaning of FIRST_STRONG\n\nif layout direction which is based on locale is RTL this used to decide that the text direction should be RTL. \n\nIt might be the case that you solved multiple problems are once and I do not understand the changes. \n\nHowever changing API behavior cannot be accepted. FIRST_STRONG should work based on locale. \nFor example, if text is empty, and the locale is RTL, then the text direction should be RTL by default.",
+      "range": {
+        "startLine": 12839,
+        "startChar": 16,
+        "endLine": 12839,
+        "endChar": 67
+      },
+      "revId": "5e305c07e51792c79512612755a1a338b183192f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "112ec547_d145ac0e",
+        "filename": "core/java/android/widget/TextView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 12839,
+      "author": {
+        "id": 1604868
+      },
+      "writtenOn": "2020-02-16T14:26:13Z",
+      "side": 1,
+      "message": "yes this patch is able to solve multiple problems for RTL requirements.and the related cts test case was working fine till POS and it was not creating any problem for any vendor. so requesting you to adopt the test case as like POS.",
+      "parentUuid": "3954f96a_fa239391",
       "range": {
         "startLine": 12839,
         "startChar": 16,
