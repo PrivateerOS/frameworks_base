@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "30d0afb6_4ffa0e2a",
+        "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/PipToHomeTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2020-02-18T18:10:48Z",
+      "side": 1,
+      "message": "Nit, can remove unused lines in this file?",
+      "revId": "603498c5b56e2c0887ed15733ba96f6c795b3561",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b6fe7d0_c9e5cfb7",
+        "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/PipToHomeTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2020-02-18T18:10:48Z",
+      "side": 1,
+      "message": "Nit, maybe name this wallpaper?",
+      "range": {
+        "startLine": 84,
+        "startChar": 32,
+        "endLine": 84,
+        "endChar": 42
+      },
+      "revId": "603498c5b56e2c0887ed15733ba96f6c795b3561",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
