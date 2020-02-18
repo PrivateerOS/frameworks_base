@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "81ae59da_5fd27f7c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 5996,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2020-02-18T09:49:17Z",
+      "side": 1,
+      "message": "I don\u0027t understand the meaning of this check. Could you please add a comment?",
+      "range": {
+        "startLine": 5996,
+        "startChar": 8,
+        "endLine": 5996,
+        "endChar": 45
+      },
+      "revId": "6f3555d3eeeff2a175346444c1003c27d1dfd073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3a43cb8a_a572b6eb",
         "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
         "patchSetId": 7
@@ -42,6 +65,29 @@
         "startChar": 47,
         "endLine": 342,
         "endChar": 80
+      },
+      "revId": "6f3555d3eeeff2a175346444c1003c27d1dfd073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bcf84206_1fbfe791",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 5835,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2020-02-18T09:49:17Z",
+      "side": 1,
+      "message": "This doesn\u0027t verify anything... shouldn\u0027t it be TRANSPORT_CELLULAR?",
+      "range": {
+        "startLine": 5835,
+        "startChar": 76,
+        "endLine": 5835,
+        "endChar": 81
       },
       "revId": "6f3555d3eeeff2a175346444c1003c27d1dfd073",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
