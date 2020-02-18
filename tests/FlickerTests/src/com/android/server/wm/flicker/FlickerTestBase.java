@@ -18,6 +18,11 @@ package com.android.server.wm.flicker;
 
 import static androidx.test.InstrumentationRegistry.getInstrumentation;
 
+import static com.android.server.wm.flicker.helpers.AutomationUtils.clearRecents;
+import static com.android.server.wm.flicker.helpers.AutomationUtils.closePipWindow;
+import static com.android.server.wm.flicker.helpers.AutomationUtils.exitSplitScreen;
+import static com.android.server.wm.flicker.helpers.AutomationUtils.hasPipWindow;
+import static com.android.server.wm.flicker.helpers.AutomationUtils.isInSplitScreen;
 import static com.android.server.wm.flicker.helpers.AutomationUtils.setDefaultWait;
 
 import static com.google.common.truth.Truth.assertWithMessage;
@@ -33,6 +38,7 @@ import com.android.server.wm.flicker.TransitionRunner.TransitionResult;
 import org.junit.After;
 import org.junit.AfterClass;
 import org.junit.Before;
+import org.junit.BeforeClass;
 
 import java.util.HashMap;
 import java.util.List;
@@ -58,6 +64,26 @@ public class FlickerTestBase {
     UiDevice mUiDevice;
     private List<TransitionResult> mResults;
     private TransitionResult mLastResult = null;
+
+    /**
+     * Ensures that the device is in the home screen, without a Pip window or split screen,
+     * and with an empty list of recently used apps before executing the flicker tests
+     * to mitigate flakiness.
+     */
+    @BeforeClass
+    public static void ensureDeviceStateBeforeTest() {
+        InstrumentationRegistry.registerInstance(getInstrumentation(), new Bundle());
+        UiDevice device = UiDevice.getInstance(InstrumentationRegistry.getInstrumentation());
+
+        if (isInSplitScreen(device)) {
+            exitSplitScreen(device);
+        }
+        if (hasPipWindow(device)) {
+            closePipWindow(device);
+        }
+        clearRecents(device);
+        device.pressHome();
+    }
 
     @Before
     public void setUp() {
