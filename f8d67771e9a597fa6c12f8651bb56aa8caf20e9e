@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4460198a_71591f0e",
+        "filename": "packages/StatementService/src/com/android/statementservice/DirectStatementService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 1000322
+      },
+      "writtenOn": "2020-02-19T02:05:06Z",
+      "side": 1,
+      "message": "Just change the above \"catch (AssociationServiceException e)\" to a broad \"catch (Exception e)\" -- the behavior here applies to any failure we might encounter.",
+      "range": {
+        "startLine": 284,
+        "startChar": 0,
+        "endLine": 287,
+        "endChar": 0
+      },
+      "revId": "f8d67771e9a597fa6c12f8651bb56aa8caf20e9e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
