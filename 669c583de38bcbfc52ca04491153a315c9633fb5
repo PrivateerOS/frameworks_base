@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c31f613a_7b8f3533",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1113920
+      },
+      "writtenOn": "2020-02-19T22:42:56Z",
+      "side": 1,
+      "message": "For either the Hotspot roaming and Hotspot no internet cases - it might make more sense for default to be com.android.settings.WIFI_TETHER_SETTINGS as the likely expected user action is to turn of Wifi Hotspot.  So maybe the showNotificationLocked API needs another intent param than hardcoding here.",
+      "range": {
+        "startLine": 395,
+        "startChar": 59,
+        "endLine": 395,
+        "endChar": 74
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
