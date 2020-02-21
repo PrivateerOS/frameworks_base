@@ -107,79 +107,84 @@ public abstract class TvInputService extends Service {
 
     @Override
     public final IBinder onBind(Intent intent) {
-        return new ITvInputService.Stub() {
-            @Override
-            public void registerCallback(ITvInputServiceCallback cb) {
-                if (cb != null) {
-                    mCallbacks.register(cb);
+        if (SERVICE_INTERFACE.equals(intent.getAction())) {
+            return new ITvInputService.Stub() {
+                @Override
+                public void registerCallback(ITvInputServiceCallback cb) {
+                    if (cb != null) {
+                        mCallbacks.register(cb);
+                    }
                 }
-            }
 
-            @Override
-            public void unregisterCallback(ITvInputServiceCallback cb) {
-                if (cb != null) {
-                    mCallbacks.unregister(cb);
+                @Override
+                public void unregisterCallback(ITvInputServiceCallback cb) {
+                    if (cb != null) {
+                        mCallbacks.unregister(cb);
+                    }
                 }
-            }
 
-            @Override
-            public void createSession(InputChannel channel, ITvInputSessionCallback cb,
-                    String inputId) {
-                if (channel == null) {
-                    Log.w(TAG, "Creating session without input channel");
+                @Override
+                public void createSession(InputChannel channel, ITvInputSessionCallback cb,
+                        String inputId) {
+                    if (channel == null) {
+                        Log.w(TAG, "Creating session without input channel");
+                    }
+                    if (cb == null) {
+                        return;
+                    }
+                    SomeArgs args = SomeArgs.obtain();
+                    args.arg1 = channel;
+                    args.arg2 = cb;
+                    args.arg3 = inputId;
+                    mServiceHandler.obtainMessage(ServiceHandler.DO_CREATE_SESSION, args)
+                            .sendToTarget();
                 }
-                if (cb == null) {
-                    return;
+
+                @Override
+                public void createRecordingSession(ITvInputSessionCallback cb, String inputId) {
+                    if (cb == null) {
+                        return;
+                    }
+                    SomeArgs args = SomeArgs.obtain();
+                    args.arg1 = cb;
+                    args.arg2 = inputId;
+                    mServiceHandler.obtainMessage(ServiceHandler.DO_CREATE_RECORDING_SESSION, args)
+                            .sendToTarget();
                 }
-                SomeArgs args = SomeArgs.obtain();
-                args.arg1 = channel;
-                args.arg2 = cb;
-                args.arg3 = inputId;
-                mServiceHandler.obtainMessage(ServiceHandler.DO_CREATE_SESSION, args).sendToTarget();
-            }
 
-            @Override
-            public void createRecordingSession(ITvInputSessionCallback cb, String inputId) {
-                if (cb == null) {
-                    return;
+                @Override
+                public void notifyHardwareAdded(TvInputHardwareInfo hardwareInfo) {
+                    mServiceHandler.obtainMessage(ServiceHandler.DO_ADD_HARDWARE_INPUT,
+                            hardwareInfo).sendToTarget();
                 }
-                SomeArgs args = SomeArgs.obtain();
-                args.arg1 = cb;
-                args.arg2 = inputId;
-                mServiceHandler.obtainMessage(ServiceHandler.DO_CREATE_RECORDING_SESSION, args)
-                        .sendToTarget();
-            }
 
-            @Override
-            public void notifyHardwareAdded(TvInputHardwareInfo hardwareInfo) {
-                mServiceHandler.obtainMessage(ServiceHandler.DO_ADD_HARDWARE_INPUT,
-                        hardwareInfo).sendToTarget();
-            }
+                @Override
+                public void notifyHardwareRemoved(TvInputHardwareInfo hardwareInfo) {
+                    mServiceHandler.obtainMessage(ServiceHandler.DO_REMOVE_HARDWARE_INPUT,
+                            hardwareInfo).sendToTarget();
+                }
 
-            @Override
-            public void notifyHardwareRemoved(TvInputHardwareInfo hardwareInfo) {
-                mServiceHandler.obtainMessage(ServiceHandler.DO_REMOVE_HARDWARE_INPUT,
-                        hardwareInfo).sendToTarget();
-            }
+                @Override
+                public void notifyHdmiDeviceAdded(HdmiDeviceInfo deviceInfo) {
+                    mServiceHandler.obtainMessage(ServiceHandler.DO_ADD_HDMI_INPUT,
+                            deviceInfo).sendToTarget();
+                }
 
-            @Override
-            public void notifyHdmiDeviceAdded(HdmiDeviceInfo deviceInfo) {
-                mServiceHandler.obtainMessage(ServiceHandler.DO_ADD_HDMI_INPUT,
-                        deviceInfo).sendToTarget();
-            }
+                @Override
+                public void notifyHdmiDeviceRemoved(HdmiDeviceInfo deviceInfo) {
+                    mServiceHandler.obtainMessage(ServiceHandler.DO_REMOVE_HDMI_INPUT,
+                            deviceInfo).sendToTarget();
+                }
 
-            @Override
-            public void notifyHdmiDeviceRemoved(HdmiDeviceInfo deviceInfo) {
-                mServiceHandler.obtainMessage(ServiceHandler.DO_REMOVE_HDMI_INPUT,
-                        deviceInfo).sendToTarget();
-            }
-
-            @Override
-            public void notifyHdmiDeviceUpdated(HdmiDeviceInfo deviceInfo) {
-                mServiceHandler.obtainMessage(ServiceHandler.DO_UPDATE_HDMI_INPUT,
-                        deviceInfo).sendToTarget();
-            }
-        };
+                @Override
+                public void notifyHdmiDeviceUpdated(HdmiDeviceInfo deviceInfo) {
+                    mServiceHandler.obtainMessage(ServiceHandler.DO_UPDATE_HDMI_INPUT,
+                            deviceInfo).sendToTarget();
+                }
+            };
+        } else {
+            return getAppPrivateInterface(intent);
+        }
     }
 
     /**
@@ -204,6 +209,19 @@ public abstract class TvInputService extends Service {
      */
     @Nullable
     public RecordingSession onCreateRecordingSession(String inputId) {
+        return null;
+    }
+
+    /**
+     * Returns a private communication channel to the TV input. This can be used to provide
+     * domain-specific features that are only known between certain TV inputs and their clients.
+     *
+     * @param intent The Intent that was used to bind to this service.
+     * @hide
+     */
+    @Nullable
+    @SystemApi
+    public IBinder getAppPrivateInterface(@NonNull Intent intent) {
         return null;
     }
 
