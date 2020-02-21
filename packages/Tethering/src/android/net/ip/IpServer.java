@@ -296,6 +296,8 @@ public class IpServer extends StateMachine {
 
     private IpPrefix mIpv4Prefix;
 
+    private InetAddress mStaticIpv4ServerAddr;
+
     public IpServer(
             String ifaceName, Looper looper, int interfaceType, SharedLog log,
             INetd netd, Callback callback, boolean usingLegacyDhcp, Dependencies deps) {
@@ -329,6 +331,10 @@ public class IpServer extends StateMachine {
         addState(mUnavailableState);
 
         setInitialState(mInitialState);
+    }
+
+    public void setStaticIpv4Address(InetAddress address) {
+        mStaticIpv4ServerAddr = address;
     }
 
     /** Interface name which IpServer served.*/

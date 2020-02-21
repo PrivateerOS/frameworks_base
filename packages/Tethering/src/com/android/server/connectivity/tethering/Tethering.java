@@ -199,6 +199,8 @@ public class Tethering {
     private final SharedLog mLog = new SharedLog(TAG);
     private final RemoteCallbackList<ITetheringEventCallback> mTetheringEventCallbacks =
             new RemoteCallbackList<>();
+    private final SparseArray<TetheringRequestParcel> mUnProcessedStaticIpConfigs =
+            new SparseArray<>();
 
     // used to synchronize public access to members
     // TODO: remove mPublicSync to make Tethering lock free
@@ -303,6 +305,7 @@ public class Tethering {
         mTetheringRestriction = new UserRestrictionActionListener(userManager, this);
         final TetheringThreadExecutor executor = new TetheringThreadExecutor(mHandler);
         mActiveDataSubIdListener = new ActiveDataSubIdListener(executor);
+        mNetdCallback = new NetdCallback();
         mPrivateAddressCoordinator = new PrivateAddressCoordinator();
 
         // Load tethering configuration.
@@ -493,8 +496,21 @@ public class Tethering {
         }
     }
 
+    private maybeConfigureStaticIp(final TetheringRequestParcel request, final IpServer ipServer) {
+        if (ipServer == null) {
+            // If IpServer is not created yet, put the request into unprocessed map.
+            mUnProcessedStaticIpConfigs.put(request.tetheringType, request);
+        } else {
+            ipServer.setStaticIpv4Address(request.localIPv4Address);
+            mUnProcessedStaticIpConfigs.remove(type);
+        }
+    }
+
     void startTethering(final TetheringRequestParcel request, final IIntResultListener listener) {
         mHandler.post(() -> {
+            final IpServer ipServer = getIpServer(request.tetheringType);
+            maybeConfigureStaticIp(request, ipServer);
+
             mEntitlementMgr.startProvisioningIfNeeded(request.tetheringType,
                     request.showProvisioningUi);
             enableTetheringInternal(request.tetheringType, true /* enabled */, listener);
@@ -503,6 +519,8 @@ public class Tethering {
 
     void stopTethering(int type) {
         mHandler.post(() -> {
+            mUnProcessedStaticIpConfigs.remove(type);
+
             enableTetheringInternal(type, false /* disabled */, null);
             mEntitlementMgr.stopProvisioningIfNeeded(type);
         });
@@ -530,35 +548,40 @@ public class Tethering {
         switch (type) {
             case TETHERING_WIFI:
                 result = setWifiTethering(enable);
-                sendTetherResult(listener, result);
+                sendTetherResult(listener, result, type);
                 break;
             case TETHERING_USB:
                 result = setUsbTethering(enable);
-                sendTetherResult(listener, result);
+                sendTetherResult(listener, result, type);
                 break;
             case TETHERING_BLUETOOTH:
                 setBluetoothTethering(enable, listener);
                 break;
             case TETHERING_NCM:
                 result = setNcmTethering(enable);
-                sendTetherResult(listener, result);
+                sendTetherResult(listener, result, type);
                 break;
             case TETHERING_ETHERNET:
                 result = setEthernetTethering(enable);
-                sendTetherResult(listener, result);
+                sendTetherResult(listener, result, type);
                 break;
             default:
                 Log.w(TAG, "Invalid tether type.");
-                sendTetherResult(listener, TETHER_ERROR_UNKNOWN_IFACE);
+                sendTetherResult(listener, TETHER_ERROR_UNKNOWN_IFACE, type);
         }
     }
 
-    private void sendTetherResult(final IIntResultListener listener, int result) {
+    private void sendTetherResult(final IIntResultListener listener, final int result,
+            final int type) {
         if (listener != null) {
             try {
                 listener.onResult(result);
             } catch (RemoteException e) { }
         }
+
+        // If changing tethering fail, remove corresponding request
+        // no matter who trigger the start/stop.
+        if (result != TETHER_ERROR_NO_ERROR) mUnProcessedStaticIpConfigs.remove(type);
     }
 
     private int setWifiTethering(final boolean enable) {
@@ -588,7 +611,7 @@ public class Tethering {
         if (adapter == null || !adapter.isEnabled()) {
             Log.w(TAG, "Tried to enable bluetooth tethering with null or disabled adapter. null: "
                     + (adapter == null));
-            sendTetherResult(listener, TETHER_ERROR_SERVICE_UNAVAIL);
+            sendTetherResult(listener, TETHER_ERROR_SERVICE_UNAVAIL, TETHERING_BLUETOOTH);
             return;
         }
 
@@ -617,7 +640,7 @@ public class Tethering {
                 final int result = (((BluetoothPan) proxy).isTetheringOn() == enable)
                         ? TETHER_ERROR_NO_ERROR
                         : TETHER_ERROR_MASTER_ERROR;
-                sendTetherResult(listener, result);
+                sendTetherResult(listener, result, TETHERING_BLUETOOTH);
                 adapter.closeProfileProxy(BluetoothProfile.PAN, proxy);
             }
         }, BluetoothProfile.PAN);
@@ -2342,6 +2365,10 @@ public class Tethering {
                              makeControlCallback(), mConfig.enableLegacyDhcpServer,
                              mDeps.getIpServerDependencies()));
         mTetherStates.put(iface, tetherState);
+        final TetheringRequestParcel request = mUnProcessedStaticIpConfigs.get(interfaceType);
+        if (request != null) {
+            maybeConfigureStaticIp(requet, tetherState.ipServer);
+        }
         tetherState.ipServer.start();
     }
 
