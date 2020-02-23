@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3dd4abec_1dfc7cea",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 854,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2020-02-23T13:22:32Z",
+      "side": 1,
+      "message": "shouldn\u0027t this just go on line 846?",
+      "range": {
+        "startLine": 854,
+        "startChar": 0,
+        "endLine": 854,
+        "endChar": 41
+      },
+      "revId": "f5853cadb872b6f27648d9b79fa3baa5ce51f139",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
