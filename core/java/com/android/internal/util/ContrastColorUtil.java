@@ -84,12 +84,6 @@ public class ContrastColorUtil {
      * @return True if the bitmap is grayscale; false if it is color or too large to examine.
      */
     public boolean isGrayscaleIcon(Bitmap bitmap) {
-        // quick test: reject large bitmaps
-        if (bitmap.getWidth() > mGrayscaleIconMaxSize
-                || bitmap.getHeight() > mGrayscaleIconMaxSize) {
-            return false;
-        }
-
         synchronized (sLock) {
             Pair<Boolean, Integer> cached = mGrayscaleBitmapCache.get(bitmap);
             if (cached != null) {
