@@ -22,6 +22,30 @@
       "revId": "5e36b056abc29e673c06baf6ab6c374e70b14d5b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7097db87_ea00abec",
+        "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/FlickerTestBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1436778
+      },
+      "writtenOn": "2020-02-24T09:14:45Z",
+      "side": 1,
+      "message": "I agree, but I cannot guarantee that we will have used the device before, and not another test which left it on an unknown state (it\u0027s a physical device, not an emulator started for the task). \n\nI put the code in the base class, which all tests inherit from, to be as robust as possible since it would be in  pre-submit. But I\u0027m not against moving it to the teardown of the test itself if you think it makes the tests more clear",
+      "parentUuid": "7606b76d_a8aa0d47",
+      "range": {
+        "startLine": 72,
+        "startChar": 12,
+        "endLine": 72,
+        "endChar": 27
+      },
+      "revId": "5e36b056abc29e673c06baf6ab6c374e70b14d5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
