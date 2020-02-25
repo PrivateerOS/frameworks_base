@@ -94,6 +94,30 @@
       "revId": "5e36b056abc29e673c06baf6ab6c374e70b14d5b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "40ad05c0_d61de533",
+        "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/FlickerTestBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1436778
+      },
+      "writtenOn": "2020-02-25T12:38:56Z",
+      "side": 1,
+      "message": "I updated aosp/1153636 to include a target_preparer for device cleanup.\n\nWith this new preparer the flicker tests would no longer leave the device in an inconsistent state, even if there was an OS crash.\n\nHowever, it may be interesting to keep part of this CL to produce an exceptions with descriptive messages if the device is not in the expected state (i.e.: Flicker test failuer: Device is in split screen\") to prevent us from analyzing eventual test failures caused by external sources.\n\nOtherwise I can abandon this CL.",
+      "parentUuid": "88f104f8_87f78155",
+      "range": {
+        "startLine": 72,
+        "startChar": 12,
+        "endLine": 72,
+        "endChar": 27
+      },
+      "revId": "5e36b056abc29e673c06baf6ab6c374e70b14d5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
