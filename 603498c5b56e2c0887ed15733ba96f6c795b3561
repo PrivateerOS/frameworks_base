@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "968fff2a_5337f5fb",
+        "filename": "tests/FlickerTests/AndroidTest.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1436778
+      },
+      "writtenOn": "2020-02-25T11:58:15Z",
+      "side": 1,
+      "message": "Done.\n\nI included a target_preparer for the device cleanup, which reboots the device. This should reset it back to its default configurations. Also, would ensure that the next test works even if there was a OS crash during the test.",
+      "parentUuid": "9b2cd416_6f74dc99",
+      "range": {
+        "startLine": 13,
+        "startChar": 51,
+        "endLine": 15,
+        "endChar": 62
+      },
+      "revId": "603498c5b56e2c0887ed15733ba96f6c795b3561",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "30d0afb6_4ffa0e2a",
         "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/PipToHomeTest.java",
         "patchSetId": 6
