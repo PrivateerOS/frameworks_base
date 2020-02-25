@@ -41,12 +41,14 @@ import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.ArgumentMatchers.eq
 import org.mockito.Mock
 import org.mockito.Mockito.doReturn
+import org.mockito.Mockito.doThrow
 import org.mockito.Mockito.never
 import org.mockito.Mockito.reset
 import org.mockito.Mockito.spy
 import org.mockito.Mockito.times
 import org.mockito.Mockito.verify
 import org.mockito.MockitoAnnotations
+import java.util.MissingFormatArgumentException
 
 const val TEST_SUBID = 0
 const val WIFI_ICON_ID = 1
@@ -83,16 +85,22 @@ class TetheringNotificationUpdaterTest {
                 .getStringArray(R.array.tethering_notification_icons)
         doReturn(arrayOf("WIFI;android.test:drawable/wifi")).`when`(testResources)
                 .getStringArray(R.array.tethering_notification_icons)
-        doReturn(TITTLE).`when`(defaultResources).getString(R.string.tethering_notification_title)
+        doReturn(arrayOfNulls<String>(0)).`when`(defaultResources)
+                .getStringArray(R.array.tethering_downstream_combinations)
+        doReturn(arrayOf("WIFI;Hotspot")).`when`(testResources)
+                .getStringArray(R.array.tethering_downstream_combinations)
+        doReturn(TITTLE).`when`(defaultResources)
+                .getString(eq(R.string.tethering_notification_title), any())
         doReturn(MESSAGE).`when`(defaultResources)
-                .getString(R.string.tethering_notification_message)
+                .getString(eq(R.string.tethering_notification_message), any())
         doReturn(MESSAGE).`when`(defaultResources)
-                .getString(R.string.tethering_notification_message_power_saving)
-        doReturn(TEST_TITTLE).`when`(testResources).getString(R.string.tethering_notification_title)
+                .getString(eq(R.string.tethering_notification_message_power_saving), any())
+        doReturn(TEST_TITTLE).`when`(testResources)
+                .getString(eq(R.string.tethering_notification_title), any())
         doReturn(TEST_MESSAGE).`when`(testResources)
-                .getString(R.string.tethering_notification_message)
+                .getString(eq(R.string.tethering_notification_message), any())
         doReturn(TEST_MESSAGE_POWER_SAVE).`when`(testResources)
-                .getString(R.string.tethering_notification_message_power_saving)
+                .getString(eq(R.string.tethering_notification_message_power_saving), any())
         doReturn(USB_ICON_ID).`when`(defaultResources)
                 .getIdentifier(eq("android.test:drawable/usb"), any(), any())
         doReturn(BT_ICON_ID).`when`(defaultResources)
@@ -205,19 +213,22 @@ class TetheringNotificationUpdaterTest {
         verifyNotification()
     }
 
-    private fun assertIconNumbers(number: Int, configs: Array<String?>) {
-        doReturn(configs).`when`(defaultResources)
-                .getStringArray(R.array.tethering_notification_icons)
-        assertEquals(number,
-                notificationUpdater.getIcons(R.array.tethering_notification_icons).size())
+    private fun assertConfigNumbers(resId: Int, number: Int, configs: Array<String?>) {
+        doReturn(configs).`when`(defaultResources).getStringArray(resId)
+        assertEquals(number, notificationUpdater.getConfigs(defaultResources, resId).size())
     }
 
     @Test
-    fun testGetIcons() {
-        assertIconNumbers(0, arrayOfNulls<String>(0))
-        assertIconNumbers(0, arrayOf(null, ""))
-        assertIconNumbers(2,
+    fun testGetConfigs() {
+        assertConfigNumbers(R.array.tethering_notification_icons, 0, arrayOfNulls<String>(0))
+        assertConfigNumbers(R.array.tethering_notification_icons, 0, arrayOf(null, ""))
+        assertConfigNumbers(R.array.tethering_notification_icons, 2,
                 arrayOf(";", "WIFI", "1;2", " USB,; ", " BT ; android.test:drawable/xxx "))
+
+        assertConfigNumbers(R.array.tethering_downstream_combinations, 0, arrayOfNulls<String>(0))
+        assertConfigNumbers(R.array.tethering_downstream_combinations, 0, arrayOf(null, ""))
+        assertConfigNumbers(R.array.tethering_downstream_combinations, 1,
+                arrayOf(";", "wifi", "1;2", " Usb,; ", " BT ; Bluetooth"))
     }
 
     @Test
@@ -261,5 +272,19 @@ class TetheringNotificationUpdaterTest {
         // No downstream. No notification.
         notificationUpdater.onDownstreamChanged(DOWNSTREAM_NONE)
         verifyNotification()
+    }
+
+    @Test
+    fun testGetFormatString_WrongFormat() {
+        doThrow(MissingFormatArgumentException("%10\$d")).`when`(defaultResources)
+                .getString(eq(R.string.tethering_notification_title), any())
+        doReturn(TEST_TITTLE).`when`(defaultResources)
+                .getString(R.string.tethered_notification_title)
+
+        assertEquals(TEST_TITTLE, notificationUpdater.getFormatString(
+                defaultResources,
+                R.string.tethering_notification_title,
+                "Tethering",
+                R.string.tethered_notification_title))
     }
 }
