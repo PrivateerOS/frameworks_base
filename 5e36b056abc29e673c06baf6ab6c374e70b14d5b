@@ -70,6 +70,30 @@
       "revId": "5e36b056abc29e673c06baf6ab6c374e70b14d5b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "88f104f8_87f78155",
+        "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/FlickerTestBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1436778
+      },
+      "writtenOn": "2020-02-25T08:50:00Z",
+      "side": 1,
+      "message": "Right now, the device is in an unknown state because (probably) of a OS crash during the test, which JUnit could not recover from (e.g. a SF crash). When such problem happens the automation engine is disconnected and I cannot interact with the app anymore until a new app instrumentation starts and the device will be left in an unknown state.\n\nAn instrumentation is created when a new test suite is launched (adb shell am instrument \u003cINSTRUMENTATION\u003e \u003cTEST SUITE\u003e) which atest and intellij do internally.\n\n(1) If I put the code on the test teardown: If there is an OS crash, all tests will fail until the device goes back into a known state (as it happens now).\n\n(2) If I put the code before the test: Even if there was a crash before, I can still take the device to a known state before executing the tests, making them less flaky.\n\nBut I totally agree with you, it would be better to put them on BeforeClass instead of before each test, since it needs to run only once.",
+      "parentUuid": "73452170_d66b5169",
+      "range": {
+        "startLine": 72,
+        "startChar": 12,
+        "endLine": 72,
+        "endChar": 27
+      },
+      "revId": "5e36b056abc29e673c06baf6ab6c374e70b14d5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
