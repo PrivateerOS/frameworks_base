@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "044b93d3_6a5d2629",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 672,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-02-25T02:48:43Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d5568f7c_bc56e4b4",
+      "range": {
+        "startLine": 672,
+        "startChar": 8,
+        "endLine": 672,
+        "endChar": 32
+      },
+      "revId": "135c15660962aba15c7a7040b628580c132526b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3302e0bd_77b23ac3",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 1
@@ -93,6 +117,30 @@
       "revId": "135c15660962aba15c7a7040b628580c132526b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dfb853ff_3b26f301",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1100,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-02-25T02:48:43Z",
+      "side": 1,
+      "message": "Yes, you are right. If stop() is called, then IpServer statemchine would go to UnavailableState that don\u0027t handle CMD_IPV6_TETHER_UPDATE(so updateUpstreamIPv6LinkProperties don\u0027t be called). The alternative way is move clearIpv6ForwardingRules() to stopIPv6(). But I am also fine to keep it here that we can both clear ipv6 and ipv4 rules here when we support ipv4 offload.",
+      "parentUuid": "d4830496_e929db77",
+      "range": {
+        "startLine": 1100,
+        "startChar": 12,
+        "endLine": 1100,
+        "endChar": 36
+      },
+      "revId": "135c15660962aba15c7a7040b628580c132526b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
