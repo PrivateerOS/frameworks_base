@@ -46,6 +46,30 @@
       "revId": "5e36b056abc29e673c06baf6ab6c374e70b14d5b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "73452170_d66b5169",
+        "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/FlickerTestBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2020-02-25T00:46:37Z",
+      "side": 1,
+      "message": "I am still a bit confused. If you are handling an unknown state due to a test, IMO it should be in that test\u0027s teardown, if its because the device was in an unknown state when you started the test suite, then it should be in a BeforeClass not before every test.",
+      "parentUuid": "7097db87_ea00abec",
+      "range": {
+        "startLine": 72,
+        "startChar": 12,
+        "endLine": 72,
+        "endChar": 27
+      },
+      "revId": "5e36b056abc29e673c06baf6ab6c374e70b14d5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
