@@ -118,6 +118,30 @@
       "revId": "5e36b056abc29e673c06baf6ab6c374e70b14d5b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "adafca12_09c91b26",
+        "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/FlickerTestBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2020-02-26T17:12:47Z",
+      "side": 1,
+      "message": "Yeah instead of recovering, adding a log or abandoning this cl makes sense to me since this the clean up will be done by the target_preparer.",
+      "parentUuid": "40ad05c0_d61de533",
+      "range": {
+        "startLine": 72,
+        "startChar": 12,
+        "endLine": 72,
+        "endChar": 27
+      },
+      "revId": "5e36b056abc29e673c06baf6ab6c374e70b14d5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
