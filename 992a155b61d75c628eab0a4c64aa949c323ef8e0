@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a2b9017a_be003828",
+        "filename": "tests/FlickerTests/AndroidTest.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2020-02-26T17:23:39Z",
+      "side": 1,
+      "message": "nit: i think this can also be removed now. This was causing a reboot in the beginning.",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 0
+      },
+      "revId": "992a155b61d75c628eab0a4c64aa949c323ef8e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "960e4a53_4577547c",
+        "filename": "tests/FlickerTests/AndroidTest.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2020-02-26T17:23:39Z",
+      "side": 1,
+      "message": "nit: update comments.",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 49
+      },
+      "revId": "992a155b61d75c628eab0a4c64aa949c323ef8e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6a74107a_cd35b527",
+        "filename": "tests/FlickerTests/src/com/android/server/wm/flicker/PipToHomeTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2020-02-26T17:23:39Z",
+      "side": 1,
+      "message": "remove comments, here and below",
+      "range": {
+        "startLine": 47,
+        "startChar": 0,
+        "endLine": 47,
+        "endChar": 74
+      },
+      "revId": "992a155b61d75c628eab0a4c64aa949c323ef8e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
