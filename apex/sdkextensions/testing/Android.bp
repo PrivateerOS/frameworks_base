@@ -20,6 +20,7 @@ apex_test {
     prebuilts: [ "sdkinfo_45" ],
     file_contexts: ":com.android.sdkext-file_contexts",
     installable: false, // Should never be installed on the systemimage
+    min_sdk_version: "current",
     multilib: {
         prefer32: {
             binaries: ["derive_sdk_prefer32"],
