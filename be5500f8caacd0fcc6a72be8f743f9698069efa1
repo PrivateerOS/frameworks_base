@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e000ac5b_195e4c14",
+        "filename": "telephony/java/com/android/internal/telephony/RILConstants.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2020-03-05T20:42:44Z",
+      "side": 1,
+      "message": "Move it below RIL_REQUEST_GET_UICC_APPLICATIONS_ENABLEMENT and set the value to 210.",
+      "revId": "be5500f8caacd0fcc6a72be8f743f9698069efa1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
