@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "12fccad1_e6ea92ad",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 998,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-05T11:17:22Z",
+      "side": 1,
+      "message": "Let\u0027s move this into an else {} to the if() clause in l.1001 to avoid clearing then putting up the notification again.",
+      "range": {
+        "startLine": 998,
+        "startChar": 33,
+        "endLine": 998,
+        "endChar": 50
+      },
+      "revId": "e27a6a6177d7e84bbd8f40df43f026a7a2a0d333",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a114cd0a_84010258",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1003,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-05T11:17:22Z",
+      "side": 1,
+      "message": "I think this needs comments to explain what the spec is here. IIUC, this will post the notification when and only when the user restrictions newly disallow tethering, and tethering used to be active : is that what you are trying to do ? If it is, then it needs comments because it\u0027s difficult to follow, because it depends on l.994, and on l.999, and the various dynamics of restrictions and untethering.",
+      "range": {
+        "startLine": 1003,
+        "startChar": 0,
+        "endLine": 1003,
+        "endChar": 67
+      },
+      "revId": "e27a6a6177d7e84bbd8f40df43f026a7a2a0d333",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f81bdce_d393e2d2",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-05T11:17:22Z",
+      "side": 1,
+      "message": "Is this visible for testing ?",
+      "range": {
+        "startLine": 127,
+        "startChar": 4,
+        "endLine": 127,
+        "endChar": 8
+      },
+      "revId": "e27a6a6177d7e84bbd8f40df43f026a7a2a0d333",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "769b3b7b_48369aa5",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-05T11:17:22Z",
+      "side": 1,
+      "message": "\"show\" I think because this shows it unconditionally.\n\nBut I think it\u0027s not a great architecture because it\u0027s different from what you have for the other notification. This looks like a low-level access API to showing or hiding notifications, but the job of this class is specifically to know whether to post the notifications or not.\n\nConsidering we don\u0027t want to compute the same thing twice, I think we should do :\n• Rename the methods. Instead of setupRestrictedNotification(), call this notifyTetheringDisabledByRestriction().\n• Give a new method called tetheringRestrictionLifted() that will call clearNotification with the right argument. There absolutely should not be a public method that lets clients outside this class cancel arbitrary notifications. This also clarifies things ; today the code clears the notification when the device goes into restriction mode but tethering is not on, which is harmless but makes things less clear.\n• Make clearNotification private again.\n• Keep the notification IDs private to this class.",
+      "range": {
+        "startLine": 131,
+        "startChar": 9,
+        "endLine": 131,
+        "endChar": 14
+      },
+      "revId": "e27a6a6177d7e84bbd8f40df43f026a7a2a0d333",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
