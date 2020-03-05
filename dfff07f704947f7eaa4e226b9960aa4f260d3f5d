@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "40515866_dd6b3b36",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-05T06:53:48Z",
+      "side": 1,
+      "message": "The code is fine, but does this suffice to do everything OEMs asked for ? I seem to remember some of them wanted a different title when power saving is on : has this changed ?",
+      "range": {
+        "startLine": 176,
+        "startChar": 8,
+        "endLine": 180,
+        "endChar": 9
+      },
+      "revId": "dfff07f704947f7eaa4e226b9960aa4f260d3f5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
