@@ -2,6 +2,144 @@
   "comments": [
     {
       "key": {
+        "uuid": "556d2556_40d32266",
+        "filename": "packages/Tethering/res/values/config.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-03-06T10:25:30Z",
+      "side": 1,
+      "message": "Nit: I think upstream is not precise because I think the notification here is only for cellular. However, we also have roaming term in WiFi. Maybe specify it as \"cellular\" or something.\n\nDitto for the comments and other places.",
+      "range": {
+        "startLine": 340,
+        "startChar": 44,
+        "endLine": 340,
+        "endChar": 52
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9b07794_c52dbdd3",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 973,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-03-06T10:25:30Z",
+      "side": 1,
+      "message": "why restrict notification put in this commit? Seem irrelevant? Should be in TNU06?",
+      "range": {
+        "startLine": 973,
+        "startChar": 57,
+        "endLine": 973,
+        "endChar": 81
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86e41d94_faebcf88",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-03-06T10:25:30Z",
+      "side": 1,
+      "message": "You may need to update the comment here. It seems not match as your design here.",
+      "range": {
+        "startLine": 59,
+        "startChar": 13,
+        "endLine": 59,
+        "endChar": 53
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3a9e9538_6ea6d9ff",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-03-06T10:25:30Z",
+      "side": 1,
+      "message": "Nit: How about UPSTREAM_ENABLE_NOTIFICATION_ID? only \"ENABLE\" looks not clear to me.",
+      "range": {
+        "startLine": 61,
+        "startChar": 21,
+        "endLine": 61,
+        "endChar": 43
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93621183_c92686a9",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-03-06T10:25:30Z",
+      "side": 1,
+      "message": "Nit: Able to fit in one line.",
+      "range": {
+        "startLine": 145,
+        "startChar": 16,
+        "endLine": 146,
+        "endChar": 52
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bf488d44_20ce5a57",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-03-06T10:25:30Z",
+      "side": 1,
+      "message": "How about RESTRICT_NOTIFICATION_ID? if clear all notifications is true.",
+      "range": {
+        "startLine": 171,
+        "startChar": 16,
+        "endLine": 171,
+        "endChar": 39
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c31f613a_7b8f3533",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 3
