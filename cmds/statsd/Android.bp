@@ -410,3 +410,14 @@ filegroup {
     name: "statsd-config-proto-def",
     srcs: ["src/statsd_config.proto"],
 }
+
+// Filegroup for statsd log proto definition.
+filegroup {
+    name: "statsd-log-proto-def",
+    srcs: [
+        ":libprotobuf-internal-protos",
+        "src/atoms.proto",
+        "src/atom_field_options.proto",
+        "src/stats_log.proto",
+    ],
+}
