@@ -16,6 +16,24 @@
       "revId": "be5500f8caacd0fcc6a72be8f743f9698069efa1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aef8781b_bc5deea1",
+        "filename": "telephony/java/com/android/internal/telephony/RILConstants.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1588212
+      },
+      "writtenOn": "2020-03-06T12:35:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e000ac5b_195e4c14",
+      "revId": "be5500f8caacd0fcc6a72be8f743f9698069efa1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
