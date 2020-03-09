@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b14ac32d_fcd4f8bd",
+        "filename": "packages/Tethering/tests/unit/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-03-09T07:57:16Z",
+      "side": 1,
+      "message": "As commented in the other change, I\u0027d prefer to avoid adding yet another set of filegroups, and instead have a TetheringCoverageTests suite that includes all test suites needed for coverage",
+      "range": {
+        "startLine": 23,
+        "startChar": 8,
+        "endLine": 24,
+        "endChar": 58
+      },
+      "revId": "49f3176d12be47f2e922f1309b07e5f0ce457814",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
