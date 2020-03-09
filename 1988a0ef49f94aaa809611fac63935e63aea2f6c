@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "eaa086d9_92370ce9",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1550,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-09T06:54:57Z",
+      "side": 1,
+      "message": "Yes, looks like we should remove all this code.",
+      "parentUuid": "dc13a259_b21a61a0",
+      "range": {
+        "startLine": 1544,
+        "startChar": 8,
+        "endLine": 1550,
+        "endChar": 9
+      },
+      "revId": "1988a0ef49f94aaa809611fac63935e63aea2f6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b480eead_0b43a048",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2020-02-03T12:40:55Z",
       "side": 1,
       "message": "I think this was tested before because we have two kind of CONNECTIVITY_ACTION intents. If SUPL one is moved, the test here does not seems meaningful. Should we just remove it? We do not specific test supl in testNetworkFeature(). Even more, we may remove this test?",
+      "range": {
+        "startLine": 1384,
+        "startChar": 28,
+        "endLine": 1384,
+        "endChar": 38
+      },
+      "revId": "1988a0ef49f94aaa809611fac63935e63aea2f6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9c62eae1_2db1c430",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1384,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-09T06:54:57Z",
+      "side": 1,
+      "message": "+1 to removing the code.",
+      "parentUuid": "b480eead_0b43a048",
       "range": {
         "startLine": 1384,
         "startChar": 28,
