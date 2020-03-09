@@ -22,6 +22,30 @@
       "revId": "dfff07f704947f7eaa4e226b9960aa4f260d3f5d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b088c745_a20368b1",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-09T08:44:45Z",
+      "side": 1,
+      "message": "I don\u0027t see any OEM that wants a different title when power saving is on. Only for message part.",
+      "parentUuid": "40515866_dd6b3b36",
+      "range": {
+        "startLine": 176,
+        "startChar": 8,
+        "endLine": 180,
+        "endChar": 9
+      },
+      "revId": "dfff07f704947f7eaa4e226b9960aa4f260d3f5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
