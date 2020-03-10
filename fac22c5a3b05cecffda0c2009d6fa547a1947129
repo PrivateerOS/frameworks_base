@@ -22,6 +22,30 @@
       "revId": "fac22c5a3b05cecffda0c2009d6fa547a1947129",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f0d04a04_9a40adb7",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-10T07:55:17Z",
+      "side": 1,
+      "message": "Remove and update the comment.",
+      "parentUuid": "2c22d676_5ec2d78e",
+      "range": {
+        "startLine": 80,
+        "startChar": 12,
+        "endLine": 80,
+        "endChar": 20
+      },
+      "revId": "fac22c5a3b05cecffda0c2009d6fa547a1947129",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
