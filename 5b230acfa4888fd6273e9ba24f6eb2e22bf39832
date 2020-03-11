@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "bf12981c_475c2a25",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1318,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-03-11T06:25:57Z",
+      "side": 1,
+      "message": "I think (?) at this point setInterfaceUp should be safe, since nothing else should be touching the XFRM-I - it hasn\u0027t been given to the caller yet, it\u0027s not part of a network and is rather inert at this point.\n\nBut if that\u0027s cleaner, I\u0027m happy to switch to InterfaceController? Does it lose any potential flags by not doing a interfaceGetCfg first?",
+      "parentUuid": "744beb17_7b537145",
+      "range": {
+        "startLine": 1318,
+        "startChar": 0,
+        "endLine": 1318,
+        "endChar": 57
+      },
+      "revId": "5b230acfa4888fd6273e9ba24f6eb2e22bf39832",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3a22ffbf_a2bf7d43",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 2
