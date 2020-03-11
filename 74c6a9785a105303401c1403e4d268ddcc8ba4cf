@@ -22,6 +22,30 @@
       "revId": "74c6a9785a105303401c1403e4d268ddcc8ba4cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54ae0e32_844beada",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1559,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-11T14:19:06Z",
+      "side": 0,
+      "message": "If we delete the code below, we should remove this method directly. Because it always returns TYPE_NONE for any NetworkCapabilities.",
+      "parentUuid": "ff8d4a11_ad877b32",
+      "range": {
+        "startLine": 1559,
+        "startChar": 12,
+        "endLine": 1559,
+        "endChar": 29
+      },
+      "revId": "74c6a9785a105303401c1403e4d268ddcc8ba4cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
