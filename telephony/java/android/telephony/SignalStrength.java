@@ -19,7 +19,6 @@ package android.telephony;
 import com.android.telephony.Rlog;
 
 import android.annotation.NonNull;
-import android.annotation.SystemApi;
 import android.compat.annotation.UnsupportedAppUsage;
 import android.os.Build;
 import android.os.Bundle;
@@ -278,8 +277,8 @@ public class SignalStrength implements Parcelable {
      *
      * @hide
      */
-    @SystemApi
-    public SignalStrength(@NonNull SignalStrength s) {
+    @UnsupportedAppUsage
+    public SignalStrength(SignalStrength s) {
         copyFrom(s);
     }
 
