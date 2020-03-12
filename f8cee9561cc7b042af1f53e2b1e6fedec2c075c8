@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "57940f44_64df66f6",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-03-12T18:40:56Z",
+      "side": 1,
+      "message": "setPreferredNetworkType() is deprecated in favor of setPreferredNetworkTypeBitmask(). In addition, the NETWORK_MODE_ constants are @hide, so we really ought to avoid using them in the pubic API. The Bitmask constants are also @System which is closer to something we can use, but still not a great option.\n\nSince we don\u0027t actually give users access to individual RATs anyway, would it be sufficient to map the keys to a list of these constants?\n\nhttps://developer.android.com/reference/android/telephony/AccessNetworkConstants.AccessNetworkType\n\n2G \u003d GERAN\n3G \u003d GERAN, UTRAN\n...\n\nThose are public, which is nice, and they don\u0027t worry themselves with specific RATs (also nice), and they do have the flexibility to turn CDMA on/off (albeit as a single value).\n\nThey also have the benefit of not being related to an API that is either hidden or System (and even the SystemApi is not something that I\u0027m thrilled with... we have had problems with it already, so this kicks the can down the road on needing to lock in new behavior based on the RAT bitmask :-) ).\n\nThe downside is that it requires a two-dimensional carrier config, but we\u0027ve muddled through that in a variety of ways. Even if this becomes 4 keys (2G, 3G, 4G, 5G), that\u0027s survivable since I don\u0027t anticipate exponential growth in radio generations.",
+      "range": {
+        "startLine": 235,
+        "startChar": 13,
+        "endLine": 235,
+        "endChar": 51
+      },
+      "revId": "f8cee9561cc7b042af1f53e2b1e6fedec2c075c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
