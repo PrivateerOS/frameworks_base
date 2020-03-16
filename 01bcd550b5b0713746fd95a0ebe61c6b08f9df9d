@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "9dcc81df_0b27ada3",
+        "filename": "core/java/android/net/NetworkInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 541,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-16T16:05:51Z",
+      "side": 1,
+      "message": "Done. As for @UnsupportedAppUsage, no. That ensures that even if apps call a method via reflection, the call is allowed. But that is only for existing methods that we believe are in use by apps and thus shouldn\u0027t be changed. This method should never be called by an app.",
+      "parentUuid": "35a576b6_ae0f07f5",
+      "range": {
+        "startLine": 541,
+        "startChar": 63,
+        "endLine": 541,
+        "endChar": 69
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f7627101_0d9b8121",
         "filename": "core/java/android/net/NetworkInfo.java",
         "patchSetId": 1
@@ -69,6 +93,30 @@
       "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f0a3fda_4a360df3",
+        "filename": "core/java/android/net/NetworkInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 544,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-16T16:05:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7627101_0d9b8121",
+      "range": {
+        "startLine": 544,
+        "startChar": 12,
+        "endLine": 544,
+        "endChar": 25
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -118,6 +166,54 @@
     },
     {
       "key": {
+        "uuid": "55d8d9d8_c5bfac41",
+        "filename": "core/java/android/net/NetworkInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-16T16:05:51Z",
+      "side": 1,
+      "message": "Personally I find it more legible without commas (and that\u0027s what NetworkAgentInfo uses). Example:\n\nni{WIFI[] CONNECTED}",
+      "parentUuid": "d837894d_dded2aaa",
+      "range": {
+        "startLine": 548,
+        "startChar": 31,
+        "endLine": 548,
+        "endChar": 32
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a6aeb4ac_0dae6cc0",
+        "filename": "core/java/android/net/NetworkInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-16T16:05:51Z",
+      "side": 1,
+      "message": "I think this is infrequent and important enough that it could be uppercase. Left as is.",
+      "parentUuid": "31d4427d_850c83cf",
+      "range": {
+        "startLine": 548,
+        "startChar": 33,
+        "endLine": 548,
+        "endChar": 40
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1b3e826f_e4f0aea5",
         "filename": "core/java/android/net/NetworkInfo.java",
         "patchSetId": 1
@@ -138,6 +234,30 @@
       "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2e934927_1a8fc8dd",
+        "filename": "core/java/android/net/NetworkInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-16T16:05:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1b3e826f_e4f0aea5",
+      "range": {
+        "startLine": 551,
+        "startChar": 31,
+        "endLine": 551,
+        "endChar": 32
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -175,6 +295,30 @@
       "writtenOn": "2020-03-06T02:31:24Z",
       "side": 1,
       "message": "Done",
+      "parentUuid": "305d08d9_7bb00a18",
+      "range": {
+        "startLine": 631,
+        "startChar": 44,
+        "endLine": 631,
+        "endChar": 45
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "35cbac7b_411d40c4",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 631,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-16T16:05:51Z",
+      "side": 1,
+      "message": "Oops. Done.",
       "parentUuid": "305d08d9_7bb00a18",
       "range": {
         "startLine": 631,
@@ -235,6 +379,30 @@
     },
     {
       "key": {
+        "uuid": "738f178d_05cdbf85",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 637,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-16T16:05:51Z",
+      "side": 1,
+      "message": "Shortened to everCaptivePortal and isCaptivePortal.",
+      "parentUuid": "9add2321_00046e5b",
+      "range": {
+        "startLine": 637,
+        "startChar": 49,
+        "endLine": 637,
+        "endChar": 74
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fba7c988_c96328e5",
         "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
         "patchSetId": 1
@@ -267,6 +435,30 @@
         "id": 1306837
       },
       "writtenOn": "2020-03-06T02:31:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fba7c988_c96328e5",
+      "range": {
+        "startLine": 639,
+        "startChar": 52,
+        "endLine": 639,
+        "endChar": 85
+      },
+      "revId": "01bcd550b5b0713746fd95a0ebe61c6b08f9df9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "82e0f16f_d1129608",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 639,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-16T16:05:51Z",
       "side": 1,
       "message": "Done",
       "parentUuid": "fba7c988_c96328e5",
