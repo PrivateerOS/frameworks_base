@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ba69b4db_8184e5fd",
+        "filename": "services/core/java/com/android/server/pm/PackageInstallerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 996,
+      "author": {
+        "id": 1061144
+      },
+      "writtenOn": "2020-03-16T17:15:38Z",
+      "side": 1,
+      "message": "Move this into PackageInstallerSession",
+      "revId": "21a91cb70288b1507aa62862dc7b159d43457867",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "779cea36_7b25691a",
+        "filename": "services/core/java/com/android/server/pm/PackageInstallerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1009,
+      "author": {
+        "id": 1061144
+      },
+      "writtenOn": "2020-03-16T17:15:38Z",
+      "side": 1,
+      "message": "ditto here",
+      "range": {
+        "startLine": 1009,
+        "startChar": 10,
+        "endLine": 1009,
+        "endChar": 38
+      },
+      "revId": "21a91cb70288b1507aa62862dc7b159d43457867",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
