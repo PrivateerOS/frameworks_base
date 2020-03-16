@@ -22,6 +22,30 @@
       "revId": "7230b60b6d716aff54b7439f13c3efd5aace7628",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "69bc3570_ede47dbb",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 7888,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-16T18:56:52Z",
+      "side": 1,
+      "message": "Renamed to getNetworkCapabilitiesWithoutUids(). Done.",
+      "parentUuid": "0f625711_44931f47",
+      "range": {
+        "startLine": 7888,
+        "startChar": 32,
+        "endLine": 7888,
+        "endChar": 60
+      },
+      "revId": "7230b60b6d716aff54b7439f13c3efd5aace7628",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
