@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1c0775fd_a6121778",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 998,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-16T10:29:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12fccad1_e6ea92ad",
+      "range": {
+        "startLine": 998,
+        "startChar": 33,
+        "endLine": 998,
+        "endChar": 50
+      },
+      "revId": "e27a6a6177d7e84bbd8f40df43f026a7a2a0d333",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a114cd0a_84010258",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
         "patchSetId": 8
@@ -36,6 +60,30 @@
       "writtenOn": "2020-03-05T11:17:22Z",
       "side": 1,
       "message": "I think this needs comments to explain what the spec is here. IIUC, this will post the notification when and only when the user restrictions newly disallow tethering, and tethering used to be active : is that what you are trying to do ? If it is, then it needs comments because it\u0027s difficult to follow, because it depends on l.994, and on l.999, and the various dynamics of restrictions and untethering.",
+      "range": {
+        "startLine": 1003,
+        "startChar": 0,
+        "endLine": 1003,
+        "endChar": 67
+      },
+      "revId": "e27a6a6177d7e84bbd8f40df43f026a7a2a0d333",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0a1a779_e42eaeba",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1003,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-16T10:29:40Z",
+      "side": 1,
+      "message": "After spoke with Mark, change the design here. It should be easier to understand.\n* Clear notification when device allowed tethering.\n* Show notification when device disallowed tethering and untether all if any interface is tethering.",
+      "parentUuid": "a114cd0a_84010258",
       "range": {
         "startLine": 1003,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "8d83249d_03c4893b",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-16T10:29:40Z",
+      "side": 1,
+      "message": "Yes. But it change back to private, it\u0027s not used for testing now.",
+      "parentUuid": "6f81bdce_d393e2d2",
+      "range": {
+        "startLine": 127,
+        "startChar": 4,
+        "endLine": 127,
+        "endChar": 8
+      },
+      "revId": "e27a6a6177d7e84bbd8f40df43f026a7a2a0d333",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "769b3b7b_48369aa5",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 8
@@ -91,6 +163,30 @@
       "revId": "e27a6a6177d7e84bbd8f40df43f026a7a2a0d333",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "14f9f48f_097ed607",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-16T10:29:40Z",
+      "side": 1,
+      "message": "Done. Thanks for the suggestion. It\u0027s more clear and safe.",
+      "parentUuid": "769b3b7b_48369aa5",
+      "range": {
+        "startLine": 131,
+        "startChar": 9,
+        "endLine": 131,
+        "endChar": 14
+      },
+      "revId": "e27a6a6177d7e84bbd8f40df43f026a7a2a0d333",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
