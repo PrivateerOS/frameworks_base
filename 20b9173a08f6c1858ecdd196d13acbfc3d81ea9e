@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0eb8646c_dc56c514",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 635,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-03-17T09:38:08Z",
+      "side": 1,
+      "message": "nit: redundant space?",
+      "range": {
+        "startLine": 635,
+        "startChar": 84,
+        "endLine": 635,
+        "endChar": 85
+      },
+      "revId": "20b9173a08f6c1858ecdd196d13acbfc3d81ea9e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c5d926f6_2bf13c1a",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 636,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-03-17T09:38:08Z",
+      "side": 1,
+      "message": "nit: ditto",
+      "range": {
+        "startLine": 636,
+        "startChar": 76,
+        "endLine": 636,
+        "endChar": 77
+      },
+      "revId": "20b9173a08f6c1858ecdd196d13acbfc3d81ea9e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
