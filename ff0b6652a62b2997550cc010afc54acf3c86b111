@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "046e099f_64ca9731",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2621,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2020-03-17T16:31:45Z",
+      "side": 1,
+      "message": "is this part of the change?",
+      "range": {
+        "startLine": 2608,
+        "startChar": 0,
+        "endLine": 2621,
+        "endChar": 51
+      },
+      "revId": "ff0b6652a62b2997550cc010afc54acf3c86b111",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
