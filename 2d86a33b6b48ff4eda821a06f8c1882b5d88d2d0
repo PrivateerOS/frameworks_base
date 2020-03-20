@@ -22,6 +22,30 @@
       "revId": "2d86a33b6b48ff4eda821a06f8c1882b5d88d2d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "816dde45_6a02290d",
+        "filename": "services/core/java/com/android/server/Watchdog.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1497460
+      },
+      "writtenOn": "2020-03-20T10:51:31Z",
+      "side": 1,
+      "message": "Ah thanks, I got confused by the multiple version of IDevicesFactory above.",
+      "parentUuid": "f99d7c24_0034fe94",
+      "range": {
+        "startLine": 119,
+        "startChar": 0,
+        "endLine": 121,
+        "endChar": 59
+      },
+      "revId": "2d86a33b6b48ff4eda821a06f8c1882b5d88d2d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
