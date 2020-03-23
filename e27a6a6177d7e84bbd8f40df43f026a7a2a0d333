@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "d0f3e1ac_9c0cf2a2",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-23T08:42:38Z",
+      "side": 1,
+      "message": "Patchset 10 has this visible (and annotated), it\u0027s fine but contradicts your answer – is this what you intended ?",
+      "parentUuid": "8d83249d_03c4893b",
+      "range": {
+        "startLine": 127,
+        "startChar": 4,
+        "endLine": 127,
+        "endChar": 8
+      },
+      "revId": "e27a6a6177d7e84bbd8f40df43f026a7a2a0d333",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "769b3b7b_48369aa5",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 8

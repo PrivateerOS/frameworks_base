@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ba5865d4_2b1befa0",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1003,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-23T08:42:38Z",
+      "side": 1,
+      "message": "This is reaching pretty deep into an implementation detail of the \"wrapper\". Isn\u0027t untetherAll() idempotent ? If it is, you can just call it always.",
+      "range": {
+        "startLine": 1003,
+        "startChar": 0,
+        "endLine": 1003,
+        "endChar": 59
+      },
+      "revId": "7aa3a12e7e55847a2c5ccb9e89d6985c7be2b69d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "29c45d1c_8b9e3e09",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-23T08:42:38Z",
+      "side": 1,
+      "message": "Should you update the name of this function ? Now it handles only one of the two notifications but its name doesn\u0027t say which.",
+      "range": {
+        "startLine": 115,
+        "startChar": 17,
+        "endLine": 115,
+        "endChar": 41
+      },
+      "revId": "7aa3a12e7e55847a2c5ccb9e89d6985c7be2b69d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "02d20e30_b9695213",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1078,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-23T08:42:38Z",
+      "side": 1,
+      "message": "This looks very ad-hoc and difficult to understand from the caller. Can\u0027t we unify the code paths ?",
+      "range": {
+        "startLine": 1078,
+        "startChar": 22,
+        "endLine": 1078,
+        "endChar": 93
+      },
+      "revId": "7aa3a12e7e55847a2c5ccb9e89d6985c7be2b69d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
