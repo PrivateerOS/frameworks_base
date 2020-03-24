@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b0e779ab_bd02334b",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1003,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-24T10:31:13Z",
+      "side": 1,
+      "message": "Yes, I think so.",
+      "parentUuid": "ba5865d4_2b1befa0",
+      "range": {
+        "startLine": 1003,
+        "startChar": 0,
+        "endLine": 1003,
+        "endChar": 59
+      },
+      "revId": "7aa3a12e7e55847a2c5ccb9e89d6985c7be2b69d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "29c45d1c_8b9e3e09",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 10
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "6797a274_50f69764",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-24T10:31:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "29c45d1c_8b9e3e09",
+      "range": {
+        "startLine": 115,
+        "startChar": 17,
+        "endLine": 115,
+        "endChar": 41
+      },
+      "revId": "7aa3a12e7e55847a2c5ccb9e89d6985c7be2b69d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "02d20e30_b9695213",
         "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
         "patchSetId": 10
@@ -68,6 +116,30 @@
       "revId": "7aa3a12e7e55847a2c5ccb9e89d6985c7be2b69d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8185243c_71b45e5b",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1078,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-24T10:31:13Z",
+      "side": 1,
+      "message": "We are always calling untether now. So this verification is simpler now.",
+      "parentUuid": "02d20e30_b9695213",
+      "range": {
+        "startLine": 1078,
+        "startChar": 22,
+        "endLine": 1078,
+        "endChar": 93
+      },
+      "revId": "7aa3a12e7e55847a2c5ccb9e89d6985c7be2b69d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
