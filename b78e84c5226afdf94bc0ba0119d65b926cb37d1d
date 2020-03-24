@@ -46,6 +46,30 @@
       "revId": "b78e84c5226afdf94bc0ba0119d65b926cb37d1d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "956968ac_fa321c4f",
+        "filename": "telephony/java/android/telephony/CellSignalStrengthCdma.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1124543
+      },
+      "writtenOn": "2020-03-24T23:02:25Z",
+      "side": 1,
+      "message": "Are those other classes documented with an @return javadoc? If not, let\u0027s do that.",
+      "parentUuid": "adb032bd_878eed1a",
+      "range": {
+        "startLine": 321,
+        "startChar": 15,
+        "endLine": 321,
+        "endChar": 21
+      },
+      "revId": "b78e84c5226afdf94bc0ba0119d65b926cb37d1d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
