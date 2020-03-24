@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f27b0d9c_9807912c",
+        "filename": "cmds/idmap2/tests/Idmap2BinaryTests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2020-03-24T00:29:45Z",
+      "side": 0,
+      "message": "nit: I vaguely remember that this diff was in internal branch that hadn\u0027t made to AOSP?  If so do you want a proper cherry-pick?  Or maybe mention the internal SHA for reference?",
+      "range": {
+        "startLine": 134,
+        "startChar": 0,
+        "endLine": 134,
+        "endChar": 93
+      },
+      "revId": "32f87fc6fbd1c707233cd355bbfe61af6bfcf484",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
