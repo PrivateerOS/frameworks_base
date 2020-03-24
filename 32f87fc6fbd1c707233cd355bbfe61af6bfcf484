@@ -22,6 +22,30 @@
       "revId": "32f87fc6fbd1c707233cd355bbfe61af6bfcf484",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a30fa8f1_8185da14",
+        "filename": "cmds/idmap2/tests/Idmap2BinaryTests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2020-03-24T00:58:56Z",
+      "side": 0,
+      "message": "You are right. This line is only present in AOSP. The internal branch has the variables initialized correctly and the this test is different in the internal branch. I added Merged-In to only merge this change into AOSP.",
+      "parentUuid": "f27b0d9c_9807912c",
+      "range": {
+        "startLine": 134,
+        "startChar": 0,
+        "endLine": 134,
+        "endChar": 93
+      },
+      "revId": "32f87fc6fbd1c707233cd355bbfe61af6bfcf484",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
