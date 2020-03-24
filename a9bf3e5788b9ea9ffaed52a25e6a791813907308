@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1c94bc7a_13a72d3b",
+        "filename": "telephony/java/android/telephony/CellSignalStrengthCdma.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-03-24T22:04:40Z",
+      "side": 1,
+      "message": "nit",
+      "range": {
+        "startLine": 318,
+        "startChar": 48,
+        "endLine": 318,
+        "endChar": 56
+      },
+      "revId": "a9bf3e5788b9ea9ffaed52a25e6a791813907308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
