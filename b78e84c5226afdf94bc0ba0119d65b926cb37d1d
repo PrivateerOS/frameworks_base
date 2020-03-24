@@ -70,6 +70,30 @@
       "revId": "b78e84c5226afdf94bc0ba0119d65b926cb37d1d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "91d95af8_db10b55e",
+        "filename": "telephony/java/android/telephony/CellSignalStrengthCdma.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-03-24T23:03:31Z",
+      "side": 1,
+      "message": "Yes, they have been documented.",
+      "parentUuid": "956968ac_fa321c4f",
+      "range": {
+        "startLine": 321,
+        "startChar": 15,
+        "endLine": 321,
+        "endChar": 21
+      },
+      "revId": "b78e84c5226afdf94bc0ba0119d65b926cb37d1d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
