@@ -336,10 +336,10 @@ public final class AudioProductStrategy implements Parcelable {
         if (refAttr.equals(sDefaultAttributes)) {
             return false;
         }
-        return ((refAttr.getUsage() == AudioAttributes.USAGE_UNKNOWN)
-                || (attr.getUsage() == refAttr.getUsage()))
-            && ((refAttr.getContentType() == AudioAttributes.CONTENT_TYPE_UNKNOWN)
-                || (attr.getContentType() == refAttr.getContentType()))
+        return ((refAttr.getUsageInt() == AudioAttributes.USAGE_UNKNOWN)
+                || (attr.getUsageInt() == refAttr.getUsageInt()))
+            && ((refAttr.getContentTypeInt() == AudioAttributes.CONTENT_TYPE_UNKNOWN)
+                || (attr.getContentTypeInt() == refAttr.getContentTypeInt()))
             && ((refAttr.getAllFlags() == 0)
                 || (attr.getAllFlags() != 0
                 && (attr.getAllFlags() & refAttr.getAllFlags()) == refAttr.getAllFlags()))
