@@ -1,0 +1,280 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ade3629c_5c4c53db",
+        "filename": "packages/Tethering/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "I think this is incorrect. If the reason for it is to be able to use FdEventsReader and PacketReader in Tethering, I believe I made that possible a few weeks ago in order to use those classes in IpServer.\n\nhttps://android-review.googlesource.com/c/platform/packages/modules/NetworkStack/+/1236374",
+      "range": {
+        "startLine": 33,
+        "startChar": 8,
+        "endLine": 33,
+        "endChar": 35
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a45b4da4_04c23261",
+        "filename": "packages/Tethering/AndroidManifestBase.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "Do you need this?",
+      "range": {
+        "startLine": 20,
+        "startChar": 10,
+        "endLine": 20,
+        "endChar": 56
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b644c399_2f33b682",
+        "filename": "packages/Tethering/AndroidManifestBase.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "And this?",
+      "range": {
+        "startLine": 25,
+        "startChar": 8,
+        "endLine": 25,
+        "endChar": 37
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5380e039_6fddd36b",
+        "filename": "packages/Tethering/jni/android_net_util_TetheringUtils.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "Looks like we now have three copies of this code that differ only in the argument to the ICMP6_FILTER_SETPASS CALL. Can we remove that duplication by simply adding a new \"uint8_t icmpType\" argument to android_net_util_setupRaSocket and renaming it to android_net_util_setupIcmpSocket?\n\nThen we can just have the callers of this method pass in one of NetworkStackConstants.ICMPV6{ROUTER_SOLICITATION,NEIGHBOR_SOLICITATION,NEIGHBOR_ADVERTISEMENT} as the third argument.",
+      "range": {
+        "startLine": 150,
+        "startChar": 0,
+        "endLine": 159,
+        "endChar": 5
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "97f662da_fce90037",
+        "filename": "packages/Tethering/src/android/net/ip/DadProxyDaemon.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "Why create a new thread for this? Unless you expect to be running long-running blocking operations on it (and FdEventsReader does not require such operations), it\u0027s better to use the existing tethering handler thread. That makes it much easier to think about the code and much harder to create race conditions.",
+      "range": {
+        "startLine": 33,
+        "startChar": 8,
+        "endLine": 33,
+        "endChar": 54
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ff444a70_e273316f",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "I imagine that you made a design choice to have one of these for every IpServer, and not of these one for every upstream. Can you elaborate on why? Maybe even put an explanatory sentence or two in the comment above.",
+      "range": {
+        "startLine": 163,
+        "startChar": 0,
+        "endLine": 166,
+        "endChar": 9
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f8698950_74715bfb",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 725,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "The change at line 715 above guarantees that this will be zero, which is incorrect. Additionally, if you put mDadProxyDaemon.setUpstreamIface inside the if above, we will never call mDadProxyDaemon.setUpstreamIface(null) when the upstream is lost. That seems incorrect.\n\nYou probably want to leave line 715 alone, move the declaration of upstreamIface outside the if (say, to line 687), and instead add mDadProxyDaemon.setUpstreamIface(upstreamIface) here.",
+      "range": {
+        "startLine": 725,
+        "startChar": 35,
+        "endLine": 725,
+        "endChar": 50
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e30435ec_2b7c73ed",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborAdvertisementForwarder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "We should stop if upstreamIface is null, as well.",
+      "range": {
+        "startLine": 80,
+        "startChar": 49,
+        "endLine": 80,
+        "endChar": 73
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2a092729_9214f0be",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborAdvertisementForwarder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "Why do we need to do this? Because we want createFd() to be called again? But why? Do we just need to change the interface that it\u0027s bound to? If so, we can store the fd as a member of this class, and then whenever setUpstreamIface is called, simply rebind it to the new interface.",
+      "range": {
+        "startLine": 81,
+        "startChar": 0,
+        "endLine": 85,
+        "endChar": 20
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "de0297a6_75acf828",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborSolicitationForwarder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "This class is very similar to NeighborAdvertisementForwarder. Can the two be made into a single class? Seems like the only differences are the packet type, the direction (either \"downstream to upstream\" or vice versa) and the destination address.",
+      "range": {
+        "startLine": 56,
+        "startChar": 13,
+        "endLine": 56,
+        "endChar": 42
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e3065ba_c37f5b99",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborSolicitationForwarder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "Is it actually necessary to call setThreadStatsTag when opening the socket? I would imagine it\u0027s only necessary when sending a packet. If unnecessary, remove.",
+      "range": {
+        "startLine": 121,
+        "startChar": 0,
+        "endLine": 123,
+        "endChar": 9
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "09d9dfde_5f6b8d22",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborSolicitationForwarder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:31:38Z",
+      "side": 1,
+      "message": "This seems incorrect. getByName(\"rmnet_data0\") should fail because it\u0027s an invalid hostname. Did you want SocketUtils.bindSocketToInterface? But in any case, since the destination is either a link-local address or a multicast address, it will always have a scope ID, so there is no reason to bind the socket because the scope ID will already tell the kernel on which interface to send the packet.",
+      "range": {
+        "startLine": 133,
+        "startChar": 16,
+        "endLine": 133,
+        "endChar": 70
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
