@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "34de908b_093f04d1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:55:22Z",
+      "side": 1,
+      "message": "Need Bug: number and Test:.\n\nCan you run the repo hooks? if not, can you file a bug with the reason why so we can try to fix it?",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 0
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ade3629c_5c4c53db",
         "filename": "packages/Tethering/Android.bp",
         "patchSetId": 1
@@ -209,6 +232,75 @@
     },
     {
       "key": {
+        "uuid": "2605186c_7ace57e9",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborAdvertisementForwarder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:55:22Z",
+      "side": 1,
+      "message": "Do we need this? Can you just set the socket to non-blocking? ICMP packets is connectionless, so I don\u0027t think a timeout is necessary.",
+      "range": {
+        "startLine": 102,
+        "startChar": 18,
+        "endLine": 102,
+        "endChar": 39
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "46cb7b6d_fc71f270",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborAdvertisementForwarder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:55:22Z",
+      "side": 1,
+      "message": "The downstream and upstream interfaces are not bridged, they\u0027re routed. Don\u0027t you need to rewrite the MAC address in the TLLA option (if present) to the local interface\u0027s MAC address?",
+      "range": {
+        "startLine": 130,
+        "startChar": 26,
+        "endLine": 130,
+        "endChar": 33
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5ac3f93e_33dbace0",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborAdvertisementForwarder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:55:22Z",
+      "side": 1,
+      "message": "Should there be a getAndSetThreadStatsTag here?",
+      "range": {
+        "startLine": 130,
+        "startChar": 15,
+        "endLine": 130,
+        "endChar": 21
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "de0297a6_75acf828",
         "filename": "packages/Tethering/src/android/net/ip/NeighborSolicitationForwarder.java",
         "patchSetId": 1
@@ -271,6 +363,52 @@
         "startChar": 16,
         "endLine": 133,
         "endChar": 70
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa004800_e855a19b",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborSolicitationForwarder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:55:22Z",
+      "side": 1,
+      "message": "Ditto, traffic stats tag.",
+      "range": {
+        "startLine": 135,
+        "startChar": 19,
+        "endLine": 135,
+        "endChar": 25
+      },
+      "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ffb1d849_e1110ff9",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborSolicitationForwarder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-25T02:55:22Z",
+      "side": 1,
+      "message": "Ditto, don\u0027t you need to rewrite the MAC address in the SLLA option (if present) to the local interface\u0027s MAC address?",
+      "range": {
+        "startLine": 135,
+        "startChar": 30,
+        "endLine": 135,
+        "endChar": 37
       },
       "revId": "5eda6f5e5e0890f9fd14126b563c8be895dce34f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
