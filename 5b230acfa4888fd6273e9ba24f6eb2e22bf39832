@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "fe075ae9_c4702392",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-03-25T00:10:25Z",
+      "side": 1,
+      "message": "As per discussion on one of the other threads, NetworkManagementService has a more accurate method (only brings interface up, as opposed to setting an IP address at the same time)",
+      "parentUuid": "aaa8aeea_837aceb8",
+      "range": {
+        "startLine": 121,
+        "startChar": 0,
+        "endLine": 121,
+        "endChar": 60
+      },
+      "revId": "5b230acfa4888fd6273e9ba24f6eb2e22bf39832",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ed62547a_4b5fc6ad",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 2
@@ -96,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "ddce1bfa_a2cc9bf4",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1318,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-03-25T00:10:25Z",
+      "side": 1,
+      "message": "Closing per Lorenzo\u0027s last comment",
+      "parentUuid": "bf12981c_475c2a25",
+      "range": {
+        "startLine": 1318,
+        "startChar": 0,
+        "endLine": 1318,
+        "endChar": 57
+      },
+      "revId": "5b230acfa4888fd6273e9ba24f6eb2e22bf39832",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a22ffbf_a2bf7d43",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 2
@@ -116,6 +164,30 @@
       "revId": "5b230acfa4888fd6273e9ba24f6eb2e22bf39832",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b8345c13_b02145c8",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1392,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-03-25T00:10:25Z",
+      "side": 1,
+      "message": "As per discussion on one of the other threads, NetworkManagementService has a more accurate method (only brings interface up, as opposed to setting an IP address at the same time)",
+      "parentUuid": "3a22ffbf_a2bf7d43",
+      "range": {
+        "startLine": 1392,
+        "startChar": 21,
+        "endLine": 1392,
+        "endChar": 40
+      },
+      "revId": "5b230acfa4888fd6273e9ba24f6eb2e22bf39832",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
