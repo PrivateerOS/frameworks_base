@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5a21f8dd_3d06a5da",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-25T03:52:50Z",
+      "side": 1,
+      "message": "nit : prefix \u003d { \"ENABLE_NOTIFICATION_\" }",
+      "range": {
+        "startLine": 91,
+        "startChar": 5,
+        "endLine": 91,
+        "endChar": 11
+      },
+      "revId": "dd00f67eab856453cc98755dfd5a6adfb0d714d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f019e355_a547afa2",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-25T03:52:50Z",
+      "side": 1,
+      "message": "IIUC this means we will *always* notify when there is a restriction. I can\u0027t remember if this is the behavior we want on all devices or if we think OEMs need to turn it on to get this behavior ?",
+      "range": {
+        "startLine": 142,
+        "startChar": 9,
+        "endLine": 142,
+        "endChar": 45
+      },
+      "revId": "dd00f67eab856453cc98755dfd5a6adfb0d714d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
