@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "32f40269_9479d5bb",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2276,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-27T04:02:28Z",
+      "side": 1,
+      "message": "I\u0027m thinking of this now but the fact that we clear here hints at an implementation problem. One of two things have to be true :\n\n• The configuration is cleared at the end when the previous object disconnects ⇒ there is no point in clearing\n• The configuration is cleared here at the beginning ⇒ you need to clear everything, not just the fields you are going to use (e.g. before you added these two lines the VPN would have used the previous dns servers)",
+      "range": {
+        "startLine": 2276,
+        "startChar": 39,
+        "endLine": 2276,
+        "endChar": 44
+      },
+      "revId": "7ac8774268fd4e522c67ec51c4e2d7790aacad39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
