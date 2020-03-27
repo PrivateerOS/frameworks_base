@@ -22,6 +22,30 @@
       "revId": "7ac8774268fd4e522c67ec51c4e2d7790aacad39",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c4f00d48_b0f2bd74",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2276,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-03-27T04:15:50Z",
+      "side": 1,
+      "message": "Ack. I think this is WAI - We need to clear here since the mConfig stays active across IKE sessions (as long as they are within the same VPN session), and each IKE session *may* specify a different set of DNS addresses.\n\nThe fields cleared (and set) here are the ones that are IKE-session dependent, and may change over the course of a VPN session. Since the mConfig object is created at the same time the Ikev2VpnRunner is instantiated, it\u0027s impossible to have pollution from the previous VPN, but it is possible for the mConfig to be polluted from the previous IKE Session if we don\u0027t clear it.",
+      "parentUuid": "32f40269_9479d5bb",
+      "range": {
+        "startLine": 2276,
+        "startChar": 39,
+        "endLine": 2276,
+        "endChar": 44
+      },
+      "revId": "7ac8774268fd4e522c67ec51c4e2d7790aacad39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
