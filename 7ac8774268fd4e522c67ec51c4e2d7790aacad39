@@ -46,6 +46,30 @@
       "revId": "7ac8774268fd4e522c67ec51c4e2d7790aacad39",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48947488_6d07a853",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2276,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-30T02:58:05Z",
+      "side": 1,
+      "message": "Okay. I\u0027m not sure I understand how this articulates on one account :\n\n\u003e The fields cleared (and set) here are the ones that are IKE-session dependent, and may change over the course of a VPN session.\n\nBut your implementation does not seem to do that. It clears a given set of fields. How are you supposed to know what fields to persist and what fields to clear ?\n\nIt does seem to me like it\u0027s a given set of fields that you need to reset, and if that\u0027s true I think it would be clearer if the clears were grouped at the top of this synchronized block with a comment to justify why this specific list.\n\nPlease don\u0027t respin the change to address this.",
+      "parentUuid": "c4f00d48_b0f2bd74",
+      "range": {
+        "startLine": 2276,
+        "startChar": 39,
+        "endLine": 2276,
+        "endChar": 44
+      },
+      "revId": "7ac8774268fd4e522c67ec51c4e2d7790aacad39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
