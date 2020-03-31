@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "786a65fc_6395ff4d",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 7942,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-31T00:45:11Z",
+      "side": 1,
+      "message": "new int[0]",
+      "range": {
+        "startLine": 7942,
+        "startChar": 39,
+        "endLine": 7942,
+        "endChar": 61
+      },
+      "revId": "306d983d2995df9d6669e5234c8dc0eb8aa6b734",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

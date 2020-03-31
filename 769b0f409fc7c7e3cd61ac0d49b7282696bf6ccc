@@ -22,6 +22,30 @@
       "revId": "769b0f409fc7c7e3cd61ac0d49b7282696bf6ccc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "428e4823_d885f59c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 7939,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-31T00:45:11Z",
+      "side": 1,
+      "message": "correct - removed.",
+      "parentUuid": "179eabd0_f25e4ed5",
+      "range": {
+        "startLine": 7939,
+        "startChar": 17,
+        "endLine": 7939,
+        "endChar": 45
+      },
+      "revId": "769b0f409fc7c7e3cd61ac0d49b7282696bf6ccc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
