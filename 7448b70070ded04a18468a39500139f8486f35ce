@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "91ba27ad_e0a976bc",
+        "filename": "core/java/android/net/util/KeepaliveUtils.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-31T09:37:12Z",
+      "side": 1,
+      "message": "It feels strange to test hardware keepalives on test networks that are guaranteed not to be backed by hardware. We already have CTS tests for the keepalive APIs, so I assume you\u0027re adding this so we can test the NetworkAgent backend which we cannot test.\n\nIf so, then have you considered the alternative approach of adding to NetworkAgent a @TestApi (or hidden method, since the tests can access them) that tests that the methods are being called? Something like:\n\n    void addKeepalivePacketFilter(int slot, byte[] packet) {\n        mHandler.sendMessage(mHandler.obtainMessage(CMD_ADD_KEEPALIVE_PACKET_FILTER, slot,\n                0 /* Unused */, packet);\n    }\n\nThat is less realistic than an end-to-end test, but it\u0027s also more flexible because it can cause things to happen to NetworkAgent that cannot easily be simulated by driving the SocketKeepalive API.\n\nOr, even more versatile, add a TestApi or hidden method to NetworkAgent that sets a static such that instead of registering with ConnectivityService it opens an AsyncChannel to a handler that\u0027s running in the test. That way the test can drive the networkagent just how ConnectivityService does.\n\nThese two approaches might be more work, but more versatile in that they will allow us to test things that can\u0027t be driven by the keepalive API itself. If the only thing that is hard to test here is the keepalive API, then this approach is fine, but if we have to test other things as well (CMD_PREVENT_AUTOMATIC_RECONNECT, ...?), then we might have to use one of these more versatile approaches anyway, in which case we might want to use them for keepalives as well. (Or not, since the ConnectivityService side of NetworkAgent is very difficult to use, so it might be easier simply to call the API and have ConnectivityService and KeepaliveTracker do the work.)",
+      "range": {
+        "startLine": 91,
+        "startChar": 0,
+        "endLine": 93,
+        "endChar": 52
+      },
+      "revId": "7448b70070ded04a18468a39500139f8486f35ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
