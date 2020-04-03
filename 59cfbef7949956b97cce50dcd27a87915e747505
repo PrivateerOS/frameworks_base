@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c8f78192_9787d4bc",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1619,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-03T12:20:40Z",
+      "side": 1,
+      "message": "This is just a protection but you are right it\u0027s impossible. Remove it on new patchset.",
+      "parentUuid": "a9e4f62d_ed00328b",
+      "range": {
+        "startLine": 1619,
+        "startChar": 24,
+        "endLine": 1619,
+        "endChar": 42
+      },
+      "revId": "59cfbef7949956b97cce50dcd27a87915e747505",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ca4c3740_8619bc92",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2020-03-31T06:31:56Z",
       "side": 1,
       "message": "Don\u0027t you need to test for the gid here too ?",
+      "range": {
+        "startLine": 331,
+        "startChar": 58,
+        "endLine": 331,
+        "endChar": 59
+      },
+      "revId": "59cfbef7949956b97cce50dcd27a87915e747505",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a85a6114_a6c1dd1b",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-03T12:20:40Z",
+      "side": 1,
+      "message": "Oops, you are right.",
+      "parentUuid": "ca4c3740_8619bc92",
       "range": {
         "startLine": 331,
         "startChar": 58,
@@ -68,6 +116,30 @@
       "revId": "59cfbef7949956b97cce50dcd27a87915e747505",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4ca86e3e_6182adcf",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-03T12:20:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e188e26a_762c4c80",
+      "range": {
+        "startLine": 339,
+        "startChar": 16,
+        "endLine": 339,
+        "endChar": 17
+      },
+      "revId": "59cfbef7949956b97cce50dcd27a87915e747505",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

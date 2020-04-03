@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "84318b62_2ada6b71",
+        "filename": "packages/Tethering/res/values/config.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-03T12:20:40Z",
+      "side": 1,
+      "message": "Maybe we can have another upsteam network that have roaming state in the future. Thus, I\u0027d like to keep current name.",
+      "parentUuid": "556d2556_40d32266",
+      "range": {
+        "startLine": 340,
+        "startChar": 44,
+        "endLine": 340,
+        "endChar": 52
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c9b07794_c52dbdd3",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
         "patchSetId": 3
@@ -45,6 +69,30 @@
       "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "af61a807_a0b4924e",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 973,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-03T12:20:40Z",
+      "side": 1,
+      "message": "Yes, it\u0027s irrelevent. Remove in new patchset.",
+      "parentUuid": "c9b07794_c52dbdd3",
+      "range": {
+        "startLine": 973,
+        "startChar": 57,
+        "endLine": 973,
+        "endChar": 81
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "b888b59a_c75b67ec",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-03T12:20:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86e41d94_faebcf88",
+      "range": {
+        "startLine": 59,
+        "startChar": 13,
+        "endLine": 59,
+        "endChar": 53
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a9e9538_6ea6d9ff",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 3
@@ -82,6 +154,30 @@
       "writtenOn": "2020-03-06T10:25:30Z",
       "side": 1,
       "message": "Nit: How about UPSTREAM_ENABLE_NOTIFICATION_ID? only \"ENABLE\" looks not clear to me.",
+      "range": {
+        "startLine": 61,
+        "startChar": 21,
+        "endLine": 61,
+        "endChar": 43
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "30bcbbbf_a6148169",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-03T12:20:40Z",
+      "side": 1,
+      "message": "Enable notification shows when any of downstream actived even there is no upstream. I don\u0027t think UPSTREAM_ENABLE_NOTIFICATION_ID is correct name.",
+      "parentUuid": "3a9e9538_6ea6d9ff",
       "range": {
         "startLine": 61,
         "startChar": 21,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "aac1e118_f75a3f79",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-03T12:20:40Z",
+      "side": 1,
+      "message": "This code is gone.",
+      "parentUuid": "93621183_c92686a9",
+      "range": {
+        "startLine": 145,
+        "startChar": 16,
+        "endLine": 146,
+        "endChar": 52
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bf488d44_20ce5a57",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 3
@@ -128,6 +248,30 @@
       "writtenOn": "2020-03-06T10:25:30Z",
       "side": 1,
       "message": "How about RESTRICT_NOTIFICATION_ID? if clear all notifications is true.",
+      "range": {
+        "startLine": 171,
+        "startChar": 16,
+        "endLine": 171,
+        "endChar": 39
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "042046f9_9e341294",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-03T12:20:40Z",
+      "side": 1,
+      "message": "This code is gone.",
+      "parentUuid": "bf488d44_20ce5a57",
       "range": {
         "startLine": 171,
         "startChar": 16,
@@ -160,6 +304,30 @@
       "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6bdb2b81_83e79064",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-03T12:20:40Z",
+      "side": 1,
+      "message": "As I commented on TNU05, we think this feature can be a common design for all tethering use cases not just for MHS only. So the action here should be android.settings.TETHER_SETTINGS.",
+      "parentUuid": "c31f613a_7b8f3533",
+      "range": {
+        "startLine": 395,
+        "startChar": 59,
+        "endLine": 395,
+        "endChar": 74
+      },
+      "revId": "669c583de38bcbfc52ca04491153a315c9633fb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
