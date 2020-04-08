@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "005b1fae_bf0bca8d",
+        "filename": "services/core/java/com/android/server/TestNetworkService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-04-08T02:50:55Z",
+      "side": 1,
+      "message": "Comment that this specific bit of setup must be done with NETWORK_STACK permission.",
+      "range": {
+        "startLine": 322,
+        "startChar": 12,
+        "endLine": 322,
+        "endChar": 78
+      },
+      "revId": "443c950183d51b605c269fd6f9ec0aa87198737e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
