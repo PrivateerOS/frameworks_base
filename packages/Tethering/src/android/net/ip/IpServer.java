@@ -60,6 +60,7 @@ import android.util.Log;
 import android.util.SparseArray;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 
 import com.android.internal.util.MessageUtils;
 import com.android.internal.util.State;
@@ -212,9 +213,11 @@ public class IpServer extends StateMachine {
     public static final int CMD_IPV6_TETHER_UPDATE          = BASE_IPSERVER + 10;
     // new neighbor cache entry on our interface
     public static final int CMD_NEIGHBOR_EVENT              = BASE_IPSERVER + 11;
+    // request from DHCP server that it wants to have a new prefix
+    public static final int CMD_NEW_PREFIX_REQUEST          = BASE_IPSERVER + 12;
 
     private final State mInitialState;
-    private final State mLocalHotspotState;
+    private final State mLocalOnlyState;
     private final State mTetheredState;
     private final State mUnavailableState;
 
@@ -326,11 +329,11 @@ public class IpServer extends StateMachine {
         }
 
         mInitialState = new InitialState();
-        mLocalHotspotState = new LocalHotspotState();
+        mLocalOnlyState = new LocalOnlyState();
         mTetheredState = new TetheredState();
         mUnavailableState = new UnavailableState();
         addState(mInitialState);
-        addState(mLocalHotspotState);
+        addState(mLocalOnlyState);
         addState(mTetheredState);
         addState(mUnavailableState);
 
@@ -389,6 +392,36 @@ public class IpServer extends StateMachine {
 
     private boolean startIPv4() {
         return configureIPv4(true);
+    }
+
+    private boolean setupTetherInterface(@NonNull IpPrefix prefix) {
+        try {
+            NetdUtils.tetherInterface(mNetd, mIfaceName, prefix);
+            return true;
+        } catch (RemoteException | ServiceSpecificException | IllegalStateException e) {
+            mLog.e("Error Tethering: " + e);
+            mLastError = TetheringManager.TETHER_ERROR_TETHER_IFACE_ERROR;
+            return false;
+        }
+    }
+
+    private RouteInfo getDirectConnectedRoute(@NonNull final LinkAddress ipv4Address) {
+        // Directly-connected route.
+        final IpPrefix ipv4Prefix = new IpPrefix(ipv4Address.getAddress(),
+                ipv4Address.getPrefixLength());
+        return new RouteInfo(ipv4Prefix, null, mIfaceName, RTN_UNICAST);
+    }
+
+    private void updateIpv4LinkAddress(@Nullable final LinkAddress deprecatedAddress,
+            @Nullable final LinkAddress newAddress) {
+        if (newAddress != null) {
+            mLinkProperties.addLinkAddress(newAddress);
+            mLinkProperties.addRoute(getDirectConnectedRoute(newAddress));
+        }
+        if (deprecatedAddress != null) {
+            mLinkProperties.removeLinkAddress(deprecatedAddress);
+            mLinkProperties.removeRoute(getDirectConnectedRoute(deprecatedAddress));
+        }
     }
 
     /**
@@ -452,7 +485,7 @@ public class IpServer extends StateMachine {
                                 handleError();
                             }
                         }
-                    }, new DhcpLeaseCallback());
+                    }, new DhcpEventCallback());
                 } catch (RemoteException e) {
                     throw new IllegalStateException(e);
                 }
@@ -465,7 +498,7 @@ public class IpServer extends StateMachine {
         }
     }
 
-    private class DhcpLeaseCallback extends IDhcpEventCallbacks.Stub {
+    private class DhcpEventCallback extends IDhcpEventCallbacks.Stub {
         @Override
         public void onLeasesChanged(List<DhcpLeaseParcelable> leaseParcelables) {
             final ArrayList<TetheredClient> leases = new ArrayList<>();
@@ -499,8 +532,8 @@ public class IpServer extends StateMachine {
         }
 
         @Override
-        public void onNewPrefixRequest(IpPrefix currentPrefix) {
-            //TODO: add specific implementation.
+        public void onNewPrefixRequest(@NonNull IpPrefix currentPrefix) {
+            sendMessage(CMD_NEW_PREFIX_REQUEST, currentPrefix);
         }
 
         @Override
@@ -523,6 +556,8 @@ public class IpServer extends StateMachine {
         final int prefixLen = serverLinkAddr.getPrefixLength();
         final Inet4Address clientAddr = clientLinkAddr == null ? null :
                 (Inet4Address) clientLinkAddr.getAddress();
+        final boolean changePrefixOnDecline =
+                (mInterfaceType == TetheringManager.TETHERING_NCM) ? true : false;
 
         final DhcpServingParamsParcel params;
         params = new DhcpServingParamsParcelExt()
@@ -531,7 +566,8 @@ public class IpServer extends StateMachine {
                 .setDnsServers(addr)
                 .setServerAddr(serverLinkAddr)
                 .setMetered(true)
-                .setSingleClientAddr(clientAddr);
+                .setSingleClientAddr(clientAddr)
+                .setChangePrefixOnDecline(changePrefixOnDecline);
         // TODO: also advertise link MTU
 
         mDhcpServerStartIndex++;
@@ -560,7 +596,7 @@ public class IpServer extends StateMachine {
                 });
                 mDhcpServer = null;
             } catch (RemoteException e) {
-                mLog.e("Error stopping DHCP", e);
+                mLog.e("Error stopping DHCP server", e);
                 // Not much more we can do here
             }
         }
@@ -636,24 +672,18 @@ public class IpServer extends StateMachine {
         } else {
             setIfaceUp = enabled;
         }
+
         if (!mInterfaceCtrl.setInterfaceConfiguration(mIpv4Address, setIfaceUp)) {
             mLog.e("Error configuring interface");
             if (!enabled) stopDhcp();
             return false;
         }
 
-        // Directly-connected route.
-        final IpPrefix ipv4Prefix = new IpPrefix(mIpv4Address.getAddress(),
-                mIpv4Address.getPrefixLength());
-        final RouteInfo route = new RouteInfo(ipv4Prefix, null, null, RTN_UNICAST);
         if (enabled) {
-            mLinkProperties.addLinkAddress(mIpv4Address);
-            mLinkProperties.addRoute(route);
+            updateIpv4LinkAddress(null, mIpv4Address);
         } else {
-            mLinkProperties.removeLinkAddress(mIpv4Address);
-            mLinkProperties.removeRoute(route);
+            updateIpv4LinkAddress(mIpv4Address, null);
         }
-
         return configureDhcp(enabled, mIpv4Address, mStaticIpv4ClientAddr);
     }
 
@@ -925,6 +955,68 @@ public class IpServer extends StateMachine {
         }
     }
 
+    private void handleNewPrefixRequest(@NonNull IpPrefix currentPrefix) {
+        if (!currentPrefix.contains(mIpv4Address.getAddress())
+                || currentPrefix.getPrefixLength() != mIpv4Address.getPrefixLength()) {
+            Log.e(TAG, "Invalid prefix: " + currentPrefix + "/" + currentPrefix.getPrefixLength());
+            return;
+        }
+
+        final LinkAddress deprecatedLinkAddress = mIpv4Address;
+        // TODO: call PrivateAddressCoordinator.requestDownstreamPrefix instead. Temporarily
+        // starting subnet id from 51 to avoid possible conflict with Bluetooth, WiFi or
+        // Ethernet.
+        int subnetId = 0;
+        int prefixLen = USB_PREFIX_LENGTH;
+        for (;;) {
+            subnetId = ((new Random()).nextInt() & 0xFF) % 8 + 51;
+            final String prefix = "192.168." + subnetId + ".0";
+            if (DBG) Log.d(TAG, "new selected IP Prefix: " + prefix);
+            if (!prefix.equals(currentPrefix.getAddress().getHostAddress())) break;
+        }
+        final String ipv4Addr = "192.168." + subnetId + ".129";
+        final Inet4Address srvAddr = (Inet4Address) parseNumericAddress(ipv4Addr);
+        mIpv4Address = new LinkAddress(srvAddr, prefixLen);
+
+        if (!mInterfaceCtrl.setInterfaceConfiguration(mIpv4Address, true /*setIfaceUp*/)) {
+            mLog.e("Error configuring interface");
+            return;
+        }
+        updateIpv4LinkAddress(deprecatedLinkAddress, mIpv4Address);
+
+        final IpPrefix ipv4Prefix = new IpPrefix(mIpv4Address.getAddress(),
+                mIpv4Address.getPrefixLength());
+        if (!setupTetherInterface(ipv4Prefix)) {
+            mLog.e("Failed to setup tether interface on new prefix request");
+            return;
+        }
+        sendLinkProperties();
+
+        // Notify DHCP server that new prefix/route has been applied on IpServer.
+        final Inet4Address clientAddr = mStaticIpv4ClientAddr == null ? null :
+                (Inet4Address) mStaticIpv4ClientAddr.getAddress();
+        final DhcpServingParamsParcel params = new DhcpServingParamsParcelExt()
+                    .setDefaultRouters(srvAddr)
+                    .setDhcpLeaseTimeSecs(DHCP_LEASE_TIME_SECS)
+                    .setDnsServers(srvAddr)
+                    .setServerAddr(mIpv4Address)
+                    .setMetered(true)
+                    .setSingleClientAddr(clientAddr)
+                    .setChangePrefixOnDecline(true);
+        try {
+            mDhcpServer.updateParams(params, new OnHandlerStatusCallback() {
+                    @Override
+                    public void callback(int statusCode) {
+                        if (statusCode != STATUS_SUCCESS) {
+                            mLog.e("Error updating DHCP serving params: " + statusCode);
+                        }
+                    }
+            });
+        } catch (RemoteException e) {
+            mLog.e("Error updating DHCP serving params", e);
+        }
+    }
+
     private byte getHopLimit(String upstreamIface) {
         try {
             int upstreamHopLimit = Integer.parseUnsignedInt(
@@ -1004,7 +1096,7 @@ public class IpServer extends StateMachine {
                     switch (message.arg1) {
                         case STATE_LOCAL_ONLY:
                             maybeConfigureStaticIp((TetheringRequestParcel) message.obj);
-                            transitionTo(mLocalHotspotState);
+                            transitionTo(mLocalOnlyState);
                             break;
                         case STATE_TETHERED:
                             maybeConfigureStaticIp((TetheringRequestParcel) message.obj);
@@ -1035,13 +1127,10 @@ public class IpServer extends StateMachine {
                 return;
             }
 
-            try {
-                final IpPrefix ipv4Prefix = new IpPrefix(mIpv4Address.getAddress(),
-                        mIpv4Address.getPrefixLength());
-                NetdUtils.tetherInterface(mNetd, mIfaceName, ipv4Prefix);
-            } catch (RemoteException | ServiceSpecificException | IllegalStateException e) {
-                mLog.e("Error Tethering: " + e);
-                mLastError = TetheringManager.TETHER_ERROR_TETHER_IFACE_ERROR;
+            final IpPrefix ipv4Prefix = new IpPrefix(mIpv4Address.getAddress(),
+                    mIpv4Address.getPrefixLength());
+            if (!setupTetherInterface(ipv4Prefix)) {
+                mLog.e("Failed to setup tether interface");
                 return;
             }
 
@@ -1107,7 +1196,7 @@ public class IpServer extends StateMachine {
     // a Log.wtf(). Ultimately, there should be only one ServingState,
     // and forwarding and NAT rules should be handled by a coordinating
     // functional element outside of IpServer.
-    class LocalHotspotState extends BaseServingState {
+    class LocalOnlyState extends BaseServingState {
         @Override
         public void enter() {
             super.enter();
@@ -1115,7 +1204,7 @@ public class IpServer extends StateMachine {
                 transitionTo(mInitialState);
             }
 
-            if (DBG) Log.d(TAG, "Local hotspot " + mIfaceName);
+            if (DBG) Log.d(TAG, "Local only " + mIfaceName);
             sendInterfaceState(STATE_LOCAL_ONLY);
         }
 
@@ -1126,10 +1215,13 @@ public class IpServer extends StateMachine {
             logMessage(this, message.what);
             switch (message.what) {
                 case CMD_TETHER_REQUESTED:
-                    mLog.e("CMD_TETHER_REQUESTED while in local-only hotspot mode.");
+                    mLog.e("CMD_TETHER_REQUESTED while in local-only mode.");
+                    break;
+                case CMD_NEW_PREFIX_REQUEST:
+                    handleNewPrefixRequest((IpPrefix) message.obj);
                     break;
                 case CMD_TETHER_CONNECTION_CHANGED:
-                    // Ignored in local hotspot state.
+                    // Ignored in local-only state.
                     break;
                 default:
                     return false;
