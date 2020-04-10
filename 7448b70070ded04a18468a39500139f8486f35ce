@@ -22,6 +22,30 @@
       "revId": "7448b70070ded04a18468a39500139f8486f35ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "781e178f_ddd2994b",
+        "filename": "core/java/android/net/util/KeepaliveUtils.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-10T18:40:17Z",
+      "side": 1,
+      "message": "Done. The instrumentation in your second approach is fairly trivial to add. It is indeed less realistic and end-to-end, but it should do the trick. It\u0027s implemented in aosp/1284574.\n\nIn the end the socket keepalives, validation status and accept unvalidated/disable reconnect are the methods that use this harnessing. The rest can be tested against the real ConnectivityService reliably without too much hassle.",
+      "parentUuid": "91ba27ad_e0a976bc",
+      "range": {
+        "startLine": 91,
+        "startChar": 0,
+        "endLine": 93,
+        "endChar": 52
+      },
+      "revId": "7448b70070ded04a18468a39500139f8486f35ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
