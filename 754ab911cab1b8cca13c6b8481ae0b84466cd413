@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0ca65b0d_7baa5bfb",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-11T03:20:35Z",
+      "side": 1,
+      "message": "This is broken for at least the data roaming notification. Here is the scenario :\n\n• The device has two SIM cards, one local and one foreign\n• Tethering is enabled\n• The local SIM card is the current active one, so mCellularDataRoaming is false\n• The device switches to the foreign SIM\n• This calls updateRoamingNotification which just looks at mCellularDataRoaming\n\nIn this case you should put up the notification but you don\u0027t.",
+      "range": {
+        "startLine": 167,
+        "startChar": 8,
+        "endLine": 167,
+        "endChar": 33
+      },
+      "revId": "754ab911cab1b8cca13c6b8481ae0b84466cd413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5b1d9fa6_234f7601",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-11T03:20:35Z",
+      "side": 1,
+      "message": "When the upstream changes, ISTM you need to check whether the new upstream is cellular and roaming. Otherwise you might have a WiFi upstream while in a foreign country, and when you exit WiFi range the upstream changes to roaming cellular and you miss showing the notification.",
+      "range": {
+        "startLine": 171,
+        "startChar": 16,
+        "endLine": 171,
+        "endChar": 40
+      },
+      "revId": "754ab911cab1b8cca13c6b8481ae0b84466cd413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a24b54d1_b542d7c3",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-11T03:20:35Z",
+      "side": 1,
+      "message": "I think we need a unit test to make sure the notification is displayed for this carrier and not for other cases of 204-04",
+      "range": {
+        "startLine": 355,
+        "startChar": 52,
+        "endLine": 355,
+        "endChar": 68
+      },
+      "revId": "754ab911cab1b8cca13c6b8481ae0b84466cd413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
