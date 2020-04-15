@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "bfd85c5a_8dde1bef",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-15T14:47:14Z",
+      "side": 1,
+      "message": "TNU can receive onUpstreamCapabilitiesChanged after upstream changed, this won\u0027t be the problem.",
+      "parentUuid": "0ca65b0d_7baa5bfb",
+      "range": {
+        "startLine": 167,
+        "startChar": 8,
+        "endLine": 167,
+        "endChar": 33
+      },
+      "revId": "754ab911cab1b8cca13c6b8481ae0b84466cd413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5b1d9fa6_234f7601",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 6
@@ -36,6 +60,30 @@
       "writtenOn": "2020-04-11T03:20:35Z",
       "side": 1,
       "message": "When the upstream changes, ISTM you need to check whether the new upstream is cellular and roaming. Otherwise you might have a WiFi upstream while in a foreign country, and when you exit WiFi range the upstream changes to roaming cellular and you miss showing the notification.",
+      "range": {
+        "startLine": 171,
+        "startChar": 16,
+        "endLine": 171,
+        "endChar": 40
+      },
+      "revId": "754ab911cab1b8cca13c6b8481ae0b84466cd413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "50082ebc_fc553f20",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-15T14:47:14Z",
+      "side": 1,
+      "message": "I have ran the test that TNU will receive onUpstreamCapabilitiesChanged after upstream changed during tethering. So it\u0027s fine for your question.\nBut I found another case that roaming notification was still there after upstream disconnected. Because TNU didn\u0027t receive any onUpstreamCapabilitiesChanged() in this case. So I add the onUpstreamCapabilitiesChanged() when upstream changed.",
+      "parentUuid": "5b1d9fa6_234f7601",
       "range": {
         "startLine": 171,
         "startChar": 16,
@@ -68,6 +116,30 @@
       "revId": "754ab911cab1b8cca13c6b8481ae0b84466cd413",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0941ffc6_9d526e0e",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-15T14:47:14Z",
+      "side": 1,
+      "message": "Add the test on TNU05. BTW, I use carrier id that already check the gid1 value on telephonyprovider side.",
+      "parentUuid": "a24b54d1_b542d7c3",
+      "range": {
+        "startLine": 355,
+        "startChar": 52,
+        "endLine": 355,
+        "endChar": 68
+      },
+      "revId": "754ab911cab1b8cca13c6b8481ae0b84466cd413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
