@@ -2,6 +2,54 @@
   "comments": [
     {
       "key": {
+        "uuid": "b92b6aa5_193c744b",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-16T05:23:20Z",
+      "side": 1,
+      "message": "It\u0027s fine if you are guaranteed that you will always receive it, but can you prove it ? As in, can you point me to the code that shows that it will *always* happen, not just in the case you tested ?",
+      "parentUuid": "bfd85c5a_8dde1bef",
+      "range": {
+        "startLine": 167,
+        "startChar": 8,
+        "endLine": 167,
+        "endChar": 33
+      },
+      "revId": "754ab911cab1b8cca13c6b8481ae0b84466cd413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2d4a13ca_5eb16540",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-16T05:23:20Z",
+      "side": 1,
+      "message": "Likewise, can you show me the code that guarantees it ? I believe you it worked in your test, but I am scared this may be depending on the specific status of the device.",
+      "parentUuid": "50082ebc_fc553f20",
+      "range": {
+        "startLine": 171,
+        "startChar": 16,
+        "endLine": 171,
+        "endChar": 40
+      },
+      "revId": "754ab911cab1b8cca13c6b8481ae0b84466cd413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0ca65b0d_7baa5bfb",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 6

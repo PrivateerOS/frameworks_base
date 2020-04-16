@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e966b9d7_9bcf0bb8",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/Tethering.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2031,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-16T05:23:20Z",
+      "side": 1,
+      "message": "This will result in wrong updates because it\u0027s not ordered.\n\nThe code at the other end depends on this being sequentially correct : it onUpstreamCapabilitiesChanged *must* see all updates, in the right order, because it caches state about things. But ConnectivityManager#getNetworkCapabilities is not ordered with respect to the callbacks, which means you will see updates that are not at the right timing for this. You need to pass to this the current cached state that lives in UpstreamNetworkMonitor, because that is the source of truth for the other place where you\u0027re calling this method.",
+      "range": {
+        "startLine": 2031,
+        "startChar": 59,
+        "endLine": 2031,
+        "endChar": 98
+      },
+      "revId": "cd488ff2091b4bfd4d7145bdbf0dc36ad361822e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
