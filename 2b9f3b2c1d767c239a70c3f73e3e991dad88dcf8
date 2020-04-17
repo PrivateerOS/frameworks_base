@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7e8efa73_03a995c9",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/Tethering.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2032,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-17T08:14:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cfe946a0_1289e4a6",
+      "range": {
+        "startLine": 2032,
+        "startChar": 29,
+        "endLine": 2032,
+        "endChar": 53
+      },
+      "revId": "2b9f3b2c1d767c239a70c3f73e3e991dad88dcf8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "08fced48_39d77df2",
         "filename": "packages/Tethering/src/com/android/networkstack/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 9
@@ -45,6 +69,30 @@
       "revId": "2b9f3b2c1d767c239a70c3f73e3e991dad88dcf8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c784f96f_4f441ccc",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-17T08:14:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "08fced48_39d77df2",
+      "range": {
+        "startLine": 202,
+        "startChar": 16,
+        "endLine": 202,
+        "endChar": 84
+      },
+      "revId": "2b9f3b2c1d767c239a70c3f73e3e991dad88dcf8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
