@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cfe946a0_1289e4a6",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/Tethering.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2032,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-17T03:20:00Z",
+      "side": 1,
+      "message": "As we discussed offline, the method used will let you delete this function completely",
+      "range": {
+        "startLine": 2032,
+        "startChar": 29,
+        "endLine": 2032,
+        "endChar": 53
+      },
+      "revId": "2b9f3b2c1d767c239a70c3f73e3e991dad88dcf8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "08fced48_39d77df2",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-17T03:20:00Z",
+      "side": 1,
+      "message": "By the way is this check necessary ? I don\u0027t think a non-cellular network can lack the NOT_ROAMING capability (except VPNs running on top of cellular networks, but they have TRANSPORT_CELLULAR).\n\nBut more to the point, if for some reason another transport (say WIFI or BLUETOOTH) was marked roaming, should we put up the notification ? I think yes, though it\u0027s not super clear what it would mean for BLUETOOTH to be roaming.\n\nBut I think we should just remove the transport check, unless you think there is a problem doing that.",
+      "range": {
+        "startLine": 202,
+        "startChar": 16,
+        "endLine": 202,
+        "endChar": 84
+      },
+      "revId": "2b9f3b2c1d767c239a70c3f73e3e991dad88dcf8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
