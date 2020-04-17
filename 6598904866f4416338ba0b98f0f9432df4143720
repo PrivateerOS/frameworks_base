@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2e30bf69_4615e30f",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-17T09:55:45Z",
+      "side": 1,
+      "message": "Can we replace this with a bit that represents whether tethering just became active or inactive ?\n\n  final boolean tetheringActiveChanged \u003d\n    (downstreamTypesMask \u003d\u003d DOWNSTREAM_NONE) !\u003d (mDownstreamTypesMask \u003d\u003d DOWNSTREAM_NONE);\n  ...\n  final boolean updateAll \u003d tetheringActiveChanged | subIdChanged;\n\n  ...\n  if (updateAll || downstreamChanged) updateEnableNotification();\n  if (updateAll || upstreamChanged) updateNoUpstreamNotification();\n  if (updateAll || roamingChanged) updateRoamingNotification();\n\nI don\u0027t think you should *pass* tetheringInactive. The individual functions can continue looking at mDowstreamTypesMask to determine if tethering is active.\n\nThe reasoning for making this change is that in principle, you should not only clear all notifications when tethering is turned off, but also put up all necessary notifications when tethering is turned on ; if you don\u0027t call the functions when tethering is turned on, you rely again on onUpstreamStatusChanged being called later. It\u0027s true that it is guaranteed, but if you use what I wrote, you don\u0027t depend on it.",
+      "range": {
+        "startLine": 233,
+        "startChar": 12,
+        "endLine": 233,
+        "endChar": 29
+      },
+      "revId": "6598904866f4416338ba0b98f0f9432df4143720",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
