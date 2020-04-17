@@ -22,6 +22,30 @@
       "revId": "6598904866f4416338ba0b98f0f9432df4143720",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5dffcd24_66903928",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-04-17T11:58:32Z",
+      "side": 1,
+      "message": "Yeah, thanks for your suggestion, it makes design simpler.",
+      "parentUuid": "2e30bf69_4615e30f",
+      "range": {
+        "startLine": 233,
+        "startChar": 12,
+        "endLine": 233,
+        "endChar": 29
+      },
+      "revId": "6598904866f4416338ba0b98f0f9432df4143720",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
