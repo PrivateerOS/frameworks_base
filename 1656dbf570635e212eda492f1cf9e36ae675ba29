@@ -22,6 +22,30 @@
       "revId": "1656dbf570635e212eda492f1cf9e36ae675ba29",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f117bc9_9f6ce376",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1247389
+      },
+      "writtenOn": "2020-04-21T07:34:14Z",
+      "side": 1,
+      "message": "This bug is caused by mPersistSnapshot, this member variable is add since Android Q, And almost all MTK device use BPF since Android Q.\n\nBut I think device uses xt_qtaguid on Android Q should have this bug too, so xt_qtaguid And BPF\u0027s behavior is same.",
+      "parentUuid": "8d7d42e3_095572e2",
+      "range": {
+        "startLine": 493,
+        "startChar": 12,
+        "endLine": 493,
+        "endChar": 24
+      },
+      "revId": "1656dbf570635e212eda492f1cf9e36ae675ba29",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
