@@ -46,6 +46,30 @@
       "revId": "1656dbf570635e212eda492f1cf9e36ae675ba29",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7d2de371_1259682a",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-21T11:57:54Z",
+      "side": 1,
+      "message": "No I don\u0027t think this is the same.\nIn readNetworkStatsDetail, you can see the snapshot is set directly to the stats returned from native.\nWhile in ebpf case, the snapshot added diff returned from ebpf.\nhttps://cs.corp.google.com/aosp-master/frameworks/base/services/core/java/com/android/server/net/NetworkStatsFactory.java?type\u003dcs\u0026q\u003dmPersistentDataLock\u0026sq\u003dpackage:aosp-master\u0026g\u003d0\u0026l\u003d358\n\nSo IIUC for xt_qtaguid, when someone is calling readNetworkStatsDetail, we\u0027ll have 2 cases:\n1. xt_qtaguid has the stats of removed uid.\n  -\u003e we need to remove them before returning from readNetworkStatsDetail\n2. xt_qtaguid does not have the stats of removed uid.\n  -\u003e you don\u0027t even need to removeUids here for xt_qtaguid case, because it will not affect result returned from readNetworkStatsDetail.",
+      "parentUuid": "3f117bc9_9f6ce376",
+      "range": {
+        "startLine": 493,
+        "startChar": 12,
+        "endLine": 493,
+        "endChar": 24
+      },
+      "revId": "1656dbf570635e212eda492f1cf9e36ae675ba29",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
