@@ -1,0 +1,48 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000002599135",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1125298?revision\u003d2",
+      "fixSuggestions": [
+        {
+          "fixId": "6c01366f_e46fedf7",
+          "description": "Change to \"tests/net/java/android/net/TcpKeepalivePacketDataTest.java\"",
+          "replacements": [
+            {
+              "path": "tests/net/java/android/net/TcpKeepalivePacketDataTest.java",
+              "range": {
+                "startLine": 170,
+                "startChar": 11,
+                "endLine": 170,
+                "endChar": 21
+              },
+              "replacement": "Destination"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "42955190_9e846ee5",
+        "filename": "tests/net/java/android/net/TcpKeepalivePacketDataTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-04-22T10:14:41Z",
+      "side": 1,
+      "message": "Common typo found: \"Destinatin\" -- should it be \"Destination\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 170,
+        "startChar": 11,
+        "endLine": 170,
+        "endChar": 21
+      },
+      "revId": "0ee673d343945f43bc2954d9f013142227a598da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
