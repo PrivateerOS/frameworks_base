@@ -2,6 +2,69 @@
   "comments": [
     {
       "key": {
+        "uuid": "b0713af8_2289601e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-27T02:39:47Z",
+      "side": 1,
+      "message": "sorry for lack of context, why this is needed? maybe explain more in commit message?",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 47
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c36f0f0b_c7902d46",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-27T02:39:47Z",
+      "side": 1,
+      "message": "sorry for lack of context, why this has to be done before completing init sequence?\nMaybe explain more in commit message or above the code calls send message ?",
+      "range": {
+        "startLine": 9,
+        "startChar": 48,
+        "endLine": 10,
+        "endChar": 24
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "66ea91f8_2dcb2c1a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-27T02:39:47Z",
+      "side": 1,
+      "message": "Maybe add below information if available.\n\nBug:\nTest:",
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a9ab81bf_1daac809",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
         "patchSetId": 5
