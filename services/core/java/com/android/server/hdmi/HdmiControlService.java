@@ -77,6 +77,7 @@ import android.os.SystemProperties;
 import android.os.UserHandle;
 import android.provider.Settings.Global;
 import android.sysprop.HdmiProperties;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 import android.text.TextUtils;
 import android.util.ArrayMap;
 import android.util.Slog;
@@ -295,7 +296,7 @@ public class HdmiControlService extends SystemService {
     private final Object mLock = new Object();
 
     // Type of logical devices hosted in the system. Stored in the unmodifiable list.
-    private final List<Integer> mLocalDevices;
+    private final List<cec_device_types_values> mLocalDevices;
 
     // List of records for HDMI control status change listener for death monitoring.
     @GuardedBy("mLock")
@@ -433,7 +434,8 @@ public class HdmiControlService extends SystemService {
 
     private final SelectRequestBuffer mSelectRequestBuffer = new SelectRequestBuffer();
 
-    @VisibleForTesting HdmiControlService(Context context, List<Integer> deviceTypes) {
+    @VisibleForTesting
+    HdmiControlService(Context context, List<cec_device_types_values> deviceTypes) {
         super(context);
         mLocalDevices = deviceTypes;
         mSettingsObserver = new SettingsObserver(mHandler);
@@ -458,22 +460,16 @@ public class HdmiControlService extends SystemService {
     }
 
     /**
-     * Extracts a list of integer device types from the sysprop ro.hdmi.cec_device_types.
-     * If ro.hdmi.cec_device_types is not set, reads from ro.hdmi.device.type instead.
+     * Extracts a list of integer device types from the sysprop ro.hdmi.cec_device_types. If
+     * ro.hdmi.cec_device_types is not set, reads from ro.hdmi.device.type instead.
+     *
      * @return the list of integer device types
      */
     @VisibleForTesting
-    protected List<Integer> readDeviceTypes() {
+    protected List<cec_device_types_values> readDeviceTypes() {
         List<HdmiProperties.cec_device_types_values> cecDeviceTypes = getCecDeviceTypes();
         if (!cecDeviceTypes.isEmpty()) {
-            if (cecDeviceTypes.contains(null)) {
-                Slog.w(TAG, "Error parsing ro.hdmi.cec_device_types: " + SystemProperties.get(
-                        "ro.hdmi.cec_device_types"));
-            }
-            return cecDeviceTypes.stream()
-                    .map(HdmiControlService::enumToIntDeviceType)
-                    .filter(Objects::nonNull)
-                    .collect(Collectors.toList());
+            return cecDeviceTypes;
         } else {
             // If ro.hdmi.cec_device_types isn't set, fall back to reading ro.hdmi.device_type
             List<Integer> deviceTypes = getDeviceTypes();
@@ -482,42 +478,9 @@ public class HdmiControlService extends SystemService {
                         "ro.hdmi.device_type"));
             }
             return deviceTypes.stream()
+                    .map(HdmiUtils::integerToCecDeviceType)
                     .filter(Objects::nonNull)
                     .collect(Collectors.toList());
-        }
-    }
-
-    /**
-     * Converts an enum representing a value in ro.hdmi.cec_device_types to an integer device type.
-     * Returns null if the input is null or an unrecognized device type.
-     */
-    @Nullable
-    private static Integer enumToIntDeviceType(
-            @Nullable HdmiProperties.cec_device_types_values cecDeviceType) {
-        if (cecDeviceType == null) {
-            return null;
-        }
-        switch (cecDeviceType) {
-            case TV:
-                return HdmiDeviceInfo.DEVICE_TV;
-            case RECORDING_DEVICE:
-                return HdmiDeviceInfo.DEVICE_RECORDER;
-            case RESERVED:
-                return HdmiDeviceInfo.DEVICE_RESERVED;
-            case TUNER:
-                return HdmiDeviceInfo.DEVICE_TUNER;
-            case PLAYBACK_DEVICE:
-                return HdmiDeviceInfo.DEVICE_PLAYBACK;
-            case AUDIO_SYSTEM:
-                return HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM;
-            case PURE_CEC_SWITCH:
-                return HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH;
-            case VIDEO_PROCESSOR:
-                return HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR;
-            default:
-                Slog.w(TAG, "Unrecognized device type in ro.hdmi.cec_device_types: "
-                        + cecDeviceType.getPropValue());
-                return null;
         }
     }
 
@@ -894,7 +857,7 @@ public class HdmiControlService extends SystemService {
         assertRunOnServiceThread();
         // A container for [Device type, Local device info].
         ArrayList<HdmiCecLocalDevice> localDevices = new ArrayList<>();
-        for (int type : mLocalDevices) {
+        for (cec_device_types_values type : mLocalDevices) {
             HdmiCecLocalDevice localDevice = mHdmiCecNetwork.getLocalDevice(type);
             if (localDevice == null) {
                 localDevice = HdmiCecLocalDevice.create(this, type);
@@ -925,20 +888,29 @@ public class HdmiControlService extends SystemService {
         mSelectRequestBuffer.clear();
 
         for (final HdmiCecLocalDevice localDevice : allocatingDevices) {
-            mCecController.allocateLogicalAddress(localDevice.getType(),
-                    localDevice.getPreferredAddress(), new AllocateAddressCallback() {
+            mCecController.allocateLogicalAddress(
+                    localDevice.getType(),
+                    localDevice.getPreferredAddress(),
+                    new AllocateAddressCallback() {
                         @Override
-                        public void onAllocated(int deviceType, int logicalAddress) {
+                        public void onAllocated(
+                                cec_device_types_values deviceType, int logicalAddress) {
                             if (logicalAddress == Constants.ADDR_UNREGISTERED) {
-                                Slog.e(TAG, "Failed to allocate address:[device_type:" + deviceType
-                                        + "]");
+                                Slog.e(
+                                        TAG,
+                                        "Failed to allocate address:[device_type:"
+                                                + deviceType
+                                                + "]");
                             } else {
                                 // Set POWER_STATUS_ON to all local devices because they share
                                 // lifetime
                                 // with system.
-                                HdmiDeviceInfo deviceInfo = createDeviceInfo(logicalAddress,
-                                        deviceType,
-                                        HdmiControlManager.POWER_STATUS_ON, getCecVersion());
+                                HdmiDeviceInfo deviceInfo =
+                                        createDeviceInfo(
+                                                logicalAddress,
+                                                deviceType,
+                                                HdmiControlManager.POWER_STATUS_ON,
+                                                getCecVersion());
                                 localDevice.setDeviceInfo(deviceInfo);
                                 mHdmiCecNetwork.addLocalDevice(deviceType, localDevice);
                                 mCecController.addLogicalAddress(logicalAddress);
@@ -1236,7 +1208,7 @@ public class HdmiControlService extends SystemService {
                 HdmiLogger.debug("initPortInfo for switch device when onHotplug from tx.");
             }
             ArrayList<HdmiCecLocalDevice> localDevices = new ArrayList<>();
-            for (int type : mLocalDevices) {
+            for (cec_device_types_values type : mLocalDevices) {
                 HdmiCecLocalDevice localDevice = mHdmiCecNetwork.getLocalDevice(type);
                 if (localDevice == null) {
                     localDevice = HdmiCecLocalDevice.create(this, type);
@@ -1360,12 +1332,21 @@ public class HdmiControlService extends SystemService {
         }
     }
 
-    private HdmiDeviceInfo createDeviceInfo(int logicalAddress, int deviceType, int powerStatus,
+    private HdmiDeviceInfo createDeviceInfo(
+            int logicalAddress,
+            cec_device_types_values deviceType,
+            int powerStatus,
             int cecVersion) {
         String displayName = readStringSetting(Global.DEVICE_NAME, Build.MODEL);
-        return new HdmiDeviceInfo(logicalAddress,
-                getPhysicalAddress(), pathToPortId(getPhysicalAddress()), deviceType,
-                getVendorId(), displayName, powerStatus, cecVersion);
+        return new HdmiDeviceInfo(
+                logicalAddress,
+                getPhysicalAddress(),
+                pathToPortId(getPhysicalAddress()),
+                HdmiUtils.cecDeviceTypeToInteger(deviceType),
+                getVendorId(),
+                displayName,
+                powerStatus,
+                cecVersion);
     }
 
     // Set the display name in HdmiDeviceInfo of the current devices to content provided by
@@ -1637,7 +1618,7 @@ public class HdmiControlService extends SystemService {
             // mLocalDevices is an unmodifiable list - no lock necesary.
             int[] localDevices = new int[mLocalDevices.size()];
             for (int i = 0; i < localDevices.length; ++i) {
-                localDevices[i] = mLocalDevices.get(i);
+                localDevices[i] = HdmiUtils.cecDeviceTypeToInteger(mLocalDevices.get(i));
             }
             return localDevices;
         }
@@ -1738,46 +1719,58 @@ public class HdmiControlService extends SystemService {
         @Override
         public void sendKeyEvent(final int deviceType, final int keyCode, final boolean isPressed) {
             initBinderCall();
-            runOnServiceThread(new Runnable() {
-                @Override
-                public void run() {
-                    HdmiMhlLocalDeviceStub device = mMhlController.getLocalDevice(mActivePortId);
-                    if (device != null) {
-                        device.sendKeyEvent(keyCode, isPressed);
-                        return;
-                    }
-                    if (mCecController != null) {
-                        HdmiCecLocalDevice localDevice = mHdmiCecNetwork.getLocalDevice(deviceType);
-                        if (localDevice == null) {
-                            Slog.w(TAG, "Local device not available to send key event.");
-                            return;
+            runOnServiceThread(
+                    new Runnable() {
+                        @Override
+                        public void run() {
+                            HdmiMhlLocalDeviceStub device =
+                                    mMhlController.getLocalDevice(mActivePortId);
+                            if (device != null) {
+                                device.sendKeyEvent(keyCode, isPressed);
+                                return;
+                            }
+                            if (mCecController != null) {
+                                HdmiCecLocalDevice localDevice =
+                                        mHdmiCecNetwork.getLocalDevice(
+                                                HdmiUtils.integerToCecDeviceType(deviceType));
+                                if (localDevice == null) {
+                                    Slog.w(TAG, "Local device not available to send key event.");
+                                    return;
+                                }
+                                localDevice.sendKeyEvent(keyCode, isPressed);
+                            }
                         }
-                        localDevice.sendKeyEvent(keyCode, isPressed);
-                    }
-                }
-            });
+                    });
         }
 
         @Override
         public void sendVolumeKeyEvent(
             final int deviceType, final int keyCode, final boolean isPressed) {
             initBinderCall();
-            runOnServiceThread(new Runnable() {
-                @Override
-                public void run() {
-                    if (mCecController == null) {
-                        Slog.w(TAG, "CEC controller not available to send volume key event.");
-                        return;
-                    }
-                    HdmiCecLocalDevice localDevice = mHdmiCecNetwork.getLocalDevice(deviceType);
-                    if (localDevice == null) {
-                        Slog.w(TAG, "Local device " + deviceType
-                              + " not available to send volume key event.");
-                        return;
-                    }
-                    localDevice.sendVolumeKeyEvent(keyCode, isPressed);
-                }
-            });
+            runOnServiceThread(
+                    new Runnable() {
+                        @Override
+                        public void run() {
+                            if (mCecController == null) {
+                                Slog.w(
+                                        TAG,
+                                        "CEC controller not available to send volume key event.");
+                                return;
+                            }
+                            HdmiCecLocalDevice localDevice =
+                                    mHdmiCecNetwork.getLocalDevice(
+                                            HdmiUtils.integerToCecDeviceType(deviceType));
+                            if (localDevice == null) {
+                                Slog.w(
+                                        TAG,
+                                        "Local device "
+                                                + HdmiUtils.integerToCecDeviceType(deviceType)
+                                                + " not available to send volume key event.");
+                                return;
+                            }
+                            localDevice.sendVolumeKeyEvent(keyCode, isPressed);
+                        }
+                    });
         }
 
         @Override
@@ -2083,48 +2076,60 @@ public class HdmiControlService extends SystemService {
         public void sendVendorCommand(final int deviceType, final int targetAddress,
                 final byte[] params, final boolean hasVendorId) {
             initBinderCall();
-            runOnServiceThread(new Runnable() {
-                @Override
-                public void run() {
-                    HdmiCecLocalDevice device = mHdmiCecNetwork.getLocalDevice(deviceType);
-                    if (device == null) {
-                        Slog.w(TAG, "Local device not available");
-                        return;
-                    }
-                    if (hasVendorId) {
-                        sendCecCommand(HdmiCecMessageBuilder.buildVendorCommandWithId(
-                                device.getDeviceInfo().getLogicalAddress(), targetAddress,
-                                getVendorId(), params));
-                    } else {
-                        sendCecCommand(HdmiCecMessageBuilder.buildVendorCommand(
-                                device.getDeviceInfo().getLogicalAddress(), targetAddress, params));
-                    }
-                }
-            });
+            runOnServiceThread(
+                    new Runnable() {
+                        @Override
+                        public void run() {
+                            HdmiCecLocalDevice device =
+                                    mHdmiCecNetwork.getLocalDevice(
+                                            HdmiUtils.integerToCecDeviceType(deviceType));
+                            if (device == null) {
+                                Slog.w(TAG, "Local device not available");
+                                return;
+                            }
+                            if (hasVendorId) {
+                                sendCecCommand(
+                                        HdmiCecMessageBuilder.buildVendorCommandWithId(
+                                                device.getDeviceInfo().getLogicalAddress(),
+                                                        targetAddress,
+                                                getVendorId(), params));
+                            } else {
+                                sendCecCommand(
+                                        HdmiCecMessageBuilder.buildVendorCommand(
+                                                device.getDeviceInfo().getLogicalAddress(),
+                                                targetAddress,
+                                                params));
+                            }
+                        }
+                    });
         }
 
         @Override
         public void sendStandby(final int deviceType, final int deviceId) {
             initBinderCall();
-            runOnServiceThread(new Runnable() {
-                @Override
-                public void run() {
-                    HdmiMhlLocalDeviceStub mhlDevice = mMhlController.getLocalDeviceById(deviceId);
-                    if (mhlDevice != null) {
-                        mhlDevice.sendStandby();
-                        return;
-                    }
-                    HdmiCecLocalDevice device = mHdmiCecNetwork.getLocalDevice(deviceType);
-                    if (device == null) {
-                        device = audioSystem();
-                    }
-                    if (device == null) {
-                        Slog.w(TAG, "Local device not available");
-                        return;
-                    }
-                    device.sendStandby(deviceId);
-                }
-            });
+            runOnServiceThread(
+                    new Runnable() {
+                        @Override
+                        public void run() {
+                            HdmiMhlLocalDeviceStub mhlDevice =
+                                    mMhlController.getLocalDeviceById(deviceId);
+                            if (mhlDevice != null) {
+                                mhlDevice.sendStandby();
+                                return;
+                            }
+                            HdmiCecLocalDevice device =
+                                    mHdmiCecNetwork.getLocalDevice(
+                                            HdmiUtils.integerToCecDeviceType(deviceType));
+                            if (device == null) {
+                                device = audioSystem();
+                            }
+                            if (device == null) {
+                                Slog.w(TAG, "Local device not available");
+                                return;
+                            }
+                            device.sendStandby(deviceId);
+                        }
+                    });
         }
 
         @Override
@@ -2238,25 +2243,28 @@ public class HdmiControlService extends SystemService {
         public void reportAudioStatus(final int deviceType, final int volume, final int maxVolume,
                 final boolean isMute) {
             initBinderCall();
-            runOnServiceThread(new Runnable() {
-                @Override
-                public void run() {
-                    HdmiCecLocalDevice device = mHdmiCecNetwork.getLocalDevice(deviceType);
-                    if (device == null) {
-                        Slog.w(TAG, "Local device not available");
-                        return;
-                    }
-                    if (audioSystem() == null) {
-                        Slog.w(TAG, "audio system is not available");
-                        return;
-                    }
-                    if (!audioSystem().isSystemAudioActivated()) {
-                        Slog.w(TAG, "audio system is not in system audio mode");
-                        return;
-                    }
-                    audioSystem().reportAudioStatus(Constants.ADDR_TV);
-                }
-            });
+            runOnServiceThread(
+                    new Runnable() {
+                        @Override
+                        public void run() {
+                            HdmiCecLocalDevice device =
+                                    mHdmiCecNetwork.getLocalDevice(
+                                            HdmiUtils.integerToCecDeviceType(deviceType));
+                            if (device == null) {
+                                Slog.w(TAG, "Local device not available");
+                                return;
+                            }
+                            if (audioSystem() == null) {
+                                Slog.w(TAG, "audio system is not available");
+                                return;
+                            }
+                            if (!audioSystem().isSystemAudioActivated()) {
+                                Slog.w(TAG, "audio system is not in system audio mode");
+                                return;
+                            }
+                            audioSystem().reportAudioStatus(Constants.ADDR_TV);
+                        }
+                    });
         }
 
         @Override
@@ -2963,19 +2971,19 @@ public class HdmiControlService extends SystemService {
     }
 
     public HdmiCecLocalDeviceTv tv() {
-        return (HdmiCecLocalDeviceTv) mHdmiCecNetwork.getLocalDevice(HdmiDeviceInfo.DEVICE_TV);
+        return (HdmiCecLocalDeviceTv) mHdmiCecNetwork.getLocalDevice(cec_device_types_values.TV);
     }
 
     boolean isTvDevice() {
-        return mLocalDevices.contains(HdmiDeviceInfo.DEVICE_TV);
+        return mLocalDevices.contains(cec_device_types_values.TV);
     }
 
     boolean isAudioSystemDevice() {
-        return mLocalDevices.contains(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        return mLocalDevices.contains(cec_device_types_values.AUDIO_SYSTEM);
     }
 
     boolean isPlaybackDevice() {
-        return mLocalDevices.contains(HdmiDeviceInfo.DEVICE_PLAYBACK);
+        return mLocalDevices.contains(cec_device_types_values.PLAYBACK_DEVICE);
     }
 
     boolean isSwitchDevice() {
@@ -2988,12 +2996,12 @@ public class HdmiControlService extends SystemService {
 
     protected HdmiCecLocalDevicePlayback playback() {
         return (HdmiCecLocalDevicePlayback)
-                mHdmiCecNetwork.getLocalDevice(HdmiDeviceInfo.DEVICE_PLAYBACK);
+                mHdmiCecNetwork.getLocalDevice(cec_device_types_values.PLAYBACK_DEVICE);
     }
 
     public HdmiCecLocalDeviceAudioSystem audioSystem() {
-        return (HdmiCecLocalDeviceAudioSystem) mHdmiCecNetwork.getLocalDevice(
-                HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        return (HdmiCecLocalDeviceAudioSystem)
+                mHdmiCecNetwork.getLocalDevice(cec_device_types_values.AUDIO_SYSTEM);
     }
 
     AudioManager getAudioManager() {
@@ -3229,8 +3237,12 @@ public class HdmiControlService extends SystemService {
         }
     }
 
-    boolean invokeVendorCommandListenersOnReceived(int deviceType, int srcAddress, int destAddress,
-            byte[] params, boolean hasVendorId) {
+    boolean invokeVendorCommandListenersOnReceived(
+            cec_device_types_values deviceType,
+            int srcAddress,
+            int destAddress,
+            byte[] params,
+            boolean hasVendorId) {
         synchronized (mLock) {
             if (mVendorCommandListenerRecords.isEmpty()) {
                 return false;
@@ -3471,10 +3483,10 @@ public class HdmiControlService extends SystemService {
     // For example, when receiving broadcast messages, all the device types will call this
     // method but only one of them will be the Active Source.
     protected void setAndBroadcastActiveSource(
-            int physicalAddress, int deviceType, int source, String caller) {
+            int physicalAddress, cec_device_types_values deviceType, int source, String caller) {
         // If the device has both playback and audio system logical addresses,
         // playback will claim active source. Otherwise audio system will.
-        if (deviceType == HdmiDeviceInfo.DEVICE_PLAYBACK) {
+        if (deviceType == cec_device_types_values.PLAYBACK_DEVICE) {
             HdmiCecLocalDevicePlayback playback = playback();
             playback.setActiveSource(playback.getDeviceInfo().getLogicalAddress(), physicalAddress,
                     caller);
@@ -3482,7 +3494,7 @@ public class HdmiControlService extends SystemService {
             playback.maySendActiveSource(source);
         }
 
-        if (deviceType == HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM) {
+        if (deviceType == cec_device_types_values.AUDIO_SYSTEM) {
             HdmiCecLocalDeviceAudioSystem audioSystem = audioSystem();
             if (playback() == null) {
                 audioSystem.setActiveSource(audioSystem.getDeviceInfo().getLogicalAddress(),

@@ -45,6 +45,7 @@ import android.os.IThermalService;
 import android.os.Looper;
 import android.os.PowerManager;
 import android.os.test.TestLooper;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 
 import androidx.test.InstrumentationRegistry;
 import androidx.test.filters.SmallTest;
@@ -381,8 +382,9 @@ public class HdmiCecLocalDeviceTvTest {
     public void startArcAction_enable_portDoesNotSupportArc() {
         // Emulate Audio device on port 0x1000 (does not support ARC)
         mNativeWrapper.setPortConnectionStatus(1, true);
-        HdmiCecMessage hdmiCecMessage = HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                ADDR_AUDIO_SYSTEM, 0x1000, HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        HdmiCecMessage hdmiCecMessage =
+                HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
+                        ADDR_AUDIO_SYSTEM, 0x1000, cec_device_types_values.AUDIO_SYSTEM);
         mNativeWrapper.onCecMessage(hdmiCecMessage);
 
         mHdmiCecLocalDeviceTv.startArcAction(true);
@@ -400,8 +402,9 @@ public class HdmiCecLocalDeviceTvTest {
     public void startArcAction_disable_portDoesNotSupportArc() {
         // Emulate Audio device on port 0x1000 (does not support ARC)
         mNativeWrapper.setPortConnectionStatus(1, true);
-        HdmiCecMessage hdmiCecMessage = HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                ADDR_AUDIO_SYSTEM, 0x1000, HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        HdmiCecMessage hdmiCecMessage =
+                HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
+                        ADDR_AUDIO_SYSTEM, 0x1000, cec_device_types_values.AUDIO_SYSTEM);
         mNativeWrapper.onCecMessage(hdmiCecMessage);
 
         mHdmiCecLocalDeviceTv.startArcAction(false);
@@ -419,8 +422,9 @@ public class HdmiCecLocalDeviceTvTest {
     public void startArcAction_enable_portSupportsArc() {
         // Emulate Audio device on port 0x2000 (supports ARC)
         mNativeWrapper.setPortConnectionStatus(2, true);
-        HdmiCecMessage hdmiCecMessage = HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                ADDR_AUDIO_SYSTEM, 0x2000, HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        HdmiCecMessage hdmiCecMessage =
+                HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
+                        ADDR_AUDIO_SYSTEM, 0x2000, cec_device_types_values.AUDIO_SYSTEM);
         mNativeWrapper.onCecMessage(hdmiCecMessage);
         mTestLooper.dispatchAll();
 
@@ -440,8 +444,9 @@ public class HdmiCecLocalDeviceTvTest {
     public void startArcAction_disable_portSupportsArc() {
         // Emulate Audio device on port 0x2000 (supports ARC)
         mNativeWrapper.setPortConnectionStatus(2, true);
-        HdmiCecMessage hdmiCecMessage = HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                ADDR_AUDIO_SYSTEM, 0x2000, HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        HdmiCecMessage hdmiCecMessage =
+                HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
+                        ADDR_AUDIO_SYSTEM, 0x2000, cec_device_types_values.AUDIO_SYSTEM);
         mNativeWrapper.onCecMessage(hdmiCecMessage);
         mTestLooper.dispatchAll();
 
@@ -476,8 +481,9 @@ public class HdmiCecLocalDeviceTvTest {
     public void handleInitiateArc_portDoesNotSupportArc() {
         // Emulate Audio device on port 0x1000 (does not support ARC)
         mNativeWrapper.setPortConnectionStatus(1, true);
-        HdmiCecMessage hdmiCecMessage = HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                ADDR_AUDIO_SYSTEM, 0x1000, HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        HdmiCecMessage hdmiCecMessage =
+                HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
+                        ADDR_AUDIO_SYSTEM, 0x1000, cec_device_types_values.AUDIO_SYSTEM);
         mNativeWrapper.onCecMessage(hdmiCecMessage);
 
         HdmiCecMessage requestArcInitiation = HdmiCecMessageBuilder.buildInitiateArc(
@@ -497,8 +503,9 @@ public class HdmiCecLocalDeviceTvTest {
     public void handleInitiateArc_portSupportsArc() {
         // Emulate Audio device on port 0x2000 (supports ARC)
         mNativeWrapper.setPortConnectionStatus(2, true);
-        HdmiCecMessage hdmiCecMessage = HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                ADDR_AUDIO_SYSTEM, 0x2000, HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        HdmiCecMessage hdmiCecMessage =
+                HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
+                        ADDR_AUDIO_SYSTEM, 0x2000, cec_device_types_values.AUDIO_SYSTEM);
         mNativeWrapper.onCecMessage(hdmiCecMessage);
         mTestLooper.dispatchAll();
 
@@ -533,8 +540,9 @@ public class HdmiCecLocalDeviceTvTest {
     public void handleReportAudioStatus_SamOnArcOff_setStreamVolumeNotCalled() {
         // Emulate Audio device on port 0x1000 (does not support ARC)
         mNativeWrapper.setPortConnectionStatus(1, true);
-        HdmiCecMessage hdmiCecMessage = HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                ADDR_AUDIO_SYSTEM, 0x1000, HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        HdmiCecMessage hdmiCecMessage =
+                HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
+                        ADDR_AUDIO_SYSTEM, 0x1000, cec_device_types_values.AUDIO_SYSTEM);
         mNativeWrapper.onCecMessage(hdmiCecMessage);
 
         HdmiCecFeatureAction systemAudioAutoInitiationAction =
@@ -565,8 +573,9 @@ public class HdmiCecLocalDeviceTvTest {
     @Test
     public void handleReportAudioStatus_SamOnArcOn_setStreamVolumeCalled() {
         mNativeWrapper.setPortConnectionStatus(2, true);
-        HdmiCecMessage hdmiCecMessage = HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                ADDR_AUDIO_SYSTEM, 0x2000, HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        HdmiCecMessage hdmiCecMessage =
+                HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
+                        ADDR_AUDIO_SYSTEM, 0x2000, cec_device_types_values.AUDIO_SYSTEM);
         mNativeWrapper.onCecMessage(hdmiCecMessage);
 
         HdmiCecFeatureAction systemAudioAutoInitiationAction =
@@ -604,8 +613,9 @@ public class HdmiCecLocalDeviceTvTest {
     public void handleReportAudioStatus_SamOff_setStreamVolumeNotCalled() {
         // Emulate Audio device on port 0x1000 (does not support ARC)
         mNativeWrapper.setPortConnectionStatus(1, true);
-        HdmiCecMessage hdmiCecMessage = HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                ADDR_AUDIO_SYSTEM, 0x1000, HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        HdmiCecMessage hdmiCecMessage =
+                HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
+                        ADDR_AUDIO_SYSTEM, 0x1000, cec_device_types_values.AUDIO_SYSTEM);
         mNativeWrapper.onCecMessage(hdmiCecMessage);
 
         mTestLooper.dispatchAll();
@@ -631,14 +641,15 @@ public class HdmiCecLocalDeviceTvTest {
                 .isEmpty();
         // Add a device to the network and assert that this device is included in the list of
         // devices.
-        HdmiDeviceInfo infoPlayback = new HdmiDeviceInfo(
-                Constants.ADDR_PLAYBACK_2,
-                0x1000,
-                PORT_1,
-                HdmiDeviceInfo.DEVICE_PLAYBACK,
-                0x1000,
-                "Playback 2",
-                HdmiControlManager.POWER_STATUS_ON);
+        HdmiDeviceInfo infoPlayback =
+                new HdmiDeviceInfo(
+                        Constants.ADDR_PLAYBACK_2,
+                        0x1000,
+                        PORT_1,
+                        HdmiUtils.cecDeviceTypeToInteger(cec_device_types_values.PLAYBACK_DEVICE),
+                        0x1000,
+                        "Playback 2",
+                        HdmiControlManager.POWER_STATUS_ON);
         mHdmiControlService.getHdmiCecNetwork().addCecDevice(infoPlayback);
         mTestLooper.dispatchAll();
         assertThat(mHdmiControlService.getHdmiCecNetwork().getDeviceInfoList(false))
@@ -669,7 +680,8 @@ public class HdmiCecLocalDeviceTvTest {
         assertThat(removedDeviceInfo.getPortId()).isEqualTo(PORT_1);
         assertThat(removedDeviceInfo.getLogicalAddress()).isEqualTo(Constants.ADDR_PLAYBACK_2);
         assertThat(removedDeviceInfo.getPhysicalAddress()).isEqualTo(0x1000);
-        assertThat(removedDeviceInfo.getDeviceType()).isEqualTo(HdmiDeviceInfo.DEVICE_PLAYBACK);
+        assertThat(removedDeviceInfo.getDeviceType())
+                .isEqualTo(cec_device_types_values.PLAYBACK_DEVICE);
     }
 
     @Test
@@ -679,14 +691,15 @@ public class HdmiCecLocalDeviceTvTest {
                 .isEmpty();
         // Add a device to the network and assert that this device is included in the list of
         // devices.
-        HdmiDeviceInfo infoAudioSystem = new HdmiDeviceInfo(
-                ADDR_AUDIO_SYSTEM,
-                0x1000,
-                PORT_1,
-                HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                0x1000,
-                "Audio System",
-                HdmiControlManager.POWER_STATUS_ON);
+        HdmiDeviceInfo infoAudioSystem =
+                new HdmiDeviceInfo(
+                        ADDR_AUDIO_SYSTEM,
+                        0x1000,
+                        PORT_1,
+                        HdmiUtils.cecDeviceTypeToInteger(cec_device_types_values.AUDIO_SYSTEM),
+                        0x1000,
+                        "Audio System",
+                        HdmiControlManager.POWER_STATUS_ON);
         mHdmiControlService.getHdmiCecNetwork().addCecDevice(infoAudioSystem);
         mTestLooper.dispatchAll();
         assertThat(mHdmiControlService.getHdmiCecNetwork().getDeviceInfoList(false))
@@ -717,7 +730,8 @@ public class HdmiCecLocalDeviceTvTest {
         assertThat(removedDeviceInfo.getPortId()).isEqualTo(PORT_1);
         assertThat(removedDeviceInfo.getLogicalAddress()).isEqualTo(Constants.ADDR_AUDIO_SYSTEM);
         assertThat(removedDeviceInfo.getPhysicalAddress()).isEqualTo(0x1000);
-        assertThat(removedDeviceInfo.getDeviceType()).isEqualTo(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
+        assertThat(removedDeviceInfo.getDeviceType())
+                .isEqualTo(cec_device_types_values.AUDIO_SYSTEM);
     }
 
     @Test
@@ -727,7 +741,7 @@ public class HdmiCecLocalDeviceTvTest {
                 .isEmpty();
         HdmiCecMessage reportPhysicalAddress =
                 HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                ADDR_PLAYBACK_2, 0x1000, HdmiDeviceInfo.DEVICE_PLAYBACK);
+                        ADDR_PLAYBACK_2, 0x1000, cec_device_types_values.PLAYBACK_DEVICE);
         mNativeWrapper.onCecMessage(reportPhysicalAddress);
         mTestLooper.dispatchAll();
 
@@ -755,7 +769,7 @@ public class HdmiCecLocalDeviceTvTest {
         // When the device reports its physical address, the listener eventually is invoked.
         HdmiCecMessage reportPhysicalAddress =
                 HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                ADDR_PLAYBACK_2, 0x1000, HdmiDeviceInfo.DEVICE_PLAYBACK);
+                        ADDR_PLAYBACK_2, 0x1000, cec_device_types_values.PLAYBACK_DEVICE);
         mNativeWrapper.onCecMessage(reportPhysicalAddress);
         mTestLooper.dispatchAll();
 

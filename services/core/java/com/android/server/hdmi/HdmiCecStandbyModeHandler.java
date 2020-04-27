@@ -16,7 +16,7 @@
 
 package com.android.server.hdmi;
 
-import android.hardware.hdmi.HdmiDeviceInfo;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 import android.util.SparseArray;
 
 /**
@@ -153,7 +153,7 @@ public final class HdmiCecStandbyModeHandler {
         mDevice = device;
 
         addCommonHandlers();
-        if (mDevice.getType() == HdmiDeviceInfo.DEVICE_TV) {
+        if (mDevice.getType() == cec_device_types_values.TV) {
             addTvHandlers();
             mDefaultHandler = mAborterUnrecognizedOpcode;
         } else {

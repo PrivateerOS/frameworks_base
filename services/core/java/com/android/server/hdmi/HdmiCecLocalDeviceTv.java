@@ -43,6 +43,7 @@ import android.media.AudioSystem;
 import android.media.tv.TvInputInfo;
 import android.media.tv.TvInputManager.TvInputCallback;
 import android.provider.Settings.Global;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 import android.util.Slog;
 import android.util.SparseBooleanArray;
 
@@ -151,7 +152,7 @@ final class HdmiCecLocalDeviceTv extends HdmiCecLocalDevice {
     private SelectRequestBuffer mSelectRequestBuffer;
 
     HdmiCecLocalDeviceTv(HdmiControlService service) {
-        super(service, HdmiDeviceInfo.DEVICE_TV);
+        super(service, cec_device_types_values.TV);
         mPrevPortId = Constants.INVALID_PORT_ID;
         mSystemAudioControlFeatureEnabled =
                 mService.readBooleanSetting(Global.HDMI_SYSTEM_AUDIO_CONTROL_ENABLED, true);
@@ -426,7 +427,8 @@ final class HdmiCecLocalDeviceTv extends HdmiCecLocalDevice {
             mService.getHdmiCecNetwork().updateDevicePowerStatus(logicalAddress,
                     HdmiControlManager.POWER_STATUS_ON);
             ActiveSource activeSource = ActiveSource.of(logicalAddress, physicalAddress);
-            ActiveSourceHandler.create(this, null).process(activeSource, info.getDeviceType());
+            ActiveSourceHandler.create(this, null)
+                    .process(activeSource, HdmiUtils.integerToCecDeviceType(info.getDeviceType()));
         } else {
             HdmiLogger.debug("Input not ready for device: %X; buffering the command", info.getId());
             mDelayedMessageBuffer.add(message);
@@ -517,11 +519,12 @@ final class HdmiCecLocalDeviceTv extends HdmiCecLocalDevice {
         int path = HdmiUtils.twoBytesToInt(message.getParams());
         int address = message.getSource();
         int type = message.getParams()[2];
+        cec_device_types_values cecDeviceType = HdmiUtils.integerToCecDeviceType(type);
 
         if (!mService.getHdmiCecNetwork().isInDeviceList(address, path)) {
             handleNewDeviceAtTheTailOfActivePath(path);
         }
-        startNewDeviceAction(ActiveSource.of(address, path), type);
+        startNewDeviceAction(ActiveSource.of(address, path), cecDeviceType);
         return Constants.HANDLED;
     }
 
@@ -539,7 +542,7 @@ final class HdmiCecLocalDeviceTv extends HdmiCecLocalDevice {
         return Constants.HANDLED;
     }
 
-    void startNewDeviceAction(ActiveSource activeSource, int deviceType) {
+    void startNewDeviceAction(ActiveSource activeSource, cec_device_types_values deviceType) {
         for (NewDeviceAction action : getActions(NewDeviceAction.class)) {
             // If there is new device action which has the same logical address and path
             // ignore new request.
@@ -1416,8 +1419,9 @@ final class HdmiCecLocalDeviceTv extends HdmiCecLocalDevice {
 
     private boolean checkRecorder(int recorderAddress) {
         HdmiDeviceInfo device = mService.getHdmiCecNetwork().getCecDeviceInfo(recorderAddress);
-        return (device != null) && (HdmiUtils.isEligibleAddressForDevice(
-                HdmiDeviceInfo.DEVICE_RECORDER, recorderAddress));
+        return (device != null)
+                && (HdmiUtils.isEligibleAddressForDevice(
+                        cec_device_types_values.RECORDING_DEVICE, recorderAddress));
     }
 
     private boolean checkRecordSource(byte[] recordSource) {

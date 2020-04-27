@@ -15,6 +15,10 @@
  */
 package com.android.server.hdmi;
 
+import static android.sysprop.HdmiProperties.cec_device_types_values.AUDIO_SYSTEM;
+import static android.sysprop.HdmiProperties.cec_device_types_values.PLAYBACK_DEVICE;
+import static android.sysprop.HdmiProperties.cec_device_types_values.TV;
+
 import static com.android.server.hdmi.Constants.ADDR_AUDIO_SYSTEM;
 import static com.android.server.hdmi.Constants.ADDR_PLAYBACK_1;
 import static com.android.server.hdmi.Constants.ADDR_TV;
@@ -23,7 +27,6 @@ import static com.android.server.hdmi.HdmiUtils.buildMessage;
 import static com.google.common.truth.Truth.assertThat;
 
 import android.hardware.hdmi.HdmiControlManager;
-import android.hardware.hdmi.HdmiDeviceInfo;
 import android.platform.test.annotations.Presubmit;
 
 import androidx.test.filters.SmallTest;
@@ -46,7 +49,7 @@ public class HdmiCecMessageBuilderTest {
     public void buildReportPhysicalAddressCommand() {
         HdmiCecMessage message =
                 HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                        ADDR_PLAYBACK_1, 0x1234, HdmiDeviceInfo.DEVICE_PLAYBACK);
+                        ADDR_PLAYBACK_1, 0x1234, PLAYBACK_DEVICE);
         assertThat(message).isEqualTo(buildMessage("4f:84:12:34:04"));
     }
 
@@ -103,85 +106,116 @@ public class HdmiCecMessageBuilderTest {
 
     @Test
     public void buildReportFeatures_basicTv_1_4() {
-        HdmiCecMessage message = HdmiCecMessageBuilder.buildReportFeatures(ADDR_TV,
-                HdmiControlManager.HDMI_CEC_VERSION_1_4_B,
-                Lists.newArrayList(HdmiDeviceInfo.DEVICE_TV), Constants.RC_PROFILE_TV,
-                Lists.newArrayList(Constants.RC_PROFILE_TV_NONE), Collections.emptyList());
+        HdmiCecMessage message =
+                HdmiCecMessageBuilder.buildReportFeatures(
+                        ADDR_TV,
+                        HdmiControlManager.HDMI_CEC_VERSION_1_4_B,
+                        Lists.newArrayList(TV),
+                        Constants.RC_PROFILE_TV,
+                        Lists.newArrayList(Constants.RC_PROFILE_TV_NONE),
+                        Collections.emptyList());
 
         assertThat(message).isEqualTo(buildMessage("0F:A6:05:80:00:00"));
     }
 
     @Test
     public void buildReportFeatures_basicPlayback_1_4() {
-        HdmiCecMessage message = HdmiCecMessageBuilder.buildReportFeatures(ADDR_PLAYBACK_1,
-                HdmiControlManager.HDMI_CEC_VERSION_1_4_B,
-                Lists.newArrayList(HdmiDeviceInfo.DEVICE_PLAYBACK), Constants.RC_PROFILE_TV,
-                Lists.newArrayList(Constants.RC_PROFILE_TV_NONE), Collections.emptyList());
+        HdmiCecMessage message =
+                HdmiCecMessageBuilder.buildReportFeatures(
+                        ADDR_PLAYBACK_1,
+                        HdmiControlManager.HDMI_CEC_VERSION_1_4_B,
+                        Lists.newArrayList(PLAYBACK_DEVICE),
+                        Constants.RC_PROFILE_TV,
+                        Lists.newArrayList(Constants.RC_PROFILE_TV_NONE),
+                        Collections.emptyList());
 
         assertThat(message).isEqualTo(buildMessage("4F:A6:05:10:00:00"));
     }
 
     @Test
     public void buildReportFeatures_basicPlaybackAudioSystem_1_4() {
-        HdmiCecMessage message = HdmiCecMessageBuilder.buildReportFeatures(ADDR_PLAYBACK_1,
-                HdmiControlManager.HDMI_CEC_VERSION_1_4_B,
-                Lists.newArrayList(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                        HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM), Constants.RC_PROFILE_TV,
-                Lists.newArrayList(Constants.RC_PROFILE_TV_NONE), Collections.emptyList());
+        HdmiCecMessage message =
+                HdmiCecMessageBuilder.buildReportFeatures(
+                        ADDR_PLAYBACK_1,
+                        HdmiControlManager.HDMI_CEC_VERSION_1_4_B,
+                        Lists.newArrayList(PLAYBACK_DEVICE, AUDIO_SYSTEM),
+                        Constants.RC_PROFILE_TV,
+                        Lists.newArrayList(Constants.RC_PROFILE_TV_NONE),
+                        Collections.emptyList());
 
         assertThat(message).isEqualTo(buildMessage("4F:A6:05:18:00:00"));
     }
 
     @Test
     public void buildReportFeatures_basicTv_2_0() {
-        HdmiCecMessage message = HdmiCecMessageBuilder.buildReportFeatures(ADDR_TV,
-                HdmiControlManager.HDMI_CEC_VERSION_2_0,
-                Lists.newArrayList(HdmiDeviceInfo.DEVICE_TV), Constants.RC_PROFILE_TV,
-                Lists.newArrayList(Constants.RC_PROFILE_TV_NONE), Collections.emptyList());
+        HdmiCecMessage message =
+                HdmiCecMessageBuilder.buildReportFeatures(
+                        ADDR_TV,
+                        HdmiControlManager.HDMI_CEC_VERSION_2_0,
+                        Lists.newArrayList(TV),
+                        Constants.RC_PROFILE_TV,
+                        Lists.newArrayList(Constants.RC_PROFILE_TV_NONE),
+                        Collections.emptyList());
 
         assertThat(message).isEqualTo(buildMessage("0F:A6:06:80:00:00"));
     }
 
     @Test
     public void buildReportFeatures_remoteControlTv_2_0() {
-        HdmiCecMessage message = HdmiCecMessageBuilder.buildReportFeatures(ADDR_TV,
-                HdmiControlManager.HDMI_CEC_VERSION_2_0,
-                Lists.newArrayList(HdmiDeviceInfo.DEVICE_TV), Constants.RC_PROFILE_TV,
-                Lists.newArrayList(Constants.RC_PROFILE_TV_ONE), Collections.emptyList());
+        HdmiCecMessage message =
+                HdmiCecMessageBuilder.buildReportFeatures(
+                        ADDR_TV,
+                        HdmiControlManager.HDMI_CEC_VERSION_2_0,
+                        Lists.newArrayList(TV),
+                        Constants.RC_PROFILE_TV,
+                        Lists.newArrayList(Constants.RC_PROFILE_TV_ONE),
+                        Collections.emptyList());
 
         assertThat(message).isEqualTo(buildMessage("0F:A6:06:80:02:00"));
     }
 
     @Test
     public void buildReportFeatures_remoteControlPlayback_2_0() {
-        HdmiCecMessage message = HdmiCecMessageBuilder.buildReportFeatures(ADDR_TV,
-                HdmiControlManager.HDMI_CEC_VERSION_2_0,
-                Lists.newArrayList(HdmiDeviceInfo.DEVICE_PLAYBACK), Constants.RC_PROFILE_SOURCE,
-                Lists.newArrayList(Constants.RC_PROFILE_SOURCE_HANDLES_TOP_MENU,
-                        Constants.RC_PROFILE_SOURCE_HANDLES_SETUP_MENU), Collections.emptyList());
+        HdmiCecMessage message =
+                HdmiCecMessageBuilder.buildReportFeatures(
+                        ADDR_TV,
+                        HdmiControlManager.HDMI_CEC_VERSION_2_0,
+                        Lists.newArrayList(PLAYBACK_DEVICE),
+                        Constants.RC_PROFILE_SOURCE,
+                        Lists.newArrayList(
+                                Constants.RC_PROFILE_SOURCE_HANDLES_TOP_MENU,
+                                Constants.RC_PROFILE_SOURCE_HANDLES_SETUP_MENU),
+                        Collections.emptyList());
 
         assertThat(message).isEqualTo(buildMessage("0F:A6:06:10:4A:00"));
     }
 
     @Test
     public void buildReportFeatures_deviceFeaturesTv_2_0() {
-        HdmiCecMessage message = HdmiCecMessageBuilder.buildReportFeatures(ADDR_TV,
-                HdmiControlManager.HDMI_CEC_VERSION_2_0,
-                Lists.newArrayList(HdmiDeviceInfo.DEVICE_TV), Constants.RC_PROFILE_TV,
-                Lists.newArrayList(Constants.RC_PROFILE_TV_NONE),
-                Lists.newArrayList(Constants.DEVICE_FEATURE_TV_SUPPORTS_RECORD_TV_SCREEN));
+        HdmiCecMessage message =
+                HdmiCecMessageBuilder.buildReportFeatures(
+                        ADDR_TV,
+                        HdmiControlManager.HDMI_CEC_VERSION_2_0,
+                        Lists.newArrayList(TV),
+                        Constants.RC_PROFILE_TV,
+                        Lists.newArrayList(Constants.RC_PROFILE_TV_NONE),
+                        Lists.newArrayList(Constants.DEVICE_FEATURE_TV_SUPPORTS_RECORD_TV_SCREEN));
 
         assertThat(message).isEqualTo(buildMessage("0F:A6:06:80:00:40"));
     }
 
     @Test
     public void buildReportFeatures_deviceFeaturesPlayback_2_0() {
-        HdmiCecMessage message = HdmiCecMessageBuilder.buildReportFeatures(ADDR_TV,
-                HdmiControlManager.HDMI_CEC_VERSION_2_0,
-                Lists.newArrayList(HdmiDeviceInfo.DEVICE_PLAYBACK), Constants.RC_PROFILE_SOURCE,
-                Lists.newArrayList(Constants.RC_PROFILE_SOURCE_HANDLES_TOP_MENU,
-                        Constants.RC_PROFILE_SOURCE_HANDLES_SETUP_MENU),
-                Lists.newArrayList(Constants.DEVICE_FEATURE_SUPPORTS_DECK_CONTROL));
+        HdmiCecMessage message =
+                HdmiCecMessageBuilder.buildReportFeatures(
+                        ADDR_TV,
+                        HdmiControlManager.HDMI_CEC_VERSION_2_0,
+                        Lists.newArrayList(PLAYBACK_DEVICE),
+                        Constants.RC_PROFILE_SOURCE,
+                        Lists.newArrayList(
+                                Constants.RC_PROFILE_SOURCE_HANDLES_TOP_MENU,
+                                Constants.RC_PROFILE_SOURCE_HANDLES_SETUP_MENU),
+                        Lists.newArrayList(Constants.DEVICE_FEATURE_SUPPORTS_DECK_CONTROL));
 
         assertThat(message).isEqualTo(buildMessage("0F:A6:06:10:4A:10"));
     }

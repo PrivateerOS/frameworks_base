@@ -15,9 +15,9 @@
  */
 package com.android.server.hdmi;
 
-import static android.hardware.hdmi.HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM;
-import static android.hardware.hdmi.HdmiDeviceInfo.DEVICE_PLAYBACK;
-import static android.hardware.hdmi.HdmiDeviceInfo.DEVICE_TV;
+import static android.sysprop.HdmiProperties.cec_device_types_values.AUDIO_SYSTEM;
+import static android.sysprop.HdmiProperties.cec_device_types_values.PLAYBACK_DEVICE;
+import static android.sysprop.HdmiProperties.cec_device_types_values.TV;
 
 import static com.android.server.hdmi.Constants.ABORT_REFUSED;
 import static com.android.server.hdmi.Constants.ABORT_UNRECOGNIZED_OPCODE;
@@ -54,6 +54,7 @@ import android.os.Binder;
 import android.os.Looper;
 import android.os.test.TestLooper;
 import android.platform.test.annotations.Presubmit;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 
 import androidx.test.InstrumentationRegistry;
 import androidx.test.filters.SmallTest;
@@ -87,7 +88,7 @@ public class HdmiCecControllerTest {
     private AllocateAddressCallback mCallback =
             new AllocateAddressCallback() {
                 @Override
-                public void onAllocated(int deviceType, int logicalAddress) {
+                public void onAllocated(cec_device_types_values deviceType, int logicalAddress) {
                     mLogicalAddress = logicalAddress;
                 }
             };
@@ -135,14 +136,14 @@ public class HdmiCecControllerTest {
     /** Tests for {@link HdmiCecController#allocateLogicalAddress} */
     @Test
     public void testAllocateLogicalAddress_TvDevicePreferredNotOccupied() {
-        mHdmiCecController.allocateLogicalAddress(DEVICE_TV, ADDR_TV, mCallback);
+        mHdmiCecController.allocateLogicalAddress(TV, ADDR_TV, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_TV, mLogicalAddress);
     }
 
     @Test
     public void testAllocateLogicalAddress_TvDeviceNonPreferredNotOccupied() {
-        mHdmiCecController.allocateLogicalAddress(DEVICE_TV, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(TV, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_TV, mLogicalAddress);
     }
@@ -150,7 +151,7 @@ public class HdmiCecControllerTest {
     @Test
     public void testAllocateLogicalAddress_TvDeviceNonPreferredFirstOccupied() {
         mNativeWrapper.setPollAddressResponse(ADDR_TV, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(DEVICE_TV, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(TV, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_SPECIFIC_USE, mLogicalAddress);
     }
@@ -159,15 +160,14 @@ public class HdmiCecControllerTest {
     public void testAllocateLogicalAddress_TvDeviceNonPreferredAllOccupied() {
         mNativeWrapper.setPollAddressResponse(ADDR_TV, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_SPECIFIC_USE, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(DEVICE_TV, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(TV, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_UNREGISTERED, mLogicalAddress);
     }
 
     @Test
     public void testAllocateLogicalAddress_AudioSystemNonPreferredNotOccupied() {
-        mHdmiCecController.allocateLogicalAddress(
-                DEVICE_AUDIO_SYSTEM, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(AUDIO_SYSTEM, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_AUDIO_SYSTEM, mLogicalAddress);
     }
@@ -175,15 +175,14 @@ public class HdmiCecControllerTest {
     @Test
     public void testAllocateLogicalAddress_AudioSystemNonPreferredAllOccupied() {
         mNativeWrapper.setPollAddressResponse(ADDR_AUDIO_SYSTEM, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(
-                DEVICE_AUDIO_SYSTEM, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(AUDIO_SYSTEM, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_UNREGISTERED, mLogicalAddress);
     }
 
     @Test
     public void testAllocateLogicalAddress_PlaybackPreferredNotOccupied() {
-        mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_PLAYBACK_1, mCallback);
+        mHdmiCecController.allocateLogicalAddress(PLAYBACK_DEVICE, ADDR_PLAYBACK_1, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_PLAYBACK_1, mLogicalAddress);
     }
@@ -191,14 +190,14 @@ public class HdmiCecControllerTest {
     @Test
     public void testAllocateLogicalAddress_PlaybackPreferredOccupied() {
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_1, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_PLAYBACK_1, mCallback);
+        mHdmiCecController.allocateLogicalAddress(PLAYBACK_DEVICE, ADDR_PLAYBACK_1, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_PLAYBACK_2, mLogicalAddress);
     }
 
     @Test
     public void testAllocateLogicalAddress_PlaybackNoPreferredNotOccupied() {
-        mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(PLAYBACK_DEVICE, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_PLAYBACK_1, mLogicalAddress);
     }
@@ -206,7 +205,7 @@ public class HdmiCecControllerTest {
     @Test
     public void testAllocateLogicalAddress_PlaybackNoPreferredFirstOccupied() {
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_1, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(PLAYBACK_DEVICE, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_PLAYBACK_2, mLogicalAddress);
     }
@@ -215,7 +214,7 @@ public class HdmiCecControllerTest {
     public void testAllocateLogicalAddress_PlaybackNonPreferredFirstTwoOccupied() {
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_1, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_2, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(PLAYBACK_DEVICE, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_PLAYBACK_3, mLogicalAddress);
     }
@@ -225,7 +224,7 @@ public class HdmiCecControllerTest {
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_1, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_2, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_3, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(PLAYBACK_DEVICE, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_UNREGISTERED, mLogicalAddress);
     }
@@ -237,7 +236,7 @@ public class HdmiCecControllerTest {
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_1, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_2, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_3, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(PLAYBACK_DEVICE, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_BACKUP_1, mLogicalAddress);
     }
@@ -250,7 +249,7 @@ public class HdmiCecControllerTest {
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_2, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_3, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_BACKUP_1, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(PLAYBACK_DEVICE, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_BACKUP_2, mLogicalAddress);
     }
@@ -259,7 +258,7 @@ public class HdmiCecControllerTest {
     public void testAllocateLogicalAddress_PlaybackPreferredOccupiedDedicatedBelowAvailable() {
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_2, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_3, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_PLAYBACK_2, mCallback);
+        mHdmiCecController.allocateLogicalAddress(PLAYBACK_DEVICE, ADDR_PLAYBACK_2, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_PLAYBACK_1, mLogicalAddress);
     }
@@ -268,7 +267,7 @@ public class HdmiCecControllerTest {
     public void testAllocateLogicalAddress_PlaybackPreferredOccupiedDedicatedAboveAvailable() {
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_1, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_2, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_PLAYBACK_2, mCallback);
+        mHdmiCecController.allocateLogicalAddress(PLAYBACK_DEVICE, ADDR_PLAYBACK_2, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_PLAYBACK_3, mLogicalAddress);
     }
@@ -282,7 +281,7 @@ public class HdmiCecControllerTest {
         mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_3, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_BACKUP_1, SendMessageResult.SUCCESS);
         mNativeWrapper.setPollAddressResponse(ADDR_BACKUP_2, SendMessageResult.SUCCESS);
-        mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_UNREGISTERED, mCallback);
+        mHdmiCecController.allocateLogicalAddress(PLAYBACK_DEVICE, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_UNREGISTERED, mLogicalAddress);
     }
@@ -395,8 +394,9 @@ public class HdmiCecControllerTest {
 
         mTestLooper.dispatchAll();
 
-        HdmiCecMessage featureAbort = HdmiCecMessageBuilder.buildFeatureAbortCommand(
-                DEVICE_PLAYBACK, DEVICE_TV, MESSAGE_STANDBY, ABORT_UNRECOGNIZED_OPCODE);
+        HdmiCecMessage featureAbort =
+                HdmiCecMessageBuilder.buildFeatureAbortCommand(
+                        ADDR_PLAYBACK_1, ADDR_TV, MESSAGE_STANDBY, ABORT_UNRECOGNIZED_OPCODE);
         assertThat(mNativeWrapper.getResultMessages()).contains(featureAbort);
     }
 
@@ -412,8 +412,9 @@ public class HdmiCecControllerTest {
 
         mTestLooper.dispatchAll();
 
-        HdmiCecMessage featureAbort = HdmiCecMessageBuilder.buildFeatureAbortCommand(
-                DEVICE_PLAYBACK, DEVICE_TV, MESSAGE_STANDBY, ABORT_REFUSED);
+        HdmiCecMessage featureAbort =
+                HdmiCecMessageBuilder.buildFeatureAbortCommand(
+                        ADDR_PLAYBACK_1, ADDR_TV, MESSAGE_STANDBY, ABORT_REFUSED);
         assertThat(mNativeWrapper.getResultMessages()).contains(featureAbort);
     }
 }

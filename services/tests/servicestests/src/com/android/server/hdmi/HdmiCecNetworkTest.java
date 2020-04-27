@@ -16,6 +16,8 @@
 
 package com.android.server.hdmi;
 
+import static android.sysprop.HdmiProperties.cec_device_types_values.PLAYBACK_DEVICE;
+import static android.sysprop.HdmiProperties.cec_device_types_values.TV;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -26,6 +28,7 @@ import android.hardware.hdmi.HdmiPortInfo;
 import android.os.Looper;
 import android.os.test.TestLooper;
 import android.platform.test.annotations.Presubmit;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 
 import androidx.test.InstrumentationRegistry;
 import androidx.test.filters.SmallTest;
@@ -160,27 +163,26 @@ public class HdmiCecNetworkTest {
     @Test
     public void localDevices_verifyOne_tv() {
         mHdmiCecNetwork.clearLocalDevices();
-        mHdmiCecNetwork.addLocalDevice(HdmiDeviceInfo.DEVICE_TV,
-                new HdmiCecLocalDeviceTv(mHdmiControlService));
+        mHdmiCecNetwork.addLocalDevice(TV, new HdmiCecLocalDeviceTv(mHdmiControlService));
 
         assertThat(mHdmiCecNetwork.getLocalDeviceList()).hasSize(1);
         assertThat(mHdmiCecNetwork.getLocalDeviceList().get(0)).isInstanceOf(
                 HdmiCecLocalDeviceTv.class);
-        assertThat(mHdmiCecNetwork.getLocalDevice(HdmiDeviceInfo.DEVICE_TV)).isNotNull();
-        assertThat(mHdmiCecNetwork.getLocalDevice(HdmiDeviceInfo.DEVICE_PLAYBACK)).isNull();
+        assertThat(mHdmiCecNetwork.getLocalDevice(TV)).isNotNull();
+        assertThat(mHdmiCecNetwork.getLocalDevice(PLAYBACK_DEVICE)).isNull();
     }
 
     @Test
     public void localDevices_verifyOne_playback() {
         mHdmiCecNetwork.clearLocalDevices();
-        mHdmiCecNetwork.addLocalDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                new HdmiCecLocalDevicePlayback(mHdmiControlService));
+        mHdmiCecNetwork.addLocalDevice(
+                PLAYBACK_DEVICE, new HdmiCecLocalDevicePlayback(mHdmiControlService));
 
         assertThat(mHdmiCecNetwork.getLocalDeviceList()).hasSize(1);
         assertThat(mHdmiCecNetwork.getLocalDeviceList().get(0)).isInstanceOf(
                 HdmiCecLocalDevicePlayback.class);
-        assertThat(mHdmiCecNetwork.getLocalDevice(HdmiDeviceInfo.DEVICE_PLAYBACK)).isNotNull();
-        assertThat(mHdmiCecNetwork.getLocalDevice(HdmiDeviceInfo.DEVICE_TV)).isNull();
+        assertThat(mHdmiCecNetwork.getLocalDevice(PLAYBACK_DEVICE)).isNotNull();
+        assertThat(mHdmiCecNetwork.getLocalDevice(TV)).isNull();
     }
 
     @Test
@@ -195,7 +197,7 @@ public class HdmiCecNetworkTest {
         assertThat(cecDeviceInfo.getLogicalAddress()).isEqualTo(logicalAddress);
         assertThat(cecDeviceInfo.getPhysicalAddress()).isEqualTo(
                 Constants.INVALID_PHYSICAL_ADDRESS);
-        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(HdmiDeviceInfo.DEVICE_PLAYBACK);
+        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(PLAYBACK_DEVICE);
         assertThat(cecDeviceInfo.getDisplayName()).isEqualTo(
                 HdmiUtils.getDefaultDeviceName(logicalAddress));
         assertThat(cecDeviceInfo.getVendorId()).isEqualTo(Constants.UNKNOWN_VENDOR_ID);
@@ -221,7 +223,7 @@ public class HdmiCecNetworkTest {
     public void cecDevices_tracking_reportPhysicalAddress() {
         int logicalAddress = Constants.ADDR_PLAYBACK_1;
         int physicalAddress = 0x1000;
-        int type = HdmiDeviceInfo.DEVICE_PLAYBACK;
+        cec_device_types_values type = PLAYBACK_DEVICE;
         mHdmiCecNetwork.handleCecMessage(
                 HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(logicalAddress,
                         physicalAddress, type));
@@ -247,7 +249,7 @@ public class HdmiCecNetworkTest {
     public void cecDevices_tracking_updateDeviceInfo_sameDoesntNotify() {
         int logicalAddress = Constants.ADDR_PLAYBACK_1;
         int physicalAddress = 0x1000;
-        int type = HdmiDeviceInfo.DEVICE_PLAYBACK;
+        cec_device_types_values type = PLAYBACK_DEVICE;
         mHdmiCecNetwork.handleCecMessage(
                 HdmiCecMessageBuilder.buildActiveSource(logicalAddress, 0x1000));
         mHdmiCecNetwork.handleCecMessage(
@@ -278,7 +280,7 @@ public class HdmiCecNetworkTest {
         assertThat(cecDeviceInfo.getLogicalAddress()).isEqualTo(logicalAddress);
         assertThat(cecDeviceInfo.getPhysicalAddress()).isEqualTo(
                 Constants.INVALID_PHYSICAL_ADDRESS);
-        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(HdmiDeviceInfo.DEVICE_PLAYBACK);
+        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(PLAYBACK_DEVICE);
         assertThat(cecDeviceInfo.getVendorId()).isEqualTo(Constants.UNKNOWN_VENDOR_ID);
         assertThat(cecDeviceInfo.getDisplayName()).isEqualTo(
                 HdmiUtils.getDefaultDeviceName(logicalAddress));
@@ -301,7 +303,7 @@ public class HdmiCecNetworkTest {
         assertThat(cecDeviceInfo.getLogicalAddress()).isEqualTo(logicalAddress);
         assertThat(cecDeviceInfo.getPhysicalAddress()).isEqualTo(
                 Constants.INVALID_PHYSICAL_ADDRESS);
-        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(HdmiDeviceInfo.DEVICE_PLAYBACK);
+        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(PLAYBACK_DEVICE);
         assertThat(cecDeviceInfo.getVendorId()).isEqualTo(Constants.UNKNOWN_VENDOR_ID);
         assertThat(cecDeviceInfo.getDisplayName()).isEqualTo(osdName);
         assertThat(cecDeviceInfo.getDevicePowerStatus()).isEqualTo(
@@ -323,7 +325,7 @@ public class HdmiCecNetworkTest {
         assertThat(cecDeviceInfo.getLogicalAddress()).isEqualTo(logicalAddress);
         assertThat(cecDeviceInfo.getPhysicalAddress()).isEqualTo(
                 Constants.INVALID_PHYSICAL_ADDRESS);
-        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(HdmiDeviceInfo.DEVICE_PLAYBACK);
+        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(PLAYBACK_DEVICE);
         assertThat(cecDeviceInfo.getDisplayName()).isEqualTo(
                 HdmiUtils.getDefaultDeviceName(logicalAddress));
         assertThat(cecDeviceInfo.getVendorId()).isEqualTo(vendorId);
@@ -337,7 +339,7 @@ public class HdmiCecNetworkTest {
     public void cecDevices_tracking_updatesDeviceInfo() {
         int logicalAddress = Constants.ADDR_PLAYBACK_1;
         int physicalAddress = 0x1000;
-        int type = HdmiDeviceInfo.DEVICE_PLAYBACK;
+        cec_device_types_values type = PLAYBACK_DEVICE;
         int powerStatus = HdmiControlManager.POWER_STATUS_ON;
         String osdName = "Test Device";
         int vendorId = 1234;
@@ -374,7 +376,7 @@ public class HdmiCecNetworkTest {
         int logicalAddress = Constants.ADDR_PLAYBACK_1;
         int initialPhysicalAddress = 0x1000;
         int updatedPhysicalAddress = 0x2000;
-        int type = HdmiDeviceInfo.DEVICE_PLAYBACK;
+        cec_device_types_values type = PLAYBACK_DEVICE;
 
         mHdmiCecNetwork.handleCecMessage(
                 HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(logicalAddress,
@@ -454,7 +456,7 @@ public class HdmiCecNetworkTest {
         assertThat(cecDeviceInfo.getLogicalAddress()).isEqualTo(logicalAddress);
         assertThat(cecDeviceInfo.getPhysicalAddress()).isEqualTo(
                 Constants.INVALID_PHYSICAL_ADDRESS);
-        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(HdmiDeviceInfo.DEVICE_PLAYBACK);
+        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(PLAYBACK_DEVICE);
         assertThat(cecDeviceInfo.getDisplayName()).isEqualTo(
                 HdmiUtils.getDefaultDeviceName(logicalAddress));
         assertThat(cecDeviceInfo.getVendorId()).isEqualTo(updatedVendorId);
@@ -494,7 +496,7 @@ public class HdmiCecNetworkTest {
         assertThat(cecDeviceInfo.getLogicalAddress()).isEqualTo(logicalAddress);
         assertThat(cecDeviceInfo.getPhysicalAddress()).isEqualTo(
                 Constants.INVALID_PHYSICAL_ADDRESS);
-        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(HdmiDeviceInfo.DEVICE_PLAYBACK);
+        assertThat(cecDeviceInfo.getDeviceType()).isEqualTo(PLAYBACK_DEVICE);
         assertThat(cecDeviceInfo.getVendorId()).isEqualTo(Constants.UNKNOWN_VENDOR_ID);
         assertThat(cecDeviceInfo.getDisplayName()).isEqualTo(
                 HdmiUtils.getDefaultDeviceName(logicalAddress));

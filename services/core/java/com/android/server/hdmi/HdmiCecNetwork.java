@@ -24,6 +24,7 @@ import android.hardware.hdmi.HdmiDeviceInfo;
 import android.hardware.hdmi.HdmiPortInfo;
 import android.os.Handler;
 import android.os.Looper;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 import android.util.ArraySet;
 import android.util.Slog;
 import android.util.SparseArray;
@@ -39,8 +40,10 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
+import java.util.Map;
 import java.util.concurrent.ArrayBlockingQueue;
 
 /**
@@ -69,7 +72,8 @@ public class HdmiCecNetwork {
     private final HdmiMhlControllerStub mHdmiMhlController;
     private final Handler mHandler;
     // Stores the local CEC devices in the system. Device type is used for key.
-    private final SparseArray<HdmiCecLocalDevice> mLocalDevices = new SparseArray<>();
+    private final HashMap<cec_device_types_values, HdmiCecLocalDevice> mLocalDevices =
+            new HashMap<cec_device_types_values, HdmiCecLocalDevice>();
 
     // Map-like container of all cec devices including local ones.
     // device id is used as key of container.
@@ -130,7 +134,8 @@ public class HdmiCecNetwork {
         return false;
     }
 
-    public void addLocalDevice(int deviceType, HdmiCecLocalDevice device) {
+    /** Add a device to the list of local devices */
+    public void addLocalDevice(cec_device_types_values deviceType, HdmiCecLocalDevice device) {
         mLocalDevices.put(deviceType, device);
     }
 
@@ -139,9 +144,9 @@ public class HdmiCecNetwork {
      *
      * @param deviceType logical device type
      * @return {@link HdmiCecLocalDevice} instance if the instance of the type is available;
-     * otherwise null.
+     *     otherwise null.
      */
-    HdmiCecLocalDevice getLocalDevice(int deviceType) {
+    HdmiCecLocalDevice getLocalDevice(cec_device_types_values deviceType) {
         return mLocalDevices.get(deviceType);
     }
 
@@ -153,18 +158,15 @@ public class HdmiCecNetwork {
     @ServiceThreadOnly
     List<HdmiCecLocalDevice> getLocalDeviceList() {
         assertRunOnServiceThread();
-        return HdmiUtils.sparseArrayToList(mLocalDevices);
+        return new ArrayList<HdmiCecLocalDevice>(mLocalDevices.values());
     }
 
     @ServiceThreadOnly
     boolean isAllocatedLocalDeviceAddress(int address) {
         assertRunOnServiceThread();
-        for (int i = 0; i < mLocalDevices.size(); ++i) {
-            if (mLocalDevices.valueAt(i).isAddressOf(address)) {
-                return true;
-            }
-        }
-        return false;
+        HdmiCecLocalDevice device = mLocalDevices.get(HdmiUtils.getTypeFromAddress(address));
+        // Return true if device is not null, false otherwise
+        return device != null;
     }
     /**
      * Clear all logical addresses registered in the device.
@@ -174,8 +176,9 @@ public class HdmiCecNetwork {
     @ServiceThreadOnly
     void clearLogicalAddress() {
         assertRunOnServiceThread();
-        for (int i = 0; i < mLocalDevices.size(); ++i) {
-            mLocalDevices.valueAt(i).clearAddress();
+        for (Map.Entry<cec_device_types_values, HdmiCecLocalDevice> device :
+                mLocalDevices.entrySet()) {
+            device.getValue().clearAddress();
         }
     }
 
@@ -510,30 +513,30 @@ public class HdmiCecNetwork {
     }
 
     /**
-     * Attempts to deduce the device type of a device given its logical address.
-     * If multiple types are possible, returns {@link HdmiDeviceInfo#DEVICE_RESERVED}.
+     * Attempts to deduce the device type of a device given its logical address. If multiple types
+     * are possible, returns {@link cec_device_types_values#RESERVED}.
      */
-    private static int logicalAddressToDeviceType(int logicalAddress) {
+    private static cec_device_types_values logicalAddressToDeviceType(int logicalAddress) {
         switch (logicalAddress) {
             case Constants.ADDR_TV:
-                return HdmiDeviceInfo.DEVICE_TV;
+                return cec_device_types_values.TV;
             case Constants.ADDR_RECORDER_1:
             case Constants.ADDR_RECORDER_2:
             case Constants.ADDR_RECORDER_3:
-                return HdmiDeviceInfo.DEVICE_RECORDER;
+                return cec_device_types_values.RECORDING_DEVICE;
             case Constants.ADDR_TUNER_1:
             case Constants.ADDR_TUNER_2:
             case Constants.ADDR_TUNER_3:
             case Constants.ADDR_TUNER_4:
-                return HdmiDeviceInfo.DEVICE_TUNER;
+                return cec_device_types_values.TUNER;
             case Constants.ADDR_PLAYBACK_1:
             case Constants.ADDR_PLAYBACK_2:
             case Constants.ADDR_PLAYBACK_3:
-                return HdmiDeviceInfo.DEVICE_PLAYBACK;
+                return cec_device_types_values.PLAYBACK_DEVICE;
             case Constants.ADDR_AUDIO_SYSTEM:
-                return HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM;
+                return cec_device_types_values.AUDIO_SYSTEM;
             default:
-                return HdmiDeviceInfo.DEVICE_RESERVED;
+                return cec_device_types_values.RESERVED;
         }
     }
 
@@ -548,10 +551,15 @@ public class HdmiCecNetwork {
         // Add device by logical address if it's not already known
         int sourceAddress = message.getSource();
         if (getCecDeviceInfo(sourceAddress) == null) {
-            HdmiDeviceInfo newDevice = new HdmiDeviceInfo(sourceAddress,
-                    HdmiDeviceInfo.PATH_INVALID, HdmiDeviceInfo.PORT_INVALID,
-                    logicalAddressToDeviceType(sourceAddress), Constants.UNKNOWN_VENDOR_ID,
-                    HdmiUtils.getDefaultDeviceName(sourceAddress));
+            HdmiDeviceInfo newDevice =
+                    new HdmiDeviceInfo(
+                            sourceAddress,
+                            HdmiDeviceInfo.PATH_INVALID,
+                            HdmiDeviceInfo.PORT_INVALID,
+                            HdmiUtils.cecDeviceTypeToInteger(
+                                    logicalAddressToDeviceType(sourceAddress)),
+                            Constants.UNKNOWN_VENDOR_ID,
+                            HdmiUtils.getDefaultDeviceName(sourceAddress));
             addCecDevice(newDevice);
         }
 
@@ -600,7 +608,10 @@ public class HdmiCecNetwork {
         int physicalAddress = HdmiUtils.twoBytesToInt(message.getParams());
         int type = message.getParams()[2];
 
-        if (updateCecSwitchInfo(logicalAddress, type, physicalAddress)) return;
+        if (updateCecSwitchInfo(
+                logicalAddress, HdmiUtils.integerToCecDeviceType(type), physicalAddress)) {
+            return;
+        }
 
         HdmiDeviceInfo deviceInfo = getCecDeviceInfo(logicalAddress);
         if (deviceInfo == null) {
@@ -736,14 +747,14 @@ public class HdmiCecNetwork {
         }
     }
 
-    boolean updateCecSwitchInfo(int address, int type, int path) {
+    boolean updateCecSwitchInfo(int address, cec_device_types_values type, int path) {
         if (address == Constants.ADDR_UNREGISTERED
-                && type == HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH) {
+                && type == cec_device_types_values.PURE_CEC_SWITCH) {
             mCecSwitches.add(path);
             updateSafeDeviceInfoList();
             return true;  // Pure switch does not need further processing. Return here.
         }
-        if (type == HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM) {
+        if (type == cec_device_types_values.AUDIO_SYSTEM) {
             mCecSwitches.add(path);
         }
         return false;
@@ -911,9 +922,9 @@ public class HdmiCecNetwork {
     }
 
     private boolean isLocalDeviceAddress(int address) {
-        for (int i = 0; i < mLocalDevices.size(); i++) {
-            int key = mLocalDevices.keyAt(i);
-            if (mLocalDevices.get(key).mAddress == address) {
+        for (Map.Entry<cec_device_types_values, HdmiCecLocalDevice> device :
+                mLocalDevices.entrySet()) {
+            if (device.getValue().mAddress == address) {
                 return true;
             }
         }
@@ -930,16 +941,17 @@ public class HdmiCecNetwork {
         pw.println("HDMI CEC Network");
         pw.increaseIndent();
         HdmiUtils.dumpIterable(pw, "mPortInfo:", mPortInfo);
-        for (int i = 0; i < mLocalDevices.size(); ++i) {
-            pw.println("HdmiCecLocalDevice #" + mLocalDevices.keyAt(i) + ":");
+        for (Map.Entry<cec_device_types_values, HdmiCecLocalDevice> device :
+                mLocalDevices.entrySet()) {
+            pw.println("HdmiCecLocalDevice #" + device.getKey() + ":");
             pw.increaseIndent();
-            mLocalDevices.valueAt(i).dump(pw);
+            device.getValue().dump(pw);
 
             pw.println("Active Source history:");
             pw.increaseIndent();
             final SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
             ArrayBlockingQueue<HdmiCecController.Dumpable> activeSourceHistory =
-                    mLocalDevices.valueAt(i).getActiveSourceHistory();
+                    device.getValue().getActiveSourceHistory();
             for (HdmiCecController.Dumpable activeSourceEvent : activeSourceHistory) {
                 activeSourceEvent.dump(pw, sdf);
             }

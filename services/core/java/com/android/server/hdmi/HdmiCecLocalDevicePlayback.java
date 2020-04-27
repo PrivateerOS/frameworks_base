@@ -18,13 +18,13 @@ package com.android.server.hdmi;
 
 import android.annotation.CallSuper;
 import android.hardware.hdmi.HdmiControlManager;
-import android.hardware.hdmi.HdmiDeviceInfo;
 import android.hardware.hdmi.IHdmiControlCallback;
 import android.hardware.tv.cec.V1_0.SendMessageResult;
 import android.os.PowerManager;
 import android.os.PowerManager.WakeLock;
 import android.os.SystemProperties;
 import android.sysprop.HdmiProperties;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 import android.util.Slog;
 
 import com.android.internal.annotations.VisibleForTesting;
@@ -63,7 +63,7 @@ public class HdmiCecLocalDevicePlayback extends HdmiCecLocalDeviceSource {
                     .orElse(HdmiProperties.playback_device_action_on_routing_control_values.NONE);
 
     HdmiCecLocalDevicePlayback(HdmiControlService service) {
-        super(service, HdmiDeviceInfo.DEVICE_PLAYBACK);
+        super(service, cec_device_types_values.PLAYBACK_DEVICE);
         mStandbyHandler = new HdmiCecStandbyModeHandler(service, this);
     }
 
@@ -72,8 +72,10 @@ public class HdmiCecLocalDevicePlayback extends HdmiCecLocalDeviceSource {
     protected void onAddressAllocated(int logicalAddress, int reason) {
         assertRunOnServiceThread();
         if (reason == mService.INITIATED_BY_ENABLE_CEC) {
-            mService.setAndBroadcastActiveSource(mService.getPhysicalAddress(),
-                    getDeviceInfo().getDeviceType(), Constants.ADDR_BROADCAST,
+            mService.setAndBroadcastActiveSource(
+                    mService.getPhysicalAddress(),
+                    mDeviceType,
+                    Constants.ADDR_BROADCAST,
                     "HdmiCecLocalDevicePlayback#onAddressAllocated()");
         }
         mService.sendCecCommand(HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(

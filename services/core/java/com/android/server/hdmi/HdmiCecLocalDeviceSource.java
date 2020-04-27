@@ -21,6 +21,7 @@ import android.hardware.hdmi.HdmiControlManager;
 import android.hardware.hdmi.HdmiPortInfo;
 import android.hardware.hdmi.IHdmiControlCallback;
 import android.sysprop.HdmiProperties;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 import android.util.Slog;
 
 import com.android.internal.annotations.GuardedBy;
@@ -67,7 +68,8 @@ abstract class HdmiCecLocalDeviceSource extends HdmiCecLocalDevice {
     @GuardedBy("mLock")
     protected boolean mRoutingControlFeatureEnabled;
 
-    protected HdmiCecLocalDeviceSource(HdmiControlService service, int deviceType) {
+    protected HdmiCecLocalDeviceSource(
+            HdmiControlService service, cec_device_types_values deviceType) {
         super(service, deviceType);
     }
 
@@ -362,7 +364,7 @@ abstract class HdmiCecLocalDeviceSource extends HdmiCecLocalDevice {
     protected void setAndBroadcastActiveSource(HdmiCecMessage message, int physicalAddress,
             String caller) {
         mService.setAndBroadcastActiveSource(
-                physicalAddress, getDeviceInfo().getDeviceType(), message.getSource(), caller);
+                physicalAddress, mDeviceType, message.getSource(), caller);
     }
 
     // Indicates if current device is the active source or not

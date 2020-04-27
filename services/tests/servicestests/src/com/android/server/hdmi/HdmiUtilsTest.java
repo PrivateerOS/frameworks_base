@@ -22,8 +22,8 @@ import static org.junit.Assert.assertTrue;
 import static org.testng.Assert.assertThrows;
 
 import android.hardware.hdmi.HdmiControlManager;
-import android.hardware.hdmi.HdmiDeviceInfo;
 import android.platform.test.annotations.Presubmit;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 import android.util.Slog;
 
 import androidx.test.filters.SmallTest;
@@ -288,296 +288,554 @@ public class HdmiUtilsTest {
 
     @Test
     public void getTypeFromAddress() {
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_TV)).containsExactly(
-                HdmiDeviceInfo.DEVICE_TV);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_RECORDER_1)).containsExactly(
-                HdmiDeviceInfo.DEVICE_RECORDER);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_RECORDER_2)).containsExactly(
-                HdmiDeviceInfo.DEVICE_RECORDER);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_TUNER_1)).containsExactly(
-                HdmiDeviceInfo.DEVICE_TUNER);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_PLAYBACK_1)).containsExactly(
-                HdmiDeviceInfo.DEVICE_PLAYBACK);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_AUDIO_SYSTEM)).containsExactly(
-                HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_TUNER_2)).containsExactly(
-                HdmiDeviceInfo.DEVICE_TUNER);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_TUNER_3)).containsExactly(
-                HdmiDeviceInfo.DEVICE_TUNER);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_PLAYBACK_2)).containsExactly(
-                HdmiDeviceInfo.DEVICE_PLAYBACK);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_RECORDER_3)).containsExactly(
-                HdmiDeviceInfo.DEVICE_RECORDER);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_TUNER_4)).containsExactly(
-                HdmiDeviceInfo.DEVICE_TUNER);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_PLAYBACK_3)).containsExactly(
-                HdmiDeviceInfo.DEVICE_PLAYBACK);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_BACKUP_1)).containsExactly(
-                HdmiDeviceInfo.DEVICE_PLAYBACK, HdmiDeviceInfo.DEVICE_RECORDER,
-                HdmiDeviceInfo.DEVICE_TUNER, HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_BACKUP_2)).containsExactly(
-                HdmiDeviceInfo.DEVICE_PLAYBACK, HdmiDeviceInfo.DEVICE_RECORDER,
-                HdmiDeviceInfo.DEVICE_TUNER, HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR);
-        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_SPECIFIC_USE)).containsExactly(
-                HdmiDeviceInfo.DEVICE_TV);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_TV))
+                .containsExactly(cec_device_types_values.TV);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_RECORDER_1))
+                .containsExactly(cec_device_types_values.RECORDING_DEVICE);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_RECORDER_2))
+                .containsExactly(cec_device_types_values.RECORDING_DEVICE);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_TUNER_1))
+                .containsExactly(cec_device_types_values.TUNER);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_PLAYBACK_1))
+                .containsExactly(cec_device_types_values.PLAYBACK_DEVICE);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_AUDIO_SYSTEM))
+                .containsExactly(cec_device_types_values.AUDIO_SYSTEM);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_TUNER_2))
+                .containsExactly(cec_device_types_values.TUNER);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_TUNER_3))
+                .containsExactly(cec_device_types_values.TUNER);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_PLAYBACK_2))
+                .containsExactly(cec_device_types_values.PLAYBACK_DEVICE);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_RECORDER_3))
+                .containsExactly(cec_device_types_values.RECORDING_DEVICE);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_TUNER_4))
+                .containsExactly(cec_device_types_values.TUNER);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_PLAYBACK_3))
+                .containsExactly(cec_device_types_values.PLAYBACK_DEVICE);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_BACKUP_1))
+                .containsExactly(
+                        cec_device_types_values.PLAYBACK_DEVICE,
+                        cec_device_types_values.RECORDING_DEVICE,
+                        cec_device_types_values.TUNER, cec_device_types_values.VIDEO_PROCESSOR);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_BACKUP_2))
+                .containsExactly(
+                        cec_device_types_values.PLAYBACK_DEVICE,
+                        cec_device_types_values.RECORDING_DEVICE,
+                        cec_device_types_values.TUNER, cec_device_types_values.VIDEO_PROCESSOR);
+        assertThat(HdmiUtils.getTypeFromAddress(Constants.ADDR_SPECIFIC_USE))
+                .containsExactly(cec_device_types_values.TV);
     }
 
     @Test
     public void isEligibleAddressForDevice() {
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_TV)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_TV)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_TV)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_TV)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_TV)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_TV)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_TV)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_TV)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_TV))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE, Constants.ADDR_TV))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_TV))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_TV))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_TV))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_TV))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_TV))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_TV))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_RECORDER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_RECORDER_1)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_RECORDER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_RECORDER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_RECORDER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_RECORDER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_RECORDER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_RECORDER_1)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_RECORDER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE,
+                                Constants.ADDR_RECORDER_1))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_RECORDER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_RECORDER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_RECORDER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_RECORDER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_RECORDER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_RECORDER_1))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_RECORDER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_RECORDER_2)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_RECORDER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_RECORDER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_RECORDER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_RECORDER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_RECORDER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_RECORDER_2)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_RECORDER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE,
+                                Constants.ADDR_RECORDER_2))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_RECORDER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_RECORDER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_RECORDER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_RECORDER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_RECORDER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_RECORDER_2))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_TUNER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_TUNER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_TUNER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_TUNER_1)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_TUNER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_TUNER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_TUNER_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_TUNER_1)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_TUNER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE, Constants.ADDR_TUNER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_TUNER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_TUNER_1))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_TUNER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_TUNER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_TUNER_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_TUNER_1))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_PLAYBACK_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_PLAYBACK_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_PLAYBACK_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_PLAYBACK_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_PLAYBACK_1)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_PLAYBACK_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_PLAYBACK_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_PLAYBACK_1)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_PLAYBACK_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE,
+                                Constants.ADDR_PLAYBACK_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_PLAYBACK_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_PLAYBACK_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_PLAYBACK_1))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_PLAYBACK_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_PLAYBACK_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_PLAYBACK_1))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_AUDIO_SYSTEM)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_AUDIO_SYSTEM)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_AUDIO_SYSTEM)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_AUDIO_SYSTEM)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_AUDIO_SYSTEM)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_AUDIO_SYSTEM)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_AUDIO_SYSTEM)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_AUDIO_SYSTEM)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_AUDIO_SYSTEM))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE,
+                                Constants.ADDR_AUDIO_SYSTEM))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_AUDIO_SYSTEM))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_AUDIO_SYSTEM))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE,
+                                Constants.ADDR_AUDIO_SYSTEM))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_AUDIO_SYSTEM))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH,
+                                Constants.ADDR_AUDIO_SYSTEM))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR,
+                                Constants.ADDR_AUDIO_SYSTEM))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_TUNER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_TUNER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_TUNER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_TUNER_2)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_TUNER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_TUNER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_TUNER_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_TUNER_2)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_TUNER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE, Constants.ADDR_TUNER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_TUNER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_TUNER_2))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_TUNER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_TUNER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_TUNER_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_TUNER_2))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_TUNER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_TUNER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_TUNER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_TUNER_3)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_TUNER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_TUNER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_TUNER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_TUNER_3)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_TUNER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE, Constants.ADDR_TUNER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_TUNER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_TUNER_3))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_TUNER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_TUNER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_TUNER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_TUNER_3))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_PLAYBACK_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_PLAYBACK_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_PLAYBACK_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_PLAYBACK_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_PLAYBACK_2)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_PLAYBACK_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_PLAYBACK_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_PLAYBACK_2)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_PLAYBACK_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE,
+                                Constants.ADDR_PLAYBACK_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_PLAYBACK_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_PLAYBACK_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_PLAYBACK_2))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_PLAYBACK_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_PLAYBACK_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_PLAYBACK_2))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_RECORDER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_RECORDER_3)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_RECORDER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_RECORDER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_RECORDER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_RECORDER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_RECORDER_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_RECORDER_3)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_RECORDER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE,
+                                Constants.ADDR_RECORDER_3))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_RECORDER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_RECORDER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_RECORDER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_RECORDER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_RECORDER_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_RECORDER_3))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_TUNER_4)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_TUNER_4)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_TUNER_4)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_TUNER_4)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_TUNER_4)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_TUNER_4)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_TUNER_4)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_TUNER_4)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_TUNER_4))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE, Constants.ADDR_TUNER_4))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_TUNER_4))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_TUNER_4))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_TUNER_4))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_TUNER_4))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_TUNER_4))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_TUNER_4))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_PLAYBACK_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_PLAYBACK_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_PLAYBACK_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_PLAYBACK_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_PLAYBACK_3)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_PLAYBACK_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_PLAYBACK_3)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_PLAYBACK_3)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_PLAYBACK_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE,
+                                Constants.ADDR_PLAYBACK_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_PLAYBACK_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_PLAYBACK_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_PLAYBACK_3))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_PLAYBACK_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_PLAYBACK_3))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_PLAYBACK_3))
+                .isFalse();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_BACKUP_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_BACKUP_1)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_BACKUP_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_BACKUP_1)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_BACKUP_1)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_BACKUP_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_BACKUP_1)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_BACKUP_1)).isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_BACKUP_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE, Constants.ADDR_BACKUP_1))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_BACKUP_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_BACKUP_1))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_BACKUP_1))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_BACKUP_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_BACKUP_1))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_BACKUP_1))
+                .isTrue();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_BACKUP_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_BACKUP_2)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_BACKUP_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_BACKUP_2)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_BACKUP_2)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_BACKUP_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_BACKUP_2)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_BACKUP_2)).isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_BACKUP_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE, Constants.ADDR_BACKUP_2))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_BACKUP_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_BACKUP_2))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE, Constants.ADDR_BACKUP_2))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_BACKUP_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH, Constants.ADDR_BACKUP_2))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR, Constants.ADDR_BACKUP_2))
+                .isTrue();
 
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TV,
-                Constants.ADDR_SPECIFIC_USE)).isTrue();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RECORDER,
-                Constants.ADDR_SPECIFIC_USE)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_RESERVED,
-                Constants.ADDR_SPECIFIC_USE)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_TUNER,
-                Constants.ADDR_SPECIFIC_USE)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                Constants.ADDR_SPECIFIC_USE)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                Constants.ADDR_SPECIFIC_USE)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH,
-                Constants.ADDR_SPECIFIC_USE)).isFalse();
-        assertThat(HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR,
-                Constants.ADDR_SPECIFIC_USE)).isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TV, Constants.ADDR_SPECIFIC_USE))
+                .isTrue();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RECORDING_DEVICE,
+                                Constants.ADDR_SPECIFIC_USE))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.RESERVED, Constants.ADDR_SPECIFIC_USE))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.TUNER, Constants.ADDR_SPECIFIC_USE))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PLAYBACK_DEVICE,
+                                Constants.ADDR_SPECIFIC_USE))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.AUDIO_SYSTEM, Constants.ADDR_SPECIFIC_USE))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.PURE_CEC_SWITCH,
+                                Constants.ADDR_SPECIFIC_USE))
+                .isFalse();
+        assertThat(
+                        HdmiUtils.isEligibleAddressForDevice(
+                                cec_device_types_values.VIDEO_PROCESSOR,
+                                Constants.ADDR_SPECIFIC_USE))
+                .isFalse();
     }
 
     @Test

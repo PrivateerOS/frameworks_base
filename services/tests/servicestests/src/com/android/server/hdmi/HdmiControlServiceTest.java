@@ -15,9 +15,8 @@
  */
 package com.android.server.hdmi;
 
-import static android.hardware.hdmi.HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM;
-import static android.hardware.hdmi.HdmiDeviceInfo.DEVICE_PLAYBACK;
-import static android.hardware.hdmi.HdmiDeviceInfo.DEVICE_TV;
+import static android.sysprop.HdmiProperties.cec_device_types_values.AUDIO_SYSTEM;
+import static android.sysprop.HdmiProperties.cec_device_types_values.PLAYBACK_DEVICE;
 
 import static com.android.server.SystemService.PHASE_BOOT_COMPLETED;
 import static com.android.server.SystemService.PHASE_SYSTEM_SERVICES_READY;
@@ -40,6 +39,7 @@ import static org.mockito.Mockito.when;
 import android.content.Context;
 import android.content.ContextWrapper;
 import android.hardware.hdmi.HdmiControlManager;
+import android.hardware.hdmi.HdmiDeviceInfo;
 import android.hardware.hdmi.HdmiPortInfo;
 import android.hardware.hdmi.IHdmiCecVolumeControlFeatureListener;
 import android.hardware.hdmi.IHdmiControlStatusChangeListener;
@@ -53,6 +53,7 @@ import android.os.RemoteException;
 import android.os.test.TestLooper;
 import android.platform.test.annotations.Presubmit;
 import android.sysprop.HdmiProperties;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 
 import androidx.test.InstrumentationRegistry;
 import androidx.test.filters.SmallTest;
@@ -604,11 +605,14 @@ public class HdmiControlServiceTest {
                 Constants.ADDR_PLAYBACK_1));
         mTestLooper.dispatchAll();
 
-        HdmiCecMessage reportFeatures = HdmiCecMessageBuilder.buildReportFeatures(
-                Constants.ADDR_PLAYBACK_1, HdmiControlManager.HDMI_CEC_VERSION_2_0,
-                Arrays.asList(DEVICE_PLAYBACK, DEVICE_AUDIO_SYSTEM),
-                mPlaybackDeviceSpy.getRcProfile(), mPlaybackDeviceSpy.getRcFeatures(),
-                mPlaybackDeviceSpy.getDeviceFeatures());
+        HdmiCecMessage reportFeatures =
+                HdmiCecMessageBuilder.buildReportFeatures(
+                        Constants.ADDR_PLAYBACK_1,
+                        HdmiControlManager.HDMI_CEC_VERSION_2_0,
+                        Arrays.asList(PLAYBACK_DEVICE, AUDIO_SYSTEM),
+                        mPlaybackDeviceSpy.getRcProfile(),
+                        mPlaybackDeviceSpy.getRcFeatures(),
+                        mPlaybackDeviceSpy.getDeviceFeatures());
         assertThat(mNativeWrapper.getResultMessages()).contains(reportFeatures);
     }
 
@@ -622,11 +626,14 @@ public class HdmiControlServiceTest {
         mHdmiControlServiceSpy.allocateLogicalAddress(mLocalDevices, INITIATED_BY_ENABLE_CEC);
         mTestLooper.dispatchAll();
 
-        HdmiCecMessage reportFeatures = HdmiCecMessageBuilder.buildReportFeatures(
-                Constants.ADDR_PLAYBACK_1, HdmiControlManager.HDMI_CEC_VERSION_2_0,
-                Arrays.asList(DEVICE_PLAYBACK, DEVICE_AUDIO_SYSTEM),
-                mPlaybackDeviceSpy.getRcProfile(), mPlaybackDeviceSpy.getRcFeatures(),
-                mPlaybackDeviceSpy.getDeviceFeatures());
+        HdmiCecMessage reportFeatures =
+                HdmiCecMessageBuilder.buildReportFeatures(
+                        Constants.ADDR_PLAYBACK_1,
+                        HdmiControlManager.HDMI_CEC_VERSION_2_0,
+                        Arrays.asList(PLAYBACK_DEVICE, AUDIO_SYSTEM),
+                        mPlaybackDeviceSpy.getRcProfile(),
+                        mPlaybackDeviceSpy.getRcFeatures(),
+                        mPlaybackDeviceSpy.getDeviceFeatures());
         assertThat(mNativeWrapper.getResultMessages()).doesNotContain(reportFeatures);
     }
 
@@ -639,11 +646,14 @@ public class HdmiControlServiceTest {
         mHdmiControlServiceSpy.allocateLogicalAddress(mLocalDevices, INITIATED_BY_ENABLE_CEC);
         mTestLooper.dispatchAll();
 
-        HdmiCecMessage reportFeatures = HdmiCecMessageBuilder.buildReportFeatures(
-                Constants.ADDR_PLAYBACK_1, HdmiControlManager.HDMI_CEC_VERSION_2_0,
-                Arrays.asList(DEVICE_PLAYBACK, DEVICE_AUDIO_SYSTEM),
-                mPlaybackDeviceSpy.getRcProfile(), mPlaybackDeviceSpy.getRcFeatures(),
-                mPlaybackDeviceSpy.getDeviceFeatures());
+        HdmiCecMessage reportFeatures =
+                HdmiCecMessageBuilder.buildReportFeatures(
+                        Constants.ADDR_PLAYBACK_1,
+                        HdmiControlManager.HDMI_CEC_VERSION_2_0,
+                        Arrays.asList(PLAYBACK_DEVICE, AUDIO_SYSTEM),
+                        mPlaybackDeviceSpy.getRcProfile(),
+                        mPlaybackDeviceSpy.getRcFeatures(),
+                        mPlaybackDeviceSpy.getDeviceFeatures());
         assertThat(mNativeWrapper.getResultMessages()).contains(reportFeatures);
     }
 
@@ -1055,68 +1065,72 @@ public class HdmiControlServiceTest {
 
     @Test
     public void readDeviceTypes_readsIntegerDeviceTypes() {
-        doReturn(Arrays.asList(new Integer[]{DEVICE_PLAYBACK, DEVICE_AUDIO_SYSTEM}))
-                .when(mHdmiControlServiceSpy).getDeviceTypes();
+        doReturn(
+                        Arrays.asList(
+                                new Integer[] {
+                                    HdmiDeviceInfo.DEVICE_PLAYBACK,
+                                    HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM
+                                }))
+                .when(mHdmiControlServiceSpy)
+                .getDeviceTypes();
         doReturn(Arrays.asList(new HdmiProperties.cec_device_types_values[]{}))
                 .when(mHdmiControlServiceSpy).getCecDeviceTypes();
 
         assertThat(mHdmiControlServiceSpy.readDeviceTypes())
-                .containsExactly(DEVICE_PLAYBACK, DEVICE_AUDIO_SYSTEM);
+                .containsExactly(PLAYBACK_DEVICE, AUDIO_SYSTEM);
     }
 
     @Test
     public void readDeviceTypes_readsEnumDeviceTypes() {
         doReturn(Arrays.asList(new Integer[]{})).when(mHdmiControlServiceSpy).getDeviceTypes();
-        doReturn(Arrays.asList(
-                new HdmiProperties.cec_device_types_values[]{
-                        HdmiProperties.cec_device_types_values.PLAYBACK_DEVICE,
-                        HdmiProperties.cec_device_types_values.AUDIO_SYSTEM
-                }))
-                .when(mHdmiControlServiceSpy).getCecDeviceTypes();
+        doReturn(Arrays.asList(new cec_device_types_values[] {PLAYBACK_DEVICE, AUDIO_SYSTEM}))
+                .when(mHdmiControlServiceSpy)
+                .getCecDeviceTypes();
 
         assertThat(mHdmiControlServiceSpy.readDeviceTypes())
-                .containsExactly(DEVICE_PLAYBACK, DEVICE_AUDIO_SYSTEM);
+                .containsExactly(PLAYBACK_DEVICE, AUDIO_SYSTEM);
     }
 
     @Test
     public void readDeviceTypes_readsEnumOverIntegerDeviceTypes() {
-        doReturn(Arrays.asList(new Integer[]{DEVICE_TV}))
-                .when(mHdmiControlServiceSpy).getDeviceTypes();
-        doReturn(Arrays.asList(
-                new HdmiProperties.cec_device_types_values[]{
-                        HdmiProperties.cec_device_types_values.PLAYBACK_DEVICE,
-                        HdmiProperties.cec_device_types_values.AUDIO_SYSTEM
-                }))
-                .when(mHdmiControlServiceSpy).getCecDeviceTypes();
+        doReturn(Arrays.asList(new Integer[] {HdmiDeviceInfo.DEVICE_TV}))
+                .when(mHdmiControlServiceSpy)
+                .getDeviceTypes();
+        doReturn(Arrays.asList(new cec_device_types_values[] {PLAYBACK_DEVICE, AUDIO_SYSTEM}))
+                .when(mHdmiControlServiceSpy)
+                .getCecDeviceTypes();
 
         assertThat(mHdmiControlServiceSpy.readDeviceTypes())
-                .containsExactly(DEVICE_PLAYBACK, DEVICE_AUDIO_SYSTEM);
+                .containsExactly(PLAYBACK_DEVICE, AUDIO_SYSTEM);
     }
 
     @Test
     public void readDeviceTypes_doesNotReadNullEnumDeviceType() {
         doReturn(Arrays.asList(new Integer[]{})).when(mHdmiControlServiceSpy).getDeviceTypes();
-        doReturn(Arrays.asList(
-                new HdmiProperties.cec_device_types_values[]{
-                        HdmiProperties.cec_device_types_values.PLAYBACK_DEVICE,
-                        HdmiProperties.cec_device_types_values.AUDIO_SYSTEM,
-                        null
-                }))
-                .when(mHdmiControlServiceSpy).getCecDeviceTypes();
+        doReturn(Arrays.asList(new cec_device_types_values[] {PLAYBACK_DEVICE, AUDIO_SYSTEM, null}))
+                .when(mHdmiControlServiceSpy)
+                .getCecDeviceTypes();
 
         assertThat(mHdmiControlServiceSpy.readDeviceTypes())
-                .containsExactly(DEVICE_PLAYBACK, DEVICE_AUDIO_SYSTEM);
+                .containsExactly(PLAYBACK_DEVICE, AUDIO_SYSTEM);
     }
 
     @Test
     public void readDeviceTypes_doesNotReadNullIntegerDeviceType() {
-        doReturn(Arrays.asList(new Integer[]{DEVICE_PLAYBACK, DEVICE_AUDIO_SYSTEM, null}))
-                .when(mHdmiControlServiceSpy).getDeviceTypes();
+        doReturn(
+                        Arrays.asList(
+                                new Integer[] {
+                                    HdmiDeviceInfo.DEVICE_PLAYBACK,
+                                    HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
+                                    null
+                                }))
+                .when(mHdmiControlServiceSpy)
+                .getDeviceTypes();
         doReturn(Arrays.asList(new HdmiProperties.cec_device_types_values[]{}))
                 .when(mHdmiControlServiceSpy).getCecDeviceTypes();
 
         assertThat(mHdmiControlServiceSpy.readDeviceTypes())
-                .containsExactly(DEVICE_PLAYBACK, DEVICE_AUDIO_SYSTEM);
+                .containsExactly(PLAYBACK_DEVICE, AUDIO_SYSTEM);
     }
 
 }

@@ -23,6 +23,7 @@ import static com.android.server.hdmi.Constants.ADDR_TV;
 import android.annotation.Nullable;
 import android.hardware.hdmi.HdmiControlManager;
 import android.hardware.hdmi.HdmiDeviceInfo;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 import android.util.Slog;
 import android.util.SparseArray;
 import android.util.TypedXmlPullParser;
@@ -57,38 +58,73 @@ final class HdmiUtils {
 
     private static final String TAG = "HdmiUtils";
 
-    private static final Map<Integer, List<Integer>> ADDRESS_TO_TYPE =
-            new HashMap<Integer, List<Integer>>() {
+    private static final Map<Integer, List<cec_device_types_values>> ADDRESS_TO_TYPE =
+            new HashMap<Integer, List<cec_device_types_values>>() {
                 {
-                    put(Constants.ADDR_TV, Lists.newArrayList(HdmiDeviceInfo.DEVICE_TV));
-                    put(Constants.ADDR_RECORDER_1,
-                            Lists.newArrayList(HdmiDeviceInfo.DEVICE_RECORDER));
-                    put(Constants.ADDR_RECORDER_2,
-                            Lists.newArrayList(HdmiDeviceInfo.DEVICE_RECORDER));
-                    put(Constants.ADDR_TUNER_1, Lists.newArrayList(HdmiDeviceInfo.DEVICE_TUNER));
-                    put(Constants.ADDR_PLAYBACK_1,
-                            Lists.newArrayList(HdmiDeviceInfo.DEVICE_PLAYBACK));
-                    put(Constants.ADDR_AUDIO_SYSTEM,
-                            Lists.newArrayList(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM));
-                    put(Constants.ADDR_TUNER_2, Lists.newArrayList(HdmiDeviceInfo.DEVICE_TUNER));
-                    put(Constants.ADDR_TUNER_3, Lists.newArrayList(HdmiDeviceInfo.DEVICE_TUNER));
-                    put(Constants.ADDR_PLAYBACK_2,
-                            Lists.newArrayList(HdmiDeviceInfo.DEVICE_PLAYBACK));
-                    put(Constants.ADDR_RECORDER_3,
-                            Lists.newArrayList(HdmiDeviceInfo.DEVICE_RECORDER));
-                    put(Constants.ADDR_TUNER_4, Lists.newArrayList(HdmiDeviceInfo.DEVICE_TUNER));
-                    put(Constants.ADDR_PLAYBACK_3,
-                            Lists.newArrayList(HdmiDeviceInfo.DEVICE_PLAYBACK));
-                    put(Constants.ADDR_BACKUP_1, Lists.newArrayList(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                            HdmiDeviceInfo.DEVICE_RECORDER, HdmiDeviceInfo.DEVICE_TUNER,
-                            HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR));
-                    put(Constants.ADDR_BACKUP_2, Lists.newArrayList(HdmiDeviceInfo.DEVICE_PLAYBACK,
-                            HdmiDeviceInfo.DEVICE_RECORDER, HdmiDeviceInfo.DEVICE_TUNER,
-                            HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR));
-                    put(Constants.ADDR_SPECIFIC_USE, Lists.newArrayList(ADDR_TV));
+                    put(Constants.ADDR_TV, Lists.newArrayList(cec_device_types_values.TV));
+                    put(
+                            Constants.ADDR_RECORDER_1,
+                            Lists.newArrayList(cec_device_types_values.RECORDING_DEVICE));
+                    put(
+                            Constants.ADDR_RECORDER_2,
+                            Lists.newArrayList(cec_device_types_values.RECORDING_DEVICE));
+                    put(Constants.ADDR_TUNER_1, Lists.newArrayList(cec_device_types_values.TUNER));
+                    put(
+                            Constants.ADDR_PLAYBACK_1,
+                            Lists.newArrayList(cec_device_types_values.PLAYBACK_DEVICE));
+                    put(
+                            Constants.ADDR_AUDIO_SYSTEM,
+                            Lists.newArrayList(cec_device_types_values.AUDIO_SYSTEM));
+                    put(Constants.ADDR_TUNER_2, Lists.newArrayList(cec_device_types_values.TUNER));
+                    put(Constants.ADDR_TUNER_3, Lists.newArrayList(cec_device_types_values.TUNER));
+                    put(
+                            Constants.ADDR_PLAYBACK_2,
+                            Lists.newArrayList(cec_device_types_values.PLAYBACK_DEVICE));
+                    put(
+                            Constants.ADDR_RECORDER_3,
+                            Lists.newArrayList(cec_device_types_values.RECORDING_DEVICE));
+                    put(Constants.ADDR_TUNER_4, Lists.newArrayList(cec_device_types_values.TUNER));
+                    put(
+                            Constants.ADDR_PLAYBACK_3,
+                            Lists.newArrayList(cec_device_types_values.PLAYBACK_DEVICE));
+                    put(
+                            Constants.ADDR_BACKUP_1,
+                            Lists.newArrayList(
+                                    cec_device_types_values.PLAYBACK_DEVICE,
+                                    cec_device_types_values.RECORDING_DEVICE,
+                                    cec_device_types_values.TUNER,
+                                    cec_device_types_values.VIDEO_PROCESSOR));
+                    put(
+                            Constants.ADDR_BACKUP_2,
+                            Lists.newArrayList(
+                                    cec_device_types_values.PLAYBACK_DEVICE,
+                                    cec_device_types_values.RECORDING_DEVICE,
+                                    cec_device_types_values.TUNER,
+                                    cec_device_types_values.VIDEO_PROCESSOR));
+                    put(
+                            Constants.ADDR_SPECIFIC_USE,
+                            Lists.newArrayList(cec_device_types_values.TV));
                     put(Constants.ADDR_UNREGISTERED, Collections.emptyList());
                 }
             };
+
+    private static final cec_device_types_values[] ADDRESS_TO_CEC_DEVICE_TYPE = {
+        cec_device_types_values.TV, // ADDR_TV
+        cec_device_types_values.RECORDING_DEVICE, // ADDR_RECORDER_1
+        cec_device_types_values.RECORDING_DEVICE, // ADDR_RECORDER_2
+        cec_device_types_values.TUNER, // ADDR_TUNER_1
+        cec_device_types_values.PLAYBACK_DEVICE, // ADDR_PLAYBACK_1
+        cec_device_types_values.AUDIO_SYSTEM, // ADDR_AUDIO_SYSTEM
+        cec_device_types_values.TUNER, // ADDR_TUNER_2
+        cec_device_types_values.TUNER, // ADDR_TUNER_3
+        cec_device_types_values.PLAYBACK_DEVICE, // ADDR_PLAYBACK_2
+        cec_device_types_values.RECORDING_DEVICE, // ADDR_RECORDER_3
+        cec_device_types_values.TUNER, // ADDR_TUNER_4
+        cec_device_types_values.PLAYBACK_DEVICE, // ADDR_PLAYBACK_3
+        cec_device_types_values.RESERVED,
+        cec_device_types_values.RESERVED,
+        cec_device_types_values.TV, // ADDR_SPECIFIC_USE
+    };
 
     private static final String[] DEFAULT_NAMES = {
         "TV",
@@ -128,7 +164,8 @@ final class HdmiUtils {
         return (ADDR_TV <= address && address <= Constants.ADDR_SPECIFIC_USE);
     }
 
-    static boolean isEligibleAddressForDevice(int deviceType, int logicalAddress) {
+    static boolean isEligibleAddressForDevice(
+            cec_device_types_values deviceType, int logicalAddress) {
         return isValidAddress(logicalAddress)
                 && ADDRESS_TO_TYPE.get(logicalAddress).contains(deviceType);
     }
@@ -147,14 +184,13 @@ final class HdmiUtils {
      * Return the device type for the given logical address.
      *
      * @param logicalAddress logical address
-     * @return device type for the given logical address; DEVICE_INACTIVE
-     *         if the address is not valid.
+     * @return device type for the given logical address; empty list if the address is not valid.
      */
-    static List<Integer> getTypeFromAddress(int logicalAddress) {
+    static List<cec_device_types_values> getTypeFromAddress(int logicalAddress) {
         if (isValidAddress(logicalAddress)) {
             return ADDRESS_TO_TYPE.get(logicalAddress);
         }
-        return Lists.newArrayList(HdmiDeviceInfo.DEVICE_INACTIVE);
+        return Lists.newArrayList();
     }
 
     /**
@@ -173,18 +209,21 @@ final class HdmiUtils {
     }
 
     /**
-     * Verify if the given address is for the given device type.  If not it will throw
-     * {@link IllegalArgumentException}.
+     * Verify if the given address is for the given device type. If not it will throw {@link
+     * IllegalArgumentException}.
      *
      * @param logicalAddress the logical address to verify
      * @param deviceType the device type to check
      * @throws IllegalArgumentException
      */
-    static void verifyAddressType(int logicalAddress, int deviceType) {
-        List<Integer> actualDeviceTypes = getTypeFromAddress(logicalAddress);
+    static void verifyAddressType(int logicalAddress, cec_device_types_values deviceType) {
+        List<cec_device_types_values> actualDeviceTypes = getTypeFromAddress(logicalAddress);
         if (!actualDeviceTypes.contains(deviceType)) {
-            throw new IllegalArgumentException("Device type missmatch:[Expected:" + deviceType
-                    + ", Actual:" + actualDeviceTypes);
+            throw new IllegalArgumentException(
+                    "Device type mismatch:[Expected:"
+                            + deviceType
+                            + ", Actual:"
+                            + actualDeviceTypes);
         }
     }
 
@@ -563,6 +602,52 @@ final class HdmiUtils {
             params[i] = (byte) Integer.parseInt(parts[i + 2], 16);
         }
         return new HdmiCecMessage(src, dest, opcode, params);
+    }
+
+    public static int cecDeviceTypeToInteger(@Nullable cec_device_types_values cecDeviceType) {
+        if (cecDeviceType == null) return HdmiDeviceInfo.DEVICE_INACTIVE;
+        switch (cecDeviceType) {
+            case TV:
+                return HdmiDeviceInfo.DEVICE_TV;
+            case RECORDING_DEVICE:
+                return HdmiDeviceInfo.DEVICE_RECORDER;
+            case RESERVED:
+                return HdmiDeviceInfo.DEVICE_RESERVED;
+            case TUNER:
+                return HdmiDeviceInfo.DEVICE_TUNER;
+            case PLAYBACK_DEVICE:
+                return HdmiDeviceInfo.DEVICE_PLAYBACK;
+            case AUDIO_SYSTEM:
+                return HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM;
+            case PURE_CEC_SWITCH:
+                return HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH;
+            case VIDEO_PROCESSOR:
+                return HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR;
+        }
+        return HdmiDeviceInfo.DEVICE_INACTIVE;
+    }
+
+    @Nullable
+    public static cec_device_types_values integerToCecDeviceType(int deviceType) {
+        switch (deviceType) {
+            case HdmiDeviceInfo.DEVICE_TV:
+                return cec_device_types_values.TV;
+            case HdmiDeviceInfo.DEVICE_RECORDER:
+                return cec_device_types_values.RECORDING_DEVICE;
+            case HdmiDeviceInfo.DEVICE_RESERVED:
+                return cec_device_types_values.RESERVED;
+            case HdmiDeviceInfo.DEVICE_TUNER:
+                return cec_device_types_values.TUNER;
+            case HdmiDeviceInfo.DEVICE_PLAYBACK:
+                return cec_device_types_values.PLAYBACK_DEVICE;
+            case HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM:
+                return cec_device_types_values.AUDIO_SYSTEM;
+            case HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH:
+                return cec_device_types_values.PURE_CEC_SWITCH;
+            case HdmiDeviceInfo.DEVICE_VIDEO_PROCESSOR:
+                return cec_device_types_values.VIDEO_PROCESSOR;
+        }
+        return null;
     }
 
     public static class ShortAudioDescriptorXmlParser {

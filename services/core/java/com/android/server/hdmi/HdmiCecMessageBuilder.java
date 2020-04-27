@@ -17,7 +17,7 @@
 package com.android.server.hdmi;
 
 import android.hardware.hdmi.HdmiControlManager;
-import android.hardware.hdmi.HdmiDeviceInfo;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 
 import com.android.server.hdmi.Constants.AudioCodec;
 
@@ -145,8 +145,8 @@ public class HdmiCecMessageBuilder {
     }
 
     /**
-     * Build &lt;Report Physical Address&gt; command. It has two bytes physical
-     * address and one byte device type as parameter.
+     * Build &lt;Report Physical Address&gt; command. It has two bytes physical address and one byte
+     * device type as parameter.
      *
      * <p>This is a broadcast message sent to all devices on the bus.
      *
@@ -155,14 +155,16 @@ public class HdmiCecMessageBuilder {
      * @param deviceType type of device
      * @return newly created {@link HdmiCecMessage}
      */
-    static HdmiCecMessage buildReportPhysicalAddressCommand(int src, int address, int deviceType) {
-        byte[] params = new byte[] {
-                // Two bytes for physical address
-                (byte) ((address >> 8) & 0xFF),
-                (byte) (address & 0xFF),
-                // One byte device type
-                (byte) (deviceType & 0xFF)
-        };
+    static HdmiCecMessage buildReportPhysicalAddressCommand(
+            int src, int address, cec_device_types_values deviceType) {
+        byte[] params =
+                new byte[] {
+                    // Two bytes for physical address
+                    (byte) ((address >> 8) & 0xFF),
+                    (byte) (address & 0xFF),
+                    // One byte device type
+                    (byte) (HdmiUtils.cecDeviceTypeToInteger(deviceType) & 0xFF)
+                };
         // <Report Physical Address> is broadcast message.
         return buildCommand(src, Constants.ADDR_BROADCAST,
                 Constants.MESSAGE_REPORT_PHYSICAL_ADDRESS, params);
@@ -695,14 +697,16 @@ public class HdmiCecMessageBuilder {
         return buildCommand(src, dest, Constants.MESSAGE_GIVE_FEATURES);
     }
 
-    static HdmiCecMessage buildReportFeatures(int src,
+    static HdmiCecMessage buildReportFeatures(
+            int src,
             @HdmiControlManager.HdmiCecVersion int cecVersion,
-            List<Integer> allDeviceTypes, @Constants.RcProfile int rcProfile,
+            List<cec_device_types_values> allDeviceTypes,
+            @Constants.RcProfile int rcProfile,
             List<Integer> rcFeatures,
             List<Integer> deviceFeatures) {
         byte cecVersionByte = (byte) (cecVersion & 0xFF);
         byte deviceTypes = 0;
-        for (Integer deviceType : allDeviceTypes) {
+        for (cec_device_types_values deviceType : allDeviceTypes) {
             deviceTypes |= 1 << hdmiDeviceInfoDeviceTypeToShiftValue(deviceType);
         }
 
@@ -779,19 +783,19 @@ public class HdmiCecMessageBuilder {
     }
 
     @Constants.DeviceType
-    private static int hdmiDeviceInfoDeviceTypeToShiftValue(int deviceType) {
+    private static int hdmiDeviceInfoDeviceTypeToShiftValue(cec_device_types_values deviceType) {
         switch (deviceType) {
-            case HdmiDeviceInfo.DEVICE_TV:
+            case TV:
                 return Constants.ALL_DEVICE_TYPES_TV;
-            case HdmiDeviceInfo.DEVICE_RECORDER:
+            case RECORDING_DEVICE:
                 return Constants.ALL_DEVICE_TYPES_RECORDER;
-            case HdmiDeviceInfo.DEVICE_TUNER:
+            case TUNER:
                 return Constants.ALL_DEVICE_TYPES_TUNER;
-            case HdmiDeviceInfo.DEVICE_PLAYBACK:
+            case PLAYBACK_DEVICE:
                 return Constants.ALL_DEVICE_TYPES_PLAYBACK;
-            case HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM:
+            case AUDIO_SYSTEM:
                 return Constants.ALL_DEVICE_TYPES_AUDIO_SYSTEM;
-            case HdmiDeviceInfo.DEVICE_PURE_CEC_SWITCH:
+            case PURE_CEC_SWITCH:
                 return Constants.ALL_DEVICE_TYPES_SWITCH;
             default:
                 throw new IllegalArgumentException("Unhandled device type: " + deviceType);

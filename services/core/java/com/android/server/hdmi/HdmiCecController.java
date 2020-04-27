@@ -34,6 +34,7 @@ import android.os.IHwBinder;
 import android.os.Looper;
 import android.os.RemoteException;
 import android.stats.hdmi.HdmiStatsEnums;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 import android.util.Slog;
 
 import com.android.internal.annotations.VisibleForTesting;
@@ -77,11 +78,11 @@ final class HdmiCecController {
          * Called when a new logical address is allocated.
          *
          * @param deviceType requested device type to allocate logical address
-         * @param logicalAddress allocated logical address. If it is
-         *                       {@link Constants#ADDR_UNREGISTERED}, it means that
-         *                       it failed to allocate logical address for the given device type
+         * @param logicalAddress allocated logical address. If it is {@link
+         *     Constants#ADDR_UNREGISTERED}, it means that it failed to allocate logical address for
+         *     the given device type
          */
-        void onAllocated(int deviceType, int logicalAddress);
+        void onAllocated(cec_device_types_values deviceType, int logicalAddress);
     }
 
     private static final byte[] EMPTY_BODY = EmptyArray.BYTE;
@@ -106,12 +107,14 @@ final class HdmiCecController {
     };
 
     // Predicate whether the given logical address is system audio's one or not
-    private final Predicate<Integer> mSystemAudioAddressPredicate = new Predicate<Integer>() {
-        @Override
-        public boolean test(Integer address) {
-            return HdmiUtils.isEligibleAddressForDevice(Constants.ADDR_AUDIO_SYSTEM, address);
-        }
-    };
+    private final Predicate<Integer> mSystemAudioAddressPredicate =
+            new Predicate<Integer>() {
+                @Override
+                public boolean test(Integer address) {
+                    return HdmiUtils.isEligibleAddressForDevice(
+                            cec_device_types_values.AUDIO_SYSTEM, address);
+                }
+            };
 
     // Handler instance to process synchronous I/O (mainly send) message.
     private Handler mIoHandler;
@@ -181,20 +184,21 @@ final class HdmiCecController {
     }
 
     /**
-     * Allocate a new logical address of the given device type. Allocated
-     * address will be reported through {@link AllocateAddressCallback}.
+     * Allocate a new logical address of the given device type. Allocated address will be reported
+     * through {@link AllocateAddressCallback}.
      *
-     * <p> Declared as package-private, accessed by {@link HdmiControlService} only.
+     * <p>Declared as package-private, accessed by {@link HdmiControlService} only.
      *
      * @param deviceType type of device to used to determine logical address
-     * @param preferredAddress a logical address preferred to be allocated.
-     *                         If sets {@link Constants#ADDR_UNREGISTERED}, scans
-     *                         the smallest logical address matched with the given device type.
-     *                         Otherwise, scan address will start from {@code preferredAddress}
+     * @param preferredAddress a logical address preferred to be allocated. If sets {@link
+     *     Constants#ADDR_UNREGISTERED}, scans the smallest logical address matched with the given
+     *     device type. Otherwise, scan address will start from {@code preferredAddress}
      * @param callback callback interface to report allocated logical address to caller
      */
     @ServiceThreadOnly
-    void allocateLogicalAddress(final int deviceType, final int preferredAddress,
+    void allocateLogicalAddress(
+            final cec_device_types_values deviceType,
+            final int preferredAddress,
             final AllocateAddressCallback callback) {
         assertRunOnServiceThread();
 
@@ -208,15 +212,17 @@ final class HdmiCecController {
 
     /**
      * Address allocation will check the following addresses (in order):
+     *
      * <ul>
-     *     <li>Given preferred logical address (if the address is valid for the given device
-     *     type)</li>
-     *     <li>All dedicated logical addresses for the given device type</li>
-     *     <li>Backup addresses, if valid for the given device type</li>
+     *   <li>Given preferred logical address (if the address is valid for the given device type)
+     *   <li>All dedicated logical addresses for the given device type
+     *   <li>Backup addresses, if valid for the given device type
      * </ul>
      */
     @IoThreadOnly
-    private void handleAllocateLogicalAddress(final int deviceType, int preferredAddress,
+    private void handleAllocateLogicalAddress(
+            final cec_device_types_values deviceType,
+            int preferredAddress,
             final AllocateAddressCallback callback) {
         assertRunOnIoThread();
         List<Integer> logicalAddressesToPoll = new ArrayList<>();
@@ -224,9 +230,9 @@ final class HdmiCecController {
             logicalAddressesToPoll.add(preferredAddress);
         }
         for (int i = 0; i < NUM_LOGICAL_ADDRESS; ++i) {
-            if (!logicalAddressesToPoll.contains(i) && HdmiUtils.isEligibleAddressForDevice(
-                    deviceType, i) && HdmiUtils.isEligibleAddressForCecVersion(
-                    mService.getCecVersion(), i)) {
+            if (!logicalAddressesToPoll.contains(i)
+                    && HdmiUtils.isEligibleAddressForDevice(deviceType, i)
+                    && HdmiUtils.isEligibleAddressForCecVersion(mService.getCecVersion(), i)) {
                 logicalAddressesToPoll.add(i);
             }
         }
@@ -249,8 +255,9 @@ final class HdmiCecController {
         }
 
         final int assignedAddress = logicalAddress;
-        HdmiLogger.debug("New logical address for device [%d]: [preferred:%d, assigned:%d]",
-                        deviceType, preferredAddress, assignedAddress);
+        HdmiLogger.debug(
+                "New logical address for device [%s]: [preferred:%d, assigned:%d]",
+                deviceType, preferredAddress, assignedAddress);
         if (callback != null) {
             runOnServiceThread(new Runnable() {
                 @Override

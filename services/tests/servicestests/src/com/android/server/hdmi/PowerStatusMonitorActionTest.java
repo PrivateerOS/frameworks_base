@@ -38,6 +38,7 @@ import android.os.IThermalService;
 import android.os.Looper;
 import android.os.PowerManager;
 import android.os.test.TestLooper;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 
 import androidx.test.InstrumentationRegistry;
 import androidx.test.filters.SmallTest;
@@ -86,39 +87,42 @@ public class PowerStatusMonitorActionTest {
                 mIThermalServiceMock, new Handler(mTestLooper.getLooper())));
         when(mIPowerManagerMock.isInteractive()).thenReturn(true);
 
-        mHdmiControlService = new HdmiControlService(mContextSpy,
-                Collections.singletonList(HdmiDeviceInfo.DEVICE_TV)) {
-            @Override
-            AudioManager getAudioManager() {
-                return new AudioManager() {
+        mHdmiControlService =
+                new HdmiControlService(
+                        mContextSpy, Collections.singletonList(cec_device_types_values.TV)) {
                     @Override
-                    public void setWiredDeviceConnectionState(
-                            int type, int state, String address, String name) {
-                        // Do nothing.
+                    AudioManager getAudioManager() {
+                        return new AudioManager() {
+                            @Override
+                            public void setWiredDeviceConnectionState(
+                                    int type, int state, String address, String name) {
+                                // Do nothing.
+                            }
+                        };
+                    }
+
+                    @Override
+                    void wakeUp() {}
+
+                    @Override
+                    boolean isPowerStandby() {
+                        return false;
+                    }
+
+                    @Override
+                    protected PowerManager getPowerManager() {
+                        return new PowerManager(
+                                mContextSpy,
+                                mIPowerManagerMock,
+                                mIThermalServiceMock,
+                                new Handler(mTestLooper.getLooper()));
+                    }
+
+                    @Override
+                    protected void writeStringSystemProperty(String key, String value) {
+                        // do nothing
                     }
                 };
-            }
-
-            @Override
-            void wakeUp() {
-            }
-
-            @Override
-            boolean isPowerStandby() {
-                return false;
-            }
-
-            @Override
-            protected PowerManager getPowerManager() {
-                return new PowerManager(mContextSpy, mIPowerManagerMock,
-                        mIThermalServiceMock, new Handler(mTestLooper.getLooper()));
-            }
-
-            @Override
-            protected void writeStringSystemProperty(String key, String value) {
-                // do nothing
-            }
-        };
 
         Looper looper = mTestLooper.getLooper();
         mHdmiControlService.setIoLooper(looper);
@@ -263,8 +267,9 @@ public class PowerStatusMonitorActionTest {
     }
 
     private void sendMessageFromPlaybackDevice(int logicalAddress, int physicalAddress) {
-        HdmiCecMessage playbackDevice = HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
-                logicalAddress, physicalAddress, HdmiDeviceInfo.DEVICE_PLAYBACK);
+        HdmiCecMessage playbackDevice =
+                HdmiCecMessageBuilder.buildReportPhysicalAddressCommand(
+                        logicalAddress, physicalAddress, cec_device_types_values.PLAYBACK_DEVICE);
         mNativeWrapper.onCecMessage(playbackDevice);
         mTestLooper.dispatchAll();
     }

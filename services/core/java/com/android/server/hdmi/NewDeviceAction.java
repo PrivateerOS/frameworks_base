@@ -16,6 +16,7 @@
 package com.android.server.hdmi;
 
 import android.hardware.hdmi.HdmiDeviceInfo;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 import android.util.Slog;
 
 import com.android.server.hdmi.HdmiCecLocalDevice.ActiveSource;
@@ -48,7 +49,7 @@ final class NewDeviceAction extends HdmiCecFeatureAction {
 
     private final int mDeviceLogicalAddress;
     private final int mDevicePhysicalAddress;
-    private final int mDeviceType;
+    private final cec_device_types_values mDeviceType;
 
     private int mVendorId;
     private String mDisplayName;
@@ -62,8 +63,11 @@ final class NewDeviceAction extends HdmiCecFeatureAction {
      * @param devicePhysicalAddress physical address of the device in interest
      * @param deviceType type of the device
      */
-    NewDeviceAction(HdmiCecLocalDevice source, int deviceLogicalAddress,
-            int devicePhysicalAddress, int deviceType) {
+    NewDeviceAction(
+            HdmiCecLocalDevice source,
+            int deviceLogicalAddress,
+            int devicePhysicalAddress,
+            cec_device_types_values deviceType) {
         super(source);
         mDeviceLogicalAddress = deviceLogicalAddress;
         mDevicePhysicalAddress = devicePhysicalAddress;
@@ -174,17 +178,21 @@ final class NewDeviceAction extends HdmiCecFeatureAction {
         if (mDisplayName == null) {
             mDisplayName = HdmiUtils.getDefaultDeviceName(mDeviceLogicalAddress);
         }
-        HdmiDeviceInfo deviceInfo = new HdmiDeviceInfo(
-                mDeviceLogicalAddress, mDevicePhysicalAddress,
-                tv().getPortId(mDevicePhysicalAddress),
-                mDeviceType, mVendorId, mDisplayName);
+        HdmiDeviceInfo deviceInfo =
+                new HdmiDeviceInfo(
+                        mDeviceLogicalAddress,
+                        mDevicePhysicalAddress,
+                        tv().getPortId(mDevicePhysicalAddress),
+                        HdmiUtils.cecDeviceTypeToInteger(mDeviceType),
+                        mVendorId,
+                        mDisplayName);
         localDevice().mService.getHdmiCecNetwork().addCecDevice(deviceInfo);
 
         // Consume CEC messages we already got for this newly found device.
         tv().processDelayedMessages(mDeviceLogicalAddress);
 
-        if (HdmiUtils.isEligibleAddressForDevice(HdmiDeviceInfo.DEVICE_AUDIO_SYSTEM,
-                mDeviceLogicalAddress)) {
+        if (HdmiUtils.isEligibleAddressForDevice(
+                cec_device_types_values.AUDIO_SYSTEM, mDeviceLogicalAddress)) {
             tv().onNewAvrAdded(deviceInfo);
         }
     }

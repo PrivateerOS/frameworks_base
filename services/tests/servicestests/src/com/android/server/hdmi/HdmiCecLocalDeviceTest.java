@@ -43,6 +43,7 @@ import android.hardware.hdmi.HdmiPortInfo;
 import android.media.AudioManager;
 import android.os.test.TestLooper;
 import android.platform.test.annotations.Presubmit;
+import android.sysprop.HdmiProperties.cec_device_types_values;
 
 import androidx.test.InstrumentationRegistry;
 import androidx.test.filters.SmallTest;
@@ -86,7 +87,8 @@ public class HdmiCecLocalDeviceTest {
 
     private class MyHdmiCecLocalDevice extends HdmiCecLocalDevice {
 
-        protected MyHdmiCecLocalDevice(HdmiControlService service, int deviceType) {
+        protected MyHdmiCecLocalDevice(
+                HdmiControlService service, cec_device_types_values deviceType) {
             super(service, deviceType);
         }
 
@@ -187,7 +189,8 @@ public class HdmiCecLocalDeviceTest {
         mHdmiCecController = HdmiCecController.createWithNativeWrapper(
                 mHdmiControlService, mNativeWrapper, mHdmiControlService.getAtomWriter());
         mHdmiControlService.setCecController(mHdmiCecController);
-        mHdmiLocalDevice = new MyHdmiCecLocalDevice(mHdmiControlService, DEVICE_TV);
+        mHdmiLocalDevice =
+                new MyHdmiCecLocalDevice(mHdmiControlService, cec_device_types_values.TV);
         mMessageValidator =
                 new HdmiCecMessageValidator(mHdmiControlService) {
                     @Override
