@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a9ab81bf_1daac809",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-27T02:33:54Z",
+      "side": 1,
+      "message": "style: IIUC the import order is incorrect.",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 38
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3ad5f2b1_cc541b94",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-27T02:33:54Z",
+      "side": 1,
+      "message": "Maybe add comment of the reference just like above?",
+      "range": {
+        "startLine": 71,
+        "startChar": 30,
+        "endLine": 72,
+        "endChar": 52
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d57efb35_c42b6880",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-27T02:33:54Z",
+      "side": 1,
+      "message": "style: spaces around operator.",
+      "range": {
+        "startLine": 173,
+        "startChar": 53,
+        "endLine": 173,
+        "endChar": 54
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db3e54e4_c2a57767",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-27T02:33:54Z",
+      "side": 1,
+      "message": "nit: do we need to test whether the function is constructing expected message?\nIf so, maybe split the function into getNetlinkMessage and sendNetlinkMessage.\nAnd create OffloadHardwareInterfaceTest that verifies the returned result of getNetlinkMessage is expected.\nI don\u0027t have strong opinion. Feel free to ignore.",
+      "range": {
+        "startLine": 201,
+        "startChar": 17,
+        "endLine": 201,
+        "endChar": 35
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fb1b0117_08e7afb2",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-27T02:33:54Z",
+      "side": 1,
+      "message": "1. Netlink message is very broad, maybe name it more specific?\n2. Alternatively you can make this function aceept all kind of netlink msgs and pass necessary parameters from the caller.\n But I will prefer 1.",
+      "range": {
+        "startLine": 201,
+        "startChar": 21,
+        "endLine": 201,
+        "endChar": 35
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f5ef189_4e3a5287",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-27T02:33:54Z",
+      "side": 1,
+      "message": "maybe define in class scope and give it a more specific name such as NETLINK_MESSAGE_TIMEOUT_MS?",
+      "range": {
+        "startLine": 206,
+        "startChar": 19,
+        "endLine": 206,
+        "endChar": 26
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d76447b_664cb6f4",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-27T02:33:54Z",
+      "side": 1,
+      "message": "maybe add /* offset */",
+      "range": {
+        "startLine": 213,
+        "startChar": 71,
+        "endLine": 213,
+        "endChar": 72
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
