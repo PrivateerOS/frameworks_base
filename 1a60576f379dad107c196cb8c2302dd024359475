@@ -155,6 +155,30 @@
     },
     {
       "key": {
+        "uuid": "9d975c5d_00e13c0f",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsFactoryTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-04-29T07:08:35Z",
+      "side": 1,
+      "message": "ok, but actually the test case contain two underlyingIface(one for each). Then maybe your first suggestion will just work. Update to testConcurrentVpns.",
+      "parentUuid": "d2f26389_39bad6a6",
+      "range": {
+        "startLine": 267,
+        "startChar": 16,
+        "endLine": 267,
+        "endChar": 56
+      },
+      "revId": "1a60576f379dad107c196cb8c2302dd024359475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6cc7b72a_51b85ab2",
         "filename": "tests/net/java/com/android/server/net/NetworkStatsFactoryTest.java",
         "patchSetId": 3
@@ -223,6 +247,30 @@
       "revId": "1a60576f379dad107c196cb8c2302dd024359475",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "566e354e_10df6b32",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsFactoryTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-04-29T07:08:35Z",
+      "side": 1,
+      "message": "Got it. Updated. See if it works to you.",
+      "parentUuid": "2331e0fb_d902a666",
+      "range": {
+        "startLine": 268,
+        "startChar": 66,
+        "endLine": 268,
+        "endChar": 93
+      },
+      "revId": "1a60576f379dad107c196cb8c2302dd024359475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
