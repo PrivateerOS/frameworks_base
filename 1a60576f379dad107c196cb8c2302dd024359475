@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8a78255f_4b023995",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsBaseTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-29T03:03:49Z",
+      "side": 1,
+      "message": "nit:\nGiven that base classes are hard to use when performing mixed tests.\nIIUC Thus put utilities here might not be good idea for long term.\nIf you think it is better,\nmaybe put a todo here says move these to utility classes and remove base class, and why we want to do this.",
+      "revId": "1a60576f379dad107c196cb8c2302dd024359475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f19736e7_9c67eebd",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsBaseTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-29T03:03:49Z",
+      "side": 1,
+      "message": "nit: \n1. maybe add nullability annotations?\n2. IIUC they can be static?",
+      "range": {
+        "startLine": 111,
+        "startChar": 4,
+        "endLine": 115,
+        "endChar": 71
+      },
+      "revId": "1a60576f379dad107c196cb8c2302dd024359475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96a12cf4_00217958",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsFactoryTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-29T03:03:49Z",
+      "side": 1,
+      "message": "IIUC this is testing 2 concurrent vpns, but we don\u0027t really subject to test one underlying iface, or 1 vpn with two vpn ifaces.\nMaybe we don\u0027t need such a long name?\nSuggest as below:\n1. add a CL prior to this, and rename all @Test functions with test- prefix.\n2. name this testConcurrentVpns or testMultipleVpns or somehting else.",
+      "range": {
+        "startLine": 267,
+        "startChar": 16,
+        "endLine": 267,
+        "endChar": 56
+      },
+      "revId": "1a60576f379dad107c196cb8c2302dd024359475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6cc7b72a_51b85ab2",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsFactoryTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-29T03:03:49Z",
+      "side": 1,
+      "message": "Don\u0027t really see a relationship between wifi and TEST_IFACE?\nDo I miss anything?\nIf not, maybe just call them TEST_IFACE and TEST_IFACE2 in comments.",
+      "range": {
+        "startLine": 268,
+        "startChar": 66,
+        "endLine": 268,
+        "endChar": 93
+      },
+      "revId": "1a60576f379dad107c196cb8c2302dd024359475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8809d636_1906a5a8",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsFactoryTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-29T03:03:49Z",
+      "side": 1,
+      "message": "Not sure if just me, I feel these are difficult to read.\nMaybe we should just briefly describe the test setup instead of specifying the numbers in detail. Given that:\n  1. It will be more efforts to maintain numbers both in the raw data and comments.\n  2. Who needs to debug will still need to check raw data anyway, a brief description will help him/her to have better understanding before diving into raw data. \n  3. The expected values are already specified in below asserts, but readers may want to know why they are expected in this way.\n\nAlternatively, maybe use better formatted ascii table or symbols if these detail are needed.",
+      "range": {
+        "startLine": 275,
+        "startChar": 8,
+        "endLine": 294,
+        "endChar": 71
+      },
+      "revId": "1a60576f379dad107c196cb8c2302dd024359475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a781b54a_ed57b21e",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsFactoryTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-29T03:03:49Z",
+      "side": 1,
+      "message": "nit: Since this test is subject to two VPNs.\nBut not how the stats are attributed to different uids.\nIn order to simplify, maybe we don\u0027t need two uids?",
+      "range": {
+        "startLine": 298,
+        "startChar": 43,
+        "endLine": 298,
+        "endChar": 50
+      },
+      "revId": "1a60576f379dad107c196cb8c2302dd024359475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
