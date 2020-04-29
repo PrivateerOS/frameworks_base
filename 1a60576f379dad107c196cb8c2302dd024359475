@@ -131,6 +131,30 @@
     },
     {
       "key": {
+        "uuid": "d2f26389_39bad6a6",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsFactoryTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-29T06:43:33Z",
+      "side": 1,
+      "message": "Thanks.\nBut the naming -TwoVpnIfaces implies a vpn with two vpn interface to me, which is not very correct I think.\nConsider that in future, we are testing \n  new VpnInfo[] {createVpnInfo({VPN_IFACE1, VPN_IFACE2}, {TEST_IFACE})};\nI think testVpnWithOneUnderlyingIfaceAndTwoVpnIfaces will be more suitable for above case, right?\n\nMaybe name this testConcurrentVpnWithOneUnderlyingIface or testMultipleVpnWithOneUnderlyingIface would be more correct?",
+      "parentUuid": "5d2af57d_c8c421fe",
+      "range": {
+        "startLine": 267,
+        "startChar": 16,
+        "endLine": 267,
+        "endChar": 56
+      },
+      "revId": "1a60576f379dad107c196cb8c2302dd024359475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6cc7b72a_51b85ab2",
         "filename": "tests/net/java/com/android/server/net/NetworkStatsFactoryTest.java",
         "patchSetId": 3
@@ -166,6 +190,30 @@
       "side": 1,
       "message": "I just like to align the comment with other tests(e.g. vpnWithTwoUnderlyingIfaces_splitTrafficWithCompression or vpnWithTwoUnderlyingIfaces_splitTraffic). I think it try to provide a better picture of what it may be as a use case.\n\nI could provide another commit to remove those comments together if feel strongly and think it does not provide better understand about the design.",
       "parentUuid": "6cc7b72a_51b85ab2",
+      "range": {
+        "startLine": 268,
+        "startChar": 66,
+        "endLine": 268,
+        "endChar": 93
+      },
+      "revId": "1a60576f379dad107c196cb8c2302dd024359475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2331e0fb_d902a666",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsFactoryTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-29T06:43:33Z",
+      "side": 1,
+      "message": "In real case the VPNs were established due to different user,\nbut not different type of underlying network.\nThat\u0027s why I think this comment in this particular test case is not useful or maybe mislead people who try to understand the use case.\nThus I\u0027ll prefer to remove these in this test, or add the note that assume VPN2 is established by different user.",
+      "parentUuid": "99ba431b_0e5a10d8",
       "range": {
         "startLine": 268,
         "startChar": 66,
