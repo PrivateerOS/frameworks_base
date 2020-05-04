@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "27473d67_a493d899",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-05-04T15:56:00Z",
+      "side": 1,
+      "message": "Preferred network mode constants are hidden, and we are in the process of deprecating it.",
+      "range": {
+        "startLine": 242,
+        "startChar": 7,
+        "endLine": 242,
+        "endChar": 44
+      },
+      "revId": "15191902ae2267194d31004131ea17469027b4a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
