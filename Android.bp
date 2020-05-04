@@ -34,6 +34,40 @@ filegroup {
     path: "core/java",
 }
 
+filegroup {
+    name: "framework-implicit-sources",
+    srcs: [
+	":framework-appsearch-sources",
+	":framework-blobstore-sources",
+	":framework-jobscheduler-sources",
+	":updatable-media-srcs",
+	":framework-permission-sources",
+	":framework-sdkextensions-sources",
+	":framework-statsd-sources",
+	":framework-core-sources",
+	":framework-drm-sources",
+	":framework-graphics-nonupdatable-sources",
+	":framework-identity-sources",
+	":framework-keystore-sources",
+	":framework-graphics-srcs",
+	":framework-location-sources",
+	":framework-lowpan-sources",
+	":framework-media-sources",
+	":framework-mca-effect-sources",
+	":framework-mca-filterfw-sources",
+	":framework-mca-filterpacks-sources",
+	":framework-mms-sources",
+	":framework-opengl-sources",
+	":framework-tethering-srcs",
+	":framework-rs-sources",
+	":framework-sax-sources",
+	":framework-telecomm-sources",
+	":framework-telephony-sources",
+	":framework-wifi-updatable-sources",
+	"**/*.html",
+    ],
+}
+
 // These are subset of framework-core-sources that are needed by the
 // android.test.mock library. Ideally, the library should use public APIs only,
 // but unfortunately its API signature has some references to these private APIs.
@@ -51,6 +85,8 @@ filegroup {
         "core/java/android/content/res/Resources.java",
         "core/java/android/os/storage/VolumeInfo.java",
         "core/java/android/view/DisplayAdjustments.java",
+        "core/java/**/*.java",
+        "core/java/**/*.html",
     ],
     path: "core/java",
     visibility: ["//frameworks/base/test-mock"],
