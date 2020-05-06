@@ -984,11 +984,13 @@ public class KeyboardView extends View implements View.OnClickListener {
         }
 
         if (previewPopup.isShowing()) {
+            previewPopup.setClippingEnabled(false);
             previewPopup.update(mPopupPreviewX, mPopupPreviewY,
                     popupWidth, popupHeight);
         } else {
             previewPopup.setWidth(popupWidth);
             previewPopup.setHeight(popupHeight);
+            previewPopup.setClippingEnabled(false);
             previewPopup.showAtLocation(mPopupParent, Gravity.NO_GRAVITY,
                     mPopupPreviewX, mPopupPreviewY);
         }
