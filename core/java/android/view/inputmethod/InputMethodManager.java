@@ -1660,6 +1660,11 @@ public final class InputMethodManager {
         tba.fieldId = view.getId();
         InputConnection ic = view.onCreateInputConnection(tba);
         if (DEBUG) Log.v(TAG, "Starting input: tba=" + tba + " ic=" + ic);
+        if (ic == null) {
+            if (DEBUG) Log.v(TAG, "ABORT input: no input connection for current view");
+            closeCurrentInput();
+            return false;
+        }
 
         synchronized (mH) {
             // Now that we are locked again, validate that our state hasn't
