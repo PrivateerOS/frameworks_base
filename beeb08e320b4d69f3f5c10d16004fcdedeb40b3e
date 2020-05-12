@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7d5f935c_71fa9af4",
+        "filename": "media/java/android/mtp/MtpStorageManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1330244
+      },
+      "writtenOn": "2020-05-12T14:01:40Z",
+      "side": 1,
+      "message": "We already has getStorageId() API.\nIs it possible to leverage that?",
+      "revId": "beeb08e320b4d69f3f5c10d16004fcdedeb40b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2658f3c2_673dd480",
+        "filename": "media/java/android/mtp/MtpStorageManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1330244
+      },
+      "writtenOn": "2020-05-12T14:01:40Z",
+      "side": 1,
+      "message": "In the issue description, it occurs while on-device across-storage copy.\nThat supposed to go through beginCopyObject().\nThe fix here should be applied to on-device across-storage move.\nIs this misplaced or both operation having issues?\nif latter, there should also be a fix in beginCopyObject()?",
+      "revId": "beeb08e320b4d69f3f5c10d16004fcdedeb40b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
