@@ -118,7 +118,14 @@ public interface Parcelable {
      * by this Parcelable object instance.
      */
     public @ContentsFlags int describeContents();
-    
+
+    /** @hide
+     *  WARNING: isVintf() is only expected to be overridden by auto-generated code.
+     */
+    default boolean isVintf() {
+        return false;
+    }
+
     /**
      * Flatten this object in to a Parcel.
      * 
