@@ -22,6 +22,30 @@
       "revId": "ad5ec33752fb6e2bb5c6048b98f54abb83cbbb1b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ef026658_6d1e9c04",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-14T20:56:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ffdb9f2c_bec46651",
+      "range": {
+        "startLine": 168,
+        "startChar": 14,
+        "endLine": 168,
+        "endChar": 29
+      },
+      "revId": "ad5ec33752fb6e2bb5c6048b98f54abb83cbbb1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

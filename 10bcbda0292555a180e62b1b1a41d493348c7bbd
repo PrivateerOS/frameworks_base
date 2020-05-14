@@ -134,6 +134,30 @@
     },
     {
       "key": {
+        "uuid": "ddfa6d79_71618eb3",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-14T20:56:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d57efb35_c42b6880",
+      "range": {
+        "startLine": 173,
+        "startChar": 53,
+        "endLine": 173,
+        "endChar": 54
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "db3e54e4_c2a57767",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
         "patchSetId": 5
@@ -180,6 +204,54 @@
     },
     {
       "key": {
+        "uuid": "c19e341a_3bb22743",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-14T20:56:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fb1b0117_08e7afb2",
+      "range": {
+        "startLine": 201,
+        "startChar": 21,
+        "endLine": 201,
+        "endChar": 35
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2106e546_58d876b7",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-14T20:56:00Z",
+      "side": 1,
+      "message": "Since it\u0027s a private function how do you want this to be tested? Just test the contructor and grab the message from NetlinkSocket?",
+      "parentUuid": "db3e54e4_c2a57767",
+      "range": {
+        "startLine": 201,
+        "startChar": 17,
+        "endLine": 201,
+        "endChar": 35
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0f5ef189_4e3a5287",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
         "patchSetId": 5
@@ -203,6 +275,30 @@
     },
     {
       "key": {
+        "uuid": "18842b8d_3e1b49c9",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-14T20:56:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0f5ef189_4e3a5287",
+      "range": {
+        "startLine": 206,
+        "startChar": 19,
+        "endLine": 206,
+        "endChar": 26
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3d76447b_664cb6f4",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
         "patchSetId": 5
@@ -223,6 +319,30 @@
       "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a17154ba_b9563a8f",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-14T20:56:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3d76447b_664cb6f4",
+      "range": {
+        "startLine": 213,
+        "startChar": 71,
+        "endLine": 213,
+        "endChar": 72
+      },
+      "revId": "10bcbda0292555a180e62b1b1a41d493348c7bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
