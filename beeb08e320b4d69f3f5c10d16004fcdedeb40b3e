@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2e1c7c65_7f9c4fde",
+        "filename": "media/java/android/mtp/MtpStorageManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1472644
+      },
+      "writtenOn": "2020-05-18T09:21:45Z",
+      "side": 1,
+      "message": "we can use getStorageId() API to judge if need to update the mStorage member in MtpObject obj.\nbecause mStorage is private, to get it we need to add the API.",
+      "parentUuid": "7d5f935c_71fa9af4",
+      "revId": "beeb08e320b4d69f3f5c10d16004fcdedeb40b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2658f3c2_673dd480",
         "filename": "media/java/android/mtp/MtpStorageManager.java",
         "patchSetId": 2
@@ -33,6 +51,24 @@
       "revId": "beeb08e320b4d69f3f5c10d16004fcdedeb40b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "64f7d8c2_a61b2bc6",
+        "filename": "media/java/android/mtp/MtpStorageManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1472644
+      },
+      "writtenOn": "2020-05-18T09:21:45Z",
+      "side": 1,
+      "message": "Yes, you are right.\nI\u0027ve updated the CL, in the CL I modified setParent() instead of beginCopyObject(), beginMoveObject() and so on. what\u0027s your opinion about it?",
+      "parentUuid": "2658f3c2_673dd480",
+      "revId": "beeb08e320b4d69f3f5c10d16004fcdedeb40b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
