@@ -22,13 +22,12 @@ apex {
     binaries: [ "derive_sdk" ],
     prebuilts: [ "cur_sdkinfo" ],
     manifest: "manifest.json",
-    min_sdk_version: "current",
 }
 
 apex_defaults {
     name: "com.android.sdkext-defaults",
     updatable: true,
-    min_sdk_version: "R",
+    min_sdk_version: "30",
     java_libs: [ "framework-sdkextensions" ],
     prebuilts: [
         "derive_sdk.rc",
