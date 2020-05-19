@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "48908183_f19337a4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 9
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-19T02:47:31Z",
+      "side": 1,
+      "message": "IIUC you accidentally revert your commit messsage to previous version?",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 25
+      },
+      "revId": "78d6ec6c386d129a4f3d740b4717de97fbe153ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a8fe1178_5d36a82c",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-19T02:47:31Z",
+      "side": 1,
+      "message": "nit: @NonNull?",
+      "range": {
+        "startLine": 206,
+        "startChar": 36,
+        "endLine": 206,
+        "endChar": 48
+      },
+      "revId": "78d6ec6c386d129a4f3d740b4717de97fbe153ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a9ea24d4_8b11434c",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-19T02:47:31Z",
+      "side": 1,
+      "message": "It looks error-prone to me if the caller input incorrect length.\nIs there any exception will be thrown \nif the length is too long/too short/invalid?\nAlternatively could we decide the length by other parameters?\nIf yes then we don\u0027t need to pass length.",
+      "range": {
+        "startLine": 206,
+        "startChar": 61,
+        "endLine": 206,
+        "endChar": 67
+      },
+      "revId": "78d6ec6c386d129a4f3d740b4717de97fbe153ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8beda4b9_4249e238",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-19T02:47:31Z",
+      "side": 1,
+      "message": "nit: final?",
+      "range": {
+        "startLine": 207,
+        "startChar": 8,
+        "endLine": 207,
+        "endChar": 12
+      },
+      "revId": "78d6ec6c386d129a4f3d740b4717de97fbe153ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
