@@ -22,6 +22,30 @@
       "revId": "4fdb803b0b88d6749f5d95499da871304a4e9c5b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "30d1aae1_711a9aa6",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 703,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-05-19T06:43:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea0b11d4_0ab80637",
+      "range": {
+        "startLine": 703,
+        "startChar": 34,
+        "endLine": 703,
+        "endChar": 58
+      },
+      "revId": "4fdb803b0b88d6749f5d95499da871304a4e9c5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
