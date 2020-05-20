@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1914994a_f20e5b52",
+        "filename": "packages/Tethering/jni/android_net_util_TetheringUtils.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-20T01:14:45Z",
+      "side": 1,
+      "message": "setupIcmpFilter can be directly used if that\u0027s better",
+      "range": {
+        "startLine": 66,
+        "startChar": 12,
+        "endLine": 66,
+        "endChar": 42
+      },
+      "revId": "8a96bb4d531c5f8ff0face2ea261fa5fd66a0de3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b799881f_7033125b",
+        "filename": "packages/Tethering/jni/android_net_util_TetheringUtils.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-20T01:14:45Z",
+      "side": 1,
+      "message": "can be removed",
+      "range": {
+        "startLine": 67,
+        "startChar": 13,
+        "endLine": 67,
+        "endChar": 20
+      },
+      "revId": "8a96bb4d531c5f8ff0face2ea261fa5fd66a0de3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "31d6722a_786f3317",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-20T01:14:45Z",
+      "side": 1,
+      "message": "Can directly use type numbers 135 and 136 for NS/NA",
+      "range": {
+        "startLine": 78,
+        "startChar": 16,
+        "endLine": 78,
+        "endChar": 27
+      },
+      "revId": "8a96bb4d531c5f8ff0face2ea261fa5fd66a0de3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "53ce02e5_1868d39f",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-20T01:14:45Z",
+      "side": 1,
+      "message": "setSendIface() and setListenIface() might be better. Could directly be called from DadProxy",
+      "range": {
+        "startLine": 103,
+        "startChar": 16,
+        "endLine": 103,
+        "endChar": 32
+      },
+      "revId": "8a96bb4d531c5f8ff0face2ea261fa5fd66a0de3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "38f3a707_b5428ef3",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-20T01:14:45Z",
+      "side": 1,
+      "message": "temp log",
+      "range": {
+        "startLine": 104,
+        "startChar": 8,
+        "endLine": 104,
+        "endChar": 109
+      },
+      "revId": "8a96bb4d531c5f8ff0face2ea261fa5fd66a0de3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
