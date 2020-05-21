@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "e1ac83a6_2fe82f15",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2020-05-21T03:11:30Z",
+      "side": 1,
+      "message": "I don\u0027t understand why there\u0027s both h1 and h2 (instead of a single one bound to all 3 groups).\n\nThis would seem to result in stuff being out of order, which is weird.\n(because you can read an update from h2 before you read the new from h1)\n\nWhy is the dump on h1 not on h2?  Could we add a comment explaining things.",
+      "range": {
+        "startLine": 176,
+        "startChar": 0,
+        "endLine": 176,
+        "endChar": 58
+      },
+      "revId": "ebdb52cf02c346ac1f60784d992db6ff7f497bdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "509fd8c5_3f0df088",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/OffloadHardwareInterfaceTest.java",
         "patchSetId": 10
