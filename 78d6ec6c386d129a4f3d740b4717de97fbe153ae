@@ -71,6 +71,30 @@
     },
     {
       "key": {
+        "uuid": "083c0b3b_2ab5ccb1",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-22T16:22:25Z",
+      "side": 1,
+      "message": "can be hardcoded since it is the size of StructNlMsgHdr",
+      "parentUuid": "a9ea24d4_8b11434c",
+      "range": {
+        "startLine": 206,
+        "startChar": 61,
+        "endLine": 206,
+        "endChar": 67
+      },
+      "revId": "78d6ec6c386d129a4f3d740b4717de97fbe153ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8beda4b9_4249e238",
         "filename": "packages/Tethering/src/com/android/networkstack/tethering/OffloadHardwareInterface.java",
         "patchSetId": 9
@@ -91,6 +115,30 @@
       "revId": "78d6ec6c386d129a4f3d740b4717de97fbe153ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5d884d8_61ef27fe",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/OffloadHardwareInterface.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-22T16:22:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8beda4b9_4249e238",
+      "range": {
+        "startLine": 207,
+        "startChar": 8,
+        "endLine": 207,
+        "endChar": 12
+      },
+      "revId": "78d6ec6c386d129a4f3d740b4717de97fbe153ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

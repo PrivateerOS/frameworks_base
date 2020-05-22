@@ -22,6 +22,30 @@
       "revId": "e5c2fd5da7ce6a9b740760ce84363d79c202bee5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cb5553cb_eb7dc128",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/OffloadHardwareInterfaceTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-05-22T16:22:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "18f93115_fde7b2d2",
+      "range": {
+        "startLine": 222,
+        "startChar": 23,
+        "endLine": 222,
+        "endChar": 35
+      },
+      "revId": "e5c2fd5da7ce6a9b740760ce84363d79c202bee5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
