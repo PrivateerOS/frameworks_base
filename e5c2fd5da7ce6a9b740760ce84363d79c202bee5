@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "18f93115_fde7b2d2",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/OffloadHardwareInterfaceTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-22T02:17:18Z",
+      "side": 1,
+      "message": "nit: this is local variable, so it should be writeSocket.",
+      "range": {
+        "startLine": 222,
+        "startChar": 23,
+        "endLine": 222,
+        "endChar": 35
+      },
+      "revId": "e5c2fd5da7ce6a9b740760ce84363d79c202bee5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
