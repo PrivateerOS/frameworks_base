@@ -669,6 +669,9 @@ public class IpServer extends StateMachine {
             // It is unclear whether the Bluetooth or USB stacks will manage their own
             // state.
             setIfaceUp = null;
+        } else if (mInterfaceType == TetheringManager.TETHERING_ETHERNET && !enabled) {
+            // Let Ethernet manage interface down
+            setIfaceUp = null;
         } else {
             setIfaceUp = enabled;
         }
