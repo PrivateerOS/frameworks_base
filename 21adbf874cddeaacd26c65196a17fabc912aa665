@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a115b402_391093a4",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 716,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-05-26T13:29:10Z",
+      "side": 1,
+      "message": "Now that you have a test for externally visible behavior, this code here should be removed. It probably provides negative value by enforcing a specific organization of the code and a specific behavior of an implementation detail.",
+      "range": {
+        "startLine": 700,
+        "startChar": 4,
+        "endLine": 716,
+        "endChar": 5
+      },
+      "revId": "21adbf874cddeaacd26c65196a17fabc912aa665",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
