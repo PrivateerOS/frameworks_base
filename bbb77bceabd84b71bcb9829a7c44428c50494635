@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1109275b_948bc65c",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1199,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2020-05-27T23:00:57Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "95ea6135_70707e57",
+      "range": {
+        "startLine": 1199,
+        "startChar": 69,
+        "endLine": 1199,
+        "endChar": 71
+      },
+      "revId": "bbb77bceabd84b71bcb9829a7c44428c50494635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d51cccd2_6c596c4a",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 4
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "7a2d1c51_fc5c639a",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1203,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2020-05-27T23:00:57Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d51cccd2_6c596c4a",
+      "range": {
+        "startLine": 1203,
+        "startChar": 26,
+        "endLine": 1203,
+        "endChar": 28
+      },
+      "revId": "bbb77bceabd84b71bcb9829a7c44428c50494635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c7371c5e_f86ff9a5",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 4
@@ -68,6 +116,30 @@
       "revId": "bbb77bceabd84b71bcb9829a7c44428c50494635",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7454ee33_2838b373",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1206,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2020-05-27T23:00:57Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "c7371c5e_f86ff9a5",
+      "range": {
+        "startLine": 1205,
+        "startChar": 81,
+        "endLine": 1206,
+        "endChar": 51
+      },
+      "revId": "bbb77bceabd84b71bcb9829a7c44428c50494635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
