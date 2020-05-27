@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d8578dc8_051d70cb",
+        "filename": "media/java/android/mtp/MtpStorageManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1330244
+      },
+      "writtenOn": "2020-05-27T14:24:44Z",
+      "side": 1,
+      "message": "This should be object Id, and it would be different from StorageId if it\u0027s not root directory.\nCould you check it for sub-directory case?",
+      "range": {
+        "startLine": 233,
+        "startChar": 16,
+        "endLine": 233,
+        "endChar": 19
+      },
+      "revId": "f03ae6334232172c2c05e9c545eff3a9aaa2bc11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
