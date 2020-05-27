@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b560e278_a4e74f20",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1317,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-05-27T15:32:48Z",
+      "side": 1,
+      "message": "It\u0027s pretty clear to me that this is true for ingress, because the packet hits TC before ip6tables, and TC redirects the translated packet to the stacked interface before ip6tables sees it.\n\nIs it true for egress as well? Why? Is it just because bpf_redirect basically just transmits the packet as is, bypassing iptables on the redirected interface?",
+      "range": {
+        "startLine": 1317,
+        "startChar": 53,
+        "endLine": 1317,
+        "endChar": 87
+      },
+      "revId": "ebb43c782a6f1278bae27f33de4fb216f6200650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2ac5d1fb_bcebb0cc",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1320,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-05-27T15:32:48Z",
+      "side": 1,
+      "message": "all packets bound for the clat IPv6 address in",
+      "range": {
+        "startLine": 1320,
+        "startChar": 52,
+        "endLine": 1320,
+        "endChar": 54
+      },
+      "revId": "ebb43c782a6f1278bae27f33de4fb216f6200650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ff8a35cf_f299dd68",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1321,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-05-27T15:32:48Z",
+      "side": 1,
+      "message": "non-offloaded packets on",
+      "range": {
+        "startLine": 1321,
+        "startChar": 32,
+        "endLine": 1321,
+        "endChar": 34
+      },
+      "revId": "ebb43c782a6f1278bae27f33de4fb216f6200650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
