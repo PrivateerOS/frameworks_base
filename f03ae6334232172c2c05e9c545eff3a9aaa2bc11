@@ -22,6 +22,30 @@
       "revId": "f03ae6334232172c2c05e9c545eff3a9aaa2bc11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0931be68_24d67596",
+        "filename": "media/java/android/mtp/MtpStorageManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1472644
+      },
+      "writtenOn": "2020-05-28T07:30:06Z",
+      "side": 1,
+      "message": "thank you for correcting me, I\u0027ve confused storageid and objectid",
+      "parentUuid": "d8578dc8_051d70cb",
+      "range": {
+        "startLine": 233,
+        "startChar": 16,
+        "endLine": 233,
+        "endChar": 19
+      },
+      "revId": "f03ae6334232172c2c05e9c545eff3a9aaa2bc11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
