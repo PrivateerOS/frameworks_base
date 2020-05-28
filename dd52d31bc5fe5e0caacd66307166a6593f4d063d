@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8a3a4f0b_ab07ede2",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-28T09:36:20Z",
+      "side": 1,
+      "message": "redundant line?",
+      "revId": "dd52d31bc5fe5e0caacd66307166a6593f4d063d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6854786e_f01b5da8",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 454,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-28T09:36:20Z",
+      "side": 1,
+      "message": "Does someone in contentObserver wait for onChange to finish?\nIf so querying from here might be dangerous.\nAlso it looks like to me the boolean is not used here but only passed to handler thead.\nMaybe just query that in handler thread?",
+      "range": {
+        "startLine": 454,
+        "startChar": 46,
+        "endLine": 454,
+        "endChar": 70
+      },
+      "revId": "dd52d31bc5fe5e0caacd66307166a6593f4d063d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f5e4446_dbeef2e1",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 455,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-28T09:36:20Z",
+      "side": 1,
+      "message": "It looks strange to me that the settingsObserver looks like a general purpose tool, but\nwe hard-coded this message here. IIUC it should be either\n 1. general purpose for all uri and message.\n 2. dedicated for this uri and message.\n\nPersonally I\u0027ll prefer 1 if this class will be long, and 2 if this can be implemented shortly in lambda, such as https://osscs.corp.google.com/android/platform/superproject/+/master:development/samples/ApiDemos/src/com/example/android/apis/content/MediaContentObserver.java;l\u003d46?q\u003d%22new%20ContentObserver%22\u0026ss\u003dandroid%2Fplatform%2Fsuperproject\n\nIIUC this could be short since register/unregister are not really necessary?",
+      "range": {
+        "startLine": 455,
+        "startChar": 35,
+        "endLine": 455,
+        "endChar": 61
+      },
+      "revId": "dd52d31bc5fe5e0caacd66307166a6593f4d063d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96f185d4_2c5212c5",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-28T09:36:20Z",
+      "side": 1,
+      "message": "to prevent any race IIUC this needs to move to systemReady, after we get initial value.\nOtherwise we might get start() called twice if unlucky.",
+      "range": {
+        "startLine": 489,
+        "startChar": 8,
+        "endLine": 489,
+        "endChar": 35
+      },
+      "revId": "dd52d31bc5fe5e0caacd66307166a6593f4d063d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4c7b13a6_a9ae2847",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 534,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-28T09:36:20Z",
+      "side": 1,
+      "message": "IIUC this is unused.",
+      "range": {
+        "startLine": 534,
+        "startChar": 16,
+        "endLine": 534,
+        "endChar": 42
+      },
+      "revId": "dd52d31bc5fe5e0caacd66307166a6593f4d063d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eff6f679_0d78d6f3",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 596,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-28T09:36:20Z",
+      "side": 1,
+      "message": "question: are you implying settings observer won\u0027t fire its initial state when boot up?",
+      "range": {
+        "startLine": 594,
+        "startChar": 8,
+        "endLine": 596,
+        "endChar": 9
+      },
+      "revId": "dd52d31bc5fe5e0caacd66307166a6593f4d063d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "11fb0abd_e3bf28f3",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 621,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-28T09:36:20Z",
+      "side": 1,
+      "message": "does this unregister all if we have multiple registrations?\nIf yes, maybe rename to unregisterAll",
+      "range": {
+        "startLine": 621,
+        "startChar": 26,
+        "endLine": 621,
+        "endChar": 36
+      },
+      "revId": "dd52d31bc5fe5e0caacd66307166a6593f4d063d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
