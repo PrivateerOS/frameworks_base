@@ -1,0 +1,228 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "47a118f4_86b19207",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-29T11:30:12Z",
+      "side": 1,
+      "message": "@NonNull?",
+      "range": {
+        "startLine": 489,
+        "startChar": 15,
+        "endLine": 489,
+        "endChar": 30
+      },
+      "revId": "41d77151cc561447cad6288be14c6d949320f44b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "966896e8_eb9188d9",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-29T11:30:12Z",
+      "side": 1,
+      "message": "It is strange to me that it says make a general purpose content observer, but in the code the object is dedicated to MSG_COMBINE_SUBTYPE_CHANGE\nMaybe check uri before sending message?\nSo if there is another use case needs to use this object in future.\nIt could simply add a switch case.",
+      "range": {
+        "startLine": 489,
+        "startChar": 31,
+        "endLine": 489,
+        "endChar": 50
+      },
+      "revId": "41d77151cc561447cad6288be14c6d949320f44b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "84ec0871_0b8a152e",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-29T11:30:12Z",
+      "side": 1,
+      "message": "@NonNull?",
+      "range": {
+        "startLine": 489,
+        "startChar": 51,
+        "endLine": 489,
+        "endChar": 58
+      },
+      "revId": "41d77151cc561447cad6288be14c6d949320f44b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4fbd0d8e_c638a8f9",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-29T11:30:12Z",
+      "side": 1,
+      "message": "what is this?\nmaybe add /* \u003cvariable name\u003e */ ?",
+      "range": {
+        "startLine": 490,
+        "startChar": 39,
+        "endLine": 490,
+        "endChar": 43
+      },
+      "revId": "41d77151cc561447cad6288be14c6d949320f44b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a205f43c_dee2a513",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-29T11:30:12Z",
+      "side": 1,
+      "message": "IIUC this is not accurate since this can only be verified if the settings is false.\nMaybe want to describe that?",
+      "range": {
+        "startLine": 219,
+        "startChar": 8,
+        "endLine": 219,
+        "endChar": 78
+      },
+      "revId": "41d77151cc561447cad6288be14c6d949320f44b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c5c036ae_b6760b77",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-29T11:30:12Z",
+      "side": 1,
+      "message": "question: why reset?",
+      "range": {
+        "startLine": 221,
+        "startChar": 8,
+        "endLine": 221,
+        "endChar": 49
+      },
+      "revId": "41d77151cc561447cad6288be14c6d949320f44b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2d8ab6d3_3db8bfa6",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1211,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-29T11:30:12Z",
+      "side": 1,
+      "message": "Rat?",
+      "range": {
+        "startLine": 1211,
+        "startChar": 35,
+        "endLine": 1211,
+        "endChar": 42
+      },
+      "revId": "41d77151cc561447cad6288be14c6d949320f44b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "384c22fd_f4cf1bfc",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1238,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-29T11:30:12Z",
+      "side": 1,
+      "message": "IIUC this does not only stop monitoring, but also changes how NetworkStatsService records data?",
+      "range": {
+        "startLine": 1238,
+        "startChar": 11,
+        "endLine": 1238,
+        "endChar": 59
+      },
+      "revId": "41d77151cc561447cad6288be14c6d949320f44b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5eb7d9b0_c8cabefa",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1242,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-29T11:30:12Z",
+      "side": 1,
+      "message": "IIUC this can be refactored to a function.\nmaybe setCombineSubtypeEnabled(boolean enabled)?",
+      "range": {
+        "startLine": 1239,
+        "startChar": 8,
+        "endLine": 1242,
+        "endChar": 22
+      },
+      "revId": "41d77151cc561447cad6288be14c6d949320f44b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5856a212_e2f0b0d3",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1243,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-29T11:30:12Z",
+      "side": 1,
+      "message": "do we need to fake delegates receive callback when stopping?",
+      "revId": "41d77151cc561447cad6288be14c6d949320f44b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

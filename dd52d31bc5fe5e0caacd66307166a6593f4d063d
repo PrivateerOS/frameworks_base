@@ -272,6 +272,30 @@
     },
     {
       "key": {
+        "uuid": "5a60f29a_677db2dc",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 596,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-29T11:30:12Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "5b465bef_5836b474",
+      "range": {
+        "startLine": 594,
+        "startChar": 8,
+        "endLine": 596,
+        "endChar": 9
+      },
+      "revId": "dd52d31bc5fe5e0caacd66307166a6593f4d063d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "11fb0abd_e3bf28f3",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 3
