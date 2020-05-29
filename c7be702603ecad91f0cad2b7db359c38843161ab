@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e3b9923a_be5e4ce6",
+        "filename": "media/java/android/mtp/MtpStorageManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1330244
+      },
+      "writtenOn": "2020-05-29T14:30:43Z",
+      "side": 1,
+      "message": "getStorageId() will recursively get the root Id through parent.\nI\u0027m afraid this comparative judgement right after parent assignment (mParent \u003d parent) may always fall into false condition.\n(i.e. now they have same parent thus would probably get the same StorageId)\nCould you confirm that?",
+      "range": {
+        "startLine": 233,
+        "startChar": 21,
+        "endLine": 233,
+        "endChar": 33
+      },
+      "revId": "c7be702603ecad91f0cad2b7db359c38843161ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
