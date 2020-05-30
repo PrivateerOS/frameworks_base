@@ -22,6 +22,30 @@
       "revId": "c7be702603ecad91f0cad2b7db359c38843161ab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2d5a901c_df6c89dd",
+        "filename": "media/java/android/mtp/MtpStorageManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1472644
+      },
+      "writtenOn": "2020-05-30T06:47:51Z",
+      "side": 1,
+      "message": "I think you\u0027re right. I should have done the judgement before parent assignment.",
+      "parentUuid": "e3b9923a_be5e4ce6",
+      "range": {
+        "startLine": 233,
+        "startChar": 21,
+        "endLine": 233,
+        "endChar": 33
+      },
+      "revId": "c7be702603ecad91f0cad2b7db359c38843161ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
