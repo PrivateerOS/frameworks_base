@@ -1,0 +1,326 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c2cb21e6_8eeae62c",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "nit: final?",
+      "range": {
+        "startLine": 401,
+        "startChar": 20,
+        "endLine": 401,
+        "endChar": 27
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2433019c_f50af090",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "question: what is the purpose of this argument.\nDo we need to pass the handler?",
+      "range": {
+        "startLine": 490,
+        "startChar": 39,
+        "endLine": 490,
+        "endChar": 43
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b7ab521_447a0282",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "@NonNull? also for the return value.",
+      "range": {
+        "startLine": 491,
+        "startChar": 35,
+        "endLine": 491,
+        "endChar": 41
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e247b722_ae8c2ad4",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "@NonNull?",
+      "range": {
+        "startLine": 496,
+        "startChar": 57,
+        "endLine": 496,
+        "endChar": 60
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "313373a7_24bed564",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "Can this be\n   return mContentObserver \u003d super.makeContentObserver(handler);\n?",
+      "range": {
+        "startLine": 252,
+        "startChar": 0,
+        "endLine": 255,
+        "endChar": 32
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e215663_7b9bf008",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1215,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "Is it better if we call forcePollAndWaitForIdle?",
+      "range": {
+        "startLine": 1215,
+        "startChar": 8,
+        "endLine": 1215,
+        "endChar": 19
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0bcbb439_a5923c41",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1220,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "this section does not make traffic?",
+      "range": {
+        "startLine": 1220,
+        "startChar": 34,
+        "endLine": 1220,
+        "endChar": 52
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "23a96c00_5dea3f0c",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1227,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "this should be comment for l.1231?",
+      "range": {
+        "startLine": 1227,
+        "startChar": 11,
+        "endLine": 1227,
+        "endChar": 35
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e7cd875_7ed4f61b",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1242,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "1. maybe add \", while template with unknown rat type gets nothing.\"?\n\n2. maybe also verify template with NETWORK_TYPE_ALL gets all data?",
+      "range": {
+        "startLine": 1242,
+        "startChar": 41,
+        "endLine": 1242,
+        "endChar": 42
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "222e4eee_1d7c45b1",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1248,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "This implies the monitoring is started at the begining of test.\nMaybe add comments to say that, or explicitly calls setCombineSubtypeEnabled(false)",
+      "range": {
+        "startLine": 1248,
+        "startChar": 8,
+        "endLine": 1248,
+        "endChar": 39
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bfa50090_f2320aa4",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1253,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "IIUC you should not call this.\nThe key of the test is when the flag is enabled, all data will be recoreded with NETWORK_TYPE_UNKNOWN no matter what rat type is.",
+      "range": {
+        "startLine": 1253,
+        "startChar": 8,
+        "endLine": 1253,
+        "endChar": 78
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6a523e6f_dfd047d8",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1259,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "Not sure why there are 2 records with the same key, and none of them equals previous stats.",
+      "range": {
+        "startLine": 1256,
+        "startChar": 16,
+        "endLine": 1259,
+        "endChar": 49
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db922633_9b68ca35",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1264,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "unknown?",
+      "range": {
+        "startLine": 1264,
+        "startChar": 49,
+        "endLine": 1264,
+        "endChar": 57
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "82272b87_7cbaefe4",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1274,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T10:17:59Z",
+      "side": 1,
+      "message": "Maybe don\u0027t call this.",
+      "range": {
+        "startLine": 1274,
+        "startChar": 8,
+        "endLine": 1274,
+        "endChar": 75
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
