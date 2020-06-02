@@ -105,6 +105,24 @@
       "revId": "beeb08e320b4d69f3f5c10d16004fcdedeb40b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc710f62_37e93210",
+        "filename": "media/java/android/mtp/MtpStorageManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1330244
+      },
+      "writtenOn": "2020-06-02T06:11:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "64fd4824_601a1bf4",
+      "revId": "beeb08e320b4d69f3f5c10d16004fcdedeb40b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
