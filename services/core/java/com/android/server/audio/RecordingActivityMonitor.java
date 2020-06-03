@@ -419,12 +419,17 @@ public final class RecordingActivityMonitor implements AudioSystem.AudioRecordin
                         // A recorder tracked by AudioServer has to be removed now so it
                         // does not leak. It will be re-registered if recording starts again.
                         mRecordStates.remove(stateIndex);
+                    } else {
+                        state.release();
+                        mRecordStates.remove(stateIndex);
                     }
                     break;
                 case AudioManager.RECORD_CONFIG_EVENT_RELEASE:
                     configChanged = state.isActiveConfiguration();
                     state.release();
-                    mRecordStates.remove(stateIndex);
+                    if(stateIndex != -1) {
+                        mRecordStates.remove(stateIndex);
+                    }
                     break;
                 default:
                     Log.e(TAG, String.format("Unknown event %d for riid %d / portid %d",
