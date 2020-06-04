@@ -46,6 +46,30 @@
       "revId": "9a00708bdd8cea87e31637d6960495754b3b6cd7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6b348eb7_05b61bc5",
+        "filename": "identity/java/android/security/identity/IdentityCredential.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1043663
+      },
+      "writtenOn": "2020-06-04T19:30:35Z",
+      "side": 1,
+      "message": "Okay.  So it\u0027s COSE_Key\u0027s representation.  Might want to clarify that, because the byte representation of DER uncompressed includes an extra 0x04 prefix.",
+      "parentUuid": "a056b277_5b8ec4a4",
+      "range": {
+        "startLine": 173,
+        "startChar": 7,
+        "endLine": 173,
+        "endChar": 49
+      },
+      "revId": "9a00708bdd8cea87e31637d6960495754b3b6cd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
