@@ -22,6 +22,30 @@
       "revId": "9a00708bdd8cea87e31637d6960495754b3b6cd7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a056b277_5b8ec4a4",
+        "filename": "identity/java/android/security/identity/IdentityCredential.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-06-04T15:05:04Z",
+      "side": 1,
+      "message": "Section 9.2.1.4 Mechanism says:\n\u003e The mDL and mDL Reader ephemeral keys are encoded in COSE_Key structures according to\n\u003e as defined in RFC 8152. The uncompressed form shall be used, except for transfer in\n\u003e the Device Engagement structure, where both the uncompressed and the compressed form\n\u003e may be used.\n\nSo the standard says that either uncompressed or compressed form is fine. But in this case, remember that we\u0027re looking for the mDL\u0027s ephemeral public key so the mDL actually gets to choose whether to use uncompressed or compressed form. In this case the mDL will always choose uncompressed form because, well, our APIs wouldn\u0027t work for the mDL otherwise.\n\nThe fact that it\u0027s COSE_Key or DER encoding doesn\u0027t matter - both encodings can use compressed form (encode all of X but only the sign of Y) or uncompressed form (encode both all of X and Y).",
+      "parentUuid": "44268ea0_42a8b89f",
+      "range": {
+        "startLine": 173,
+        "startChar": 7,
+        "endLine": 173,
+        "endChar": 49
+      },
+      "revId": "9a00708bdd8cea87e31637d6960495754b3b6cd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
