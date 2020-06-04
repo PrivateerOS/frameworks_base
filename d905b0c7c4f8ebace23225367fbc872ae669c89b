@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ea70cd67_32a6ee3b",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6519,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2020-06-04T07:25:57Z",
+      "side": 1,
+      "message": "CLA for ENVELOPE command shall be \u002780\u0027 according to the clause 10.1.2 Coding of Instruction Byte in ETSI TS 102 221.",
+      "range": {
+        "startLine": 6519,
+        "startChar": 22,
+        "endLine": 6519,
+        "endChar": 30
+      },
+      "revId": "d905b0c7c4f8ebace23225367fbc872ae669c89b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
