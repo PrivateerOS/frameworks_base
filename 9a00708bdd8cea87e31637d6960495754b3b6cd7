@@ -70,6 +70,30 @@
       "revId": "9a00708bdd8cea87e31637d6960495754b3b6cd7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f739723_5f97e8d6",
+        "filename": "identity/java/android/security/identity/IdentityCredential.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2020-06-04T19:43:41Z",
+      "side": 1,
+      "message": "Not sure what to clarify... all we\u0027re saying is that the 32 bytes comprising X must appear somewhere in the SessionTranscript and ditto for the 32 bytes comprising Y. This will be true both if DER or COSE_Key is used. Or for that matter, any kind of representation as long as said representation includes the coordinates without trying to compress them. So I think we\u0027re good.",
+      "parentUuid": "6b348eb7_05b61bc5",
+      "range": {
+        "startLine": 173,
+        "startChar": 7,
+        "endLine": 173,
+        "endChar": 49
+      },
+      "revId": "9a00708bdd8cea87e31637d6960495754b3b6cd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
