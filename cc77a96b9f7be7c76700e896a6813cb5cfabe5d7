@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3494999b_ed833d0d",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-05T11:10:14Z",
+      "side": 1,
+      "message": "nit: \n@NonNull?\nstatic?",
+      "range": {
+        "startLine": 492,
+        "startChar": 24,
+        "endLine": 492,
+        "endChar": 27
+      },
+      "revId": "cc77a96b9f7be7c76700e896a6813cb5cfabe5d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e6ad3819_dbfcde77",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1218,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-05T11:10:14Z",
+      "side": 1,
+      "message": "nit: maybe add comment for people who don\u0027t know what is template unknown and template all?",
+      "range": {
+        "startLine": 1218,
+        "startChar": 56,
+        "endLine": 1218,
+        "endChar": 57
+      },
+      "revId": "cc77a96b9f7be7c76700e896a6813cb5cfabe5d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93d31bcc_ac1aff36",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1231,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-05T11:10:14Z",
+      "side": 1,
+      "message": "1. IIUC in this section we did not verify anything.\n2. The reason for that would be we disable this flag by default I think?\nMaybe move this to l.1244 and merge with that one?\ne.g.\n// Since CombineSubtypeEnabled is false by default in unit test, the generated traffic will be split by RAT type. Verify 3G templates gets stats, while template with unknown rat type gets nothing, and template with NETWORK_TYPE_ALL gets all stats.",
+      "range": {
+        "startLine": 1230,
+        "startChar": 7,
+        "endLine": 1231,
+        "endChar": 30
+      },
+      "revId": "cc77a96b9f7be7c76700e896a6813cb5cfabe5d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "57104b5a_3b3f6586",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1257,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-05T11:10:14Z",
+      "side": 1,
+      "message": "1. will?\n2. nit: maybe describe why we called this?",
+      "range": {
+        "startLine": 1257,
+        "startChar": 11,
+        "endLine": 1257,
+        "endChar": 17
+      },
+      "revId": "cc77a96b9f7be7c76700e896a6813cb5cfabe5d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e9247101_cf16bc38",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1271,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-05T11:10:14Z",
+      "side": 1,
+      "message": "maybe just 16L + 35L?\nIIUC templateAll always sees all, and doesn\u0027t really care about 12L -\u003e 16L?",
+      "range": {
+        "startLine": 1271,
+        "startChar": 45,
+        "endLine": 1271,
+        "endChar": 53
+      },
+      "revId": "cc77a96b9f7be7c76700e896a6813cb5cfabe5d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f5ebdf60_4cef9d76",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1296,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-05T11:10:14Z",
+      "side": 1,
+      "message": "IIUC this is not easy to understand, maybe just 2 values related to this section.\nAlternatively you can add comments to describe how this is calculated.\nBut if we can keep this easy to understand, I don\u0027t think we need comments.",
+      "range": {
+        "startLine": 1291,
+        "startChar": 8,
+        "endLine": 1296,
+        "endChar": 59
+      },
+      "revId": "cc77a96b9f7be7c76700e896a6813cb5cfabe5d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

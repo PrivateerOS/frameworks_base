@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "758fa702_5690aa94",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-05T11:10:14Z",
+      "side": 1,
+      "message": "Not clear what is \"this thread\".\nIIUC it is the thread calls onChange.\nhttps://source.corp.google.com/aosp-master/frameworks/base/core/java/android/database/ContentObserver.java;l\u003d198?q\u003dContentObserver\u0026sq\u003dpackage:aosp-master\n\nIs it better if we give handler parameter to ensure it will be always processed by handler thread? \nIf so, do we still need to post another message if we can directly handle this on handler thread?",
+      "parentUuid": "f2cfa501_3dd987fe",
+      "range": {
+        "startLine": 490,
+        "startChar": 39,
+        "endLine": 490,
+        "endChar": 43
+      },
+      "revId": "dcb316d0bff5f2fcf9c9b1f24520dd12edb16bfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0b7ab521_447a0282",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 5
