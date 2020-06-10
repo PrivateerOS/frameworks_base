@@ -16,6 +16,24 @@
       "revId": "61097a7a8ee02f4d3233af5755c181284da40145",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c67f2435_f34dbcda",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1542950
+      },
+      "writtenOn": "2020-06-10T02:37:50Z",
+      "side": 1,
+      "message": "Yes, it builds, but this should be fixed.\nThanks for catching the error.",
+      "parentUuid": "87cd9b3d_de8147c8",
+      "revId": "61097a7a8ee02f4d3233af5755c181284da40145",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
