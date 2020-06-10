@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b86658a7_f6b8084d",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 478,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-10T10:40:09Z",
+      "side": 1,
+      "message": ", and dispatch onChange events on handler thread.",
+      "range": {
+        "startLine": 478,
+        "startChar": 87,
+        "endLine": 478,
+        "endChar": 88
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5fcfffe_8f43b929",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 485,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-10T10:40:09Z",
+      "side": 1,
+      "message": "nit: IIUC you don\u0027t even need this temporary variable?",
+      "range": {
+        "startLine": 485,
+        "startChar": 34,
+        "endLine": 485,
+        "endChar": 41
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b0f3b29c_7fe06dd9",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1215,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-10T10:40:09Z",
+      "side": 1,
+      "message": "nit: do we want to put verify(mNetworkStatsSubscriptionsMonitor).stop()/start() here?\nOnly do this if it should be true for every test.\nNo strong opinion.",
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b941c842_9f793a2b",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1260,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-10T10:40:09Z",
+      "side": 1,
+      "message": "IIUC we call this is because we want to simulate the call of mService.handleOnCollapsedRatTypeChanged() which was originally triggered by monitor.\nOn second thought it might be ambiguous to call this function.\n\n1. Thus, is it more clear to say:\n// Call handleOnCollapsedRatTypeChanged manually to simulate the callback fired when stopping monitor, this is needed by NetworkStatsService to trigger updateIfaces.\nAnd inline what we have to do here?\n\n2. nit: maybe put this  into \nsetCombineSubtypeEnabled to make this operation atomic?\n\n3. IIUC doing this after advancing time is not that correct.",
+      "range": {
+        "startLine": 1258,
+        "startChar": 8,
+        "endLine": 1260,
+        "endChar": 73
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "91c966bc_c542fdd1",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1263,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-10T10:40:09Z",
+      "side": 1,
+      "message": "It is confusing that add stats to 3g but in l.1270 it says 3g does not increase.\nAnd this entry is not really associated to 3g.\nMaybe just say\n// Append more traffic on existing snapshot.\nabove l.1262.\nThe comment also applies to other places. But maybe remove them if it looks clear enough for you.",
+      "range": {
+        "startLine": 1263,
+        "startChar": 16,
+        "endLine": 1263,
+        "endChar": 66
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b66bc9fb_e68352d6",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1270,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-10T10:40:09Z",
+      "side": 1,
+      "message": "Maybe merge the comments as we did in l.1245?\nThis also applies to l.1292.",
+      "range": {
+        "startLine": 1270,
+        "startChar": 8,
+        "endLine": 1270,
+        "endChar": 46
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
