@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "487c17ca_442f370b",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-10T17:11:05Z",
+      "side": 1,
+      "message": "Does this build ?",
+      "range": {
+        "startLine": 447,
+        "startChar": 61,
+        "endLine": 447,
+        "endChar": 62
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b86658a7_f6b8084d",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 9
@@ -48,6 +71,98 @@
     },
     {
       "key": {
+        "uuid": "5a4fb2e4_48b684fd",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-10T17:11:05Z",
+      "side": 1,
+      "message": "It is possible that the value has changed between the get it l.558 and the time this is registered, and then you end up with the wrong value. registerContentObserver doesn\u0027t specify whether it will call the registrant immediately – and the code is a bit deep for me to probe just on code search. Can you test whether the observer is called immediately ?\n\n→ If it is, you can just remove l.558~560.\n→ If it isn\u0027t, then you have a race condition. I think the best way to deal with it is to send a message (or simply a runnable) on the handler thread to call onChange, since that will simply read synchronously ; I\u0027m not sure this completely closes the race condition, but if it doesn\u0027t it will probably be the best we can do.",
+      "range": {
+        "startLine": 562,
+        "startChar": 8,
+        "endLine": 562,
+        "endChar": 49
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "660f60da_13053a84",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-10T17:11:05Z",
+      "side": 1,
+      "message": "/* notifyForDescendants */",
+      "range": {
+        "startLine": 563,
+        "startChar": 78,
+        "endLine": 563,
+        "endChar": 83
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "feb5f65c_a439b946",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-10T17:11:05Z",
+      "side": 1,
+      "message": "You don\u0027t seem to be checking or setting this ?",
+      "range": {
+        "startLine": 221,
+        "startChar": 11,
+        "endLine": 221,
+        "endChar": 42
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "78c314b2_75e2a615",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1212,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-10T17:11:05Z",
+      "side": 1,
+      "message": "I think this violates the contract of the observer, which says it must be called on the handler thread. Maybe you should just post this to the handler thread instead – the next line waits for idle anyway",
+      "range": {
+        "startLine": 1212,
+        "startChar": 0,
+        "endLine": 1212,
+        "endChar": 56
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b0f3b29c_7fe06dd9",
         "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
         "patchSetId": 9
@@ -59,6 +174,24 @@
       "writtenOn": "2020-06-10T10:40:09Z",
       "side": 1,
       "message": "nit: do we want to put verify(mNetworkStatsSubscriptionsMonitor).stop()/start() here?\nOnly do this if it should be true for every test.\nNo strong opinion.",
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7ba03e52_025809bf",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1215,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-10T17:11:05Z",
+      "side": 1,
+      "message": "I think it has to be true for every test",
+      "parentUuid": "b0f3b29c_7fe06dd9",
       "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -127,6 +260,29 @@
         "startChar": 8,
         "endLine": 1270,
         "endChar": 46
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "156e1176_f4788c2c",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1273,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-10T17:11:05Z",
+      "side": 1,
+      "message": "Wait I\u0027m confused – where does this 4 come from ? It was never added.\n\nFirst, with RAT types, we\u0027re counting 12 in this slot.\nThen, without RAT types, we\u0027re counting 16 and 35.\n\nThe only place where I can see a 4 is by computing 16 - 12. I suppose this comes from the fact that expectNetworkStatsUidDetails will return full snapshots, so only the diff from the previous one is counted. But if that\u0027s the case, shouldn\u0027t we do this in a manner that\u0027s easier to understand ? Maybe add an entry with 4 to the existing one, like the comment in l.1263 says, instead of simply creating a full new entry with the old value plus some ?\nOr, at least, use the old values plus some explicitly, by saying 12L + 4L in l.1265.",
+      "range": {
+        "startLine": 1273,
+        "startChar": 49,
+        "endLine": 1273,
+        "endChar": 51
       },
       "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
