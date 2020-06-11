@@ -1,0 +1,205 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bd397e16_f0ae589b",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/BpfCoordinator.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-11T07:17:43Z",
+      "side": 1,
+      "message": "Maybe describe who/when will set this? Or add reference to the place that describe in more detail?\nAlso it looks like it will only take effect after rebooting? If so, maybe add comment for it.",
+      "range": {
+        "startLine": 87,
+        "startChar": 60,
+        "endLine": 87,
+        "endChar": 61
+      },
+      "revId": "bc53661ca5345cd18cd607dc09c9c7a7eeb28ef3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "79336d72_5e2b4f14",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/BpfCoordinator.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-11T07:17:43Z",
+      "side": 1,
+      "message": "maybe need to update this?\nTo me this looks more like a comment for the variable above, what\u0027s the difference?",
+      "range": {
+        "startLine": 90,
+        "startChar": 7,
+        "endLine": 90,
+        "endChar": 54
+      },
+      "revId": "bc53661ca5345cd18cd607dc09c9c7a7eeb28ef3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9077d962_1b1373f0",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/BpfCoordinator.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-11T07:17:43Z",
+      "side": 1,
+      "message": "nit: do we need to check mUsingBpf?",
+      "revId": "bc53661ca5345cd18cd607dc09c9c7a7eeb28ef3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4a216cd4_25600bfc",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/BpfCoordinator.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-11T07:17:43Z",
+      "side": 1,
+      "message": "The function acts like tetherOffloadRule\"Maybe\"Add to me.\nDoes IpServer know this information?\nIf so, is it feasbile to ensure IpServer won\u0027t call any of this if mUsingBpf is false?",
+      "range": {
+        "startLine": 227,
+        "startChar": 8,
+        "endLine": 227,
+        "endChar": 31
+      },
+      "revId": "bc53661ca5345cd18cd607dc09c9c7a7eeb28ef3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dba34334_f59ab297",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/Tethering.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-11T07:17:43Z",
+      "side": 1,
+      "message": "1.maybe add nullability annotations?\nalso applies to other places.\n2. blank line between functions?",
+      "range": {
+        "startLine": 291,
+        "startChar": 20,
+        "endLine": 291,
+        "endChar": 27
+      },
+      "revId": "bc53661ca5345cd18cd607dc09c9c7a7eeb28ef3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b135e424_427731fc",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/Tethering.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-11T07:17:43Z",
+      "side": 1,
+      "message": "style: wrong indention?",
+      "range": {
+        "startLine": 299,
+        "startChar": 24,
+        "endLine": 299,
+        "endChar": 55
+      },
+      "revId": "bc53661ca5345cd18cd607dc09c9c7a7eeb28ef3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f28229bc_ca2d6c00",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/TetheringDependencies.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-11T07:17:43Z",
+      "side": 1,
+      "message": "nit: Looks like you are mixing refactoring and function change in the same CL?\nIs it better to split it?",
+      "range": {
+        "startLine": 47,
+        "startChar": 12,
+        "endLine": 47,
+        "endChar": 53
+      },
+      "revId": "bc53661ca5345cd18cd607dc09c9c7a7eeb28ef3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fb14ba79_22b8f3fc",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-11T07:17:43Z",
+      "side": 1,
+      "message": "Maybe describe why this hack is needed?",
+      "range": {
+        "startLine": 114,
+        "startChar": 86,
+        "endLine": 114,
+        "endChar": 87
+      },
+      "revId": "bc53661ca5345cd18cd607dc09c9c7a7eeb28ef3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "454d09bc_cf9af95e",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-11T07:17:43Z",
+      "side": 1,
+      "message": "nit: final?",
+      "range": {
+        "startLine": 135,
+        "startChar": 8,
+        "endLine": 135,
+        "endChar": 22
+      },
+      "revId": "bc53661ca5345cd18cd607dc09c9c7a7eeb28ef3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
