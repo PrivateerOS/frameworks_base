@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c6625641_52b48124",
+        "filename": "data/etc/car/com.android.car.bugreport.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1299481
+      },
+      "writtenOn": "2020-06-12T20:12:11Z",
+      "side": 1,
+      "message": "Can you please add comment describing why are you adding \"google.\" here and removing \"google.\" from the 2nd CL in this topic? (either in CL message or here)",
+      "range": {
+        "startLine": 18,
+        "startChar": 38,
+        "endLine": 18,
+        "endChar": 44
+      },
+      "revId": "ebf20f7e3f151e3c624f424b5bcf054c8da036f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
