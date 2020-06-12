@@ -561,6 +561,12 @@ public class ConnectivityService extends IConnectivityManager.Stub
     private static final int EVENT_CAPPORT_DATA_CHANGED = 46;
 
     /**
+     * Event for internal handler to tear down the network when user chooses "Do not use this
+     * network" from captive portal app.
+     */
+    private static final int EVENT_HANDLE_UNWANTED_NETWORK = 47;
+
+    /**
      * Argument for {@link #EVENT_PROVISIONING_NOTIFICATION} to indicate that the notification
      * should be shown.
      */
@@ -625,7 +631,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
     private final LocationPermissionChecker mLocationPermissionChecker;
 
     private KeepaliveTracker mKeepaliveTracker;
-    private NetworkNotificationManager mNotifier;
+    @VisibleForTesting
+    protected NetworkNotificationManager mNotifier;
     private LingerMonitor mLingerMonitor;
 
     // sequence number of NetworkRequests
@@ -913,6 +920,15 @@ public class ConnectivityService extends IConnectivityManager.Stub
         }
 
         /**
+         * @see NetworkNotificationManager
+         */
+        public NetworkNotificationManager makeNetworkNotificationManager(@NonNull Context context,
+                @NonNull TelephonyManager telephonyManager) {
+            return new NetworkNotificationManager(context, telephonyManager,
+                context.getSystemService(NotificationManager.class));
+        }
+
+        /**
          * @see NetworkUtils#queryUserAccess(int, int)
          */
         public boolean queryUserAccess(int uid, int netId) {
@@ -1146,8 +1162,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         dataConnectionStats.startMonitoring();
 
         mKeepaliveTracker = new KeepaliveTracker(mContext, mHandler);
-        mNotifier = new NetworkNotificationManager(mContext, mTelephonyManager,
-                mContext.getSystemService(NotificationManager.class));
+        mNotifier = mDeps.makeNetworkNotificationManager(mContext, mTelephonyManager);
 
         final int dailyLimit = Settings.Global.getInt(mContext.getContentResolver(),
                 Settings.Global.NETWORK_SWITCH_NOTIFICATION_DAILY_LIMIT,
@@ -2835,9 +2850,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
                         if (nai.lastCaptivePortalDetected &&
                             Settings.Global.CAPTIVE_PORTAL_MODE_AVOID == getCaptivePortalMode()) {
                             if (DBG) log("Avoiding captive portal network: " + nai.toShortString());
-                            nai.asyncChannel.sendMessage(
-                                    NetworkAgent.CMD_PREVENT_AUTOMATIC_RECONNECT);
-                            teardownUnneededNetwork(nai);
+                            stopReconnectingAndDisconnectNetwork(nai);
                             break;
                         }
                         updateCapabilities(oldScore, nai, nai.networkCapabilities);
@@ -3701,10 +3714,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         }
 
         if (!accept) {
-            // Tell the NetworkAgent to not automatically reconnect to the network.
-            nai.asyncChannel.sendMessage(NetworkAgent.CMD_PREVENT_AUTOMATIC_RECONNECT);
-            // Teardown the network.
-            teardownUnneededNetwork(nai);
+            stopReconnectingAndDisconnectNetwork(nai);
         }
 
     }
@@ -3738,10 +3748,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         }
 
         if (!accept) {
-            // Tell the NetworkAgent to not automatically reconnect to the network.
-            nai.asyncChannel.sendMessage(NetworkAgent.CMD_PREVENT_AUTOMATIC_RECONNECT);
-            // Tear down the network.
-            teardownUnneededNetwork(nai);
+            stopReconnectingAndDisconnectNetwork(nai);
         } else {
             // Inform NetworkMonitor that partial connectivity is acceptable. This will likely
             // result in a partial connectivity result which will be processed by
@@ -3807,6 +3814,13 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 mContext.startActivityAsUser(appIntent, UserHandle.CURRENT));
     }
 
+    private void stopReconnectingAndDisconnectNetwork(NetworkAgentInfo nai) {
+        // Tell the NetworkAgent to not automatically reconnect to the network.
+        nai.asyncChannel.sendMessage(NetworkAgent.CMD_PREVENT_AUTOMATIC_RECONNECT);
+        // Teardown the network.
+        teardownUnneededNetwork(nai);
+    }
+
     private class CaptivePortalImpl extends ICaptivePortal.Stub {
         private final Network mNetwork;
 
@@ -3816,13 +3830,17 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
         @Override
         public void appResponse(final int response) {
+            // getNetworkAgentInfoForNetwork and nai.networkMonitor() are thread-safe.
+            final NetworkAgentInfo nai = getNetworkAgentInfoForNetwork(mNetwork);
+            if (nai == null || nai.networkMonitor() == null) return;
+
             if (response == CaptivePortal.APP_RETURN_WANTED_AS_IS) {
                 enforceSettingsPermission();
+                nai.networkMonitor().notifyCaptivePortalAppFinished(response);
+            } else if (response == CaptivePortal.APP_RETURN_UNWANTED) {
+                mHandler.sendMessage(mHandler.obtainMessage(EVENT_HANDLE_UNWANTED_NETWORK, nai));
+                return;
             }
-
-            final NetworkMonitorManager nm = getNetworkMonitorManager(mNetwork);
-            if (nm == null) return;
-            nm.notifyCaptivePortalAppFinished(response);
         }
 
         @Override
@@ -4163,6 +4181,10 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     break;
                 case EVENT_DATA_SAVER_CHANGED:
                     handleRestrictBackgroundChanged(toBool(msg.arg1));
+                    break;
+                case EVENT_HANDLE_UNWANTED_NETWORK:
+                    final NetworkAgentInfo nai = (NetworkAgentInfo) msg.obj;
+                    stopReconnectingAndDisconnectNetwork(nai);
                     break;
             }
         }
