@@ -22,6 +22,30 @@
       "revId": "ebf20f7e3f151e3c624f424b5bcf054c8da036f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b7c2ee49_458aadb8",
+        "filename": "data/etc/car/com.android.car.bugreport.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1337669
+      },
+      "writtenOn": "2020-06-13T07:17:34Z",
+      "side": 1,
+      "message": "Done I\u0027ve updated both CLs commit message to explain why I\u0027m doing this name shuffling and why DO NOT MERGE is used",
+      "parentUuid": "c6625641_52b48124",
+      "range": {
+        "startLine": 18,
+        "startChar": 38,
+        "endLine": 18,
+        "endChar": 44
+      },
+      "revId": "ebf20f7e3f151e3c624f424b5bcf054c8da036f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
