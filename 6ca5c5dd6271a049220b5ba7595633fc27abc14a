@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d5677780_326669b8",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Yes, this can be compiled.",
+      "parentUuid": "487c17ca_442f370b",
+      "range": {
+        "startLine": 447,
+        "startChar": 61,
+        "endLine": 447,
+        "endChar": 62
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b86658a7_f6b8084d",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 9
@@ -45,6 +69,30 @@
       "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ba410a1f_239551bf",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 478,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b86658a7_f6b8084d",
+      "range": {
+        "startLine": 478,
+        "startChar": 87,
+        "endLine": 478,
+        "endChar": 88
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "d8c1c39f_43d151e8",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 485,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a5fcfffe_8f43b929",
+      "range": {
+        "startLine": 485,
+        "startChar": 34,
+        "endLine": 485,
+        "endChar": 41
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5a4fb2e4_48b684fd",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 9
@@ -91,6 +163,30 @@
       "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bab84394_42254ff1",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Done. Yes, looks like will have a race condition that you mentioned.",
+      "parentUuid": "5a4fb2e4_48b684fd",
+      "range": {
+        "startLine": 562,
+        "startChar": 8,
+        "endLine": 562,
+        "endChar": 49
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "10e55a66_2a246bde",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "660f60da_13053a84",
+      "range": {
+        "startLine": 563,
+        "startChar": 78,
+        "endLine": 563,
+        "endChar": 83
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "feb5f65c_a439b946",
         "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
         "patchSetId": 9
@@ -128,6 +248,30 @@
       "writtenOn": "2020-06-10T17:11:05Z",
       "side": 1,
       "message": "You don\u0027t seem to be checking or setting this ?",
+      "range": {
+        "startLine": 221,
+        "startChar": 11,
+        "endLine": 221,
+        "endChar": 42
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2c381b53_176ac6a5",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Looks the description makes confusion, refined in new patch.\nThe value is mock as false in expectSettings()(l.1402).",
+      "parentUuid": "feb5f65c_a439b946",
       "range": {
         "startLine": 221,
         "startChar": 11,
@@ -160,6 +304,30 @@
       "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1a72db0a_6c732992",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1212,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "78c314b2_75e2a615",
+      "range": {
+        "startLine": 1212,
+        "startChar": 0,
+        "endLine": 1212,
+        "endChar": 56
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -198,6 +366,24 @@
     },
     {
       "key": {
+        "uuid": "4c1b9983_0e2551cf",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1215,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7ba03e52_025809bf",
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b941c842_9f793a2b",
         "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
         "patchSetId": 9
@@ -218,6 +404,30 @@
       "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7c55c019_a82a9aca",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1260,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b941c842_9f793a2b",
+      "range": {
+        "startLine": 1258,
+        "startChar": 8,
+        "endLine": 1260,
+        "endChar": 73
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -244,6 +454,30 @@
     },
     {
       "key": {
+        "uuid": "59b8aef0_1bbad6c5",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1263,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "91c966bc_c542fdd1",
+      "range": {
+        "startLine": 1263,
+        "startChar": 16,
+        "endLine": 1263,
+        "endChar": 66
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b66bc9fb_e68352d6",
         "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
         "patchSetId": 9
@@ -267,6 +501,30 @@
     },
     {
       "key": {
+        "uuid": "79f44907_26beaee6",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1270,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b66bc9fb_e68352d6",
+      "range": {
+        "startLine": 1270,
+        "startChar": 8,
+        "endLine": 1270,
+        "endChar": 46
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "156e1176_f4788c2c",
         "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
         "patchSetId": 9
@@ -287,6 +545,30 @@
       "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "50e60ea7_86157379",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1273,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-06-15T04:43:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "156e1176_f4788c2c",
+      "range": {
+        "startLine": 1273,
+        "startChar": 49,
+        "endLine": 1273,
+        "endChar": 51
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
