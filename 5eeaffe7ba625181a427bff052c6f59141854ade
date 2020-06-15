@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f948fdb6_9b860915",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-15T07:54:11Z",
+      "side": 1,
+      "message": "nit: IIUC you can just use lambda expression?\n() -\u003e { ...}",
+      "range": {
+        "startLine": 566,
+        "startChar": 22,
+        "endLine": 567,
+        "endChar": 33
+      },
+      "revId": "5eeaffe7ba625181a427bff052c6f59141854ade",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f7a3c88a_796b225e",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1217,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-15T07:54:11Z",
+      "side": 1,
+      "message": "nit:you might use lambda expression for this?",
+      "range": {
+        "startLine": 1216,
+        "startChar": 22,
+        "endLine": 1217,
+        "endChar": 35
+      },
+      "revId": "5eeaffe7ba625181a427bff052c6f59141854ade",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "33de29c4_836916ae",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1265,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-15T07:54:11Z",
+      "side": 1,
+      "message": "nit: {@link TelephonyManager#NETWORK_TYPE_UNKNOWN} ?",
+      "range": {
+        "startLine": 1265,
+        "startChar": 14,
+        "endLine": 1265,
+        "endChar": 29
+      },
+      "revId": "5eeaffe7ba625181a427bff052c6f59141854ade",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "14b46381_ee4f1917",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1268,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-15T07:54:11Z",
+      "side": 1,
+      "message": "Previous comment about inline is not done?",
+      "range": {
+        "startLine": 1268,
+        "startChar": 16,
+        "endLine": 1268,
+        "endChar": 47
+      },
+      "revId": "5eeaffe7ba625181a427bff052c6f59141854ade",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
