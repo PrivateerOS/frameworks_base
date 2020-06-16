@@ -22,6 +22,30 @@
       "revId": "ca394fa4198ad2cd2e9e7af3f7e4a3ebd57beabd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8224fed8_da0c3ee5",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/BpfCoordinator.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-16T03:02:02Z",
+      "side": 1,
+      "message": "I would like to keep the config which is just initialized one time. Avoid the runtime tethering configuration change. That may cause the unexpected state during tethering, especially the rule. I afraid that we will break the tethering until reboot while the device config is pushed via air.\n\nPlease share your thinking with me. Thanks.",
+      "parentUuid": "35048280_3b6c97e5",
+      "range": {
+        "startLine": 97,
+        "startChar": 20,
+        "endLine": 97,
+        "endChar": 29
+      },
+      "revId": "ca394fa4198ad2cd2e9e7af3f7e4a3ebd57beabd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
