@@ -1,0 +1,395 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6b14b29d_1c9987dd",
+        "filename": "packages/Tethering/jni/android_net_util_TetheringUtils.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "Do you first need to check that the length is sufficient? Or will the program automatically reject the packet if the program reads past the end?",
+      "range": {
+        "startLine": 46,
+        "startChar": 47,
+        "endLine": 46,
+        "endChar": 64
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0228f9cd_8b913ca8",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 735,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "The fact that there is an \"if (v6only !\u003d null)\" check at line 737 suggests that sometimes v6only will be null, and if so, this code will crash. You probably want:\n\n    String upstreamIface \u003d null;\n\nhere, and:\n\n    upstreamIface \u003d v6only.getInterfaceName();\n\ninside the \"if (v6only !\u003d null)\".\n\nI would expect the tests to cover this case, and fail/crash. Did you run the tests?",
+      "range": {
+        "startLine": 735,
+        "startChar": 43,
+        "endLine": 735,
+        "endChar": 44
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b6eb478_fb5973a3",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "Is there any reason for this? It seems more complicated to have this restriction than not to have it. And potentially the modem might want to create an IPv6 address, and if it does, it should perform DAD do the downstream tethered hosts.",
+      "range": {
+        "startLine": 79,
+        "startChar": 0,
+        "endLine": 84,
+        "endChar": 5
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "33d794b0_3ec8de4d",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "Can we make this take an InterfaceParams object instead? Or pass in the ifindex? It would be good to have the interface address available without calling if_nametoindex, and IpServer already has access to the interface index.",
+      "range": {
+        "startLine": 104,
+        "startChar": 33,
+        "endLine": 104,
+        "endChar": 53
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fe41f2be_d4b9393b",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "This sort of state management (start/stop) spread across two methods is difficult to follow and difficult to keep working in the presence of code changes.\n\nIs there any reason to keep one forwarder running if there is no upstream interface? It seems simpler for there only to be two states: both running, both not running. The both running state would be entered any time the upstream interface is up.",
+      "range": {
+        "startLine": 107,
+        "startChar": 0,
+        "endLine": 119,
+        "endChar": 13
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "51d5c529_d40ffd3a",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "Do you need this even if the socket doesn\u0027t send any traffic? If so, might want to add a comment such as:\n\n    // We must set the traffic tag when creating the socket, even if we don\u0027t send any traffic.\n\nIf not, remove. Technically a tag is only necessary when sending or receiving traffic.",
+      "range": {
+        "startLine": 129,
+        "startChar": 42,
+        "endLine": 129,
+        "endChar": 65
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a3a556d7_89bad25f",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "I think you want 0 here because otherwise, until the BPF filter gets applied, the socket will receive all IPv6 packets and the Java code will get parse errors, crash, or reflect the wrong type of packet.",
+      "range": {
+        "startLine": 133,
+        "startChar": 67,
+        "endLine": 133,
+        "endChar": 77
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7ba72c4e_a5ea85cf",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "Can you add a comment here explaining why this needs to be a packet socket and cannot be a raw socket? I remember we discussed this several times but I can\u0027t remember what the reason was. :-(",
+      "range": {
+        "startLine": 133,
+        "startChar": 28,
+        "endLine": 133,
+        "endChar": 37
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3660ae63_735ce417",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "Does this actually do anything for packet sockets? Can you remove it?",
+      "range": {
+        "startLine": 135,
+        "startChar": 46,
+        "endLine": 135,
+        "endChar": 58
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b3cc7530_6002d8dc",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "Does this do anything for packet sockets? I think you need to do something like:\n\n    final PacketSocketAddress bindAddress \u003d\n        SocketUtilsShimImpl.newInstance().makePacketSocketAddress(\n                ETH_P_IPV6, mListenIfaceParams.index);\n    Os.bind(mFd, bindAddress);\n\nand store the listen interface as an InterfaceParams instead of a string.\n\nThis needs to be done after installing the BPF filter because as soon as it is called the socket will start receiving packets.\n\nOr look at DhcpClient.DhcpPacketHandler#createFd for an example.",
+      "range": {
+        "startLine": 136,
+        "startChar": 24,
+        "endLine": 136,
+        "endChar": 45
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0ca5ce15_e2d2689c",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "I don\u0027t think this actually does anything on a raw socket.",
+      "range": {
+        "startLine": 158,
+        "startChar": 12,
+        "endLine": 158,
+        "endChar": 62
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "551f2058_9ded690b",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "This seems wrong. It looks like any packet that comes in is replayed to the other interface with a destination IP address of ff02::1. This should probably just use the original destination address. You can probably do something like:\n\n    private Inet6Address getIpv6DestinationAddress(byte[] packet, int scopeId) {\n        ByteBuffer packet \u003d ByteBuffer.wrap(recvbuf, 0, length);\n        packet.position(NetworkConstants.IPV6_DST_ADDR_OFFSET);\n        byte[] dstAddr \u003d ByteBuffer.allocate(NetworkConstants.IPV6_ADDR_LEN);\n        packet.get(dstAddr);\n\n        Inet6Address dstAddr;\n        try {\n            dstAddr \u003d Inet6Address.getByAddress(null, dstAddr);\n        } catch (UnknownHostException|ClasscastException impossible) {\n            throw new AssertionError(\"16-byte array not valid IPv6 address?\");\n        }\n        return dstAddr;\n    }\n\nand then here:\n\n        // The BPF filter should already have checked the length of the packet, but...\n        if (length \u003c NetworkStackConstants.IPV6_HEADER_LEN) {\n            return;\n        }\n\n        Inet6Address dstAddr \u003d getIpv6DestinationAddress(recvbuf, mSendIface.ifindex);\n        if (!dstAddr.isMulticastAddress()) {\n            continue;\n        }\n        int ret \u003d Os.sendto(fd, recvbuf, 0, length, 0, dest);",
+      "range": {
+        "startLine": 161,
+        "startChar": 74,
+        "endLine": 161,
+        "endChar": 95
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bcad2d37_62f674e7",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "Should we set the thread stats tag here?",
+      "range": {
+        "startLine": 163,
+        "startChar": 25,
+        "endLine": 163,
+        "endChar": 31
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b377115d_2ee76a5d",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "Why create and close the socket every time? Seems like the socket could be created when the forwarder starts working, and then stopped when it stops working.",
+      "range": {
+        "startLine": 165,
+        "startChar": 24,
+        "endLine": 165,
+        "endChar": 35
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "28722fd7_d3e8b2fe",
+        "filename": "packages/Tethering/src/android/net/ip/RouterAdvertisementDaemon.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "Can mInterface ever be null?",
+      "range": {
+        "startLine": 242,
+        "startChar": 89,
+        "endLine": 242,
+        "endChar": 90
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0363d9ea_a05296a5",
+        "filename": "packages/Tethering/src/android/net/ip/RouterAdvertisementDaemon.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "Long line, please wrap at 100 characters.",
+      "range": {
+        "startLine": 242,
+        "startChar": 100,
+        "endLine": 242,
+        "endChar": 101
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f972108f_52825c3f",
+        "filename": "packages/Tethering/src/android/net/ip/RouterAdvertisementDaemon.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T07:14:37Z",
+      "side": 1,
+      "message": "If you\u0027re adding this to TetheringUtils, can you remove it here? We don\u0027t want two copies of the same code.",
+      "range": {
+        "startLine": 362,
+        "startChar": 0,
+        "endLine": 369,
+        "endChar": 5
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
