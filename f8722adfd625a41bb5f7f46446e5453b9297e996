@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e965ab55_a351067d",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/Tethering.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-16T03:04:41Z",
+      "side": 1,
+      "message": "The linter says to use:\n\n                        return mContext.getSystemService(NetworkStatsManager.class);",
+      "range": {
+        "startLine": 342,
+        "startChar": 0,
+        "endLine": 343,
+        "endChar": 59
+      },
+      "revId": "f8722adfd625a41bb5f7f46446e5453b9297e996",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
