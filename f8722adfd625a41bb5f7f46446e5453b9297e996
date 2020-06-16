@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ace7db65_09eafeca",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/BpfCoordinator.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-16T10:09:22Z",
+      "side": 1,
+      "message": "Update in aosp/1313802. Thanks.",
+      "parentUuid": "21b28a10_6b4ae53e",
+      "range": {
+        "startLine": 187,
+        "startChar": 8,
+        "endLine": 187,
+        "endChar": 17
+      },
+      "revId": "f8722adfd625a41bb5f7f46446e5453b9297e996",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e965ab55_a351067d",
         "filename": "packages/Tethering/src/com/android/networkstack/tethering/Tethering.java",
         "patchSetId": 12
@@ -36,6 +60,30 @@
       "writtenOn": "2020-06-16T03:04:41Z",
       "side": 1,
       "message": "The linter says to use:\n\n                        return mContext.getSystemService(NetworkStatsManager.class);",
+      "range": {
+        "startLine": 342,
+        "startChar": 0,
+        "endLine": 343,
+        "endChar": 59
+      },
+      "revId": "f8722adfd625a41bb5f7f46446e5453b9297e996",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f4671e47_db102e90",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/Tethering.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-16T10:09:22Z",
+      "side": 1,
+      "message": "Update in aosp/1313802. Thanks.",
+      "parentUuid": "e965ab55_a351067d",
       "range": {
         "startLine": 342,
         "startChar": 0,

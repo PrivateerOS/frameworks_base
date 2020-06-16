@@ -94,6 +94,30 @@
       "revId": "ca394fa4198ad2cd2e9e7af3f7e4a3ebd57beabd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b3fd27a5_cba1cd33",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/BpfCoordinator.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-16T10:09:22Z",
+      "side": 1,
+      "message": "Thanks both of your comment. \n\nHere is a test for changing configuration. Per test, mDeps.getTetheringConfig() always gets the latest config. We still need to store the flag from old config object.\n\nHere is the test. After dev config is changed by command, the Bpfcoordinator object is the same but config object (return from getTetherConfig) is changed. Please correct me if any misunderstanding.\n\nTest steps:\n0. Use patchset 12 and add log for hash code BpfCoordinator and tethering config object\n1. enable bpf in device config\n   $ adb shell device_config put connectivity override_tether_enable_bpf_offload true\n\n2. remove/insert sim card to reload config\n\n3. dumpsys tethering\n   Configuration:\n     enableBpfOffload: true\n    BPF offload:\n      mUsingBpf: true\n      isOffloadEnabled(): true\n      System.identityHashCode(this): 159662574\n      System.identityHashCode(mDeps.getTetherConfig()): 105255274\n\n4. disable bpf in device config\n   $ adb shell device_config put connectivity override_tether_enable_bpf_offload false\n\n5. remove/insert sim card to reload config\n\n6. dumpsys tethering\n   Configuration:\n     enableBpfOffload: false\n    BPF offload:\n      mUsingBpf: true\n      isOffloadEnabled(): false\n      System.identityHashCode(this): 159662574\n      System.identityHashCode(mDeps.getTetherConfig()): 101104299\n\n\n\nTest code:\n+++ b/packages/Tethering/src/com/android/networkstack/tethering/BpfCoordinator.java\n@@ -399,6 +399,9 @@ public class BpfCoordinator {\n         final ConditionVariable dumpDone \u003d new ConditionVariable();\n         mHandler.post(() -\u003e {\n             pw.println(\"mUsingBpf: \" + mUsingBpf);\n+            pw.println(\"isOffloadEnabled(): \" + isOffloadEnabled());\n+            pw.println(\"System.identityHashCode(this): \" + System.identityHashCode(this));\n+            pw.println(\"System.identityHashCode(mDeps.getTetherConfig()): \" + System.identityHashCode(mDeps.getTetherConfig()));",
+      "parentUuid": "e1f7dff8_0e095a13",
+      "range": {
+        "startLine": 97,
+        "startChar": 20,
+        "endLine": 97,
+        "endChar": 29
+      },
+      "revId": "ca394fa4198ad2cd2e9e7af3f7e4a3ebd57beabd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
