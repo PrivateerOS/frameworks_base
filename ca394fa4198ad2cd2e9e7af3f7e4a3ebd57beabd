@@ -70,6 +70,30 @@
       "revId": "ca394fa4198ad2cd2e9e7af3f7e4a3ebd57beabd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1515260c_2703d28e",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/BpfCoordinator.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-06-16T08:59:46Z",
+      "side": 1,
+      "message": "No, I think it may change because mDeps.getTetheringConfig() return Tethering#mConfig variable which would reference to new configuration when configuration changed at runtime.\n\nFrom my opinion, I would just comment says we do not expect isOffloadEnabled() change when tethering started it may caused unexpected behavior(e.g. some rules do not have cleared). And this is fine because it can only be changed by experiment that user do not change it.",
+      "parentUuid": "e1f7dff8_0e095a13",
+      "range": {
+        "startLine": 97,
+        "startChar": 20,
+        "endLine": 97,
+        "endChar": 29
+      },
+      "revId": "ca394fa4198ad2cd2e9e7af3f7e4a3ebd57beabd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
