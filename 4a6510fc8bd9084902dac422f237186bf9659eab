@@ -1,0 +1,31 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003448704",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/858049?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "9795b918_3f30fcc6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-06-16T08:57:31Z",
+      "side": 1,
+      "message": "Unrecognized license :\nagree\n",
+      "range": {
+        "startLine": 31,
+        "startChar": 22,
+        "endLine": 31,
+        "endChar": 27
+      },
+      "revId": "4a6510fc8bd9084902dac422f237186bf9659eab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
