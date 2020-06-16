@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "df720bb7_2ab27e06",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1288,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-16T11:11:14Z",
+      "side": 1,
+      "message": "nit: IIUC this also needs inline too.\nNo strong opinion.",
+      "range": {
+        "startLine": 1288,
+        "startChar": 8,
+        "endLine": 1288,
+        "endChar": 75
+      },
+      "revId": "4317c94dce288ccdfbe4dbd0a377187096ad39d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
