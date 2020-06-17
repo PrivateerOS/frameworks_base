@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "a39998b1_3246f37b",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-17T08:10:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "006183ff_5c48c5bd",
+      "range": {
+        "startLine": 447,
+        "startChar": 61,
+        "endLine": 447,
+        "endChar": 62
+      },
+      "revId": "6ca5c5dd6271a049220b5ba7595633fc27abc14a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b86658a7_f6b8084d",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 9
