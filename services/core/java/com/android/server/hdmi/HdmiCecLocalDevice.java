@@ -828,7 +828,6 @@ abstract class HdmiCecLocalDevice {
         assertRunOnServiceThread();
         action.finish(false);
         mActions.remove(action);
-        checkIfPendingActionsCleared();
     }
 
     // Remove all actions matched with the given Class type.
@@ -837,6 +836,17 @@ abstract class HdmiCecLocalDevice {
         assertRunOnServiceThread();
         removeActionExcept(clazz, null);
     }
+
+    // Remove all actions
+    @ServiceThreadOnly
+    void removeAllActions() {
+        assertRunOnServiceThread();
+        for (HdmiCecFeatureAction action : mActions) {
+            action.finish(false);
+        }
+        mActions.clear();
+    }
+
 
     // Remove all actions matched with the given Class type besides |exception|.
     @ServiceThreadOnly
@@ -851,7 +861,6 @@ abstract class HdmiCecLocalDevice {
                 iter.remove();
             }
         }
-        checkIfPendingActionsCleared();
     }
 
     protected void checkIfPendingActionsCleared() {
@@ -1128,6 +1137,9 @@ abstract class HdmiCecLocalDevice {
         pw.println("mDeviceInfo: " + mDeviceInfo);
         pw.println("mActiveSource: " + getActiveSource());
         pw.println(String.format("mActiveRoutingPath: 0x%04x", mActiveRoutingPath));
+        for (HdmiCecFeatureAction action : mActions) {
+            pw.println("action: " + action);
+        }
     }
 
     /** Calculates the physical address for {@code activePortId}.

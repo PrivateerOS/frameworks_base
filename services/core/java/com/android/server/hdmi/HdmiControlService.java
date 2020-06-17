@@ -93,6 +93,8 @@ import java.io.FileDescriptor;
 import java.io.PrintWriter;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.TimeUnit;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
@@ -174,6 +176,9 @@ public class HdmiControlService extends SystemService {
     // Intent.ACTION_SHUTDOWN.
     static final int STANDBY_SCREEN_OFF = 0;
     static final int STANDBY_SHUTDOWN = 1;
+
+    static final int AWAIT_TIME = 5000;
+    private CountDownLatch mShutdownLatch;
 
     // Logical address of the active source.
     @GuardedBy("mLock")
@@ -658,6 +663,8 @@ public class HdmiControlService extends SystemService {
                 Global.HDMI_CONTROL_VOLUME_CONTROL_ENABLED,
                 Global.HDMI_CONTROL_AUTO_WAKEUP_ENABLED,
                 Global.HDMI_CONTROL_AUTO_DEVICE_OFF_ENABLED,
+                Global.HDMI_CONTROL_ONE_TOUCH_PLAY_ENABLED,
+                Global.HDMI_CONTROL_AUTO_LANGUAGE_CHANGE_ENABLED,
                 Global.HDMI_SYSTEM_AUDIO_CONTROL_ENABLED,
                 Global.MHL_INPUT_SWITCHING_ENABLED,
                 Global.MHL_POWER_CHARGE_ENABLED,
@@ -701,6 +708,19 @@ public class HdmiControlService extends SystemService {
                         }
                     }
                     // No need to propagate to HAL.
+                    break;
+                case Global.HDMI_CONTROL_ONE_TOUCH_PLAY_ENABLED:
+                    for (int type : mLocalDevices) {
+                        HdmiCecLocalDevice localDevice = mCecController.getLocalDevice(type);
+                        if (localDevice != null && localDevice instanceof HdmiCecLocalDeviceSource) {
+                            ((HdmiCecLocalDeviceSource)localDevice).setOneTouchPlay(enabled);
+                        }
+                    }
+                    break;
+                case Global.HDMI_CONTROL_AUTO_LANGUAGE_CHANGE_ENABLED:
+                    if (isPlaybackDevice() && (playback() != null)) {
+                        playback().setAutoLanguageChange(enabled);
+                    }
                     break;
                 case Global.HDMI_SYSTEM_AUDIO_CONTROL_ENABLED:
                     if (isTvDeviceEnabled()) {
@@ -2877,6 +2897,11 @@ public class HdmiControlService extends SystemService {
     @VisibleForTesting
     protected void onStandby(final int standbyAction) {
         assertRunOnServiceThread();
+        HdmiLogger.info("onStandby current power status " + mPowerStatus);
+        if (!mHdmiControlEnabled) {
+            HdmiLogger.error("onStandby hdmi disabled!");
+            return;
+        }
         mPowerStatus = HdmiControlManager.POWER_STATUS_TRANSIENT_TO_STANDBY;
         invokeVendorCommandListenersOnControlStateChanged(false,
                 HdmiControlManager.CONTROL_STATE_CHANGED_REASON_STANDBY);
@@ -2891,6 +2916,8 @@ public class HdmiControlService extends SystemService {
             return;
         }
 
+        mShutdownLatch = new CountDownLatch(1);
+
         disableDevices(new PendingActionClearedCallback() {
             @Override
             public void onCleared(HdmiCecLocalDevice device) {
@@ -2904,6 +2931,23 @@ public class HdmiControlService extends SystemService {
                 }
             }
         });
+
+        if (mShutdownLatch != null) {
+            HdmiLogger.info("onStandby wait all work ends " + mShutdownLatch);
+            try {
+                mShutdownLatch.await(AWAIT_TIME, TimeUnit.MILLISECONDS);
+            } catch (InterruptedException e) {
+                Slog.e(TAG, "shut down lock notify fail " + e);
+            }
+        }
+
+        // We should make sure the previous messages including <Standby> message
+        // on IO Thread has been sent.
+        if (!isAudioSystemDevice()) {
+            mCecController.setOption(OptionKey.SYSTEM_CEC_CONTROL, false);
+            mMhlController.setOption(OPTION_MHL_SERVICE_CONTROL, DISABLED);
+        }
+        HdmiLogger.info("onStandbyCompleted finally finished.");
     }
 
     private boolean canGoToStandby() {
@@ -2961,7 +3005,7 @@ public class HdmiControlService extends SystemService {
     @ServiceThreadOnly
     private void onStandbyCompleted(int standbyAction) {
         assertRunOnServiceThread();
-        Slog.v(TAG, "onStandbyCompleted");
+        HdmiLogger.info("onStandbyCompleted");
 
         if (mPowerStatus != HdmiControlManager.POWER_STATUS_TRANSIENT_TO_STANDBY) {
             return;
@@ -2971,10 +3015,12 @@ public class HdmiControlService extends SystemService {
             device.onStandby(mStandbyMessageReceived, standbyAction);
         }
         mStandbyMessageReceived = false;
-        if (!isAudioSystemDevice()) {
-            mCecController.setOption(OptionKey.SYSTEM_CEC_CONTROL, false);
-            mMhlController.setOption(OPTION_MHL_SERVICE_CONTROL, DISABLED);
-        }
+        mCecController.runOnIoThread(()->{
+            // Release the latch
+            if (mShutdownLatch != null) {
+                mShutdownLatch.countDown();
+            }
+        });
     }
 
     private void addVendorCommandListener(IHdmiVendorCommandListener listener, int deviceType) {
