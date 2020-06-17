@@ -142,6 +142,30 @@
       "revId": "ca394fa4198ad2cd2e9e7af3f7e4a3ebd57beabd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "64925bb2_0ae94e94",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/BpfCoordinator.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-17T06:02:25Z",
+      "side": 1,
+      "message": "Thanks all of you to help reviewing this approach. It is really helpful to me.",
+      "parentUuid": "8a301348_178f0b7c",
+      "range": {
+        "startLine": 97,
+        "startChar": 20,
+        "endLine": 97,
+        "endChar": 29
+      },
+      "revId": "ca394fa4198ad2cd2e9e7af3f7e4a3ebd57beabd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
