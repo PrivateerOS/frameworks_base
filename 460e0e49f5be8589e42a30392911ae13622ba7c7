@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5a4b0e67_932eaaa8",
+        "filename": "identity/java/android/security/identity/IdentityCredential.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1043663
+      },
+      "writtenOn": "2020-06-22T15:33:25Z",
+      "side": 1,
+      "message": "This change de-generalizes the API a little bit.  Not in practice, but it implies that they have to use the 18013-5 session encryption scheme.",
+      "range": {
+        "startLine": 44,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 67
+      },
+      "revId": "460e0e49f5be8589e42a30392911ae13622ba7c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7b8029dc_2247f98f",
+        "filename": "identity/java/android/security/identity/IdentityCredential.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1043663
+      },
+      "writtenOn": "2020-06-22T15:33:25Z",
+      "side": 1,
+      "message": "Ugh.  Do you really think we can\u0027t fix it?  Or get the API council\u0027s permission to remove it?  I\u0027m pretty sure they would rather pull it than ship a method that says \"do not use\".",
+      "range": {
+        "startLine": 65,
+        "startChar": 9,
+        "endLine": 68,
+        "endChar": 45
+      },
+      "revId": "460e0e49f5be8589e42a30392911ae13622ba7c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6bd8107f_4ef8015b",
+        "filename": "identity/java/android/security/identity/IdentityCredential.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1043663
+      },
+      "writtenOn": "2020-06-22T15:33:25Z",
+      "side": 1,
+      "message": "Ditto.",
+      "range": {
+        "startLine": 78,
+        "startChar": 4,
+        "endLine": 81,
+        "endChar": 45
+      },
+      "revId": "460e0e49f5be8589e42a30392911ae13622ba7c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
