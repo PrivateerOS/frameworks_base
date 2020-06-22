@@ -27,7 +27,10 @@ import java.util.Map;
  * This class parses a mailto scheme URL and then can be queried for
  * the parsed parameters. This implements RFC 2368.
  *
+ * @deprecated RFC 2368 has been obsoleted by RFC 6068. Please use your
+ *     own implementation instead. 
  */
+@Deprecated
 public class MailTo {
     
     static public final String MAILTO_SCHEME = "mailto:";
