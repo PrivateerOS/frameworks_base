@@ -29,11 +29,11 @@ import static com.android.networkstack.tethering.BpfCoordinator.StatsType;
 import static com.android.networkstack.tethering.BpfCoordinator.StatsType.STATS_PER_IFACE;
 import static com.android.networkstack.tethering.BpfCoordinator.StatsType.STATS_PER_UID;
 import static com.android.networkstack.tethering.TetheringConfiguration.DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS;
+import static com.android.testutils.MiscAssertsKt.assertThrows;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotNull;
 import static org.junit.Assert.assertNull;
-import static org.junit.Assert.fail;
 import static org.mockito.Matchers.any;
 import static org.mockito.Matchers.anyInt;
 import static org.mockito.Matchers.anyLong;
@@ -138,6 +138,11 @@ public class BpfCoordinatorTest {
         mTestLooper.dispatchAll();
     }
 
+    private void forwardAndWaitForIdle(long advanceTimeMs) {
+        mTestLooper.moveTimeForward(advanceTimeMs);
+        waitForIdle();
+    }
+
     private void setupFunctioningNetdInterface() throws Exception {
         when(mNetd.tetherOffloadGetStats()).thenReturn(new TetherStatsParcel[0]);
     }
@@ -177,12 +182,41 @@ public class BpfCoordinatorTest {
         return parcel;
     }
 
-    // Set up specific tether stats list and wait for the stats cache is updated by polling thread
-    // in the coordinator. Beware of that it is only used for the default polling interval.
-    private void setTetherOffloadStatsList(TetherStatsParcel[] tetherStatsList) throws Exception {
-        when(mNetd.tetherOffloadGetStats()).thenReturn(tetherStatsList);
-        mTestLooper.moveTimeForward(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
-        waitForIdle();
+    private class TestTetherStats {
+        public final String iface;
+        public final long rxBytes;
+        public final long rxPackets;
+        public final long txBytes;
+        public final long txPackets;
+
+        TestTetherStats(@NonNull String iface, long rxBytes, long rxPackets, long txBytes,
+                long txPackets) {
+            this.iface = iface;
+            this.rxBytes = rxBytes;
+            this.rxPackets = rxPackets;
+            this.txBytes = txBytes;
+            this.txPackets = txPackets;
+        }
+    };
+
+    private void pushAndExpectNotifyStatsUpdated(@NonNull TestTetherStats[] expectedStatsList) {
+        // Used to store the expected result {@link NetworkStats} objects which is built from
+        // expected TestTetherStats list. Note that the pointed objects may be replaced because
+        // NetworkStats#add, #addEntry return a new constructed NetworkStats object that contains
+        // the result.
+        NetworkStats expectedIfaceStats = new NetworkStats(0L, 0);
+        NetworkStats expectedUidStats = new NetworkStats(0L, 0);
+
+        for (final TestTetherStats stats : expectedStatsList) {
+            expectedIfaceStats = expectedIfaceStats.add(new NetworkStats(0L, 0).addEntry(
+                    buildTestEntry(STATS_PER_IFACE, stats.iface, stats.rxBytes, stats.rxPackets,
+                    stats.txBytes, stats.txPackets)));
+            expectedUidStats = expectedUidStats.add(new NetworkStats(0L, 0).addEntry(
+                    buildTestEntry(STATS_PER_UID, stats.iface, stats.rxBytes, stats.rxPackets,
+                    stats.txBytes, stats.txPackets)));
+        }
+        mTetherStatsProvider.pushTetherStats();
+        mTetherStatsProviderCb.expectNotifyStatsUpdated(expectedIfaceStats, expectedUidStats);
     }
 
     @Test
@@ -204,44 +238,25 @@ public class BpfCoordinatorTest {
 
         // [1] Both interface stats are changed.
         // Setup the tether stats of wlan and mobile interface. Note that move forward the time of
-        // the looper to make sure the new tether stats has been updated by polling update thread.
-        setTetherOffloadStatsList(new TetherStatsParcel[] {
+        // the looper to make sure the new tether stats has been updated by polling update task.
+        when(mNetd.tetherOffloadGetStats()).thenReturn(new TetherStatsParcel[] {
                 buildTestTetherStatsParcel(wlanIfIndex, 1000, 100, 2000, 200),
                 buildTestTetherStatsParcel(mobileIfIndex, 3000, 300, 4000, 400)});
-
-        final NetworkStats expectedIfaceStats = new NetworkStats(0L, 2)
-                .addEntry(buildTestEntry(STATS_PER_IFACE, wlanIface, 1000, 100, 2000, 200))
-                .addEntry(buildTestEntry(STATS_PER_IFACE, mobileIface, 3000, 300, 4000, 400));
-
-        final NetworkStats expectedUidStats = new NetworkStats(0L, 2)
-                .addEntry(buildTestEntry(STATS_PER_UID, wlanIface, 1000, 100, 2000, 200))
-                .addEntry(buildTestEntry(STATS_PER_UID, mobileIface, 3000, 300, 4000, 400));
-
-        // Force pushing stats update to verify the stats reported.
-        // TODO: Perhaps make #expectNotifyStatsUpdated to use test TetherStatsParcel object for
-        // verifying the notification.
-        mTetherStatsProvider.pushTetherStats();
-        mTetherStatsProviderCb.expectNotifyStatsUpdated(expectedIfaceStats, expectedUidStats);
+        forwardAndWaitForIdle(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
+        pushAndExpectNotifyStatsUpdated(new TestTetherStats[] {
+                new TestTetherStats(wlanIface, 1000, 100, 2000, 200),
+                new TestTetherStats(mobileIface, 3000, 300, 4000, 400)});
 
         // [2] Only one interface stats is changed.
-        // The tether stats of mobile interface is accumulated and The tether stats of wlan
-        // interface is the same.
-        setTetherOffloadStatsList(new TetherStatsParcel[] {
+        // The tether stats of mobile interface is accumulated and the tether stats of wlan
+        // interface is the same. Expect that only diff of stats is reported.
+        when(mNetd.tetherOffloadGetStats()).thenReturn(new TetherStatsParcel[] {
                 buildTestTetherStatsParcel(wlanIfIndex, 1000, 100, 2000, 200),
                 buildTestTetherStatsParcel(mobileIfIndex, 3010, 320, 4030, 440)});
-
-        final NetworkStats expectedIfaceStatsDiff = new NetworkStats(0L, 2)
-                .addEntry(buildTestEntry(STATS_PER_IFACE, wlanIface, 0, 0, 0, 0))
-                .addEntry(buildTestEntry(STATS_PER_IFACE, mobileIface, 10, 20, 30, 40));
-
-        final NetworkStats expectedUidStatsDiff = new NetworkStats(0L, 2)
-                .addEntry(buildTestEntry(STATS_PER_UID, wlanIface, 0, 0, 0, 0))
-                .addEntry(buildTestEntry(STATS_PER_UID, mobileIface, 10, 20, 30, 40));
-
-        // Force pushing stats update to verify that only diff of stats is reported.
-        mTetherStatsProvider.pushTetherStats();
-        mTetherStatsProviderCb.expectNotifyStatsUpdated(expectedIfaceStatsDiff,
-                expectedUidStatsDiff);
+        forwardAndWaitForIdle(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
+        pushAndExpectNotifyStatsUpdated(new TestTetherStats[] {
+                new TestTetherStats(wlanIface, 0, 0, 0, 0),
+                new TestTetherStats(mobileIface, 10, 20, 30, 40)});
 
         // [3] Stop coordinator.
         // Shutdown the coordinator and clear the invocation history, especially the
@@ -249,10 +264,56 @@ public class BpfCoordinatorTest {
         coordinator.stopPolling();
         clearInvocations(mNetd);
 
-        // Verify the polling update thread stopped.
-        mTestLooper.moveTimeForward(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
-        waitForIdle();
+        // Verify the polling update task stopped.
+        forwardAndWaitForIdle(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
         verify(mNetd, never()).tetherOffloadGetStats();
+    }
+
+    @Test
+    public void testGetForwardedStats_UpstreamChanged() throws Exception {
+        setupFunctioningNetdInterface();
+
+        final BpfCoordinator coordinator = makeBpfCoordinator();
+        coordinator.startPolling();
+
+        // Note that two mobile upstream interfaces use the same interface name. Suppose the mobile
+        // upstream has disconnected and connected again. Its interface index is changed.
+        final String wlanIface = "wlan0";
+        final Integer wlanIfIndex = 100;
+        final String mobileIface = "rmnet_data0";
+        final Integer mobileIfIndex = 101;
+        final Integer mobileIfIndex2 = 102;
+
+        coordinator.addUpstreamNameToLookupTable(wlanIfIndex, wlanIface);
+        coordinator.addUpstreamNameToLookupTable(mobileIfIndex, mobileIface);
+        coordinator.addUpstreamNameToLookupTable(mobileIfIndex2, mobileIface);
+
+        // The upstream is changed by the order: wlan, mobile#1 and mobile#2.
+        // Suppose that the delta of stats of each interface is zero while switching upstream. In
+        // other words, the delta stats which is reported by removing the last rule on each
+        // upstream can be ignored. That makes the test simpler.
+        // See BpfCoordinator#tetherOffloadRuleRemove.
+
+        // Switch upstream to wlan.
+        when(mNetd.tetherOffloadGetStats()).thenReturn(new TetherStatsParcel[] {
+                buildTestTetherStatsParcel(wlanIfIndex, 1000, 100, 2000, 200)});
+        forwardAndWaitForIdle(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
+
+        // Switch upstream to mobile#1.
+        when(mNetd.tetherOffloadGetStats()).thenReturn(new TetherStatsParcel[] {
+                buildTestTetherStatsParcel(mobileIfIndex, 3000, 300, 4000, 400)});
+        forwardAndWaitForIdle(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
+
+        // Switch upstream to mobile#2.
+        when(mNetd.tetherOffloadGetStats()).thenReturn(new TetherStatsParcel[] {
+                buildTestTetherStatsParcel(mobileIfIndex2, 10, 20, 30, 40)});
+        forwardAndWaitForIdle(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
+
+        // Expect that all stats are reported and the stats of the same upstream interface name
+        // are accumulated.
+        pushAndExpectNotifyStatsUpdated(new TestTetherStats[] {
+                new TestTetherStats(wlanIface, 1000, 100, 2000, 200),
+                new TestTetherStats(mobileIface, 3010, 320, 4030, 440)});
     }
 
     @Test
@@ -275,22 +336,26 @@ public class BpfCoordinatorTest {
         when(mNetd.tetherOffloadGetStats()).thenReturn(
                 new TetherStatsParcel[] {buildTestTetherStatsParcel(mobileIfIndex, 0, 0, 0, 0)});
         mTetherStatsProvider.onSetAlert(100);
-        mTestLooper.moveTimeForward(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
-        waitForIdle();
+        forwardAndWaitForIdle(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
         mTetherStatsProviderCb.assertNoCallback();
 
         // Verify that notifyAlertReached fired when quota is reached.
         when(mNetd.tetherOffloadGetStats()).thenReturn(
                 new TetherStatsParcel[] {buildTestTetherStatsParcel(mobileIfIndex, 50, 0, 50, 0)});
-        mTestLooper.moveTimeForward(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
-        waitForIdle();
+        forwardAndWaitForIdle(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
         mTetherStatsProviderCb.expectNotifyAlertReached();
 
         // Verify that set quota with UNLIMITED won't trigger any callback.
         mTetherStatsProvider.onSetAlert(QUOTA_UNLIMITED);
-        mTestLooper.moveTimeForward(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
-        waitForIdle();
+        forwardAndWaitForIdle(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
         mTetherStatsProviderCb.assertNoCallback();
+
+        // Verify that invalid quota causes exception.
+        // The valid range of quota is 0..max_int64 or -1 (unlimited).
+        assertThrows(IllegalArgumentException.class, () -> {
+            mTetherStatsProvider.onSetAlert(Long.MIN_VALUE /* bad */);
+            waitForIdle();
+        });
     }
 
     // The custom ArgumentMatcher simply comes from IpServerTest.
@@ -369,14 +434,10 @@ public class BpfCoordinatorTest {
 
         // [3] Invalid limit.
         // The valid range of quota is 0..max_int64 or -1 (unlimited).
-        final long invalidLimit = Long.MIN_VALUE;
-        try {
-            mTetherStatsProvider.onSetLimit(mobileIface, invalidLimit);
+        assertThrows(IllegalArgumentException.class, () -> {
+            mTetherStatsProvider.onSetLimit(mobileIface, Long.MIN_VALUE /* bad */);
             waitForIdle();
-            fail("No exception thrown for invalid limit " + invalidLimit + ".");
-        } catch (IllegalArgumentException expected) {
-            assertEquals(expected.getMessage(), "invalid quota value " + invalidLimit);
-        }
+        });
     }
 
     // TODO: Test the case in which the rules are changed from different IpServer objects.
@@ -499,61 +560,79 @@ public class BpfCoordinatorTest {
                 .addEntry(buildTestEntry(STATS_PER_UID, mobileIface, 50, 60, 70, 80)));
     }
 
+    // TODO: Perhaps verify that the coordinator is initialized with tethering configuration BPF
+    // offload enabled.
     @Test
     public void testTetheringConfigDisable() throws Exception {
         setupFunctioningNetdInterface();
-        when(mTetherConfig.isBpfOffloadEnabled()).thenReturn(false);
 
-        final BpfCoordinator coordinator = makeBpfCoordinator();
-        coordinator.startPolling();
+        // Expect that the BPF offload of the coordinator is always disabled. Once the coordinator
+        // object is initialized with tethering configuration BPF offload disabled, it can't be
+        // enabled anymore because the coordinator only reads the BPF offload flag of tethering
+        // configuration in the constructor.
+        BpfCoordinator coordinator = null;
+        for (boolean enable : new boolean[] {false, true /* expect to be ignored */}) {
+            // Apply the test BPF offload flag of tethering configuration.
+            when(mTetherConfig.isBpfOffloadEnabled()).thenReturn(enable);
 
-        // The tether stats polling task should not be scheduled.
-        mTestLooper.moveTimeForward(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
-        waitForIdle();
-        verify(mNetd, never()).tetherOffloadGetStats();
+            // Initialize the coordinator once and BPF offload is disabled.
+            if (coordinator == null) {
+                coordinator = makeBpfCoordinator();
+            }
 
-        // The interface name lookup table can't be added.
-        final String iface = "rmnet_data0";
-        final Integer ifIndex = 100;
-        coordinator.addUpstreamNameToLookupTable(ifIndex, iface);
-        assertEquals(0, coordinator.getInterfaceNamesForTesting().size());
+            // The tether stats polling task should not be scheduled.
+            coordinator.startPolling();
+            forwardAndWaitForIdle(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS);
+            verify(mNetd, never()).tetherOffloadGetStats();
 
-        // The rule can't be added.
-        final InetAddress neigh = InetAddresses.parseNumericAddress("2001:db8::1");
-        final MacAddress mac = MacAddress.fromString("00:00:00:00:00:0a");
-        final Ipv6ForwardingRule rule = buildTestForwardingRule(ifIndex, neigh, mac);
-        coordinator.tetherOffloadRuleAdd(mIpServer, rule);
-        verify(mNetd, never()).tetherOffloadRuleAdd(any());
-        LinkedHashMap<Inet6Address, Ipv6ForwardingRule> rules =
-                coordinator.getForwardingRulesForTesting().get(mIpServer);
-        assertNull(rules);
+            // The interface name lookup table can't be added.
+            final String iface = "rmnet_data0";
+            final Integer ifIndex = 100;
+            coordinator.addUpstreamNameToLookupTable(ifIndex, iface);
+            assertEquals(0, coordinator.getInterfaceNamesForTesting().size());
 
-        // The rule can't be removed. This is not a realistic case because adding rule is not
-        // allowed. That implies no rule could be removed, cleared or updated. Verify these
-        // cases just in case.
-        rules = new LinkedHashMap<Inet6Address, Ipv6ForwardingRule>();
-        rules.put(rule.address, rule);
-        coordinator.getForwardingRulesForTesting().put(mIpServer, rules);
-        coordinator.tetherOffloadRuleRemove(mIpServer, rule);
-        verify(mNetd, never()).tetherOffloadRuleRemove(any());
-        rules = coordinator.getForwardingRulesForTesting().get(mIpServer);
-        assertNotNull(rules);
-        assertEquals(1, rules.size());
+            // The rule can't be added.
+            final InetAddress neigh = InetAddresses.parseNumericAddress("2001:db8::1");
+            final MacAddress mac = MacAddress.fromString("00:00:00:00:00:0a");
+            final Ipv6ForwardingRule rule = buildTestForwardingRule(ifIndex, neigh, mac);
+            coordinator.tetherOffloadRuleAdd(mIpServer, rule);
+            verify(mNetd, never()).tetherOffloadRuleAdd(any());
+            LinkedHashMap<Inet6Address, Ipv6ForwardingRule> rules =
+                    coordinator.getForwardingRulesForTesting().get(mIpServer);
+            assertNull(rules);
 
-        // The rule can't be cleared.
-        coordinator.tetherOffloadRuleClear(mIpServer);
-        verify(mNetd, never()).tetherOffloadRuleRemove(any());
-        rules = coordinator.getForwardingRulesForTesting().get(mIpServer);
-        assertNotNull(rules);
-        assertEquals(1, rules.size());
+            // The rule can't be removed. This is not a realistic case because adding rule is not
+            // allowed. That implies no rule could be removed, cleared or updated. Verify these
+            // cases just in case.
+            rules = new LinkedHashMap<Inet6Address, Ipv6ForwardingRule>();
+            rules.put(rule.address, rule);
+            coordinator.getForwardingRulesForTesting().put(mIpServer, rules);
+            coordinator.tetherOffloadRuleRemove(mIpServer, rule);
+            verify(mNetd, never()).tetherOffloadRuleRemove(any());
+            rules = coordinator.getForwardingRulesForTesting().get(mIpServer);
+            assertNotNull(rules);
+            assertEquals(1, rules.size());
 
-        // The rule can't be updated.
-        coordinator.tetherOffloadRuleUpdate(mIpServer, rule.upstreamIfindex + 1 /* new */);
-        verify(mNetd, never()).tetherOffloadRuleRemove(any());
-        verify(mNetd, never()).tetherOffloadRuleAdd(any());
-        rules = coordinator.getForwardingRulesForTesting().get(mIpServer);
-        assertNotNull(rules);
-        assertEquals(1, rules.size());
+            // The rule can't be cleared.
+            coordinator.tetherOffloadRuleClear(mIpServer);
+            verify(mNetd, never()).tetherOffloadRuleRemove(any());
+            rules = coordinator.getForwardingRulesForTesting().get(mIpServer);
+            assertNotNull(rules);
+            assertEquals(1, rules.size());
+
+            // The rule can't be updated.
+            coordinator.tetherOffloadRuleUpdate(mIpServer, rule.upstreamIfindex + 1 /* new */);
+            verify(mNetd, never()).tetherOffloadRuleRemove(any());
+            verify(mNetd, never()).tetherOffloadRuleAdd(any());
+            rules = coordinator.getForwardingRulesForTesting().get(mIpServer);
+            assertNotNull(rules);
+            assertEquals(1, rules.size());
+
+            // Clean up.
+            coordinator.stopPolling();
+            coordinator.getInterfaceNamesForTesting().clear();
+            coordinator.getForwardingRulesForTesting().clear();
+        }
     }
 
     @Test
@@ -569,8 +648,8 @@ public class BpfCoordinatorTest {
 
         // [2] Expect the invalid polling interval isn't applied. The valid range of interval is
         // DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS..max_long.
-        for (final int interval
-                : new int[] {0, 100, DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS - 1}) {
+        for (final int interval : new int[]
+                {Integer.MIN_VALUE, 0, 100, DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS - 1}) {
             when(mTetherConfig.getOffloadPollInterval()).thenReturn(interval);
             coordinator.startPolling();
             assertEquals(DEFAULT_TETHER_OFFLOAD_POLL_INTERVAL_MS, coordinator.getPollingInterval());
@@ -579,7 +658,9 @@ public class BpfCoordinatorTest {
 
         // [3] Set a specific polling interval which is larger than default value.
         // Use a large polling interval to avoid flaky test because the time forwarding
-        // approximation is used to verify the scheduled time of the polling thread.
+        // approximation is used to verify the scheduled time of the polling task. Note that the
+        // chosen polling interval is in multiples of 10. That can avoid round-off error in
+        // moving the time forward 10% or 90% while verifying the polling task scheduled time.
         final int pollingInterval = 100_000;
         when(mTetherConfig.getOffloadPollInterval()).thenReturn(pollingInterval);
         coordinator.startPolling();
@@ -588,20 +669,17 @@ public class BpfCoordinatorTest {
         assertEquals(pollingInterval, coordinator.getPollingInterval());
 
         // Start on a new polling time slot.
-        mTestLooper.moveTimeForward(pollingInterval);
-        waitForIdle();
+        forwardAndWaitForIdle(pollingInterval);
         clearInvocations(mNetd);
 
-        // Move time forward to 90% polling interval time. Expect that the polling thread has not
+        // Move time forward to 90% polling interval time. Expect that the polling task has not
         // scheduled yet.
-        mTestLooper.moveTimeForward((long) (pollingInterval * 0.9));
-        waitForIdle();
+        forwardAndWaitForIdle((long) (pollingInterval * 0.9));
         verify(mNetd, never()).tetherOffloadGetStats();
 
         // Move time forward to the remaining 10% polling interval time. Expect that the polling
-        // thread has scheduled.
-        mTestLooper.moveTimeForward((long) (pollingInterval * 0.1));
-        waitForIdle();
+        // task has scheduled.
+        forwardAndWaitForIdle((long) (pollingInterval * 0.1));
         verify(mNetd).tetherOffloadGetStats();
     }
 }
