@@ -68,6 +68,30 @@
       "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2d2e9465_623da244",
+        "filename": "services/core/java/com/android/server/RuntimeService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2020-06-23T16:13:29Z",
+      "side": 1,
+      "message": "Good idea! Actually, I plan to do it too, but after this CL. I don\u0027t want to re-name/ refactor the API too much her.\n\n1) looks good, but probably TimeZoneDebugInfo?",
+      "parentUuid": "1ddee3b1_5cad5abf",
+      "range": {
+        "startLine": 26,
+        "startChar": 33,
+        "endLine": 26,
+        "endChar": 49
+      },
+      "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
