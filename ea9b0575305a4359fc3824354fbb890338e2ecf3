@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1348ce60_110a23f0",
+        "filename": "core/java/android/text/format/Time.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1069,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-06-23T15:44:47Z",
+      "side": 1,
+      "message": "lookupZoneInfoData?",
+      "range": {
+        "startLine": 1069,
+        "startChar": 33,
+        "endLine": 1069,
+        "endChar": 55
+      },
+      "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03266d00_c27d0d8d",
+        "filename": "core/java/android/text/format/TimeFormatter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-06-23T15:44:47Z",
+      "side": 1,
+      "message": "I suggest pulling out the TimeZone, and/or the resulting String as a variable - there\u0027s a lot going on here.",
+      "range": {
+        "startLine": 417,
+        "startChar": 36,
+        "endLine": 417,
+        "endChar": 44
+      },
+      "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1ddee3b1_5cad5abf",
+        "filename": "services/core/java/com/android/server/RuntimeService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-06-23T15:44:47Z",
+      "side": 1,
+      "message": "CoreLibraryDebug was envisioned as a one-stop shop to be called by the runtime during dumpsys to grab all debug information for libcore back when the plan was to have a single module for all of libcore. It only has time zone info in it, but that\u0027s because I\u0027m the only person who put stuff there *so far*. This name (i18n.timezone + CoreLibraryDebug) now smells.\n\nEither:\n1) Make it timezone specific - e.g. TimeZoneInfoDebug\n2) Make it I18N module specific - e.g I18nModuleDebug\n3) Put it back and expose the APIs it needs to communicate across modules to get the info it needs to continue in it\u0027s role as a one-stop shop.\n\n1 would be bad IMO, but I could see 2 or 3 working.",
+      "range": {
+        "startLine": 26,
+        "startChar": 33,
+        "endLine": 26,
+        "endChar": 49
+      },
+      "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
