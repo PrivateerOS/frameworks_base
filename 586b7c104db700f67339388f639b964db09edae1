@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6c1291d7_b7acfbd6",
+        "filename": "core/java/android/text/format/TimeFormatter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-06-23T18:20:40Z",
+      "side": 1,
+      "message": "I actually wonder if there might be a cheaper way of doing this. There\u0027s a lot of work happening to just get the display name from the ID here. Could zoneInfoData be given a method?",
+      "range": {
+        "startLine": 417,
+        "startChar": 36,
+        "endLine": 417,
+        "endChar": 44
+      },
+      "revId": "586b7c104db700f67339388f639b964db09edae1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86171ca5_0e21b33e",
+        "filename": "services/core/java/com/android/server/RuntimeService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-06-23T18:20:40Z",
+      "side": 1,
+      "message": "Just FYI - This was written to support the \"runtime module\". Since that\u0027s not a thing any more, so you can turn it into something else if you like, e.g. the InternationalizationModuleService.",
+      "range": {
+        "startLine": 44,
+        "startChar": 13,
+        "endLine": 44,
+        "endChar": 27
+      },
+      "revId": "586b7c104db700f67339388f639b964db09edae1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

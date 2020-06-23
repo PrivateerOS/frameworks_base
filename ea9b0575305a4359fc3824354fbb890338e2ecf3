@@ -92,6 +92,30 @@
       "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "01957c32_93a08711",
+        "filename": "services/core/java/com/android/server/RuntimeService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-06-23T18:20:40Z",
+      "side": 1,
+      "message": "Well, 1 was the option I didn\u0027t like because it seems needlessly narrowly scoped / overkill to have all that code just for spitting out a few time zone versions / config.\n\ne.g. You may want to add ICU debug info later for bug reports, especially if you start allowing overlays.\n\nI originally envisioned that the runtime folks would have big need for something like this to report ART runtime config / stats / etc. in bug reports. e.g. if we ended / will end up with a single ART binary that operates across various kernels / Android releases I imagine there would be a lot of variables / metrics that would have to be gathered at runtime rather than build time. \n\nClearly, it\u0027s less of a concern for you if you make it I18N module specific - the ART team could add something for their own needs (but I suggest RuntimeService probably should be renamed to stay out of their way).",
+      "parentUuid": "2d2e9465_623da244",
+      "range": {
+        "startLine": 26,
+        "startChar": 33,
+        "endLine": 26,
+        "endChar": 49
+      },
+      "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
