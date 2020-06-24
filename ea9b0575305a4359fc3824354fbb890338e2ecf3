@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4ccaf3de_2d37c16c",
+        "filename": "core/java/android/text/format/Time.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1069,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2020-06-24T17:49:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1348ce60_110a23f0",
+      "range": {
+        "startLine": 1069,
+        "startChar": 33,
+        "endLine": 1069,
+        "endChar": 55
+      },
+      "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "03266d00_c27d0d8d",
         "filename": "core/java/android/text/format/TimeFormatter.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2020-06-23T15:44:47Z",
       "side": 1,
       "message": "I suggest pulling out the TimeZone, and/or the resulting String as a variable - there\u0027s a lot going on here.",
+      "range": {
+        "startLine": 417,
+        "startChar": 36,
+        "endLine": 417,
+        "endChar": 44
+      },
+      "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "40cbe307_0a8bf18c",
+        "filename": "core/java/android/text/format/TimeFormatter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2020-06-24T17:49:50Z",
+      "side": 1,
+      "message": "I initially want to put more work to get it working, but the Time class is deprecated. I could see a little performance change here, but does it break a use case or edge case?\n\nTimeZone is in ojluni, and it\u0027s a bit harder to be pulled into I18n module, though I can re-implement it with ICU.",
+      "parentUuid": "03266d00_c27d0d8d",
       "range": {
         "startLine": 417,
         "startChar": 36,
@@ -116,6 +164,30 @@
       "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7bdec811_b3b69928",
+        "filename": "services/core/java/com/android/server/RuntimeService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2020-06-24T17:49:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "01957c32_93a08711",
+      "range": {
+        "startLine": 26,
+        "startChar": 33,
+        "endLine": 26,
+        "endChar": 49
+      },
+      "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
