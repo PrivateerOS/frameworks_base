@@ -89,6 +89,7 @@ import static com.android.testutils.MiscAssertsKt.assertLength;
 import static com.android.testutils.MiscAssertsKt.assertRunsInAtMost;
 import static com.android.testutils.MiscAssertsKt.assertThrows;
 import static com.android.testutils.TestableNetworkCallback.CallbackEntry.AVAILABLE;
+import static com.android.testutils.TestableNetworkCallback.CallbackEntry.BLOCKED_STATUS;
 import static com.android.testutils.TestableNetworkCallback.CallbackEntry.LINK_PROPERTIES_CHANGED;
 import static com.android.testutils.TestableNetworkCallback.CallbackEntry.LOSING;
 import static com.android.testutils.TestableNetworkCallback.CallbackEntry.LOST;
@@ -253,6 +254,7 @@ import com.android.testutils.ExceptionUtils;
 import com.android.testutils.HandlerUtilsKt;
 import com.android.testutils.TestableNetworkCallback;
 import com.android.testutils.TestableNetworkCallback.CallbackEntry;
+import com.android.testutils.TestableNetworkCallback.CallbackEntry.BlockedStatus;
 import com.android.testutils.TestableNetworkCallback.CallbackEntry.CapabilitiesChanged;
 import com.android.testutils.TestableNetworkCallback.CallbackEntry.Losing;
 
@@ -1789,6 +1791,10 @@ public class ConnectivityServiceTest {
         public void expectLinkProperties(final TestNetworkAgentWrapper agent,
                 final Function1<? super LinkProperties, Boolean> valid) {
             expectLinkProperties(agent.getNetwork(), valid);
+        }
+        public void expectBlocked(final boolean blocked, final TestNetworkAgentWrapper agent) {
+            expect(BLOCKED_STATUS, it -> it.getNetwork().equals(agent.getNetwork())
+                    && ((BlockedStatus) it).getBlocked() == blocked);
         }
 
         public <T extends CallbackEntry> T expect(final KClass<T> type,
@@ -5988,40 +5994,40 @@ public class ConnectivityServiceTest {
         cellNetworkCallback.expectAvailableThenValidatedCallbacks(mCellNetworkAgent);
 
         setUidRulesChanged(RULE_REJECT_ALL);
-        cellNetworkCallback.expectBlockedStatusCallback(true, mCellNetworkAgent);
+        cellNetworkCallback.expectBlocked(true, mCellNetworkAgent);
 
         // ConnectivityService should cache it not to invoke the callback again.
         setUidRulesChanged(RULE_REJECT_METERED);
         cellNetworkCallback.expectNoEvent();
 
         setUidRulesChanged(RULE_NONE);
-        cellNetworkCallback.expectBlockedStatusCallback(false, mCellNetworkAgent);
+        cellNetworkCallback.expectBlocked(false, mCellNetworkAgent);
 
         setUidRulesChanged(RULE_REJECT_METERED);
-        cellNetworkCallback.expectBlockedStatusCallback(true, mCellNetworkAgent);
+        cellNetworkCallback.expectBlocked(true, mCellNetworkAgent);
 
         // Restrict the network based on UID rule and NOT_METERED capability change.
         mCellNetworkAgent.addCapability(NET_CAPABILITY_NOT_METERED);
         cellNetworkCallback.expectCapabilities(mCellNetworkAgent,
                 caps -> caps.hasCapability(NET_CAPABILITY_NOT_METERED));
-        cellNetworkCallback.expectBlockedStatusCallback(false, mCellNetworkAgent);
+        cellNetworkCallback.expectBlocked(false, mCellNetworkAgent);
         mCellNetworkAgent.removeCapability(NET_CAPABILITY_NOT_METERED);
         cellNetworkCallback.expectCapabilities(mCellNetworkAgent,
                 caps -> !caps.hasCapability(NET_CAPABILITY_NOT_METERED));
-        cellNetworkCallback.expectBlockedStatusCallback(true, mCellNetworkAgent);
+        cellNetworkCallback.expectBlocked(true, mCellNetworkAgent);
         setUidRulesChanged(RULE_ALLOW_METERED);
-        cellNetworkCallback.expectBlockedStatusCallback(false, mCellNetworkAgent);
+        cellNetworkCallback.expectBlocked(false, mCellNetworkAgent);
 
         setUidRulesChanged(RULE_NONE);
         cellNetworkCallback.expectNoEvent();
 
         // Restrict the network based on BackgroundRestricted.
         setRestrictBackgroundChanged(true);
-        cellNetworkCallback.expectBlockedStatusCallback(true, mCellNetworkAgent);
+        cellNetworkCallback.expectBlocked(true, mCellNetworkAgent);
         setRestrictBackgroundChanged(true);
         cellNetworkCallback.expectNoEvent();
         setRestrictBackgroundChanged(false);
-        cellNetworkCallback.expectBlockedStatusCallback(false, mCellNetworkAgent);
+        cellNetworkCallback.expectBlocked(false, mCellNetworkAgent);
         cellNetworkCallback.expectNoEvent();
 
         cellNetworkCallback.unregister();
@@ -6059,9 +6065,9 @@ public class ConnectivityServiceTest {
         mCellNetworkAgent.addCapability(NET_CAPABILITY_NOT_METERED);
         defaultCallback.expectCapabilities(mCellNetworkAgent,
                 caps -> caps.hasCapability(NET_CAPABILITY_NOT_METERED));
-        defaultCallback.expectBlockedStatusCallback(false, mCellNetworkAgent);
+        defaultCallback.expectBlocked(false, mCellNetworkAgent);
 
-        // Verify there's no Networkcallbacks invoked after data saver on/off.
+        // Verify there's no NetworkCallbacks invoked after data saver on/off.
         setRestrictBackgroundChanged(true);
         setRestrictBackgroundChanged(false);
         defaultCallback.expectNoEvent();
