@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9a77e135_1e8e09a5",
+        "filename": "services/core/java/com/android/server/RuntimeService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-06-25T13:40:25Z",
+      "side": 1,
+      "message": "Still in timezone. Maybe for a follow-up - is there a better package for something that is module-wide?\n\n[Hopefully you saw the bug this morning where I used this information from the RuntimeService to prove the cause was a partner doing a bad cherry-pick. So pleased when debug info actually helps.]",
+      "range": {
+        "startLine": 27,
+        "startChar": 24,
+        "endLine": 27,
+        "endChar": 32
+      },
+      "revId": "e9705cf16f5b8a39c0397e8829316fc56925203a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f2ca80d_3746bf1b",
+        "filename": "services/core/java/com/android/server/RuntimeService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-06-25T13:40:25Z",
+      "side": 1,
+      "message": "coreLibraryDebugInfo -\u003e i18nModuleDebugInfo.",
+      "range": {
+        "startLine": 63,
+        "startChar": 18,
+        "endLine": 63,
+        "endChar": 38
+      },
+      "revId": "e9705cf16f5b8a39c0397e8829316fc56925203a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "1a04310c_bedec222",
+        "filename": "core/java/android/text/format/TimeFormatter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-06-25T13:40:25Z",
+      "side": 1,
+      "message": "It shouldn\u0027t break anything if you submit like this.\n\nSuggestion for a possible follow-up:\n\nIt\u0027s a pity there isn\u0027t a chunk of reusable code you could, well, reuse. Having a zoneInfoData is almost the whole way to having a TimeZone so it seems a shame to have to create a TimeZone object from scratch just to call getDisplayName() (which doesn\u0027t use much (any?) rules data).\n\nMaybe one way to resolve this would be change TimeZone (which already has big patch to use ICU for getDisplayName()) to call to a new static method \"libcore.icu.TimeZoneNames.getDisplayName(String timeZoneId, int style, Locale locale)\" for the getDisplayName() impl. Once you have TimeZoneNames.getDisplayName() you could call that from here instead, or put an indirect method on ZoneInfoData if you prefer.\n\nI notice there\u0027s already a dependency from libcore.icu.TimeZoneNames back to TimeZone.createGmtOffsetString() for the \"GMT+XX:YY\" string it uses as fallback so moving things around more may actually make things tidier if you intend to move libcore.icu to the I18N module. That createGmtOffsetString() is used in a few places like SimpleDateFormat.\n\nOf course, when all this was written nobody ever imagined that somebody would be bisecting libcore. There will be all sorts of X calls Y calls Z calls X type relationships that now cross an API boundary and need to be unpicked.",
+      "parentUuid": "40cbe307_0a8bf18c",
+      "range": {
+        "startLine": 417,
+        "startChar": 36,
+        "endLine": 417,
+        "endChar": 44
+      },
+      "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1ddee3b1_5cad5abf",
         "filename": "services/core/java/com/android/server/RuntimeService.java",
         "patchSetId": 1
