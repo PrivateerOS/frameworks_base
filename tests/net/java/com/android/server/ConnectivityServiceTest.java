@@ -3330,7 +3330,8 @@ public class ConnectivityServiceTest {
         dfltNetworkCallback.registerDefault();
         // We should get onAvailable(), onCapabilitiesChanged(), onLinkPropertiesChanged(),
         // as well as onNetworkSuspended() in rapid succession.
-        dfltNetworkCallback.expectAvailableAndSuspendedCallbacks(mCellNetworkAgent, true);
+        dfltNetworkCallback.expectAvailableCallbacks(mCellNetworkAgent.getNetwork(),
+                true /* suspended */);
         dfltNetworkCallback.expectNoEvent();
         dfltNetworkCallback.unregister();
 
@@ -3792,8 +3793,8 @@ public class ConnectivityServiceTest {
 
         mWiFiNetworkAgent = new TestNetworkAgentWrapper(TRANSPORT_WIFI);
         mWiFiNetworkAgent.connect(false);
-        networkCallback.expectAvailableCallbacks(mWiFiNetworkAgent, false, false, false,
-                TEST_CALLBACK_TIMEOUT_MS);
+        networkCallback.expectAvailableCallbacks(mWiFiNetworkAgent.getNetwork(),
+                false /* suspended */, false /* validated */, false /* blocked */);
 
         // pass timeout and validate that UNAVAILABLE is not called
         networkCallback.expectNoEvent();
@@ -3812,8 +3813,8 @@ public class ConnectivityServiceTest {
 
         mWiFiNetworkAgent = new TestNetworkAgentWrapper(TRANSPORT_WIFI);
         mWiFiNetworkAgent.connect(false);
-        networkCallback.expectAvailableCallbacks(mWiFiNetworkAgent, false, false, false,
-                TEST_CALLBACK_TIMEOUT_MS);
+        networkCallback.expectAvailableCallbacks(mWiFiNetworkAgent.getNetwork(),
+                false /* suspended */, false /* validated */, false /* blocked */);
         mWiFiNetworkAgent.disconnect();
         networkCallback.expect(LOST, mWiFiNetworkAgent);
 
