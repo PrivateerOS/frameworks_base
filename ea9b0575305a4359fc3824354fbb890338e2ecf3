@@ -120,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "b5fa810d_0d26cdb2",
+        "filename": "core/java/android/text/format/TimeFormatter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2020-06-25T16:11:08Z",
+      "side": 1,
+      "message": "One of my next step is to split libcore.icu.* including libcore.icu.TimeZoneNames to different places to clean up the @CorePlatformApi boundary. I will take a look when the time comes. I hope that we don\u0027t need to expose anything extra for this deprecated Time class.\n\nI will submit this as is.",
+      "parentUuid": "1a04310c_bedec222",
+      "range": {
+        "startLine": 417,
+        "startChar": 36,
+        "endLine": 417,
+        "endChar": 44
+      },
+      "revId": "ea9b0575305a4359fc3824354fbb890338e2ecf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1ddee3b1_5cad5abf",
         "filename": "services/core/java/com/android/server/RuntimeService.java",
         "patchSetId": 1

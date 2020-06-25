@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "88406ee9_90b08752",
+        "filename": "services/core/java/com/android/server/RuntimeService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2020-06-25T16:11:08Z",
+      "side": 1,
+      "message": "yeah. probably a follow-up. It\u0027s @CorePlatformApi exposed from i18n module, and we don\u0027t really need to stablize it in S until i18n module is updatable.\n\n\nI think we will catch this when we review @CorePlatformApi exposed from i18n module in the future",
+      "parentUuid": "9a77e135_1e8e09a5",
+      "range": {
+        "startLine": 27,
+        "startChar": 24,
+        "endLine": 27,
+        "endChar": 32
+      },
+      "revId": "e9705cf16f5b8a39c0397e8829316fc56925203a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6f2ca80d_3746bf1b",
         "filename": "services/core/java/com/android/server/RuntimeService.java",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "e9705cf16f5b8a39c0397e8829316fc56925203a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "27bc0b33_707b8e3a",
+        "filename": "services/core/java/com/android/server/RuntimeService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2020-06-25T16:11:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f2ca80d_3746bf1b",
+      "range": {
+        "startLine": 63,
+        "startChar": 18,
+        "endLine": 63,
+        "endChar": 38
+      },
+      "revId": "e9705cf16f5b8a39c0397e8829316fc56925203a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
