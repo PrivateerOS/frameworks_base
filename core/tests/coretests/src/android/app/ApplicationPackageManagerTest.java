@@ -26,7 +26,10 @@ import android.content.pm.PackageInfo;
 import android.os.storage.StorageManager;
 import android.os.storage.VolumeInfo;
 
+import androidx.annotation.NonNull;
 import androidx.test.filters.LargeTest;
+
+import com.android.internal.annotations.VisibleForTesting;
 
 import junit.framework.TestCase;
 
@@ -109,6 +112,13 @@ public class ApplicationPackageManagerTest extends TestCase {
         @Override
         public boolean isAllow3rdPartyOnInternal(Context context) {
             return mAllow3rdPartyOnInternal;
+        }
+
+        @Override
+        @VisibleForTesting
+        protected @NonNull List<VolumeInfo> getPackageCandidateVolumes(ApplicationInfo app,
+                StorageManager storageManager, IPackageManager pm) {
+            return super.getPackageCandidateVolumes(app, storageManager, pm);
         }
     }
 
