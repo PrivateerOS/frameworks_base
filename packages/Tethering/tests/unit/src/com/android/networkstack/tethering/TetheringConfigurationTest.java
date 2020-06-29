@@ -35,6 +35,7 @@ import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.content.res.Resources;
+import android.net.EthernetManager;
 import android.net.util.SharedLog;
 import android.provider.DeviceConfig;
 import android.telephony.TelephonyManager;
@@ -67,8 +68,10 @@ public class TetheringConfigurationTest {
     @Mock private TelephonyManager mTelephonyManager;
     @Mock private Resources mResources;
     @Mock private Resources mResourcesForSubId;
+    @Mock private EthernetManager mEthernetManager;
     private Context mMockContext;
     private boolean mHasTelephonyManager;
+    private boolean mHasEthernetManager;
     private boolean mEnableLegacyDhcpServer;
     private MockitoSession mMockingSession;
 
@@ -97,6 +100,8 @@ public class TetheringConfigurationTest {
         public Object getSystemService(String name) {
             if (Context.TELEPHONY_SERVICE.equals(name)) {
                 return mHasTelephonyManager ? mTelephonyManager : null;
+            } else if (Context.ETHERNET_SERVICE.equals(name)) {
+                return mHasEthernetManager ? mEthernetManager : null;
             }
             return super.getSystemService(name);
         }
@@ -131,6 +136,7 @@ public class TetheringConfigurationTest {
         initializeBpfOffloadConfiguration(true, null /* unset */);
 
         mHasTelephonyManager = true;
+        mHasEthernetManager = true;
         mMockContext = new MockContext(mContext);
         mEnableLegacyDhcpServer = false;
     }
@@ -412,5 +418,19 @@ public class TetheringConfigurationTest {
         when(mResourcesForSubId.getString(
                 R.string.config_mobile_hotspot_provision_response)).thenReturn(
                 PROVISIONING_APP_RESPONSE);
+    }
+
+    @Test
+    public void testEthernetFeatureConfiguration() throws Exception {
+        mHasEthernetManager = false;
+        final TetheringConfiguration noEthernetCfg = new TetheringConfiguration(
+                mMockContext, mLog, INVALID_SUBSCRIPTION_ID);
+        assertFalse(noEthernetCfg.isEthernetSupported);
+
+        mHasEthernetManager = true;
+        final TetheringConfiguration hasEthernetCfg = new TetheringConfiguration(
+                mMockContext, mLog, INVALID_SUBSCRIPTION_ID);
+        assertTrue(hasEthernetCfg.isEthernetSupported);
+
     }
 }

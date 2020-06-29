@@ -102,6 +102,7 @@ public class TetheringConfiguration {
     public final String[] legacyDhcpRanges;
     public final String[] defaultIPv4DNS;
     public final boolean enableLegacyDhcpServer;
+    public final boolean isEthernetSupported;
 
     public final String[] provisioningApp;
     public final String provisioningAppNoUi;
@@ -131,6 +132,9 @@ public class TetheringConfiguration {
                 res, R.array.config_tether_wifi_p2p_regexs);
         tetherableBluetoothRegexs = getResourceStringArray(
                 res, R.array.config_tether_bluetooth_regexs);
+        // If ethernet is supported, EthernetManager would not be null. Either has FEATURE_USB_HOST
+        // or FEATURE_ETHERNET would create ethernet service.
+        isEthernetSupported = ctx.getSystemService(Context.ETHERNET_SERVICE) != null;
 
         isDunRequired = checkDunRequired(ctx);
 
@@ -209,6 +213,8 @@ public class TetheringConfiguration {
         dumpStringArray(pw, "tetherableWifiP2pRegexs", tetherableWifiP2pRegexs);
         dumpStringArray(pw, "tetherableBluetoothRegexs", tetherableBluetoothRegexs);
         dumpStringArray(pw, "tetherableNcmRegexs", tetherableNcmRegexs);
+        pw.print("isEthernetSupported: ");
+        pw.println(isEthernetSupported);
 
         pw.print("isDunRequired: ");
         pw.println(isDunRequired);
