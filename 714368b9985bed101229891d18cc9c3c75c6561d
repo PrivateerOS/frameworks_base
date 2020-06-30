@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "093e0ca2_05186a9b",
+        "filename": "packages/Tethering/AndroidManifestBase.xml",
+        "patchSetId": 13
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-06-30T21:38:17Z",
+      "side": 1,
+      "message": "Added to run priv test",
+      "range": {
+        "startLine": 20,
+        "startChar": 10,
+        "endLine": 20,
+        "endChar": 56
+      },
+      "revId": "714368b9985bed101229891d18cc9c3c75c6561d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bd1d0f93_cc6a798d",
+        "filename": "packages/Tethering/jni/android_net_util_TetheringUtils.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-06-30T21:38:17Z",
+      "side": 1,
+      "message": "Change setupRaSocket now as well?",
+      "range": {
+        "startLine": 176,
+        "startChar": 7,
+        "endLine": 176,
+        "endChar": 20
+      },
+      "revId": "714368b9985bed101229891d18cc9c3c75c6561d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e19a0189_c89738de",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-06-30T21:38:17Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 83,
+        "startChar": 0,
+        "endLine": 83,
+        "endChar": 4
+      },
+      "revId": "714368b9985bed101229891d18cc9c3c75c6561d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
