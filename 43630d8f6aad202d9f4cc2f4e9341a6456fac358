@@ -22,6 +22,30 @@
       "revId": "43630d8f6aad202d9f4cc2f4e9341a6456fac358",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "216a9459_515df965",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 12026,
+      "author": {
+        "id": 1394906
+      },
+      "writtenOn": "2020-07-01T01:02:20Z",
+      "side": 1,
+      "message": "Yes, empty available network will disable a profile.\nstopProfileSelection -\u003e disableOpportunisticModem\n\nSo, in b/158020761 case, getActiveOpportunisticSubId() will be INVALID_SUBSCRIPTION_ID.\n\nThe callback should be UPDATE_AVAILABLE_NETWORKS_NO_OPPORTUNISTIC_SUB_AVAILABLE on R.\nWe need modify the cts result not this api.\n\nAbandon this cl.",
+      "parentUuid": "9be43c8a_9ce998f6",
+      "range": {
+        "startLine": 12026,
+        "startChar": 0,
+        "endLine": 12026,
+        "endChar": 53
+      },
+      "revId": "43630d8f6aad202d9f4cc2f4e9341a6456fac358",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
