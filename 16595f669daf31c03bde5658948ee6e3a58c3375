@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "36541d0b_15bfc114",
+        "filename": "packages/Tethering/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-07-01T03:53:18Z",
+      "side": 1,
+      "message": "Same comment as for NetworkStack: As per direct discussion NetworkFactory is fine for now since it\u0027s unused (and probably proguarded out), but let\u0027s make sure not to forget to move it to com.android.net.module.util very soon.",
+      "range": {
+        "startLine": 34,
+        "startChar": 9,
+        "endLine": 34,
+        "endChar": 32
+      },
+      "revId": "16595f669daf31c03bde5658948ee6e3a58c3375",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
