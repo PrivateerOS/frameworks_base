@@ -613,6 +613,30 @@
     },
     {
       "key": {
+        "uuid": "ccda6991_bc9dbe44",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-01T15:15:22Z",
+      "side": 1,
+      "message": "SGTM. Having just one setupIcmpv6Socket method makes sense.\n\nIf you do this, maybe add a TODO to use NetworkStackConstants.ICMPV6_NEIGHBOR_* instead of redefining the  constants here? And probably remove the enum as well, see comment below.",
+      "parentUuid": "7789424f_927f16a8",
+      "range": {
+        "startLine": 80,
+        "startChar": 0,
+        "endLine": 81,
+        "endChar": 63
+      },
+      "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3e8a9a22_b8492980",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 9
@@ -798,6 +822,30 @@
       "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5e59d8de_f88f1e40",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-01T15:15:22Z",
+      "side": 1,
+      "message": "I don\u0027t see any difference?",
+      "parentUuid": "68f78047_af9c4554",
+      "range": {
+        "startLine": 128,
+        "startChar": 56,
+        "endLine": 128,
+        "endChar": 94
+      },
+      "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     },
     {
       "key": {
@@ -1420,6 +1468,30 @@
       "writtenOn": "2020-06-25T05:30:56Z",
       "side": 1,
       "message": "Could you add a test here that checks that the DAD proxy is updated when the upstream changes? That will help ensure the DAD proxy keeps working as desired whenever we modify the code. Maybe something like this at the top of the file:\n\n    private static final InterfaceParams UPSTREAM_IFACE_PARAMS \u003d new InterfaceParams(\n            UPSTREAM_IFACE, UPSTREAM_IFINDEX, MacAddress.ALL_ZEROS_ADDRESS,\n            1500 /* defaultMtu */);\n    private static final InterfaceParams UPSTREAM_IFACE_PARAMS2 \u003d new InterfaceParams(\n            UPSTREAM_IFACE2, UPSTREAM_IFINDEX2, MacAddress.ALL_ZEROS_ADDRESS,\n            1500 /* defaultMtu */);\n\n\n... and this here?\n\n    @Test\n    public void dadProxyUpdates() throws Exception {\n        initTetheredStateMachine(...);\n\n        InOrder inOrder \u003d inOrder(mDadProxy);\n\n        // Add an upstream without IPv6.\n        dispatchTetherConnectionChanged(UPSTREAM_IFACE, null);\n        inOrder.verifyNoMoreInteractions();\n\n        // Add IPv6 to the upstream.\n        LinkProperties lp \u003d new LinkProperties();\n        lp.setInterfaceName(UPSTREAM_IFACE);\n        inOrder.verify(mDadProxy).setUpstreamIface(UPSTREAM_IFACE_PARAMS);\n\n        // Change upstream.\n        lp.setInterfaceName(UPSTREAM_IFACE2);\n        dispatchTetherConnectionChanged(UPSTREAM_IFACE2, lp);\n        inOrder.verify(mDadProxy).setUpstreamIface(UPSTREAM_IFACE_PARAMS2);\n\n        // Lose IPv6 on the upstream...\n        dispatchTetherConnectionChanged(UPSTREAM_IFACE2, null);\n        inOrder.verify(mDadProxy).setUpstreamIface(null);\n\n        // ... and regain it on a different upstream.\n        lp.setInterfaceName(UPSTREAM_IFACE);\n        dispatchTetherConnectionChanged(UPSTREAM_IFACE, lp);\n        inOrder.verify(mDadProxy).setUpstreamIface(UPSTREAM_IFACE_PARAMS);\n\n        // Lose upstream.\n        dispatchTetherConnectionChanged(null, null);\n        inOrder.verify(mDadProxy).setUpstreamIface(null);\n\n        // Regain upstream.\n        dispatchTetherConnectionChanged(UPSTREAM_IFACE, lp);\n        inOrder.verify(mDadProxy).setUpstreamIface(UPSTREAM_IFACE_PARAMS);\n\n        // Stop tethering.\n        mIpServer.stop();\n        mLooper.dispatchAll();\n        inOrder.verify(mDadProxy).setUpstreamIface(null);\n    }\n\nIn order to do this you\u0027ll need to add equals() and hashCode() to InterfaceParams. That shouldn\u0027t be hard though. Something like:\n\n    public boolean equals(Object o) {\n        if (!(o instanceof InterfaceParams)) return false;\n        InterfaceParams that \u003d (InterfaceParams) o;\n        return Objects.equals(this.name, that.name)\n                \u0026\u0026 this.index \u003d\u003d that.index\n                \u0026\u0026 ...;\n    }\n\n    public int hashCode() {\n        // Ignore hasMacAddress, it only contains information that is already in macAddr.\n        // TODO: if this is ever used in production code, avoid the overhead of autoboxing\n        // index and defaultMtu.\n        return Objects.hash(name, index, macAddr, defaultMtu);\n    }",
+      "range": {
+        "startLine": 584,
+        "startChar": 0,
+        "endLine": 584,
+        "endChar": 0
+      },
+      "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dcf1357f_ced8eea7",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 584,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-01T15:15:22Z",
+      "side": 1,
+      "message": "Did you try this code? Did it approximately work?",
+      "parentUuid": "4a65d194_be37b0f0",
       "range": {
         "startLine": 584,
         "startChar": 0,
