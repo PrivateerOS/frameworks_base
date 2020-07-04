@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003738520",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/928136?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b4675ee5_273d0e85",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-04T00:58:10Z",
+      "side": 1,
+      "message": "Prefer to use mContext.getSystemService(AlarmManager.class) instead to avoid the cast.",
+      "revId": "b718bab4adc0030df7dc396cb55dc29af33a718e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003738520",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/928136?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "569ea473_09ca2ed7",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-04T00:58:10Z",
+      "side": 1,
+      "message": "Prefer to use mContext.getSystemService(UsageStatsManager.class) instead to avoid the cast.",
+      "revId": "b718bab4adc0030df7dc396cb55dc29af33a718e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003738520",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/928136?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "7463497f_0a8e99c3",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-04T00:58:10Z",
+      "side": 1,
+      "message": "Prefer to use mContext.getSystemService(AlarmManager.class) instead to avoid the cast.",
+      "revId": "b718bab4adc0030df7dc396cb55dc29af33a718e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
