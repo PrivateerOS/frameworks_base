@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a240310a_9bea237f",
+        "filename": "services/core/java/com/android/server/audio/MediaFocusControl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 644,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-07-07T11:18:58Z",
+      "side": 1,
+      "message": "move it in fr valid statement",
+      "revId": "5ae3142b15bbd935122e369748c54934917c92ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7fb1818e_4594bd2f",
+        "filename": "services/core/java/com/android/server/audio/MediaFocusControl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 664,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-07-07T11:18:58Z",
+      "side": 1,
+      "message": "check fr validity",
+      "range": {
+        "startLine": 664,
+        "startChar": 44,
+        "endLine": 664,
+        "endChar": 46
+      },
+      "revId": "5ae3142b15bbd935122e369748c54934917c92ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
