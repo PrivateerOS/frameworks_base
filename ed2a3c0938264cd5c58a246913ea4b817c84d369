@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1654007d_35a369f8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1453040
+      },
+      "writtenOn": "2020-07-09T12:10:58Z",
+      "side": 1,
+      "message": "Sasha, could you check why the presubmit build failed?",
+      "revId": "ed2a3c0938264cd5c58a246913ea4b817c84d369",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
