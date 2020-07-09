@@ -18,7 +18,6 @@ package com.android.internal.os;
 import android.os.Process;
 import android.os.RemoteException;
 import android.os.ServiceManager;
-import android.os.ServiceManager.ServiceNotFoundException;
 import android.os.StrictMode;
 import android.os.SystemClock;
 import android.system.suspend.ISuspendControlService;
@@ -66,7 +65,6 @@ public class KernelWakelockReader {
 
     private final String[] mProcWakelocksName = new String[3];
     private final long[] mProcWakelocksData = new long[3];
-    private ISuspendControlService mSuspendControlService = null;
     private byte[] mKernelWakelockBuffer = new byte[32 * 1024];
 
     /**
@@ -153,23 +151,23 @@ public class KernelWakelockReader {
     }
 
     /**
+     * Retrieve the suspend_control service from ServiceManager.
+     * If the service is not running, it will be started.
+     */
+    private ISuspendControlService waitForSuspendControlService() {
+        return ISuspendControlService.Stub.asInterface(
+            ServiceManager.waitForService("suspend_control"));
+    }
+
+    /**
      * On success, returns the updated stats from SystemSupend, else returns null.
      */
     private KernelWakelockStats getWakelockStatsFromSystemSuspend(
             final KernelWakelockStats staleStats) {
         WakeLockInfo[] wlStats = null;
-        if (mSuspendControlService == null) {
-            try {
-                mSuspendControlService = ISuspendControlService.Stub.asInterface(
-                    ServiceManager.getServiceOrThrow("suspend_control"));
-            } catch (ServiceNotFoundException e) {
-                Slog.wtf(TAG, "Required service suspend_control not available", e);
-                return null;
-            }
-        }
 
         try {
-            wlStats = mSuspendControlService.getWakeLockStats();
+            wlStats = waitForSuspendControlService().getWakeLockStats();
             updateWakelockStats(wlStats, staleStats);
         } catch (RemoteException e) {
             Slog.wtf(TAG, "Failed to obtain wakelock stats from ISuspendControlService", e);
