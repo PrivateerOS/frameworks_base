@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8faaf4ee_ee0589a6",
+        "filename": "packages/Tethering/src/android/net/ip/DadProxy.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-09T08:12:19Z",
+      "side": 1,
+      "message": "This seems could not build, you already rename to TetheringUtils.Native",
+      "range": {
+        "startLine": 20,
+        "startChar": 39,
+        "endLine": 20,
+        "endChar": 59
+      },
+      "revId": "c36aa1e4c9f5265cfee76bc39ceb903076a5fbbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8d6cbe80_afb23160",
+        "filename": "packages/Tethering/tests/privilege/Android.bp",
+        "patchSetId": 16
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-09T08:12:19Z",
+      "side": 1,
+      "message": "I found you use SystemUtil.runWithShellPermissionIdentity. So you may nee compatibility-device-util-axt here. Or it is already include in somewhere but I do not aware.",
+      "revId": "c36aa1e4c9f5265cfee76bc39ceb903076a5fbbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b955128c_4c73f8f2",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-09T08:12:19Z",
+      "side": 1,
+      "message": "Is the problem here that l.226 call proxy.setUpstreamIface in test thread. So you need to use Looper of same test thread to create handler to pass thread checking inside your code ?\n\nHere is my idea that run proxy.setUpstreamIface in mHandler thread, Improper use runWithScissors can result in deadlocks, but it probably fine for testing. \n\nDadProxy proxy \u003d new DadProxy(mHandler, tetheredParams, mMockNative);\nassertNotNull(proxy);\nmHandler.runWithScissors(() -\u003e proxy.setUpstreamIface(InterfaceParams.getByName(mUpstreamIfaceName)), 5000 /* timeout */);",
+      "range": {
+        "startLine": 223,
+        "startChar": 8,
+        "endLine": 223,
+        "endChar": 47
+      },
+      "revId": "c36aa1e4c9f5265cfee76bc39ceb903076a5fbbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
