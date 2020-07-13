@@ -22,6 +22,30 @@
       "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2b4a465d_757ecdf3",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-07-13T20:41:29Z",
+      "side": 1,
+      "message": "SOCK_RAW is not usable since the packets coming from modem may not have the eth header. In this case using sock_raw will not capture the packets.",
+      "parentUuid": "8e879a1e_52438e14",
+      "range": {
+        "startLine": 139,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 79
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
