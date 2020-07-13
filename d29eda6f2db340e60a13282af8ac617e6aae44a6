@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8e879a1e_52438e14",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2020-07-13T17:03:25Z",
+      "side": 1,
+      "message": "First of all:\n\nIn general sockets need to be created with protocol none (ie. 0) and not ETH_P_XXX, then bpf attached, then bound to a specific non-zero protocol (and possibly interface).\n\nOtherwise there\u0027s a race condition were socket can (will) receive packets prior to being bound to a specific interface and prior to bpf being attached/initialized.\n\nie. most calls of socket(AF_PACKET, ..., non-zero) followed by attaching bpf or binding are buggy.\n\n---\n\nHowever...\n\nThis socket will receive an skb clone of every single ipv6 packet the AP sees.\nThis is terrible for performance.\n\nThe later socket filter and bind() attachment to a specific interface does make things better, but it is still terrible!!!\n\nNot to mention running the bpf only to discard the packet simply isn\u0027t that cheap either.\n\n[and changing the protocol to 0 in the socket() call eliminates the race but doesn\u0027t fix the perf problem]\n\nBasically socket(AF_PACKET, ..., htons(ETH_P_IP/ETH_P_IPV6,ETH_P_ALL})) is not usable in production code (ie. outside of debugging/testing).  (htons is needed in C, possibly not needed in Java, though surprised)\n\n(you *can* use it with other protocols because of the limited amount of non-ipv4/ipv6 packets you ever expect to receive - and thus minimal performance impact)\n\n---\n\nAs such, I think you\u0027ll instead need to use a socket(AF_INET6, SOCK_RAW, ICMPV6) + possibly SO_BINDTODEVICE + socket filter to limit cloning to only ipv6/icmpv6 packets and reception to only relevant ns/na ones.\n\nSide note, you can probably handle this just fine with a single socket(AF_INET6, SOCK_RAW, PROTO_ICMPV6) that filters out all but NS/NA/RS/RA, and you can probably even use this same socket for transmit via sendmsg().",
+      "range": {
+        "startLine": 139,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 79
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
