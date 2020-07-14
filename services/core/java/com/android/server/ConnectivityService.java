@@ -7503,28 +7503,34 @@ public class ConnectivityService extends IConnectivityManager.Stub
     }
 
     @Override
-    public void startNattKeepaliveWithFd(Network network, FileDescriptor fd, int resourceId,
+    public void startNattKeepaliveWithFd(Network network, ParcelFileDescriptor pfd, int resourceId,
             int intervalSeconds, ISocketKeepaliveCallback cb, String srcAddr,
             String dstAddr) {
         try {
+            final FileDescriptor fd = pfd.getFileDescriptor();
             mKeepaliveTracker.startNattKeepalive(
                     getNetworkAgentInfoForNetwork(network), fd, resourceId,
                     intervalSeconds, cb,
                     srcAddr, dstAddr, NattSocketKeepalive.NATT_PORT);
         } finally {
-            IoUtils.closeQuietly(fd);
+            // KeepaliveTracker will dup the file descriptor we pass in, so we can close as soon
+            // as it returns.
+            IoUtils.closeQuietly(pfd);
         }
     }
 
     @Override
-    public void startTcpKeepalive(Network network, FileDescriptor fd, int intervalSeconds,
+    public void startTcpKeepalive(Network network, ParcelFileDescriptor pfd, int intervalSeconds,
             ISocketKeepaliveCallback cb) {
+        enforceKeepalivePermission();
         try {
-            enforceKeepalivePermission();
+            final FileDescriptor fd = pfd.getFileDescriptor();
             mKeepaliveTracker.startTcpKeepalive(
                     getNetworkAgentInfoForNetwork(network), fd, intervalSeconds, cb);
         } finally {
-            IoUtils.closeQuietly(fd);
+            // KeepaliveTracker will dup the file descriptor we pass in, so we can close as soon
+            // as it returns.
+            IoUtils.closeQuietly(pfd);
         }
     }
 
