@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "20596790_e319284b",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-07-14T18:07:51Z",
+      "side": 1,
+      "message": "Changing ETH_P_IPV6 to 0 is fine.\n\n@Lorenzo is correct, socket(AF_INET6, SOCK_RAW) didn\u0027t work because the NS/NA packets from modem do not have the eth header.\n\nNote that SO_BINDTODEVICE is not usable since in java it uses SOL_SOCKET which prevents the addition of the filters.",
+      "parentUuid": "763d35fe_6e20c952",
+      "range": {
+        "startLine": 139,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 79
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8e88e6c1_d4e4fdcc",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 17
