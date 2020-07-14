@@ -46,6 +46,697 @@
       "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "763d35fe_6e20c952",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "This should definitely be 0 instead of ETH_P_IPV6:\n\n    mFd \u003d Os.socket(AF_PACKET, SOCK_DGRAM | SOCK_NONBLOCK, 0);\n\nBut as for not using a packet socket at all... I remember that we did try socket(AF_INET6, SOCK_RAW), but it didn\u0027t work. I can\u0027t remember why though. Was that because the packets received on the modem don\u0027t have an Ethernet header? Or was there another problem?\n\nFrom looking at the kernel code long ago ISTR that if the BPF filter rejects the packet (which in this case it almost always will), then the operation is actually pretty fast because no copies are made.\n\nThere are already lots of these sockets on the system (DhcpClient, ConnectivityPacketTracker, ApfFilter) so I think this is fine for now. If using them impacts performance then we should probably come up with a plan to deal with all of them together.",
+      "parentUuid": "2b4a465d_757ecdf3",
+      "range": {
+        "startLine": 139,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 79
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e88e6c1_d4e4fdcc",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Can you add a comment here to say that bindSocketToInterface is not only to specify the interface, but also to ensure that the socket bypasses VPNs? That might not be obvious to future readers of this code.",
+      "range": {
+        "startLine": 190,
+        "startChar": 24,
+        "endLine": 190,
+        "endChar": 45
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "612798b7_cb77515d",
+        "filename": "packages/Tethering/src/android/net/util/TetheringUtils.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Do we still need this class if the JNI code works and we can actually test forwarding of real packets?",
+      "range": {
+        "startLine": 42,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 7
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fdc68515_63ba5db2",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Do you actually need these three Handlers? I think you could just use one Handler for everything. That would make the test easier to follow and easier to modify.",
+      "range": {
+        "startLine": 73,
+        "startChar": 4,
+        "endLine": 73,
+        "endChar": 65
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "da2ee869_03591b1c",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Instead of calling this for every test it would probably make sense to put it in a beforeclass method, something like:\n\n    @BeforeClass\n    public static void setupOnce() {\n        SystemloadLibrary(\"tetherutilsjni\");\n    }\n\nor in a static block, something like:\n\n    public class DadProxyTest {\n        private static final int DATA_BUFFER_LEN \u003d 4096;\n        private static final int PACKET_TIMEOUT_MS \u003d 5_000;\n\n        static {\n            System.loadLibrary(\"tetherutilsjni\");\n        }\n\nIf neither of those works, then here is fine too I think.",
+      "range": {
+        "startLine": 83,
+        "startChar": 8,
+        "endLine": 83,
+        "endChar": 45
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d6910a1d_15cbf162",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Why not move this into the previous if, just after \"mTetheredTapFd \u003d null\"?",
+      "range": {
+        "startLine": 105,
+        "startChar": 12,
+        "endLine": 105,
+        "endChar": 40
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7d36fbd_9eaf58c4",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "This is confusing because the ICMPv6 header is only 8 bytes. Maybe rename to something like ICMPV6_NS_LEN?",
+      "range": {
+        "startLine": 146,
+        "startChar": 29,
+        "endLine": 146,
+        "endChar": 46
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1e00f927_cfecac66",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Nit: in a real solicited-node multicast address, this \"55\" should be \"ff\". If changing it isn\u0027t too difficult, suggest doing that.",
+      "range": {
+        "startLine": 194,
+        "startChar": 70,
+        "endLine": 194,
+        "endChar": 72
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b453f1f2_7c5b5fe4",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "(this one doesn\u0027t need to change)",
+      "range": {
+        "startLine": 203,
+        "startChar": 63,
+        "endLine": 203,
+        "endChar": 65
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "83ef2fa6_7d12213f",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Does this mean that mMockNative is no longer necessary, because the real native code works? That would be great.\n\nAlso, fix long line.",
+      "range": {
+        "startLine": 228,
+        "startChar": 86,
+        "endLine": 228,
+        "endChar": 101
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8cc94267_a458e317",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "In Java calling a constructor can never result in null, so this line does nothing. Remove?",
+      "range": {
+        "startLine": 229,
+        "startChar": 8,
+        "endLine": 229,
+        "endChar": 29
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b853f170_d782b34f",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "ETH_HEADER_LEN",
+      "range": {
+        "startLine": 240,
+        "startChar": 72,
+        "endLine": 240,
+        "endChar": 74
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c6a3bc7d_c6f881e5",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "ETH_HEADER_LEN",
+      "range": {
+        "startLine": 240,
+        "startChar": 57,
+        "endLine": 240,
+        "endChar": 59
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb646be1_b63b0312",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Fix spacing. Also, style guide says that statements must have braces or be one-liners. Suggest:\n\n    if (buffer.compareTo(packet) \u003d\u003d 0) return true;",
+      "range": {
+        "startLine": 243,
+        "startChar": 12,
+        "endLine": 244,
+        "endChar": 28
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c926eb98_3f60402f",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Having this test method doesn\u0027t seem useful, since the other tests all call setupProxy() as well. Remove?",
+      "range": {
+        "startLine": 251,
+        "startChar": 8,
+        "endLine": 251,
+        "endChar": 18
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8ac0acfb_ca21f298",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Move to the beginning of the file where the rest of the class members are defined?",
+      "range": {
+        "startLine": 254,
+        "startChar": 4,
+        "endLine": 254,
+        "endChar": 24
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c95eb2b4_713e034c",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Is this needed? I\u0027m not sure, but I think router_solicitation_delay starts after DAD completes. Presumably the desire here is to skip DAD and ensure the test can start immediately as soon as the interface is brought up?",
+      "range": {
+        "startLine": 261,
+        "startChar": 73,
+        "endLine": 261,
+        "endChar": 98
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ff8f65cf_d20eeb67",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Please fix long lines.",
+      "range": {
+        "startLine": 261,
+        "startChar": 101,
+        "endLine": 261,
+        "endChar": 106
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9275f891_b2aad1b1",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Nit: this one doesn\u0027t seem useful since the tethered interface does not send RAs",
+      "range": {
+        "startLine": 263,
+        "startChar": 73,
+        "endLine": 263,
+        "endChar": 98
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "af055a22_b81b7f62",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Why iface? you\u0027re not testing the interface. Maybe \"testNsForwarding\"? (Or \"testForwarding\" if you have the code forward NA packets as well.)",
+      "range": {
+        "startLine": 268,
+        "startChar": 16,
+        "endLine": 268,
+        "endChar": 25
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "994cab94_be762807",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 274,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "This should move to setUp or setUpOnce.",
+      "range": {
+        "startLine": 271,
+        "startChar": 0,
+        "endLine": 274,
+        "endChar": 52
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1e1d7cb6_f6cfcdf0",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "This is not representative of what happens on a real device because the upstream interface is never in the local network. Maybe add a comment to explain that we put it in the local network for convenience because otherwise the test would have to create and destroy a network for the upstream interface?",
+      "range": {
+        "startLine": 281,
+        "startChar": 12,
+        "endLine": 281,
+        "endChar": 78
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b86ab107_b18d4e73",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "These calls to networkAddInterface should be balanced by calls to networkRemoveInterface once the test has completed. The simplest way to do this might be to have tearDown do something like:\n\n    if (mTetheredIfaceName !\u003d null) {\n        try {\n            mNetd.networkRemoveInterface(INetd.LOCAL_NET_ID, mTetheredIfaceName);\n        } catch (Exception e) { }\n    }\n    if (mUpstreamIfaceName !\u003d null) {\n        try {\n            mNetd.networkRemoveInterface(INetd.LOCAL_NET_ID, mUpstreamIfaceName);\n        } catch (Exception e) { }\n    }",
+      "range": {
+        "startLine": 282,
+        "startChar": 18,
+        "endLine": 282,
+        "endChar": 37
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be6d7b95_fa9bd9f6",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Ditto, suggest removing this and just having \"throws Exception\" in the message signature.\n\nFor future use, you can avoid worrying about InterruptedException by using SystemClock.sleep(3000) instead of Thread.sleep(3000).",
+      "range": {
+        "startLine": 285,
+        "startChar": 9,
+        "endLine": 285,
+        "endChar": 32
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e1302770_e9caf56b",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Underscores are not permitted by the style guide, and also, long line. Rename to just \"ns\"?",
+      "range": {
+        "startLine": 287,
+        "startChar": 19,
+        "endLine": 287,
+        "endChar": 28
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fbb473c3_4832f24f",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "This is a test, so if this exception is never expected to happen, there\u0027s no need to catch it. Just add \"throws exception\" to the signature of this method, and if an exception happens, the test will fail.",
+      "range": {
+        "startLine": 292,
+        "startChar": 12,
+        "endLine": 292,
+        "endChar": 36
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be7b4fff_c5348da8",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "This test seems to be a less realistic version of the test just above. If so, then once the test above reliably passes, can we delete this one?",
+      "range": {
+        "startLine": 302,
+        "startChar": 16,
+        "endLine": 302,
+        "endChar": 28
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c0fd400_2d56b14f",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Can testIface test NA packets as well? If so, then I think we don\u0027t need this test.",
+      "range": {
+        "startLine": 320,
+        "startChar": 16,
+        "endLine": 320,
+        "endChar": 28
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5d912ca8_0cafe172",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1081,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Suggest putting these up above, just after TEST_IFACE_PARAMS.",
+      "range": {
+        "startLine": 1076,
+        "startChar": 0,
+        "endLine": 1081,
+        "endChar": 35
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd15c349_b05be186",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1090,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Consider adding a blank line before each of these comments, I think it would improve readability.",
+      "range": {
+        "startLine": 1090,
+        "startChar": 8,
+        "endLine": 1090,
+        "endChar": 36
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }

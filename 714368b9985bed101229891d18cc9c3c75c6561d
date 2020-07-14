@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "e4619b6d_de483314",
+        "filename": "packages/Tethering/AndroidManifestBase.xml",
+        "patchSetId": 13
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Mark, do you know why this is?",
+      "parentUuid": "f4523791_06bc3c0d",
+      "range": {
+        "startLine": 20,
+        "startChar": 10,
+        "endLine": 20,
+        "endChar": 56
+      },
+      "revId": "714368b9985bed101229891d18cc9c3c75c6561d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e362665b_d93959bf",
         "filename": "packages/Tethering/AndroidManifestBase.xml",
         "patchSetId": 13
@@ -131,6 +155,30 @@
       "side": 1,
       "message": "The name in tetheringUtils changed. Change was so junit didn\u0027t complain about missing JNI functions while running.\n\nBased the change on GnssAntennaInfoProvider",
       "parentUuid": "dbf09c7a_8d8eb3b8",
+      "range": {
+        "startLine": 172,
+        "startChar": 7,
+        "endLine": 172,
+        "endChar": 14
+      },
+      "revId": "714368b9985bed101229891d18cc9c3c75c6561d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1605b639_4e819501",
+        "filename": "packages/Tethering/jni/android_net_util_TetheringUtils.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Ack. Did we ever resolve the question on how to use the JNI code in the tests? If so, perhaps we don\u0027t need this rename.",
+      "parentUuid": "284f393f_52f80407",
       "range": {
         "startLine": 172,
         "startChar": 7,
@@ -211,6 +259,30 @@
       "revId": "714368b9985bed101229891d18cc9c3c75c6561d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3fb9e9dd_1c857d10",
+        "filename": "packages/Tethering/jni/android_net_util_TetheringUtils.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "7751a0a9_3be3d18d",
+      "range": {
+        "startLine": 176,
+        "startChar": 7,
+        "endLine": 176,
+        "endChar": 20
+      },
+      "revId": "714368b9985bed101229891d18cc9c3c75c6561d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -1621,6 +1693,30 @@
       "revId": "714368b9985bed101229891d18cc9c3c75c6561d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5e9467f_38047758",
+        "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:40:36Z",
+      "side": 1,
+      "message": "Looks like this is done now?",
+      "parentUuid": "d7552837_20959eea",
+      "range": {
+        "startLine": 218,
+        "startChar": 0,
+        "endLine": 219,
+        "endChar": 38
+      },
+      "revId": "714368b9985bed101229891d18cc9c3c75c6561d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
