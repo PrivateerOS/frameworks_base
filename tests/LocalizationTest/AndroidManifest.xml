@@ -1,0 +1,14 @@
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.android.android.internal.app">
+
+	<instrumentation
+		android:name="androidx.test.runner.AndroidJUnitRunner"
+		android:targetPackage="com.android.android.internal.app"
+		android:label="Localization Tests" />
+
+	<application android:testOnly="true" android:debuggable="true">
+		<uses-library android:name="android.test.runner" />
+	</application>
+
+</manifest>
