@@ -1295,6 +1295,30 @@
     },
     {
       "key": {
+        "uuid": "34625216_081ac627",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/DadProxyDaemonTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4adf7bdd_d849c592",
+      "range": {
+        "startLine": 95,
+        "startChar": 8,
+        "endLine": 95,
+        "endChar": 62
+      },
+      "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0fb4d8b3_289bc8fe",
         "filename": "packages/Tethering/tests/unit/src/android/net/ip/DadProxyDaemonTest.java",
         "patchSetId": 9
@@ -1315,6 +1339,30 @@
       "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1d02263c_591551a3",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/DadProxyDaemonTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0fb4d8b3_289bc8fe",
+      "range": {
+        "startLine": 120,
+        "startChar": 86,
+        "endLine": 120,
+        "endChar": 101
+      },
+      "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -1341,6 +1389,30 @@
     },
     {
       "key": {
+        "uuid": "f18b787c_85470226",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/DadProxyDaemonTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "df8f6dbf_09ffc133",
+      "range": {
+        "startLine": 121,
+        "startChar": 30,
+        "endLine": 121,
+        "endChar": 65
+      },
+      "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5b11731c_0475249f",
         "filename": "packages/Tethering/tests/unit/src/android/net/ip/DadProxyDaemonTest.java",
         "patchSetId": 9
@@ -1361,6 +1433,30 @@
       "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2957906b_a5b9547f",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/DadProxyDaemonTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b11731c_0475249f",
+      "range": {
+        "startLine": 126,
+        "startChar": 99,
+        "endLine": 126,
+        "endChar": 128
+      },
+      "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -1387,6 +1483,30 @@
     },
     {
       "key": {
+        "uuid": "2df0328f_fa0a24ef",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/DadProxyDaemonTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc0c4dad_a3e4565d",
+      "range": {
+        "startLine": 139,
+        "startChar": 30,
+        "endLine": 139,
+        "endChar": 48
+      },
+      "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d472b344_1e71ae51",
         "filename": "packages/Tethering/tests/unit/src/android/net/ip/DadProxyDaemonTest.java",
         "patchSetId": 9
@@ -1407,6 +1527,30 @@
       "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce14d24e_78328a1d",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/DadProxyDaemonTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d472b344_1e71ae51",
+      "range": {
+        "startLine": 151,
+        "startChar": 62,
+        "endLine": 151,
+        "endChar": 84
+      },
+      "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -1492,6 +1636,30 @@
       "side": 1,
       "message": "Did you try this code? Did it approximately work?",
       "parentUuid": "4a65d194_be37b0f0",
+      "range": {
+        "startLine": 584,
+        "startChar": 0,
+        "endLine": 584,
+        "endChar": 0
+      },
+      "revId": "9151ef69c1a965ea48401d9c24ecaf0d41d53215",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d4dad5eb_7a49dbca",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 584,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "I see you have this test code here, but I\u0027m not sure it works without implementing InterfaceParams#equals, or at least without doing something like:\n\n    when(mDependencies.getInterfaceParams(UPSTREAM_IFACE)).thenReturn(UPSTREAM_IFACE_PARAMS);\n    when(mDependencies.getInterfaceParams(UPSTREAM_IFACE2)).thenReturn(UPSTREAM_IFACE_PARAMS2);",
+      "parentUuid": "dcf1357f_ced8eea7",
       "range": {
         "startLine": 584,
         "startChar": 0,

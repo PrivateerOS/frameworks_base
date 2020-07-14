@@ -167,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "8ca55a88_528b23d0",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "cc493bee_6d6bb63e",
+      "range": {
+        "startLine": 79,
+        "startChar": 0,
+        "endLine": 84,
+        "endChar": 5
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "33d794b0_3ec8de4d",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 8
@@ -414,6 +438,54 @@
       "side": 1,
       "message": "Would it be sufficient to move the bind() call after the BPF filter is created?",
       "parentUuid": "a3a556d7_89bad25f",
+      "range": {
+        "startLine": 133,
+        "startChar": 67,
+        "endLine": 133,
+        "endChar": 77
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "251dc22c_c7fc92c9",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a78cbbb2_f703a33f",
+      "range": {
+        "startLine": 133,
+        "startChar": 28,
+        "endLine": 133,
+        "endChar": 37
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4fe9549d_e6097a96",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "No, I don\u0027t think so. This needs to be 0.",
+      "parentUuid": "76e8e34b_a9d5ab74",
       "range": {
         "startLine": 133,
         "startChar": 67,
@@ -710,6 +782,30 @@
     },
     {
       "key": {
+        "uuid": "a160c0c8_289b621d",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0bfe94c0_f6b46781",
+      "range": {
+        "startLine": 161,
+        "startChar": 74,
+        "endLine": 161,
+        "endChar": 95
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bcad2d37_62f674e7",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 8
@@ -801,6 +897,30 @@
       "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b617de2_4c6ae725",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "Either is fine for now.",
+      "parentUuid": "42bceddf_8d10f9eb",
+      "range": {
+        "startLine": 165,
+        "startChar": 24,
+        "endLine": 165,
+        "endChar": 35
+      },
+      "revId": "0a3e4fd9b5d291c4a5fdfae32ae85e84bf3c87b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {

@@ -119,6 +119,29 @@
     },
     {
       "key": {
+        "uuid": "9c660524_4d7ee1fc",
+        "filename": "packages/Tethering/tests/privilege/Android.bp",
+        "patchSetId": 17
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:15Z",
+      "side": 1,
+      "message": "This seems pretty broad. But since it\u0027s just a test, perhaps it\u0027s fine.",
+      "range": {
+        "startLine": 30,
+        "startChar": 9,
+        "endLine": 30,
+        "endChar": 31
+      },
+      "revId": "d29eda6f2db340e60a13282af8ac617e6aae44a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "fdc68515_63ba5db2",
         "filename": "packages/Tethering/tests/privilege/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 17
