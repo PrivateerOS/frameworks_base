@@ -34,6 +34,24 @@
       "revId": "5207eae6ea8ce1954393f44de73e9f6f7ac4ed9a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9fb9130b_945a9328",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1319385
+      },
+      "writtenOn": "2020-07-15T15:39:34Z",
+      "side": 1,
+      "message": "I don\u0027t get you, Julia. I know what you mean, but apps can deliberately delete the channel and bypass the restriction. \n\nWhat\u0027s strange is sometimes the app will crash with \u0027ActivityManager: java.lang.RuntimeException: invalid channel for service notification\u0027, but sometimes it will just work with \u002707-15 E/NotificationService(1863): No Channel found for org.mokee.recorder)\u0027.\n\nI believe there is a race condition.\n\nDemo app: https://drive.google.com/file/d/1H2YNzkDMf6DzBSfaZ8zCg2p0WiHc809a/view?usp\u003ddrivesdk\nDo screen recording there, and you will see ScreencastService is foreground (verifiefmd by dumpsys) and with no notifications.",
+      "parentUuid": "53e74db9_7874fdb5",
+      "revId": "5207eae6ea8ce1954393f44de73e9f6f7ac4ed9a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
