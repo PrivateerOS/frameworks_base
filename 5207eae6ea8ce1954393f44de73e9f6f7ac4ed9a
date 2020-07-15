@@ -70,6 +70,24 @@
       "revId": "5207eae6ea8ce1954393f44de73e9f6f7ac4ed9a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "892f0f07_5d8fd83e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-15T16:06:55Z",
+      "side": 1,
+      "message": "Wang, I think what Julia means is: In this change, we still let the channel be deleted successfully (i.e. we don\u0027t throw exceptions or do early returns). But we leave the ongoing notification stayed (i.e. not removed) in the NMS through mustNotHaveFlags filters. Thus, we\u0027ll have an ongoing notification without a valid channel and that isn\u0027t allowed becuase \"all posted notifications should have a non-deleted notification channel\".\n\nSo we should probably prevent developers from removing the channel if there\u0027s any foreground notification in it, or downgrade the service as a normal service as you said (and update oom_adj accordingly).\n\nJulia, please correct if I understand you wrong. Thanks.",
+      "parentUuid": "6db1f8de_848e5c95",
+      "revId": "5207eae6ea8ce1954393f44de73e9f6f7ac4ed9a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
