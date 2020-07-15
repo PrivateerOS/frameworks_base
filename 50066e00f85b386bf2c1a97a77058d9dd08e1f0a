@@ -16,6 +16,24 @@
       "revId": "50066e00f85b386bf2c1a97a77058d9dd08e1f0a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cac31731_f198234a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-15T14:47:58Z",
+      "side": 1,
+      "message": "As far as I remember, if the importance level is min, the foreground service notification will still show up in the expanded notification area. It just won\u0027t show as an icon in the status bar.",
+      "parentUuid": "e37cd840_507538da",
+      "revId": "50066e00f85b386bf2c1a97a77058d9dd08e1f0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
