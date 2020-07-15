@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "01d4ff12_a5444d78",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2835,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2020-07-15T13:14:44Z",
+      "side": 0,
+      "message": "this likely needs the same treatment",
+      "range": {
+        "startLine": 2832,
+        "startChar": 0,
+        "endLine": 2835,
+        "endChar": 34
+      },
+      "revId": "ce458af9d06d54dcb23b34a748f3fb4b940ed1f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
