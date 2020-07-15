@@ -52,6 +52,24 @@
       "revId": "5207eae6ea8ce1954393f44de73e9f6f7ac4ed9a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6db1f8de_848e5c95",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1319385
+      },
+      "writtenOn": "2020-07-15T15:48:54Z",
+      "side": 1,
+      "message": "Also, I think the best solution bus to check if notifications are tied to foreground services when deleting channels, and make them normal services. I saw a few methods in NMS, but not sure how to call them. Maybe you can give some idea here.",
+      "parentUuid": "9fb9130b_945a9328",
+      "revId": "5207eae6ea8ce1954393f44de73e9f6f7ac4ed9a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
