@@ -16,6 +16,24 @@
       "revId": "5207eae6ea8ce1954393f44de73e9f6f7ac4ed9a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "53e74db9_7874fdb5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-15T14:42:16Z",
+      "side": 1,
+      "message": "So the right solution might be: If we have a foreground service notification posted in the channel, we don\u0027t allow the channel to be deleted. Does it make sense?\n\nBut in this way, we might create surprise to app developers. The `NotificationManager.deleteNotificationChannel()` API doesn\u0027t declare that it will throw exceptions. Do you think we should check for the targetSdkVersion and if it targets the next version of platform, we throw exceptions for bad apps? (and update API docs accordingly)\n\nOr do you have other good solutions? Thanks.",
+      "parentUuid": "85c11144_2f07f1ab",
+      "revId": "5207eae6ea8ce1954393f44de73e9f6f7ac4ed9a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
