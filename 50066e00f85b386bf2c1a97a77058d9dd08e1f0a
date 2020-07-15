@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e37cd840_507538da",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1319385
+      },
+      "writtenOn": "2020-07-15T12:26:39Z",
+      "side": 1,
+      "message": "I am still not sure if this is the best solution. When deleting notification channel, we don\u0027t check if the service is foreground, thus we can bypass the restriction. IMO updating the importance level to min can have the same bypassing effect.",
+      "revId": "50066e00f85b386bf2c1a97a77058d9dd08e1f0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
