@@ -627,6 +627,7 @@ public final class Call {
         private final String mContactDisplayName;
         private final @CallDirection int mCallDirection;
         private final @Connection.VerificationStatus int mCallerNumberVerificationStatus;
+        private final Uri mContactUri;
 
         /**
          * Whether the supplied capabilities  supports the specified capability.
@@ -943,6 +944,7 @@ public final class Call {
         /**
          * Returns the name of the caller on the remote end, as derived from a
          * {@link android.provider.ContactsContract} lookup of the call's handle.
+         *
          * @return The name of the caller, or {@code null} if the lookup is not yet complete, if
          *         there's no contacts entry for the caller, or if the {@link InCallService} does
          *         not hold the {@link android.Manifest.permission#READ_CONTACTS} permission.
@@ -966,6 +968,22 @@ public final class Call {
          */
         public @Connection.VerificationStatus int getCallerNumberVerificationStatus() {
             return mCallerNumberVerificationStatus;
+        }
+
+        /**
+         * For an incoming call, returns the contact {@link Uri} of the caller, as derived from a
+         * {@link android.provider.ContactsContract} lookup of the call's handle.
+         * <p>
+         * The returned contacts {@link Uri} specifies the
+         * {@link android.provider.ContactsContract.PhoneLookup#LOOKUP_KEY} for the contacts record
+         * matching the incoming phone number.
+         *
+         * @return The {@link Uri} of the caller, or {@code null} if the lookup is not yet complete,
+         *         if there's no contacts entry for the caller, or if the {@link InCallService} does
+         *         not hold the {@link android.Manifest.permission#READ_CONTACTS} permission.
+         */
+        public @Nullable Uri getContactUri() {
+            return mContactUri;
         }
 
         @Override
@@ -992,7 +1010,8 @@ public final class Call {
                         Objects.equals(mContactDisplayName, d.mContactDisplayName) &&
                         Objects.equals(mCallDirection, d.mCallDirection) &&
                         Objects.equals(mCallerNumberVerificationStatus,
-                                d.mCallerNumberVerificationStatus);
+                                d.mCallerNumberVerificationStatus) &&
+                        Objects.equals(mContactUri, d.mContactUri);
             }
             return false;
         }
@@ -1016,7 +1035,8 @@ public final class Call {
                             mCreationTimeMillis,
                             mContactDisplayName,
                             mCallDirection,
-                            mCallerNumberVerificationStatus);
+                            mCallerNumberVerificationStatus,
+                            mContactUri);
         }
 
         /** {@hide} */
@@ -1039,7 +1059,8 @@ public final class Call {
                 long creationTimeMillis,
                 String contactDisplayName,
                 int callDirection,
-                int callerNumberVerificationStatus) {
+                int callerNumberVerificationStatus,
+                Uri contactUri) {
             mTelecomCallId = telecomCallId;
             mHandle = handle;
             mHandlePresentation = handlePresentation;
@@ -1059,6 +1080,7 @@ public final class Call {
             mContactDisplayName = contactDisplayName;
             mCallDirection = callDirection;
             mCallerNumberVerificationStatus = callerNumberVerificationStatus;
+            mContactUri = contactUri;
         }
 
         /** {@hide} */
@@ -1082,7 +1104,8 @@ public final class Call {
                     parcelableCall.getCreationTimeMillis(),
                     parcelableCall.getContactDisplayName(),
                     parcelableCall.getCallDirection(),
-                    parcelableCall.getCallerNumberVerificationStatus());
+                    parcelableCall.getCallerNumberVerificationStatus(),
+                    parcelableCall.getContactUri());
         }
 
         @Override

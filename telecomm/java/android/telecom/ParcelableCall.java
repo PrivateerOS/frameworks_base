@@ -69,6 +69,7 @@ public final class ParcelableCall implements Parcelable {
         private int mCallerNumberVerificationStatus;
         private String mContactDisplayName;
         private String mActiveChildCallId;
+        private Uri mContactUri;
 
         public ParcelableCallBuilder setId(String id) {
             mId = id;
@@ -219,6 +220,11 @@ public final class ParcelableCall implements Parcelable {
             return this;
         }
 
+        public ParcelableCallBuilder setContactUri(Uri contactUri) {
+            mContactUri = contactUri;
+            return this;
+        }
+
         public ParcelableCallBuilder setActiveChildCallId(String activeChildCallId) {
             mActiveChildCallId = activeChildCallId;
             return this;
@@ -255,7 +261,8 @@ public final class ParcelableCall implements Parcelable {
                     mCallDirection,
                     mCallerNumberVerificationStatus,
                     mContactDisplayName,
-                    mActiveChildCallId);
+                    mActiveChildCallId,
+                    mContactUri);
         }
 
         public static ParcelableCallBuilder fromParcelableCall(ParcelableCall parcelableCall) {
@@ -292,6 +299,7 @@ public final class ParcelableCall implements Parcelable {
                     parcelableCall.mCallerNumberVerificationStatus;
             newBuilder.mContactDisplayName = parcelableCall.mContactDisplayName;
             newBuilder.mActiveChildCallId = parcelableCall.mActiveChildCallId;
+            newBuilder.mContactUri = parcelableCall.mContactUri;
             return newBuilder;
         }
     }
@@ -327,6 +335,7 @@ public final class ParcelableCall implements Parcelable {
     private final int mCallerNumberVerificationStatus;
     private final String mContactDisplayName;
     private final String mActiveChildCallId; // Only valid for CDMA conferences
+    private final Uri mContactUri;
 
     public ParcelableCall(
             String id,
@@ -358,7 +367,8 @@ public final class ParcelableCall implements Parcelable {
             int callDirection,
             int callerNumberVerificationStatus,
             String contactDisplayName,
-            String activeChildCallId
+            String activeChildCallId,
+            Uri contactUri
     ) {
         mId = id;
         mState = state;
@@ -390,6 +400,7 @@ public final class ParcelableCall implements Parcelable {
         mCallerNumberVerificationStatus = callerNumberVerificationStatus;
         mContactDisplayName = contactDisplayName;
         mActiveChildCallId = activeChildCallId;
+        mContactUri = contactUri;
     }
 
     /** The unique ID of the call. */
@@ -600,6 +611,14 @@ public final class ParcelableCall implements Parcelable {
     }
 
     /**
+     * Gets the contacts URI of the call if available.
+     * @return the contact URI of the call, or {@code null} if not available.
+     */
+    public @Nullable Uri getContactUri() {
+        return mContactUri;
+    }
+
+    /**
      * @return the name of the remote party as derived from a contacts DB lookup.
      */
     public @Nullable String getContactDisplayName() {
@@ -655,6 +674,7 @@ public final class ParcelableCall implements Parcelable {
             int callerNumberVerificationStatus = source.readInt();
             String contactDisplayName = source.readString();
             String activeChildCallId = source.readString();
+            Uri contactUri = source.readParcelable(classLoader);
             return new ParcelableCallBuilder()
                     .setId(id)
                     .setState(state)
@@ -685,6 +705,7 @@ public final class ParcelableCall implements Parcelable {
                     .setCallDirection(callDirection)
                     .setCallerNumberVerificationStatus(callerNumberVerificationStatus)
                     .setContactDisplayName(contactDisplayName)
+                    .setContactUri(contactUri)
                     .setActiveChildCallId(activeChildCallId)
                     .createParcelableCall();
         }
@@ -735,6 +756,7 @@ public final class ParcelableCall implements Parcelable {
         destination.writeInt(mCallerNumberVerificationStatus);
         destination.writeString(mContactDisplayName);
         destination.writeString(mActiveChildCallId);
+        destination.writeParcelable(mContactUri, 0);
     }
 
     @Override
