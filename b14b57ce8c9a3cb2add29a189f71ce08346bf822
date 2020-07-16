@@ -16,6 +16,178 @@
       "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7f2e665d_b3697cd1",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2798,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-16T13:12:37Z",
+      "side": 1,
+      "message": "In this way, we will sliently fail. Should we check for the targetSdkVersion and throw exceptions for modern apps?",
+      "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f98dfe9_2a97b277",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2839,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-16T13:12:37Z",
+      "side": 1,
+      "message": "This is in a `for `loop. We will iterate over the whole notification list `n` times where `n` is the channels size inside the group. Can we redesign the `isSomeNotificationsInForegroundServiceLocked()` method and make it have the ability to accept multiple channel ids?",
+      "range": {
+        "startLine": 2839,
+        "startChar": 28,
+        "endLine": 2839,
+        "endChar": 72
+      },
+      "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c1981472_e13796e9",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2842,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-16T13:12:37Z",
+      "side": 1,
+      "message": "Should probably be `continue`. Right?",
+      "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "46e963bb_7f291252",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 7130,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-16T13:12:37Z",
+      "side": 1,
+      "message": "We don\u0027t need to pass the field `mNotificationList` into the 1st param of this method. This is a non-static method and can access `mNotificationList` directly.",
+      "range": {
+        "startLine": 7130,
+        "startChar": 65,
+        "endLine": 7130,
+        "endChar": 111
+      },
+      "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5a59ad95_d1e37d4f",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 7131,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-16T13:12:37Z",
+      "side": 1,
+      "message": "These 2 params are unused.",
+      "range": {
+        "startLine": 7131,
+        "startChar": 12,
+        "endLine": 7131,
+        "endChar": 42
+      },
+      "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ca2d4589_701ba33c",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 7137,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-16T13:12:37Z",
+      "side": 1,
+      "message": "What is this judgement statement for?",
+      "range": {
+        "startLine": 7137,
+        "startChar": 16,
+        "endLine": 7137,
+        "endChar": 67
+      },
+      "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5d0dbc58_9ab2212e",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 7140,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-16T13:12:37Z",
+      "side": 1,
+      "message": "nit: Can be replaced by `Objects.equals()`.",
+      "range": {
+        "startLine": 7140,
+        "startChar": 16,
+        "endLine": 7140,
+        "endChar": 78
+      },
+      "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cdcf5c95_ec46137c",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 7143,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-16T13:12:37Z",
+      "side": 1,
+      "message": "nit: Can be replaced by `Objects.equals()`.",
+      "range": {
+        "startLine": 7143,
+        "startChar": 16,
+        "endLine": 7143,
+        "endChar": 66
+      },
+      "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
