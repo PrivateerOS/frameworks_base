@@ -19,6 +19,23 @@
     },
     {
       "key": {
+        "uuid": "a5914456_424433a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1319385
+      },
+      "writtenOn": "2020-07-16T13:44:58Z",
+      "side": 1,
+      "message": "Thx, will update accordingly.\n\nBut this commit cannot work even if updated, if the race is not fixed. I am not familiar with NMS and can not see why NotificationRecord is not updated in time. AFAIK. this exploit exists since the introduction of notification channel and is already used by many apps. Maybe Googlers will have better idea.",
+      "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7f2e665d_b3697cd1",
         "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
         "patchSetId": 7
