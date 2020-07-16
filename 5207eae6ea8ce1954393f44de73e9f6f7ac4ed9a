@@ -88,6 +88,24 @@
       "revId": "5207eae6ea8ce1954393f44de73e9f6f7ac4ed9a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc34e4cd_10e05fea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1319385
+      },
+      "writtenOn": "2020-07-16T09:27:30Z",
+      "side": 1,
+      "message": "Thanks. I have made following change: https://github.com/LineageOS/android_frameworks_base/commit/89d7b27d8ff3d0f8ecb51ddaf8f10be251349561.patch\n\nHowever, it does not work. Further logs shows that it triggers !channelId.equals(r.getChannel().getId() for every NotificationRecord, which I could not understand.",
+      "parentUuid": "892f0f07_5d8fd83e",
+      "revId": "5207eae6ea8ce1954393f44de73e9f6f7ac4ed9a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
