@@ -551,7 +551,7 @@ public class UpstreamNetworkMonitor {
         return prefixSet;
     }
 
-    private static boolean isCellular(UpstreamNetworkState ns) {
+    public static boolean isCellular(UpstreamNetworkState ns) {
         return (ns != null) && isCellular(ns.networkCapabilities);
     }
 

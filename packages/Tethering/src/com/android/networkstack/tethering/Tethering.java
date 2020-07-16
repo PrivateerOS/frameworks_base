@@ -1548,6 +1548,13 @@ public class Tethering {
                     sendMessageDelayed(CMD_RETRY_UPSTREAM, UPSTREAM_SETTLE_TIME_MS);
                 }
             }
+
+            if (config.releaseCellularUpstream) {
+                if (!mUpstreamNetworkMonitor.isCellular(ns)) {
+                    releaseMobileNetworkRequest();
+                }
+            }
+
             setUpstreamNetwork(ns);
             final Network newUpstream = (ns != null) ? ns.network : null;
             if (mTetherUpstream != newUpstream) {

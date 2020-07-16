@@ -123,6 +123,10 @@
     -->
     <bool translatable="false" name="config_tether_upstream_automatic">true</bool>
 
+    <!-- When true, if the tethering upstream network is changed to not cellular,
+         release cellular request to remove unused network.
+    -->
+    <bool translatable="false" name="config_release_cellular_upstream_if_not_cellular">true</bool>
 
     <!-- If the mobile hotspot feature requires provisioning, a package name and class name
          can be provided to launch a supported application that provisions the devices.

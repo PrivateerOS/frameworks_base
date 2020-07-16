@@ -98,6 +98,7 @@ public class TetheringConfiguration {
     public final String[] tetherableNcmRegexs;
     public final boolean isDunRequired;
     public final boolean chooseUpstreamAutomatically;
+    public final boolean releaseCellularUpstream;
     public final Collection<Integer> preferredUpstreamIfaceTypes;
     public final String[] legacyDhcpRanges;
     public final String[] defaultIPv4DNS;
@@ -136,6 +137,8 @@ public class TetheringConfiguration {
 
         chooseUpstreamAutomatically = getResourceBoolean(
                 res, R.bool.config_tether_upstream_automatic, false /** defaultValue */);
+        releaseCellularUpstream = getResourceBoolean(
+                res, R.bool.config_release_cellular_upstream_if_not_cellular, false /** defaultValue */);
         preferredUpstreamIfaceTypes = getUpstreamIfaceTypes(res, isDunRequired);
 
         legacyDhcpRanges = getLegacyDhcpRanges(res);
