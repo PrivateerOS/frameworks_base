@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "10c36c5d_b96c18bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1319385
+      },
+      "writtenOn": "2020-07-16T12:29:24Z",
+      "side": 1,
+      "message": "This is what I have now. It works except the race condition.",
+      "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
