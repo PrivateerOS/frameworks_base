@@ -16,6 +16,24 @@
       "revId": "ed2a3c0938264cd5c58a246913ea4b817c84d369",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f2be844c_db77438e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1344584
+      },
+      "writtenOn": "2020-07-17T21:16:00Z",
+      "side": 1,
+      "message": "Automerge to rvc-dev fails because one of the Android.mk files deleted by this change differs between aosp and rvc-dev.",
+      "parentUuid": "1654007d_35a369f8",
+      "revId": "ed2a3c0938264cd5c58a246913ea4b817c84d369",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
