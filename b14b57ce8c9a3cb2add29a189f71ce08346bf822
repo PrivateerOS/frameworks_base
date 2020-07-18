@@ -53,6 +53,29 @@
     },
     {
       "key": {
+        "uuid": "f5cfa641_3218873c",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2835,
+      "author": {
+        "id": 1397448
+      },
+      "writtenOn": "2020-07-18T17:32:28Z",
+      "side": 1,
+      "message": "This function (deleteNotificationChannelGroup) has side effects. Even if we `return` later, some properties in the `mPreferencesHelper` are already changed. We should put any logic that might do `early-return`s before the code which can have side effects.",
+      "range": {
+        "startLine": 2835,
+        "startChar": 43,
+        "endLine": 2835,
+        "endChar": 73
+      },
+      "revId": "b14b57ce8c9a3cb2add29a189f71ce08346bf822",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0f98dfe9_2a97b277",
         "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
         "patchSetId": 7
