@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "26d77fb8_b31920e1",
+        "filename": "core/java/android/text/format/DateIntervalFormat.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1604402
+      },
+      "writtenOn": "2020-07-20T11:17:49Z",
+      "side": 1,
+      "message": "this is unnecessary now, right?",
+      "range": {
+        "startLine": 34,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 28
+      },
+      "revId": "8ee3807a01abe811727a9507a788c31b82e9c0ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9d6a3517_c1d14d52",
+        "filename": "core/java/android/text/format/DateIntervalFormat.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1604402
+      },
+      "writtenOn": "2020-07-20T11:17:49Z",
+      "side": 1,
+      "message": "If this is a brand new class, we don\u0027t need this annotation, we only need to hide the class/methods.",
+      "range": {
+        "startLine": 44,
+        "startChar": 3,
+        "endLine": 44,
+        "endChar": 22
+      },
+      "revId": "8ee3807a01abe811727a9507a788c31b82e9c0ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
