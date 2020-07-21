@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f555853b_dd09a6f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1731018
+      },
+      "writtenOn": "2020-07-21T16:55:27Z",
+      "side": 1,
+      "message": "@Siarhei could you review this one too? Thanks!",
+      "revId": "ec09aeb2017a42b0f186f4933ebb4f377d8566b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7f633827_e6fa24cd",
+        "filename": "data/keyboards/Generic.kl",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1731018
+      },
+      "writtenOn": "2020-07-21T16:55:27Z",
+      "side": 1,
+      "message": "From https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h, KEY_SUBTITLE is also near the TV codes:\n\n```\n#define KEY_CHANNEL\t\t0x16b\n#define KEY_FAVORITES\t\t0x16c\n#define KEY_EPG\t\t\t0x16d\n#define KEY_PVR\t\t\t0x16e\t/* Media Select Home */\n#define KEY_MHP\t\t\t0x16f\n#define KEY_LANGUAGE\t\t0x170\n#define KEY_TITLE\t\t0x171\n#define KEY_SUBTITLE\t\t0x172\n#define KEY_ANGLE\t\t0x173\n#define KEY_FULL_SCREEN\t\t0x174\t/* AC View Toggle */\n#define KEY_ZOOM\t\tKEY_FULL_SCREEN\n```\n\n(Here 0x172 \u003d\u003d 370)\n\nYou can also see on https://www.kernel.org/doc/html/v4.9/media/uapi/rc/rc-tables.html it is listed as:\n\n```\nKEY_SUBTITLE\tAllow changing the subtitle\n```",
+      "revId": "ec09aeb2017a42b0f186f4933ebb4f377d8566b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
