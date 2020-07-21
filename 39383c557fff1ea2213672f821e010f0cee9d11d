@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "789dbda4_44793467",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2020-07-21T18:36:09Z",
+      "side": 1,
+      "message": "FLAG_cpp_dependency_scanner_plugin\u003d\"prebuilts/remoteexecution-client/live/dependency_scanner_go_plugin.so\" build/soong/soong_ui.bash --make-mode TARGET_PRODUCT\u003daosp_arm64 TARGET_BUILD_VARIANT\u003duserdebug droid dist DIST_DIR\u003d/buildbot/dist_dirs/aosp-master-linux-aosp_arm64-userdebug/P15783360/0 platform_tests\nFAILED: out/target/common/obj/ETC/validate_framework_keymaps_intermediates/stamp\n/bin/bash -c \"(out/host/linux-x86/bin/validatekeymaps -q frameworks/base/data/keyboards/AVRCP.kl frameworks/base/data/keyboards/Generic.kl frameworks/base/data/keyboards/Vendor_0079_Product_0011.kl frameworks/base/data/keyboards/Vendor_045e_Product_028e.kl frameworks/base/data/keyboards/Vendor_045e_Product_02d1.kl frameworks/base/data/keyboards/Vendor_045e_Product_02dd.kl frameworks/base/data/keyboards/Vendor_045e_Product_02e0.kl frameworks/base/data/keyboards/Vendor_045e_Product_02e3.kl frameworks/base/data/keyboards/Vendor_045e_Product_02ea.kl frameworks/base/data/keyboards/Vendor_045e_Product_02fd.kl frameworks/base/data/keyboards/Vendor_046d_Product_b501.kl frameworks/base/data/keyboards/Vendor_046d_Product_c216.kl frameworks/base/data/keyboards/Vendor_046d_Product_c219.kl frameworks/base/data/keyboards/Vendor_046d_Product_c21d.kl frameworks/base/data/keyboards/Vendor_046d_Product_c21f.kl frameworks/base/data/keyboards/Vendor_046d_Product_c294.kl frameworks/base/data/keyboards/Vendor_046d_Product_c299.kl frameworks/base/data/keyboards/Vendor_046d_Product_c532.kl frameworks/base/data/keyboards/Vendor_054c_Product_0268.kl frameworks/base/data/keyboards/Vendor_054c_Product_0268_Version_8000.kl frameworks/base/data/keyboards/Vendor_054c_Product_0268_Version_8100.kl frameworks/base/data/keyboards/Vendor_054c_Product_0268_Version_8111.kl frameworks/base/data/keyboards/Vendor_054c_Product_05c4.kl frameworks/base/data/keyboards/Vendor_054c_Product_05c4_Version_8000.kl frameworks/base/data/keyboards/Vendor_054c_Product_05c4_Version_8100.kl frameworks/base/data/keyboards/Vendor_054c_Product_05c4_Version_8111.kl frameworks/base/data/keyboards/Vendor_054c_Product_09cc.kl frameworks/base/data/keyboards/Vendor_054c_Product_09cc_Version_8000.kl frameworks/base/data/keyboards/Vendor_054c_Product_09cc_Version_8100.kl frameworks/base/data/keyboards/Vendor_054c_Product_09cc_Version_8111.kl frameworks/base/data/keyboards/Vendor_054c_Product_0ba0.kl frameworks/base/data/keyboards/Vendor_054c_Product_0ba0_Version_8111.kl frameworks/base/data/keyboards/Vendor_057e_Product_2009.kl frameworks/base/data/keyboards/Vendor_0583_Product_2060.kl frameworks/base/data/keyboards/Vendor_05ac_Product_0239.kl frameworks/base/data/keyboards/Vendor_0a5c_Product_8502.kl frameworks/base/data/keyboards/Vendor_0b05_Product_4500.kl frameworks/base/data/keyboards/Vendor_0e6f_Product_02a4.kl frameworks/base/data/keyboards/Vendor_0f0d_Product_00c1.kl frameworks/base/data/keyboards/Vendor_1038_Product_1412.kl frameworks/base/data/keyboards/Vendor_12bd_Product_d015.kl frameworks/base/data/keyboards/Vendor_1532_Product_0900.kl frameworks/base/data/keyboards/Vendor_1689_Product_fd00.kl frameworks/base/data/keyboards/Vendor_1689_Product_fd01.kl frameworks/base/data/keyboards/Vendor_1689_Product_fe00.kl frameworks/base/data/keyboards/Vendor_18d1_Product_2c40.kl frameworks/base/data/keyboards/Vendor_18d1_Product_5018.kl frameworks/base/data/keyboards/Vendor_1949_Product_0401.kl frameworks/base/data/keyboards/Vendor_1bad_Product_f016.kl frameworks/base/data/keyboards/Vendor_1bad_Product_f023.kl frameworks/base/data/keyboards/Vendor_1bad_Product_f027.kl frameworks/base/data/keyboards/Vendor_1bad_Product_f036.kl frameworks/base/data/keyboards/Vendor_1d79_Product_0009.kl frameworks/base/data/keyboards/Vendor_22b8_Product_093d.kl frameworks/base/data/keyboards/Vendor_2378_Product_1008.kl frameworks/base/data/keyboards/Vendor_2378_Product_100a.kl frameworks/base/data/keyboards/qwerty.kl frameworks/base/data/keyboards/Generic.kcm frameworks/base/data/keyboards/Vendor_18d1_Product_5018.kcm frameworks/base/data/keyboards/Virtual.kcm frameworks/base/data/keyboards/qwerty.kcm frameworks/base/data/keyboards/qwerty2.kcm frameworks/base/data/keyboards/AVRCP.idc frameworks/base/data/keyboards/qwerty.idc frameworks/base/data/keyboards/qwerty2.idc ) \u0026\u0026 (mkdir -p out/target/common/obj/ETC/validate_framework_keymaps_intermediates/ \u0026\u0026 touch out/target/common/obj/ETC/validate_framework_keymaps_intermediates/stamp )\"\nKeyLayoutMap E 07-21 17:27:39 34772 34772 frameworks/base/data/keyboards/Generic.kl:320: Expected key code label, got \u0027KEYCODE_CAPTIONS\u0027.\nError -22 parsing key layout file.\n\nFailed!",
+      "revId": "39383c557fff1ea2213672f821e010f0cee9d11d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a000be7e_85d2def2",
+        "filename": "data/keyboards/Generic.kl",
+        "patchSetId": 2
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2020-07-21T18:36:09Z",
+      "side": 1,
+      "message": "should it just be \"CAPTIONS\" (no \"KEYCODE_\" prefix)?",
+      "range": {
+        "startLine": 320,
+        "startChar": 10,
+        "endLine": 320,
+        "endChar": 26
+      },
+      "revId": "39383c557fff1ea2213672f821e010f0cee9d11d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
