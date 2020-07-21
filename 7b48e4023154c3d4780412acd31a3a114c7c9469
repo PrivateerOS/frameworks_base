@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "36c22f5c_0e93a18e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1731018
+      },
+      "writtenOn": "2020-07-21T21:31:07Z",
+      "side": 1,
+      "message": "@Siarhei thanks again for your help with these!\n\nIn the next two, there is no mapping present in the linux kernel already so I mapped them directly to the HID usage codes. LMK what you think.",
+      "revId": "7b48e4023154c3d4780412acd31a3a114c7c9469",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
