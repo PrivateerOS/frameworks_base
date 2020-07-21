@@ -39,6 +39,30 @@
       "revId": "39383c557fff1ea2213672f821e010f0cee9d11d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7a42dbba_28c0b98f",
+        "filename": "data/keyboards/Generic.kl",
+        "patchSetId": 2
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2020-07-21T20:47:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a000be7e_85d2def2",
+      "range": {
+        "startLine": 320,
+        "startChar": 10,
+        "endLine": 320,
+        "endChar": 26
+      },
+      "revId": "39383c557fff1ea2213672f821e010f0cee9d11d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
