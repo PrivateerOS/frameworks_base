@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c9b39e44_c72d70f8",
+        "filename": "data/keyboards/Generic.kl",
+        "patchSetId": 1
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1731018
+      },
+      "writtenOn": "2020-07-21T04:55:17Z",
+      "side": 1,
+      "message": "Android TV uses KEYCODE_WINDOW to toggle PIP, so I think it makes more sense to use 0xc/0x67 \"Picture-in-Picture Toggle\"\n\nSee https://www.usb.org/sites/default/files/ce_devices_0.pdf",
+      "revId": "8f929f4ad49c085f91679bc8b8916adc6c820c20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
