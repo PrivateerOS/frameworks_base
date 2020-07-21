@@ -33,6 +33,24 @@
       "revId": "ec09aeb2017a42b0f186f4933ebb4f377d8566b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a235b431_29abfd6f",
+        "filename": "data/keyboards/Generic.kl",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2020-07-21T17:17:05Z",
+      "side": 1,
+      "message": "Thanks, it would be good to have this the commit message.",
+      "parentUuid": "7f633827_e6fa24cd",
+      "revId": "ec09aeb2017a42b0f186f4933ebb4f377d8566b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
