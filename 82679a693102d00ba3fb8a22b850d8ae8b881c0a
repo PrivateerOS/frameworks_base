@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b52a531f_08bc1457",
+        "filename": "core/java/android/os/ParcelableHolder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1386891
+      },
+      "writtenOn": "2020-07-23T04:29:18Z",
+      "side": 1,
+      "message": "out of curiosity, will apex stability and vintf stability be comparable or orthogonal?",
+      "range": {
+        "startLine": 85,
+        "startChar": 45,
+        "endLine": 85,
+        "endChar": 46
+      },
+      "revId": "82679a693102d00ba3fb8a22b850d8ae8b881c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
