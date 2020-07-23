@@ -33,6 +33,29 @@
       "revId": "7b48e4023154c3d4780412acd31a3a114c7c9469",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2733c3d7_568d905b",
+        "filename": "data/keyboards/Generic.kl",
+        "patchSetId": 5
+      },
+      "lineNbr": 413,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2020-07-23T20:23:18Z",
+      "side": 1,
+      "message": "Proposal:\n---------\nAdd the following to section 15, Table 17: Consumer Page\nUsage ID\u003d 0x67\nUsage Name \u003d Picture-in-Picture Toggle\nUsage Type \u003d OSC\nPicture-in-Picture Toggle OSC - Toggles the Picture-in-Picture feature on and\noff. In typical usage, if the overlaid picture-in-picture video is not\ncurrently visible, then it becomes visible, and if it is currently visible,\nthen it is made not visible. Optionally, upon receipt of this control the\nhost device may cycle through multiple picture-in-picture options. For example\nthe host may cycle through various positions of the embedded picture on the\nscreen before cycling back to the state in which the picture-in-picture image\nis not visible.\n\n\nFrom KeyEvent.java:\n\nKEYCODE_WINDOW\nKey code constant: Window key. On TV remotes, toggles picture-in-picture mode or other windowing functions. On Android Wear devices, triggers a display offset.\n\n\nBased on the above, I think this mapping is reasonable.",
+      "range": {
+        "startLine": 413,
+        "startChar": 10,
+        "endLine": 413,
+        "endChar": 18
+      },
+      "revId": "7b48e4023154c3d4780412acd31a3a114c7c9469",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
