@@ -34,6 +34,24 @@
       "revId": "e30b82490c02fc2fcb4839ed8a0d599a5234a9e5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ce17c2b6_122ddc26",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1731018
+      },
+      "writtenOn": "2020-07-23T21:11:36Z",
+      "side": 1,
+      "message": "On page 96 of https://www.usb.org/sites/default/files/hut1_12.pdf, under \"15.13 PC Theatre\":\n\n```\nAlternate-audio Increment\n-------------------------\nOSC - Digital TV alternate-audio control where each activation of the control increments the current alternate-audio selection to the next available alternate-audio.\n\n\nAlternate-audio Decrement\n-------------------------\nOSC - Digital TV alternate-audio control where each activation of the control decrements the current alternate-audio selection to the next available alternate-audio.\n```",
+      "parentUuid": "8a3bb8b1_6deda403",
+      "revId": "e30b82490c02fc2fcb4839ed8a0d599a5234a9e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
