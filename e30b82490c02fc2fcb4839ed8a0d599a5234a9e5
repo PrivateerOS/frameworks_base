@@ -16,6 +16,24 @@
       "revId": "e30b82490c02fc2fcb4839ed8a0d599a5234a9e5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8a3bb8b1_6deda403",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1731018
+      },
+      "writtenOn": "2020-07-23T20:59:58Z",
+      "side": 1,
+      "message": "AFAIK KEYCODE_MEDIA_NEXT/PREVIOUS are used primarily for playlist control, to move to the next item in an audio or video playlist. Sometimes it can also be used to control chapter seeking, if there are marked locations in a video like DVD chapters.\n\nMy goal here is to switch between different audio tracks in a single video, for example between different language audio present in broadcast television, or between regular vs DVS tracks (which are used by visually impaired users: https://en.wikipedia.org/wiki/Audio_description).\n\n---\n\nFrom https://developer.android.com/reference/android/view/KeyEvent:\n\n```\nKEYCODE_MEDIA_NEXT\nKey code constant: Play Next media key.\nConstant Value: 87 (0x00000057)\n\nKEYCODE_MEDIA_PREVIOUS\nKey code constant: Play Previous media key.\nConstant Value: 88 (0x00000058)\n\nKEYCODE_MEDIA_AUDIO_TRACK\nKey code constant: Audio Track key. Switches the audio tracks.\nConstant Value: 222 (0x000000de)\n```\n\n\nFrom https://www.freebsddiary.org/APC/usb_hid_usages.php:\n\n```\n12\tConsumer\n\n\t0x173\tAlternate Audio Increment\n\t0x174\tAlternate Audio Decrement\n```",
+      "parentUuid": "41357c40_5e18c645",
+      "revId": "e30b82490c02fc2fcb4839ed8a0d599a5234a9e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
