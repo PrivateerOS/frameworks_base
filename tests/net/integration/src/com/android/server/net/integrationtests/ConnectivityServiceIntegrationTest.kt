@@ -31,6 +31,7 @@ import android.net.InetAddresses
 import android.net.LinkProperties
 import android.net.NetworkCapabilities.NET_CAPABILITY_CAPTIVE_PORTAL
 import android.net.NetworkCapabilities.NET_CAPABILITY_INTERNET
+import android.net.NetworkCapabilities.NET_CAPABILITY_PARTIAL_CONNECTIVITY
 import android.net.NetworkCapabilities.NET_CAPABILITY_VALIDATED
 import android.net.NetworkCapabilities.TRANSPORT_CELLULAR
 import android.net.NetworkRequest
@@ -55,6 +56,7 @@ import com.android.server.connectivity.IpConnectivityMetrics
 import com.android.server.connectivity.MockableSystemProperties
 import com.android.server.connectivity.ProxyTracker
 import com.android.server.net.NetworkPolicyManagerInternal
+import com.android.testutils.RecorderCallback.CallbackEntry
 import com.android.testutils.TestableNetworkCallback
 import org.junit.After
 import org.junit.Before
@@ -77,6 +79,7 @@ import kotlin.test.fail
 
 const val SERVICE_BIND_TIMEOUT_MS = 5_000L
 const val TEST_TIMEOUT_MS = 1_000L
+const val LONG_TEST_TIMEOUT_MS = 5_000L
 const val TEST_PRIVATE_DNS_HOST_NAME = "test.dns.android"
 
 /**
@@ -125,6 +128,8 @@ class ConnectivityServiceIntegrationTest {
             realContext.getResources().getString(R.string.config_captive_portal_http_url)
         private val httpsProbeUrl get() =
             realContext.getResources().getString(R.string.config_captive_portal_https_url)
+        private val fallbackProbeUrls get() =
+            realContext.resources.getStringArray(R.array.config_captive_portal_fallback_urls)
 
         private class InstrumentationServiceConnection : ServiceConnection {
             override fun onServiceConnected(name: ComponentName?, service: IBinder?) {
@@ -201,6 +206,22 @@ class ConnectivityServiceIntegrationTest {
         nsInstrumentation.addHttpResponse(HttpResponse(httpsProbeUrl, responseCode = 204))
     }
 
+    private fun addInvalidatedMockResponses() {
+        nsInstrumentation.addHttpResponse(HttpResponse(httpProbeUrl, responseCode = 503))
+        nsInstrumentation.addHttpResponse(HttpResponse(httpsProbeUrl, responseCode = 503))
+        for (url in fallbackProbeUrls) {
+            nsInstrumentation.addHttpResponse(HttpResponse(url, responseCode = 503))
+        }
+    }
+
+    private fun addPartialConnectivityMockResponses() {
+        nsInstrumentation.addHttpResponse(HttpResponse(httpProbeUrl, responseCode = 204))
+        nsInstrumentation.addHttpResponse(HttpResponse(httpsProbeUrl, responseCode = 503))
+        for (url in fallbackProbeUrls) {
+            nsInstrumentation.addHttpResponse(HttpResponse(url, responseCode = 204))
+        }
+    }
+
     private fun getTestableNetworkCallback(): TestableNetworkCallback {
         val request = NetworkRequest.Builder()
                 .clearCapabilities()
@@ -211,36 +232,129 @@ class ConnectivityServiceIntegrationTest {
         return testCallback
     }
 
+    private fun getNetworkAgent(transport: Int): NetworkAgentWrapper {
+        val na = NetworkAgentWrapper(transport, LinkProperties(), context)
+        networkStackClient.verifyNetworkMonitorCreated(na.network, TEST_TIMEOUT_MS)
+        return na
+    }
+
     private fun verifyValidation(
+        na: NetworkAgentWrapper,
         callback: TestableNetworkCallback,
         timeout: Long = TEST_TIMEOUT_MS
     ) {
-        val na = NetworkAgentWrapper(TRANSPORT_CELLULAR, LinkProperties(), context)
-        networkStackClient.verifyNetworkMonitorCreated(na.network, TEST_TIMEOUT_MS)
-
         addValidatedMockResponses()
         na.addCapability(NET_CAPABILITY_INTERNET)
         na.connect()
 
         callback.expectAvailableThenValidatedCallbacks(na.network, timeout)
-        assertEquals(2, nsInstrumentation.getRequestUrls().size)
+        // Expected 2 probing requests(Http & Https)
+        assertEquals(2, nsInstrumentation.requestUrls.size)
+    }
+
+    private fun verifyPartialConnectivity(
+        na: NetworkAgentWrapper,
+        callback: TestableNetworkCallback,
+        timeout: Long = LONG_TEST_TIMEOUT_MS
+    ) {
+        addPartialConnectivityMockResponses()
+        na.addCapability(NET_CAPABILITY_INTERNET)
+        na.connect()
+
+        callback.expectAvailableCallbacks(na.network, validated = false, tmt = timeout)
+        callback.expectCapabilitiesThat(na.network, tmt = timeout) {
+            it.hasCapability(NET_CAPABILITY_PARTIAL_CONNECTIVITY) &&
+                    !it.hasCapability(NET_CAPABILITY_VALIDATED)
+        }
+        // Expected 3 probing requests(Http & Https & Fallback)
+        assertEquals(3, nsInstrumentation.requestUrls.size)
     }
 
     @Test
-    fun validationTest() {
+    fun testValidation() {
         val callback = getTestableNetworkCallback()
-        verifyValidation(callback)
+        val na = getNetworkAgent(TRANSPORT_CELLULAR)
+        verifyValidation(na, callback)
     }
 
     @Test
-    fun validationTest_WithPrivateDns() {
+    fun testValidation_WithPrivateDns() {
         val callback = getTestableNetworkCallback()
+        val na = getNetworkAgent(TRANSPORT_CELLULAR)
         val privateDnsConfig = PrivateDnsConfig(TEST_PRIVATE_DNS_HOST_NAME,
                 arrayOf(InetAddresses.parseNumericAddress("8.8.8.8"),
                         InetAddresses.parseNumericAddress("2001:db8::1")))
         // Setup private dns config and verify validation again with the config
         doReturn(privateDnsConfig).`when`(dnsManager).privateDnsConfig
-        verifyValidation(callback, 5_000L)
+        verifyValidation(na, callback, LONG_TEST_TIMEOUT_MS)
+    }
+
+    @Test
+    fun testReportNetworkConnectivity() {
+        val callback = getTestableNetworkCallback()
+        val na = getNetworkAgent(TRANSPORT_CELLULAR)
+        verifyValidation(na, callback)
+
+        // Add invalidated response to verify that NET_CAPABILITY_VALIDATED will lose.
+        addInvalidatedMockResponses()
+        cm.reportNetworkConnectivity(na.network, false)
+        callback.expectCapabilitiesWithout(NET_CAPABILITY_VALIDATED, na, LONG_TEST_TIMEOUT_MS)
+        // Expected 3 more probing requests here(Http & Https & Fallback) and got 2 before.
+        assertEquals(5, nsInstrumentation.requestUrls.size)
+
+        // Add validated response again to verify that NET_CAPABILITY_VALIDATED will come back.
+        addValidatedMockResponses()
+        cm.reportNetworkConnectivity(na.network, true)
+        callback.expectCapabilitiesWith(NET_CAPABILITY_VALIDATED, na, LONG_TEST_TIMEOUT_MS)
+        // Expected 2 more probing requests here(Http & Https) and got 5 before.
+        assertEquals(7, nsInstrumentation.requestUrls.size)
+    }
+
+    @Test
+    fun testPartialConnectivity() {
+        val callback = getTestableNetworkCallback()
+        val na = getNetworkAgent(TRANSPORT_CELLULAR)
+        verifyPartialConnectivity(na, callback)
+
+        // Add validated response and force validation again to verify that callback does not have
+        // partial connectivity capability.
+        addValidatedMockResponses()
+        cm.reportNetworkConnectivity(na.network, true)
+        callback.expectCapabilitiesThat(na.network, LONG_TEST_TIMEOUT_MS) {
+            it.hasCapability(NET_CAPABILITY_VALIDATED) &&
+                    !it.hasCapability(NET_CAPABILITY_PARTIAL_CONNECTIVITY)
+        }
+        // Expected 2 more probing requests here(Http & Https) and got 3 before.
+        assertEquals(5, nsInstrumentation.requestUrls.size)
+    }
+
+    @Test
+    fun testPartialConnectivity_Accepted() {
+        val callback = getTestableNetworkCallback()
+        val na = getNetworkAgent(TRANSPORT_CELLULAR)
+        verifyPartialConnectivity(na, callback)
+
+        // Verify partial connectivity then accept connectivity.
+        cm.setAcceptPartialConnectivity(na.network, true /* accept */, false /* always */)
+        callback.expectCapabilitiesThat(na.network, LONG_TEST_TIMEOUT_MS) {
+            it.hasCapability(NET_CAPABILITY_VALIDATED) &&
+                    it.hasCapability(NET_CAPABILITY_PARTIAL_CONNECTIVITY)
+        }
+        // Expected no probing request here and still 3 that got before.
+        assertEquals(3, nsInstrumentation.requestUrls.size)
+    }
+
+    @Test
+    fun testPartialConnectivity_NotAccepted() {
+        val callback = getTestableNetworkCallback()
+        val na = getNetworkAgent(TRANSPORT_CELLULAR)
+        verifyPartialConnectivity(na, callback)
+
+        // Verify partial connectivity then not accept connectivity.
+        cm.setAcceptPartialConnectivity(na.network, false /* accept */, false /* always */)
+        callback.expectCallback(CallbackEntry.LOST, na, LONG_TEST_TIMEOUT_MS)
+        // Expected no probing request here and still 3 that got before.
+        assertEquals(3, nsInstrumentation.requestUrls.size)
     }
 
     @Test
