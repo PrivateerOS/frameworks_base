@@ -34,6 +34,24 @@
       "revId": "8f929f4ad49c085f91679bc8b8916adc6c820c20",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c7b7b5a0_2cb0455f",
+        "filename": "data/keyboards/Generic.kl",
+        "patchSetId": 1
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1731018
+      },
+      "writtenOn": "2020-07-25T01:17:27Z",
+      "side": 1,
+      "message": "\u003e Ack\n\nOops. Still getting used to gerrit. 🙏",
+      "parentUuid": "b7654158_936a5ed4",
+      "revId": "8f929f4ad49c085f91679bc8b8916adc6c820c20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
