@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2a919f53_9af9d7c2",
+        "filename": "telephony/java/android/telephony/CellLocation.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-07-27T16:54:49Z",
+      "side": 1,
+      "message": "minor:be be",
+      "range": {
+        "startLine": 39,
+        "startChar": 84,
+        "endLine": 39,
+        "endChar": 86
+      },
+      "revId": "a51ed635a4d2a8200dc269dd647b82e82974bb4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
