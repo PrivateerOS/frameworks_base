@@ -52,6 +52,23 @@
       "revId": "e30b82490c02fc2fcb4839ed8a0d599a5234a9e5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f3c27838_e08ac4ab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1731018
+      },
+      "writtenOn": "2020-07-27T23:51:30Z",
+      "side": 1,
+      "message": "After some more research, I am convinced that this mapping is the correct one. I discovered that on another popular TV hardware platform, they take incoming HDMI CEC User Control Code 0x33 \"Sound Select\" (see https://tmm1.s3.amazonaws.com/CEC-UserControlCodes.pdf) and also map it to Consumer HID Usage 0xc/0x173 \"Alternate Audio Increment\"",
+      "revId": "e30b82490c02fc2fcb4839ed8a0d599a5234a9e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
