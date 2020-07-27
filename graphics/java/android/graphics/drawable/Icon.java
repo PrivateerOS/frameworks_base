@@ -367,7 +367,31 @@ public final class Icon implements Parcelable {
                     }
                 }
                 try {
-                    return getResources().getDrawable(getResId(), context.getTheme());
+                    int resId = getResId();
+                    Context resContext = context;
+                    Resources.Theme theme = null;
+                    if ((resId >>> 24) == 0x7f
+                            && context != null
+                            && context.getPackageName() != null
+                            && !getResPackage().equals("android")
+                            && !getResPackage().equals(context.getPackageName())) {
+                        try {
+                            final PackageManager pm = context.getPackageManager();
+                            ApplicationInfo ai = pm.getApplicationInfo(
+                                    getResPackage(), PackageManager.MATCH_UNINSTALLED_PACKAGES);
+                            if (ai != null) {
+                                resContext = context.createApplicationContext(
+                                        ai, Context.CONTEXT_RESTRICTED);
+                            }
+                        } catch (PackageManager.NameNotFoundException e) {
+                            Log.e(TAG, String.format("Unable to find pkg=%s for icon %s",
+                                    getResPackage(), this), e);
+                        }
+                    }
+                    if (resContext != null) {
+                        theme = resContext.getTheme();
+                    }
+                    return getResources().getDrawable(getResId(), theme);
                 } catch (RuntimeException e) {
                     Log.e(TAG, String.format("Unable to load resource 0x%08x from pkg=%s",
                                     getResId(),
