@@ -3403,6 +3403,7 @@ public abstract class Context {
             VIBRATOR_SERVICE,
             //@hide: STATUS_BAR_SERVICE,
             CONNECTIVITY_SERVICE,
+            VCN_MANAGEMENT_SERVICE,
             //@hide: IP_MEMORY_STORE_SERVICE,
             IPSEC_SERVICE,
             VPN_MANAGEMENT_SERVICE,
@@ -3545,6 +3546,8 @@ public abstract class Context {
      *  <dt> {@link #CONNECTIVITY_SERVICE} ("connectivity")
      *  <dd> A {@link android.net.ConnectivityManager ConnectivityManager} for
      *  handling management of network connections.
+     *  <dt> {@link #VcnManagementService} ("vcn_management")
+     *  <dd> A {@link android.net.VcnManager VcnManager} for managing Virtual Carrier Networks
      *  <dt> {@link #IPSEC_SERVICE} ("ipsec")
      *  <dd> A {@link android.net.IpSecManager IpSecManager} for managing IPSec on
      *  sockets and networks.
@@ -3625,6 +3628,8 @@ public abstract class Context {
      * @see android.os.Vibrator
      * @see #CONNECTIVITY_SERVICE
      * @see android.net.ConnectivityManager
+     * @see #VCN_MANAGEMENT_SERVICE
+     * @see android.net.VcnManager
      * @see #WIFI_SERVICE
      * @see android.net.wifi.WifiManager
      * @see #AUDIO_SERVICE
@@ -3966,6 +3971,15 @@ public abstract class Context {
      * @see android.net.ConnectivityManager
      */
     public static final String CONNECTIVITY_SERVICE = "connectivity";
+
+    /**
+     * Use with {@link #getSystemService(String)} to retrieve a {@link android.net.VcnManager} for
+     * managing Virtual Carrier Networks
+     *
+     * @see #getSystemService(String)
+     * @see android.net.VcnManager
+     */
+    public static final String VCN_MANAGEMENT_SERVICE = "vcn_management";
 
     /**
      * Use with {@link #getSystemService(String)} to retrieve a

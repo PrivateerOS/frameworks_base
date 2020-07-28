@@ -10239,6 +10239,7 @@ package android.content {
     field public static final String USAGE_STATS_SERVICE = "usagestats";
     field public static final String USB_SERVICE = "usb";
     field public static final String USER_SERVICE = "user";
+    field public static final String VCN_MANAGEMENT_SERVICE = "vcn_management";
     field public static final String VIBRATOR_SERVICE = "vibrator";
     field public static final String VPN_MANAGEMENT_SERVICE = "vpn_management";
     field public static final String WALLPAPER_SERVICE = "wallpaper";
@@ -30658,6 +30659,9 @@ package android.net {
 
   public static interface UrlQuerySanitizer.ValueSanitizer {
     method public String sanitize(String);
+  }
+
+  public final class VcnManager {
   }
 
   public class VpnManager {
