@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8c703b39_c7e40999",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1326377
+      },
+      "writtenOn": "2020-07-29T04:18:34Z",
+      "side": 1,
+      "message": "Clean cherry pick",
+      "revId": "f45b3622fc1354bdd098be7544ddf061e3c5f16a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
