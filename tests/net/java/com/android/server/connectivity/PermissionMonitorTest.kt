@@ -37,6 +37,7 @@ import android.content.pm.PackageManagerInternal
 import android.content.pm.UserInfo
 import android.net.INetd
 import android.net.INetd.PERMISSION_INTERNET
+import android.net.INetd.PERMISSION_NETWORK
 import android.net.INetd.PERMISSION_NONE
 import android.net.INetd.PERMISSION_SYSTEM
 import android.net.INetd.PERMISSION_UNINSTALLED
@@ -51,8 +52,6 @@ import androidx.test.InstrumentationRegistry
 import androidx.test.filters.SmallTest
 import androidx.test.runner.AndroidJUnit4
 import com.android.server.LocalServices
-import com.android.server.connectivity.PermissionMonitor.NETWORK
-import com.android.server.connectivity.PermissionMonitor.SYSTEM
 import com.android.server.connectivity.PermissionMonitor.UidNetdPermissionInfo
 import junit.framework.Assert.fail
 import org.junit.Assert.assertEquals
@@ -71,7 +70,6 @@ import org.mockito.Mockito.doAnswer
 import org.mockito.Mockito.doReturn
 import org.mockito.Mockito.mock
 import org.mockito.Mockito.reset
-import org.mockito.Mockito.spy
 import org.mockito.Mockito.verify
 import org.mockito.MockitoAnnotations
 import java.util.HashMap
@@ -118,7 +116,7 @@ class PermissionMonitorTest {
                 .`when`(userManager).getUsers(eq(true))
         doReturn(PackageManager.PERMISSION_DENIED).`when`(deps).uidPermission(anyString(), anyInt())
 
-        permissionMonitor = spy(PermissionMonitor(context, netdService, deps))
+        permissionMonitor = PermissionMonitor(context, netdService, deps)
 
         LocalServices.removeServiceForTest(PackageManagerInternal::class.java)
         LocalServices.addService(PackageManagerInternal::class.java, mockPmi)
@@ -288,21 +286,43 @@ class PermissionMonitorTest {
         assertBackgroundPermission(true, "system3", SYSTEM_UID)
     }
 
+    @Test
+    fun testHasNetdPermissions() {
+        var uidPerms = UidNetdPermissionInfo()
+        assertFalse(uidPerms.hasNetdPermissions(PERMISSION_UNINSTALLED))
+        assertTrue(uidPerms.hasNetdPermissions(PERMISSION_NONE))
+        assertFalse(uidPerms.hasNetdPermissions(PERMISSION_NETWORK))
+        assertFalse(uidPerms.hasNetdPermissions(PERMISSION_INTERNET))
+
+        uidPerms = UidNetdPermissionInfo(PERMISSION_SYSTEM or PERMISSION_UPDATE_DEVICE_STATS)
+        assertTrue(uidPerms.hasNetdPermissions(PERMISSION_NONE))
+        assertFalse(uidPerms.hasNetdPermissions(PERMISSION_NETWORK))
+        assertTrue(uidPerms.hasNetdPermissions(PERMISSION_SYSTEM))
+        assertTrue(uidPerms.hasNetdPermissions(PERMISSION_UPDATE_DEVICE_STATS))
+        assertTrue(uidPerms.hasNetdPermissions(PERMISSION_SYSTEM or PERMISSION_UPDATE_DEVICE_STATS))
+        assertFalse(uidPerms.hasNetdPermissions(PERMISSION_UNINSTALLED))
+
+        uidPerms = UidNetdPermissionInfo(PERMISSION_UNINSTALLED)
+        assertFalse(uidPerms.hasNetdPermissions(PERMISSION_NONE))
+        assertFalse(uidPerms.hasNetdPermissions(PERMISSION_UNINSTALLED))
+        assertFalse(uidPerms.hasNetdPermissions(PERMISSION_NETWORK))
+        assertFalse(uidPerms.hasNetdPermissions(PERMISSION_INTERNET))
+    }
+
     private class NetdMonitor internal constructor(mockNetd: INetd) {
-        private val mApps: HashMap<Int, Boolean> = HashMap()
+        private val mApps: HashMap<Int, Int> = HashMap()
 
         init {
             // Add hook to verify and track result of setPermission.
             doAnswer { invocation ->
                 val args = invocation.arguments
-                val isSystem = args[0] == PERMISSION_SYSTEM
                 for (uid in args[1] as IntArray) {
                     // TODO: Currently, permission monitor will send duplicate commands for each uid
                     // corresponding to each user. Need to fix that and uncomment the test below.
                     // if (mApps.containsKey(uid) && mApps[uid] == isSystem) {
                     //     fail("uid " + uid + " is already set to " + isSystem);
                     // }
-                    mApps[uid] = isSystem
+                    mApps[uid] = args[0] as Int
                 }
                 null
             }.`when`(mockNetd).networkSetPermissionForUser(anyInt(), any(IntArray::class.java))
@@ -322,7 +342,7 @@ class PermissionMonitorTest {
             }.`when`(mockNetd).networkClearPermissionForUser(any(IntArray::class.java))
         }
 
-        fun expectPermission(permission: Boolean, users: IntArray, vararg apps: Int) {
+        fun expectPermission(permission: Int, users: IntArray, vararg apps: Int) {
             for (user in users) {
                 for (app in apps) {
                     val uid = UserHandle.getUid(user, app)
@@ -351,47 +371,74 @@ class PermissionMonitorTest {
     @Test
     fun testUserAndPackageAddRemove() {
         val mNetdMonitor = NetdMonitor(netdService)
+        doReturn(packageInfoWithPartition(PARTITION_SYSTEM))
+                .`when`(packageManager).getPackageInfo(anyString(), anyInt())
 
-        // MOCK_UID1: MOCK_PACKAGE1 only has network permission.
-        // SYSTEM_UID: SYSTEM_PACKAGE1 has system permission.
-        // SYSTEM_UID: SYSTEM_PACKAGE2 only has network permission.
-        doReturn(SYSTEM).`when`(permissionMonitor).highestPermissionForUid(eq(SYSTEM),
-                anyString(), anyInt())
-        doReturn(SYSTEM).`when`(permissionMonitor).highestPermissionForUid(any(),
-                eq(SYSTEM_PACKAGE1), anyInt())
-        doReturn(NETWORK).`when`(permissionMonitor).highestPermissionForUid(any(),
-                eq(SYSTEM_PACKAGE2), anyInt())
-        doReturn(NETWORK).`when`(permissionMonitor).highestPermissionForUid(any(),
-                eq(MOCK_PACKAGE1), anyInt())
-
-        // Add SYSTEM_PACKAGE2, expect only have network permission.
+        // Add MOCK_USER1, expect no permission
         permissionMonitor.onUserAdded(MOCK_USER1)
+        mNetdMonitor.expectNoPermission(intArrayOf(MOCK_USER1), SYSTEM_UID)
+
+        // Add SYSTEM_PACKAGE2 with CHANGE_NETWORK_STATE permission to SYSTEM_UID, expect SYSTEM_UID
+        // only have network permission.
+        addPermissions(UserHandle.getUid(MOCK_USER1, SYSTEM_UID), CHANGE_NETWORK_STATE)
         addPackageForUsers(intArrayOf(MOCK_USER1), SYSTEM_PACKAGE2, SYSTEM_UID)
-        mNetdMonitor.expectPermission(NETWORK, intArrayOf(MOCK_USER1), SYSTEM_UID)
+        mNetdMonitor.expectPermission(PERMISSION_NETWORK, intArrayOf(MOCK_USER1), SYSTEM_UID)
 
-        // Add SYSTEM_PACKAGE1, expect permission escalate.
+        // Add SYSTEM_PACKAGE1 with CONNECTIVITY_USE_RESTRICTED_NETWORKS permission to SYSTEM_UID,
+        // expect permission escalate.
+        addPermissions(UserHandle.getUid(MOCK_USER1, SYSTEM_UID),
+                CONNECTIVITY_USE_RESTRICTED_NETWORKS)
         addPackageForUsers(intArrayOf(MOCK_USER1), SYSTEM_PACKAGE1, SYSTEM_UID)
-        mNetdMonitor.expectPermission(SYSTEM, intArrayOf(MOCK_USER1), SYSTEM_UID)
-        permissionMonitor.onUserAdded(MOCK_USER2)
-        mNetdMonitor.expectPermission(SYSTEM, intArrayOf(MOCK_USER1, MOCK_USER2), SYSTEM_UID)
-        addPackageForUsers(intArrayOf(MOCK_USER1, MOCK_USER2), MOCK_PACKAGE1, MOCK_UID1)
-        mNetdMonitor.expectPermission(SYSTEM, intArrayOf(MOCK_USER1, MOCK_USER2), SYSTEM_UID)
-        mNetdMonitor.expectPermission(NETWORK, intArrayOf(MOCK_USER1, MOCK_USER2), MOCK_UID1)
+        mNetdMonitor.expectPermission(PERMISSION_SYSTEM, intArrayOf(MOCK_USER1), SYSTEM_UID)
 
-        // Remove MOCK_UID1, expect no permission left for all user.
-        permissionMonitor.onPackageRemoved(MOCK_PACKAGE1, MOCK_UID1)
+        // Add MOCK_USER2, expect permission escalate with multiple users.
+        permissionMonitor.onUserAdded(MOCK_USER2)
+        mNetdMonitor.expectPermission(
+                PERMISSION_SYSTEM, intArrayOf(MOCK_USER1, MOCK_USER2), SYSTEM_UID)
+
+        // Add MOCK_PACKAGE1 with CHANGE_NETWORK_STATE permission to MOCK_UID1, expect
+        // MOCK_UID1 only have network permission but SYSTEM_UID has system permission for all users
+        addPermissions(UserHandle.getUid(MOCK_USER1, MOCK_UID1), CHANGE_NETWORK_STATE)
+        addPermissions(UserHandle.getUid(MOCK_USER2, MOCK_UID1), CHANGE_NETWORK_STATE)
+        addPackageForUsers(intArrayOf(MOCK_USER1, MOCK_USER2), MOCK_PACKAGE1, MOCK_UID1)
+        mNetdMonitor.expectPermission(
+                PERMISSION_SYSTEM, intArrayOf(MOCK_USER1, MOCK_USER2), SYSTEM_UID)
+        mNetdMonitor.expectPermission(
+                PERMISSION_NETWORK, intArrayOf(MOCK_USER1, MOCK_USER2), MOCK_UID1)
+
+        // Remove MOCK_UID1, expect no permission left for all users.
+        removeAllPermissions(UserHandle.getUid(MOCK_USER1, MOCK_UID1))
+        removeAllPermissions(UserHandle.getUid(MOCK_USER2, MOCK_UID1))
+        doReturn(null).`when`(packageManager)
+                .getNameForUid(UserHandle.getUid(MOCK_USER1, MOCK_UID1))
+        doReturn(null).`when`(packageManager)
+                .getNameForUid(UserHandle.getUid(MOCK_USER2, MOCK_UID1))
         removePackageForUsers(intArrayOf(MOCK_USER1, MOCK_USER2), MOCK_PACKAGE1, MOCK_UID1)
         mNetdMonitor.expectNoPermission(intArrayOf(MOCK_USER1, MOCK_USER2), MOCK_UID1)
 
-        // Remove SYSTEM_PACKAGE1, expect permission downgrade.
-        doReturn(arrayOf(SYSTEM_PACKAGE2)).`when`(packageManager).getPackagesForUid(anyInt())
+        // Remove SYSTEM_PACKAGE1 which has CONNECTIVITY_USE_RESTRICTED_NETWORKS permission before,
+        // expect permission downgrade for all users.
+        removeAllPermissions(UserHandle.getUid(MOCK_USER1, SYSTEM_UID))
+        addPermissions(UserHandle.getUid(MOCK_USER1, SYSTEM_UID), CHANGE_NETWORK_STATE)
+        doReturn("system").`when`(packageManager)
+                .getNameForUid(UserHandle.getUid(MOCK_USER1, SYSTEM_UID))
+        removeAllPermissions(UserHandle.getUid(MOCK_USER2, SYSTEM_UID))
+        addPermissions(UserHandle.getUid(MOCK_USER2, SYSTEM_UID), CHANGE_NETWORK_STATE)
+        doReturn("system").`when`(packageManager)
+                .getNameForUid(UserHandle.getUid(MOCK_USER2, SYSTEM_UID))
         removePackageForUsers(intArrayOf(MOCK_USER1, MOCK_USER2), SYSTEM_PACKAGE1, SYSTEM_UID)
-        mNetdMonitor.expectPermission(NETWORK, intArrayOf(MOCK_USER1, MOCK_USER2), SYSTEM_UID)
+        mNetdMonitor.expectPermission(
+                PERMISSION_NETWORK, intArrayOf(MOCK_USER1, MOCK_USER2), SYSTEM_UID)
+
+        // Remove MOCK_USER1, expect only MOCK_USER2 has permission.
         permissionMonitor.onUserRemoved(MOCK_USER1)
-        mNetdMonitor.expectPermission(NETWORK, intArrayOf(MOCK_USER2), SYSTEM_UID)
+        mNetdMonitor.expectPermission(
+                PERMISSION_NETWORK, intArrayOf(MOCK_USER2), SYSTEM_UID)
 
         // Remove all packages, expect no permission left.
-        doReturn(arrayOf<String>()).`when`(packageManager).getPackagesForUid(anyInt())
+        removeAllPermissions(UserHandle.getUid(MOCK_USER2, SYSTEM_UID))
+        doReturn(null).`when`(packageManager)
+                .getNameForUid(UserHandle.getUid(MOCK_USER2, SYSTEM_UID))
         removePackageForUsers(intArrayOf(MOCK_USER2), SYSTEM_PACKAGE2, SYSTEM_UID)
         mNetdMonitor.expectNoPermission(intArrayOf(MOCK_USER1, MOCK_USER2), SYSTEM_UID, MOCK_UID1)
 
@@ -595,7 +642,7 @@ class PermissionMonitorTest {
         val mNetdServiceMonitor = NetdServiceMonitor(netdService)
         addPackage(MOCK_PACKAGE1, MOCK_UID1, INTERNET, UPDATE_DEVICE_STATS)
         mNetdServiceMonitor.expectPermission(PERMISSION_TRAFFIC_ALL, MOCK_UID1)
-        doReturn(arrayOf<String>()).`when`(packageManager).getPackagesForUid(MOCK_UID1)
+        doReturn(null).`when`(packageManager).getNameForUid(MOCK_UID1)
         removeAllPermissions(MOCK_UID1)
         permissionMonitor.onPackageRemoved(MOCK_PACKAGE1, MOCK_UID1)
         mNetdServiceMonitor.expectPermission(PERMISSION_UNINSTALLED, MOCK_UID1)
@@ -615,13 +662,16 @@ class PermissionMonitorTest {
     @Test
     fun testPackageUninstallWithMultiplePackages() {
         val mNetdServiceMonitor = NetdServiceMonitor(netdService)
+        // Add MOCK_PACKAGE1 with INTERNET and UPDATE_DEVICE_STATS permissions.
         addPackage(MOCK_PACKAGE1, MOCK_UID1, INTERNET, UPDATE_DEVICE_STATS)
         mNetdServiceMonitor.expectPermission(PERMISSION_TRAFFIC_ALL, MOCK_UID1)
 
-        // Mock another package with the same uid but different permissions.
-        val packageInfo2 = buildPackageInfo(uid = MOCK_UID1)
-        doReturn(packageInfo2).`when`(packageManager).getPackageInfo(eq(MOCK_PACKAGE2), anyInt())
-        doReturn(arrayOf(MOCK_PACKAGE2)).`when`(packageManager).getPackagesForUid(MOCK_UID1)
+        // Add MOCK_PACKAGE2 with only INTERNET permission.
+        addPackage(MOCK_PACKAGE2, MOCK_UID1, INTERNET)
+        mNetdServiceMonitor.expectPermission(PERMISSION_TRAFFIC_ALL, MOCK_UID1)
+
+        // Remove MOCK_PACKAGE1, expect permission downgrade.
+        doReturn("mock1").`when`(packageManager).getNameForUid(MOCK_UID1)
         removeAllPermissions(MOCK_UID1)
         addPermissions(MOCK_UID1, INTERNET)
         permissionMonitor.onPackageRemoved(MOCK_PACKAGE1, MOCK_UID1)

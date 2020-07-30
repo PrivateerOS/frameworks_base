@@ -81,8 +81,6 @@ import java.util.Set;
 public class PermissionMonitor implements PackageManagerInternal.PackageListObserver {
     private static final String TAG = "PermissionMonitor";
     private static final boolean DBG = true;
-    protected static final Boolean SYSTEM = Boolean.TRUE;
-    protected static final Boolean NETWORK = Boolean.FALSE;
     private static final int VERSION_Q = Build.VERSION_CODES.Q;
 
     private final PackageManager mPackageManager;
@@ -94,9 +92,9 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
     @GuardedBy("this")
     private final Set<Integer> mUsers = new HashSet<>();
 
-    // Keys are app uids. Values are true for SYSTEM permission and false for NETWORK permission.
+    // Keys are app uids. Values are netd permissions info of uids.
     @GuardedBy("this")
-    private final Map<Integer, Boolean> mApps = new HashMap<>();
+    private final SparseArray<UidNetdPermissionInfo> mUidsPermInfo = new SparseArray<>();
 
     // Keys are active non-bypassable and fully-routed VPN's interface name, Values are uid ranges
     // for apps under the VPN
@@ -137,18 +135,29 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
      */
     public static class UidNetdPermissionInfo {
         private final int mNetdPermissions;
+        private final boolean mHasCarryoverPackage;
 
         UidNetdPermissionInfo() {
-            this(PERMISSION_NONE);
+            this(PERMISSION_NONE, false);
         }
 
         UidNetdPermissionInfo(int permissions) {
+            this(permissions, false);
+        }
+
+        UidNetdPermissionInfo(int permissions, boolean hasCarryoverPackage) {
             mNetdPermissions = permissions;
+            mHasCarryoverPackage = hasCarryoverPackage;
         }
 
         /** Plus given permissions and return new UidNetdPermissionInfo instance. */
         public UidNetdPermissionInfo plusNetdPermissions(int permissions) {
-            return new UidNetdPermissionInfo(mNetdPermissions | permissions);
+            return new UidNetdPermissionInfo(mNetdPermissions | permissions, mHasCarryoverPackage);
+        }
+
+        /** Return whether uid has some carryover package */
+        public boolean hasCarryoverPackage() {
+            return mHasCarryoverPackage;
         }
 
         /** Return whether package is uninstalled. */
@@ -162,9 +171,19 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
             if (permissions == PERMISSION_NONE) return true;
             return (mNetdPermissions & permissions) == permissions;
         }
+
+        /** Return true if given object is same UidNetdPermissionInfo object has the same
+         *  permissions and carryover package value or false otherwise.
+         */
+        public boolean equals(@Nullable Object obj) {
+            if (!(obj instanceof UidNetdPermissionInfo)) return false;
+            final UidNetdPermissionInfo other = (UidNetdPermissionInfo) obj;
+            return mNetdPermissions == other.mNetdPermissions
+                    && mHasCarryoverPackage == other.mHasCarryoverPackage;
+        }
     }
 
-    public PermissionMonitor(Context context, INetd netd) {
+    public PermissionMonitor(@NonNull final Context context, @NonNull final INetd netd) {
         this(context, netd, new Dependencies());
     }
 
@@ -195,8 +214,6 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
             return;
         }
 
-        final SparseArray<UidNetdPermissionInfo> netdPermsUids = new SparseArray<>();
-
         for (PackageInfo app : apps) {
             int uid = app.applicationInfo != null ? app.applicationInfo.uid : INVALID_UID;
             if (uid < 0) {
@@ -204,26 +221,18 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
             }
             mAllApps.add(UserHandle.getAppId(uid));
 
-            final boolean isNetwork = hasPermission(CHANGE_NETWORK_STATE, uid);
-            final boolean hasRestrictedPermission = hasRestrictedNetworkPermission(uid)
-                    || isCarryoverPackage(app.applicationInfo);
+            final boolean carryoverPackage = app.applicationInfo != null
+                    ? isCarryoverPackage(app.applicationInfo) : false;
 
-            if (isNetwork || hasRestrictedPermission) {
-                Boolean permission = mApps.get(uid);
-                // If multiple packages share a UID (cf: android:sharedUserId) and ask for different
-                // permissions, don't downgrade (i.e., if it's already SYSTEM, leave it as is).
-                if (permission == null || permission == NETWORK) {
-                    mApps.put(uid, hasRestrictedPermission);
-                }
-            }
+            // A uid can have multiple packages and only some of them may be carryover. Permission
+            // checks for a given uid always return the same thing, so unless this package is
+            // carryover, any previous computation for this UID doesn't need to be done again.
+            if (!carryoverPackage && mUidsPermInfo.get(uid) != null) continue;
 
-            // Skip already checked uid.
-            if (netdPermsUids.get(uid) != null) continue;
-
-            //TODO: unify the management of the permissions into one codepath.
+            final int permissions = getNetdPermissionMask(uid);
             final UidNetdPermissionInfo permInfo =
-                    new UidNetdPermissionInfo(getNetdPermissionMask(uid));
-            netdPermsUids.put(uid, permInfo);
+                    new UidNetdPermissionInfo(permissions, carryoverPackage);
+            mUidsPermInfo.put(uid, permInfo);
         }
 
         List<UserInfo> users = mUserManager.getUsers(true);  // exclude dying users
@@ -245,14 +254,14 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
                         ? PERMISSION_UPDATE_DEVICE_STATS : 0;
                 netdPermission |= perms.contains(INTERNET) ? PERMISSION_INTERNET : 0;
             }
-            final UidNetdPermissionInfo permInfo = netdPermsUids.get(uid);
-            netdPermsUids.put(uid, permInfo != null
+            final UidNetdPermissionInfo permInfo = mUidsPermInfo.get(uid);
+            mUidsPermInfo.put(uid, permInfo != null
                     ? permInfo.plusNetdPermissions(netdPermission)
                     : new UidNetdPermissionInfo(netdPermission));
         }
-        log("Users: " + mUsers.size() + ", Apps: " + mApps.size());
-        update(mUsers, mApps, true);
-        sendPackagePermissionsToNetd(netdPermsUids);
+        log("Users: " + mUsers.size() + ", Uids: " + mUidsPermInfo.size());
+        update(mUsers, mUidsPermInfo, true);
+        sendPackagePermissionsToNetd(mUidsPermInfo);
     }
 
     @VisibleForTesting
@@ -268,8 +277,7 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
     @VisibleForTesting
     // TODO : remove this check in the future(b/162295056). All apps should just request the
     // appropriate permission for their use case since android Q.
-    boolean isCarryoverPackage(@Nullable final ApplicationInfo appInfo) {
-        if (appInfo == null) return false;
+    boolean isCarryoverPackage(@NonNull final ApplicationInfo appInfo) {
         return (appInfo.targetSdkVersion < VERSION_Q && isVendorApp(appInfo))
                 // Backward compatibility for b/114245686, on devices that launched before Q daemons
                 // and apps running as the system UID are exempted from this check.
@@ -285,12 +293,12 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
 
     /** Returns whether the given uid has using background network permission. */
     public synchronized boolean hasUseBackgroundNetworksPermission(final int uid) {
-        // Apps with any of the CHANGE_NETWORK_STATE, NETWORK_STACK, CONNECTIVITY_INTERNAL or
-        // CONNECTIVITY_USE_RESTRICTED_NETWORKS permission has the permission to use background
-        // networks. mApps contains the result of checks for both CHANGE_NETWORK_STATE permission
-        // and hasRestrictedNetworkPermission. If uid is in the mApps list that means uid has one of
-        // permissions at least.
-        return mApps.containsKey(uid);
+        final UidNetdPermissionInfo permInfo = mUidsPermInfo.get(uid);
+        if (null == permInfo) return false;
+
+        return permInfo.hasNetdPermissions(PERMISSION_NETWORK)
+                || permInfo.hasNetdPermissions(PERMISSION_SYSTEM)
+                || permInfo.hasCarryoverPackage();
     }
 
     private int[] toIntArray(Collection<Integer> list) {
@@ -302,13 +310,23 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
         return array;
     }
 
-    private void update(Set<Integer> users, Map<Integer, Boolean> apps, boolean add) {
-        List<Integer> network = new ArrayList<>();
-        List<Integer> system = new ArrayList<>();
-        for (Entry<Integer, Boolean> app : apps.entrySet()) {
-            List<Integer> list = app.getValue() ? system : network;
+    // TODO: Migrate this method into sendPackagePermissionsToNetd(). Basically, they are doing a
+    // similar thing but update the permissions to different modules.
+    private void update(Set<Integer> users, SparseArray<UidNetdPermissionInfo> uidsPermInfo,
+            boolean add) {
+        final List<Integer> network = new ArrayList<>();
+        final List<Integer> system = new ArrayList<>();
+        for (int i = 0; i < uidsPermInfo.size(); i++) {
+            final int uid = uidsPermInfo.keyAt(i);
+            final UidNetdPermissionInfo permInfo = uidsPermInfo.valueAt(i);
             for (int user : users) {
-                list.add(UserHandle.getUid(user, app.getKey()));
+                // Choose the highest permission first.
+                if (permInfo.hasNetdPermissions(PERMISSION_SYSTEM)
+                        || permInfo.hasCarryoverPackage()) {
+                    system.add(UserHandle.getUid(user, uid));
+                } else if (permInfo.hasNetdPermissions(PERMISSION_NETWORK)) {
+                    network.add(UserHandle.getUid(user, uid));
+                }
             }
         }
         try {
@@ -340,7 +358,7 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
 
         Set<Integer> users = new HashSet<>();
         users.add(user);
-        update(users, mApps, true);
+        update(users, mUidsPermInfo, true);
     }
 
     /**
@@ -359,38 +377,25 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
 
         Set<Integer> users = new HashSet<>();
         users.add(user);
-        update(users, mApps, false);
+        update(users, mUidsPermInfo, false);
     }
 
-    @VisibleForTesting
-    protected Boolean highestPermissionForUid(Boolean currentPermission, String name, int uid) {
-        if (currentPermission == SYSTEM) {
-            return currentPermission;
-        }
-        try {
-            final PackageInfo app = mPackageManager.getPackageInfo(name, GET_PERMISSIONS);
-            final boolean isNetwork = hasPermission(CHANGE_NETWORK_STATE, uid);
-            final boolean hasRestrictedPermission = hasRestrictedNetworkPermission(uid)
-                    || isCarryoverPackage(app.applicationInfo);
-            if (isNetwork || hasRestrictedPermission) {
-                currentPermission = hasRestrictedPermission;
-            }
-        } catch (NameNotFoundException e) {
-            // App not found.
-            loge("NameNotFoundException " + name);
-        }
-        return currentPermission;
-    }
+    private void updateUidPermissionsToNetdIfNeeded(int uid, boolean newCarryoverPackage) {
+        final int permissions = getNetdPermissionMask(uid);
+        final UidNetdPermissionInfo permInfo = mUidsPermInfo.get(uid);
+        // Combine carryover package status with previous value.
+        final boolean uidHasCarryoverPkg =
+                newCarryoverPackage | (permInfo == null ? false : permInfo.hasCarryoverPackage());
+        final UidNetdPermissionInfo newPermInfo =
+                new UidNetdPermissionInfo(permissions, uidHasCarryoverPkg);
+        if (!newPermInfo.equals(permInfo)) {
+            mUidsPermInfo.put(uid, newPermInfo);
 
-    private UidNetdPermissionInfo getPermissionForUid(final int uid) {
-        // Check all the packages for this UID. The UID has the permission if any of the
-        // packages in it has the permission.
-        final String[] packages = mPackageManager.getPackagesForUid(uid);
-        if (packages == null || packages.length <= 0) {
-            // The last package of this uid is removed from device. Clean the package up.
-            return new UidNetdPermissionInfo(PERMISSION_UNINSTALLED);
+            final SparseArray<UidNetdPermissionInfo> uidsPermInfo = new SparseArray<>();
+            uidsPermInfo.put(uid, newPermInfo);
+            update(mUsers, uidsPermInfo, true);
+            sendPackagePermissionsToNetd(uidsPermInfo);
         }
-        return new UidNetdPermissionInfo(getNetdPermissionMask(uid));
     }
 
     /**
@@ -403,22 +408,15 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
      */
     @Override
     public synchronized void onPackageAdded(@NonNull final String packageName, final int uid) {
-        sendPackagePermissionsForUid(uid, getPermissionForUid(uid));
+        final PackageInfo pkgInfo = getPackageInfo(packageName);
+        final boolean carryoverPackage = (pkgInfo != null && pkgInfo.applicationInfo != null)
+                ? isCarryoverPackage(pkgInfo.applicationInfo) : false;
 
-        // If multiple packages share a UID (cf: android:sharedUserId) and ask for different
-        // permissions, don't downgrade (i.e., if it's already SYSTEM, leave it as is).
-        final Boolean permission = highestPermissionForUid(mApps.get(uid), packageName, uid);
-        if (permission != mApps.get(uid)) {
-            mApps.put(uid, permission);
-
-            Map<Integer, Boolean> apps = new HashMap<>();
-            apps.put(uid, permission);
-            update(mUsers, apps, true);
-        }
+        updateUidPermissionsToNetdIfNeeded(uid, carryoverPackage);
 
         // If the newly-installed package falls within some VPN's uid range, update Netd with it.
-        // This needs to happen after the mApps update above, since removeBypassingUids() depends
-        // on mApps to check if the package can bypass VPN.
+        // This needs to happen after the mUidsPermInfo update above, since removeBypassingUids()
+        // depends on mUidsPermInfo to check if the package can bypass VPN.
         for (Map.Entry<String, Set<UidRange>> vpn : mVpnUidRanges.entrySet()) {
             if (UidRange.containsUid(vpn.getValue(), uid)) {
                 final Set<Integer> changedUids = new HashSet<>();
@@ -440,11 +438,9 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
      */
     @Override
     public synchronized void onPackageRemoved(@NonNull final String packageName, final int uid) {
-        sendPackagePermissionsForUid(uid, getPermissionForUid(uid));
-
         // If the newly-removed package falls within some VPN's uid range, update Netd with it.
-        // This needs to happen before the mApps update below, since removeBypassingUids() depends
-        // on mApps to check if the package can bypass VPN.
+        // This needs to happen before the mUidsPermInfo update below, since removeBypassingUids()
+        // depends on mUidsPermInfo to check if the package can bypass VPN.
         for (Map.Entry<String, Set<UidRange>> vpn : mVpnUidRanges.entrySet()) {
             if (UidRange.containsUid(vpn.getValue(), uid)) {
                 final Set<Integer> changedUids = new HashSet<>();
@@ -453,37 +449,26 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
                 updateVpnUids(vpn.getKey(), changedUids, false);
             }
         }
-        // If the package has been removed from all users on the device, clear it form mAllApps.
+
+        // If the package has been removed from all users on the device, clear it from mAllApps and
+        // mUidsPermInfo.
         if (mPackageManager.getNameForUid(uid) == null) {
             mAllApps.remove(UserHandle.getAppId(uid));
+            mUidsPermInfo.remove(uid);
+
+            final SparseArray<UidNetdPermissionInfo> uidsPermInfo = new SparseArray<>();
+            // Doesn't matter which permission is picked up here because the permission is only used
+            // to recognize which uid should be cleared.
+            uidsPermInfo.put(uid,
+                    new UidNetdPermissionInfo(PERMISSION_NETWORK | PERMISSION_SYSTEM));
+            update(mUsers, uidsPermInfo, false);
+            sendPackagePermissionsForUid(uid, new UidNetdPermissionInfo(PERMISSION_UNINSTALLED));
+            return;
         }
 
-        Map<Integer, Boolean> apps = new HashMap<>();
-        Boolean permission = null;
-        String[] packages = mPackageManager.getPackagesForUid(uid);
-        if (packages != null && packages.length > 0) {
-            for (String name : packages) {
-                permission = highestPermissionForUid(permission, name, uid);
-                if (permission == SYSTEM) {
-                    // An app with this UID still has the SYSTEM permission.
-                    // Therefore, this UID must already have the SYSTEM permission.
-                    // Nothing to do.
-                    return;
-                }
-            }
-        }
-        if (permission == mApps.get(uid)) {
-            // The permissions of this UID have not changed. Nothing to do.
-            return;
-        } else if (permission != null) {
-            mApps.put(uid, permission);
-            apps.put(uid, permission);
-            update(mUsers, apps, true);
-        } else {
-            mApps.remove(uid);
-            apps.put(uid, NETWORK);  // doesn't matter which permission we pick here
-            update(mUsers, apps, false);
-        }
+        // Pass not carryover package to keep current carryover package status now.
+        // TODO: Recheck whether there are any carryover packages left in this uid.
+        updateUidPermissionsToNetdIfNeeded(uid, false);
     }
 
     /**
@@ -496,11 +481,18 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
      */
     @Override
     public synchronized void onPackageChanged(@NonNull final String packageName, final int uid) {
-        sendPackagePermissionsForUid(uid, getPermissionForUid(uid));
+        // No package added or removed, so the carryover package status doesn't change.
+        updateUidPermissionsToNetdIfNeeded(uid, false);
     }
 
     private int getNetdPermissionMask(final int uid) {
         int permissions = PERMISSION_NONE;
+        if (hasPermission(CHANGE_NETWORK_STATE, uid)) {
+            permissions |= PERMISSION_NETWORK;
+        }
+        if (hasRestrictedNetworkPermission(uid)) {
+            permissions |= PERMISSION_SYSTEM;
+        }
         if (hasPermission(INTERNET, uid)) {
             permissions |= PERMISSION_INTERNET;
         }
@@ -600,7 +592,11 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
      */
     private void removeBypassingUids(Set<Integer> uids, int vpnAppUid) {
         uids.remove(vpnAppUid);
-        uids.removeIf(uid -> mApps.getOrDefault(uid, NETWORK) == SYSTEM);
+        uids.removeIf(uid -> {
+            final UidNetdPermissionInfo permInfo = mUidsPermInfo.get(uid);
+            if (null == permInfo) return false;
+            return permInfo.hasNetdPermissions(PERMISSION_SYSTEM) || permInfo.hasCarryoverPackage();
+        });
     }
 
     /**
@@ -636,8 +632,7 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
     }
 
     /**
-     * Called by PackageListObserver when a package is installed/uninstalled. Send the updated
-     * permission information to netd.
+     * Send the updated traffic controller permission information to netd.
      *
      * @param uid the app uid of the package installed
      * @param permissionInfo the permission info of given uid.
