@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d15ab8fd_50530e79",
+        "filename": "core/java/android/database/sqlite/SQLiteDatabase.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2020-07-31T12:32:02Z",
+      "side": 1,
+      "message": "Maybe replace with \"cautious\" to give developers some indication of why they might want to? Using \"some\" in replacement removes a bit of meaning from this sentence.",
+      "range": {
+        "startLine": 219,
+        "startChar": 48,
+        "endLine": 219,
+        "endChar": 52
+      },
+      "revId": "28b9e6d7c86fceba6a861a5dd2ea21c80d2a9c83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
