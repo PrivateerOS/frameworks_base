@@ -34,6 +34,46 @@
       "revId": "e89e18b7a2fc3e30375c4b2af24b657b01c08300",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b989916b_f4e92c8d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1053203
+      },
+      "writtenOn": "2020-07-31T17:39:17Z",
+      "side": 1,
+      "message": "I was going to say go ahead and submit, as this nit is not a big deal. Then I realized it was already merged. 😂 ",
+      "revId": "e89e18b7a2fc3e30375c4b2af24b657b01c08300",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "128ebf2c_95628b26",
+        "filename": "core/java/android/animation/AnimatorSet.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1053203
+      },
+      "writtenOn": "2020-07-31T17:39:17Z",
+      "side": 1,
+      "message": "Nit: The convention is to name it *EndListener, as opposed to *EndingListener. I would name this endListener.",
+      "range": {
+        "startLine": 186,
+        "startChar": 37,
+        "endLine": 186,
+        "endChar": 52
+      },
+      "revId": "e89e18b7a2fc3e30375c4b2af24b657b01c08300",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
