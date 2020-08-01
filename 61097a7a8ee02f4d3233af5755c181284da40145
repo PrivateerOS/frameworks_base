@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "467353fd_1f0f6e78",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-01T08:07:22Z",
+      "side": 1,
+      "message": "Is this still current ?\n",
+      "revId": "61097a7a8ee02f4d3233af5755c181284da40145",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "87cd9b3d_de8147c8",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 7
