@@ -16,6 +16,24 @@
       "revId": "6c984953eaaa1cfba860d97b5c49f00b3541225e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "41fb22cc_d5e97c71",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1731018
+      },
+      "writtenOn": "2020-08-03T22:33:25Z",
+      "side": 1,
+      "message": "on https://www.usb.org/sites/default/files/hut1_12.pdf\n\npage 86 under \"15.5 Display Controls\"\n\nClosed Caption: OOC – Enables closed-caption display.\n\npage 75 under \"15 Consumer Page (0x0C)\"\n\nUsage ID 61\nUsage Name Closed Caption",
+      "parentUuid": "8a732480_4b9f29f7",
+      "revId": "6c984953eaaa1cfba860d97b5c49f00b3541225e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
