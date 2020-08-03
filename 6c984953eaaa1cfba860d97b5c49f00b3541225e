@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8a732480_4b9f29f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2020-08-03T22:12:38Z",
+      "side": 1,
+      "message": "Could you plz point to the hid spec for this so that I can update the docs?",
+      "revId": "6c984953eaaa1cfba860d97b5c49f00b3541225e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
