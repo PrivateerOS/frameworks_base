@@ -54,6 +54,41 @@
     },
     {
       "key": {
+        "uuid": "fc3b175f_27e0f5c5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1659539
+      },
+      "writtenOn": "2020-08-03T13:05:39Z",
+      "side": 1,
+      "message": "Thanks for the review!",
+      "revId": "e89e18b7a2fc3e30375c4b2af24b657b01c08300",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6047ef59_7418bf23",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1659539
+      },
+      "writtenOn": "2020-08-03T13:05:39Z",
+      "side": 1,
+      "message": "Sorry! I just sent a follow up with the fix.",
+      "parentUuid": "b989916b_f4e92c8d",
+      "revId": "e89e18b7a2fc3e30375c4b2af24b657b01c08300",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "128ebf2c_95628b26",
         "filename": "core/java/android/animation/AnimatorSet.java",
         "patchSetId": 3
@@ -74,6 +109,30 @@
       "revId": "e89e18b7a2fc3e30375c4b2af24b657b01c08300",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6aeb53e3_64f6ba57",
+        "filename": "core/java/android/animation/AnimatorSet.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1659539
+      },
+      "writtenOn": "2020-08-03T13:05:39Z",
+      "side": 1,
+      "message": "Sent a follow up in aosp/1386076",
+      "parentUuid": "128ebf2c_95628b26",
+      "range": {
+        "startLine": 186,
+        "startChar": 37,
+        "endLine": 186,
+        "endChar": 52
+      },
+      "revId": "e89e18b7a2fc3e30375c4b2af24b657b01c08300",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
