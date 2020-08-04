@@ -37,6 +37,7 @@ import static android.net.ConnectivityManager.getNetworkTypeName;
 import static android.net.ConnectivityManager.isNetworkTypeValid;
 import static android.net.INetworkMonitor.NETWORK_VALIDATION_PROBE_PRIVDNS;
 import static android.net.INetworkMonitor.NETWORK_VALIDATION_RESULT_PARTIAL;
+import static android.net.INetworkMonitor.NETWORK_VALIDATION_RESULT_SKIPPED;
 import static android.net.INetworkMonitor.NETWORK_VALIDATION_RESULT_VALID;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_CAPTIVE_PORTAL;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_FOREGROUND;
@@ -3044,15 +3045,31 @@ public class ConnectivityService extends IConnectivityManager.Stub
             // Invoke ConnectivityReport generation for this Network test event.
             final NetworkAgentInfo nai = getNetworkAgentInfoForNetId(mNetId);
             if (nai == null) return;
-            final Message m = mConnectivityDiagnosticsHandler.obtainMessage(
-                    ConnectivityDiagnosticsHandler.EVENT_NETWORK_TESTED,
-                    new ConnectivityReportEvent(p.timestampMillis, nai));
+
+            // NetworkMonitor reports the network validation result as a bitmask while
+            // ConnectivityDiagnostics treats this value as an int. Convert the result to a single
+            // logical value for ConnectivityDiagnostics.
+            final int validationResult;
+            if ((p.result & NETWORK_VALIDATION_RESULT_SKIPPED) != 0) {
+                validationResult = ConnectivityReport.NETWORK_VALIDATION_RESULT_SKIPPED;
+            } else if ((p.result & NETWORK_VALIDATION_RESULT_VALID) != 0) {
+                if ((p.result & NETWORK_VALIDATION_RESULT_PARTIAL) != 0) {
+                    validationResult = ConnectivityReport.NETWORK_VALIDATION_RESULT_PARTIALLY_VALID;
+                } else {
+                    validationResult = ConnectivityReport.NETWORK_VALIDATION_RESULT_VALID;
+                }
+            } else {
+                validationResult = ConnectivityReport.NETWORK_VALIDATION_RESULT_INVALID;
+            }
 
             final PersistableBundle extras = new PersistableBundle();
-            extras.putInt(KEY_NETWORK_VALIDATION_RESULT, p.result);
+            extras.putInt(KEY_NETWORK_VALIDATION_RESULT, validationResult);
             extras.putInt(KEY_NETWORK_PROBES_SUCCEEDED_BITMASK, p.probesSucceeded);
             extras.putInt(KEY_NETWORK_PROBES_ATTEMPTED_BITMASK, p.probesAttempted);
 
+            final Message m = mConnectivityDiagnosticsHandler.obtainMessage(
+                    ConnectivityDiagnosticsHandler.EVENT_NETWORK_TESTED,
+                    new ConnectivityReportEvent(p.timestampMillis, nai));
             m.setData(new Bundle(extras));
             mConnectivityDiagnosticsHandler.sendMessage(m);
         }
@@ -4195,7 +4212,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     break;
                 }
                 case EVENT_REVALIDATE_NETWORK: {
-                    handleReportNetworkConnectivity((Network) msg.obj, msg.arg1, toBool(msg.arg2));
+                    handleReportNetworkConnectivity((NetworkAgentInfo) msg.obj, msg.arg1,
+                            toBool(msg.arg2));
                     break;
                 }
                 case EVENT_PRIVATE_DNS_SETTINGS_CHANGED:
@@ -4351,23 +4369,23 @@ public class ConnectivityService extends IConnectivityManager.Stub
         }
 
         mHandler.sendMessage(
-                mHandler.obtainMessage(EVENT_REVALIDATE_NETWORK, uid, connectivityInfo, network));
+                mHandler.obtainMessage(EVENT_REVALIDATE_NETWORK, uid, connectivityInfo, nai));
     }
 
     private void handleReportNetworkConnectivity(
-            Network network, int uid, boolean hasConnectivity) {
-        final NetworkAgentInfo nai;
-        if (network == null) {
-            nai = getDefaultNetwork();
-        } else {
-            nai = getNetworkAgentInfoForNetwork(network);
-        }
+            NetworkAgentInfo nai, int uid, boolean hasConnectivity) {
         if (nai == null || nai.networkInfo.getState() == NetworkInfo.State.DISCONNECTING ||
             nai.networkInfo.getState() == NetworkInfo.State.DISCONNECTED) {
             return;
         }
         // Revalidate if the app report does not match our current validated state.
         if (hasConnectivity == nai.lastValidated) {
+            // The Network will not be revalidated so a new ConnectivityReport will not be
+            // generated. Notify ConnDiags to send the cached report instead.
+            mConnectivityDiagnosticsHandler.sendMessage(
+                    mConnectivityDiagnosticsHandler.obtainMessage(
+                            ConnectivityDiagnosticsHandler.EVENT_SEND_CACHED_CONNECTIVITY_REPORT,
+                            nai));
             return;
         }
         if (DBG) {
@@ -7872,6 +7890,13 @@ public class ConnectivityService extends IConnectivityManager.Stub
          */
         private static final int EVENT_NETWORK_CONNECTIVITY_REPORTED = 5;
 
+        /**
+         * Event for ConnectivityDiagnosticsHandler to send a previously created ConnectivityReport.
+         * obj = {@link NetworkAgentInfo} that contains the cached {@link ConnectivityReport} to be
+         * sent. If the NetworkAgentInfo does not have a cached report, this event is a no-op.
+         */
+        private static final int EVENT_SEND_CACHED_CONNECTIVITY_REPORT = 6;
+
         private ConnectivityDiagnosticsHandler(Looper looper) {
             super(looper);
         }
@@ -7915,6 +7940,10 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 }
                 case EVENT_NETWORK_CONNECTIVITY_REPORTED: {
                     handleNetworkConnectivityReported((NetworkAgentInfo) msg.obj, toBool(msg.arg1));
+                    break;
+                }
+                case EVENT_SEND_CACHED_CONNECTIVITY_REPORT: {
+                    handleSendCachedConnectivityReport((NetworkAgentInfo) msg.obj);
                     break;
                 }
                 default: {
@@ -8078,6 +8107,15 @@ public class ConnectivityService extends IConnectivityManager.Stub
                         networkCapabilities,
                         extras);
         nai.setConnectivityReport(report);
+
+        handleSendCachedConnectivityReport(nai);
+    }
+
+    private void handleSendCachedConnectivityReport(@NonNull NetworkAgentInfo nai) {
+        // Only continue notifying callbacks if a cached report exists
+        final ConnectivityReport report = nai.getConnectivityReport();
+        if (report == null) return;
+
         final List<IConnectivityDiagnosticsCallback> results =
                 getMatchingPermissionedCallbacks(nai);
         for (final IConnectivityDiagnosticsCallback cb : results) {
