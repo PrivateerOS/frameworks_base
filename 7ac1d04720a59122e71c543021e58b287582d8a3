@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f7b21550_475e3086",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1330244
+      },
+      "writtenOn": "2020-08-05T03:34:02Z",
+      "side": 1,
+      "message": "Hi Fabian,\n\nLooks like you are the most reviewer of this usb/ folder.\nCould you take a look of this patch and provide Owner-Review-Vote?\n\nThanks!!\n",
+      "revId": "7ac1d04720a59122e71c543021e58b287582d8a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
