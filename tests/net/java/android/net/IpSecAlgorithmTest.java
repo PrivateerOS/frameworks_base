@@ -19,6 +19,7 @@ package android.net;
 import static org.junit.Assert.assertTrue;
 import static org.junit.Assert.fail;
 
+import android.os.Build;
 import android.os.Parcel;
 
 import androidx.test.filters.SmallTest;
@@ -36,6 +37,8 @@ import java.util.Random;
 @SmallTest
 @RunWith(AndroidJUnit4.class)
 public class IpSecAlgorithmTest {
+    private static final int ALGO_MANDATORY_FOR_ALL_CNT = 7;
+    private static final int ALGO_MANDATORY_SINCE_S_CNT = 3;
 
     private static final byte[] KEY_MATERIAL;
 
@@ -53,7 +56,9 @@ public class IpSecAlgorithmTest {
                     new SimpleEntry<>(IpSecAlgorithm.AUTH_HMAC_SHA256, 256),
                     new SimpleEntry<>(IpSecAlgorithm.AUTH_HMAC_SHA384, 384),
                     new SimpleEntry<>(IpSecAlgorithm.AUTH_HMAC_SHA512, 512),
-                    new SimpleEntry<>(IpSecAlgorithm.AUTH_CRYPT_AES_GCM, 224)
+                    new SimpleEntry<>(IpSecAlgorithm.AUTH_AES_XCBC, 128),
+                    new SimpleEntry<>(IpSecAlgorithm.AUTH_CRYPT_AES_GCM, 224),
+                    new SimpleEntry<>(IpSecAlgorithm.AUTH_CRYPT_CHACHA20_POLY1305, 288)
                 };
 
         // Expect auth and aead algorithms to throw errors if trunclen is omitted.
@@ -68,6 +73,44 @@ public class IpSecAlgorithmTest {
 
         // Ensure crypt works with no truncation length supplied.
         new IpSecAlgorithm(IpSecAlgorithm.CRYPT_AES_CBC, Arrays.copyOf(KEY_MATERIAL, 256 / 8));
+        new IpSecAlgorithm(IpSecAlgorithm.CRYPT_AES_CTR, Arrays.copyOf(KEY_MATERIAL, 288 / 8));
+    }
+
+    private void checkKeyAndTruncLenValidation(String algoName, int keyLen, int trucLen)
+            throws Exception {
+        new IpSecAlgorithm(algoName, Arrays.copyOf(KEY_MATERIAL, keyLen / 8), trucLen);
+
+        try {
+            new IpSecAlgorithm(algoName, Arrays.copyOf(KEY_MATERIAL, keyLen / 8 + 1), trucLen);
+            fail("Invalid key length not validated");
+        } catch (IllegalArgumentException pass) {
+        }
+
+        try {
+            new IpSecAlgorithm(algoName, Arrays.copyOf(KEY_MATERIAL, keyLen / 8), trucLen + 1);
+            fail("Invalid truncation length not validated");
+        } catch (IllegalArgumentException pass) {
+        }
+    }
+
+    private void checkKeyLenValidation(String algoName, int keyLen) throws Exception {
+        new IpSecAlgorithm(algoName, Arrays.copyOf(KEY_MATERIAL, keyLen / 8));
+
+        try {
+            new IpSecAlgorithm(algoName, Arrays.copyOf(KEY_MATERIAL, keyLen / 8 + 1));
+            fail("Invalid key length not validated");
+        } catch (IllegalArgumentException pass) {
+        }
+    }
+
+    @Test
+    public void testKeyAndTruncLenValidation() throws Exception {
+        for (int len : new int[] {160, 224, 288}) {
+            checkKeyLenValidation(IpSecAlgorithm.CRYPT_AES_CTR, len);
+        }
+
+        checkKeyAndTruncLenValidation(IpSecAlgorithm.AUTH_AES_XCBC, 128, 96);
+        checkKeyAndTruncLenValidation(IpSecAlgorithm.AUTH_CRYPT_CHACHA20_POLY1305, 288, 128);
     }
 
     @Test
@@ -126,5 +169,18 @@ public class IpSecAlgorithmTest {
         IpSecAlgorithm fin = IpSecAlgorithm.CREATOR.createFromParcel(p);
         assertTrue("Parcel/Unparcel failed!", IpSecAlgorithm.equals(init, fin));
         p.recycle();
+    }
+
+    @Test
+    public void testGetSupportedAlgorithms() throws Exception {
+        int mandatoryAlgoCnt = ALGO_MANDATORY_FOR_ALL_CNT;
+
+        if (Build.VERSION.FIRST_SDK_INT > Build.VERSION_CODES.R) {
+            mandatoryAlgoCnt += ALGO_MANDATORY_SINCE_S_CNT;
+        }
+
+        assertTrue(
+                "Missing mandatory algorithm(s) in supported algorithm list",
+                IpSecAlgorithm.getSupportedAlgorithms().size() >= mandatoryAlgoCnt);
     }
 }
