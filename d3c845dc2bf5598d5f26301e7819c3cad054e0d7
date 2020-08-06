@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8b22f8fe_7094c02e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-08-06T09:04:42Z",
+      "side": 1,
+      "message": "The change in itself LGTM but as discussed in chat, this would still break the build on the services.net-module-wifi target, which is triggered by errorprone (and not in presubmit):\n\nframeworks/base/core/java/android/net/DhcpResults.java:26: error: package com.android.net.module.util does not exist\n\nA solution may be to just remove the services.net-module-wifi target, as it helped us avoid merge conflicts but sounds too hard to maintain at this point",
+      "revId": "d3c845dc2bf5598d5f26301e7819c3cad054e0d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
