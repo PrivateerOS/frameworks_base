@@ -16,6 +16,24 @@
       "revId": "d3c845dc2bf5598d5f26301e7819c3cad054e0d7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d771817b_07c2f739",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-06T09:34:43Z",
+      "side": 1,
+      "message": "Done in aosp/1392725 which I inserted between this change and the next one",
+      "parentUuid": "8b22f8fe_7094c02e",
+      "revId": "d3c845dc2bf5598d5f26301e7819c3cad054e0d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
