@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "77f90dee_9b929b5a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-08-07T06:34:12Z",
+      "side": 1,
+      "message": "LGTM but needs to be merged together as a topic with the change on top",
+      "revId": "be0070934470a8eac43db2ee1a9eaa33d3d3ee41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
