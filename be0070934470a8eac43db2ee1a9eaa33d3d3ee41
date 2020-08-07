@@ -16,6 +16,24 @@
       "revId": "be0070934470a8eac43db2ee1a9eaa33d3d3ee41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ee9a2085_14449948",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T06:44:53Z",
+      "side": 1,
+      "message": "Adding a topic to dependent changes is not useful and makes things confusing. We have Presubmit-Verified-Together which is vastly better at doing this.",
+      "parentUuid": "77f90dee_9b929b5a",
+      "revId": "be0070934470a8eac43db2ee1a9eaa33d3d3ee41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
