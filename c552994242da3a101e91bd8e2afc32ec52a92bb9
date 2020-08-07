@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "39c0e5a3_6f458a67",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-08-07T00:40:27Z",
+      "side": 1,
+      "message": "Although a revert was merged on top, this change was merged in AOSP: could it cause problems to have it in merged-in here ?\nMaybe the merged-in below for rvc-dev-plus-aosp is enough ?\n\n(also for the change on top)",
+      "range": {
+        "startLine": 20,
+        "startChar": 11,
+        "endLine": 20,
+        "endChar": 52
+      },
+      "revId": "c552994242da3a101e91bd8e2afc32ec52a92bb9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
