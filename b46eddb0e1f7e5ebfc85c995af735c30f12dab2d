@@ -16,6 +16,46 @@
       "revId": "b46eddb0e1f7e5ebfc85c995af735c30f12dab2d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50ec27be_95446824",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T04:40:51Z",
+      "side": 1,
+      "message": "I think this should be moved to after the implementation of the feature (the following patch). We should not check in an API without an implementation. You can have these constants hidden at first to use them in the implementation, and then unhide them.",
+      "revId": "b46eddb0e1f7e5ebfc85c995af735c30f12dab2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "72fcb95d_55c01e47",
+        "filename": "packages/Tethering/common/TetheringLib/src/android/net/TetheringManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T04:40:51Z",
+      "side": 1,
+      "message": "While this mirrors DHCPSERVER_ERROR, it is fairly unspecific. Will we have more detailed error codes ? Specifically, the question is : how is the client receiving this supposed to understand what happened ?\n\nAlso, in the context of tethering, does it matter that the DNS error comes from the proxy server, and if not, can this just be DNS_ERROR ?",
+      "range": {
+        "startLine": 237,
+        "startChar": 28,
+        "endLine": 237,
+        "endChar": 61
+      },
+      "revId": "b46eddb0e1f7e5ebfc85c995af735c30f12dab2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
