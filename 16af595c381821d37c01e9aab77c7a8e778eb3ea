@@ -1,0 +1,872 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0bd48a6a_03a46087",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Mostly fine but I worry you may have a bit too much of abstraction here and that tends to make the code fragmented across the entire file. It\u0027s not to the point that it\u0027s unmanageable, but it\u0027s mostly visible in the responder and the cleanup() function is a good example of this.\n\nThe test also uses spy() very heavily which is a bit objectionable and tests a lot of the implementation details of the abstraction.\n\nDo you have any integration tests in the works ? Because the unit tests here won\u0027t get you a lot of mileage about checking that it can actually proxy DNS requests correctly.\n",
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "601d3414_8cab953a",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Can you provide justification of your choice for this value ?",
+      "range": {
+        "startLine": 91,
+        "startChar": 47,
+        "endLine": 91,
+        "endChar": 48
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "343e23be_7e0699ba",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Can you please document what this does, and provide justification for the value you chose ?",
+      "range": {
+        "startLine": 92,
+        "startChar": 29,
+        "endLine": 92,
+        "endChar": 36
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54c7cbcc_7dad3966",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "A bit of a nit, but semantically, is this the name of the interface that the server runs off, or is it the name of the thread ? If the former, then the comment should be updated to say this is the interface name and it will be used in the name of the thread. If the latter, the argument should be updated to reflect this.",
+      "range": {
+        "startLine": 145,
+        "startChar": 43,
+        "endLine": 145,
+        "endChar": 57
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "20e03b8c_142d9e50",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "@return ?\n\n(importantly experience shows that it\u0027s generally fairly dangerous to pass a buffer to fill in, and it\u0027s often preferable to return a byte[] ; depending on what the return type is, you might find justification).",
+      "range": {
+        "startLine": 183,
+        "startChar": 9,
+        "endLine": 183,
+        "endChar": 11
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5533a6d1_8b36af36",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Not documented, but also why have this when you can call queryBuf.length and get a guaranteed answer ?",
+      "range": {
+        "startLine": 184,
+        "startChar": 79,
+        "endLine": 184,
+        "endChar": 85
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "da968001_71e5ba80",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Maybe specify that it\u0027s an offset inside buf",
+      "range": {
+        "startLine": 192,
+        "startChar": 29,
+        "endLine": 192,
+        "endChar": 35
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "77e5f859_641857e0",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "@return",
+      "range": {
+        "startLine": 195,
+        "startChar": 8,
+        "endLine": 195,
+        "endChar": 11
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "53e40100_1f0e486b",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "As this will not support just any option, you should probably describe which options this support.",
+      "range": {
+        "startLine": 199,
+        "startChar": 22,
+        "endLine": 199,
+        "endChar": 28
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6d7dadc4_452b36aa",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Let\u0027s be a bit more explicit :)",
+      "range": {
+        "startLine": 203,
+        "startChar": 28,
+        "endLine": 203,
+        "endChar": 34
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2cb814a5_f2712406",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Maybe you can have a common function that takes the proto to avoid copy-pasting this code ?",
+      "range": {
+        "startLine": 223,
+        "startChar": 30,
+        "endLine": 223,
+        "endChar": 43
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "092c47fc_6a75b8c9",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Ideally give a ref to the RFC",
+      "range": {
+        "startLine": 366,
+        "startChar": 33,
+        "endLine": 366,
+        "endChar": 56
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "89e12fc0_4789a29f",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Will |\u003d (byte) 0x80; work ?",
+      "range": {
+        "startLine": 397,
+        "startChar": 20,
+        "endLine": 397,
+        "endChar": 50
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dfbbcca8_1849e213",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Do you want to make sure this is only ever called on the handler thread like it\u0027s documented to be ? This doesn\u0027t work if it\u0027s not called on that thread.",
+      "range": {
+        "startLine": 404,
+        "startChar": 16,
+        "endLine": 404,
+        "endChar": 24
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "67fdec3f_328d8693",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "This is inside a lambda called on the threads of the executors. You can\u0027t use mNetwork there.",
+      "range": {
+        "startLine": 440,
+        "startChar": 74,
+        "endLine": 440,
+        "endChar": 82
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "927e5d84_9cc26a5d",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "No big objection, but do you need to pass this considering it\u0027s already a final member and it\u0027s the only value this argument will ever take ? Same question in l.452.",
+      "range": {
+        "startLine": 441,
+        "startChar": 38,
+        "endLine": 441,
+        "endChar": 50
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7cde8e41_70d706de",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "I don\u0027t understand trafficstats tagging well but will this cover the read from handleRequest() by virtue of tagging the fd ? handleRequest will run later on some other thread.",
+      "range": {
+        "startLine": 446,
+        "startChar": 24,
+        "endLine": 446,
+        "endChar": 36
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "45b8e7ce_4aa4dd8f",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "So the design here is that someone in the subclass should have set this member in time, including having abstract byte[] readPacket filling in this member to return a value ? This is very confusing and very dangerous.\n\nIn both implementations of RequestResponder, this only ever takes one value (new InetSocketAddress(0) in the UDP one and whatever was passed to the constructor in the TCP one). I think this can therefore simply be a final member that you have to pass to the constructor of RequestResponder.\nAnother reasonable solution is to make handleRequest abstract and have the subclasses implement it. After all, readPacket() is abstract already, cleanup() has design problems (see below) and this test goes away completely if you push this code down, so the only duplication are the call to processDnsPacket and the catch() clause which you already duplicate in transmitAnswer implementations anyway.",
+      "range": {
+        "startLine": 503,
+        "startChar": 16,
+        "endLine": 503,
+        "endChar": 32
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6b93c402_c5833c6d",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 508,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "What is the guarantee that you are on the correct thread here ?",
+      "range": {
+        "startLine": 508,
+        "startChar": 29,
+        "endLine": 508,
+        "endChar": 37
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c706b1a2_e81619d3",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 542,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "So in TCP this closes the socket and therefore terminates the connection. The client is sending a malformed packet and this connection can\u0027t be used any more. In UDP, cleanup does nothing, so the client can continue using this as if nothing happened.\n\nWhile I think either scheme is reasonable, maybe both of these should behave the same.",
+      "range": {
+        "startLine": 542,
+        "startChar": 16,
+        "endLine": 542,
+        "endChar": 23
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a63f2ca5_c07ccd9c",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Adding to the above, I don\u0027t think I understand well what is your scheme for when this should be called. IIUC, the TCP responder calls this and cleans up after any request has completed – it will read the packet from the remote device, perform the DNS query, wait for the answer, and close right away. That\u0027s also how l.440 reads : it\u0027s a one-shot object. So that\u0027s fine conceptually, but then cleanup() is called all over the place, a bit by the super class (which arranges it for the UDP responder to do nothing), a bit by the subclass. This is a surprising way of having it work.\n\nConsidering this does nothing for the UDP responder, I think it should be a method of the TCP responder, and only be called by the TCP responder.",
+      "range": {
+        "startLine": 549,
+        "startChar": 13,
+        "endLine": 549,
+        "endChar": 20
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b165f8ff_2ab6d09d",
+        "filename": "packages/Tethering/src/android/net/dnsproxy/DnsProxyServer.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 639,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Array index out of bounds exception if you have more to read than size, e.g. pass 20, read 15 bytes, then come back here and you\u0027re trying to read another 15 bytes which will crash if there are more than 5 to read.\n\nIf that wasn\u0027t the case, it\u0027d be worse as you\u0027d have an infinite loop thanks to \u003d\u003d in l.641 (well infinite until at least 4GB of data is read)",
+      "range": {
+        "startLine": 639,
+        "startChar": 56,
+        "endLine": 639,
+        "endChar": 60
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a1735684_7175ed92",
+        "filename": "packages/Tethering/src/android/net/util/TetheringUtils.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Could this go to SocketUtils instead ?",
+      "range": {
+        "startLine": 137,
+        "startChar": 23,
+        "endLine": 137,
+        "endChar": 41
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c74f46dd_f669b1fb",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "val",
+      "range": {
+        "startLine": 83,
+        "startChar": 12,
+        "endLine": 83,
+        "endChar": 15
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ffcbc91d_42e455b7",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "val",
+      "range": {
+        "startLine": 85,
+        "startChar": 12,
+        "endLine": 85,
+        "endChar": 15
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a404aca5_5f3212b6",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "val",
+      "range": {
+        "startLine": 87,
+        "startChar": 12,
+        "endLine": 87,
+        "endChar": 16
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7e8ce08_7ab58830",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "val",
+      "range": {
+        "startLine": 88,
+        "startChar": 12,
+        "endLine": 88,
+        "endChar": 15
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5544885_33a31d59",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Please have comments justifying the use of the dangerous modifier \"lateinit\" (or, better, remove it)",
+      "range": {
+        "startLine": 89,
+        "startChar": 12,
+        "endLine": 89,
+        "endChar": 20
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3a85d3fb_5267949c",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Can you document this like you\u0027ve done for the packets above ?",
+      "range": {
+        "startLine": 149,
+        "startChar": 46,
+        "endLine": 149,
+        "endChar": 92
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52eaaf46_b5a52f00",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "This is never useful to write, as all methods can always throw Exception.",
+      "range": {
+        "startLine": 152,
+        "startChar": 4,
+        "endLine": 152,
+        "endChar": 29
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "91423207_9387fbee",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Spying on a class under test is not considered very good practice. As you\u0027re definining this object here anyway, can it have the logic you need ? Or can you simply make request a mock, and say doNothing().`when`(request).transmitAnswer(...) and doReturn(queryPacket).`when`(request).readPacket(any() ?",
+      "range": {
+        "startLine": 200,
+        "startChar": 22,
+        "endLine": 200,
+        "endChar": 25
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a2befe8b_324f5bf8",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Maybe you can import this",
+      "range": {
+        "startLine": 219,
+        "startChar": 8,
+        "endLine": 219,
+        "endChar": 15
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4ea75ca1_b53b3373",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Instead of having a mutable var and reassigning, please either have different names and make them vals, or limit the scope of this value (e.g. with :\n\n  queryPacket.let { packetBuf -\u003e\n    ...\n  }\n\n)",
+      "range": {
+        "startLine": 236,
+        "startChar": 8,
+        "endLine": 236,
+        "endChar": 11
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bbf23411_55bddf0f",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Do you need this val ? Or just use answerPacket directly ?",
+      "range": {
+        "startLine": 263,
+        "startChar": 12,
+        "endLine": 263,
+        "endChar": 21
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "33d71354_1582320d",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 266,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "While what you wrote is fine, I find the following easier to understand :\n\n  answerBuf.copyInto(buf)",
+      "range": {
+        "startLine": 266,
+        "startChar": 12,
+        "endLine": 266,
+        "endChar": 66
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b9a8972_ff743663",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "Do you get anything out of testing this ? If anyone breaks this assumption the code won\u0027t compile any more which means they can\u0027t be doing this unintentionally anyway.",
+      "range": {
+        "startLine": 273,
+        "startChar": 19,
+        "endLine": 273,
+        "endChar": 61
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68825b42_1b69e29d",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "This always return 0, I think you missed the shifting right\n\nKotlin native has :\n\n  buf.setShortAt(0, answerBuf.size)\n\nYou can\u0027t call it here, but you could write it.\n\nfun ByteArray.setBigEndianShortAt(index: Int, value: Short) {\n  this[index] \u003d ((value shr 8) and 0xff).toByte;\n  this[index + 1] \u003d (value and 0xff).toByte();\n}",
+      "range": {
+        "startLine": 294,
+        "startChar": 21,
+        "endLine": 294,
+        "endChar": 57
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "659bb45f_dc040d98",
+        "filename": "packages/Tethering/tests/unit/src/android/net/dnsproxy/DnsProxyServerTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T07:05:31Z",
+      "side": 1,
+      "message": "This sounds like an anti-pattern. By definition dependencies are an implementation detail. Checking that something was called on a dependencies object is typically not something you want to do in tests.",
+      "range": {
+        "startLine": 312,
+        "startChar": 15,
+        "endLine": 312,
+        "endChar": 32
+      },
+      "revId": "16af595c381821d37c01e9aab77c7a8e778eb3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
