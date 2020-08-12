@@ -245,6 +245,7 @@ public class Tethering {
     private InterfaceSet mCurrentUpstreamIfaceSet;
 
     private boolean mRndisEnabled;       // track the RNDIS function enabled state
+    private boolean mNcmEnabled;         // track the RCM function enabled state
     // True iff. WiFi tethering should be started when soft AP is ready.
     private boolean mWifiTetherRequested;
     private Network mTetherUpstream;
@@ -976,17 +977,30 @@ public class Tethering {
             //
             // For more explanation, see b/62552150 .
             synchronized (Tethering.this.mPublicSync) {
-                if (!usbConnected && mRndisEnabled) {
+                if (!usbConnected) {
                     // Turn off tethering if it was enabled and there is a disconnect.
-                    tetherMatchingInterfaces(IpServer.STATE_AVAILABLE, TETHERING_USB);
-                    mEntitlementMgr.stopProvisioningIfNeeded(TETHERING_USB);
-                } else if (usbConfigured && rndisEnabled) {
+                    if (mRndisEnabled) {
+                        tetherMatchingInterfaces(IpServer.STATE_AVAILABLE, TETHERING_USB);
+                        mEntitlementMgr.stopProvisioningIfNeeded(TETHERING_USB);
+                    }
+
+                    if (mNcmEnabled) {
+                        tetherMatchingInterfaces(IpServer.STATE_AVAILABLE, TETHERING_NCM);
+                        mEntitlementMgr.stopProvisioningIfNeeded(TETHERING_NCM);
+                    }
+                } else if (usbConfigured) {
                     // Tether if rndis is enabled and usb is configured.
-                    tetherMatchingInterfaces(IpServer.STATE_TETHERED, TETHERING_USB);
-                } else if (usbConnected && ncmEnabled) {
-                    tetherMatchingInterfaces(IpServer.STATE_LOCAL_ONLY, TETHERING_NCM);
+                    if (rndisEnabled) {
+                        tetherMatchingInterfaces(IpServer.STATE_TETHERED, TETHERING_USB);
+                    }
+
+                    // Tether if ncm is enabled and usb is configured.
+                    if (ncmEnabled) {
+                        tetherMatchingInterfaces(IpServer.STATE_TETHERED, TETHERING_NCM);
+                    }
                 }
                 mRndisEnabled = usbConfigured && rndisEnabled;
+                mNcmEnabled = usbConfigured && ncmEnabled;
             }
         }
 

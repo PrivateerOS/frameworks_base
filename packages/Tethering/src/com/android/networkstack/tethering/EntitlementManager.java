@@ -26,6 +26,7 @@ import static android.net.TetheringConstants.EXTRA_TETHER_UI_PROVISIONING_APP_NA
 import static android.net.TetheringManager.TETHERING_BLUETOOTH;
 import static android.net.TetheringManager.TETHERING_ETHERNET;
 import static android.net.TetheringManager.TETHERING_INVALID;
+import static android.net.TetheringManager.TETHERING_NCM;
 import static android.net.TetheringManager.TETHERING_USB;
 import static android.net.TetheringManager.TETHERING_WIFI;
 import static android.net.TetheringManager.TETHER_ERROR_ENTITLEMENT_UNKNOWN;
@@ -502,6 +503,7 @@ public class EntitlementManager {
         switch (type) {
             case TETHERING_BLUETOOTH:
             case TETHERING_ETHERNET:
+            case TETHERING_NCM:
             case TETHERING_USB:
             case TETHERING_WIFI:
                 return true;
