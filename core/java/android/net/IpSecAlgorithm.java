@@ -69,8 +69,6 @@ public final class IpSecAlgorithm implements Parcelable {
      * before using it.
      *
      * <p>@see {@link getSupportedAlgorithms}
-     *
-     * @hide
      */
     public static final String CRYPT_AES_CTR = "rfc3686(ctr(aes))";
 
@@ -132,8 +130,6 @@ public final class IpSecAlgorithm implements Parcelable {
      * before using it.
      *
      * <p>@see {@link getSupportedAlgorithms}
-     *
-     * @hide
      */
     public static final String AUTH_AES_XCBC = "xcbc(aes)";
 
@@ -165,8 +161,6 @@ public final class IpSecAlgorithm implements Parcelable {
      * before using it.
      *
      * <p>@see {@link getSupportedAlgorithms}
-     *
-     * @hide
      */
     public static final String AUTH_CRYPT_CHACHA20_POLY1305 = "rfc7539esp(chacha20,poly1305)";
 
@@ -292,8 +286,6 @@ public final class IpSecAlgorithm implements Parcelable {
      *
      * <p>Some algorithms may not be supported on old devices. Callers MUST check if an algorithm is
      * supported before using it.
-     *
-     * @hide
      */
     public static @NonNull List<String> getSupportedAlgorithms() {
         List<String> algoList = new ArrayList<>();
