@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8451a4a2_b862bb9b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 27
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-08-12T01:50:30Z",
+      "side": 1,
+      "message": "PS27 is the same as PS24 except that registerNatives used to register native_setupXXSocket even though the methods were renamed from native_setupXXSocket to setupXXSocket.",
+      "revId": "6cc38fccdb25b6f206d34cca12f318301c81ccd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
