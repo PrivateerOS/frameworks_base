@@ -1436,11 +1436,14 @@ package android.bluetooth {
     method public boolean enableBLE();
     method @RequiresPermission(android.Manifest.permission.BLUETOOTH_ADMIN) public boolean enableNoAutoConnect();
     method @RequiresPermission(android.Manifest.permission.BLUETOOTH_PRIVILEGED) public long getDiscoveryEndMillis();
+    method @Nullable @RequiresPermission(android.Manifest.permission.BLUETOOTH_PRIVILEGED) public android.bluetooth.DynamicAudioBufferCapabilities getDynamicAudioBuffer();
+    method @RequiresPermission(android.Manifest.permission.BLUETOOTH_PRIVILEGED) public int getDynamicAudioBufferSupportedType();
     method public boolean isBleScanAlwaysAvailable();
     method public boolean isLeEnabled();
     method @RequiresPermission(android.Manifest.permission.BLUETOOTH_PRIVILEGED) public boolean removeActiveDevice(int);
     method @RequiresPermission(android.Manifest.permission.BLUETOOTH_PRIVILEGED) public boolean removeOnMetadataChangedListener(@NonNull android.bluetooth.BluetoothDevice, @NonNull android.bluetooth.BluetoothAdapter.OnMetadataChangedListener);
     method @RequiresPermission(android.Manifest.permission.BLUETOOTH_PRIVILEGED) public boolean setActiveDevice(@NonNull android.bluetooth.BluetoothDevice, int);
+    method @RequiresPermission(android.Manifest.permission.BLUETOOTH_PRIVILEGED) public boolean setDynamicAudioBufferSize(int, int);
     field public static final String ACTION_BLE_STATE_CHANGED = "android.bluetooth.adapter.action.BLE_STATE_CHANGED";
     field public static final String ACTION_REQUEST_BLE_SCAN_ALWAYS_AVAILABLE = "android.bluetooth.adapter.action.REQUEST_BLE_SCAN_ALWAYS_AVAILABLE";
     field public static final int ACTIVE_DEVICE_ALL = 2; // 0x2
@@ -1592,6 +1595,33 @@ package android.bluetooth {
     field public static final int UUID_BYTES_128_BIT = 16; // 0x10
     field public static final int UUID_BYTES_16_BIT = 2; // 0x2
     field public static final int UUID_BYTES_32_BIT = 4; // 0x4
+  }
+
+  public final class DynamicAudioBuffer implements android.os.Parcelable {
+    ctor public DynamicAudioBuffer(int, int, int);
+    method public int describeContents();
+    method public int getDefaultBufferMillis();
+    method public int getMaximumBufferMillis();
+    method public int getMinimumBufferMillis();
+    method public void writeToParcel(@NonNull android.os.Parcel, int);
+    field @NonNull public static final android.os.Parcelable.Creator<android.bluetooth.DynamicAudioBuffer> CREATOR;
+  }
+
+  public final class DynamicAudioBufferCapabilities implements android.os.Parcelable {
+    ctor public DynamicAudioBufferCapabilities(@NonNull java.util.List<android.bluetooth.DynamicAudioBuffer>);
+    method public int describeContents();
+    method @Nullable public android.bluetooth.DynamicAudioBuffer getCodec(int);
+    method public int getCodecNumber();
+    method public void writeToParcel(@NonNull android.os.Parcel, int);
+    field public static final int BUFFER_CODEC_MAX_NUM = 32; // 0x20
+    field public static final int BUFFER_TYPE_DEFAULT_VALUE = 0; // 0x0
+    field public static final int BUFFER_TYPE_MAX = 3; // 0x3
+    field public static final int BUFFER_TYPE_MAXIMUM_VALUE = 1; // 0x1
+    field public static final int BUFFER_TYPE_MINIMUM_VALUE = 2; // 0x2
+    field @NonNull public static final android.os.Parcelable.Creator<android.bluetooth.DynamicAudioBufferCapabilities> CREATOR;
+    field public static final int DYNAMIC_AUDIO_BUFFER_TYPE_A2DP_OFFLOAD = 1; // 0x1
+    field public static final int DYNAMIC_AUDIO_BUFFER_TYPE_A2DP_SOFTWARE_ENCODING = 2; // 0x2
+    field public static final int DYNAMIC_AUDIO_BUFFER_TYPE_NONE = 0; // 0x0
   }
 
 }
