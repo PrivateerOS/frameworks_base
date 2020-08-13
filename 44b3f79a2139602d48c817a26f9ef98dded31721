@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e566b376_6b6d2c94",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1576109
+      },
+      "writtenOn": "2020-08-13T09:11:04Z",
+      "side": 1,
+      "message": "Still have this not fix yet in go/android-inclusive-fixit-tracker",
+      "revId": "44b3f79a2139602d48c817a26f9ef98dded31721",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
