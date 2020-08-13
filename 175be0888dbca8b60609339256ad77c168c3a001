@@ -1,0 +1,349 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6821f533_4ed96ada",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Callers",
+      "range": {
+        "startLine": 68,
+        "startChar": 67,
+        "endLine": 68,
+        "endChar": 69
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "92c469ee_8e3c48cf",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Suggest linking to the method used to check:\n\n\"See {@link...}\"",
+      "range": {
+        "startLine": 69,
+        "startChar": 6,
+        "endLine": 69,
+        "endChar": 7
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "76bd2f8f_d3a68a87",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Nit: Grammar",
+      "range": {
+        "startLine": 127,
+        "startChar": 10,
+        "endLine": 127,
+        "endChar": 34
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c12bbce2_5e116c8d",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "I believe this is actually usually snakecased:\n\nChaCha20Poly1305\n\nThe reason the others are all caps is because they\u0027re abbreviations:\n\nAES \u003d Advanced Encryption Standard",
+      "range": {
+        "startLine": 150,
+        "startChar": 7,
+        "endLine": 150,
+        "endChar": 24
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "57a4a6f6_d09c7274",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Nit: KERNELS",
+      "range": {
+        "startLine": 187,
+        "startChar": 31,
+        "endLine": 187,
+        "endChar": 32
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f496012_4a5d8d55",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Any chance we could load this a single time, instead of doing this for each API call? Maybe cache?",
+      "range": {
+        "startLine": 302,
+        "startChar": 31,
+        "endLine": 302,
+        "endChar": 48
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4c76fa23_0afbb925",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Jean\u0027ll ask to condense this to two lines:\n\n    String[] resourceAlgos \u003d Resources.getSystem().getStringArray(\n            com.android.internal.R.array.config_optionalIpSecAlgorithms);",
+      "range": {
+        "startLine": 304,
+        "startChar": 16,
+        "endLine": 305,
+        "endChar": 40
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5370825f_64e20a14",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Suggest \"Unsupported algorithm:\"",
+      "range": {
+        "startLine": 331,
+        "startChar": 48,
+        "endLine": 331,
+        "endChar": 74
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "81e63959_319cf7ad",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Thse should be on the same line as the case statement, or after\n\n    switch(...) {\n        case AUTH_CRYPT_AES_GCM: // fallthrough\n\nOR:\n\n    switch(...) {\n        case AUTH_CRYPT_AES_GCM:\n            // fallthrough",
+      "range": {
+        "startLine": 420,
+        "startChar": 16,
+        "endLine": 420,
+        "endChar": 30
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9d0d9fec_93fb0dc0",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 1916,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Nit: plural",
+      "range": {
+        "startLine": 1916,
+        "startChar": 59,
+        "endLine": 1916,
+        "endChar": 66
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e967e0a0_005ad4f3",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 1916,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Nit: plural",
+      "range": {
+        "startLine": 1916,
+        "startChar": 77,
+        "endLine": 1916,
+        "endChar": 80
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "46f5c476_fb1c2095",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Nit: COUNT; this isn\u0027t a commonly used abbreviation",
+      "range": {
+        "startLine": 40,
+        "startChar": 53,
+        "endLine": 40,
+        "endChar": 55
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6caf1c36_7cfd3412",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Nit: truncLen\n\n\"truc\" makes me think \"truck\" :)",
+      "range": {
+        "startLine": 76,
+        "startChar": 80,
+        "endLine": 76,
+        "endChar": 87
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2962d648_5f0d7b89",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "Optional: Looks like we\u0027re using this a lot, feel free to make this a helper function\n\ngenerateKey or sth",
+      "range": {
+        "startLine": 81,
+        "startChar": 41,
+        "endLine": 81,
+        "endChar": 80
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2626f2a5_5c822564",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-13T23:55:39Z",
+      "side": 1,
+      "message": "This probably means the method should express the intention that the algorithm should be an authentication algorithm\n\nMaybe checkAuthKeyAndTruncLenValidation()",
+      "range": {
+        "startLine": 82,
+        "startChar": 0,
+        "endLine": 82,
+        "endChar": 67
+      },
+      "revId": "175be0888dbca8b60609339256ad77c168c3a001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
