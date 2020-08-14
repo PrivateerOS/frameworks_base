@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "294a6b8c_eb9271c7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2020-08-14T01:12:26Z",
+      "side": 1,
+      "message": "Waiting API review by Jean-Michel.\nI have cherry picked internally to rvc-dev-plus-aosp to avoid the merge conflict.\nAlso waiting for this to be merged.",
+      "revId": "c0d83177a83a80f30a7de34e8f71014205fecede",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
