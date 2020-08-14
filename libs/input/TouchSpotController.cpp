@@ -186,14 +186,13 @@ void TouchSpotController::releaseSpotLocked(Spot* spot) REQUIRES(mLock) {
     if (mLocked.recycledSprites.size() < MAX_RECYCLED_SPRITES) {
         mLocked.recycledSprites.push_back(spot->sprite);
     }
-
     delete spot;
 }
 
 void TouchSpotController::fadeOutAndReleaseSpotLocked(Spot* spot) REQUIRES(mLock) {
     if (spot->id != Spot::INVALID_ID) {
         spot->id = Spot::INVALID_ID;
-        mContext.startAnimation();
+        registerAnimation();
     }
 }
 
@@ -209,7 +208,12 @@ void TouchSpotController::reloadSpotResources() {
     mContext.getPolicy()->loadPointerResources(&mResources, mDisplayId);
 }
 
-bool TouchSpotController::doFadingAnimation(nsecs_t timestamp, bool keepAnimating) {
+bool TouchSpotController::doAnimations(nsecs_t timestamp, TouchSpotController* controller) {
+    return controller->doFadingAnimation(timestamp);
+}
+
+bool TouchSpotController::doFadingAnimation(nsecs_t timestamp) {
+    bool keepAnimating = false;
     std::scoped_lock lock(mLock);
     nsecs_t animationTime = mContext.getAnimationTime();
     nsecs_t frameDelay = timestamp - animationTime;
@@ -231,6 +235,13 @@ bool TouchSpotController::doFadingAnimation(nsecs_t timestamp, bool keepAnimatin
         ++i;
     }
     return keepAnimating;
+}
+
+void TouchSpotController::registerAnimation() {
+    using namespace std::placeholders;
+
+    std::function<bool(nsecs_t)> func = std::bind(doAnimations, _1, this);
+    mContext.registerCallback(func);
 }
 
 } // namespace android

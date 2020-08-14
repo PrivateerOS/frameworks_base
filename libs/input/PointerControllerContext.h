@@ -26,6 +26,7 @@
 #include <utils/Looper.h>
 #include <utils/RefBase.h>
 
+#include <functional>
 #include <map>
 #include <memory>
 #include <vector>
@@ -35,6 +36,8 @@
 namespace android {
 
 class PointerController;
+class MouseCursorController;
+class TouchSpotController;
 
 /*
  * Pointer resources.
@@ -110,6 +113,8 @@ public:
     void initializeDisplayEventReceiver();
     void handleDisplayEvents();
 
+    void registerCallback(std::function<bool(nsecs_t)> callback);
+
     class MessageHandler : public virtual android::MessageHandler {
     public:
         enum {
@@ -127,6 +132,22 @@ public:
     };
 
 private:
+    class PointerAnimator {
+    public:
+        PointerAnimator(PointerControllerContext& context);
+
+        void addCallback(std::function<bool(nsecs_t)> callback);
+
+        void handleCallbacks(nsecs_t timestamp);
+
+    private:
+        mutable std::mutex mCallbackLock;
+
+        std::vector<std::function<bool(nsecs_t)>> mCallbacks GUARDED_BY(mCallbackLock);
+
+        PointerControllerContext& mContext;
+    };
+
     sp<PointerControllerPolicyInterface> mPolicy;
     sp<Looper> mLooper;
     sp<SpriteController> mSpriteController;
@@ -136,6 +157,8 @@ private:
     DisplayEventReceiver mDisplayEventReceiver;
 
     PointerController& mController;
+
+    PointerAnimator mAnimator;
 
     mutable std::mutex mLock;
 

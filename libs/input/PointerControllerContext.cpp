@@ -38,7 +38,8 @@ PointerControllerContext::PointerControllerContext(
         mSpriteController(spriteController),
         mHandler(new MessageHandler()),
         mCallback(new LooperCallback()),
-        mController(controller) {
+        mController(controller),
+        mAnimator(*this) {
     std::scoped_lock lock(mLock);
     mLocked.inactivityTimeout = InactivityTimeout::NORMAL;
     mLocked.animationPending = false;
@@ -58,12 +59,15 @@ void PointerControllerContext::setInactivityTimeout(InactivityTimeout inactivity
 }
 
 void PointerControllerContext::startAnimation() {
+    ALOGD("Entered PointerControllerContext::startAnimation");
     std::scoped_lock lock(mLock);
     if (!mLocked.animationPending) {
+        ALOGD("Will request Vsync");
         mLocked.animationPending = true;
         mLocked.animationTime = systemTime(SYSTEM_TIME_MONOTONIC);
         mDisplayEventReceiver.requestNextVsync();
     }
+    ALOGD("Left PointerControllerContext::startAnimation");
 }
 
 void PointerControllerContext::resetInactivityTimeout() {
@@ -135,7 +139,11 @@ void PointerControllerContext::handleDisplayEvents() {
         }
     }
     if (gotVsync) {
-        mController.doAnimate(timestamp);
+        { // acquire lock
+            std::scoped_lock lock(mLock);
+            mLocked.animationPending = false;
+        } // release lock
+        mAnimator.handleCallbacks(timestamp);
     }
 }
 
@@ -174,6 +182,35 @@ int PointerControllerContext::LooperCallback::handleEvent(int /* fd */, int even
 
     controller->mContext.handleDisplayEvents();
     return 1; // keep the callback
+}
+
+void PointerControllerContext::registerCallback(std::function<bool(nsecs_t)> callback) {
+    mAnimator.addCallback(callback);
+}
+
+PointerControllerContext::PointerAnimator::PointerAnimator(PointerControllerContext& context)
+      : mContext(context) {}
+
+void PointerControllerContext::PointerAnimator::addCallback(std::function<bool(nsecs_t)> callback) {
+    std::scoped_lock lock(mCallbackLock);
+    mCallbacks.push_back(callback);
+    mContext.startAnimation();
+}
+
+void PointerControllerContext::PointerAnimator::handleCallbacks(nsecs_t timestamp) {
+    std::scoped_lock lock(mCallbackLock);
+    for (auto it = mCallbacks.begin(); it != mCallbacks.end();) {
+        bool keepCallback = (*it)(timestamp);
+        if (!keepCallback) {
+            it = mCallbacks.erase(it);
+        } else {
+            ++it;
+        }
+    }
+
+    if (!mCallbacks.empty()) {
+        mContext.startAnimation();
+    }
 }
 
 } // namespace android
