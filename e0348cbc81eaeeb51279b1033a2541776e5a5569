@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b9b7c9c0_bec6f4a8",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-17T20:52:19Z",
+      "side": 1,
+      "message": "This usually goes on it\u0027s own line",
+      "range": {
+        "startLine": 130,
+        "startChar": 24,
+        "endLine": 130,
+        "endChar": 28
+      },
+      "revId": "e0348cbc81eaeeb51279b1033a2541776e5a5569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd928221_9c5d2b39",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-17T20:52:19Z",
+      "side": 1,
+      "message": "Is this indentation correct? Isn\u0027t it supposed to be 8 spaces?",
+      "range": {
+        "startLine": 306,
+        "startChar": 8,
+        "endLine": 306,
+        "endChar": 12
+      },
+      "revId": "e0348cbc81eaeeb51279b1033a2541776e5a5569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2da9d839_0a7c250a",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 1916,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-17T20:52:19Z",
+      "side": 1,
+      "message": "long line?",
+      "range": {
+        "startLine": 1916,
+        "startChar": 100,
+        "endLine": 1916,
+        "endChar": 101
+      },
+      "revId": "e0348cbc81eaeeb51279b1033a2541776e5a5569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
