@@ -33,6 +33,23 @@
       "revId": "c0d83177a83a80f30a7de34e8f71014205fecede",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5006cc74_4683a013",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2020-08-17T19:15:54Z",
+      "side": 1,
+      "message": "There is a merge conflict causing treehugger to fail. Once automerger goes through all queued CLs, this should build ok.",
+      "revId": "c0d83177a83a80f30a7de34e8f71014205fecede",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
