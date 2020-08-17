@@ -42,8 +42,8 @@ import android.net.INetd.PERMISSION_NONE
 import android.net.INetd.PERMISSION_SYSTEM
 import android.net.INetd.PERMISSION_UNINSTALLED
 import android.net.INetd.PERMISSION_UPDATE_DEVICE_STATS
-import android.net.NetworkStack.PERMISSION_MAINLINE_NETWORK_STACK
 import android.net.UidRange
+import android.os.Process.NETWORK_STACK_UID
 import android.os.Process.SYSTEM_UID
 import android.os.UserHandle
 import android.os.UserManager
@@ -201,21 +201,21 @@ class PermissionMonitorTest {
          * Remove all permissions from the uid then setup permissions to uid for checking restricted
          * network permission.
          */
-        fun test(result: Boolean, vararg permissions: String) {
-            removeAllPermissions(MOCK_UID1)
-            addPermissions(MOCK_UID1, *permissions)
-            assertEquals(result, permissionMonitor.hasRestrictedNetworkPermission(MOCK_UID1))
+        fun test(uid: Int, result: Boolean, vararg permissions: String) {
+            removeAllPermissions(uid)
+            addPermissions(uid, *permissions)
+            assertEquals(result, permissionMonitor.hasRestrictedNetworkPermission(uid))
         }
-        assertFalse(permissionMonitor.hasRestrictedNetworkPermission(MOCK_UID1))
-        test(false, CHANGE_NETWORK_STATE)
-        test(true, NETWORK_STACK)
-        test(false, CONNECTIVITY_INTERNAL)
-        test(true, CONNECTIVITY_USE_RESTRICTED_NETWORKS)
-        test(false, CHANGE_WIFI_STATE)
-        test(true, PERMISSION_MAINLINE_NETWORK_STACK)
-
-        assertFalse(permissionMonitor.hasRestrictedNetworkPermission(MOCK_UID2))
-        assertFalse(permissionMonitor.hasRestrictedNetworkPermission(SYSTEM_UID))
+        test(MOCK_UID1, false)
+        test(MOCK_UID1, false, CHANGE_NETWORK_STATE)
+        test(MOCK_UID1, false, CONNECTIVITY_INTERNAL)
+        test(MOCK_UID1, true, CONNECTIVITY_USE_RESTRICTED_NETWORKS)
+        test(MOCK_UID1, false, CHANGE_WIFI_STATE)
+        test(MOCK_UID1, false, NETWORK_STACK)
+        test(MOCK_UID2, false)
+        test(SYSTEM_UID, false)
+        test(SYSTEM_UID, true, NETWORK_STACK)
+        test(NETWORK_STACK_UID, true)
     }
 
     @Test
@@ -270,17 +270,20 @@ class PermissionMonitorTest {
         assertFalse(permissionMonitor.hasUseBackgroundNetworksPermission(MOCK_UID1))
         assertBackgroundPermission(false, "mock1", MOCK_UID1)
         assertBackgroundPermission(false, "mock2", MOCK_UID1, CONNECTIVITY_INTERNAL)
-        assertBackgroundPermission(true, "mock3", MOCK_UID1, NETWORK_STACK)
+        assertBackgroundPermission(true, "mock3", MOCK_UID1, CHANGE_NETWORK_STATE)
 
         assertFalse(permissionMonitor.hasUseBackgroundNetworksPermission(MOCK_UID2))
         assertBackgroundPermission(false, "mock4", MOCK_UID2)
         assertBackgroundPermission(true, "mock5", MOCK_UID2,
                 CONNECTIVITY_USE_RESTRICTED_NETWORKS)
 
+        assertFalse(permissionMonitor.hasUseBackgroundNetworksPermission(NETWORK_STACK_UID))
+        assertBackgroundPermission(true, "networkStack", NETWORK_STACK_UID)
+
         doReturn(VERSION_Q).`when`(deps).deviceFirstSdkInt
         assertFalse(permissionMonitor.hasUseBackgroundNetworksPermission(SYSTEM_UID))
         assertBackgroundPermission(false, "system1", SYSTEM_UID)
-        assertBackgroundPermission(true, "system2", SYSTEM_UID, CHANGE_NETWORK_STATE)
+        assertBackgroundPermission(true, "system2", SYSTEM_UID, NETWORK_STACK)
         doReturn(VERSION_P).`when`(deps).deviceFirstSdkInt
         removeAllPermissions(SYSTEM_UID)
         assertBackgroundPermission(true, "system3", SYSTEM_UID)
