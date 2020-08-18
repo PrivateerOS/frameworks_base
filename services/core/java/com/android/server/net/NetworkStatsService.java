@@ -150,6 +150,7 @@ import com.android.internal.util.FileRotator;
 import com.android.internal.util.IndentingPrintWriter;
 import com.android.server.EventLogTags;
 import com.android.server.LocalServices;
+import com.android.server.utils.PriorityDump;
 
 import java.io.File;
 import java.io.FileDescriptor;
@@ -1692,15 +1693,12 @@ public class NetworkStatsService extends INetworkStatsService.Stub {
         }
     }
 
-    @Override
-    protected void dump(FileDescriptor fd, PrintWriter rawWriter, String[] args) {
+    private void doDump(FileDescriptor fd, PrintWriter rawWriter, String[] args, boolean asProto) {
         if (!DumpUtils.checkDumpPermission(mContext, TAG, rawWriter)) return;
-
         long duration = DateUtils.DAY_IN_MILLIS;
         final HashSet<String> argSet = new HashSet<String>();
         for (String arg : args) {
             argSet.add(arg);
-
             if (arg.startsWith("--duration=")) {
                 try {
                     duration = Long.parseLong(arg.substring(11));
@@ -1719,8 +1717,8 @@ public class NetworkStatsService extends INetworkStatsService.Stub {
         final IndentingPrintWriter pw = new IndentingPrintWriter(rawWriter, "  ");
 
         synchronized (mStatsLock) {
-            if (args.length > 0 && "--proto".equals(args[0])) {
-                // In this case ignore all other arguments.
+            // If args contains --proto then ignore all other arguments.
+            if (asProto) {
                 dumpProtoLocked(fd);
                 return;
             }
@@ -1841,6 +1839,24 @@ public class NetworkStatsService extends INetworkStatsService.Stub {
                 pw.decreaseIndent();
             }
         }
+    }
+
+    private final PriorityDump.PriorityDumper mPriorityDumper = new PriorityDump.PriorityDumper() {
+            @Override
+            public void dumpNormal(@NonNull FileDescriptor fd, @NonNull PrintWriter pw,
+                    @Nullable String[] args, boolean asProto) {
+                doDump(fd, pw, args, asProto);
+            }
+            @Override
+            public void dump(@NonNull FileDescriptor fd, @NonNull PrintWriter pw,
+                    @Nullable String[] args, boolean asProto) {
+                doDump(fd, pw, args, asProto);
+            }
+    };
+
+    @Override
+    protected void dump(FileDescriptor fd, PrintWriter rawWriter, String[] args) {
+        PriorityDump.dump(mPriorityDumper, fd, rawWriter, args);
     }
 
     @GuardedBy("mStatsLock")
