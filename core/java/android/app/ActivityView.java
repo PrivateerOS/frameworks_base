@@ -121,7 +121,7 @@ public class ActivityView extends ViewGroup {
         mActivityTaskManager = ActivityTaskManager.getService();
         mSurfaceView = new SurfaceView(context);
         // Since ActivityView#getAlpha has been overridden, we should use parent class's alpha
-        // as master to synchronize surface view's alpha value.
+        // as primary to synchronize surface view's alpha value.
         mSurfaceView.setAlpha(super.getAlpha());
         mSurfaceView.setUseAlpha();
         mSurfaceCallback = new SurfaceCallback();
