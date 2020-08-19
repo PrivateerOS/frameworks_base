@@ -4082,7 +4082,7 @@ public class MediaPlayer extends PlayerBase
         /**
          * Called to indicate an IMS event noticed from native media frameworks.
          * <p></p>
-         * Basic format. All TYPE and ARG are 4 bytes integer each.
+         * Basic format. All TYPE and ARG are 4 bytes unsigned integer in native byte order.
          * <pre>{@code
          * 0                4               8                12
          * +----------------+---------------+----------------+----------------+
@@ -4093,14 +4093,14 @@ public class MediaPlayer extends PlayerBase
          * 16               20              24
          *
          *
-         * TYPE 100 - A notice of first rtp packet received. No ARGs.
+         * TYPE 100 - A notice of the first rtp packet received. No ARGs.
          * 0
          * +----------------+
          * |      100       |
          * +----------------+
          *
          *
-         * TYPE 101 - A notice of first rtcp packet received. No ARGs.
+         * TYPE 101 - A notice of the first rtcp packet received. No ARGs.
          * 0
          * +----------------+
          * |      101       |
@@ -4108,28 +4108,29 @@ public class MediaPlayer extends PlayerBase
          *
          *
          * TYPE 102 - A periodic report of a RTP statistics.
-         * TYPE 103 - An emergency report when serious packet loss detected
-         *            in between TYPE 102.
+         * TYPE 103 - An emergency report when serious packet loss has been detected
+         *            in between TYPE 102 events.
          * 0                4               8                12
          * +----------------+---------------+----------------+----------------+
          * |   102 or 103   |   FB type=0   |    Bitrate     |   Top #.Seq    |
          * +----------------+---------------+----------------+----------------+
          * |   Base #.Seq   |Prev Expt #.Pkt|   Recv #.Pkt   |Prev Recv #.Pkt |
          * +----------------+---------------+----------------+----------------+
-         * FeedBack type
-         *      - always comes 0.
+         * Feedback (FB) type
+         *      - always 0.
          * Bitrate
          *      - amount of data received in this period.
          * Top number of sequence
          *      - highest RTP sequence number received in this period.
+         *      - monotonically increasing value.
          * Base number of sequence
          *      - the first RTP sequence number of the media stream.
          * Previous Expected number of Packets
-         *      - expected count of receiving packets in previous report.
+         *      - expected count of packets received in the previous report.
          * Received number of packet
-         *      - count of actual received packets in this report.
+         *      - actual count of packets received in this report.
          * Previous Received number of packet
-         *      - count of actual receiving packets in previous report.
+         *      - actual count of packets received in the previous report.
          *
          *
          * TYPE 205 - Transport layer Feedback message. (RFC-5104 Sec.4.2)
@@ -4138,13 +4139,13 @@ public class MediaPlayer extends PlayerBase
          * |      205       |      SSRC     | FB type(1 or 3)|     value      |
          * +----------------+---------------+----------------+----------------+
          * SSRC
-         *      - Remote side's SSRC value in which RTP header (RFC-3550 Sec.5.1)
-         * FeedBack type : One of the below
-         *      - '1' means received NACK request from remote side.
-         *      - '3' means received TMMBR request from remote side.
-         * Value : One of the below
-         *      - Generic NACK(RFC-4585 Sec.6.2.1)
-         *      - TMMBR(RFC-5104 Sec.4.2.1.1)
+         *      - Remote side's SSRC value of the media sender (RFC-3550 Sec.5.1)
+         * Feedback (FB) type: determines the type of the event.
+         *      - if 1, we received a NACK request from the remote side.
+         *      - if 3, we received a TMMBR (Temporary Maximum Media Stream Bit Rate Request) from the remote side.
+         * Value: the FCI (Feedback Control Information) depending on the value of FB type
+         *      - if FB type is 1, the Generic NACK as specified in RFC-4585 Sec.6.2.1
+         *      - if FB type is 3, the TMMBR as specified in RFC-5104 Sec.4.2.1.1
          *
          *
          * TYPE 206 - Payload-specific Feedback message. (RFC-5104 Sec.4.3)
@@ -4153,10 +4154,10 @@ public class MediaPlayer extends PlayerBase
          * |      206       |      SSRC     | FB type(1 or 4)|
          * +----------------+---------------+----------------+
          * SSRC
-         *      - Remote side's SSRC value in which RTP header (RFC-3550 Sec.5.1)
-         * FeedBack type : One of the below
-         *      - '1' means received PLI request from remote side.
-         *      - '4' means received FIR request from remote side.
+         *      - Remote side's SSRC value of the media sender (RFC-3550 Sec.5.1)
+         * Feedback (FB) type: determines the type of the event.
+         *      - if 1, we received a PLI request from the remote side.
+         *      - if 4, we received a FIR request from the remote side.
          *
          *
          * TYPE 300 - CVO (RTP Extension) message.
@@ -4165,10 +4166,11 @@ public class MediaPlayer extends PlayerBase
          * |      101       |     value     |
          * +----------------+---------------+
          * value
-         *      - rotation degrees of a received video(6.2.3 of 3GPP R12 TS 26.114).
+         *      - clockwise rotation degrees of a received video (6.2.3 of 3GPP R12 TS 26.114).
+         *      - can be 0 (degree 0), 1 (degree 90), 2 (degree 180) or 3 (degree 270).
          *
          *
-         * TYPE 400 - A socket returns error while receive(). No ARGs.
+         * TYPE 400 - Socket failed during receive. No ARGs.
          * 0
          * +----------------+
          * |      400       |
@@ -4176,7 +4178,7 @@ public class MediaPlayer extends PlayerBase
          * }</pre>
          *
          * @param mp the {@code MediaPlayer} associated with this callback.
-         * @param event an ims media event serialized as byte[] array.
+         * @param event an IMS media event serialized as byte[] array.
          */
         void onImsRxNotice(@NonNull MediaPlayer mp, @NonNull byte[] event);
     }
