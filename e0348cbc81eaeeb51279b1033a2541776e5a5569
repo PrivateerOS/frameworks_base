@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1bb7ef67_b18e8dc9",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-08-19T01:10:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b9b7c9c0_bec6f4a8",
+      "range": {
+        "startLine": 130,
+        "startChar": 24,
+        "endLine": 130,
+        "endChar": 28
+      },
+      "revId": "e0348cbc81eaeeb51279b1033a2541776e5a5569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd928221_9c5d2b39",
         "filename": "core/java/android/net/IpSecAlgorithm.java",
         "patchSetId": 7
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "cb84676e_e1af74dc",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-08-19T01:10:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fd928221_9c5d2b39",
+      "range": {
+        "startLine": 306,
+        "startChar": 8,
+        "endLine": 306,
+        "endChar": 12
+      },
+      "revId": "e0348cbc81eaeeb51279b1033a2541776e5a5569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2da9d839_0a7c250a",
         "filename": "core/res/res/values/config.xml",
         "patchSetId": 7
@@ -68,6 +116,30 @@
       "revId": "e0348cbc81eaeeb51279b1033a2541776e5a5569",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2111c2ce_1a4ea847",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 1916,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-08-19T01:10:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2da9d839_0a7c250a",
+      "range": {
+        "startLine": 1916,
+        "startChar": 100,
+        "endLine": 1916,
+        "endChar": 101
+      },
+      "revId": "e0348cbc81eaeeb51279b1033a2541776e5a5569",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
