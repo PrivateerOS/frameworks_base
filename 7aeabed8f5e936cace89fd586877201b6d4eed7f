@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dd79e866_0d040310",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1576109
+      },
+      "writtenOn": "2020-08-19T19:23:02Z",
+      "side": 1,
+      "message": "finally merge into aosp",
+      "revId": "7aeabed8f5e936cace89fd586877201b6d4eed7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
