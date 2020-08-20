@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2d7749f2_80ec1697",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-20T20:45:59Z",
+      "side": 1,
+      "message": "Code LGTM, just one question on testing",
+      "revId": "8e2f6abd019612657cd93b358b09f38f408082ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10c598ac_5427769f",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-20T20:45:59Z",
+      "side": 1,
+      "message": "Do we have a way to inject a \"test\" set of algorithms to see that we do load these correctly?",
+      "range": {
+        "startLine": 185,
+        "startChar": 16,
+        "endLine": 185,
+        "endChar": 42
+      },
+      "revId": "8e2f6abd019612657cd93b358b09f38f408082ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
