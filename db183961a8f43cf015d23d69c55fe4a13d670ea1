@@ -16,6 +16,23 @@
       "revId": "db183961a8f43cf015d23d69c55fe4a13d670ea1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "31ce3671_0dc20e65",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-08-24T06:18:14Z",
+      "side": 1,
+      "message": "Downgrading from +2 to +1 because it fails the tests. See:\n\nhttps://android-build.googleplex.com/builds/tests/view?invocationId\u003dI33700005697712092\u0026redirect\u003dhttp://sponge2/cf39e369-5946-429e-af16-50359d7ae35f",
+      "revId": "db183961a8f43cf015d23d69c55fe4a13d670ea1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
