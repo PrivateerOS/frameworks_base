@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "30dedb2b_5f955e1f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-08-24T06:16:08Z",
+      "side": 1,
+      "message": "Doesn\u0027t this need:\n\nMerged-In: I94973c91c14ad47c43cc1168ab766dc9e2815e54\n\nto ensure that the automerger doesn\u0027t attempt to merge it in any tree which already contains ag/12363492 ?",
+      "revId": "db183961a8f43cf015d23d69c55fe4a13d670ea1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
