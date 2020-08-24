@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7127805d_99aec812",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013984
+      },
+      "writtenOn": "2020-08-24T16:35:12Z",
+      "side": 1,
+      "message": "No (internal) branch has that CL yet, I think it will be better to merge this \"simpler\" CL on AOSP than rebase the internal ones.\n\nRegarding the test failure, it\u0027s because we were using mockito to get the excludeDying argument, which doesn\u0027t exist anymore - I had fixed it internally already, but forgot to apply the change here.\n\nAnyways, it\u0027s fixed now,it should pass. But if it fail, it won\u0027t be auto-submitted and I\u0027ll take a look on what\u0027s missing (it\u0027s passing on our internal branch), so don\u0027t worry about downgrading the +2",
+      "revId": "e8431b84c80ba3d316c3f638d8a04b83b4f7ef33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
