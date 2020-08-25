@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "737c0301_25c0e23c",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 10
+      },
+      "lineNbr": 1916,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-25T18:47:46Z",
+      "side": 1,
+      "message": "Nit: Suggest \", defaulting to empty.\"\n\n(Generally complex sentences flow better than broken up sentences.)",
+      "range": {
+        "startLine": 1916,
+        "startChar": 57,
+        "endLine": 1916,
+        "endChar": 76
+      },
+      "revId": "1dd37a8946480b97ec6f243aaf73dcec7094697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc30d82a_48466e3e",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 10
+      },
+      "lineNbr": 1919,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-25T18:47:46Z",
+      "side": 1,
+      "message": "Nit: OEMs (plural)",
+      "range": {
+        "startLine": 1919,
+        "startChar": 12,
+        "endLine": 1919,
+        "endChar": 13
+      },
+      "revId": "1dd37a8946480b97ec6f243aaf73dcec7094697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5ca74082_7501e994",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 10
+      },
+      "lineNbr": 1920,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-25T18:47:46Z",
+      "side": 1,
+      "message": "Nit: just \"are as follows:\"",
+      "range": {
+        "startLine": 1920,
+        "startChar": 63,
+        "endLine": 1920,
+        "endChar": 82
+      },
+      "revId": "1dd37a8946480b97ec6f243aaf73dcec7094697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "563a58c3_be1a6107",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 10
+      },
+      "lineNbr": 1921,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-25T18:47:46Z",
+      "side": 1,
+      "message": "Nit: plural",
+      "range": {
+        "startLine": 1921,
+        "startChar": 25,
+        "endLine": 1921,
+        "endChar": 26
+      },
+      "revId": "1dd37a8946480b97ec6f243aaf73dcec7094697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85e63e4b_3a711aa4",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 10
+      },
+      "lineNbr": 1921,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-08-25T18:47:46Z",
+      "side": 1,
+      "message": "\"SDK S\" technically isn\u0027t a thing; suggest \"For devices that first launched on an SDK level \u003c\u003d 30:\"\n\nAnd similarly, \"For devices that first launched on an SDK level \u003e 30:",
+      "range": {
+        "startLine": 1921,
+        "startChar": 41,
+        "endLine": 1921,
+        "endChar": 54
+      },
+      "revId": "1dd37a8946480b97ec6f243aaf73dcec7094697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
