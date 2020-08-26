@@ -51,6 +51,24 @@
       "revId": "8beef395072a1eda8d3ee95f4014289df3db0929",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5f895fa1_70fdbe96",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013984
+      },
+      "writtenOn": "2020-08-26T17:47:12Z",
+      "side": 1,
+      "message": "I re-cherrypicked it from the merged CL, it should be good now (it had a merge conflict indeed)",
+      "parentUuid": "5a60e976_2dd7833b",
+      "revId": "8beef395072a1eda8d3ee95f4014289df3db0929",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
