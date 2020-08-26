@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d4e3d4da_bcd5c23d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-08-26T06:10:40Z",
+      "side": 1,
+      "message": "AFAIK the purpose of this CL is to reduce merge conflicts, but if so, it should be modified to add the getAliveUsers() call *after* the getUsers call(), since that\u0027s what the code in internal master looks liks.",
+      "revId": "8beef395072a1eda8d3ee95f4014289df3db0929",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
