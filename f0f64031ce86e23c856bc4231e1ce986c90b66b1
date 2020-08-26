@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "814bfa67_861308c8",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-08-26T19:34:06Z",
+      "side": 1,
+      "message": "nit: This algorithm will be available on devices first-released with {X} and may be available on devices launching prior. Callers...\n\n\n@throws FooException will be thrown if this algorithm is requested on an unsupported device.",
+      "range": {
+        "startLine": 68,
+        "startChar": 10,
+        "endLine": 68,
+        "endChar": 60
+      },
+      "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "15dff268_25b42d4e",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-08-26T19:34:06Z",
+      "side": 1,
+      "message": "From Android\u0027s perspective, it\u0027s the FIRST_SDK_INT:\nhttps://source.corp.google.com/android/frameworks/base/core/java/android/os/Build.java;l\u003d309?q\u003dFIRST_SDK_INT\u0026ct\u003dos\u0026sq\u003dpackage:android\n\nSuggest a Map\u003cString, int\u003e so that we don\u0027t have to add another MANDATORY_SINCE_FOO and more logic later.",
+      "range": {
+        "startLine": 193,
+        "startChar": 8,
+        "endLine": 193,
+        "endChar": 33
+      },
+      "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "94f8db7c_35a9082c",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-08-26T19:34:06Z",
+      "side": 1,
+      "message": "for the current device.",
+      "range": {
+        "startLine": 292,
+        "startChar": 31,
+        "endLine": 292,
+        "endChar": 41
+      },
+      "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c264a42c_ec37bcd1",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-08-26T19:34:06Z",
+      "side": 1,
+      "message": ":-(",
+      "range": {
+        "startLine": 318,
+        "startChar": 49,
+        "endLine": 318,
+        "endChar": 62
+      },
+      "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a801bea5_ee07cf37",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 11
+      },
+      "lineNbr": 1920,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-08-26T19:34:06Z",
+      "side": 1,
+      "message": "nit follows:",
+      "range": {
+        "startLine": 1920,
+        "startChar": 83,
+        "endLine": 1920,
+        "endChar": 85
+      },
+      "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48099eb2_ade15d82",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 11
+      },
+      "lineNbr": 1923,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-08-26T19:34:06Z",
+      "side": 1,
+      "message": "what happens if a device specifies mandatory algorithms here? Do we dedupe? Do we crash the system server?\n\nISTM that if it\u0027s an algorithm that\u0027s already required to be supported, that\u0027s pretty benign, but lmk.",
+      "range": {
+        "startLine": 1923,
+        "startChar": 15,
+        "endLine": 1923,
+        "endChar": 99
+      },
+      "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
