@@ -16,6 +16,24 @@
       "revId": "f566cf9af15b15227461d9bf475381ae313a41fa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5da2c86e_72976782",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2020-08-28T08:08:55Z",
+      "side": 1,
+      "message": "Hi,\nOur requirement is to call setSystemAudioMode(false) when both DC off and CEC is disabled so that we can disable the SAM status on TV side.\nWith the conditional check !mService.isControlEnabled(), we cannot disable SAM status on TV side when DC off.\n\nIn 967973, our thought is that isControlEnabled() should be FALSE when DC off, so this could fit our requirement. However, we revisit the DC off flow, and we make sure that this is still TRUE.\n\nIn order to turn off SAM on both AVR and TV sides, we think that removing this conditional check is necessary.\n\nNote that when TV resume from standby, SAM status of TV and AVR would be set to correct value in SystemAudioAutoInitiationAction.",
+      "parentUuid": "6925926d_fe324a8f",
+      "revId": "f566cf9af15b15227461d9bf475381ae313a41fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
