@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6925926d_fe324a8f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1328424
+      },
+      "writtenOn": "2020-08-28T07:48:29Z",
+      "side": 1,
+      "message": "Hi Daren,\nCan you check https://android-review.googlesource.com/c/platform/frameworks/base/+/967973 that was your change removed that",
+      "revId": "f566cf9af15b15227461d9bf475381ae313a41fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
