@@ -94,6 +94,30 @@
     },
     {
       "key": {
+        "uuid": "326c928e_4425ea4f",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T18:22:19Z",
+      "side": 1,
+      "message": "It\u0027s used on line 754 too, will leave here for now",
+      "parentUuid": "53f94f9b_2e8f6e82",
+      "range": {
+        "startLine": 723,
+        "startChar": 8,
+        "endLine": 723,
+        "endChar": 36
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bacc9965_b51d95d5",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 30
@@ -105,6 +129,30 @@
       "writtenOn": "2020-09-01T14:26:45Z",
       "side": 1,
       "message": "Looks like this would NPE if v6only \u003d\u003d null",
+      "range": {
+        "startLine": 763,
+        "startChar": 60,
+        "endLine": 763,
+        "endChar": 85
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d70950b1_88da2803",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T18:22:19Z",
+      "side": 1,
+      "message": "This is existing code. If this is NPE then it should be in a different CL",
+      "parentUuid": "bacc9965_b51d95d5",
       "range": {
         "startLine": 763,
         "startChar": 60,
@@ -393,6 +441,30 @@
       "writtenOn": "2020-09-01T14:26:45Z",
       "side": 1,
       "message": "Is creating a socket on each packet not a bit slow ? Could this be added to start / stop ?",
+      "range": {
+        "startLine": 185,
+        "startChar": 20,
+        "endLine": 185,
+        "endChar": 26
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "22f2373a_afc7e2ea",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T18:22:19Z",
+      "side": 1,
+      "message": "NS/NA packets for DAD should be relatively few. From previous discussions it was discussed to only create the socket when needed since the socket wouldn\u0027t be used very often.",
+      "parentUuid": "a15683a6_9c82d7e7",
       "range": {
         "startLine": 185,
         "startChar": 20,
