@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ad25f931_132881d4",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-09-01T17:44:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "814bfa67_861308c8",
+      "range": {
+        "startLine": 68,
+        "startChar": 10,
+        "endLine": 68,
+        "endChar": 60
+      },
+      "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "15dff268_25b42d4e",
         "filename": "core/java/android/net/IpSecAlgorithm.java",
         "patchSetId": 11
@@ -45,6 +69,30 @@
       "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a9023ccf_1b0bbe15",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-09-01T17:44:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "15dff268_25b42d4e",
+      "range": {
+        "startLine": 193,
+        "startChar": 8,
+        "endLine": 193,
+        "endChar": 33
+      },
+      "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -94,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "41e663ac_f10e23c9",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-09-01T17:44:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c264a42c_ec37bcd1",
+      "range": {
+        "startLine": 318,
+        "startChar": 49,
+        "endLine": 318,
+        "endChar": 62
+      },
+      "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a801bea5_ee07cf37",
         "filename": "core/res/res/values/config.xml",
         "patchSetId": 11
@@ -117,6 +189,30 @@
     },
     {
       "key": {
+        "uuid": "a637fec3_e54ad447",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 11
+      },
+      "lineNbr": 1920,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-09-01T17:44:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a801bea5_ee07cf37",
+      "range": {
+        "startLine": 1920,
+        "startChar": 83,
+        "endLine": 1920,
+        "endChar": 85
+      },
+      "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "48099eb2_ade15d82",
         "filename": "core/res/res/values/config.xml",
         "patchSetId": 11
@@ -128,6 +224,30 @@
       "writtenOn": "2020-08-26T19:34:06Z",
       "side": 1,
       "message": "what happens if a device specifies mandatory algorithms here? Do we dedupe? Do we crash the system server?\n\nISTM that if it\u0027s an algorithm that\u0027s already required to be supported, that\u0027s pretty benign, but lmk.",
+      "range": {
+        "startLine": 1923,
+        "startChar": 15,
+        "endLine": 1923,
+        "endChar": 99
+      },
+      "revId": "f0f64031ce86e23c856bc4231e1ce986c90b66b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "08c0135b_6b47f5b0",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 11
+      },
+      "lineNbr": 1923,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-09-01T17:44:46Z",
+      "side": 1,
+      "message": "In this case getSupportedAlgorithms will throw a exception. CTS should catch that.\n\nI remember during discussion with Jean, he prefers that we have a restricted syntax rule and throw exception if the overlay does not follow. \nSo if we see mandatory algorithm proposed, or repeated algorithms proposed, or invalid algorithm proposed we will throw exception",
+      "parentUuid": "48099eb2_ade15d82",
       "range": {
         "startLine": 1923,
         "startChar": 15,
