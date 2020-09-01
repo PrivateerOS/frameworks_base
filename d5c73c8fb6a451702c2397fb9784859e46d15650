@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "05095707_f41d9b51",
+        "filename": "packages/Tethering/src/android/net/ip/DadProxy.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "64912dc2_205def96",
+      "range": {
+        "startLine": 23,
+        "startChar": 7,
+        "endLine": 23,
+        "endChar": 57
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0e32937a_c9d7e989",
         "filename": "packages/Tethering/src/android/net/ip/DadProxy.java",
         "patchSetId": 30
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "52bca578_630e86ab",
+        "filename": "packages/Tethering/src/android/net/ip/DadProxy.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e32937a_c9d7e989",
+      "range": {
+        "startLine": 29,
+        "startChar": 53,
+        "endLine": 29,
+        "endChar": 54
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b596742d_ab1fafea",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 30
@@ -68,6 +116,30 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "587614f3_1958b18d",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 687,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b596742d_ab1fafea",
+      "range": {
+        "startLine": 687,
+        "startChar": 26,
+        "endLine": 687,
+        "endChar": 37
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -118,6 +190,30 @@
     },
     {
       "key": {
+        "uuid": "270425c9_7126d608",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "326c928e_4425ea4f",
+      "range": {
+        "startLine": 723,
+        "startChar": 8,
+        "endLine": 723,
+        "endChar": 36
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bacc9965_b51d95d5",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 30
@@ -165,6 +261,30 @@
     },
     {
       "key": {
+        "uuid": "e8ad33ae_3653a9fb",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d70950b1_88da2803",
+      "range": {
+        "startLine": 763,
+        "startChar": 60,
+        "endLine": 763,
+        "endChar": 85
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "027619df_96cec604",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 30
@@ -185,6 +305,30 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b2daf383_aa954998",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 765,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "027619df_96cec604",
+      "range": {
+        "startLine": 765,
+        "startChar": 8,
+        "endLine": 765,
+        "endChar": 17
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -228,6 +372,30 @@
     },
     {
       "key": {
+        "uuid": "c52597d6_b75f3dbe",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "63fff304_3d961886",
+      "range": {
+        "startLine": 57,
+        "startChar": 33,
+        "endLine": 57,
+        "endChar": 54
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6b29d8db_6f8b3627",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 30
@@ -248,6 +416,30 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "823a2dc3_e9fd4382",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6b29d8db_6f8b3627",
+      "range": {
+        "startLine": 69,
+        "startChar": 11,
+        "endLine": 69,
+        "endChar": 12
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -274,6 +466,30 @@
     },
     {
       "key": {
+        "uuid": "5cf6657d_188dbea8",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "redefinition of variable in FdEventsReader",
+      "parentUuid": "9be13b12_17539556",
+      "range": {
+        "startLine": 73,
+        "startChar": 4,
+        "endLine": 73,
+        "endChar": 31
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "436c06be_fe4b36cb",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 30
@@ -285,6 +501,24 @@
       "writtenOn": "2020-09-01T14:26:45Z",
       "side": 1,
       "message": "I\u0027d rather use:\nprivate final InterfaceParams mTetheredIface;\nprivate InterfaceParams mUpstreamIface;\n\nThey have different lifetimes (one is set in the constructor and never changed; the other can be updated), so the fact that mSendIfaceParams can be either is a bit awkward.\n\nYou could then have private methods getListenIface / getSendIface that contain the if (mType \u003d\u003d ...) logic to make createFd and handlePacket simpler.",
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b4ca2ea_6659a793",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "tetheredIface and upstreamIface were removed in previous patches to make the class more abstract. If we change the names then we will need to change the constructor",
+      "parentUuid": "436c06be_fe4b36cb",
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -314,6 +548,30 @@
     },
     {
       "key": {
+        "uuid": "7dc457ca_b009dfb5",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ad7e327_c9b64068",
+      "range": {
+        "startLine": 82,
+        "startChar": 11,
+        "endLine": 82,
+        "endChar": 12
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f0cf3dd2_88fc58ef",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 30
@@ -334,6 +592,30 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e6f6f595_66822271",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Leaving this for now since we may want to expand types in the future.",
+      "parentUuid": "f0cf3dd2_88fc58ef",
+      "range": {
+        "startLine": 86,
+        "startChar": 85,
+        "endLine": 86,
+        "endChar": 89
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -360,6 +642,30 @@
     },
     {
       "key": {
+        "uuid": "c7b508e3_27206403",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "interface names should always match as well on the system; even after going away and coming back",
+      "parentUuid": "a3ae2781_00c0ea8f",
+      "range": {
+        "startLine": 116,
+        "startChar": 50,
+        "endLine": 116,
+        "endChar": 54
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "35bfcab6_b7140d48",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 30
@@ -371,6 +677,30 @@
       "writtenOn": "2020-09-01T14:26:45Z",
       "side": 1,
       "message": "More accurately:\nframeworks/libs/net/common/device/com/android/net/module/util/[someclass].\n\nThe utility class will need to be in the com.android.net.module.util package.",
+      "range": {
+        "startLine": 122,
+        "startChar": 7,
+        "endLine": 122,
+        "endChar": 78
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cd27c2d4_60edd2d0",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Should this be done now or in the future?",
+      "parentUuid": "35bfcab6_b7140d48",
       "range": {
         "startLine": 122,
         "startChar": 7,
@@ -430,6 +760,30 @@
     },
     {
       "key": {
+        "uuid": "23cd3265_d1d8ab47",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8a79b652_cbcb8d68",
+      "range": {
+        "startLine": 157,
+        "startChar": 25,
+        "endLine": 157,
+        "endChar": 50
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a15683a6_9c82d7e7",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 30
@@ -477,6 +831,30 @@
     },
     {
       "key": {
+        "uuid": "0b9d5ff1_210a0d77",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "22f2373a_afc7e2ea",
+      "range": {
+        "startLine": 185,
+        "startChar": 20,
+        "endLine": 185,
+        "endChar": 26
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7af94659_8bf7fbfe",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 30
@@ -497,6 +875,30 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "512761b9_241ed83a",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7af94659_8bf7fbfe",
+      "range": {
+        "startLine": 189,
+        "startChar": 16,
+        "endLine": 189,
+        "endChar": 17
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -523,6 +925,30 @@
     },
     {
       "key": {
+        "uuid": "28e3f3c6_81e63a13",
+        "filename": "packages/Tethering/src/android/net/util/TetheringUtils.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bb74759f_aea2da84",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 24,
+        "endChar": 58
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e46b113e_295d01c3",
         "filename": "packages/Tethering/tests/privileged/Android.bp",
         "patchSetId": 30
@@ -546,6 +972,30 @@
     },
     {
       "key": {
+        "uuid": "79446f4e_402801fc",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 30
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Should be fine to swap out for net-tests-utils, needed for TapPacketReader",
+      "parentUuid": "e46b113e_295d01c3",
+      "range": {
+        "startLine": 49,
+        "startChar": 8,
+        "endLine": 49,
+        "endChar": 39
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5f469e21_1214ea68",
         "filename": "packages/Tethering/tests/privileged/Android.bp",
         "patchSetId": 30
@@ -557,6 +1007,30 @@
       "writtenOn": "2020-09-01T14:26:45Z",
       "side": 1,
       "message": "This library is for CTS tests, it pulls a bunch of weird dependencies; if it\u0027s just for runWithShellPermissionIdentity, maybe avoid including it",
+      "range": {
+        "startLine": 50,
+        "startChar": 8,
+        "endLine": 50,
+        "endChar": 39
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "90b016be_594a9716",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 30
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Also needed for AndroidJUint4 and SmallTest",
+      "parentUuid": "5f469e21_1214ea68",
       "range": {
         "startLine": 50,
         "startChar": 8,
@@ -615,6 +1089,53 @@
     },
     {
       "key": {
+        "uuid": "209a7694_6efef73b",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "removed",
+      "parentUuid": "ed53fa43_d9060cfb",
+      "range": {
+        "startLine": 124,
+        "startChar": 12,
+        "endLine": 124,
+        "endChar": 37
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "64dcecc9_fcd6765c",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "removing the try/catch here causes test failures. Unsure of the exact reason, will look into after addressing other comments. Here\u0027s the error:\nclose failed: EBADF (Bad file descriptor)",
+      "range": {
+        "startLine": 134,
+        "startChar": 16,
+        "endLine": 134,
+        "endChar": 85
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e3756c5f_d2ce16c0",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 30
@@ -635,6 +1156,30 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "39d025de_42d577e6",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e3756c5f_d2ce16c0",
+      "range": {
+        "startLine": 147,
+        "startChar": 8,
+        "endLine": 148,
+        "endChar": 62
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -661,6 +1206,30 @@
     },
     {
       "key": {
+        "uuid": "a1424986_b29b9987",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f17ac4bc_fc20cdff",
+      "range": {
+        "startLine": 151,
+        "startChar": 8,
+        "endLine": 151,
+        "endChar": 38
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "76c98a97_d421f48b",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 30
@@ -681,6 +1250,30 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5de52f19_f881eafa",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "76c98a97_d421f48b",
+      "range": {
+        "startLine": 201,
+        "startChar": 22,
+        "endLine": 201,
+        "endChar": 28
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -731,6 +1324,30 @@
     },
     {
       "key": {
+        "uuid": "7b045bce_650afa35",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "will create a CL on top. Where should these be located to?",
+      "parentUuid": "cfe03906_8c91d505",
+      "range": {
+        "startLine": 188,
+        "startChar": 4,
+        "endLine": 212,
+        "endChar": 5
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "36724613_6633871b",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 30
@@ -754,6 +1371,30 @@
     },
     {
       "key": {
+        "uuid": "0919fc4d_2815dbfe",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36724613_6633871b",
+      "range": {
+        "startLine": 298,
+        "startChar": 8,
+        "endLine": 302,
+        "endChar": 20
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "82048615_8226ad03",
         "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
         "patchSetId": 30
@@ -765,6 +1406,24 @@
       "writtenOn": "2020-09-01T14:26:45Z",
       "side": 1,
       "message": "If you flag off the feature, make sure to include a test that if the flag is off (e.g. if the device uses an older SDK if you use my suggestion) mDadProxy is never created or interacted with",
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc041919_2f743e81",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 1114,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-01T22:38:52Z",
+      "side": 1,
+      "message": "flagging off the feature would mean we need to to do an SDK check on all the verify in this test case as well, right?",
+      "parentUuid": "82048615_8226ad03",
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
