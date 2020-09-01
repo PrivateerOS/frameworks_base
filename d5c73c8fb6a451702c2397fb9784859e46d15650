@@ -2,6 +2,339 @@
   "comments": [
     {
       "key": {
+        "uuid": "64912dc2_205def96",
+        "filename": "packages/Tethering/src/android/net/ip/DadProxy.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "use androidx.annotation.VisibleForTesting",
+      "range": {
+        "startLine": 23,
+        "startChar": 7,
+        "endLine": 23,
+        "endChar": 57
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e32937a_c9d7e989",
+        "filename": "packages/Tethering/src/android/net/ip/DadProxy.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Nit: the codebase does not use multiple declarations in one line: this should be two declarations for consistency",
+      "range": {
+        "startLine": 29,
+        "startChar": 53,
+        "endLine": 29,
+        "endChar": 54
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b596742d_ab1fafea",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 687,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "This code will likely be shipped to all R devices via mainline updates before the end of the year: I think it should be flagged off as it needs sufficient testing before.\n\nI think Tethering does not have the right utils to check experiment flags yet, but for now you could have a primitive flag like:\nif (Build.VERSION.SDK_INT \u003e Build.VERSION_CODES.R || (\"S\".equals(Build.VERSION.CODENAME))\n\nWe can change the condition to use an experiment flag in a later change, to do a gradual rollout to R.",
+      "range": {
+        "startLine": 687,
+        "startChar": 26,
+        "endLine": 687,
+        "endChar": 37
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "53f94f9b_2e8f6e82",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Maybe this doesn\u0027t need to be moved ? It\u0027s only assigned and used in the if statement below and can stay final",
+      "range": {
+        "startLine": 723,
+        "startChar": 8,
+        "endLine": 723,
+        "endChar": 36
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bacc9965_b51d95d5",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Looks like this would NPE if v6only \u003d\u003d null",
+      "range": {
+        "startLine": 763,
+        "startChar": 60,
+        "endLine": 763,
+        "endChar": 85
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "027619df_96cec604",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 765,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Nit: this assumes that startIPv6 was called before (and not stopped), which should be the case since mRaDaemon was checked to be non-null, but since the two variables are decoupled, I think a null check would be safer here (also it would be necessary if mDadProxy constructor is flagged off)",
+      "range": {
+        "startLine": 765,
+        "startChar": 8,
+        "endLine": 765,
+        "endChar": 17
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d4a0291a_0f09f41b",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "There seems to be a few places where the code style does not match the usual style in the repo; you should be able to run the linter with:\n\n`gettop`/prebuilts/checkstyle/checkstyle.py --sha `git show -s --pretty\u003d\u0027%H\u0027`\n\nfrom the frameworks/base directory with the commit (basically just calling checkstyle.py --sha with the commit hash)",
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "63fff304_3d961886",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Unused import ?",
+      "range": {
+        "startLine": 57,
+        "startChar": 33,
+        "endLine": 57,
+        "endChar": 54
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6b29d8db_6f8b3627",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 69,
+        "startChar": 11,
+        "endLine": 69,
+        "endChar": 12
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9be13b12_17539556",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Looks like this could be a local variable ?",
+      "range": {
+        "startLine": 73,
+        "startChar": 4,
+        "endLine": 73,
+        "endChar": 31
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "436c06be_fe4b36cb",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "I\u0027d rather use:\nprivate final InterfaceParams mTetheredIface;\nprivate InterfaceParams mUpstreamIface;\n\nThey have different lifetimes (one is set in the constructor and never changed; the other can be updated), so the fact that mSendIfaceParams can be either is a bit awkward.\n\nYou could then have private methods getListenIface / getSendIface that contain the if (mType \u003d\u003d ...) logic to make createFd and handlePacket simpler.",
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2ad7e327_c9b64068",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 82,
+        "startChar": 11,
+        "endLine": 82,
+        "endChar": 12
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f0cf3dd2_88fc58ef",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Nit: maybe check that the type is one of the two supported ones here",
+      "range": {
+        "startLine": 86,
+        "startChar": 85,
+        "endLine": 86,
+        "endChar": 89
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a3ae2781_00c0ea8f",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Should this check for the interface index instead ? In case the interface is removed / added back",
+      "range": {
+        "startLine": 116,
+        "startChar": 50,
+        "endLine": 116,
+        "endChar": 54
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "35bfcab6_b7140d48",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "More accurately:\nframeworks/libs/net/common/device/com/android/net/module/util/[someclass].\n\nThe utility class will need to be in the com.android.net.module.util package.",
+      "range": {
+        "startLine": 122,
+        "startChar": 7,
+        "endLine": 122,
+        "endChar": 78
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "9e7fd015_9816013b",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 30
@@ -18,6 +351,260 @@
         "startChar": 25,
         "endLine": 157,
         "endChar": 50
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8a79b652_cbcb8d68",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Hmm I think this could be simplified to:\n\nInet6Address.getByAddress(Arrays.copyOfRange(recvbuf, IPV6_DST_ADDR_OFFSET, IPV6_DST_ADDR_OFFSET + IPV6_ADDR_LEN))\n\nand the try/catch, so considering that it\u0027s not *that* common of a pattern, I think it\u0027s fine to keep in this file.",
+      "parentUuid": "9e7fd015_9816013b",
+      "range": {
+        "startLine": 157,
+        "startChar": 25,
+        "endLine": 157,
+        "endChar": 50
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a15683a6_9c82d7e7",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Is creating a socket on each packet not a bit slow ? Could this be added to start / stop ?",
+      "range": {
+        "startLine": 185,
+        "startChar": 20,
+        "endLine": 185,
+        "endChar": 26
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7af94659_8bf7fbfe",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Maybe only if ret \u003c 0 ?",
+      "range": {
+        "startLine": 189,
+        "startChar": 16,
+        "endLine": 189,
+        "endChar": 17
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb74759f_aea2da84",
+        "filename": "packages/Tethering/src/android/net/util/TetheringUtils.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "use androidx.annotation.VisibleForTesting",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 24,
+        "endChar": 58
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e46b113e_295d01c3",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 30
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Why is this one necessary ? This would make TetheringPrivilegedTests run TetheringIntegrationTests as well",
+      "range": {
+        "startLine": 49,
+        "startChar": 8,
+        "endLine": 49,
+        "endChar": 39
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f469e21_1214ea68",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 30
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "This library is for CTS tests, it pulls a bunch of weird dependencies; if it\u0027s just for runWithShellPermissionIdentity, maybe avoid including it",
+      "range": {
+        "startLine": 50,
+        "startChar": 8,
+        "endLine": 50,
+        "endChar": 39
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7c6e1374_f22d9625",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Can you update the comment to say why a Looper is necessary ?",
+      "range": {
+        "startLine": 107,
+        "startChar": 11,
+        "endLine": 107,
+        "endChar": 17
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ed53fa43_d9060cfb",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Why catch the exceptions here ? The method already declares \"throws Exception\"",
+      "range": {
+        "startLine": 124,
+        "startChar": 12,
+        "endLine": 124,
+        "endChar": 37
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e3756c5f_d2ce16c0",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Not necessary if you\u0027re using runWithShellPermissionIdentity below (but probably you should not be using that method considering that it\u0027s in a CTS library).\nIn that case use try / finally to make sure to call dropShellPermissionIdentity.",
+      "range": {
+        "startLine": 147,
+        "startChar": 8,
+        "endLine": 148,
+        "endChar": 62
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f17ac4bc_fc20cdff",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "In general it\u0027s better to specify the permissions (with the varargs argument at the end of this method or in adoptShellPermissionIdentity), because adoptShellPermissionIdentity has some weird behavior otherwise.\nI think it would be MANAGE_TEST_NETWORKS here.",
+      "range": {
+        "startLine": 151,
+        "startChar": 8,
+        "endLine": 151,
+        "endChar": 38
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "76c98a97_d421f48b",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Since this is a test that uses hidden APIs, BitUtils.uint16 would work",
+      "range": {
+        "startLine": 201,
+        "startChar": 22,
+        "endLine": 201,
+        "endChar": 28
       },
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
@@ -42,6 +629,70 @@
         "endLine": 212,
         "endChar": 5
       },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cfe03906_8c91d505",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "I think a CL on top is fine but you should prepare it before submitting this one (so this CL does not get slowed down by review of the other). We\u0027ve observed recently that refactoring the code across utility libraries ends up being much more expensive than we thought, so it should be done early before dependencies make things complicated.",
+      "parentUuid": "97eec03f_e95cff12",
+      "range": {
+        "startLine": 188,
+        "startChar": 4,
+        "endLine": 212,
+        "endChar": 5
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "36724613_6633871b",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "Nit: maybe refactor this into a method since it\u0027s used in all tests",
+      "range": {
+        "startLine": 298,
+        "startChar": 8,
+        "endLine": 302,
+        "endChar": 20
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "82048615_8226ad03",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 1114,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-01T14:26:45Z",
+      "side": 1,
+      "message": "If you flag off the feature, make sure to include a test that if the flag is off (e.g. if the device uses an older SDK if you use my suggestion) mDadProxy is never created or interacted with",
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
