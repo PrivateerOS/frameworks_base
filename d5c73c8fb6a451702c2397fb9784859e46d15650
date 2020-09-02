@@ -214,6 +214,30 @@
     },
     {
       "key": {
+        "uuid": "c8e0a7dd_d42c7d85",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-02T01:52:58Z",
+      "side": 1,
+      "message": "But (old) L.754 is also in the if() statement block, so I think you could still do:\nfinal upstreamIface \u003d v6only.getInterfaceName();\n\non (new) L.721 ?",
+      "parentUuid": "270425c9_7126d608",
+      "range": {
+        "startLine": 723,
+        "startChar": 8,
+        "endLine": 723,
+        "endChar": 36
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bacc9965_b51d95d5",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 30
@@ -282,6 +306,30 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fea0cd3c_38e758dd",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-02T01:52:58Z",
+      "side": 1,
+      "message": "The previous code used:\nupdateIpv6ForwardingRules(mLastIPv6UpstreamIfindex, upstreamIfindex, null);\nwith upstreamIfIndex \u003d\u003d 0 if v6only \u003d\u003d null. updateIpv6ForwardingRules has behavior for upstreamIfIndex \u003d\u003d 0 so I think it should be preserved.\n\nBut now the code is:\nupdateIpv6ForwardingRules(mLastIPv6UpstreamIfindex, upstreamIfaceParams.index, null);\nwith upstreamIfaceParams \u003d\u003d null if v6only \u003d\u003d null, which would NPE",
+      "parentUuid": "e8ad33ae_3653a9fb",
+      "range": {
+        "startLine": 763,
+        "startChar": 60,
+        "endLine": 763,
+        "endChar": 85
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     },
     {
       "key": {
@@ -487,6 +535,30 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1e5b418f_5ffdde9f",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-02T01:52:58Z",
+      "side": 1,
+      "message": "Sorry, I\u0027m not sure I understand what you meant; what I mean is I think you can remove this member and replace it with a local \"FileDescriptor fd \u003d null\" in createFd(), since no other method is reading this member.",
+      "parentUuid": "5cf6657d_188dbea8",
+      "range": {
+        "startLine": 73,
+        "startChar": 4,
+        "endLine": 73,
+        "endChar": 31
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     },
     {
       "key": {
@@ -701,6 +773,30 @@
       "side": 1,
       "message": "Should this be done now or in the future?",
       "parentUuid": "35bfcab6_b7140d48",
+      "range": {
+        "startLine": 122,
+        "startChar": 7,
+        "endLine": 122,
+        "endChar": 78
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e61834a_78ee0fa0",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-02T01:52:58Z",
+      "side": 1,
+      "message": "I think it can be in a followup change so you\u0027re not blocked on review of that change to merge this one, but as noted in the other comment try to create the change before submitting this one, as even small refactorings across libs get exponentially difficult as time passes and CLs are merged",
+      "parentUuid": "cd27c2d4_60edd2d0",
       "range": {
         "startLine": 122,
         "startChar": 7,
@@ -1043,6 +1139,30 @@
     },
     {
       "key": {
+        "uuid": "7949819d_1231afb2",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 30
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-02T01:52:58Z",
+      "side": 1,
+      "message": "You should be able to get them from \"androidx.test.ext.junit\" (I think @SmallTest is not really used anymore although personally I still add it)",
+      "parentUuid": "90b016be_594a9716",
+      "range": {
+        "startLine": 50,
+        "startChar": 8,
+        "endLine": 50,
+        "endChar": 39
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "7c6e1374_f22d9625",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 30
@@ -1348,6 +1468,30 @@
     },
     {
       "key": {
+        "uuid": "3c52691c_305acbea",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-02T01:52:58Z",
+      "side": 1,
+      "message": "You\u0027ll need 2 CLs with the \"topic\" field set to the same string in AOSP, so they\u0027re submitted together:\n - One in this file to remove the util\n - One in frameworks/libs/net to add the utils to: \n    - frameworks/libs/net/common/device/com/android/net/module/util/[someclass] if it can be useful for production code\n    - frameworks/libs/net/common/devicetests/com/android/net/module/util/[someclass] if it\u0027s only useful for test code\n\n(you may have to create the package in both cases)",
+      "parentUuid": "7b045bce_650afa35",
+      "range": {
+        "startLine": 188,
+        "startChar": 4,
+        "endLine": 212,
+        "endChar": 5
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "36724613_6633871b",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 30
@@ -1424,6 +1568,24 @@
       "side": 1,
       "message": "flagging off the feature would mean we need to to do an SDK check on all the verify in this test case as well, right?",
       "parentUuid": "82048615_8226ad03",
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9ce3ddc_fbd6e1e0",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 1114,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-02T01:52:58Z",
+      "side": 1,
+      "message": "Generally we do it like this:\n\n// As a member of the test class\n@Rule\npublic final DevSdkIgnoreRule mIgnoreRule \u003d new DevSdkIgnoreRule();\n\n[...]\n\n@Test\n@IgnoreUpTo(Build.VERSION_CODES.R)\npublic void testDadProxyUpdates() throws Exception { ... }\n\n@Test\n@IgnoreAfter(Build.VERSION_CODES.R)\npublic void testDadProxyUpdates_DisabledUpToR() throws Exception { ... }\n\nso you have two test cases for the two different configs. Our test infra can then run the test suite on different devices.\nSee for example usage in android.net.LinkAddressTest with testFieldCount and testFieldCount_Q",
+      "parentUuid": "cc041919_2f743e81",
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true

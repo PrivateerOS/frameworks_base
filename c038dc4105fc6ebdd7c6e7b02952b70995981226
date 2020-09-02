@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9e343d4a_612e8d45",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 679,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-02T01:52:58Z",
+      "side": 1,
+      "message": "Sorry I missed this previously, could you also add:\n|| \"S\".equals(Build.VERSION.CODENAME) || \"T\".equals(Build.VERSION.CODENAME)\n? For a few months after S is finalized, AOSP will have SDK R but codename T",
+      "range": {
+        "startLine": 679,
+        "startChar": 58,
+        "endLine": 679,
+        "endChar": 95
+      },
+      "revId": "c038dc4105fc6ebdd7c6e7b02952b70995981226",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9b3ac54a_0f31e094",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-02T01:52:58Z",
+      "side": 1,
+      "message": "Nit: long line (see my comment at the top of the file to run the linter, which should help catch such style issues)\nAlso I think you can just \"return Inet6Address.getByAddress\" from inside the try{} and skip the variable",
+      "range": {
+        "startLine": 157,
+        "startChar": 91,
+        "endLine": 157,
+        "endChar": 111
+      },
+      "revId": "c038dc4105fc6ebdd7c6e7b02952b70995981226",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e9482d4e_542eb146",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-02T01:52:58Z",
+      "side": 1,
+      "message": "If using try / finally with dropShellPermissionIdentity, use adoptShellPermissionIdentity like in the last patchset:\n\ninst.getUIAutomation().adoptShellPermissionIdentity();\ntry {\n    final TestNetworkManager tnm \u003d ...\n    return tnm.createTapInterface();\n} finally {\n    inst.getUiAutomation().dropShellPermissionIdentity();\n}\n\nrunWithShellPermissionIdentity does the adopt/drop with try/finally, so here you\u0027re actually dropping the permission twice",
+      "range": {
+        "startLine": 147,
+        "startChar": 12,
+        "endLine": 147,
+        "endChar": 42
+      },
+      "revId": "c038dc4105fc6ebdd7c6e7b02952b70995981226",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "26ce55cf_59ecce5b",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-02T01:52:58Z",
+      "side": 1,
+      "message": "Nit: maybe \"updateSrcMac\" or similar to be easier to follow when reading the test methods",
+      "range": {
+        "startLine": 288,
+        "startChar": 17,
+        "endLine": 288,
+        "endChar": 29
+      },
+      "revId": "c038dc4105fc6ebdd7c6e7b02952b70995981226",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
