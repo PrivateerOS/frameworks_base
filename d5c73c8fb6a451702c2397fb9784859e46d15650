@@ -262,6 +262,30 @@
     },
     {
       "key": {
+        "uuid": "36fd35ce_c9ad07fb",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T22:35:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d6591d5_4bc8ab0c",
+      "range": {
+        "startLine": 723,
+        "startChar": 8,
+        "endLine": 723,
+        "endChar": 36
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bacc9965_b51d95d5",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 30
@@ -381,6 +405,30 @@
     },
     {
       "key": {
+        "uuid": "f327e487_9e9526e3",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T22:35:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f5c3c253_096f25b1",
+      "range": {
+        "startLine": 763,
+        "startChar": 60,
+        "endLine": 763,
+        "endChar": 85
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "027619df_96cec604",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 30
@@ -460,6 +508,24 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be917dad_827fc829",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T22:35:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b473f396_f1c5f479",
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -652,6 +718,30 @@
     },
     {
       "key": {
+        "uuid": "9e035ee6_9da77b40",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T22:35:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8e5ebb12_cf13388e",
+      "range": {
+        "startLine": 73,
+        "startChar": 4,
+        "endLine": 73,
+        "endChar": 31
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "436c06be_fe4b36cb",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 30
@@ -684,6 +774,24 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "053221fc_3ed89c39",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T22:35:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8b4ca2ea_6659a793",
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -828,6 +936,30 @@
     },
     {
       "key": {
+        "uuid": "e5ef4a8a_ad403840",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T22:35:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c7b508e3_27206403",
+      "range": {
+        "startLine": 116,
+        "startChar": 50,
+        "endLine": 116,
+        "endChar": 54
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "35bfcab6_b7140d48",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 30
@@ -896,6 +1028,30 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "21943a3c_ec202bc7",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T22:35:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5e61834a_78ee0fa0",
+      "range": {
+        "startLine": 122,
+        "startChar": 7,
+        "endLine": 122,
+        "endChar": 78
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -1182,6 +1338,30 @@
     },
     {
       "key": {
+        "uuid": "7de379c4_f3b5f329",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 30
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T22:35:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "79446f4e_402801fc",
+      "range": {
+        "startLine": 49,
+        "startChar": 8,
+        "endLine": 49,
+        "endChar": 39
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5f469e21_1214ea68",
         "filename": "packages/Tethering/tests/privileged/Android.bp",
         "patchSetId": 30
@@ -1253,6 +1433,30 @@
     },
     {
       "key": {
+        "uuid": "ea759376_37c0eaa7",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 30
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T22:35:53Z",
+      "side": 1,
+      "message": "I can use \"androidx.test.rules\"",
+      "parentUuid": "7949819d_1231afb2",
+      "range": {
+        "startLine": 50,
+        "startChar": 8,
+        "endLine": 50,
+        "endChar": 39
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7c6e1374_f22d9625",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 30
@@ -1320,6 +1524,30 @@
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f5a265ea_eb276666",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T22:35:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "209a7694_6efef73b",
+      "range": {
+        "startLine": 124,
+        "startChar": 12,
+        "endLine": 124,
+        "endChar": 37
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
