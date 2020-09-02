@@ -3085,6 +3085,13 @@ class AlarmManagerService extends SystemService {
                 mPendingBackgroundAlarms.removeAt(i);
             }
         }
+        for (int i = mPendingNonWakeupAlarms.size() - 1; i >= 0; i--) {
+            final Alarm alarm = mPendingNonWakeupAlarms.get(i);
+            if (alarm.matches(operation, directReceiver)) {
+                mPendingNonWakeupAlarms.remove(i);
+                decrementAlarmCount(alarm.uid, 1);
+            }
+        }
         if (didRemove) {
             if (DEBUG_BATCH) {
                 Slog.v(TAG, "remove(operation) changed bounds; rebatching");
