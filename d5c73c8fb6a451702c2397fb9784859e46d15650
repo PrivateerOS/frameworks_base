@@ -238,6 +238,30 @@
     },
     {
       "key": {
+        "uuid": "8d6591d5_4bc8ab0c",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T04:03:45Z",
+      "side": 1,
+      "message": "That\u0027s what I had awhile back. This was changed based on comments from Lorenzo. the upstreamIface can be null when passed into setUpstreamIface() if v6Only is lost on upstream. This will handle removing the upstream iface correctly.",
+      "parentUuid": "c8e0a7dd_d42c7d85",
+      "range": {
+        "startLine": 723,
+        "startChar": 8,
+        "endLine": 723,
+        "endChar": 36
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bacc9965_b51d95d5",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 30
@@ -333,6 +357,30 @@
     },
     {
       "key": {
+        "uuid": "f5c3c253_096f25b1",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T04:03:45Z",
+      "side": 1,
+      "message": "Also updated in a previous CL based on Lorenzo\u0027s comments. I believe the logic was that since we track upstreamIfaceParams we shouldn\u0027t track index as well.\n\nThe NPE is a valid concern though. The index can be added back to take care of it. I don\u0027t see any other way around it right now.",
+      "parentUuid": "fea0cd3c_38e758dd",
+      "range": {
+        "startLine": 763,
+        "startChar": 60,
+        "endLine": 763,
+        "endChar": 85
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "027619df_96cec604",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 30
@@ -391,6 +439,24 @@
       "writtenOn": "2020-09-01T14:26:45Z",
       "side": 1,
       "message": "There seems to be a few places where the code style does not match the usual style in the repo; you should be able to run the linter with:\n\n`gettop`/prebuilts/checkstyle/checkstyle.py --sha `git show -s --pretty\u003d\u0027%H\u0027`\n\nfrom the frameworks/base directory with the commit (basically just calling checkstyle.py --sha with the commit hash)",
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b473f396_f1c5f479",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T04:03:45Z",
+      "side": 1,
+      "message": "nice, was unaware of this. will run it as well",
+      "parentUuid": "d4a0291a_0f09f41b",
       "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -550,6 +616,30 @@
       "side": 1,
       "message": "Sorry, I\u0027m not sure I understand what you meant; what I mean is I think you can remove this member and replace it with a local \"FileDescriptor fd \u003d null\" in createFd(), since no other method is reading this member.",
       "parentUuid": "5cf6657d_188dbea8",
+      "range": {
+        "startLine": 73,
+        "startChar": 4,
+        "endLine": 73,
+        "endChar": 31
+      },
+      "revId": "d5c73c8fb6a451702c2397fb9784859e46d15650",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e5ebb12_cf13388e",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-02T04:03:45Z",
+      "side": 1,
+      "message": "FdEventsReader is the extension of PacketReader. I can\u0027t define it in createFd(), it will throw errors because a parent class already has it defined as a private var.",
+      "parentUuid": "1e5b418f_5ffdde9f",
       "range": {
         "startLine": 73,
         "startChar": 4,
