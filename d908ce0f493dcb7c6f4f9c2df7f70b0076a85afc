@@ -16,6 +16,23 @@
       "revId": "d908ce0f493dcb7c6f4f9c2df7f70b0076a85afc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "696401f1_2cd8c3aa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1352498
+      },
+      "writtenOn": "2020-09-07T12:51:20Z",
+      "side": 1,
+      "message": "Hi Denis,\n\nThe updated CL is breaking the target cf_x86_phone-userdebug. Error message pasted below\n\n---\n\"out/soong/.intermediates/frameworks/base/services/core/services.core.unboosted/android_common/javac/srcjars\"\nout/soong/.intermediates/frameworks/base/services/core/services.core.unboosted/android_common/javac/srcjars/frameworks/base/services/core/java/com/android/server/NetworkManagementService.java:2212: error: cannot find symbol\n        mStatsFactory.removeUidsLocked(uids);\n        ^\n  symbol:   variable mStatsFactory\n  location: class NetworkManagementService\n1 error\n\n---",
+      "revId": "d908ce0f493dcb7c6f4f9c2df7f70b0076a85afc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
