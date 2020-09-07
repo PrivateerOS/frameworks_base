@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "179f76b9_5302fdab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1352498
+      },
+      "writtenOn": "2020-09-07T03:21:34Z",
+      "side": 1,
+      "message": "Hi Junyu/Lorenzo,\n\nMTK has uploaded another patchset(#4). Please help to review and let MTK know what should they do next.\nThanks",
+      "revId": "d908ce0f493dcb7c6f4f9c2df7f70b0076a85afc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
