@@ -360,6 +360,8 @@ applications that come with the platform
         <permission name="android.permission.MODIFY_DEFAULT_AUDIO_EFFECTS"/>
         <!-- Permissions required for GTS test - GtsDialerAudioTestCases -->
         <permission name="android.permission.CAPTURE_AUDIO_OUTPUT" />
+        <!-- Permissions required for CTS test - DisplayTest -->
+        <permission name="android.permission.OVERRIDE_DISPLAY_MODE_REQUESTS" />
     </privapp-permissions>
 
     <privapp-permissions package="com.android.statementservice">
