@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2e36a3b9_6986efc5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2020-09-08T23:39:09Z",
+      "side": 1,
+      "message": "There\u0027s a merge conflict; will need to cherry-pick it.",
+      "revId": "c14af3d91a3676d5f47ea420c96084e7b1417667",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
