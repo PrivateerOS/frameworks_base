@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "67f30bc3_649ca1f7",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-08T02:59:12Z",
+      "side": 1,
+      "message": "Return inside the try should have the same behavior as what you have here, since finally gets run after the return before control goes back to the caller; the spec for finally is hard to read but see the explicit note at the end of https://docs.oracle.com/javase/specs/jls/se8/html/jls-14.html#jls-14.17",
+      "parentUuid": "7d3626a9_981d07ac",
+      "range": {
+        "startLine": 147,
+        "startChar": 12,
+        "endLine": 147,
+        "endChar": 42
+      },
+      "revId": "c038dc4105fc6ebdd7c6e7b02952b70995981226",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "26ce55cf_59ecce5b",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 31

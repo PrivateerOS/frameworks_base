@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c554377d_7e03c33a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 34
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-08T02:59:12Z",
+      "side": 1,
+      "message": "Generally looks good to me, especially considering the number of iterations this went through already.\nOver to Lorenzo to do final reviews.",
+      "revId": "9e6a173cd19d962b4c2b0463e527b01fb25b862e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "48d7075c_735b3eb6",
+        "filename": "packages/Tethering/tests/integration/Android.bp",
+        "patchSetId": 34
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-08T02:59:12Z",
+      "side": 1,
+      "message": "Not necessary anymore I think ?",
+      "range": {
+        "startLine": 48,
+        "startChar": 17,
+        "endLine": 48,
+        "endChar": 72
+      },
+      "revId": "9e6a173cd19d962b4c2b0463e527b01fb25b862e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d12132ba_e54e22d2",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 1178,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-08T02:59:12Z",
+      "side": 1,
+      "message": "Also consider:\nverify(mDependencies, never()).getDadProxy(any(), any());",
+      "range": {
+        "startLine": 1178,
+        "startChar": 4,
+        "endLine": 1178,
+        "endChar": 5
+      },
+      "revId": "9e6a173cd19d962b4c2b0463e527b01fb25b862e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
