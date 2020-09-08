@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7107509a_38bc6f87",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-09-08T19:39:10Z",
+      "side": 1,
+      "message": "The truncation length must be 96 bits; or...\n\nThe only valid trunction length is 96 bits.",
+      "range": {
+        "startLine": 134,
+        "startChar": 10,
+        "endLine": 134,
+        "endChar": 17
+      },
+      "revId": "ec91f05ecae546b53556fe35be5ceb7c1ffeac7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93928175_c4c09881",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-09-08T19:39:10Z",
+      "side": 1,
+      "message": "can this be constructed in loadOptionalAlgos() (renamed to loadAlgos()) so that it\u0027s only done once?",
+      "range": {
+        "startLine": 311,
+        "startChar": 0,
+        "endLine": 315,
+        "endChar": 9
+      },
+      "revId": "ec91f05ecae546b53556fe35be5ceb7c1ffeac7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "29bbd9b6_4020fb15",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-09-08T19:39:10Z",
+      "side": 1,
+      "message": "rather than constructing an intermediate set, why not just check the FIRST_SDK_INT when each algorithm is loaded from the resource?\n\n\nThe order of operations can be:\n\n1) build static map\n2) build required set based on map + first_sdk\n3) pull resources\n4) check resources against static map and add to required set.\n\nSet.add() returns boolean false if it\u0027s already present, so if the required algos are loaded, then just calling #add() automatically also checks for dupes. :-)",
+      "range": {
+        "startLine": 326,
+        "startChar": 0,
+        "endLine": 331,
+        "endChar": 9
+      },
+      "revId": "ec91f05ecae546b53556fe35be5ceb7c1ffeac7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
