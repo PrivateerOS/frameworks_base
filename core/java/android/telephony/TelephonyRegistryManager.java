@@ -689,14 +689,13 @@ public class TelephonyRegistryManager {
     }
 
     /**
-     * Notify {@link android.telephony.CellLocation} changed.
+     * Notify {@link android.telephony.CellIdentify} changed.
      *
-     * <p>To be compatible with {@link TelephonyRegistry}, use {@link CellIdentity} which is
-     * parcelable, and convert to CellLocation in client code.
+     * @param subId for which cellIdentify changed.
      */
-    public void notifyCellLocation(int subId, @NonNull CellIdentity cellLocation) {
+    public void notifyCellIdentify(int subId, @NonNull CellIdentity cellIdentify) {
         try {
-            sRegistry.notifyCellLocationForSubscriber(subId, cellLocation);
+            sRegistry.notifyCellIdentifyForSubscriber(subId, cellIdentify);
         } catch (RemoteException ex) {
             // system process is dead
         }

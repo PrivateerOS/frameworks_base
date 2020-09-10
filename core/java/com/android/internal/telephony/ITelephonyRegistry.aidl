@@ -68,9 +68,8 @@ interface ITelephonyRegistry {
             int phoneId, int subId, int apnType, in PreciseDataConnectionState preciseState);
     @UnsupportedAppUsage
     void notifyDataConnectionFailed(String apnType);
-    // Uses CellIdentity which is Parcelable here; will convert to CellLocation in client.
-    void notifyCellLocation(in CellIdentity cellLocation);
-    void notifyCellLocationForSubscriber(in int subId, in CellIdentity cellLocation);
+    void notifyCellIdentity(in CellIdentity cellIdentity);
+    void notifyCellIdentityForSubscriber(in int subId, in CellIdentity cellIdentity);
     @UnsupportedAppUsage
     void notifyCellInfo(in List<CellInfo> cellInfo);
     void notifyPreciseCallState(int phoneId, int subId, int ringingCallState,

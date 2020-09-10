@@ -39,8 +39,7 @@ oneway interface IPhoneStateListener {
     void onMessageWaitingIndicatorChanged(boolean mwi);
     void onCallForwardingIndicatorChanged(boolean cfi);
 
-    // Uses CellIdentity which is Parcelable here; will convert to CellLocation in client.
-    void onCellLocationChanged(in CellIdentity location);
+    void onCellIdentityChanged(in CellIdentity cellIdentify);
     void onCallStateChanged(int state, String incomingNumber);
     void onDataConnectionStateChanged(int state, int networkType);
     void onDataActivity(int direction);
