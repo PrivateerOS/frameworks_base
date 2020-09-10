@@ -1166,7 +1166,7 @@ public class PhoneStateListener {
                     () -> mExecutor.execute(() -> psl.onCallForwardingIndicatorChanged(cfi)));
         }
 
-        public void onCellLocationChanged(CellIdentity cellIdentity) {
+        public void onCellIdentityChanged(CellIdentity cellIdentity) {
             // There is no system/public API to create an CellIdentity in system server,
             // so the server pass a null to indicate an empty initial location.
             CellLocation location =
