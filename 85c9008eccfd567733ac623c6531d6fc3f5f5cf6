@@ -16,6 +16,23 @@
       "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d928aeac_dba50d8f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 36
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-09-10T05:24:24Z",
+      "side": 1,
+      "message": "This failed with:\n\norg.mockito.exceptions.verification.VerificationInOrderFailure: \nNo interactions wanted here:\n-\u003e at android.net.ip.IpServerTest.testDadProxyUpdates_DisabledUpToR(IpServerTest.java:1176)\nBut found this interaction on mock \u0027mDadProxy\u0027:\n-\u003e at android.net.ip.DadProxy.setUpstreamIface(Unknown Source:34)\n\tat android.net.ip.IpServerTest.testDadProxyUpdates_DisabledUpToR(IpServerTest.java:1176)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:50)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:52)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.internal.runners.statements.FailOnTimeout$CallableStatement.call(FailOnTimeout.java:148)\n\tat org.junit.internal.runners.statements.FailOnTimeout$CallableStatement.call(FailOnTimeout.java:142)\n\tat java.util.concurrent.FutureTask.run(FutureTask.java:266)\n\tat java.lang.Thread.run(Thread.java:922)",
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
