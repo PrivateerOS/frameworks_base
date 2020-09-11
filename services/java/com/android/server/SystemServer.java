@@ -413,6 +413,9 @@ public final class SystemServer {
         new Thread(() -> {
             boolean enabled = false;
             while (true) {
+                // Do a manual GC to clean up file descriptors that are hanging around as garbage.
+                System.gc();
+
                 int maxFd = getMaxFd();
                 if (maxFd > enableThreshold && !enabled) {
                     System.loadLibrary("fdtrack");
