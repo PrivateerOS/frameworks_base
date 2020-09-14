@@ -36,6 +36,29 @@
     },
     {
       "key": {
+        "uuid": "1b571ab9_4a4f9b51",
+        "filename": "packages/Tethering/AndroidManifestBase.xml",
+        "patchSetId": 36
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-14T08:35:33Z",
+      "side": 1,
+      "message": "Actually I tried locally but could build and test without this. Can it be removed ?",
+      "range": {
+        "startLine": 25,
+        "startChar": 8,
+        "endLine": 25,
+        "endChar": 37
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "55b6bbd0_3db27a60",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 36
@@ -52,6 +75,99 @@
         "startChar": 8,
         "endLine": 692,
         "endChar": 9
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "44e8f341_355453c6",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 692,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-14T08:35:33Z",
+      "side": 1,
+      "message": "When presubmit tests were run, AOSP was full Q SDK + some bits of R and S. The DevSdkIgnoreRule util would consider this \"Q+\" so \"after Q\", but not \"after R\". This causes the \"DisabledUpToR\" test to still be run on AOSP devices.\nAOSP was fast-forwarded to \"full R SDK + some bits of S\" now, so the test show now correctly be skipped (restarting Treehugger to verify).\n\nFiled b/168437690 on me to take care of that for the utils.",
+      "parentUuid": "55b6bbd0_3db27a60",
+      "range": {
+        "startLine": 688,
+        "startChar": 8,
+        "endLine": 692,
+        "endChar": 9
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "355830dd_9cbc90ce",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-14T08:35:33Z",
+      "side": 1,
+      "message": "Can this be null ? A null check would be safer",
+      "range": {
+        "startLine": 171,
+        "startChar": 50,
+        "endLine": 171,
+        "endChar": 66
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ac0e9a79_b6435d18",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 36
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-14T08:35:33Z",
+      "side": 1,
+      "message": "Nit: \"Privileged\" to match the build rule below",
+      "range": {
+        "startLine": 18,
+        "startChar": 20,
+        "endLine": 18,
+        "endChar": 29
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85d080b9_1ebacfea",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-14T08:35:33Z",
+      "side": 1,
+      "message": "Nit: private ?",
+      "range": {
+        "startLine": 174,
+        "startChar": 4,
+        "endLine": 174,
+        "endChar": 10
       },
       "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",

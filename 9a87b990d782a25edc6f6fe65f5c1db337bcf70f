@@ -48,6 +48,53 @@
     },
     {
       "key": {
+        "uuid": "514e7f94_dee2925e",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 35
+      },
+      "lineNbr": 759,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-14T08:35:33Z",
+      "side": 1,
+      "message": "(that\u0027s the race I was talking about in the last meeting when I mentioned I found one and would comment)",
+      "parentUuid": "3ae02551_69a93db0",
+      "range": {
+        "startLine": 759,
+        "startChar": 76,
+        "endLine": 759,
+        "endChar": 77
+      },
+      "revId": "9a87b990d782a25edc6f6fe65f5c1db337bcf70f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "336901f7_c38b488e",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 35
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-14T08:35:33Z",
+      "side": 1,
+      "message": "Nit: Unused ?",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 57,
+        "endChar": 46
+      },
+      "revId": "9a87b990d782a25edc6f6fe65f5c1db337bcf70f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "095ffcdd_273127c2",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 35
@@ -197,6 +244,30 @@
       "writtenOn": "2020-09-10T03:56:54Z",
       "side": 1,
       "message": "Not for this CL, but is this necessary? It means that the tests should be installed in priv-app/ . I\u0027m not sure that makes sense.",
+      "range": {
+        "startLine": 19,
+        "startChar": 4,
+        "endLine": 19,
+        "endChar": 21
+      },
+      "revId": "9a87b990d782a25edc6f6fe65f5c1db337bcf70f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a8d12907_5ef5b499",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 35
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-14T08:35:33Z",
+      "side": 1,
+      "message": "Agreed this should be removed, and should not change the outcome of the test.\nAs long as the build rule is never used in PRODUCT_PACKAGES, I think this won\u0027t change anything though.",
+      "parentUuid": "0fe9387b_72ba5e35",
       "range": {
         "startLine": 19,
         "startChar": 4,
