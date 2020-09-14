@@ -59,6 +59,30 @@
     },
     {
       "key": {
+        "uuid": "975c58d7_fd292096",
+        "filename": "packages/Tethering/AndroidManifestBase.xml",
+        "patchSetId": 36
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-14T18:03:54Z",
+      "side": 1,
+      "message": "Works after removing now",
+      "parentUuid": "1b571ab9_4a4f9b51",
+      "range": {
+        "startLine": 25,
+        "startChar": 8,
+        "endLine": 25,
+        "endChar": 37
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "55b6bbd0_3db27a60",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 36
@@ -106,6 +130,30 @@
     },
     {
       "key": {
+        "uuid": "62378a51_16dca777",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 692,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-14T18:03:54Z",
+      "side": 1,
+      "message": "awesome, looks like this worked",
+      "parentUuid": "44e8f341_355453c6",
+      "range": {
+        "startLine": 688,
+        "startChar": 8,
+        "endLine": 692,
+        "endChar": 9
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "355830dd_9cbc90ce",
         "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
         "patchSetId": 36
@@ -126,6 +174,30 @@
       "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e97fb40_3fa1066c",
+        "filename": "packages/Tethering/src/android/net/ip/NeighborPacketForwarder.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-14T18:03:54Z",
+      "side": 1,
+      "message": "Technically if upstream is down I think this can be null, will add check",
+      "parentUuid": "355830dd_9cbc90ce",
+      "range": {
+        "startLine": 171,
+        "startChar": 50,
+        "endLine": 171,
+        "endChar": 66
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -152,6 +224,30 @@
     },
     {
       "key": {
+        "uuid": "fe3d5395_9ede24bd",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 36
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-14T18:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ac0e9a79_b6435d18",
+      "range": {
+        "startLine": 18,
+        "startChar": 20,
+        "endLine": 18,
+        "endChar": 29
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "85d080b9_1ebacfea",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 36
@@ -175,6 +271,30 @@
     },
     {
       "key": {
+        "uuid": "69e98cfa_c0e8c14d",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-14T18:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "85d080b9_1ebacfea",
+      "range": {
+        "startLine": 174,
+        "startChar": 4,
+        "endLine": 174,
+        "endChar": 10
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "818e6258_44ead430",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 36
@@ -186,6 +306,30 @@
       "writtenOn": "2020-09-14T09:55:26Z",
       "side": 1,
       "message": "Actually this fails locally for me on AOSP and GMS builds, does it pass on your side ?\n\nNote that the treehugger test infra won\u0027t run this test because the new TetheringPrivilegedTests is not part of TEST_MAPPING here",
+      "range": {
+        "startLine": 292,
+        "startChar": 8,
+        "endLine": 292,
+        "endChar": 61
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce238b52_6cbea726",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-14T18:03:54Z",
+      "side": 1,
+      "message": "This and the test below both pass for me. It was failing last week, I had to uninstall the previous privileged test. It\u0027s been working fine since then though.",
+      "parentUuid": "818e6258_44ead430",
       "range": {
         "startLine": 292,
         "startChar": 8,
