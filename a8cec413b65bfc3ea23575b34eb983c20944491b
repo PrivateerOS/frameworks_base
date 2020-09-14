@@ -1,0 +1,166 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004922527",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1426191?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c5869a42_3973823f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-09-14T16:01:52Z",
+      "side": 1,
+      "message": "Change must include a \"Tag:\" stanza. Valid tags are #compatibility #stability #security #feature #gd-refactor #refactor",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 0
+      },
+      "revId": "a8cec413b65bfc3ea23575b34eb983c20944491b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004922527",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1426191?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f19633a2_c6f9c611",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-09-14T16:01:52Z",
+      "side": 1,
+      "message": "\"none\" is not a valid test stanza. Expected one of: atest (--host) \u003ctest\u003e OR gd/cert/run (--host) (\u003cfilter\u003e) OR gd/fuzz/run (--host) \u003ctest\u003e",
+      "range": {
+        "startLine": 11,
+        "startChar": 5,
+        "endLine": 11,
+        "endChar": 10
+      },
+      "revId": "a8cec413b65bfc3ea23575b34eb983c20944491b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004922522",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1426191?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "eb96ac41_74d6873a",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2473,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-09-14T16:01:52Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027on-path attacker\u0027; see https://source.android.com/setup/contribute/respectful-code for more details.",
+      "range": {
+        "startLine": 2473,
+        "startChar": 14,
+        "endLine": 2473,
+        "endChar": 18
+      },
+      "revId": "a8cec413b65bfc3ea23575b34eb983c20944491b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004922522",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1426191?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "820e0762_6377ade5",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2649,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-09-14T16:01:52Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027on-path attacker\u0027; see https://source.android.com/setup/contribute/respectful-code for more details.",
+      "range": {
+        "startLine": 2649,
+        "startChar": 14,
+        "endLine": 2649,
+        "endChar": 18
+      },
+      "revId": "a8cec413b65bfc3ea23575b34eb983c20944491b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004922522",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1426191?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "daf484b5_866b3a81",
+        "filename": "core/java/android/bluetooth/BluetoothServerSocket.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-09-14T16:01:52Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027on-path attacker\u0027; see https://source.android.com/setup/contribute/respectful-code for more details.",
+      "range": {
+        "startLine": 113,
+        "startChar": 14,
+        "endLine": 113,
+        "endChar": 18
+      },
+      "revId": "a8cec413b65bfc3ea23575b34eb983c20944491b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004922522",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1426191?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f78ee10a_c644a7f5",
+        "filename": "core/java/android/bluetooth/BluetoothSocket.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-09-14T16:01:52Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027on-path attacker\u0027; see https://source.android.com/setup/contribute/respectful-code for more details.",
+      "range": {
+        "startLine": 196,
+        "startChar": 14,
+        "endLine": 196,
+        "endChar": 18
+      },
+      "revId": "a8cec413b65bfc3ea23575b34eb983c20944491b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
