@@ -172,6 +172,52 @@
       "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "818e6258_44ead430",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-14T09:55:26Z",
+      "side": 1,
+      "message": "Actually this fails locally for me on AOSP and GMS builds, does it pass on your side ?\n\nNote that the treehugger test infra won\u0027t run this test because the new TetheringPrivilegedTests is not part of TEST_MAPPING here",
+      "range": {
+        "startLine": 292,
+        "startChar": 8,
+        "endLine": 292,
+        "endChar": 61
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "479346da_76de8f19",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-14T09:55:26Z",
+      "side": 1,
+      "message": "This also fails locally for me",
+      "range": {
+        "startLine": 314,
+        "startChar": 8,
+        "endLine": 314,
+        "endChar": 61
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
