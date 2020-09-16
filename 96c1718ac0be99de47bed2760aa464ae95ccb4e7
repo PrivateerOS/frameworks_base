@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "74f98549_806964ee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 38
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-16T06:18:30Z",
+      "side": 1,
+      "message": "FYI tests passed when triggered manually on both device-specific and AOSP branches.\nI did get one flake out of 40 runs:\n\njava.lang.AssertionError\n\tat org.junit.Assert.fail(Assert.java:86)\n\tat org.junit.Assert.assertTrue(Assert.java:41)\n\tat org.junit.Assert.assertTrue(Assert.java:52)\n\tat android.net.ip.DadProxyTest.testNsForwardingTetherToUpstream(DadProxyTest.java:314)\n\n(so testNsForwardingTetherToUpstream did not see the packet come back)\n\nThe device logcat during the test does not give much info on what went wrong though - maybe it could be reproduced with a bunch of local runs.\nNot blocking for this change I think.",
+      "revId": "96c1718ac0be99de47bed2760aa464ae95ccb4e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
