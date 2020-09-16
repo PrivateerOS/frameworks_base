@@ -342,6 +342,30 @@
     },
     {
       "key": {
+        "uuid": "bf214473_b9ea82d4",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 36
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-16T00:59:07Z",
+      "side": 1,
+      "message": "Our test infra was OK with it in AOSP so I think that\u0027s fine, but it failed in internal/master: the Android.bp should say \"device-tests\" instead of \"general-tests\" as I noted there",
+      "parentUuid": "ce238b52_6cbea726",
+      "range": {
+        "startLine": 292,
+        "startChar": 8,
+        "endLine": 292,
+        "endChar": 61
+      },
+      "revId": "85c9008eccfd567733ac623c6531d6fc3f5f5cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "479346da_76de8f19",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 36

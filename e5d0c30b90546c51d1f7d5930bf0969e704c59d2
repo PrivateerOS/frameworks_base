@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1c9a8d63_3211d5e6",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 37
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-16T00:59:07Z",
+      "side": 1,
+      "message": "Can you change this to device-tests ?\ngeneral-tests will fail to run on device-specific branches, because the networkstack certificate would still be the AOSP key instead of the key for that device.",
+      "range": {
+        "startLine": 44,
+        "startChar": 9,
+        "endLine": 44,
+        "endChar": 22
+      },
+      "revId": "e5d0c30b90546c51d1f7d5930bf0969e704c59d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
