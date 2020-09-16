@@ -34,6 +34,24 @@
       "revId": "96c1718ac0be99de47bed2760aa464ae95ccb4e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a6f327d0_9f8033d4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 38
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-16T07:25:19Z",
+      "side": 1,
+      "message": "Yes I think that would avoid doing more back-and-forth, but whichever you prefer: we can do another round of reviews too.\nNote this is pending on Qualcomm-Review now.",
+      "parentUuid": "6071e429_cd1f598d",
+      "revId": "96c1718ac0be99de47bed2760aa464ae95ccb4e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
