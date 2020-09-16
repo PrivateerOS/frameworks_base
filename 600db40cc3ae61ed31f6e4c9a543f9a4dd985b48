@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "991b439b_871a235a",
+        "filename": "telephony/java/android/telephony/ims/aidl/IImsRcsController.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-09-16T17:15:18Z",
+      "side": 1,
+      "message": "why is one called listener and the other one callback?",
+      "range": {
+        "startLine": 56,
+        "startChar": 27,
+        "endLine": 56,
+        "endChar": 35
+      },
+      "revId": "600db40cc3ae61ed31f6e4c9a543f9a4dd985b48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
