@@ -16,6 +16,24 @@
       "revId": "96c1718ac0be99de47bed2760aa464ae95ccb4e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6071e429_cd1f598d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 38
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-16T06:23:27Z",
+      "side": 1,
+      "message": "Alright. I have the other changes ready, should that be on a separate CL?",
+      "parentUuid": "74f98549_806964ee",
+      "revId": "96c1718ac0be99de47bed2760aa464ae95ccb4e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
