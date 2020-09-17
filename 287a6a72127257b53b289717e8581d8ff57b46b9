@@ -22,6 +22,30 @@
       "revId": "287a6a72127257b53b289717e8581d8ff57b46b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "05b27ebd_d29ad9af",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2020-09-17T15:43:25Z",
+      "side": 1,
+      "message": "If the value of CONNECTIVITY_RELEASE_PENDING_INTENT_DELAY_MS should be the same to all the userIds, then there is no need to keep it in Settings.Secure and you can move it to Settings.Global.",
+      "parentUuid": "8ab55509_0f8106b4",
+      "range": {
+        "startLine": 1000,
+        "startChar": 39,
+        "endLine": 1000,
+        "endChar": 54
+      },
+      "revId": "287a6a72127257b53b289717e8581d8ff57b46b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
