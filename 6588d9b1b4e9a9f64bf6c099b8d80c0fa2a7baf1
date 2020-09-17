@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d6eb4601_0f8ab6fb",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 42
+      },
+      "lineNbr": 1187,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-17T05:39:21Z",
+      "side": 1,
+      "message": "You could move the verifyNoMoreInteractionsfrom L.1177 to inside the else here, although that\u0027s not very important considering that getDadProxy is guaranteed not to be called at all.",
+      "range": {
+        "startLine": 1187,
+        "startChar": 8,
+        "endLine": 1187,
+        "endChar": 9
+      },
+      "revId": "6588d9b1b4e9a9f64bf6c099b8d80c0fa2a7baf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
