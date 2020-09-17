@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a2a7673d_1c566c28",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 40
+      },
+      "lineNbr": 730,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-17T01:10:04Z",
+      "side": 1,
+      "message": "Nit: \"upstream\" ? Does not need to be in this patch",
+      "range": {
+        "startLine": 730,
+        "startChar": 12,
+        "endLine": 730,
+        "endChar": 19
+      },
+      "revId": "13f2dcc4a756cbe7e0104dc9aa2beab511c1c4e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e8de6cb_ebc164a4",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 40
+      },
+      "lineNbr": 767,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-17T01:10:04Z",
+      "side": 1,
+      "message": "This should probably be removed\nDoesn\u0027t need to be in this change though",
+      "range": {
+        "startLine": 767,
+        "startChar": 12,
+        "endLine": 767,
+        "endChar": 44
+      },
+      "revId": "13f2dcc4a756cbe7e0104dc9aa2beab511c1c4e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
