@@ -19,6 +19,23 @@
     },
     {
       "key": {
+        "uuid": "1ccb19a5_96f7ab73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 40
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-17T03:48:42Z",
+      "side": 1,
+      "message": "Also the errorprone checker is not happy:\n\nframeworks/base/packages/Tethering/src/android/net/ip/IpServer.java:767: error: [SelfAssignment] Variable assigned to itself\n            upstreaIfIndex \u003d upstreaIfIndex;",
+      "revId": "13f2dcc4a756cbe7e0104dc9aa2beab511c1c4e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a2a7673d_1c566c28",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 40
