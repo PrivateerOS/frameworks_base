@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8ab55509_0f8106b4",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-09-17T14:39:08Z",
+      "side": 1,
+      "message": "Using Settings.Secure just seems to be incorrect here. Is there an easy way to move this to Settings.Global?",
+      "range": {
+        "startLine": 1000,
+        "startChar": 39,
+        "endLine": 1000,
+        "endChar": 54
+      },
+      "revId": "287a6a72127257b53b289717e8581d8ff57b46b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
