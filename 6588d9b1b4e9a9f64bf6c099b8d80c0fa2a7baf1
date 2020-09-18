@@ -19,6 +19,23 @@
     },
     {
       "key": {
+        "uuid": "6523f224_0f64282e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 42
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-18T11:36:47Z",
+      "side": 1,
+      "message": "Re-kicking TH: previous failure was due to a problem with our tests",
+      "revId": "6588d9b1b4e9a9f64bf6c099b8d80c0fa2a7baf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c75301e5_7851d5de",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 42
