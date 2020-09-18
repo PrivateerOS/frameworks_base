@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "16597df9_78d9d28e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-09-18T01:01:51Z",
+      "side": 1,
+      "message": "I\u0027d prefer we don\u0027t submit this until we have an answer to the question I asked inline, otherwise no strong objection as it should be exactly the same.\n\nI kind of fail to understand why this is necessary in this case though.\n- getInt(ContentResolver) will simply take the user ID from the content resolver, which means this is exactly the same in practice. Do we have plans to change the implementation of getInt(ContentResolver) ?\n- The context here is always that of the system server (and therefore user 0 if I\u0027m not mistaken, can the system server run as anything else, maybe on headless-system user devices ?), so this is never supposed to make a difference.\nIs this simply to keep to a rule where we would prefer the system server always calls the forUser version ?\n",
+      "revId": "287a6a72127257b53b289717e8581d8ff57b46b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8ab55509_0f8106b4",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
@@ -46,6 +63,29 @@
       "revId": "287a6a72127257b53b289717e8581d8ff57b46b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb8adc55_a2e90741",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-09-18T01:01:51Z",
+      "side": 1,
+      "message": "This method is hidden and we\u0027re working to move this code to Mainline in the next few weeks. I would prefer we don\u0027t submit this until we have at least a plan. Will we expose this method or is there already a different plan to make this possible for Mainline modules running in the system server ?",
+      "range": {
+        "startLine": 1000,
+        "startChar": 55,
+        "endLine": 1000,
+        "endChar": 68
+      },
+      "revId": "287a6a72127257b53b289717e8581d8ff57b46b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
