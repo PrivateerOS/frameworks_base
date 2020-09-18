@@ -86,6 +86,30 @@
       "revId": "287a6a72127257b53b289717e8581d8ff57b46b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "90eced92_3e1bd97c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2020-09-18T21:04:45Z",
+      "side": 1,
+      "message": "One way to fix is to move CONNECTIVITY_RELEASE_PENDING_INTENT_DELAY_MS from a Settings.Secure to Settings.Global. It seems that this settings value should be identical across all the users. \n\nAlso, I can\u0027t find where CONNECTIVITY_RELEASE_PENDING_INTENT_DELAY_MS is set?",
+      "parentUuid": "bb8adc55_a2e90741",
+      "range": {
+        "startLine": 1000,
+        "startChar": 55,
+        "endLine": 1000,
+        "endChar": 68
+      },
+      "revId": "287a6a72127257b53b289717e8581d8ff57b46b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
