@@ -543,6 +543,30 @@
     },
     {
       "key": {
+        "uuid": "69dcb5ac_d090dd1b",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 35
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-09-18T01:45:18Z",
+      "side": 1,
+      "message": "Just checking... does the test pass without this?",
+      "parentUuid": "973d2be9_a0b17eee",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 6
+      },
+      "revId": "9a87b990d782a25edc6f6fe65f5c1db337bcf70f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "66b7727a_b72d6ab3",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 35
@@ -1072,6 +1096,30 @@
       "side": 1,
       "message": "These are interfaceParams not just ifnames. Should we create an interfaceParam to compare here?",
       "parentUuid": "768e3826_dc3c4404",
+      "range": {
+        "startLine": 870,
+        "startChar": 53,
+        "endLine": 870,
+        "endChar": 62
+      },
+      "revId": "9a87b990d782a25edc6f6fe65f5c1db337bcf70f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4f59b10f_acacbae3",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/TetheringTest.java",
+        "patchSetId": 35
+      },
+      "lineNbr": 870,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-09-18T01:45:18Z",
+      "side": 1,
+      "message": "That would be better, yes. Doesn\u0027t need to be in this CL though. Maybe add a TODO to do it?",
+      "parentUuid": "bf99a06f_a4b9aca3",
       "range": {
         "startLine": 870,
         "startChar": 53,

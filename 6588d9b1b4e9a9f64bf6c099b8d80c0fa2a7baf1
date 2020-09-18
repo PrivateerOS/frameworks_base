@@ -2,6 +2,69 @@
   "comments": [
     {
       "key": {
+        "uuid": "a958daf5_3e699215",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 42
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-09-18T01:45:18Z",
+      "side": 1,
+      "message": "LGTM assuming comments addressed.",
+      "revId": "6588d9b1b4e9a9f64bf6c099b8d80c0fa2a7baf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c75301e5_7851d5de",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 42
+      },
+      "lineNbr": 730,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-09-18T01:45:18Z",
+      "side": 1,
+      "message": "Typo, upstream. (Sorry, I think it came from my review comment.)",
+      "range": {
+        "startLine": 730,
+        "startChar": 12,
+        "endLine": 730,
+        "endChar": 19
+      },
+      "revId": "6588d9b1b4e9a9f64bf6c099b8d80c0fa2a7baf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e8738467_425dfd82",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 42
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-09-18T01:45:18Z",
+      "side": 1,
+      "message": "The behaviour of this method is not very intuitive. It relies on the bytebuffer already being at the right position (presumably 0?), but then it rewinds the bytebuffer.\n\nI think the code would be simpler if the methods didn\u0027t call each other.\n\n    private void updateDstMac(ByteBuffer buf, MacAddress mac) {\n        buf.position(ETHER_DST_ADDR_OFFSET);\n        buf.put(mac.toByteArray());\n        buf.rewind();\n    }\n\n    private void updateSrcMac(ByteBuffer buf, InterfaceParams ifaceParams) {\n        buf.position(ETHER_SRC_ADDR_OFFSET);\n        buf.put(ifaceParams.macAddr.toByteArray());\n        buf.rewind();\n    }",
+      "range": {
+        "startLine": 288,
+        "startChar": 0,
+        "endLine": 293,
+        "endChar": 5
+      },
+      "revId": "6588d9b1b4e9a9f64bf6c099b8d80c0fa2a7baf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d6eb4601_0f8ab6fb",
         "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
         "patchSetId": 42
