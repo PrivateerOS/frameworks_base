@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d2aec7b2_b7732c95",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 738,
+      "author": {
+        "id": 1060286
+      },
+      "writtenOn": "2020-09-21T17:45:12Z",
+      "side": 1,
+      "message": "is callback nullable?\nHow do we clear the callback?\n\nMark it as @Nullable or @NonNull",
+      "revId": "8799a91a1201147d66cf9c3d48e2a1169c1b0e85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
