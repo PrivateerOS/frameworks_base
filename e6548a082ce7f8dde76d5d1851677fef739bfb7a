@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cf2458e6_030e4c95",
+        "filename": "telephony/java/com/android/ims/ImsFeatureContainer.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-09-22T21:15:50Z",
+      "side": 1,
+      "message": "binderMcBinderFace",
+      "range": {
+        "startLine": 68,
+        "startChar": 48,
+        "endLine": 68,
+        "endChar": 53
+      },
+      "revId": "e6548a082ce7f8dde76d5d1851677fef739bfb7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "02f644cf_c6156c2d",
+        "filename": "telephony/java/com/android/ims/ImsFeatureContainer.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-09-22T21:15:50Z",
+      "side": 1,
+      "message": "this is more of a \"set\" than an \"update\" since it completely overwrites the old ones",
+      "range": {
+        "startLine": 99,
+        "startChar": 16,
+        "endLine": 99,
+        "endChar": 22
+      },
+      "revId": "e6548a082ce7f8dde76d5d1851677fef739bfb7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
