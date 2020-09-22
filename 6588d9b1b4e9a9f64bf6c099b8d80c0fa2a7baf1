@@ -174,6 +174,30 @@
       "revId": "6588d9b1b4e9a9f64bf6c099b8d80c0fa2a7baf1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d82c3bcb_00a16424",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 42
+      },
+      "lineNbr": 1187,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-22T19:03:26Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d6eb4601_0f8ab6fb",
+      "range": {
+        "startLine": 1187,
+        "startChar": 8,
+        "endLine": 1187,
+        "endChar": 9
+      },
+      "revId": "6588d9b1b4e9a9f64bf6c099b8d80c0fa2a7baf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
