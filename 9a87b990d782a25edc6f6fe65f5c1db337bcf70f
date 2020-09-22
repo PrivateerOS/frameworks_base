@@ -567,6 +567,30 @@
     },
     {
       "key": {
+        "uuid": "f4c1ac9b_75108d56",
+        "filename": "packages/Tethering/tests/privileged/Android.bp",
+        "patchSetId": 35
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-22T18:57:38Z",
+      "side": 1,
+      "message": "yes it does, removed",
+      "parentUuid": "69dcb5ac_d090dd1b",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 6
+      },
+      "revId": "9a87b990d782a25edc6f6fe65f5c1db337bcf70f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "66b7727a_b72d6ab3",
         "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
         "patchSetId": 35
