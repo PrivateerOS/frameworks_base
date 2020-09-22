@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2cbb3396_a0252d8d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-09-22T01:54:35Z",
+      "side": 1,
+      "message": "LGTM with just a nit. Please send to M. Chalard.",
+      "revId": "b5a5adacf9886e5c84102ac85aaa91a6876dcbd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b2442775_f7c932bb",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-09-22T01:54:35Z",
+      "side": 1,
+      "message": "nit",
+      "range": {
+        "startLine": 324,
+        "startChar": 42,
+        "endLine": 324,
+        "endChar": 51
+      },
+      "revId": "b5a5adacf9886e5c84102ac85aaa91a6876dcbd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
