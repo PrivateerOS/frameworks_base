@@ -22,6 +22,30 @@
       "revId": "79ca7f7878bef27a4bda7affd2a9c70693a4051a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e6751b90_804fab2e",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 43
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-09-23T01:25:17Z",
+      "side": 1,
+      "message": "There is no offset for the dst eth. I viewed it as redundant to add the line for an offset of 0.",
+      "parentUuid": "f8856418_9b80b0a2",
+      "range": {
+        "startLine": 290,
+        "startChar": 12,
+        "endLine": 290,
+        "endChar": 15
+      },
+      "revId": "79ca7f7878bef27a4bda7affd2a9c70693a4051a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
