@@ -46,6 +46,30 @@
       "revId": "79ca7f7878bef27a4bda7affd2a9c70693a4051a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "91827e8e_9ec71a63",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 43
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-23T04:56:40Z",
+      "side": 1,
+      "message": "It\u0027s not actually redundant if you consider that the input buffer may be at a non-zero offset when it is passed in: the method would put the mac address at the wrong (non-zero) offset in that case.\nI think behavior has not changed since the last patchset so we probably don\u0027t want to change this now anyway.",
+      "parentUuid": "e6751b90_804fab2e",
+      "range": {
+        "startLine": 290,
+        "startChar": 12,
+        "endLine": 290,
+        "endChar": 15
+      },
+      "revId": "79ca7f7878bef27a4bda7affd2a9c70693a4051a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
