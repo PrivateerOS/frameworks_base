@@ -16,6 +16,24 @@
       "revId": "8799a91a1201147d66cf9c3d48e2a1169c1b0e85",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b517cab1_05155d1f",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 738,
+      "author": {
+        "id": 1651020
+      },
+      "writtenOn": "2020-09-23T12:10:30Z",
+      "side": 1,
+      "message": "Added nullability annotations. The callback that is being set shouldn\u0027t be null.\n\nAs for clearing the callback. In which cases should the system do that? Overall we always want to maintain a callback with the HAL.",
+      "parentUuid": "d2aec7b2_b7732c95",
+      "revId": "8799a91a1201147d66cf9c3d48e2a1169c1b0e85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
