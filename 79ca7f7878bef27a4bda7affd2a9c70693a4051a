@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f8856418_9b80b0a2",
+        "filename": "packages/Tethering/tests/privileged/src/android/net/ip/DadProxyTest.java",
+        "patchSetId": 43
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-09-23T01:22:17Z",
+      "side": 1,
+      "message": "Compared to Lorenzo\u0027s suggestion, looks like this is missing the:\nbuf.position(ETHER_DST_ADDR_OFFSET);\n\nI guess this still works since the buffer is always at the right position when this is called, so maybe we don\u0027t need to respin again for this.",
+      "range": {
+        "startLine": 290,
+        "startChar": 12,
+        "endLine": 290,
+        "endChar": 15
+      },
+      "revId": "79ca7f7878bef27a4bda7affd2a9c70693a4051a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
