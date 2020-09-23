@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "df5550a8_9e3a13cf",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecController.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 880,
+      "author": {
+        "id": 1060286
+      },
+      "writtenOn": "2020-09-23T17:29:25Z",
+      "side": 1,
+      "message": "you should test if the connect failed.",
+      "range": {
+        "startLine": 880,
+        "startChar": 16,
+        "endLine": 880,
+        "endChar": 28
+      },
+      "revId": "186d372cba13abc2c86206d4c3c43fefe8b20a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

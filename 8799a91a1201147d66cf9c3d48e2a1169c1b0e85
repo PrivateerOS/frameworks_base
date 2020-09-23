@@ -34,6 +34,24 @@
       "revId": "8799a91a1201147d66cf9c3d48e2a1169c1b0e85",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "abe916f0_d5c7bc3d",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 738,
+      "author": {
+        "id": 1060286
+      },
+      "writtenOn": "2020-09-23T17:29:25Z",
+      "side": 1,
+      "message": "I think this method was added just for testing.    \nWe should check to see if we can refactor it so that it is a final passed in to the constructor.  \nBut that can be a separate CL.",
+      "parentUuid": "b517cab1_05155d1f",
+      "revId": "8799a91a1201147d66cf9c3d48e2a1169c1b0e85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
