@@ -189,4 +189,13 @@
          state. -->
     <!-- Config for showing upstream roaming notification. -->
     <bool name="config_upstream_roaming_notification">false</bool>
+
+    <!-- Config for downstream prefix range. The order is matter. E.g. If you prefer using prefix
+         under 10.0.0/8, you could move it to first one. The prefix range configuration would be
+         ignore if it is not prefix format such as "192.168.0.0/16". -->
+    <string-array translatable="false" name="config_tether_prefix_range">
+        <item>"192.168.0.0/16"</item>
+        <item>"172.16.0.0/12"</item>
+        <item>"10.0.0.0/8"</item>
+    </string-array>
 </resources>

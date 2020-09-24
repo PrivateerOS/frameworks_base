@@ -117,6 +117,7 @@ public class TetheringConfiguration {
     // TODO: Add to TetheringConfigurationParcel if required.
     private final boolean mEnableBpfOffload;
     private final boolean mEnableWifiP2pDedicatedIp;
+    public final String[] mTetheringPrefixRanges;
 
     public TetheringConfiguration(Context ctx, SharedLog log, int id) {
         final SharedLog configLog = log.forSubComponent("config");
@@ -163,6 +164,8 @@ public class TetheringConfiguration {
         mEnableWifiP2pDedicatedIp = getResourceBoolean(res,
                 R.bool.config_tether_enable_legacy_wifi_p2p_dedicated_ip,
                 false /* defaultValue */);
+
+        mTetheringPrefixRanges = getResourceStringArray(res, R.array.config_tether_prefix_range);
 
         configLog.log(toString());
     }
@@ -212,6 +215,11 @@ public class TetheringConfiguration {
         return mEnableWifiP2pDedicatedIp;
     }
 
+    /** Get tethering prefix ranges.  */
+    public String[] getTetheringPrefixRanges() {
+        return mTetheringPrefixRanges;
+    }
+
     /** Does the dumping.*/
     public void dump(PrintWriter pw) {
         pw.print("activeDataSubId: ");
@@ -249,6 +257,8 @@ public class TetheringConfiguration {
 
         pw.print("enableWifiP2pDedicatedIp: ");
         pw.println(mEnableWifiP2pDedicatedIp);
+
+        dumpStringArray(pw, "tetheringPrefixRanges", mTetheringPrefixRanges);
     }
 
     /** Returns the string representation of this object.*/
