@@ -22,6 +22,30 @@
       "revId": "186d372cba13abc2c86206d4c3c43fefe8b20a3c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "76db8548_6d9940de",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecController.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 880,
+      "author": {
+        "id": 1651020
+      },
+      "writtenOn": "2020-09-24T06:35:58Z",
+      "side": 1,
+      "message": "Agree that this should be improved. Let\u0027s discuss how to best handle this scenario as it might need some significant refactor. For now this change ensures we have a best-effort attempt at reconnecting to the HAL after it crashes (which it shouldn\u0027t).\n\nGenerally, when we cannot connect to the HAL in HdmiControlService startup, we set the entire HdmiCecController null.",
+      "parentUuid": "df5550a8_9e3a13cf",
+      "range": {
+        "startLine": 880,
+        "startChar": 16,
+        "endLine": 880,
+        "endChar": 28
+      },
+      "revId": "186d372cba13abc2c86206d4c3c43fefe8b20a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }

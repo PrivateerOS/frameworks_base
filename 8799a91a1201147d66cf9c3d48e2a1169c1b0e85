@@ -52,6 +52,24 @@
       "revId": "8799a91a1201147d66cf9c3d48e2a1169c1b0e85",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d61207c3_df699970",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 738,
+      "author": {
+        "id": 1651020
+      },
+      "writtenOn": "2020-09-24T06:35:58Z",
+      "side": 1,
+      "message": "Prior to this change this method was only called in the private method HdmiCecController#init().\n\ninit() is called upon construction of the HdmiCecController and ensures that we setup a valid connection to the HAL. It\u0027s not called from tests in any special way. Unit tests inject a fake NativeWrapper object altogether.",
+      "parentUuid": "abe916f0_d5c7bc3d",
+      "revId": "8799a91a1201147d66cf9c3d48e2a1169c1b0e85",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
