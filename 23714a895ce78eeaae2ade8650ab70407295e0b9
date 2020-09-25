@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "64c5d48f_aadf173d",
+        "filename": "tests/utils/testutils/java/android/os/test/TestLooper.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-09-25T10:15:32Z",
+      "side": 1,
+      "message": "I think this should be public. The whole point of having this change is to make it possible to have a separate thread, and the looper for that thread can benefit from having a simulated clock for all the same reasons.",
+      "range": {
+        "startLine": 105,
+        "startChar": 4,
+        "endLine": 105,
+        "endChar": 11
+      },
+      "revId": "23714a895ce78eeaae2ade8650ab70407295e0b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
