@@ -9771,7 +9771,7 @@ public class ActivityManagerService extends IActivityManager.Stub
     public void onShellCommand(FileDescriptor in, FileDescriptor out,
             FileDescriptor err, String[] args, ShellCallback callback,
             ResultReceiver resultReceiver) {
-        (new ActivityManagerShellCommand(this, false)).exec(
+        (new ActivityManagerShellCommandEx(this, false)).exec(
                 this, in, out, err, args, callback, resultReceiver);
     }
 
