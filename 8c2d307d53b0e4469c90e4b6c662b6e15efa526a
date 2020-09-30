@@ -1,0 +1,48 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005273487",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1443336?revision\u003d2",
+      "fixSuggestions": [
+        {
+          "fixId": "63aaa20c_313ff935",
+          "description": "Change to \"core/java/android/webkit/WebView.java\"",
+          "replacements": [
+            {
+              "path": "core/java/android/webkit/WebView.java",
+              "range": {
+                "startLine": 710,
+                "startChar": 52,
+                "endLine": 710,
+                "endChar": 61
+              },
+              "replacement": "overridden"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "4a0433c1_836b537d",
+        "filename": "core/java/android/webkit/WebView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 710,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-09-30T17:45:52Z",
+      "side": 1,
+      "message": "Common typo found: \"overriden\" -- should it be \"overridden\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 710,
+        "startChar": 52,
+        "endLine": 710,
+        "endChar": 61
+      },
+      "revId": "8c2d307d53b0e4469c90e4b6c662b6e15efa526a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
