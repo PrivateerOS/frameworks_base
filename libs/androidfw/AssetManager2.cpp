@@ -1008,9 +1008,7 @@ util::OptionalResult<const ResolvedBag*> AssetManager2::ResolveBag(
 
 util::OptionalResult<const ResolvedBag*> AssetManager2::GetBag(uint32_t resid) const {
   std::vector<uint32_t> found_resids;
-  auto bag = GetBag(resid, found_resids);
-  cached_bag_resid_stacks_.emplace(resid, found_resids);
-  return bag;
+  return GetBag(resid, found_resids);
 }
 
 static bool compare_bag_entries(const ResolvedBag::Entry& entry1,
