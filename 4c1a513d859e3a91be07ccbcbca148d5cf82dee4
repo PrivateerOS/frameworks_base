@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eac003e5_23b081ad",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-05T05:05:32Z",
+      "side": 1,
+      "message": "simulate",
+      "range": {
+        "startLine": 15,
+        "startChar": 9,
+        "endLine": 15,
+        "endChar": 18
+      },
+      "revId": "4c1a513d859e3a91be07ccbcbca148d5cf82dee4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "33a7a081_3c86cb93",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1204,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-05T05:05:32Z",
+      "side": 1,
+      "message": "Maybe add comment for why we add this TestLooperThread.",
+      "range": {
+        "startLine": 1204,
+        "startChar": 25,
+        "endLine": 1204,
+        "endChar": 41
+      },
+      "revId": "4c1a513d859e3a91be07ccbcbca148d5cf82dee4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e0331685_2269e3fb",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1264,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-05T05:05:32Z",
+      "side": 1,
+      "message": "IIUC, this CL starts handler thread in makeLooper(), however, you can only do one action at l.1301 so we need TestLooperThread and start thread manually. Maybe add comment to describe.",
+      "range": {
+        "startLine": 1264,
+        "startChar": 8,
+        "endLine": 1264,
+        "endChar": 26
+      },
+      "revId": "4c1a513d859e3a91be07ccbcbca148d5cf82dee4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
