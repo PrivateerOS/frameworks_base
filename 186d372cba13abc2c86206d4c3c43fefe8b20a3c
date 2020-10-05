@@ -46,6 +46,30 @@
       "revId": "186d372cba13abc2c86206d4c3c43fefe8b20a3c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "560f9f7f_609b5da4",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecController.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 880,
+      "author": {
+        "id": 1651020
+      },
+      "writtenOn": "2020-10-05T07:28:07Z",
+      "side": 1,
+      "message": "Resolving.",
+      "parentUuid": "76db8548_6d9940de",
+      "range": {
+        "startLine": 880,
+        "startChar": 16,
+        "endLine": 880,
+        "endChar": 28
+      },
+      "revId": "186d372cba13abc2c86206d4c3c43fefe8b20a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
