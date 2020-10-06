@@ -61,6 +61,8 @@ import java.lang.annotation.RetentionPolicy;
  * Threads</a>.  The {@link androidx.core.app.JobIntentService} class is available
  * as a standard implementation of Service that has its own thread where it
  * schedules its work to be done.</p>
+ *
+ * {% include "{@docRoot}/guide/insertblurb.html" %}
  * 
  * <p>Topics covered here:
  * <ol>
