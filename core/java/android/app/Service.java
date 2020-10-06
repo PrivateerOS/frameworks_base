@@ -60,8 +60,12 @@ import java.lang.annotation.RetentionPolicy;
  * <a href="{@docRoot}guide/topics/fundamentals/processes-and-threads.html">Processes and
  * Threads</a>.  The {@link androidx.core.app.JobIntentService} class is available
  * as a standard implementation of Service that has its own thread where it
- * schedules its work to be done.</p>
- * 
+ * schedules its work to be done. Try it.</p>
+ *
+ * <p>{% include "{@docRoot}/guide/insertblurb.html" %}</p>
+ *
+ * <p>{% dynamic include "reference/includes/guide/insertblurb.html" %}</p>
+ *
  * <p>Topics covered here:
  * <ol>
  * <li><a href="#WhatIsAService">What is a Service?</a>
