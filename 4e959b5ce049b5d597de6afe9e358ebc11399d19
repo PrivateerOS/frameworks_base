@@ -20,6 +20,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9d0915ff_cc175583",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsAccess.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T10:22:48Z",
+      "side": 1,
+      "message": "This should work since the NetworkStack is already running as user 0, so its appId is the same as its UID, but technically the process UID should be compared with the app UID (not app ID), so should this be callingUid \u003d\u003d Process.NETWORK_STACK_UID ?\n\nFor the SYSTEM_UID usage here I\u0027m guessing some system apps actually have UID 101000 as user 1 ?",
+      "range": {
+        "startLine": 119,
+        "startChar": 50,
+        "endLine": 119,
+        "endChar": 84
+      },
+      "revId": "4e959b5ce049b5d597de6afe9e358ebc11399d19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "68fc7237_344f0d6d",
         "filename": "services/core/java/com/android/server/net/NetworkStatsAccess.java",
         "patchSetId": 1
