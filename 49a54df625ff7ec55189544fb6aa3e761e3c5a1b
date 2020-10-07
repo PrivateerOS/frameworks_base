@@ -1,0 +1,303 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e852351_a21d46e1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "This kind of reads as \"there is no problem of available addresses if...\"\n\nSuggest simply \"There is no available tethering adress if the upstream address is...\"",
+      "range": {
+        "startLine": 9,
+        "startChar": 58,
+        "endLine": 10,
+        "endChar": 33
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "551514d5_9314eaeb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "Does this cover this case ?\nI\u0027m worried that using a non-192.168.x.x address may confuse OEM devices that could assume that the address is always in that range, when looking at the tethering callbacks for example.\n\nCan we have additional testing in MTS/CTS to test the other prefixes ? Or make the feature opt-in (RRO ?) before that\u0027s done ?",
+      "range": {
+        "startLine": 15,
+        "startChar": 6,
+        "endLine": 15,
+        "endChar": 28
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3390a307_dd08a40b",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "If this is here, I think mDownstreams.add(ipServer); should be moved here too, so \"chooseDownstreamAddress\" has no side-effect",
+      "range": {
+        "startLine": 191,
+        "startChar": 16,
+        "endLine": 191,
+        "endChar": 36
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d3cf503_b197c36f",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "That\u0027s not exactly what is checked here: *technically* if one upstream is 192.168.0.1/17 and the other is 192.168.128.1/17, there is no available prefix in 192.168.0.0/16, but this method would not catch it.\n\nThe calculation would get complicated I think though (unless you can think of an easy way ?), so maybe just rename the method to \"isContainedInAnyUpstream\" or something similar ?\nSo a prefix is skipped if it is fully contained in one upstream, and a known limitation is that the next range will not be used when it is taken by a combination of prefixes (need comments)",
+      "range": {
+        "startLine": 200,
+        "startChar": 20,
+        "endLine": 200,
+        "endChar": 38
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7597393a_ec05fbde",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "Nit: \"\u0026 prefixMask\" to be clear ? The addresses in the array right now all end in zeroes but this would be slightly easier to understand I think",
+      "range": {
+        "startLine": 216,
+        "startChar": 32,
+        "endLine": 216,
+        "endChar": 94
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78a340d6_48084de8",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "Nit: numOfPrefixes",
+      "range": {
+        "startLine": 218,
+        "startChar": 18,
+        "endLine": 218,
+        "endChar": 33
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9620f04_0f10425e",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "At most this could be 1 \u003c\u003c (24 - 8) \u003d 65536, that\u0027s a fairly big loop\nAnd if one upstream is 10.0.0.0/9, you could actually go through half of it.\n\nMaybe you could make it safer by saying that if the candidate address conflicts with an upstream prefix, the next address to check is the one just after that prefix ?\nIn that case I\u0027d suggest avoiding the \"i\" variable and instead iterating with:\n   newSubAddress +\u003d 1 \u003c\u003c (32 - PREFIX_LENGTH)\n\nIf it gets too complicated, at least limit the loop with:\n\n  // test at most 100 prefixes over the prefix range\n  for (... ; i +\u003d Math.max(1, numOfPrefixes / 100))",
+      "range": {
+        "startLine": 219,
+        "startChar": 28,
+        "endLine": 219,
+        "endChar": 43
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37d26252_39478751",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "I\u0027d say NetworkStackConstants.IPV4_ADDR_BITS but aosp/1440811 needs to land first",
+      "range": {
+        "startLine": 220,
+        "startChar": 58,
+        "endLine": 220,
+        "endChar": 60
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0bf433a1_4eff8e71",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "This is not expected to ever be necessary right ? Having it may be clearer / safer, but a comment would be nice then",
+      "range": {
+        "startLine": 222,
+        "startChar": 63,
+        "endLine": 222,
+        "endChar": 76
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5731f41c_21761191",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "Inet4AddressUtils.intToInet4AddressHTH ?",
+      "range": {
+        "startLine": 223,
+        "startChar": 12,
+        "endLine": 229,
+        "endChar": 13
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2170fea_44079f9d",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "Can you add some javadoc to clarify what the expectations are for this method ? It\u0027s not clear enough from the name",
+      "range": {
+        "startLine": 251,
+        "startChar": 16,
+        "endLine": 251,
+        "endChar": 35
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68d536d6_0d5122fb",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "This needs a comment at least, you\u0027re clearing the last bit and setting the next one to 1 ? Why do that ? If this is the reason why PREFIX_LENGTH \u003e 30 is treated specially this should be explained too (and why is returning the subaddr directly correct in that case ?)",
+      "range": {
+        "startLine": 257,
+        "startChar": 12,
+        "endLine": 257,
+        "endChar": 52
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae15e4bc_caba7bbe",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-07T06:29:37Z",
+      "side": 1,
+      "message": "This doesn\u0027t seem to test iterating inside a prefix range to find an available prefix, when the first one is not (the first one is always available in this case).\nCan you add a case to test what happens if 10.0.0.0/15 is taken for example ?",
+      "range": {
+        "startLine": 343,
+        "startChar": 4,
+        "endLine": 343,
+        "endChar": 5
+      },
+      "revId": "49a54df625ff7ec55189544fb6aa3e761e3c5a1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
