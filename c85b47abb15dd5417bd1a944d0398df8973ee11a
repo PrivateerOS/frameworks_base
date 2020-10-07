@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2746484_6a1739e1",
+        "filename": "telecomm/java/android/telecom/CallScreeningService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-10-07T22:48:32Z",
+      "side": 1,
+      "message": "I\u0027d suggest leaving this out. Network queries can easily take \u003e5s in low connectivity scenarios.",
+      "range": {
+        "startLine": 109,
+        "startChar": 11,
+        "endLine": 109,
+        "endChar": 31
+      },
+      "revId": "c85b47abb15dd5417bd1a944d0398df8973ee11a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "645952c8_725054d1",
+        "filename": "telecomm/java/android/telecom/CallScreeningService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-10-07T22:48:32Z",
+      "side": 1,
+      "message": "add comma",
+      "range": {
+        "startLine": 113,
+        "startChar": 46,
+        "endLine": 113,
+        "endChar": 47
+      },
+      "revId": "c85b47abb15dd5417bd1a944d0398df8973ee11a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1605f004_9e8d3cd5",
+        "filename": "telecomm/java/android/telecom/CallScreeningService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-10-07T22:48:32Z",
+      "side": 1,
+      "message": "its",
+      "range": {
+        "startLine": 372,
+        "startChar": 93,
+        "endLine": 372,
+        "endChar": 97
+      },
+      "revId": "c85b47abb15dd5417bd1a944d0398df8973ee11a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
