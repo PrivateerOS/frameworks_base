@@ -16,6 +16,23 @@
       "message": "Hi Robert,\n Could you kindly help to review this?",
       "revId": "f311c9f81612c0675c9202e8780a9116ee37dfcb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9838f084_6c093d25",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1468761
+      },
+      "writtenOn": "2020-10-07T11:02:51Z",
+      "side": 1,
+      "message": "I think TestLooper wasn\u0027t designed to be started (calling loop() on the Looper), so there was no need for being able to quit the Looper.\n\nI am worried about some unwanted side-effects of having a looping Looper and messing with its MessageQueue while it\u0027s running. Also note that the Clock passed in to TestLooper isn\u0027t used in Looper or MessageQueue, which could lead to unexpected behaviour if they mismatch.\n\nCan you achieve your goal with #moveTimeForward \u0026 #dispatchAll or #startAutoDispatch (starts a Thread dispatching Messages every 10ms for 100 iterations), without starting the underlying Looper?",
+      "revId": "f311c9f81612c0675c9202e8780a9116ee37dfcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
