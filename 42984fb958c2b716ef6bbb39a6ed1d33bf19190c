@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8ccb52e_f2afb130",
+        "filename": "core/java/android/uwb/UwbManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1355916
+      },
+      "writtenOn": "2020-10-07T21:00:59Z",
+      "side": 1,
+      "message": "Added this state changed reason since we need to provide some reason whenever the callbacks are registered. Let me know your thoughts.",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 73
+      },
+      "revId": "42984fb958c2b716ef6bbb39a6ed1d33bf19190c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
