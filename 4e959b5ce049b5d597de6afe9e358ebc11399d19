@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f942dfaa_625b2d2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-07T10:12:11Z",
+      "side": 1,
+      "message": "LGTM assuming the test will pass without other problems.\n",
+      "revId": "4e959b5ce049b5d597de6afe9e358ebc11399d19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68fc7237_344f0d6d",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsAccess.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-07T10:12:11Z",
+      "side": 1,
+      "message": "... and network stack app.",
+      "range": {
+        "startLine": 120,
+        "startChar": 66,
+        "endLine": 120,
+        "endChar": 72
+      },
+      "revId": "4e959b5ce049b5d597de6afe9e358ebc11399d19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
