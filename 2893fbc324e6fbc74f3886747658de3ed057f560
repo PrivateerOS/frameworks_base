@@ -181,6 +181,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ea259b54_90c75f6a",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 17
+      },
+      "lineNbr": 1673,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-08T19:13:16Z",
+      "side": 1,
+      "message": "Yes, this was exactly my thought process. For OEMs that upgrade, I didn\u0027t want them to have an error when they leave the overlay fixed... honestly, even if they just copy+paste forward, I don\u0027t see why clutter here should be some kind of catastrophic issue so long as the algos are supported and the strings are part of a valid set. Then the code can just \"soft combine\" the overlay with the mandatory algos instead of throwing.",
+      "parentUuid": "577fbf49_1fa125c9",
+      "range": {
+        "startLine": 1673,
+        "startChar": 13,
+        "endLine": 1673,
+        "endChar": 99
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9593fe77_eff13f83",
         "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
         "patchSetId": 17
