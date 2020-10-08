@@ -1,0 +1,297 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a932075b_e5e3ec84",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 17
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "You\u0027ll need to have CTS to make sure the contents of the constant is not altered (I touch upon this in the last comment). Do you already have the change that adds the CTS ?\n",
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12f649b0_acfe0451",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "Nit : suggest phrasing this the other way around.\n\nThis algorithm may be available on devices released with XXX, and is guaranteed to be available on devices first shipped with Android 12.\n\nAlso if you\u0027re going to say this please have a ref to what apps can use to check that.",
+      "range": {
+        "startLine": 70,
+        "startChar": 1,
+        "endLine": 73,
+        "endChar": 26
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a76b49c_dcef4ba1",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "build() will throw with this algorithm for any other length right ? You may want to mention it here (optionally)",
+      "range": {
+        "startLine": 168,
+        "startChar": 59,
+        "endLine": 168,
+        "endChar": 61
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e93ba3f_b46906a6",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "bug number\n\nOr even make the change :)",
+      "range": {
+        "startLine": 210,
+        "startChar": 11,
+        "endLine": 210,
+        "endChar": 19
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "56273c4b_1f318321",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "Please make these two booleans blank final, this structure is fairly dangerous without it.",
+      "range": {
+        "startLine": 339,
+        "startChar": 8,
+        "endLine": 340,
+        "endChar": 39
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "da21970f_65294381",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "It doesn\u0027t here",
+      "range": {
+        "startLine": 421,
+        "startChar": 32,
+        "endLine": 421,
+        "endChar": 46
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5943c1f_2bb1176b",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "...or here",
+      "range": {
+        "startLine": 432,
+        "startChar": 47,
+        "endLine": 432,
+        "endChar": 61
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "577fbf49_1fa125c9",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 17
+      },
+      "lineNbr": 1673,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "This comment is going to be wrong when it becomes obsolete. Let\u0027s instead use wording along the following lines :\n\nAs Android releases new versions more algorithms are becoming mandatory. OEMs may\nenable algorithms on earlier versions than the mandatory version. They must not\nprovide algorithms that are already mandatory in this resource.\n  * SDK level 30 makes the following algorithms mandatory : \"rfc3686(ctr(aes))\", ...\n\n...or something like that\n\nAlso consider actually allowing OEMs to specify here algorithms that are already mandatory. This will lower their burden when they upgrade the device, otherwise an OEM building a system update for a device will have to remove from here the list of algorithms that have become mandatory for that upgrade. What was the reason you wanted to disallow this ?",
+      "range": {
+        "startLine": 1673,
+        "startChar": 13,
+        "endLine": 1673,
+        "endChar": 99
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9593fe77_eff13f83",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "Allowed ? As is this sounds like it should return a boolean.",
+      "range": {
+        "startLine": 201,
+        "startChar": 34,
+        "endLine": 201,
+        "endChar": 39
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5df410b1_89dba615",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "This is the only difference with getMandatoryAlgos which makes this a bit confusing.\n\nConsider using CollectionUtils.filter or partition to generate this and have more concise, more readable code.",
+      "range": {
+        "startLine": 204,
+        "startChar": 44,
+        "endLine": 204,
+        "endChar": 45
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce600cc2_fa7d593c",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "I don\u0027t understand the relevance of this test. LoadAlgos is essentially the definition of an implementation detail so this is a change-detector test.\n\nThink of it that way : what\u0027s wrong loadAlgos is private, and the OEM changes it but testGetSupportedAlgorithms still pass ? I think nothing, therefore this test is providing negative value.",
+      "range": {
+        "startLine": 219,
+        "startChar": 16,
+        "endLine": 219,
+        "endChar": 29
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46277036_fdc2b1ff",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "0\n\n(safer *and* faster)",
+      "range": {
+        "startLine": 222,
+        "startChar": 54,
+        "endLine": 222,
+        "endChar": 79
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f30b905d_98187c47",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-08T05:28:00Z",
+      "side": 1,
+      "message": "For a different reason, I think this is not how you should test this. Your implementation already rejects wrong strings, and if they change that they\u0027ll want to change this unit test.\n\nInstead you should make sure in CTS that the list of supported algorithms only contain stuff that we actually know about – this is something you need to do regardless.",
+      "range": {
+        "startLine": 234,
+        "startChar": 16,
+        "endLine": 234,
+        "endChar": 48
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
