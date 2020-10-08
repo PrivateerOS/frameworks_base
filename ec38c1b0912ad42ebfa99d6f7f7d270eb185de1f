@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "910f0a90_349edadc",
+        "filename": "core/java/android/uwb/UwbManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2020-10-08T16:37:45Z",
+      "side": 1,
+      "message": "Please use the header from:\n\nhttps://source.android.com/setup/contribute/code-style#use-javadoc-standard-comments",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 53
+      },
+      "revId": "ec38c1b0912ad42ebfa99d6f7f7d270eb185de1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84259923_1839e5bb",
+        "filename": "core/java/android/uwb/UwbManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2020-10-08T16:37:45Z",
+      "side": 1,
+      "message": "What was the lint message here?",
+      "range": {
+        "startLine": 235,
+        "startChar": 4,
+        "endLine": 235,
+        "endChar": 36
+      },
+      "revId": "ec38c1b0912ad42ebfa99d6f7f7d270eb185de1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

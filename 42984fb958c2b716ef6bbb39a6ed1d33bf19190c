@@ -22,6 +22,30 @@
       },
       "revId": "42984fb958c2b716ef6bbb39a6ed1d33bf19190c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4928d47_b0a1adff",
+        "filename": "core/java/android/uwb/UwbManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2020-10-08T16:37:45Z",
+      "side": 1,
+      "message": "This doesn\u0027t seem necessary as we don\u0027t have such indication when a broadcast receiver is registered. We can make this registration atomic such that we guarantee that it is registered when this method returns.",
+      "parentUuid": "b8ccb52e_f2afb130",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 73
+      },
+      "revId": "42984fb958c2b716ef6bbb39a6ed1d33bf19190c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
