@@ -118,6 +118,30 @@
       },
       "revId": "42984fb958c2b716ef6bbb39a6ed1d33bf19190c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "601b41c2_894db71b",
+        "filename": "core/java/android/uwb/UwbManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2020-10-08T19:09:18Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "3ce7fd7f_b236ea37",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 73
+      },
+      "revId": "42984fb958c2b716ef6bbb39a6ed1d33bf19190c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
