@@ -1,0 +1,47 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005413289",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1436692?revision\u003d11",
+      "fixSuggestions": [
+        {
+          "fixId": "33e45ae2_6dcbbcfc",
+          "description": "Change to \"tests/net/java/com/android/server/connectivity/VpnTest.java\"",
+          "replacements": [
+            {
+              "path": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+              "range": {
+                "startLine": 1095,
+                "startChar": 80,
+                "endLine": 1095,
+                "endChar": 87
+              },
+              "replacement": "because"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "d33368e1_a75511fd",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 1095,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-08T06:31:34Z",
+      "side": 1,
+      "message": "Common typo found: \"becasue\" -- should it be \"because\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 1095,
+        "startChar": 80,
+        "endLine": 1095,
+        "endChar": 87
+      },
+      "revId": "f39f45f0d5377759807a795828ade11c9e27e4c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
