@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3153db5_a7493a1c",
+        "filename": "core/java/android/uwb/UwbManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1355916
+      },
+      "writtenOn": "2020-10-08T18:52:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aa14a2da_20c894ce",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 53
+      },
+      "revId": "ec38c1b0912ad42ebfa99d6f7f7d270eb185de1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "84259923_1839e5bb",

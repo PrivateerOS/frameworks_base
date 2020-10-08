@@ -94,6 +94,30 @@
       },
       "revId": "42984fb958c2b716ef6bbb39a6ed1d33bf19190c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ce7fd7f_b236ea37",
+        "filename": "core/java/android/uwb/UwbManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1355916
+      },
+      "writtenOn": "2020-10-08T18:52:27Z",
+      "side": 1,
+      "message": "Nice, I like that idea. I\u0027ll remove CALLBACK_REGISTERED, add SYSTEM_BOOT, and update a few javadocs to specify the reason will be the most recent state change reason.",
+      "parentUuid": "157ef94f_2cfb7e0a",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 73
+      },
+      "revId": "42984fb958c2b716ef6bbb39a6ed1d33bf19190c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
