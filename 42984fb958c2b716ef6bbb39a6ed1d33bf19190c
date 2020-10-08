@@ -70,6 +70,30 @@
       },
       "revId": "42984fb958c2b716ef6bbb39a6ed1d33bf19190c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "157ef94f_2cfb7e0a",
+        "filename": "core/java/android/uwb/UwbManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2020-10-08T18:03:25Z",
+      "side": 1,
+      "message": "I see. Good catch! \n\nSo when the callback is first registered, we need to call it with the sticky state value. Does this only apply to the default case where UWB has neither been enabled nor disabled? If UWB has been enabled or disabled before, we can keep that reason code and use it in the sticky callback. \n\nIn this case, maybe add a reason code to indicate the system was just boot and no operation has happened to the UWB stack yet?\n\ne.g. STATE_CHANGED_REASON_SYSTEM_BOOT\n\nThis gives more information to the client.",
+      "parentUuid": "569463e0_71611b0b",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 73
+      },
+      "revId": "42984fb958c2b716ef6bbb39a6ed1d33bf19190c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
