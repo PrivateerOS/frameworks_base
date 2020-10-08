@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1790af41_e1940a53",
+        "filename": "core/java/android/uwb/UwbManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1355916
+      },
+      "writtenOn": "2020-10-08T17:05:40Z",
+      "side": 1,
+      "message": "There doesn\u0027t seem to be consensus on which version to use. Most files in frameworks/base use this format.",
+      "parentUuid": "910f0a90_349edadc",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 53
+      },
+      "revId": "ec38c1b0912ad42ebfa99d6f7f7d270eb185de1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "84259923_1839e5bb",
         "filename": "core/java/android/uwb/UwbManager.java",
         "patchSetId": 3
@@ -37,6 +61,30 @@
       "writtenOn": "2020-10-08T16:37:45Z",
       "side": 1,
       "message": "What was the lint message here?",
+      "range": {
+        "startLine": 235,
+        "startChar": 4,
+        "endLine": 235,
+        "endChar": 36
+      },
+      "revId": "ec38c1b0912ad42ebfa99d6f7f7d270eb185de1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88493383_ab9634d7",
+        "filename": "core/java/android/uwb/UwbManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1355916
+      },
+      "writtenOn": "2020-10-08T17:05:40Z",
+      "side": 1,
+      "message": "It said that using milliseconds is recommended unless the additional resolution is needed. Do you think that nanos are really necessary here?",
+      "parentUuid": "84259923_1839e5bb",
       "range": {
         "startLine": 235,
         "startChar": 4,

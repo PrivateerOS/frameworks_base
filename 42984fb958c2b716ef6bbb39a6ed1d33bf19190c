@@ -46,6 +46,30 @@
       },
       "revId": "42984fb958c2b716ef6bbb39a6ed1d33bf19190c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "569463e0_71611b0b",
+        "filename": "core/java/android/uwb/UwbManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1355916
+      },
+      "writtenOn": "2020-10-08T17:05:40Z",
+      "side": 1,
+      "message": "The issue is that without this (or some other) STATE_CHANGED_REASON, there is no valid reason when calling AdapterStateCallback.onStateChange when a client calls UwbManager.registerAdapterStateCallback since the state likely is not actively changing and the callback is being invoked because of a registration, not a state change.",
+      "parentUuid": "d4928d47_b0a1adff",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 73
+      },
+      "revId": "42984fb958c2b716ef6bbb39a6ed1d33bf19190c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
