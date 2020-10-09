@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4ad0529_db939b73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 17
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "Yes I have the CTS test here aosp/1396896",
+      "parentUuid": "a932075b_e5e3ec84",
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "12f649b0_acfe0451",
@@ -31,6 +49,30 @@
       "writtenOn": "2020-10-08T05:28:00Z",
       "side": 1,
       "message": "Nit : suggest phrasing this the other way around.\n\nThis algorithm may be available on devices released with XXX, and is guaranteed to be available on devices first shipped with Android 12.\n\nAlso if you\u0027re going to say this please have a ref to what apps can use to check that.",
+      "range": {
+        "startLine": 70,
+        "startChar": 1,
+        "endLine": 73,
+        "endChar": 26
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d99b7af_245b7528",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12f649b0_acfe0451",
       "range": {
         "startLine": 70,
         "startChar": 1,
@@ -64,6 +106,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3b5f8da_137156c2",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "I added this comment in the IpSecAlgorithm constructors so we don\u0027t need to have that for every algorithm",
+      "parentUuid": "2a76b49c_dcef4ba1",
+      "range": {
+        "startLine": 168,
+        "startChar": 59,
+        "endLine": 168,
+        "endChar": 61
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8e93ba3f_b46906a6",
@@ -77,6 +143,30 @@
       "writtenOn": "2020-10-08T05:28:00Z",
       "side": 1,
       "message": "bug number\n\nOr even make the change :)",
+      "range": {
+        "startLine": 210,
+        "startChar": 11,
+        "endLine": 210,
+        "endChar": 19
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f14760c5_4b6f0f1f",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8e93ba3f_b46906a6",
       "range": {
         "startLine": 210,
         "startChar": 11,
@@ -110,6 +200,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ad13ac2_f221a402",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "56273c4b_1f318321",
+      "range": {
+        "startLine": 339,
+        "startChar": 8,
+        "endLine": 340,
+        "endChar": 39
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "da21970f_65294381",
@@ -133,6 +247,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "65ab6f30_3034e97c",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da21970f_65294381",
+      "range": {
+        "startLine": 421,
+        "startChar": 32,
+        "endLine": 421,
+        "endChar": 46
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c5943c1f_2bb1176b",
@@ -146,6 +284,30 @@
       "writtenOn": "2020-10-08T05:28:00Z",
       "side": 1,
       "message": "...or here",
+      "range": {
+        "startLine": 432,
+        "startChar": 47,
+        "endLine": 432,
+        "endChar": 61
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59629e80_da308a91",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c5943c1f_2bb1176b",
       "range": {
         "startLine": 432,
         "startChar": 47,
@@ -203,6 +365,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7cab015_6b0fdb0c",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 17
+      },
+      "lineNbr": 1673,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "Done.\nChanged to accept the mandatory algorithms.",
+      "parentUuid": "ea259b54_90c75f6a",
+      "range": {
+        "startLine": 1673,
+        "startChar": 13,
+        "endLine": 1673,
+        "endChar": 99
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9593fe77_eff13f83",
@@ -226,6 +412,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3609ecc_954772d1",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "Ack. I think we can just name it #getOptionalAlgos",
+      "parentUuid": "9593fe77_eff13f83",
+      "range": {
+        "startLine": 201,
+        "startChar": 34,
+        "endLine": 201,
+        "endChar": 39
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5df410b1_89dba615",
@@ -239,6 +449,30 @@
       "writtenOn": "2020-10-08T05:28:00Z",
       "side": 1,
       "message": "This is the only difference with getMandatoryAlgos which makes this a bit confusing.\n\nConsider using CollectionUtils.filter or partition to generate this and have more concise, more readable code.",
+      "range": {
+        "startLine": 204,
+        "startChar": 44,
+        "endLine": 204,
+        "endChar": 45
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45cf577e_1c01eb5c",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5df410b1_89dba615",
       "range": {
         "startLine": 204,
         "startChar": 44,
@@ -274,6 +508,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "18a212fc_9c5bf9cd",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "The purpose of this test and #testLoadAlgosWithInvalidAlgoName is not protecting the compatibility. It is for the developer to verify the logic of resource validation.\n\nCurrently because no physical devices\u0027 config resource provide optional ipsec algorithms, we need to find a way to inject a test resource so that the resource validation logic can be test covered. However, I didn\u0027t find a way to overwrite the device overlay. The best I can do is to create a mMockResources and call #loadAlgos. I don\u0027t think it is allowed to do mock in CTS. So I do it in unit test.\n\nWithout these two tests, the code path of loading and validating resource will not be test covered before we release Android S",
+      "parentUuid": "ce600cc2_fa7d593c",
+      "range": {
+        "startLine": 219,
+        "startChar": 16,
+        "endLine": 219,
+        "endChar": 29
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "46277036_fdc2b1ff",
         "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
         "patchSetId": 17
@@ -285,6 +543,30 @@
       "writtenOn": "2020-10-08T05:28:00Z",
       "side": 1,
       "message": "0\n\n(safer *and* faster)",
+      "range": {
+        "startLine": 222,
+        "startChar": 54,
+        "endLine": 222,
+        "endChar": 79
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b15782a_d2b61cb6",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-09T01:45:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "46277036_fdc2b1ff",
       "range": {
         "startLine": 222,
         "startChar": 54,
