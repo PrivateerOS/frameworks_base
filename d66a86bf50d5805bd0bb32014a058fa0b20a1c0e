@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d681d86_7d8b367a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1778206
+      },
+      "writtenOn": "2020-10-09T03:07:48Z",
+      "side": 1,
+      "message": "\u003e Patch Set 7: Verified+1 Autosubmit+1 Presubmit-Ready+1 Code-Review+2\n\u003e \n\u003e OK, I\u0027ve confirmed that \"Google CLA\" covers \"Android CLA\".  So your status should be fine.\n\u003e \n\u003e I\u0027ve also enabled autosubmit so this change will automatically get merged once the build bot confirms it doesn\u0027t break builds.\n\u003e \n\u003e Thank you for your patch and sorry for our slow response!\n\n",
+      "revId": "d66a86bf50d5805bd0bb32014a058fa0b20a1c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
