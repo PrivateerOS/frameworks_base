@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "82ba9ff2_a1b737bb",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T16:36:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d2dc9322_4383cd47",
+      "range": {
+        "startLine": 201,
+        "startChar": 69,
+        "endLine": 201,
+        "endChar": 75
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a639d050_8e06e24d",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-10-12T15:36:17Z",
       "side": 1,
       "message": "one",
+      "range": {
+        "startLine": 202,
+        "startChar": 22,
+        "endLine": 202,
+        "endChar": 25
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "da5219b4_d05a5e19",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T16:36:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a639d050_8e06e24d",
       "range": {
         "startLine": 202,
         "startChar": 22,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "781bfddf_3abaca1f",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T16:36:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce245735_05d0a67d",
+      "range": {
+        "startLine": 229,
+        "startChar": 90,
+        "endLine": 231,
+        "endChar": 46
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0304a4c4_c1985347",
@@ -83,6 +155,30 @@
       "writtenOn": "2020-10-12T15:36:17Z",
       "side": 1,
       "message": "a",
+      "range": {
+        "startLine": 240,
+        "startChar": 16,
+        "endLine": 240,
+        "endChar": 18
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6fc3388e_36159550",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T16:36:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0304a4c4_c1985347",
       "range": {
         "startLine": 240,
         "startChar": 16,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed43332d_c04d1087",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T16:36:27Z",
+      "side": 1,
+      "message": "no matter we return 0.0.44.0 or 0.0.44.127(or .255). It do not affect the subAddress. This function just select the sub prefix which is 44 here. The subAddress would be AND with suffix mask.\nSee l. 266(getLinkAddress(downstreamPrefix, subAddress)) and l.278\n\n    private LinkAddress getLinkAddress(final IpPrefix prefix, final int subAddress) {\n        if (prefix \u003d\u003d null) return null;\n\n        final InetAddress address \u003d intToInet4AddressHTH(getPrefixBaseAddress(prefix) | subAddress);\n        return new LinkAddress(address, PREFIX_LENGTH);\n    }\n\nBut probably And with netmask would be more readable ?",
+      "parentUuid": "c3bdb3e1_8a69bedf",
+      "range": {
+        "startLine": 242,
+        "startChar": 56,
+        "endLine": 242,
+        "endChar": 57
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "27133e65_677f4e2b",
@@ -129,6 +249,30 @@
       "writtenOn": "2020-10-12T15:36:17Z",
       "side": 1,
       "message": "This is incorrect, should be 0xfff00000.",
+      "range": {
+        "startLine": 246,
+        "startChar": 61,
+        "endLine": 246,
+        "endChar": 66
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85a436f2_f39d50c3",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T16:36:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "27133e65_677f4e2b",
       "range": {
         "startLine": 246,
         "startChar": 61,
@@ -162,6 +306,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b7abcb7_34932d39",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T16:36:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "baa03fbc_6982e233",
+      "range": {
+        "startLine": 248,
+        "startChar": 8,
+        "endLine": 248,
+        "endChar": 78
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d98af03c_57968529",
@@ -175,6 +343,30 @@
       "writtenOn": "2020-10-12T15:36:17Z",
       "side": 1,
       "message": "Suggest calling this \"base\" instead of root, to match getPrefixBaseAddress.",
+      "range": {
+        "startLine": 249,
+        "startChar": 18,
+        "endLine": 249,
+        "endChar": 22
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcfa9d56_99abf366",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T16:36:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d98af03c_57968529",
       "range": {
         "startLine": 249,
         "startChar": 18,
