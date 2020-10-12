@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "78530c9d_f7656978",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T13:50:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ec8f683d_f78f9145",
+      "range": {
+        "startLine": 196,
+        "startChar": 16,
+        "endLine": 196,
+        "endChar": 32
+      },
+      "revId": "4a97e942498abf1f1e6e23541bd31203fc6be829",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "389ee761_25082b9c",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-10-12T12:44:47Z",
       "side": 1,
       "message": "Do you need this? getPrefixAddress (or whatever you rename it to) always returns the zero address in the prefix. And by definition, ANDing any address in the prefix (including the zero address) with the subnet mask always returns the zero address in the prefix.",
+      "range": {
+        "startLine": 243,
+        "startChar": 61,
+        "endLine": 243,
+        "endChar": 80
+      },
+      "revId": "4a97e942498abf1f1e6e23541bd31203fc6be829",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5bc0df3_00cf9460",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T13:50:23Z",
+      "side": 1,
+      "message": "Removed.",
+      "parentUuid": "389ee761_25082b9c",
       "range": {
         "startLine": 243,
         "startChar": 61,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5a00265_93b16a7e",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T13:50:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "396a5772_877ce9ce",
+      "range": {
+        "startLine": 244,
+        "startChar": 8,
+        "endLine": 244,
+        "endChar": 69
+      },
+      "revId": "4a97e942498abf1f1e6e23541bd31203fc6be829",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4e865664_f619bc89",
@@ -83,6 +155,30 @@
       "writtenOn": "2020-10-12T12:44:47Z",
       "side": 1,
       "message": "... then, here you would no longer need to pass in the subAddress. You could just remove that parameter, and simply do:\n\n        IpPrefix downstreamPrefix \u003d findAvailablePrefixFromRange(\n                 rootAddress, (~prefixRangeMask) + 1, prefixRangeMask);",
+      "range": {
+        "startLine": 246,
+        "startChar": 0,
+        "endLine": 247,
+        "endChar": 83
+      },
+      "revId": "4a97e942498abf1f1e6e23541bd31203fc6be829",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3df711e_b57b302d",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T13:50:23Z",
+      "side": 1,
+      "message": "No, we should pass randomPrefixStart as suggested above.",
+      "parentUuid": "4e865664_f619bc89",
       "range": {
         "startLine": 246,
         "startChar": 0,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "825c8f4a_0aa503ad",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T13:50:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4d11bfb3_9c61a558",
+      "range": {
+        "startLine": 253,
+        "startChar": 14,
+        "endLine": 253,
+        "endChar": 16
+      },
+      "revId": "4a97e942498abf1f1e6e23541bd31203fc6be829",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a0374c5a_9e69d305",
@@ -139,6 +259,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e7623ac_18f572a3",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T13:50:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a0374c5a_9e69d305",
+      "range": {
+        "startLine": 259,
+        "startChar": 47,
+        "endLine": 259,
+        "endChar": 96
+      },
+      "revId": "4a97e942498abf1f1e6e23541bd31203fc6be829",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b2260908_adfcf371",
@@ -152,6 +296,30 @@
       "writtenOn": "2020-10-12T12:44:47Z",
       "side": 1,
       "message": "This would just be 0.",
+      "range": {
+        "startLine": 267,
+        "startChar": 27,
+        "endLine": 267,
+        "endChar": 32
+      },
+      "revId": "4a97e942498abf1f1e6e23541bd31203fc6be829",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0905d2c8_9bc8398a",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T13:50:23Z",
+      "side": 1,
+      "message": "No, this may be zero or randomPrefixStart. Always be zero here means we always try zero first if there is conflict.",
+      "parentUuid": "b2260908_adfcf371",
       "range": {
         "startLine": 267,
         "startChar": 27,
