@@ -33,6 +33,24 @@
       "message": "I think TestLooper wasn\u0027t designed to be started (calling loop() on the Looper), so there was no need for being able to quit the Looper.\n\nI am worried about some unwanted side-effects of having a looping Looper and messing with its MessageQueue while it\u0027s running. Also note that the Clock passed in to TestLooper isn\u0027t used in Looper or MessageQueue, which could lead to unexpected behaviour if they mismatch.\n\nCan you achieve your goal with #moveTimeForward \u0026 #dispatchAll or #startAutoDispatch (starts a Thread dispatching Messages every 10ms for 100 iterations), without starting the underlying Looper?",
       "revId": "f311c9f81612c0675c9202e8780a9116ee37dfcb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5bfe0f30_0073d9c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-12T07:54:08Z",
+      "side": 1,
+      "message": "@Robert,\n  Not sure about clock part.\nBut we cannot achieve our goal w/o modifying this.\nThe reason is: The ConnectivityService requires messages to be strictly dispatched on the same thread where the looper was created at.\n Since we\u0027ll need to create TestLooper at setup() and,\n   1. the setup() and tests are not on the same thread.\n   2. startAutoDispatch dispatches the message on a different thread.\nHence the test won\u0027t run.\n\nTo deal with this, I create a dedicated thread and put the looper on it.\nThis is also what ConnectivityService want.\nHowever, without allow quit, the thread created in the test cannot be quitted.\n\nany thought?\n\n@Jean,\n Since setup() and tests are not going to run at the same time, is it ok if we invalidate ensureRunningOnConnectivityServiceThread() in the test. If so we can use existing TestLooper without modifying it. And don\u0027t really need to create CS handler thread since everything is dispatched on TestLooper#AutoDispatchThread.\n\nany thought?",
+      "parentUuid": "9838f084_6c093d25",
+      "revId": "f311c9f81612c0675c9202e8780a9116ee37dfcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
