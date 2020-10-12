@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6a795dc_83feb947",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T12:04:36Z",
+      "side": 1,
+      "message": "// The largest offset within the prefix assignment block that still conflicts with conflictPrefix.",
+      "range": {
+        "startLine": 236,
+        "startChar": 8,
+        "endLine": 236,
+        "endChar": 99
+      },
+      "revId": "72e595caf531681c352d5ec784a4e38d8c69a22a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c78ffdbf_6ec6c085",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T12:04:36Z",
+      "side": 1,
+      "message": "This is hard to follow. Maybe:\n\n// Pick an address a full prefix (1 \u003c\u003c (32 - PREFIX_LENGTH) addresses) greater than maxConflict.\n// This ensures that the selected prefix never overlaps with conflictPrefix.",
+      "range": {
+        "startLine": 239,
+        "startChar": 8,
+        "endLine": 239,
+        "endChar": 94
+      },
+      "revId": "72e595caf531681c352d5ec784a4e38d8c69a22a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "394800be_6f8ab789",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T12:04:36Z",
+      "side": 1,
+      "message": "Suggest adding comments to explain.\n\n    // The netmask of the prefix assignment block (e.g., 0xfffff for 172.16.0.0/12).\n    final int prefixRangeMask \u003d prefixLengthToV4NetmaskIntHTH(prefixRange.getPrefixLength());\n\n    // The zero address in the block (e.g., 0xac100000 for 172.16.0.0/12).\n    final int rootAddress \u003d getPrefixAddress(prefixRange) \u0026 prefixRangeMask;\n\n    // A random offset within that block that does not result in an IPv4 address ending in\n    // .0, .1, or .255 (e.g., 0x2cf17).\n    final int subAddress \u003d getSanitizedSubAddr(~prefixRangeMask);",
+      "range": {
+        "startLine": 244,
+        "startChar": 8,
+        "endLine": 244,
+        "endChar": 97
+      },
+      "revId": "72e595caf531681c352d5ec784a4e38d8c69a22a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46050789_4bf5a8d1",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T12:04:36Z",
+      "side": 1,
+      "message": "// Find a local address of prefix length PREFIX_LENGTH between subAddress and the end of the\n// block, such that the prefix does not conflict with any upstream.",
+      "range": {
+        "startLine": 248,
+        "startChar": 8,
+        "endLine": 248,
+        "endChar": 70
+      },
+      "revId": "72e595caf531681c352d5ec784a4e38d8c69a22a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f978c02d_2c32ae48",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T12:04:36Z",
+      "side": 1,
+      "message": "// If that failed, do the same, but between the first subnet in the prefix assignment block and subAddress.",
+      "range": {
+        "startLine": 252,
+        "startChar": 8,
+        "endLine": 252,
+        "endChar": 73
+      },
+      "revId": "72e595caf531681c352d5ec784a4e38d8c69a22a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0c9ea3e_17736141",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T12:04:36Z",
+      "side": 1,
+      "message": "Add a note that this code only works because PREFIX_LENGTH is not longer than 24?",
+      "range": {
+        "startLine": 290,
+        "startChar": 42,
+        "endLine": 290,
+        "endChar": 43
+      },
+      "revId": "72e595caf531681c352d5ec784a4e38d8c69a22a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
