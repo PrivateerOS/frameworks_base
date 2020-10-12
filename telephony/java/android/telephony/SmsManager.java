@@ -2539,7 +2539,15 @@ public final class SmsManager {
         }
         MmsManager m = (MmsManager) context.getSystemService(Context.MMS_SERVICE);
         if (m != null) {
-            m.sendMultimediaMessage(getSubscriptionId(), contentUri, locationUrl, configOverrides,
+            int subId = getSubscriptionId();
+            if (mSubId == SubscriptionManager.DEFAULT_SUBSCRIPTION_ID
+                    && subId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+                int[] subIds = SubscriptionManager.getSubId(0 /* slotIndex */);
+                if (subIds != null) {
+                    subId = subIds[0];
+                }
+            }
+            m.sendMultimediaMessage(subId, contentUri, locationUrl, configOverrides,
                     sentIntent, 0L /* messageId */);
         }
     }
@@ -2576,8 +2584,16 @@ public final class SmsManager {
         }
         MmsManager m = (MmsManager) context.getSystemService(Context.MMS_SERVICE);
         if (m != null) {
-            m.downloadMultimediaMessage(getSubscriptionId(), locationUrl, contentUri,
-                    configOverrides, downloadedIntent, 0L /* messageId */);
+            int subId = getSubscriptionId();
+            if (mSubId == SubscriptionManager.DEFAULT_SUBSCRIPTION_ID
+                    && subId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+                int[] subIds = SubscriptionManager.getSubId(0 /* slotIndex */);
+                if (subIds != null) {
+                    subId = subIds[0];
+                }
+            }
+            m.downloadMultimediaMessage(subId, locationUrl, contentUri, configOverrides,
+                    downloadedIntent, 0L /* messageId */);
         }
     }
 
