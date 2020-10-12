@@ -990,11 +990,6 @@ public abstract class ApexManager {
             // the /apex directory is just a symlink to /system/apex.
             List<ActiveApexInfo> result = new ArrayList<>();
             File apexDir = Environment.getApexDirectory();
-            // In flattened configuration, init special-case the art directory and bind-mounts
-            // com.android.art.{release|debug} to com.android.art. At the time of writing, these
-            // directories are copied from the kArtApexDirNames variable in
-            // system/core/init/mount_namespace.cpp.
-            String[] skipDirs = {"com.android.art.release", "com.android.art.debug"};
             if (apexDir.isDirectory()) {
                 File[] files = apexDir.listFiles();
                 // listFiles might be null if system server doesn't have permission to read
@@ -1002,10 +997,11 @@ public abstract class ApexManager {
                 if (files != null) {
                     for (File file : files) {
                         if (file.isDirectory() && !file.getName().contains("@")) {
-                            for (String skipDir : skipDirs) {
-                                if (file.getName().equals(skipDir)) {
-                                    continue;
-                                }
+                            if (file.getName().equals("com.android.art.debug")) {
+                                // In flattened configuration, init special-cases the art debug APEX
+                                // directory and bind-mounts com.android.art.debug to
+                                // com.android.art.
+                                continue;
                             }
                             result.add(new ActiveApexInfo(file, Environment.getRootDirectory()));
                         }
