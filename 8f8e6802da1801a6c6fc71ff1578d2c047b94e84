@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1d1acfb_2f2b058d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060227
+      },
+      "writtenOn": "2020-10-12T20:32:08Z",
+      "side": 1,
+      "message": "LGTM, but is there a reason you\u0027re making the change in master instead of rvc-dev? If you make the change in master, it won\u0027t go live until we publish S preview docs. Or are you planning on cherrypicking the fix to RVC?",
+      "revId": "8f8e6802da1801a6c6fc71ff1578d2c047b94e84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
