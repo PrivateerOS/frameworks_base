@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa32a096_0172b756",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T00:53:49Z",
+      "side": 1,
+      "message": "This CL rewrites a lot of the IP address allocation code without adding a lot of test coverage for it. How confident are you that this rewrite is correct? Perhaps we should use this CL as an opportunity to add more test coverage?",
+      "range": {
+        "startLine": 199,
+        "startChar": 0,
+        "endLine": 237,
+        "endChar": 5
+      },
+      "revId": "44f6e13a0c924201c2483195dea7b4c3aa1e542d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
