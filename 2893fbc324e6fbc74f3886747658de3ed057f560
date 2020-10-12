@@ -532,6 +532,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3c9b45fd_63a5b793",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-12T12:44:54Z",
+      "side": 1,
+      "message": "\u003e I don\u0027t think it is allowed to do mock in CTS.\n\nWould you have any reference and rationale for such a prohibition ? I have no idea where this is coming from. For what it\u0027s worth, from an aosp tree :\n\n$ grep mock cts/tests/tests/**.{java,kt} | wc -l\n6947",
+      "parentUuid": "18a212fc_9c5bf9cd",
+      "range": {
+        "startLine": 219,
+        "startChar": 16,
+        "endLine": 219,
+        "endChar": 29
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "46277036_fdc2b1ff",
         "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
         "patchSetId": 17

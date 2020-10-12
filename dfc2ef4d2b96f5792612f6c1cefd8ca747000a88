@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d17a2e9_577066a9",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-12T12:44:54Z",
+      "side": 1,
+      "message": "s/or later version/or later/",
+      "range": {
+        "startLine": 71,
+        "startChar": 64,
+        "endLine": 71,
+        "endChar": 80
+      },
+      "revId": "dfc2ef4d2b96f5792612f6c1cefd8ca747000a88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "485b798c_657c1d9b",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-12T12:44:54Z",
+      "side": 1,
+      "message": "No I meant, what *apps* can use. How am I supposed to write that code as an app developer ? App devs usually know how to test for Build.VERSION.SDK_INT, but how do you test for the first shipped version ?\n\n(also Settings tells you about the current version, not the first shipped version).",
+      "range": {
+        "startLine": 71,
+        "startChar": 82,
+        "endLine": 72,
+        "endChar": 40
+      },
+      "revId": "dfc2ef4d2b96f5792612f6c1cefd8ca747000a88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec09400a_fb0fc8b8",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-12T12:44:54Z",
+      "side": 1,
+      "message": "I think you could remove this and simplify by simply doing this work the other way around (load and check the optional algorithms first, meaning you can just check against enabledAlgos, and the mandatory algos afterwards)",
+      "range": {
+        "startLine": 338,
+        "startChar": 65,
+        "endLine": 338,
+        "endChar": 77
+      },
+      "revId": "dfc2ef4d2b96f5792612f6c1cefd8ca747000a88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfa25fdd_32753d95",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-12T12:44:54Z",
+      "side": 1,
+      "message": "s/it/here/",
+      "range": {
+        "startLine": 402,
+        "startChar": 36,
+        "endLine": 402,
+        "endChar": 39
+      },
+      "revId": "dfc2ef4d2b96f5792612f6c1cefd8ca747000a88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3273546b_fb0e2352",
+        "filename": "core/java/android/net/IpSecAlgorithm.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-12T12:44:54Z",
+      "side": 1,
+      "message": "You don\u0027t need this. Javac is smart enough to understand that the next line is where it ends and the values are not used.",
+      "range": {
+        "startLine": 403,
+        "startChar": 0,
+        "endLine": 404,
+        "endChar": 57
+      },
+      "revId": "dfc2ef4d2b96f5792612f6c1cefd8ca747000a88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
