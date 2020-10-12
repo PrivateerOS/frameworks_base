@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2dc9322_4383cd47",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T15:36:17Z",
+      "side": 1,
+      "message": "\"in-use\" or \"currently used\"",
+      "range": {
+        "startLine": 201,
+        "startChar": 69,
+        "endLine": 201,
+        "endChar": 75
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a639d050_8e06e24d",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T15:36:17Z",
+      "side": 1,
+      "message": "one",
+      "range": {
+        "startLine": 202,
+        "startChar": 22,
+        "endLine": 202,
+        "endChar": 25
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce245735_05d0a67d",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T15:36:17Z",
+      "side": 1,
+      "message": "if the previously selected prefix is... and the conflicting prefix is, then the max address...",
+      "range": {
+        "startLine": 229,
+        "startChar": 90,
+        "endLine": 231,
+        "endChar": 46
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0304a4c4_c1985347",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T15:36:17Z",
+      "side": 1,
+      "message": "a",
+      "range": {
+        "startLine": 240,
+        "startChar": 16,
+        "endLine": 240,
+        "endChar": 18
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3bdb3e1_8a69bedf",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T15:36:17Z",
+      "side": 1,
+      "message": "This seems incorrect.\nIn the while loop in findAvailablePrefixFromRange, the newSubPrefix variable is intended to be the *start* of a prefix of length PREFIX_LENGTH. But here you\u0027re just returning an arbitrary address.\n\nExample: consider prefix 192.168.43.0 conflicting with upstream prefix 192.168.43.64/26. If I\u0027m doing the numbers right, then maxConflict \u003d 0.0.43.127 and this method adds 256 and returns 0.0.44.127. That sort of works but it means that the local address in the prefix can only be 127 or 255 regardless of what subAddress was.\n\nIt seems like in this case we should 0.0.44.0 instead. You should and it with the netmask corresponding with PREFIX_LENGTH, no?",
+      "range": {
+        "startLine": 242,
+        "startChar": 56,
+        "endLine": 242,
+        "endChar": 57
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27133e65_677f4e2b",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T15:36:17Z",
+      "side": 1,
+      "message": "This is incorrect, should be 0xfff00000.",
+      "range": {
+        "startLine": 246,
+        "startChar": 61,
+        "endLine": 246,
+        "endChar": 66
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "baa03fbc_6982e233",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T15:36:17Z",
+      "side": 1,
+      "message": "Suggest adding a blank line before each of these comments to make the code easier to read.",
+      "range": {
+        "startLine": 248,
+        "startChar": 8,
+        "endLine": 248,
+        "endChar": 78
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d98af03c_57968529",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-12T15:36:17Z",
+      "side": 1,
+      "message": "Suggest calling this \"base\" instead of root, to match getPrefixBaseAddress.",
+      "range": {
+        "startLine": 249,
+        "startChar": 18,
+        "endLine": 249,
+        "endChar": 22
+      },
+      "revId": "64c7ac47810e95748d8423ac9e41ce7303602c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
