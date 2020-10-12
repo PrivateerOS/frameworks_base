@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ec0af2d_41dce5b8",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-12T11:21:18Z",
+      "side": 1,
+      "message": "This and the sub-methods seem quite complicated because they search for an address and a prefix at the same time.\nI think it would be simpler to just search for a prefix that has no conflict, then choose an address from that prefix.\n\nSo instead of \"getNextSubAddress\" you have \"getNextSubPrefix\", which is just:\n(conflictPrefixAddress | ~conflictPrefixMask) + 1\n\nAnd you only start searching for the subAddress once you have a non-conflicting prefix.",
+      "range": {
+        "startLine": 259,
+        "startChar": 24,
+        "endLine": 259,
+        "endChar": 53
+      },
+      "revId": "337eef3e3b7eabd77ebdfb902974ad6c55027d82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
