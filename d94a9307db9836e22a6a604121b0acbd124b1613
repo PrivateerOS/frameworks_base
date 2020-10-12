@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47d90c1d_740b1caf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-12T08:57:41Z",
+      "side": 1,
+      "message": "Still LGTM assuming TH will be happy.",
+      "revId": "d94a9307db9836e22a6a604121b0acbd124b1613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
