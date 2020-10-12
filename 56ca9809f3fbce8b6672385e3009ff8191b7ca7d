@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "760f7ea0_fa434201",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1104994
+      },
+      "writtenOn": "2020-10-12T17:29:32Z",
+      "side": 1,
+      "message": "This supersedes CL/318172931. Making in the change in the source code, which fixes the typo in both the kotlin and java refdocs.",
+      "revId": "56ca9809f3fbce8b6672385e3009ff8191b7ca7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
