@@ -22,6 +22,30 @@
       },
       "revId": "44f6e13a0c924201c2483195dea7b4c3aa1e542d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49936296_b9fdcc96",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-12T11:45:52Z",
+      "side": 1,
+      "message": "Add more test at patchset 8 that iterate the conflict range cases inside 192.168.0.0/16 and all of private address ranges.",
+      "parentUuid": "aa32a096_0172b756",
+      "range": {
+        "startLine": 199,
+        "startChar": 0,
+        "endLine": 237,
+        "endChar": 5
+      },
+      "revId": "44f6e13a0c924201c2483195dea7b4c3aa1e542d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
