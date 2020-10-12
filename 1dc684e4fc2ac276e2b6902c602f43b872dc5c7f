@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba175efc_81bafd89",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 10331,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-10-12T18:54:54Z",
+      "side": 1,
+      "message": "🤮 that\u0027s really unfortunate.  I guess documenting this existing behavior is a step in the right direction.",
+      "range": {
+        "startLine": 10330,
+        "startChar": 7,
+        "endLine": 10331,
+        "endChar": 44
+      },
+      "revId": "1dc684e4fc2ac276e2b6902c602f43b872dc5c7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
