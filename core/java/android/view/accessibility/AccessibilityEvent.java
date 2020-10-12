@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package android.view.accessibility;
+packages android.view.accessibility;
 
 import android.annotation.IntDef;
 import android.annotation.NonNull;
