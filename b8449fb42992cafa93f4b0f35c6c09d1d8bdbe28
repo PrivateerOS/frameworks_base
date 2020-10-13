@@ -178,6 +178,322 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "59c6266a_02920da3",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "Suggest picking a different number than .5 since you use .5 above. It\u0027s confusing that both the selected downstream addresses and the conflicting upstreams use .5.",
+      "range": {
+        "startLine": 337,
+        "startChar": 44,
+        "endLine": 337,
+        "endChar": 46
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "732d32bc_aaf29565",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "Ditto, pick something different here. Something that looks different such as 192.168.149.12/19.",
+      "range": {
+        "startLine": 347,
+        "startChar": 41,
+        "endLine": 347,
+        "endChar": 46
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64fad97a_bbe60756",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "Ditto, pick a different addresss? It could be lower than the original address. Something like 192.129.x.x/18.",
+      "range": {
+        "startLine": 358,
+        "startChar": 44,
+        "endLine": 358,
+        "endChar": 46
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "339f464b_0ff7f9d5",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "by the previous one (but not the first one)",
+      "range": {
+        "startLine": 360,
+        "startChar": 61,
+        "endLine": 360,
+        "endChar": 76
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12398227_8c0604c3",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "no, it\u0027s 160-191.",
+      "range": {
+        "startLine": 368,
+        "startChar": 33,
+        "endLine": 368,
+        "endChar": 42
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ab09810_bdc6e14f",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "Ditto, pick another address. Anything between 192.168.128.0 and 192.168.255.255 will work.",
+      "range": {
+        "startLine": 374,
+        "startChar": 40,
+        "endLine": 374,
+        "endChar": 46
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "033163b2_ebff4781",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "ditto\n\nAlso, do you have a test to ensure that if a smaller prefix is added to an upstream, that whole /24 is skipped? If not, might want to add one here. Assign something like 192.168.0.160/25 and 192.168.1.243/28 to upstreams, and check that the next prefix is 192.168.2.5/24.",
+      "range": {
+        "startLine": 385,
+        "startChar": 41,
+        "endLine": 385,
+        "endChar": 44
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3deadb4_d08d8ce9",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 388,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "Can you add a test that adds an upstream that does *not* conflict, and checks that the IP address doesn\u0027t change?",
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b2d2a4b_601a19af",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 395,
+        "startChar": 43,
+        "endLine": 395,
+        "endChar": 45
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "676b6e59_4ce56dd8",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "Maybe add 192.168.0.0/17 and see that the code returns something in 172.16.0.0 instead of staying in 192.168.0.0/16, because there is nothing free? I know this is tested below but it can\u0027t hurt to add it here as well.",
+      "range": {
+        "startLine": 404,
+        "startChar": 4,
+        "endLine": 404,
+        "endChar": 5
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e46bdc7b_262c7c36",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "ditto, pick something else? 42?",
+      "range": {
+        "startLine": 408,
+        "startChar": 52,
+        "endLine": 408,
+        "endChar": 54
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db054e5f_f3bd4863",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 416,
+        "startChar": 41,
+        "endLine": 416,
+        "endChar": 45
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82db4b09_b5e20931",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "Suggest making this nonzero. 192.1.2.3 would work.",
+      "range": {
+        "startLine": 427,
+        "startChar": 37,
+        "endLine": 427,
+        "endChar": 42
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "257525ef_4eaf986f",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 507,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:51:14Z",
+      "side": 1,
+      "message": "Can you add a test where the conflicting prefix is larger than the entire range, such as 192.0.0.0/8 or something?",
+      "range": {
+        "startLine": 507,
+        "startChar": 4,
+        "endLine": 507,
+        "endChar": 5
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9bd05c94_e01b5d30",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/TetheringTest.java",
         "patchSetId": 15
