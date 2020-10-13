@@ -199,6 +199,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf18a933_4c98c567",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59c6266a_02920da3",
+      "range": {
+        "startLine": 337,
+        "startChar": 44,
+        "endLine": 337,
+        "endChar": 46
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "732d32bc_aaf29565",
@@ -212,6 +236,30 @@
       "writtenOn": "2020-10-13T06:51:14Z",
       "side": 1,
       "message": "Ditto, pick something different here. Something that looks different such as 192.168.149.12/19.",
+      "range": {
+        "startLine": 347,
+        "startChar": 41,
+        "endLine": 347,
+        "endChar": 46
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86da3c41_40a5f8cc",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "732d32bc_aaf29565",
       "range": {
         "startLine": 347,
         "startChar": 41,
@@ -245,6 +293,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed018577_ff765c67",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "64fad97a_bbe60756",
+      "range": {
+        "startLine": 358,
+        "startChar": 44,
+        "endLine": 358,
+        "endChar": 46
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "339f464b_0ff7f9d5",
@@ -258,6 +330,30 @@
       "writtenOn": "2020-10-13T06:51:14Z",
       "side": 1,
       "message": "by the previous one (but not the first one)",
+      "range": {
+        "startLine": 360,
+        "startChar": 61,
+        "endLine": 360,
+        "endChar": 76
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9e1e57f_76ffc4d5",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "339f464b_0ff7f9d5",
       "range": {
         "startLine": 360,
         "startChar": 61,
@@ -291,6 +387,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "700535fe_ebc2f851",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "I mean 128 ~ 159(previous one) and 159 ~ 191",
+      "parentUuid": "12398227_8c0604c3",
+      "range": {
+        "startLine": 368,
+        "startChar": 33,
+        "endLine": 368,
+        "endChar": 42
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4ab09810_bdc6e14f",
@@ -304,6 +424,30 @@
       "writtenOn": "2020-10-13T06:51:14Z",
       "side": 1,
       "message": "Ditto, pick another address. Anything between 192.168.128.0 and 192.168.255.255 will work.",
+      "range": {
+        "startLine": 374,
+        "startChar": 40,
+        "endLine": 374,
+        "endChar": 46
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b08316d1_698d4182",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4ab09810_bdc6e14f",
       "range": {
         "startLine": 374,
         "startChar": 40,
@@ -337,6 +481,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e39bb3b_32c0b150",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Yes, already test smaller prefix at l.337",
+      "parentUuid": "033163b2_ebff4781",
+      "range": {
+        "startLine": 385,
+        "startChar": 41,
+        "endLine": 385,
+        "endChar": 44
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a3deadb4_d08d8ce9",
@@ -354,6 +522,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b9c1619_4d1196d9",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 388,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3deadb4_d08d8ce9",
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2b2d2a4b_601a19af",
@@ -367,6 +553,30 @@
       "writtenOn": "2020-10-13T06:51:14Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 395,
+        "startChar": 43,
+        "endLine": 395,
+        "endChar": 45
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "734d639b_c13724a2",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b2d2a4b_601a19af",
       "range": {
         "startLine": 395,
         "startChar": 43,
@@ -400,6 +610,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "54a99c63_504dbb85",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "676b6e59_4ce56dd8",
+      "range": {
+        "startLine": 404,
+        "startChar": 4,
+        "endLine": 404,
+        "endChar": 5
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e46bdc7b_262c7c36",
@@ -413,6 +647,30 @@
       "writtenOn": "2020-10-13T06:51:14Z",
       "side": 1,
       "message": "ditto, pick something else? 42?",
+      "range": {
+        "startLine": 408,
+        "startChar": 52,
+        "endLine": 408,
+        "endChar": 54
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b62b9e1_94875d58",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e46bdc7b_262c7c36",
       "range": {
         "startLine": 408,
         "startChar": 52,
@@ -446,6 +704,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c66e4880_15f1a139",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db054e5f_f3bd4863",
+      "range": {
+        "startLine": 416,
+        "startChar": 41,
+        "endLine": 416,
+        "endChar": 45
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "82db4b09_b5e20931",
@@ -469,6 +751,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "387e8f1f_18da7897",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "82db4b09_b5e20931",
+      "range": {
+        "startLine": 427,
+        "startChar": 37,
+        "endLine": 427,
+        "endChar": 42
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "257525ef_4eaf986f",
@@ -482,6 +788,30 @@
       "writtenOn": "2020-10-13T06:51:14Z",
       "side": 1,
       "message": "Can you add a test where the conflicting prefix is larger than the entire range, such as 192.0.0.0/8 or something?",
+      "range": {
+        "startLine": 507,
+        "startChar": 4,
+        "endLine": 507,
+        "endChar": 5
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "01ef1cf5_77404ce9",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 507,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-13T07:56:55Z",
+      "side": 1,
+      "message": "I did test it, see l.427",
+      "parentUuid": "257525ef_4eaf986f",
       "range": {
         "startLine": 507,
         "startChar": 4,
