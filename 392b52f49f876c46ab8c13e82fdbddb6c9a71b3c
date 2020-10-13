@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b4dabaf_040c017f",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/TetheringTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1912,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:26:37Z",
+      "side": 0,
+      "message": "Thanks for refactoring this and cleaning it up.",
+      "range": {
+        "startLine": 1906,
+        "startChar": 0,
+        "endLine": 1912,
+        "endChar": 30
+      },
+      "revId": "392b52f49f876c46ab8c13e82fdbddb6c9a71b3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

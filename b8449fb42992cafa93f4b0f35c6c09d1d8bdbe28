@@ -102,6 +102,75 @@
       },
       "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9bd05c94_e01b5d30",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/TetheringTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1910,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:26:37Z",
+      "side": 1,
+      "message": "Why not take a LinkAddress here and pass it through to buildV4UpstreamState?",
+      "range": {
+        "startLine": 1910,
+        "startChar": 34,
+        "endLine": 1910,
+        "endChar": 83
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77cac94f_8746f62b",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/TetheringTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1936,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:26:37Z",
+      "side": 1,
+      "message": "Initially I was confused as to why this 30 was not taken from the captor. But then I realized that this code is expecting the IPv4 address mask to be /24, and thus uses 30 here as a prefix that is smaller than that. Maybe add a comment?\n\n    // Cause a prefix conflict by assigning a /30 out of the downstream\u0027s /24 to the upstream.\n\nAlso this could just do:\n\n    new LinkAddress(ipv4Address, 30)",
+      "range": {
+        "startLine": 1936,
+        "startChar": 38,
+        "endLine": 1936,
+        "endChar": 40
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f293113b_7ae0fcf5",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/TetheringTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1968,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T06:26:37Z",
+      "side": 1,
+      "message": "This would be:\n\n    new LinkAddress(\"192.168.0.100/16\")",
+      "range": {
+        "startLine": 1968,
+        "startChar": 25,
+        "endLine": 1968,
+        "endChar": 44
+      },
+      "revId": "b8449fb42992cafa93f4b0f35c6c09d1d8bdbe28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
