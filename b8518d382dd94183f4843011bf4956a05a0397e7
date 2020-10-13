@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0712b207_21fe4220",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T03:50:23Z",
+      "side": 1,
+      "message": "If we\u0027re worried about the impact on OEMs of these changes, how about *not* putting 192.168.0.0/16 first? That way, OEMs testing this code will immediately notice the difference and exercise any codepaths that depend on the particular IP ranges being used.\n\nIn case: per discussion during the meeting today, maybe for now just:\n- Add a parameter to this constructor to allow the caller to pass in mTetheringPrefixes\n- Add a two-arg constructor that calls the three-arg constructor with 192.168.0.0/16 only:\n\n    public PrivateAddressCoordinator(Context context, TetheringConfiguration config,\n            List\u003cIpPrefix\u003e prefixPools) {\n        ... all the existing code.\n    }\n\n    public PrivateAddressCoordinator(Context context, TetheringConfiguration config,\n            List\u003cIpPrefix\u003e prefixPools) {\n        this(context, config, new ArrayList\u003c\u003e(Arrays.asList(\n                new IpPrefix(\"192.168.0.0/16\"))));\n    }",
+      "range": {
+        "startLine": 93,
+        "startChar": 0,
+        "endLine": 95,
+        "endChar": 45
+      },
+      "revId": "b8518d382dd94183f4843011bf4956a05a0397e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4882798b_accfb962",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T03:50:23Z",
+      "side": 1,
+      "message": "For example, for a /24 prefix within 172.26.0.0/12, this will be a multiple of 256 in [0, 1048576). In other words, a random 32-bit number with mask 0x000fff00.",
+      "range": {
+        "startLine": 261,
+        "startChar": 87,
+        "endLine": 261,
+        "endChar": 88
+      },
+      "revId": "b8518d382dd94183f4843011bf4956a05a0397e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3514c989_45770e55",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 266,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-13T03:50:23Z",
+      "side": 1,
+      "message": "This comment is incorrect. Suggest:\n\n// For a PREFIX_LENGTH of 255, this is a number between 2 and 254.",
+      "range": {
+        "startLine": 266,
+        "startChar": 0,
+        "endLine": 266,
+        "endChar": 27
+      },
+      "revId": "b8518d382dd94183f4843011bf4956a05a0397e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
