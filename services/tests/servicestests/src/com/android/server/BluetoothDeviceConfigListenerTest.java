@@ -16,6 +16,7 @@
 
 package com.android.server;
 
+import static org.mockito.Mockito.timeout;
 import static org.mockito.Mockito.verify;
 
 import android.provider.DeviceConfig;
@@ -35,11 +36,12 @@ public class BluetoothDeviceConfigListenerTest {
     private BluetoothDeviceConfigListener mBluetoothDeviceConfigListener;
 
     @Mock BluetoothManagerService mBluetoothManagerService;
+    @Mock BluetoothModeChangeHelper mBluetoothModeChangeHelper;
 
     @Before
     public void setUp() throws Exception {
         mBluetoothDeviceConfigListener = new BluetoothDeviceConfigListener(
-                    mBluetoothManagerService);
+                    mBluetoothManagerService, mBluetoothModeChangeHelper);
     }
 
     @Test
