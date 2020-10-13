@@ -51,6 +51,24 @@
       "parentUuid": "9838f084_6c093d25",
       "revId": "f311c9f81612c0675c9202e8780a9116ee37dfcb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59bf2c23_d7158afd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1468761
+      },
+      "writtenOn": "2020-10-13T13:55:49Z",
+      "side": 1,
+      "message": "Ah, I see, thanks for the explanation.\n\nI think you could do something similar to what #startAutoDispatch() does:\nInstead of calling Looper#loop() in your TestLooperThread, it could have its own loop that repeatedly calls #dispatchAll() with short sleeps inbetween.\nAnd instead of Looper#quitSafely, you\u0027d interrupt and join your TestLooperThread (like #stopAutoDispatch()).\nSo it would be just like AutoDispatchThread, except that the looper is prepared on that thread.\n\nThe advantage of that would be not having to actually start the Looper, avoiding some of the potential issues I mentioned above.\nWhat do you think?",
+      "parentUuid": "5bfe0f30_0073d9c6",
+      "revId": "f311c9f81612c0675c9202e8780a9116ee37dfcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
