@@ -162,6 +162,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e43c4cf9_4d28048f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-10-14T04:13:21Z",
+      "side": 1,
+      "message": "The design of passing NetworkNotification from ConnectivityService to NetworkNotificationManager was changed by ag/1351552.\nNot sure if there is any particular reason to do this at that time, add Lorenzo as reviewer to see if he has any concern about this change.",
+      "revId": "6f7466a39ea5dce678f4bfec2dbf4d8dd38b5874",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "35be7f30_68e01fb2",
