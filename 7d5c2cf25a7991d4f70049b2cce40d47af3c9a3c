@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07506a58_1e580dfe",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-14T13:43:52Z",
+      "side": 0,
+      "message": "Can you mention in the commit message that you are removing these null checks, and why it\u0027s safe? I think you can just copy+paste from these code review comments. :-)",
+      "range": {
+        "startLine": 138,
+        "startChar": 12,
+        "endLine": 138,
+        "endChar": 41
+      },
+      "revId": "7d5c2cf25a7991d4f70049b2cce40d47af3c9a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
