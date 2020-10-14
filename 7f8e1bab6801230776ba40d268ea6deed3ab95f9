@@ -1,0 +1,47 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005523136",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1458065?revision\u003d2",
+      "fixSuggestions": [
+        {
+          "fixId": "7878a6a1_dbe2c99b",
+          "description": "Change to \"core/java/android/os/ParcelableHolder.java\"",
+          "replacements": [
+            {
+              "path": "core/java/android/os/ParcelableHolder.java",
+              "range": {
+                "startLine": 26,
+                "startChar": 71,
+                "endLine": 26,
+                "endChar": 79
+              },
+              "replacement": "original"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "c7c9a9bb_dbaf334f",
+        "filename": "core/java/android/os/ParcelableHolder.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-14T12:57:13Z",
+      "side": 1,
+      "message": "Common typo found: \"origianl\" -- should it be \"original\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 26,
+        "startChar": 71,
+        "endLine": 26,
+        "endChar": 79
+      },
+      "revId": "7f8e1bab6801230776ba40d268ea6deed3ab95f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
