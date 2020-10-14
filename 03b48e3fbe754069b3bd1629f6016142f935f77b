@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07930001_ca27b9e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-10-14T10:00:41Z",
+      "side": 1,
+      "message": "\"\"\"Tool failure: No capacity available to run this test.\"\"\"\n\nretrying\n",
+      "revId": "03b48e3fbe754069b3bd1629f6016142f935f77b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
