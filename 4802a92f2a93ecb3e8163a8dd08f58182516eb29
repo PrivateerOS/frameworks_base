@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3030e44a_2dfa0110",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-14T13:38:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c2b52297_b1e16cca",
+      "range": {
+        "startLine": 138,
+        "startChar": 12,
+        "endLine": 138,
+        "endChar": 41
+      },
+      "revId": "4802a92f2a93ecb3e8163a8dd08f58182516eb29",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f4ce5ac7_007da640",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b3d1e26_0f654efe",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-14T13:38:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f4ce5ac7_007da640",
+      "range": {
+        "startLine": 375,
+        "startChar": 12,
+        "endLine": 375,
+        "endChar": 41
+      },
+      "revId": "4802a92f2a93ecb3e8163a8dd08f58182516eb29",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c6ba7fd9_0f44b4dd",
@@ -60,6 +108,30 @@
       "writtenOn": "2020-10-14T13:23:53Z",
       "side": 1,
       "message": "Can this null check be removed? As far as I can see:\n\n- An IpServer is only added to mDownstreams by requestDownstreamAddress.\n- That method will only add the IpServer to mDownstreams if it has an IPv4 address.\n- As soon as that method returns, the IpServer sets mIpv4Address to the address that was returned.\n- When an IpServer is torn down, mIpv4Address is set to null after releaseDownstream is called.\n\nSo it should never be possible for this to return null.\n\nIf this cannot return null, then there are two more null checks that can be removed.",
+      "range": {
+        "startLine": 385,
+        "startChar": 8,
+        "endLine": 385,
+        "endChar": 41
+      },
+      "revId": "4802a92f2a93ecb3e8163a8dd08f58182516eb29",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b899484e_c58aaff7",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-14T13:38:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c6ba7fd9_0f44b4dd",
       "range": {
         "startLine": 385,
         "startChar": 8,
