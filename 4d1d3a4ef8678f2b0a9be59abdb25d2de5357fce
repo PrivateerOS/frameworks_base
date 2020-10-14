@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": false,
       "key": {
         "uuid": "de205590_f6352f6d",
         "filename": "/PATCHSET_LEVEL",
@@ -14,8 +15,24 @@
       "side": 1,
       "message": "There\u0027s a merge conflict; will need to cherry-pick it.(@Amit Mahajan)",
       "revId": "4d1d3a4ef8678f2b0a9be59abdb25d2de5357fce",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": false
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b01c81b5_2f6796ab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121603
+      },
+      "writtenOn": "2020-10-14T00:30:31Z",
+      "side": 1,
+      "message": "@Chen Xu,\nCould you resolve the conflict and merge it?",
+      "revId": "4d1d3a4ef8678f2b0a9be59abdb25d2de5357fce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
