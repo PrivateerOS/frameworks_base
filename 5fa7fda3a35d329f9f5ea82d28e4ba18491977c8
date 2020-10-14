@@ -16,6 +16,24 @@
       "message": "LGTM, but IIUC you\u0027re reuploading the test separately",
       "revId": "5fa7fda3a35d329f9f5ea82d28e4ba18491977c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0fa1ac66_36cf8158",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-14T09:05:41Z",
+      "side": 1,
+      "message": "Thanks for code review. Test is separated now.",
+      "parentUuid": "3a9214df_7e30c883",
+      "revId": "5fa7fda3a35d329f9f5ea82d28e4ba18491977c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
