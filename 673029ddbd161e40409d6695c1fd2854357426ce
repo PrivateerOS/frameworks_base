@@ -46,6 +46,30 @@
       },
       "revId": "673029ddbd161e40409d6695c1fd2854357426ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "375cc239_7ae32794",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-14T09:42:28Z",
+      "side": 1,
+      "message": "Per chat, it\u0027s better to have this invariant: mDownstreams only tracks IpServers that have IP addresses that would get rid of two \"if (target \u003d\u003d null)\" checks. So remove IpServer if no address available.\n\nNote: Do not remove the null check in this change for safe.",
+      "parentUuid": "a6c2b2b2_ed170a87",
+      "range": {
+        "startLine": 196,
+        "startChar": 8,
+        "endLine": 196,
+        "endChar": 20
+      },
+      "revId": "673029ddbd161e40409d6695c1fd2854357426ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
