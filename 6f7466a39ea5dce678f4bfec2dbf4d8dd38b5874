@@ -47,6 +47,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4f7fcf6_8c20f5f9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-10-14T08:07:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bb105446_f62fa06a",
+      "range": {
+        "startLine": 9,
+        "startChar": 5,
+        "endLine": 9,
+        "endChar": 13
+      },
+      "revId": "6f7466a39ea5dce678f4bfec2dbf4d8dd38b5874",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2bef3e47_a84e772a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-10-14T08:07:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c73a93a_7109875d",
+      "range": {
+        "startLine": 9,
+        "startChar": 46,
+        "endLine": 9,
+        "endChar": 49
+      },
+      "revId": "6f7466a39ea5dce678f4bfec2dbf4d8dd38b5874",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a15922ff_d6f36726",
@@ -60,6 +108,30 @@
       "writtenOn": "2020-10-14T03:37:09Z",
       "side": 1,
       "message": "gotten?",
+      "range": {
+        "startLine": 11,
+        "startChar": 60,
+        "endLine": 11,
+        "endChar": 63
+      },
+      "revId": "6f7466a39ea5dce678f4bfec2dbf4d8dd38b5874",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1748d4a_996d7be6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-10-14T08:07:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a15922ff_d6f36726",
       "range": {
         "startLine": 11,
         "startChar": 60,
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0465775_e8273684",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-10-14T08:07:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4974e5b8_39a5c59c",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 2
+      },
+      "revId": "6f7466a39ea5dce678f4bfec2dbf4d8dd38b5874",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f06ba6fe_66ece2ee",
@@ -106,6 +202,30 @@
       "writtenOn": "2020-10-14T03:37:09Z",
       "side": 1,
       "message": "developer",
+      "range": {
+        "startLine": 13,
+        "startChar": 36,
+        "endLine": 13,
+        "endChar": 44
+      },
+      "revId": "6f7466a39ea5dce678f4bfec2dbf4d8dd38b5874",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1b861fd_85ba7cce",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-10-14T08:07:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f06ba6fe_66ece2ee",
       "range": {
         "startLine": 13,
         "startChar": 36,
@@ -164,6 +284,54 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "d741090c_1f40996f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-10-14T08:07:33Z",
+      "side": 1,
+      "message": "Description changed.",
+      "parentUuid": "523a49a3_0e4ed354",
+      "range": {
+        "startLine": 15,
+        "startChar": 18,
+        "endLine": 15,
+        "endChar": 21
+      },
+      "revId": "6f7466a39ea5dce678f4bfec2dbf4d8dd38b5874",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2ae3dbe_e3275492",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-10-14T08:07:33Z",
+      "side": 1,
+      "message": "Description changed.",
+      "parentUuid": "3f2a0a7a_ab226373",
+      "range": {
+        "startLine": 15,
+        "startChar": 49,
+        "endLine": 15,
+        "endChar": 52
+      },
+      "revId": "6f7466a39ea5dce678f4bfec2dbf4d8dd38b5874",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "e43c4cf9_4d28048f",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -202,6 +370,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "955cdcad_c065a1bf",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-10-14T08:07:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "35be7f30_68e01fb2",
+      "range": {
+        "startLine": 84,
+        "startChar": 38,
+        "endLine": 84,
+        "endChar": 67
+      },
+      "revId": "6f7466a39ea5dce678f4bfec2dbf4d8dd38b5874",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d85c978e_e1461e78",
@@ -215,6 +407,30 @@
       "writtenOn": "2020-10-14T03:37:09Z",
       "side": 1,
       "message": "Nit: 0 /* flags */",
+      "range": {
+        "startLine": 87,
+        "startChar": 91,
+        "endLine": 87,
+        "endChar": 92
+      },
+      "revId": "6f7466a39ea5dce678f4bfec2dbf4d8dd38b5874",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e9ac773_0e33b833",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-10-14T08:07:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d85c978e_e1461e78",
       "range": {
         "startLine": 87,
         "startChar": 91,
