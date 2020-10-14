@@ -135,7 +135,6 @@ public class PrivateAddressCoordinator {
     private void handleMaybePrefixConflict(final List<IpPrefix> prefixes) {
         for (IpServer downstream : mDownstreams) {
             final IpPrefix target = getDownstreamPrefix(downstream);
-            if (target == null) continue;
 
             for (IpPrefix source : prefixes) {
                 if (isConflictPrefix(source, target)) {
@@ -176,6 +175,8 @@ public class PrivateAddressCoordinator {
             return new LinkAddress(LEGACY_WIFI_P2P_IFACE_ADDRESS);
         }
 
+        mDownstreams.add(ipServer);
+
         final LinkAddress cachedAddress = mCachedAddresses.get(ipServer.interfaceType());
         if (useLastAddress && cachedAddress != null
                 && !isConflictWithUpstream(asIpPrefix(cachedAddress))) {
@@ -185,13 +186,13 @@ public class PrivateAddressCoordinator {
         for (IpPrefix prefixRange : mTetheringPrefixes) {
             final LinkAddress newAddress = chooseDownstreamAddress(prefixRange);
             if (newAddress != null) {
-                mDownstreams.add(ipServer);
                 mCachedAddresses.put(ipServer.interfaceType(), newAddress);
                 return newAddress;
             }
         }
 
         // No available address.
+        mDownstreams.remove(ipServer);
         return null;
     }
 
@@ -370,7 +371,6 @@ public class PrivateAddressCoordinator {
         // in mCachedAddresses.
         for (IpServer downstream : mDownstreams) {
             final IpPrefix target = getDownstreamPrefix(downstream);
-            if (target == null) continue;
 
             if (isConflictPrefix(prefix, target)) return target;
         }
@@ -380,7 +380,6 @@ public class PrivateAddressCoordinator {
 
     private IpPrefix getDownstreamPrefix(final IpServer downstream) {
         final LinkAddress address = downstream.getAddress();
-        if (address == null) return null;
 
         return asIpPrefix(address);
     }
