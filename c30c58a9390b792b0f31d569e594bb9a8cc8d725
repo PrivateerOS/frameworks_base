@@ -16,6 +16,24 @@
       "message": "If this CL is fixing a bug, shouldn\u0027t there be a test to ensure the bug is actually fixed? Bonus points for uploading the test in a separate CL, and then uploading this fix on top.",
       "revId": "c30c58a9390b792b0f31d569e594bb9a8cc8d725",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15a0c273_fafb31b9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-14T08:05:16Z",
+      "side": 1,
+      "message": "Just upload the unit test per discuss before seeing this comment. Before this CL I did have one mts test in my local side which catch this bug but it is not ready for code review(I need polish my code). Just adding unit test in this CL",
+      "parentUuid": "e18e76b7_e4d3652f",
+      "revId": "c30c58a9390b792b0f31d569e594bb9a8cc8d725",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
