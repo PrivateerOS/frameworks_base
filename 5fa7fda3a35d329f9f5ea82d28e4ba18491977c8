@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a9214df_7e30c883",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-14T08:32:11Z",
+      "side": 1,
+      "message": "LGTM, but IIUC you\u0027re reuploading the test separately",
+      "revId": "5fa7fda3a35d329f9f5ea82d28e4ba18491977c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
