@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e18e76b7_e4d3652f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-10-14T07:25:32Z",
+      "side": 1,
+      "message": "If this CL is fixing a bug, shouldn\u0027t there be a test to ensure the bug is actually fixed? Bonus points for uploading the test in a separate CL, and then uploading this fix on top.",
+      "revId": "c30c58a9390b792b0f31d569e594bb9a8cc8d725",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
