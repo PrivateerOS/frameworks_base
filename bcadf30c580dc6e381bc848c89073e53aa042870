@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1303dd43_3a1a149b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-14T11:05:17Z",
+      "side": 1,
+      "message": "No objection to this patch but I don\u0027t think the previous patch works so this probably won\u0027t stay relevant",
+      "revId": "bcadf30c580dc6e381bc848c89073e53aa042870",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
