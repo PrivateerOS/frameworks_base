@@ -556,6 +556,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "37f24aaa_109fdec3",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-15T18:51:03Z",
+      "side": 1,
+      "message": "Sorry I have missed one use case of these tests during our 1:1. \nIf an OEM accidentally changed the platform code so that they made the return value of #getSupportedAlgorithm do not include optional algorithms in the resource overlay, this test can catch it. CTS won\u0027t be able to catch this issue.",
+      "parentUuid": "3c9b45fd_63a5b793",
+      "range": {
+        "startLine": 219,
+        "startChar": 16,
+        "endLine": 219,
+        "endChar": 29
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "46277036_fdc2b1ff",
         "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
         "patchSetId": 17
@@ -614,6 +638,30 @@
       "writtenOn": "2020-10-08T05:28:00Z",
       "side": 1,
       "message": "For a different reason, I think this is not how you should test this. Your implementation already rejects wrong strings, and if they change that they\u0027ll want to change this unit test.\n\nInstead you should make sure in CTS that the list of supported algorithms only contain stuff that we actually know about – this is something you need to do regardless.",
+      "range": {
+        "startLine": 234,
+        "startChar": 16,
+        "endLine": 234,
+        "endChar": 48
+      },
+      "revId": "2893fbc324e6fbc74f3886747658de3ed057f560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "faf0093f_71b46adb",
+        "filename": "tests/net/java/android/net/IpSecAlgorithmTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-15T18:51:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f30b905d_98187c47",
       "range": {
         "startLine": 234,
         "startChar": 16,
