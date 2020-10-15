@@ -1,0 +1,56 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005544500",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1461742?revision\u003d3",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f1a52e8e_95ccf6ca",
+        "filename": "packages/Tethering/tests/mts/src/android/tethering/mts/TetheringModuleTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-15T07:48:40Z",
+      "side": 1,
+      "message": "Prefer to use mContext.getSystemService(TetheringManager.class) instead to avoid the cast.",
+      "range": {
+        "startLine": 75,
+        "startChar": 14,
+        "endLine": 75,
+        "endChar": 59
+      },
+      "revId": "09c271fac9993a8678ad919ee98aa5b344af6c36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005544500",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1461742?revision\u003d3",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a52d5058_2a2fe5ad",
+        "filename": "packages/Tethering/tests/mts/src/android/tethering/mts/TetheringModuleTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-15T07:48:40Z",
+      "side": 1,
+      "message": "Prefer to use mContext.getSystemService(TestNetworkManager.class) instead to avoid the cast.",
+      "range": {
+        "startLine": 163,
+        "startChar": 33,
+        "endLine": 163,
+        "endChar": 80
+      },
+      "revId": "09c271fac9993a8678ad919ee98aa5b344af6c36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
