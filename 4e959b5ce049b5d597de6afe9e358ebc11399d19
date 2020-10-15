@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "96d6ec84_94e4234a",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsAccess.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-15T08:02:59Z",
+      "side": 1,
+      "message": "I\u0027m not sure I follow the concern. Of course you\u0027re right that the NS is running as user 0 anyway, but let\u0027s assume for the sake of the argument it\u0027s running as user 1, then it would have uid 101073, which is not NETWORK_STACK_UID. To test against NETWORK_STACK_UID, you would have to take the appId, it just would not work with the uid.\n\nI guess what I\u0027m getting at is, we get static guarantee that this is the app ID by the fact that NETWORK_STACK_UID is a constant int.",
+      "parentUuid": "9d0915ff_cc175583",
+      "range": {
+        "startLine": 119,
+        "startChar": 50,
+        "endLine": 119,
+        "endChar": 84
+      },
+      "revId": "4e959b5ce049b5d597de6afe9e358ebc11399d19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "68fc7237_344f0d6d",
