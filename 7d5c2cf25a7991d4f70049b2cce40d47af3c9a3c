@@ -45,6 +45,30 @@
       },
       "revId": "7d5c2cf25a7991d4f70049b2cce40d47af3c9a3c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84d3b63d_03a56bc5",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-10-15T08:23:18Z",
+      "side": 0,
+      "message": "Indeed, thanks for point out this. Done.",
+      "parentUuid": "f1e97b0b_f64066fa",
+      "range": {
+        "startLine": 221,
+        "startChar": 0,
+        "endLine": 225,
+        "endChar": 63
+      },
+      "revId": "7d5c2cf25a7991d4f70049b2cce40d47af3c9a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
