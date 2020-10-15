@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1735c1f5_d54eb06e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-15T08:07:08Z",
+      "side": 1,
+      "message": "nit: maybe says (cherry-picked from ag/12843161)",
+      "revId": "41eafa5bf9deb9dc3e2068b405f2502da2ac553c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
