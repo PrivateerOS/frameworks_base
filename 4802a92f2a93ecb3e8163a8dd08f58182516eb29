@@ -140,6 +140,30 @@
       },
       "revId": "4802a92f2a93ecb3e8163a8dd08f58182516eb29",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4fae68ed_2850a8e8",
+        "filename": "packages/Tethering/src/com/android/networkstack/tethering/PrivateAddressCoordinator.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-15T01:18:11Z",
+      "side": 1,
+      "message": "I don\u0027t strongly oppose this, but personally I would not have removed the null checks, because these two invariants:\n\n * As soon as that method returns, the IpServer sets mIpv4Address to the address that was returned.\n * When an IpServer is torn down, mIpv4Address is set to null after releaseDownstream is called.\n\nare maintained outside of PrivateAddressCoordinator. From PrivateAddressCoordinator this assumes that \"if requestDownstreamAddress does not return null, the IpServer will never present a null address\", which works today but is not an obvious interaction between the two components.\n\nI\u0027m fine with submitting as-is though.",
+      "parentUuid": "b899484e_c58aaff7",
+      "range": {
+        "startLine": 385,
+        "startChar": 8,
+        "endLine": 385,
+        "endChar": 41
+      },
+      "revId": "4802a92f2a93ecb3e8163a8dd08f58182516eb29",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

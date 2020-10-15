@@ -22,6 +22,29 @@
       },
       "revId": "7d5c2cf25a7991d4f70049b2cce40d47af3c9a3c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1e97b0b_f64066fa",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/PrivateAddressCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-15T01:18:11Z",
+      "side": 0,
+      "message": "If you change something other than the assertion when merging the fix, this defeats the purpose of writing the test in a parent change a bit, since it does not demonstrate as well that \"fixing the code, the test starts passing as-is\". Here it\u0027s fine if you keep the refactor though..\n\nIn any case, the comment above needs to be removed too",
+      "range": {
+        "startLine": 221,
+        "startChar": 0,
+        "endLine": 225,
+        "endChar": 63
+      },
+      "revId": "7d5c2cf25a7991d4f70049b2cce40d47af3c9a3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
