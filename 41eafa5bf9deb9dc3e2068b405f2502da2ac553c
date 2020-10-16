@@ -16,6 +16,24 @@
       "message": "nit: maybe says (cherry-picked from ag/12843161)",
       "revId": "41eafa5bf9deb9dc3e2068b405f2502da2ac553c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "600ff63a_8f4e2389",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-16T00:56:12Z",
+      "side": 1,
+      "message": "Done (though with sligtly different wording as the CP was actually the other way around)",
+      "parentUuid": "1735c1f5_d54eb06e",
+      "revId": "41eafa5bf9deb9dc3e2068b405f2502da2ac553c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
