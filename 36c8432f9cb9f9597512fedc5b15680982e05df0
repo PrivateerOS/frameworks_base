@@ -51,6 +51,24 @@
       "parentUuid": "ec53d616_415b4f5f",
       "revId": "36c8432f9cb9f9597512fedc5b15680982e05df0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c360288f_7642629d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087625
+      },
+      "writtenOn": "2020-10-19T18:55:25Z",
+      "side": 1,
+      "message": "\u003e will profcollectd create new etm data files after packing\nYes, we will lose data after the OTA is pending. This is intended since, with automatic upload feature in the future, we want to have the profiles reported back ASAP instead of waiting dogfooders days to reboot their phone.\n\n\u003e Will these behaviors create etm data with mislabeled builds?\nNo, profcollectd verifies the build fingerprint for every boot, and prunes all local profiles if the fingerprint changes.\n\n\u003e will it be better if we insert android build info to perf.data and protobuf file?\nIt\u0027s currently stored in a JSON file, but we will probably need to move it into a pb file in the future.",
+      "parentUuid": "ec53d616_415b4f5f",
+      "revId": "36c8432f9cb9f9597512fedc5b15680982e05df0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
