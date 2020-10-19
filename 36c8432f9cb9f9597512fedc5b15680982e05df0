@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cce43550_d0da9e32",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-10-19T18:41:12Z",
+      "side": 1,
+      "message": "+zhaojiac the change seems ok to me as it only observes the result. And I am not aware of another way to tell that an ota is pending reboot without binding update_engine",
+      "revId": "36c8432f9cb9f9597512fedc5b15680982e05df0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
