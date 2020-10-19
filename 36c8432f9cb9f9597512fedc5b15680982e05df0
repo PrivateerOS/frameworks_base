@@ -33,6 +33,24 @@
       "message": "A maybe not related question: An OTA is ready to install doesn\u0027t mean we immediately accept it, will profcollectd create new etm data files after packing. And we may manually flash a build. Will these behaviors create etm data with mislabeled builds? Then will it be better if we insert android build info to perf.data and protobuf file?",
       "revId": "36c8432f9cb9f9597512fedc5b15680982e05df0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "058eda58_0b007b87",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-10-19T18:52:13Z",
+      "side": 1,
+      "message": "Actually, UpdateEngine.UpdateStatusConstants.UPDATED_NEED_REBOOT means an OTA has already installed, and a slot switch is pending. And after fastboot flashing \u0026 reboot, the update_engine\u0027s status will change to something else (idle).",
+      "parentUuid": "ec53d616_415b4f5f",
+      "revId": "36c8432f9cb9f9597512fedc5b15680982e05df0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
