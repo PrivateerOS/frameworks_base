@@ -1,0 +1,133 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005600411",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1461742?revision\u003d9",
+      "fixSuggestions": [
+        {
+          "fixId": "1b88f827_dce317a0",
+          "description": "Change to \"packages/Tethering/tests/mts/Android.bp\"",
+          "replacements": [
+            {
+              "path": "packages/Tethering/tests/mts/Android.bp",
+              "range": {
+                "startLine": 30,
+                "startChar": 70,
+                "endLine": 30,
+                "endChar": 79
+              },
+              "replacement": "dependency"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "c1782d7f_c32431b3",
+        "filename": "packages/Tethering/tests/mts/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-19T08:46:02Z",
+      "side": 1,
+      "message": "Common typo found: \"depedency\" -- should it be \"dependency\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 30,
+        "startChar": 70,
+        "endLine": 30,
+        "endChar": 79
+      },
+      "revId": "82f891bc5e437d89000d4b9090e6fec4945fc1b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005600411",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1461742?revision\u003d9",
+      "fixSuggestions": [
+        {
+          "fixId": "0cbc8e86_720d7b4d",
+          "description": "Change to \"packages/Tethering/tests/mts/AndroidTest.xml\"",
+          "replacements": [
+            {
+              "path": "packages/Tethering/tests/mts/AndroidTest.xml",
+              "range": {
+                "startLine": 21,
+                "startChar": 24,
+                "endLine": 21,
+                "endChar": 30
+              },
+              "replacement": "backed"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "3204ec42_9f4f52b7",
+        "filename": "packages/Tethering/tests/mts/AndroidTest.xml",
+        "patchSetId": 9
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-19T08:46:02Z",
+      "side": 1,
+      "message": "Common typo found: \"bakced\" -- should it be \"backed\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 21,
+        "startChar": 24,
+        "endLine": 21,
+        "endChar": 30
+      },
+      "revId": "82f891bc5e437d89000d4b9090e6fec4945fc1b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005600411",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1461742?revision\u003d9",
+      "fixSuggestions": [
+        {
+          "fixId": "2a0cafc8_faa55980",
+          "description": "Change to \"packages/Tethering/tests/mts/AndroidTest.xml\"",
+          "replacements": [
+            {
+              "path": "packages/Tethering/tests/mts/AndroidTest.xml",
+              "range": {
+                "startLine": 23,
+                "startChar": 28,
+                "endLine": 23,
+                "endChar": 34
+              },
+              "replacement": "against"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "878003f9_683352e5",
+        "filename": "packages/Tethering/tests/mts/AndroidTest.xml",
+        "patchSetId": 9
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-19T08:46:02Z",
+      "side": 1,
+      "message": "Common typo found: \"againt\" -- should it be \"against\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 23,
+        "startChar": 28,
+        "endLine": 23,
+        "endChar": 34
+      },
+      "revId": "82f891bc5e437d89000d4b9090e6fec4945fc1b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
