@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c1646ef_9def52e4",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1383,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-19T16:07:28Z",
+      "side": 0,
+      "message": "Do we need this?",
+      "range": {
+        "startLine": 1383,
+        "startChar": 17,
+        "endLine": 1383,
+        "endChar": 44
+      },
+      "revId": "fc6fbde5dfaf9690251a8a399d627c45ac03f7cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
