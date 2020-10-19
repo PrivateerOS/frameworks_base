@@ -69,6 +69,24 @@
       "parentUuid": "5bfe0f30_0073d9c6",
       "revId": "f311c9f81612c0675c9202e8780a9116ee37dfcb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98e149da_e02841ee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-19T07:10:57Z",
+      "side": 1,
+      "message": "Yes, thanks for the suggestion.\nIf so the patch is not needed, thanks.",
+      "parentUuid": "59bf2c23_d7158afd",
+      "revId": "f311c9f81612c0675c9202e8780a9116ee37dfcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
