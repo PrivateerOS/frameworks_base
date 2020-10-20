@@ -42,12 +42,17 @@ import static dalvik.system.DexFile.isProfileGuidedCompilerFilter;
 
 import android.annotation.NonNull;
 import android.annotation.Nullable;
+import android.app.ActivityManager;
 import android.content.Context;
 import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageManager;
 import android.content.pm.SharedLibraryInfo;
 import android.content.pm.dex.ArtManager;
 import android.content.pm.dex.DexMetadataHelper;
+import android.hardware.display.DisplayManager;
+import android.os.BatteryManager;
 import android.os.FileUtils;
+import android.os.IInstalld;
 import android.os.PowerManager;
 import android.os.SystemClock;
 import android.os.SystemProperties;
@@ -57,6 +62,7 @@ import android.os.storage.StorageManager;
 import android.util.Log;
 import android.util.Slog;
 import android.util.SparseArray;
+import android.view.Display;
 
 import com.android.internal.annotations.GuardedBy;
 import com.android.internal.util.IndentingPrintWriter;
@@ -91,6 +97,10 @@ public class PackageDexOptimizer {
     // One minute over PM WATCHDOG_TIMEOUT
     private static final long WAKELOCK_TIMEOUT_MS = WATCHDOG_TIMEOUT + 1000 * 60;
 
+    // An integer percentage value used to determine when the device is considered to be on low
+    // power for compilation purposes.
+    private static final int BATTERY_CRITICAL_LEVEL = 35;
+
     @GuardedBy("mInstallLock")
     private final Installer mInstaller;
     private final Object mInstallLock;
@@ -99,13 +109,24 @@ public class PackageDexOptimizer {
     private final PowerManager.WakeLock mDexoptWakeLock;
     private volatile boolean mSystemReady;
 
+    private Context mContext;
+
+    private ActivityManager mAm;
+    private BatteryManager mBm;
+    private DisplayManager mDm;
+    private PowerManager mPm;
+
     PackageDexOptimizer(Installer installer, Object installLock, Context context,
             String wakeLockTag) {
         this.mInstaller = installer;
         this.mInstallLock = installLock;
 
-        PowerManager powerManager = (PowerManager)context.getSystemService(Context.POWER_SERVICE);
-        mDexoptWakeLock = powerManager.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, wakeLockTag);
+        mAm = context.getSystemService(ActivityManager.class);
+        mDm = context.getSystemService(DisplayManager.class);
+
+        mPm = context.getSystemService(PowerManager.class);
+        mDexoptWakeLock = mPm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, wakeLockTag);
+        mContext = context;
     }
 
     protected PackageDexOptimizer(PackageDexOptimizer from) {
@@ -124,6 +145,61 @@ public class PackageDexOptimizer {
         }
 
         return true;
+    }
+
+    /**
+     * Fetches the battery manager object and caches it if it hasn't been fetched already.
+     */
+    private BatteryManager getBatteryManager() {
+        if (mBm == null) {
+            if ((mBm = mContext.getSystemService(BatteryManager.class)) != null) {
+                mContext = null;
+            }
+        }
+
+        return mBm;
+    }
+
+    /**
+     * Returns true if the battery level, device temperature, or memory usage are considered to be
+     * in a critical state.
+     */
+    boolean batteryThermalOrMemoryIsCritical() {
+        BatteryManager batteryManager = getBatteryManager();
+        if ((batteryManager != null
+                && batteryManager.getIntProperty(BatteryManager.BATTERY_PROPERTY_STATUS)
+                    == BatteryManager.BATTERY_STATUS_DISCHARGING
+                && batteryManager.getIntProperty(BatteryManager.BATTERY_PROPERTY_CAPACITY)
+                    <= BATTERY_CRITICAL_LEVEL)
+                || (mPm != null
+                && mPm.getCurrentThermalStatus() >= PowerManager.THERMAL_STATUS_SEVERE)) {
+
+            return true;
+        } else if (mAm != null) {
+            ActivityManager.MemoryInfo memoryInfo = new ActivityManager.MemoryInfo();
+            mAm.getMemoryInfo(memoryInfo);
+
+            return memoryInfo.lowMemory;
+        } else {
+            return false;
+        }
+    }
+
+    /**
+     * Returns true if any of the screens on the device are on but not in doze mode.
+     */
+    boolean deviceIsActive() {
+        for (Display display : mDm.getDisplays()) {
+            int displayState = display.getState();
+
+            if (displayState == Display.STATE_ON
+                    || displayState == Display.STATE_ON_SUSPEND
+                    || displayState == Display.STATE_VR) {
+
+                return true;
+            }
+        }
+        return false;
     }
 
     /**
@@ -236,10 +312,20 @@ public class PackageDexOptimizer {
                         ? null : dexMetadataFile.getAbsolutePath();
             }
 
+            /* Install hints are processed inside the helper functions bellow.
+             *
+             * INSTALL_HINT_IMMEDIATE and the critical resource cases for
+             * INSTALL_HINT_BULK_NON_CRITICAL are handled in
+             * PackageManagerService.executePostCommitSteps().
+             */
+
+            final boolean isDeviceActive = deviceIsActive();
             final boolean isUsedByOtherApps = options.isDexoptAsSharedLibrary()
                     || packageUseInfo.isUsedByOtherApps(path);
-            final String compilerFilter = getRealCompilerFilter(pkg,
-                options.getCompilerFilter(), isUsedByOtherApps);
+            String compilerFilter = getRealCompilerFilter(pkg,
+                    options.getCompilerFilter(), options.getInstallHint(), isUsedByOtherApps,
+                    isDeviceActive);
+            int priority = getPriorityForInstallHint(options.getInstallHint(), isDeviceActive);
             final boolean profileUpdated = options.isCheckForProfileUpdates() &&
                 isProfileUpdated(pkg, sharedGid, profileName, compilerFilter);
 
@@ -251,7 +337,7 @@ public class PackageDexOptimizer {
                 int newResult = dexOptPath(pkg, pkgSetting, path, dexCodeIsa, compilerFilter,
                         profileUpdated, classLoaderContexts[i], dexoptFlags, sharedGid,
                         packageStats, options.isDowngrade(), profileName, dexMetadataPath,
-                        options.getCompilationReason());
+                        options.getCompilationReason(), priority);
                 // The end result is:
                 //  - FAILED if any path failed,
                 //  - PERFORMED if at least one path needed compilation,
@@ -276,7 +362,7 @@ public class PackageDexOptimizer {
     private int dexOptPath(AndroidPackage pkg, @NonNull PackageSetting pkgSetting, String path,
             String isa, String compilerFilter, boolean profileUpdated, String classLoaderContext,
             int dexoptFlags, int uid, CompilerStats.PackageStats packageStats, boolean downgrade,
-            String profileName, String dexMetadataPath, int compilationReason) {
+            String profileName, String dexMetadataPath, int compilationReason, int priority) {
         int dexoptNeeded = getDexoptNeeded(path, isa, compilerFilter, classLoaderContext,
                 profileUpdated, downgrade);
         if (Math.abs(dexoptNeeded) == DexFile.NO_DEXOPT_NEEDED) {
@@ -303,7 +389,8 @@ public class PackageDexOptimizer {
                     dexoptFlags, compilerFilter, pkg.getVolumeUuid(), classLoaderContext,
                     seInfo, false /* downgrade*/, pkg.getTargetSdkVersion(),
                     profileName, dexMetadataPath,
-                    getAugmentedReasonName(compilationReason, dexMetadataPath != null));
+                    getAugmentedReasonName(compilationReason, dexMetadataPath != null),
+                    priority);
 
             if (packageStats != null) {
                 long endTime = System.currentTimeMillis();
@@ -355,7 +442,8 @@ public class PackageDexOptimizer {
                         /* targetSdk= */ 0,
                         /* profileName */ null,
                         /* dexMetadataPath */ null,
-                        getReasonName(options.getCompilationReason()));
+                        getReasonName(options.getCompilationReason()),
+                        IInstalld.PRIORITY_DEFAULT);
             } catch (InstallerException e) {
                 Slog.w(TAG, "Failed to dexopt", e);
                 return DEX_OPT_FAILED;
@@ -442,8 +530,10 @@ public class PackageDexOptimizer {
             return DEX_OPT_SKIPPED;
         }
 
+        final boolean isDeviceActive = deviceIsActive();
         String compilerFilter = getRealCompilerFilter(info, options.getCompilerFilter(),
-                dexUseInfo.isUsedByOtherApps());
+                options.getInstallHint(), dexUseInfo.isUsedByOtherApps(), isDeviceActive);
+        int priority = getPriorityForInstallHint(options.getInstallHint(), isDeviceActive);
         // Get the dexopt flags after getRealCompilerFilter to make sure we get the correct flags.
         // Secondary dex files are currently not compiled at boot.
         int dexoptFlags = getDexFlags(info, compilerFilter, options) | DEXOPT_SECONDARY_DEX;
@@ -486,7 +576,7 @@ public class PackageDexOptimizer {
                         /*oatDir*/ null, dexoptFlags,
                         compilerFilter, info.volumeUuid, classLoaderContext, info.seInfo,
                         options.isDowngrade(), info.targetSdkVersion, /*profileName*/ null,
-                        /*dexMetadataPath*/ null, getReasonName(reason));
+                        /*dexMetadataPath*/ null, getReasonName(reason), priority);
             }
 
             return DEX_OPT_PERFORMED;
@@ -570,7 +660,7 @@ public class PackageDexOptimizer {
      * or if it has the safe mode flag set.
      */
     private String getRealCompilerFilter(ApplicationInfo info, String targetCompilerFilter,
-            boolean isUsedByOtherApps) {
+            int installHint, boolean isUsedByOtherApps, boolean isDeviceActive) {
         // When an app or priv app is configured to run out of box, only verify it.
         if (info.isEmbeddedDexUsed()
                 || (info.isPrivilegedApp()
@@ -601,7 +691,7 @@ public class PackageDexOptimizer {
                     PackageManagerService.REASON_SHARED);
         }
 
-        return targetCompilerFilter;
+        return getCompilerFilterForInstallHint(targetCompilerFilter, installHint, isDeviceActive);
     }
 
     /**
@@ -610,7 +700,7 @@ public class PackageDexOptimizer {
      * or if it has the safe mode flag set.
      */
     private String getRealCompilerFilter(AndroidPackage pkg, String targetCompilerFilter,
-            boolean isUsedByOtherApps) {
+            int installHint, boolean isUsedByOtherApps, boolean isDeviceActive) {
         // When an app or priv app is configured to run out of box, only verify it.
         if (pkg.isUseEmbeddedDex()
                 || (pkg.isPrivileged()
@@ -640,7 +730,63 @@ public class PackageDexOptimizer {
                     PackageManagerService.REASON_SHARED);
         }
 
-        return targetCompilerFilter;
+        return getCompilerFilterForInstallHint(targetCompilerFilter, installHint, isDeviceActive);
+    }
+
+    /**
+     * Possibly replaces the provided compiler filter with a new one, depending on the install
+     * hint and the current device state.
+     */
+    private String getCompilerFilterForInstallHint(String origFilter, int installHint,
+            boolean isDeviceActive) {
+        switch (installHint) {
+            case PackageManager.INSTALL_HINT_FAST: {
+                return "verify";
+            }
+            case PackageManager.INSTALL_HINT_BULK_CRITICAL: {
+                if (batteryThermalOrMemoryIsCritical() || isDeviceActive) {
+                    return "verify";
+                } else {
+                    return "speed-profile";
+                }
+            }
+            case PackageManager.INSTALL_HINT_BULK_NON_CRITICAL: {
+                if (isDeviceActive) {
+                    return "extract";
+                } else {
+                    return "verify";
+                }
+            }
+            default: {
+                return origFilter;
+            }
+        }
+    }
+
+    /**
+     * Adjust the priority level used by installd when creating the dex2oat process based on the
+     * install hint and the current device state.
+     */
+    private int getPriorityForInstallHint(int installHint, boolean isDeviceActive) {
+        switch (installHint) {
+            case PackageManager.INSTALL_HINT_FAST: {
+                return IInstalld.PRIORITY_MAX;
+            }
+            case PackageManager.INSTALL_HINT_BULK_CRITICAL: {
+                if (isDeviceActive) {
+                    return IInstalld.PRIORITY_MIN;
+                } else {
+                    return IInstalld.PRIORITY_DEFAULT;
+                }
+            }
+            case PackageManager.INSTALL_HINT_BULK_NON_CRITICAL: {
+                return IInstalld.PRIORITY_MIN;
+
+            }
+            default: {
+                return IInstalld.PRIORITY_DEFAULT;
+            }
+        }
     }
 
     private boolean isAppImageEnabled() {

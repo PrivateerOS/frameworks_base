@@ -373,7 +373,7 @@ public class Installer extends SystemService {
             String compilerFilter, @Nullable String volumeUuid, @Nullable String sharedLibraries,
             @Nullable String seInfo, boolean downgrade, int targetSdkVersion,
             @Nullable String profileName, @Nullable String dexMetadataPath,
-            @Nullable String compilationReason) throws InstallerException {
+            @Nullable String compilationReason, int priority) throws InstallerException {
         assertValidInstructionSet(instructionSet);
         BlockGuard.getVmPolicy().onPathAccess(apkPath);
         BlockGuard.getVmPolicy().onPathAccess(outputPath);
@@ -382,7 +382,8 @@ public class Installer extends SystemService {
         try {
             mInstalld.dexopt(apkPath, uid, pkgName, instructionSet, dexoptNeeded, outputPath,
                     dexFlags, compilerFilter, volumeUuid, sharedLibraries, seInfo, downgrade,
-                    targetSdkVersion, profileName, dexMetadataPath, compilationReason);
+                    targetSdkVersion, profileName, dexMetadataPath, compilationReason,
+                    priority);
         } catch (Exception e) {
             throw InstallerException.from(e);
         }
