@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": true,
       "key": {
         "uuid": "eac003e5_23b081ad",
         "filename": "/COMMIT_MSG",
@@ -20,10 +21,34 @@
         "endChar": 18
       },
       "revId": "4c1a513d859e3a91be07ccbcbca148d5cf82dee4",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8bd9e21e_4925d486",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-20T03:32:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eac003e5_23b081ad",
+      "range": {
+        "startLine": 15,
+        "startChar": 9,
+        "endLine": 15,
+        "endChar": 18
+      },
+      "revId": "4c1a513d859e3a91be07ccbcbca148d5cf82dee4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
       "key": {
         "uuid": "33a7a081_3c86cb93",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
@@ -43,10 +68,34 @@
         "endChar": 41
       },
       "revId": "4c1a513d859e3a91be07ccbcbca148d5cf82dee4",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e241b953_c686598b",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1204,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-20T03:32:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "33a7a081_3c86cb93",
+      "range": {
+        "startLine": 1204,
+        "startChar": 25,
+        "endLine": 1204,
+        "endChar": 41
+      },
+      "revId": "4c1a513d859e3a91be07ccbcbca148d5cf82dee4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
       "key": {
         "uuid": "e0331685_2269e3fb",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
@@ -66,8 +115,31 @@
         "endChar": 26
       },
       "revId": "4c1a513d859e3a91be07ccbcbca148d5cf82dee4",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e1eb618_8fbcc8e8",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1264,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-20T03:32:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e0331685_2269e3fb",
+      "range": {
+        "startLine": 1264,
+        "startChar": 8,
+        "endLine": 1264,
+        "endChar": 26
+      },
+      "revId": "4c1a513d859e3a91be07ccbcbca148d5cf82dee4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c4f0b30_7391aece",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-20T03:32:00Z",
+      "side": 1,
+      "message": "The solution looks not feasible because the performance is not great, and some weired flaky issue is introduced.\n\n\n$\u003e time atest com.android.server.ConnectivityServiceTest#testWaitForIdle --rerun-until-failure 10\nW/o patch:\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (1.538s)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (683ms)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (731ms)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (605ms)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (555ms)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (656ms)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (530ms)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (656ms)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (505ms)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (504ms)\n\nW/ path:\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (3.575s)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (2.743s)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (2.725s)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (2.668s)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (2.692s)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (2.716s)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (2.741s)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (2.716s)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (2.716s)\n[1/1] com.android.server.ConnectivityServiceTest#testWaitForIdle: PASSED (2.741s)\nreal\t1m25.645s",
+      "revId": "9d5fcce739b0696e60c64272970ab8ce03846cb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
