@@ -501,7 +501,8 @@ public class BackgroundDexOptService extends JobService {
     private boolean performDexOptPrimary(PackageManagerService pm, String pkg, int reason,
             int dexoptFlags) {
         int result = trackPerformDexOpt(pkg, /*isForPrimaryDex=*/ false,
-                () -> pm.performDexOptWithStatus(new DexoptOptions(pkg, reason, dexoptFlags)));
+                () -> pm.performDexOptWithStatus(
+                    new DexoptOptions(pkg, reason, dexoptFlags)));
         return result == PackageDexOptimizer.DEX_OPT_PERFORMED;
     }
 

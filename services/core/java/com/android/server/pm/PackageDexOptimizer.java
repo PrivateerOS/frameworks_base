@@ -104,8 +104,9 @@ public class PackageDexOptimizer {
         this.mInstaller = installer;
         this.mInstallLock = installLock;
 
-        PowerManager powerManager = (PowerManager)context.getSystemService(Context.POWER_SERVICE);
-        mDexoptWakeLock = powerManager.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, wakeLockTag);
+        mDexoptWakeLock =
+                context.getSystemService(PowerManager.class)
+                        .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, wakeLockTag);
     }
 
     protected PackageDexOptimizer(PackageDexOptimizer from) {
@@ -236,10 +237,17 @@ public class PackageDexOptimizer {
                         ? null : dexMetadataFile.getAbsolutePath();
             }
 
+            /* Install hints are processed inside the helper functions below.
+             *
+             * INSTALL_SCENARIO_FAST and the critical resource cases for
+             * INSTALL_SCENARIO_BULK_NON_CRITICAL are handled in
+             * PackageManagerService.executePostCommitSteps().
+             */
+
             final boolean isUsedByOtherApps = options.isDexoptAsSharedLibrary()
                     || packageUseInfo.isUsedByOtherApps(path);
-            final String compilerFilter = getRealCompilerFilter(pkg,
-                options.getCompilerFilter(), isUsedByOtherApps);
+            String compilerFilter = getRealCompilerFilter(pkg, options.getCompilerFilter(),
+                    isUsedByOtherApps);
             final boolean profileUpdated = options.isCheckForProfileUpdates() &&
                 isProfileUpdated(pkg, sharedGid, profileName, compilerFilter);
 
