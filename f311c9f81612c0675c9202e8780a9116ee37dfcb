@@ -105,6 +105,24 @@
       "parentUuid": "98e149da_e02841ee",
       "revId": "f311c9f81612c0675c9202e8780a9116ee37dfcb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5fc2ccf8_ea99ae90",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1468761
+      },
+      "writtenOn": "2020-10-20T15:50:04Z",
+      "side": 1,
+      "message": "In which method did you observe flakiness? Flakiness may come from TestLooper#moveTimeForward not being `synchronized`. Please mark that method as synchronized if we go ahead with this approach, as TestLooper will be accessed from multiple threads.\n\n\nAnalyzing why there\u0027s such a big increase for testWaitForIdle:\n- testWaitForIdle calls waitForIdle 100 times\n- waitForIdle calls HandlerUtils#waitForIdle(Looper, long) 2 times\n- HandlerUtils#waitForIdle posts to the Looper and blocks until it is processed\n- The TestLooper thread dispatches every 10ms\n100*2*10ms \u003d 2000ms, which fits pretty well with the observed increase you report.\nQuestions:\n- Why does waitForIdle call HandlerUtils#waitForIdle twice? Can we do that just once?\n- Can we decrease the sleep between dispatches to 1ms?\nWith these changes I\u0027d expect a time increase more on the order of 100*1*1ms \u003d 100ms.\n\nAnother option would be to move away from the periodic dispatch and instead have the TestLooper thread block until it receives a signal from the test code to run dispatchAll(), so that waitForIdle could just cause a dispatchAll() to be triggered from the TestLooper thread, making it idle. But that would require some more complicated synchronization though.\n\nWhat do you think?",
+      "parentUuid": "d4bc8d8a_5e193947",
+      "revId": "f311c9f81612c0675c9202e8780a9116ee37dfcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
