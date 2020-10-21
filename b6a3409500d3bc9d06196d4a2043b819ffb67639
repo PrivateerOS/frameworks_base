@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ab35bed_2bb58675",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1448822
+      },
+      "writtenOn": "2020-10-21T09:42:58Z",
+      "side": 1,
+      "message": "Cherry pick of upstream CL so that aosp/1469122 doesn\u0027t cause any merge conflicts",
+      "revId": "b6a3409500d3bc9d06196d4a2043b819ffb67639",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
