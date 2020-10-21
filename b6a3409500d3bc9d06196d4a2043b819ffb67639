@@ -33,6 +33,23 @@
       "message": "Thanks for catching and fixing it, Wenqing!",
       "revId": "b6a3409500d3bc9d06196d4a2043b819ffb67639",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a92289db_25f401ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1367962
+      },
+      "writtenOn": "2020-10-21T16:53:08Z",
+      "side": 1,
+      "message": "And thanks for cherry picking the fix, Gavin!",
+      "revId": "b6a3409500d3bc9d06196d4a2043b819ffb67639",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
