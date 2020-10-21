@@ -16,6 +16,24 @@
       "message": "This one is missing tests for the new validators.",
       "revId": "de76582629762e8d062519bc8979834878e090c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad84d36c_445ca1a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1590836
+      },
+      "writtenOn": "2020-10-21T10:09:22Z",
+      "side": 1,
+      "message": "These will get tested in the Analogue, Digital and External Validator tests. Since all above mentioned validators use these methods, this CL is to make the future CLs independent.",
+      "parentUuid": "a5201d1b_ad8ae711",
+      "revId": "de76582629762e8d062519bc8979834878e090c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
