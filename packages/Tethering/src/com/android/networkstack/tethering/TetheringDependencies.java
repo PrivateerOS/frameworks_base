@@ -27,6 +27,8 @@ import android.os.Handler;
 import android.os.IBinder;
 import android.os.Looper;
 import android.os.SystemProperties;
+import android.provider.DeviceConfig;
+import android.provider.DeviceConfig.OnPropertiesChangedListener;
 import android.text.TextUtils;
 
 import androidx.annotation.NonNull;
@@ -34,6 +36,7 @@ import androidx.annotation.NonNull;
 import com.android.internal.util.StateMachine;
 
 import java.util.ArrayList;
+import java.util.concurrent.Executor;
 
 
 /**
@@ -163,5 +166,14 @@ public abstract class TetheringDependencies {
     public PrivateAddressCoordinator getPrivateAddressCoordinator(Context ctx,
             TetheringConfiguration cfg) {
         return new PrivateAddressCoordinator(ctx, cfg);
+    }
+
+    /**
+     * Add a listener for connectivity property changes.
+     */
+    public void addConnectivityPropertiesListener(@NonNull Executor executor,
+            @NonNull OnPropertiesChangedListener listener) {
+        DeviceConfig.addOnPropertiesChangedListener(DeviceConfig.NAMESPACE_CONNECTIVITY, executor,
+                listener);
     }
 }

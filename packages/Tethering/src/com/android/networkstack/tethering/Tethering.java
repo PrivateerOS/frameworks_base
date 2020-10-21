@@ -395,6 +395,12 @@ public class Tethering {
             wifiManager.registerSoftApCallback(mExecutor, new TetheringSoftApCallback());
         }
 
+        mDeps.addConnectivityPropertiesListener(mExecutor, (ignore) -> {
+            updateConfiguration();
+            mPrivateAddressCoordinator.maybeUpdateTetheringPrefixRanges(
+                    mConfig.isSelectAllPrefixRangeEnabled());
+        });
+
         startTrackDefaultNetwork();
     }
 

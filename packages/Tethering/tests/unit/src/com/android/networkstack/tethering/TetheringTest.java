@@ -133,11 +133,15 @@ import android.os.RemoteException;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.os.test.TestLooper;
+import android.provider.DeviceConfig;
+import android.provider.DeviceConfig.OnPropertiesChangedListener;
+import android.provider.DeviceConfig.Properties;
 import android.provider.Settings;
 import android.telephony.CarrierConfigManager;
 import android.telephony.PhoneStateListener;
 import android.telephony.TelephonyManager;
 import android.test.mock.MockContentResolver;
+import android.util.ArrayMap;
 
 import androidx.annotation.NonNull;
 import androidx.test.filters.SmallTest;
@@ -168,6 +172,7 @@ import java.util.Arrays;
 import java.util.Collection;
 import java.util.List;
 import java.util.Vector;
+import java.util.concurrent.Executor;
 
 @RunWith(AndroidJUnit4.class)
 @SmallTest
@@ -231,10 +236,11 @@ public class TetheringTest {
     private Tethering mTethering;
     private PhoneStateListener mPhoneStateListener;
     private InterfaceConfigurationParcel mInterfaceConfiguration;
-    private TetheringConfiguration mConfig;
+    private MyTetheringConfiguration mConfig;
     private EntitlementManager mEntitleMgr;
     private OffloadController mOffloadCtrl;
     private PrivateAddressCoordinator mPrivateAddressCoordinator;
+    private OnPropertiesChangedListener mPropertiesListener;
 
     private class TestContext extends BroadcastInterceptingContext {
         TestContext(Context base) {
@@ -332,6 +338,11 @@ public class TetheringTest {
         }
     }
 
+    final ArrayMap<String, String> mProperties = new ArrayMap<>();
+    public void setDeviceConfigProperty(final String name, final String value) {
+        mProperties.put(name, value);
+    }
+
     // MyTetheringConfiguration is used to override static method for testing.
     private class MyTetheringConfiguration extends TetheringConfiguration {
         MyTetheringConfiguration(Context ctx, SharedLog log, int id) {
@@ -340,7 +351,7 @@ public class TetheringTest {
 
         @Override
         protected String getDeviceConfigProperty(final String name) {
-            return null;
+            return mProperties.get(name);
         }
 
         @Override
@@ -456,8 +467,14 @@ public class TetheringTest {
         @Override
         public PrivateAddressCoordinator getPrivateAddressCoordinator(Context ctx,
                 TetheringConfiguration cfg) {
-            mPrivateAddressCoordinator = super.getPrivateAddressCoordinator(ctx, cfg);
+            mPrivateAddressCoordinator = spy(super.getPrivateAddressCoordinator(ctx, cfg));
             return mPrivateAddressCoordinator;
+        }
+
+        @Override
+        public void addConnectivityPropertiesListener(Executor executor,
+                OnPropertiesChangedListener listener) {
+            mPropertiesListener = listener;
         }
     }
 
@@ -2012,6 +2029,19 @@ public class TetheringTest {
         setupForRequiredProvisioning();
         assertFalse(mTethering.isTetheringSupported());
         verify(mPackageManager).getPackageInfo(PROVISIONING_APP_NAME[0], GET_ACTIVITIES);
+    }
+
+    private void onPropertiesChanged(final String name, final String value) {
+        setDeviceConfigProperty(name, value);
+        mPropertiesListener.onPropertiesChanged(mock(Properties.class));
+    }
+
+    @Test
+    public void testDeviceConfigChanged() throws Exception {
+        onPropertiesChanged(TetheringConfiguration.TETHER_ENABLE_SELECT_ALL_PREFIX_RANGES, "false");
+        verify(mPrivateAddressCoordinator).maybeUpdateTetheringPrefixRanges(false);
+        onPropertiesChanged(TetheringConfiguration.TETHER_ENABLE_SELECT_ALL_PREFIX_RANGES, "true");
+        verify(mPrivateAddressCoordinator).maybeUpdateTetheringPrefixRanges(true);
     }
 
     // TODO: Test that a request for hotspot mode doesn't interfere with an
