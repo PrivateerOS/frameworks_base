@@ -226,7 +226,7 @@ public final class ProfcollectForwardingService extends SystemService {
                 if (DEBUG) {
                     Log.d(LOG_TAG, "Tracing on app launch event: " + packageName);
                 }
-                mIProfcollect.TraceOnce("applaunch");
+                mIProfcollect.TraceOnce("applaunch", "libart.so");
             } catch (RemoteException e) {
                 Log.e(LOG_TAG, e.getMessage());
             }
