@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d9baf8c_1832a753",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 13766,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2020-10-24T01:27:02Z",
+      "side": 1,
+      "message": "Should we update the lostRAM here?",
+      "revId": "e7d74a68425c0e8570528f6e61eed19d1dfdd046",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
