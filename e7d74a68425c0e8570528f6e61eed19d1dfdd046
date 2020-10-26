@@ -16,6 +16,24 @@
       "message": "Should we update the lostRAM here?",
       "revId": "e7d74a68425c0e8570528f6e61eed19d1dfdd046",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3ff4e99_68913b9b",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 13766,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2020-10-26T17:20:51Z",
+      "side": 1,
+      "message": "Yes you are right. But first we need to detect the overlap between GPU and ION memory usage (some GPU memory is already accounted in ION). When that\u0027s in place I\u0027ll include correction for lostRAM.",
+      "parentUuid": "6d9baf8c_1832a753",
+      "revId": "e7d74a68425c0e8570528f6e61eed19d1dfdd046",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
