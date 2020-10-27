@@ -1,0 +1,182 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "415726a6_f1138651",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-27T11:06:30Z",
+      "side": 1,
+      "message": "Apart from the doc comment for reportPhoneDataConnectionState, feel free to ignore them if other reviewers do not have opinion on those.",
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d5c71b37_bcea9b5c",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-27T11:06:30Z",
+      "side": 1,
+      "message": "Nit: Sugguest to annotate @ConnectivityManager.LegacyNetworkType",
+      "range": {
+        "startLine": 383,
+        "startChar": 19,
+        "endLine": 383,
+        "endChar": 35
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09ceebd8_e3de4abc",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-27T11:06:30Z",
+      "side": 1,
+      "message": "Optional: \"networkType\" will be clearer for me like reportNetworkInterfaceType()",
+      "range": {
+        "startLine": 383,
+        "startChar": 14,
+        "endLine": 383,
+        "endChar": 18
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "750752ce_9698862d",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-27T11:06:30Z",
+      "side": 1,
+      "message": "Nit: Given this is a new added API, I wonder if we should expose it with this definition. We plan to remove the legacy type. Maybe we should stop using legacy type here but use NetworkCapabilities and have a converting method to update the value to BS. An ideal way may be replace it with callback but that may need many refactor work which may not able to happen soon. But we could start from this. Then we could update it later. Otherwise, we may expose a new deprecated API.",
+      "range": {
+        "startLine": 387,
+        "startChar": 46,
+        "endLine": 387,
+        "endChar": 50
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74f2abea_b8509c4a",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-27T11:06:30Z",
+      "side": 1,
+      "message": "We may need clearer definition here like @ConnectivityManager.LegacyNetworkType or ConnectivityManager.TYPE_*.",
+      "range": {
+        "startLine": 399,
+        "startChar": 72,
+        "endLine": 399,
+        "endChar": 91
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4907da6a_0b4674f4",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-27T11:06:30Z",
+      "side": 1,
+      "message": "Nit: Ditto opinion like above. I guess the networkType here is the legacy type. We may use NetworkCapababilites. This type is used for checking interface is wifi or cell. It should be fine to use transport type and also have a update in BatteryStatsImpl.\n\nBut I am not sure if we would like to do this now or later. Feel free to ignore if it\u0027s fine from API review level.",
+      "range": {
+        "startLine": 402,
+        "startChar": 70,
+        "endLine": 402,
+        "endChar": 81
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cc5a6b6_44753d36",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-27T11:06:30Z",
+      "side": 1,
+      "message": "I think it\u0027s incorrect. The service state comes from PS domain. It should be data service state, not voice.",
+      "range": {
+        "startLine": 415,
+        "startChar": 34,
+        "endLine": 415,
+        "endChar": 39
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "793ce504_bdadc328",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-27T11:06:30Z",
+      "side": 1,
+      "message": "Nit: @NetworkType",
+      "range": {
+        "startLine": 418,
+        "startChar": 47,
+        "endLine": 418,
+        "endChar": 50
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
