@@ -16,6 +16,23 @@
       "message": "Hi Howard, may I have your review for this change?\nThanks!",
       "revId": "10a08935c82a3e5235d7a159f144b9025a6d5669",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8974a70_898c9d57",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1776597
+      },
+      "writtenOn": "2020-10-28T04:08:33Z",
+      "side": 1,
+      "message": "Hi Howard, may I have your review for this change?\nThanks!",
+      "revId": "10a08935c82a3e5235d7a159f144b9025a6d5669",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
