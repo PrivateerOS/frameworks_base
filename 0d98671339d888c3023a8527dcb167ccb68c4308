@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c40a8b50_050242ee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-28T18:31:37Z",
+      "side": 1,
+      "message": "Please see suggestions below. Can you also please add a new parcel/unparcel test in ImsStreamMediaProfileTest that sets custom values for each of these parameters and ensures that parcel-\u003eunparcel returns the same results?",
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76f243b9_084ca6af",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-28T18:31:37Z",
+      "side": 1,
+      "message": "No need to add these, please remove @UnsupportedAppUsage for new APIs",
+      "range": {
+        "startLine": 93,
+        "startChar": 4,
+        "endLine": 93,
+        "endChar": 24
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c74dca4_7211a72a",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-28T18:31:37Z",
+      "side": 1,
+      "message": "Please make these fields private \u0026 remove @hide, these should only be accessed via accessors below.",
+      "range": {
+        "startLine": 94,
+        "startChar": 4,
+        "endLine": 94,
+        "endChar": 10
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d0fc926_32a281f0",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-28T18:31:37Z",
+      "side": 1,
+      "message": "In the bug I had mentioned that we may want to use android.util.Range\u003cDouble\u003e for this. Do you see an advantage of defining these bounds separately?",
+      "range": {
+        "startLine": 97,
+        "startChar": 18,
+        "endLine": 97,
+        "endChar": 46
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "391f2035_28c48997",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-28T18:31:37Z",
+      "side": 1,
+      "message": "Can these params include more information about the expected format (i.e. \"the bitrate of the audio codec in kbps\", or \"the bandwidth of the audio codec in kHz\")?",
+      "range": {
+        "startLine": 158,
+        "startChar": 7,
+        "endLine": 158,
+        "endChar": 56
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e2e86ef1_1fbf3ac9",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-28T18:31:37Z",
+      "side": 1,
+      "message": "Can you also please add comments to each of these public APIs to specify the format that is expected (i.e. kbps)",
+      "range": {
+        "startLine": 338,
+        "startChar": 18,
+        "endLine": 338,
+        "endChar": 38
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "feaa6bb6_0e2307c7",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-28T18:31:37Z",
+      "side": 1,
+      "message": "These can not really be non-null, as there will be existing devices that do not support this new API.\n\nI am wondering if it would be better to encapsulate these new params into their own AudioCodecAttributes class and have one accessor: getAudioCodecAttributes() here that returns null if this api is not supported?",
+      "range": {
+        "startLine": 350,
+        "startChar": 27,
+        "endLine": 350,
+        "endChar": 49
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
