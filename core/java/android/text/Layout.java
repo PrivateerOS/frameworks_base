@@ -1686,9 +1686,6 @@ public abstract class Layout {
     private int getLineVisibleEnd(int line, int start, int end) {
         CharSequence text = mText;
         char ch;
-        if (line == getLineCount() - 1) {
-            return end;
-        }
 
         for (; end > start; end--) {
             ch = text.charAt(end - 1);
