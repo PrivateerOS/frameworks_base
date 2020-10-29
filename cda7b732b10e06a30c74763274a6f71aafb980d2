@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "06726de6_144d97ec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1678423
+      },
+      "writtenOn": "2020-10-29T18:47:10Z",
+      "side": 1,
+      "message": "The commit title implies that this change is about just duplicating the required keystore SPI code to keystore 2 SPI code. However, the detailed message implies that there can be differences between these files and keystore files.\n\nCan you please clarify whether this CL is about just duplicating the files or did you also make any changes in the files in addition to duplicating? If it is the first case, I can +2 this and move onto reviewing the future CLs. If it is the second case, I will have to use a diff tool to see the differences.",
+      "revId": "cda7b732b10e06a30c74763274a6f71aafb980d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48ff371f_ffb3152f",
+        "filename": "keystore/java/android/security/keystore2/KeyStoreCryptoOperationUtils.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1678423
+      },
+      "writtenOn": "2020-10-29T18:47:10Z",
+      "side": 1,
+      "message": "Should the copy right be updated in all the files? Just like we have in keystore2 code.",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "cda7b732b10e06a30c74763274a6f71aafb980d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
