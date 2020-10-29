@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ab8c1ad_96790c90",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T00:35:00Z",
+      "side": 1,
+      "message": "nit, sentences should end with a \".\"\n\nFor a javadoc, the subject description should always end with a \".\".",
+      "range": {
+        "startLine": 53,
+        "startChar": 59,
+        "endLine": 53,
+        "endChar": 64
+      },
+      "revId": "5259cdbebd7b866a007e13fa252afae404392fc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3f73b8c_6f5c59b9",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T00:35:00Z",
+      "side": 1,
+      "message": "Here\u0027s where I\u0027d like to see what kind of permissions model you\u0027ve got planned. please document and all that good stuff here with an @RequiresPermission annotation.",
+      "range": {
+        "startLine": 57,
+        "startChar": 6,
+        "endLine": 57,
+        "endChar": 12
+      },
+      "revId": "5259cdbebd7b866a007e13fa252afae404392fc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b085e4ff_63d2d117",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T00:35:00Z",
+      "side": 1,
+      "message": "Who can clear the VCN config. Does it need to be the same package, or any package with the same carrier privileges? Is there an allow-list of VCN configurators? Please document.",
+      "range": {
+        "startLine": 74,
+        "startChar": 14,
+        "endLine": 74,
+        "endChar": 31
+      },
+      "revId": "5259cdbebd7b866a007e13fa252afae404392fc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
