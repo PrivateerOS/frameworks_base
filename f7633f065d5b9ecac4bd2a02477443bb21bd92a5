@@ -22,6 +22,30 @@
       },
       "revId": "f7633f065d5b9ecac4bd2a02477443bb21bd92a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4db7f6c3_61213fb7",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecMessageValidator.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1590836
+      },
+      "writtenOn": "2020-10-29T05:47:02Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "4e9ce3b9_da37264c",
+      "range": {
+        "startLine": 353,
+        "startChar": 20,
+        "endLine": 353,
+        "endChar": 37
+      },
+      "revId": "f7633f065d5b9ecac4bd2a02477443bb21bd92a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
