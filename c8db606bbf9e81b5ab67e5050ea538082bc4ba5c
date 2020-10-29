@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c11225d_cc21c965",
+        "filename": "tests/vcn/AndroidManifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T00:36:53Z",
+      "side": 1,
+      "message": "should this be .net.vcn? I\u0027m assuming it\u0027s right as-is, but please double check.",
+      "range": {
+        "startLine": 18,
+        "startChar": 46,
+        "endLine": 18,
+        "endChar": 49
+      },
+      "revId": "c8db606bbf9e81b5ab67e5050ea538082bc4ba5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
