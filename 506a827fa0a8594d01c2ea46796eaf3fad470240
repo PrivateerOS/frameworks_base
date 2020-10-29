@@ -64,6 +64,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3334533d_ef6ff90a",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-29T16:32:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09ceebd8_e3de4abc",
+      "range": {
+        "startLine": 383,
+        "startChar": 14,
+        "endLine": 383,
+        "endChar": 18
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "32fbd83f_cbcb26fe",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-29T16:32:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d5c71b37_bcea9b5c",
+      "range": {
+        "startLine": 383,
+        "startChar": 19,
+        "endLine": 383,
+        "endChar": 35
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "750752ce_9698862d",
@@ -100,6 +148,30 @@
       "writtenOn": "2020-10-27T11:06:30Z",
       "side": 1,
       "message": "We may need clearer definition here like @ConnectivityManager.LegacyNetworkType or ConnectivityManager.TYPE_*.",
+      "range": {
+        "startLine": 399,
+        "startChar": 72,
+        "endLine": 399,
+        "endChar": 91
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcc68718_5c479401",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-29T16:32:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "74f2abea_b8509c4a",
       "range": {
         "startLine": 399,
         "startChar": 72,
@@ -158,6 +230,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9f7a9209_2b431996",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-29T16:32:26Z",
+      "side": 1,
+      "message": "This field will pass ServiceState.getState and it calls getVoiceRegState which will return voice service state.",
+      "parentUuid": "7cc5a6b6_44753d36",
+      "range": {
+        "startLine": 415,
+        "startChar": 34,
+        "endLine": 415,
+        "endChar": 39
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "793ce504_bdadc328",
         "filename": "core/java/android/os/BatteryStatsManager.java",
         "patchSetId": 2
@@ -169,6 +265,30 @@
       "writtenOn": "2020-10-27T11:06:30Z",
       "side": 1,
       "message": "Nit: @NetworkType",
+      "range": {
+        "startLine": 418,
+        "startChar": 47,
+        "endLine": 418,
+        "endChar": 50
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23f2565b_11b55aa0",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-29T16:32:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "793ce504_bdadc328",
       "range": {
         "startLine": 418,
         "startChar": 47,
