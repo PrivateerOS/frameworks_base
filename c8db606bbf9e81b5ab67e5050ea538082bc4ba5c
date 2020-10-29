@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fbeea8ee_8cc33838",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-29T23:03:50Z",
+      "side": 1,
+      "message": "Sorry for the late review. Just one nit",
+      "revId": "c8db606bbf9e81b5ab67e5050ea538082bc4ba5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8c11225d_cc21c965",
@@ -43,6 +60,29 @@
         "startChar": 46,
         "endLine": 18,
         "endChar": 49
+      },
+      "revId": "c8db606bbf9e81b5ab67e5050ea538082bc4ba5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c13f519_ef97894a",
+        "filename": "tests/vcn/AndroidTest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-29T23:03:50Z",
+      "side": 1,
+      "message": "2020?",
+      "range": {
+        "startLine": 2,
+        "startChar": 19,
+        "endLine": 2,
+        "endChar": 23
       },
       "revId": "c8db606bbf9e81b5ab67e5050ea538082bc4ba5c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
