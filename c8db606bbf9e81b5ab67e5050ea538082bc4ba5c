@@ -22,6 +22,30 @@
       },
       "revId": "c8db606bbf9e81b5ab67e5050ea538082bc4ba5c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f29bb7f6_76db644b",
+        "filename": "tests/vcn/AndroidManifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-29T21:34:27Z",
+      "side": 1,
+      "message": "Yep. We\u0027ve actually moved the tests out of the net directory in most places, so we\u0027re a direct subpackage of the frameworks (and tests)",
+      "parentUuid": "8c11225d_cc21c965",
+      "range": {
+        "startLine": 18,
+        "startChar": 46,
+        "endLine": 18,
+        "endChar": 49
+      },
+      "revId": "c8db606bbf9e81b5ab67e5050ea538082bc4ba5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
