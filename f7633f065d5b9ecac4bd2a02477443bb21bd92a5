@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e9ce3b9_da37264c",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecMessageValidator.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1060286
+      },
+      "writtenOn": "2020-10-29T00:02:19Z",
+      "side": 1,
+      "message": "In a separate CL, I think all of these methods can be static.",
+      "range": {
+        "startLine": 353,
+        "startChar": 20,
+        "endLine": 353,
+        "endChar": 37
+      },
+      "revId": "f7633f065d5b9ecac4bd2a02477443bb21bd92a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
