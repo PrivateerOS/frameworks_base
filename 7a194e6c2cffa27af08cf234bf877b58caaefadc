@@ -1,0 +1,303 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c8b04aa_083609f6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "...? I would very muhc like to see these tests. Note this line should tell people how to run those tests.\n\n\"atest TelephonySubscriptionTrackerTest\" or something to that effect.",
+      "range": {
+        "startLine": 13,
+        "startChar": 23,
+        "endLine": 13,
+        "endChar": 56
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c02efab_f819bd3f",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "nit \u0027.\u0027",
+      "range": {
+        "startLine": 56,
+        "startChar": 90,
+        "endLine": 56,
+        "endChar": 96
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05881731_e5a9c71b",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "Not needed in S, but sure.",
+      "range": {
+        "startLine": 87,
+        "startChar": 4,
+        "endLine": 87,
+        "endChar": 60
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01625991_3522069f",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "Repeated from below... why are we worried about slots?",
+      "range": {
+        "startLine": 88,
+        "startChar": 49,
+        "endLine": 88,
+        "endChar": 69
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af430347_dc9653ff",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "gonna be honest, I don\u0027t fully understand this pattern.",
+      "range": {
+        "startLine": 108,
+        "startChar": 21,
+        "endLine": 108,
+        "endChar": 33
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af3d6420_73fadaa0",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "this method is NonNull. Can you put a CL up for telephony to annotate it as such? Then you can remove the null check.",
+      "range": {
+        "startLine": 150,
+        "startChar": 68,
+        "endLine": 150,
+        "endChar": 94
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ee96ba9_4ed74a3e",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "note is something goes sideways allSubs can be empty, so you might need to handle the empty condition?",
+      "range": {
+        "startLine": 152,
+        "startChar": 12,
+        "endLine": 152,
+        "endChar": 18
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1962a32_081b95bd",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "You\u0027re aware that getActiveSubscriptionInfoList() exists?",
+      "range": {
+        "startLine": 170,
+        "startChar": 0,
+        "endLine": 170,
+        "endChar": 67
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "477918c1_760640f2",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "why does this need to be atomicref\u0027d? I mean... I know what it\u0027s doing, but I don\u0027t know why. Are we not internally firing events for something to be done every time this changes? AtomicRef won\u0027t notify... so that\u0027s why I\u0027m confused. ISTM that this thing should be notifying whomever/whatever each time it changes? But without knowing how it\u0027s being used, it\u0027s a little hard to say.",
+      "range": {
+        "startLine": 196,
+        "startChar": 12,
+        "endLine": 196,
+        "endChar": 33
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69f1a6db_4df89c3e",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "Why are we worried about slots?",
+      "range": {
+        "startLine": 217,
+        "startChar": 22,
+        "endLine": 217,
+        "endChar": 44
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89e307fc_ec8e6a26",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "SubsriptionManager.isValidSubscriptionId()",
+      "range": {
+        "startLine": 221,
+        "startChar": 21,
+        "endLine": 221,
+        "endChar": 44
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a83c20c_a990f37d",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "sounds like callers need to check again any time there\u0027s an update. Is this method not just straight-up dangerous?",
+      "range": {
+        "startLine": 243,
+        "startChar": 7,
+        "endLine": 244,
+        "endChar": 66
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c894bc9_86325205",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T01:21:57Z",
+      "side": 1,
+      "message": "would we be \"better off\" dispensing with the atomics, returning a data object that actually has a ref to a full snapshot (since we\u0027re updating snapshots via the atomicref) to the callers and then exposing the getGroupGorSubId() and getAllSubIdsInGroup() as instance methods on that object?\n1) Existing implementation manages the refs to that structure so that when the snapshots are updated, all the old snapshots will be GC\u0027d; however,\n2) it means that callers looking to get the SubIdsInGroup (for instance) and the GroupForSubId() can get inconsistent data because they work from different atomic snapshots.",
+      "range": {
+        "startLine": 283,
+        "startChar": 72,
+        "endLine": 283,
+        "endChar": 96
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
