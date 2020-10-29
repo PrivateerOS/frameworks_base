@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "372c2f4f_7a2b3cee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-29T16:34:04Z",
+      "side": 1,
+      "message": "For using legacy type here, +Jean to help to review from API level.",
+      "revId": "9a586a95d3cc51b03afb81135db2f48a8648ccc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
