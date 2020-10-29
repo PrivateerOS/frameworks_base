@@ -1469,7 +1469,10 @@ public final class Call {
         /**
          * Writes the string {@param input} into the outgoing text stream for this RTT call. Since
          * RTT transmits text in real-time, this method should be called once for each character
-         * the user enters into the device.
+         * the user enters into the device. However, in cases where the user does not enter text
+         * as discrete characters, such as when pasting or using autocomplete, this method should
+         * be called with the entire chunk of text that the user has entered instead of breaking it
+         * up into discrete calls for each character.
          *
          * This method is not thread-safe -- calling it from multiple threads simultaneously may
          * lead to interleaved text.
