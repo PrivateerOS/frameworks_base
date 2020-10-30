@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7dc02447_92f2fc8b",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T09:12:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "76f243b9_084ca6af",
+      "range": {
+        "startLine": 93,
+        "startChar": 4,
+        "endLine": 93,
+        "endChar": 24
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5c74dca4_7211a72a",
@@ -54,6 +78,54 @@
       "writtenOn": "2020-10-28T18:31:37Z",
       "side": 1,
       "message": "Please make these fields private \u0026 remove @hide, these should only be accessed via accessors below.",
+      "range": {
+        "startLine": 94,
+        "startChar": 4,
+        "endLine": 94,
+        "endChar": 10
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bfa06b94_5426aabd",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T09:12:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c74dca4_7211a72a",
+      "range": {
+        "startLine": 94,
+        "startChar": 4,
+        "endLine": 94,
+        "endChar": 10
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e3ce53c_2b70bcf2",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T09:12:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c74dca4_7211a72a",
       "range": {
         "startLine": 94,
         "startChar": 4,
@@ -89,6 +161,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "72011143_67fa3846",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T09:12:59Z",
+      "side": 1,
+      "message": "android.util.Range does not implement Parcelable\nI could not implement writeToParcel(), readFromParcel() with Range.",
+      "parentUuid": "9d0fc926_32a281f0",
+      "range": {
+        "startLine": 97,
+        "startChar": 18,
+        "endLine": 97,
+        "endChar": 46
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "391f2035_28c48997",
         "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
         "patchSetId": 1
@@ -100,6 +196,30 @@
       "writtenOn": "2020-10-28T18:31:37Z",
       "side": 1,
       "message": "Can these params include more information about the expected format (i.e. \"the bitrate of the audio codec in kbps\", or \"the bandwidth of the audio codec in kHz\")?",
+      "range": {
+        "startLine": 158,
+        "startChar": 7,
+        "endLine": 158,
+        "endChar": 56
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a38737a6_791cd8d7",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T09:12:59Z",
+      "side": 1,
+      "message": "Implement in AudioCodecAttributes.java",
+      "parentUuid": "391f2035_28c48997",
       "range": {
         "startLine": 158,
         "startChar": 7,
@@ -133,6 +253,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f8bf202_2da98240",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T09:12:59Z",
+      "side": 1,
+      "message": "Implement in AudioCodecAttributes.java",
+      "parentUuid": "e2e86ef1_1fbf3ac9",
+      "range": {
+        "startLine": 338,
+        "startChar": 18,
+        "endLine": 338,
+        "endChar": 38
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "feaa6bb6_0e2307c7",
@@ -146,6 +290,30 @@
       "writtenOn": "2020-10-28T18:31:37Z",
       "side": 1,
       "message": "These can not really be non-null, as there will be existing devices that do not support this new API.\n\nI am wondering if it would be better to encapsulate these new params into their own AudioCodecAttributes class and have one accessor: getAudioCodecAttributes() here that returns null if this api is not supported?",
+      "range": {
+        "startLine": 350,
+        "startChar": 27,
+        "endLine": 350,
+        "endChar": 49
+      },
+      "revId": "0d98671339d888c3023a8527dcb167ccb68c4308",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e22682c_ecd0384f",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T09:12:59Z",
+      "side": 1,
+      "message": "Add Nullable and encapsulate them in AudioCodecAttributes.java",
+      "parentUuid": "feaa6bb6_0e2307c7",
       "range": {
         "startLine": 350,
         "startChar": 27,
