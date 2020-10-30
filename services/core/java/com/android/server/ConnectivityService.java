@@ -1696,6 +1696,10 @@ public class ConnectivityService extends IConnectivityManager.Stub
             return null;
         }
         final NetworkCapabilities newNc = new NetworkCapabilities(nc);
+        if (callerUid == SYSTEM_UID || callerUid == NETWORK_STACK_UID) {
+            return newNc;
+        }
+
         if (callerUid != newNc.getOwnerUid()) {
             newNc.setOwnerUid(INVALID_UID);
             return newNc;
