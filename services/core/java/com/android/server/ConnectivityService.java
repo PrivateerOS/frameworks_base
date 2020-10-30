@@ -55,6 +55,8 @@ import static android.net.NetworkPolicyManager.RULE_NONE;
 import static android.net.NetworkPolicyManager.uidRulesToString;
 import static android.net.shared.NetworkMonitorUtils.isPrivateDnsValidationRequired;
 import static android.os.Process.INVALID_UID;
+import static android.os.Process.NETWORK_STACK_UID;
+import static android.os.Process.SYSTEM_UID;
 import static android.system.OsConstants.IPPROTO_TCP;
 import static android.system.OsConstants.IPPROTO_UDP;
 
@@ -1695,6 +1697,10 @@ public class ConnectivityService extends IConnectivityManager.Stub
             return null;
         }
         final NetworkCapabilities newNc = new NetworkCapabilities(nc);
+        if (callerUid == SYSTEM_UID || callerUid == NETWORK_STACK_UID) {
+            return newNc;
+        }
+
         if (callerUid != newNc.getOwnerUid()) {
             newNc.setOwnerUid(INVALID_UID);
             return newNc;
