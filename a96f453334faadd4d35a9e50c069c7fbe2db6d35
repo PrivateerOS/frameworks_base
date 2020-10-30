@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b1e72c80_69b11d68",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-30T17:16:34Z",
+      "side": 1,
+      "message": "typo here",
+      "range": {
+        "startLine": 25,
+        "startChar": 40,
+        "endLine": 25,
+        "endChar": 49
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e2a3f66b_c7778ef4",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-30T17:16:34Z",
+      "side": 1,
+      "message": "Please also tag @SystemApi",
+      "range": {
+        "startLine": 29,
+        "startChar": 19,
+        "endLine": 29,
+        "endChar": 39
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e716352_128a5197",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-30T17:16:34Z",
+      "side": 1,
+      "message": "Can these Bitrate/Bandwidth comments also specify units?",
+      "range": {
+        "startLine": 47,
+        "startChar": 37,
+        "endLine": 48,
+        "endChar": 80
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57c5b37c_670bc326",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-30T17:16:34Z",
+      "side": 1,
+      "message": "typo here and below. Can you also specify units for these?",
+      "range": {
+        "startLine": 109,
+        "startChar": 50,
+        "endLine": 109,
+        "endChar": 56
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee192f66_29b781c0",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-30T17:16:34Z",
+      "side": 1,
+      "message": "remove @hide tags for all of these.",
+      "range": {
+        "startLine": 285,
+        "startChar": 4,
+        "endLine": 285,
+        "endChar": 16
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10b0653e_721a54c9",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-30T17:16:34Z",
+      "side": 1,
+      "message": "Can you also add a javadoc comment here and soecify that this may be null if the IMS service does not support returning this information?",
+      "range": {
+        "startLine": 286,
+        "startChar": 42,
+        "endLine": 286,
+        "endChar": 65
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8936303_8fe45a93",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-10-30T17:16:34Z",
+      "side": 1,
+      "message": "@NonNull here",
+      "range": {
+        "startLine": 291,
+        "startChar": 40,
+        "endLine": 291,
+        "endChar": 49
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
