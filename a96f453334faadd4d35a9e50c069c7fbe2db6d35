@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c2e36a9_b0f2c399",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T19:21:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b1e72c80_69b11d68",
+      "range": {
+        "startLine": 25,
+        "startChar": 40,
+        "endLine": 25,
+        "endChar": 49
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e2a3f66b_c7778ef4",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-10-30T17:16:34Z",
       "side": 1,
       "message": "Please also tag @SystemApi",
+      "range": {
+        "startLine": 29,
+        "startChar": 19,
+        "endLine": 29,
+        "endChar": 39
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec54e753_c84fecfa",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T19:21:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e2a3f66b_c7778ef4",
       "range": {
         "startLine": 29,
         "startChar": 19,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf00c98d_672d073c",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T19:21:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4e716352_128a5197",
+      "range": {
+        "startLine": 47,
+        "startChar": 37,
+        "endLine": 48,
+        "endChar": 80
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "57c5b37c_670bc326",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7dd2b75c_8b700117",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T19:21:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "57c5b37c_670bc326",
+      "range": {
+        "startLine": 109,
+        "startChar": 50,
+        "endLine": 109,
+        "endChar": 56
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ee192f66_29b781c0",
@@ -106,6 +202,30 @@
       "writtenOn": "2020-10-30T17:16:34Z",
       "side": 1,
       "message": "remove @hide tags for all of these.",
+      "range": {
+        "startLine": 285,
+        "startChar": 4,
+        "endLine": 285,
+        "endChar": 16
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a5a3706_4b8a7a60",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T19:21:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee192f66_29b781c0",
       "range": {
         "startLine": 285,
         "startChar": 4,
@@ -163,6 +283,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "605a4146_cdcee376",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T19:21:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59fc0afa_0097a4e7",
+      "range": {
+        "startLine": 286,
+        "startChar": 42,
+        "endLine": 286,
+        "endChar": 65
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e8936303_8fe45a93",
@@ -176,6 +320,30 @@
       "writtenOn": "2020-10-30T17:16:34Z",
       "side": 1,
       "message": "@NonNull here",
+      "range": {
+        "startLine": 291,
+        "startChar": 40,
+        "endLine": 291,
+        "endChar": 49
+      },
+      "revId": "a96f453334faadd4d35a9e50c069c7fbe2db6d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4d3e0d2_93b7110f",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-10-30T19:21:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e8936303_8fe45a93",
       "range": {
         "startLine": 291,
         "startChar": 40,
