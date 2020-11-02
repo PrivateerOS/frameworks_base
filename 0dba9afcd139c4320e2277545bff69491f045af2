@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb1af60c_36541222",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-02T17:42:11Z",
+      "side": 1,
+      "message": "The class name is AudioCodecAttributes, so saying \"audio codec\" in all the attributes is a bit redundant.",
+      "range": {
+        "startLine": 31,
+        "startChar": 19,
+        "endLine": 31,
+        "endChar": 39
+      },
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8bd9f132_b14c3b3b",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-02T17:42:11Z",
+      "side": 1,
+      "message": "Any reason why these are doubles?  Floats seem like they\u0027d be sufficient.",
+      "range": {
+        "startLine": 33,
+        "startChar": 4,
+        "endLine": 43,
+        "endChar": 45
+      },
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60ba3212_5a3af4d3",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-02T17:42:11Z",
+      "side": 1,
+      "message": "float bitrateKbps, @NonNull Range\u003cFloat, Float\u003e bitrateRangeKbps, float bandwidthKhz, @NonNull Range\u003cFloat, Float\u003e bandwidthRangeKhz",
+      "range": {
+        "startLine": 55,
+        "startChar": 32,
+        "endLine": 57,
+        "endChar": 76
+      },
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08a83c78_6583e922",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-02T17:42:11Z",
+      "side": 1,
+      "message": "You should use an android.util.Range\u003cFloat, Float\u003e to represent this; for parceling purposes it\u0027s reasonable to store it as separate values, but the API interface is cleaner is using a range as it enforces that the lower \u003c upper, etc.\n\nMethod signature would be:\n@NonNull Range\u003cFloat, Float\u003e getBitrateRangeKbps()",
+      "range": {
+        "startLine": 110,
+        "startChar": 3,
+        "endLine": 123,
+        "endChar": 0
+      },
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb5339cd_97689e89",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-02T17:42:11Z",
+      "side": 1,
+      "message": "public float getBandwidthKhz()",
+      "range": {
+        "startLine": 124,
+        "startChar": 4,
+        "endLine": 130,
+        "endChar": 0
+      },
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc8621c9_8be6b4cf",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-02T17:42:11Z",
+      "side": 1,
+      "message": "public @NonNull Range\u003cFloat, Float\u003e getBandwidthRangeKhz()",
+      "range": {
+        "startLine": 134,
+        "startChar": 4,
+        "endLine": 143,
+        "endChar": 5
+      },
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f5a2de8_730ff886",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-02T17:42:11Z",
+      "side": 1,
+      "message": "{@code null}",
+      "range": {
+        "startLine": 286,
+        "startChar": 79,
+        "endLine": 286,
+        "endChar": 83
+      },
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
