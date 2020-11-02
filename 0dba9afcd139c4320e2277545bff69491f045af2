@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8bd4b58_da865769",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-02T17:43:27Z",
+      "side": 1,
+      "message": "Is there going to be a followup CL to pipe this up to the Dialer?  Or is that being done through some other route?  Dialer seems to just want to know if a call is HD+ and to have all the logic for it encapsulated in the framework.  See b/171476512.",
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fb1af60c_36541222",
