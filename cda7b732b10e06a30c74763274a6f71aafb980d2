@@ -39,6 +39,30 @@
       },
       "revId": "cda7b732b10e06a30c74763274a6f71aafb980d2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "122ea765_4c0693a1",
+        "filename": "keystore/java/android/security/keystore2/KeyStoreCryptoOperationUtils.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-03T16:14:23Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "48ff371f_ffb3152f",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "cda7b732b10e06a30c74763274a6f71aafb980d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
