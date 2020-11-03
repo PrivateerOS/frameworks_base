@@ -1,0 +1,47 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005914312",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1462843?revision\u003d5",
+      "fixSuggestions": [
+        {
+          "fixId": "1cc1e118_06383ee1",
+          "description": "Change to \"telephony/java/android/telephony/ims/SipDelegateImsConfiguration.java\"",
+          "replacements": [
+            {
+              "path": "telephony/java/android/telephony/ims/SipDelegateImsConfiguration.java",
+              "range": {
+                "startLine": 56,
+                "startChar": 4,
+                "endLine": 56,
+                "endChar": 9
+              },
+              "replacement": " */"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "7cedb278_9360c960",
+        "filename": "telephony/java/android/telephony/ims/SipDelegateImsConfiguration.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-11-03T23:06:39Z",
+      "side": 1,
+      "message": "Common typo found: \" * */\" -- should it be \" */\"?\nMalformatted comment.\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 56,
+        "startChar": 4,
+        "endLine": 56,
+        "endChar": 9
+      },
+      "revId": "9e36b39fdb07d5b136aaca939ef7f20d1d3adeae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
