@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "42ddd17b_b85d0839",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "TelephonySubscriptionTrackerTest is one of the newly added files in this commit. Is that what you meant?",
+      "parentUuid": "0c8b04aa_083609f6",
+      "range": {
+        "startLine": 13,
+        "startChar": 23,
+        "endLine": 13,
+        "endChar": 56
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3c02efab_f819bd3f",
         "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
         "patchSetId": 4
@@ -37,6 +61,30 @@
       "writtenOn": "2020-10-29T01:21:57Z",
       "side": 1,
       "message": "nit \u0027.\u0027",
+      "range": {
+        "startLine": 56,
+        "startChar": 90,
+        "endLine": 56,
+        "endChar": 96
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "855a0999_0bf34492",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3c02efab_f819bd3f",
       "range": {
         "startLine": 56,
         "startChar": 90,
@@ -60,6 +108,30 @@
       "writtenOn": "2020-10-29T01:21:57Z",
       "side": 1,
       "message": "Not needed in S, but sure.",
+      "range": {
+        "startLine": 87,
+        "startChar": 4,
+        "endLine": 87,
+        "endChar": 60
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "591cf675_4dfd4ecc",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "05881731_e5a9c71b",
       "range": {
         "startLine": 87,
         "startChar": 4,
@@ -95,6 +167,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e1640731_8d765447",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "From Hunter\u0027s internal dev branch review:\n\nHunter Knepshield\n\n\u003e I think if subId \u003d\u003d INVALID, we should probably be removing that slot\u0027s mReadySubIds value (which would also mean it might need to be converted to a map)\n\u003e \n\u003e So not removing for mReadySubIds is going to consider a group active potentially too early.\n\u003e \n\u003e Consider this sequence:\n\u003e subId 1 is active. It\u0027s added to mReadySubIds.\n\u003e User disables subId 1. It\u0027s still part of mReadySubIds.\n\u003e User reenables subId 1. Before the CCC broadcast comes in, onSubscriptionsChanged is called several times in rapid succession. Since it\u0027s already part of mReadySubIds, we consider it ready to go, even before we get the right CCC broadcast.\n\u003e \n\u003e That may or may not be a consequential problem for VCN, but something to consider.",
+      "parentUuid": "01625991_3522069f",
+      "range": {
+        "startLine": 88,
+        "startChar": 49,
+        "endLine": 88,
+        "endChar": 69
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "af430347_dc9653ff",
         "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
         "patchSetId": 4
@@ -118,6 +214,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "114b424e_15e7cb21",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "It\u0027s functionally a dependency factory; anything that uses static, or non-mockable classes/methods gets proxied thorugh the Dependencies object so we have something to mock for the purposes of testing.\n\nBasically building testability into the code, without static factories and helpers.",
+      "parentUuid": "af430347_dc9653ff",
+      "range": {
+        "startLine": 108,
+        "startChar": 21,
+        "endLine": 108,
+        "endChar": 33
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "af3d6420_73fadaa0",
         "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
         "patchSetId": 4
@@ -129,6 +249,30 @@
       "writtenOn": "2020-10-29T01:21:57Z",
       "side": 1,
       "message": "this method is NonNull. Can you put a CL up for telephony to annotate it as such? Then you can remove the null check.",
+      "range": {
+        "startLine": 150,
+        "startChar": 68,
+        "endLine": 150,
+        "endChar": 94
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84567c41_9b3bc640",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af3d6420_73fadaa0",
       "range": {
         "startLine": 150,
         "startChar": 68,
@@ -164,6 +308,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4e6f5bc6_5ce7bf76",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "Done. Made it so that if allSubs goes from non-empty to empty, it is treated as a potentially recoverable/transient error, and is simply ignored. I figure a subscription never makes sense to be deleted, except in a phone factory reset, in which case this isn\u0027t running anyways.\n\nIs that an accurate way of thinking about this?",
+      "parentUuid": "6ee96ba9_4ed74a3e",
+      "range": {
+        "startLine": 152,
+        "startChar": 12,
+        "endLine": 152,
+        "endChar": 18
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d1962a32_081b95bd",
         "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
         "patchSetId": 4
@@ -175,6 +343,30 @@
       "writtenOn": "2020-10-29T01:21:57Z",
       "side": 1,
       "message": "You\u0027re aware that getActiveSubscriptionInfoList() exists?",
+      "range": {
+        "startLine": 170,
+        "startChar": 0,
+        "endLine": 170,
+        "endChar": 67
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2518d449_9beeeeb7",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "d1962a32_081b95bd",
       "range": {
         "startLine": 170,
         "startChar": 0,
@@ -208,6 +400,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "611813d3_bc593270",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "Removed. This was an attempt to have a binder thread not need to lock, but that can be pushed to the VcnManagementService layer.",
+      "parentUuid": "477918c1_760640f2",
+      "range": {
+        "startLine": 196,
+        "startChar": 12,
+        "endLine": 196,
+        "endChar": 33
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "69f1a6db_4df89c3e",
@@ -221,6 +437,30 @@
       "writtenOn": "2020-10-29T01:21:57Z",
       "side": 1,
       "message": "Why are we worried about slots?",
+      "range": {
+        "startLine": 217,
+        "startChar": 22,
+        "endLine": 217,
+        "endChar": 44
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1878851c_93b795a4",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "See above answer.",
+      "parentUuid": "69f1a6db_4df89c3e",
       "range": {
         "startLine": 217,
         "startChar": 22,
@@ -254,6 +494,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "20b855d9_805b31c2",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "89e307fc_ec8e6a26",
+      "range": {
+        "startLine": 221,
+        "startChar": 21,
+        "endLine": 221,
+        "endChar": 44
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1a83c20c_a990f37d",
@@ -277,6 +541,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c11cad64_db8f42ea",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "Moved to snapshot class. This was so that binder threads can query without locks, but that was more of a concern when we were in the registerNetworkAgent call.",
+      "parentUuid": "1a83c20c_a990f37d",
+      "range": {
+        "startLine": 243,
+        "startChar": 7,
+        "endLine": 244,
+        "endChar": 66
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7c894bc9_86325205",
@@ -290,6 +578,30 @@
       "writtenOn": "2020-10-29T01:21:57Z",
       "side": 1,
       "message": "would we be \"better off\" dispensing with the atomics, returning a data object that actually has a ref to a full snapshot (since we\u0027re updating snapshots via the atomicref) to the callers and then exposing the getGroupGorSubId() and getAllSubIdsInGroup() as instance methods on that object?\n1) Existing implementation manages the refs to that structure so that when the snapshots are updated, all the old snapshots will be GC\u0027d; however,\n2) it means that callers looking to get the SubIdsInGroup (for instance) and the GroupForSubId() can get inconsistent data because they work from different atomic snapshots.",
+      "range": {
+        "startLine": 283,
+        "startChar": 72,
+        "endLine": 283,
+        "endChar": 96
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4918b9da_c4b0a95b",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-03T07:39:36Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "7c894bc9_86325205",
       "range": {
         "startLine": 283,
         "startChar": 72,
