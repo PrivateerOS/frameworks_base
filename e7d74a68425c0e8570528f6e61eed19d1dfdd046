@@ -52,6 +52,24 @@
       "parentUuid": "c3ff4e99_68913b9b",
       "revId": "e7d74a68425c0e8570528f6e61eed19d1dfdd046",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f948ee74_df18fa00",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 13766,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2020-11-03T00:40:42Z",
+      "side": 1,
+      "message": "I\u0027m planning to complete that part sometimes this week and will add it into this topic. Will not merge this one until all that is ready.",
+      "parentUuid": "6b964ec1_4f41bd8d",
+      "revId": "e7d74a68425c0e8570528f6e61eed19d1dfdd046",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
