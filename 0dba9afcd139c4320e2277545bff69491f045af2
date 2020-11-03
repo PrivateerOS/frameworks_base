@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa85277f_bd2257e9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-11-03T03:20:46Z",
+      "side": 1,
+      "message": "Yes, we will work on that.\nInterface for the chip-set vendor first",
+      "parentUuid": "b8bd4b58_da865769",
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fb1af60c_36541222",
