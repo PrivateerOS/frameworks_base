@@ -177,6 +177,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0323f0aa_440c18e4",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-11-03T10:06:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a7667027_08828fed",
+      "range": {
+        "startLine": 55,
+        "startChar": 32,
+        "endLine": 57,
+        "endChar": 76
+      },
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "08a83c78_6583e922",
@@ -214,6 +238,30 @@
       "side": 1,
       "message": "android.util.Range does not implement Parcelable\nI could not implement writeToParcel(), readFromParcel() with Range.",
       "parentUuid": "08a83c78_6583e922",
+      "range": {
+        "startLine": 110,
+        "startChar": 3,
+        "endLine": 123,
+        "endChar": 0
+      },
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0a0abe2_1ede7d69",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-11-03T10:06:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a562e9cf_2b08d693",
       "range": {
         "startLine": 110,
         "startChar": 3,
@@ -308,6 +356,30 @@
       "side": 1,
       "message": "Same as above",
       "parentUuid": "dc8621c9_8be6b4cf",
+      "range": {
+        "startLine": 134,
+        "startChar": 4,
+        "endLine": 143,
+        "endChar": 5
+      },
+      "revId": "0dba9afcd139c4320e2277545bff69491f045af2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a247f61a_f6ce3dfb",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1373692
+      },
+      "writtenOn": "2020-11-03T10:06:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c831ac5_8212c864",
       "range": {
         "startLine": 134,
         "startChar": 4,
