@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "746500dd_aa865650",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-03T16:09:54Z",
+      "side": 1,
+      "message": "Just a couple minor docs issues, otherwise looks good.",
+      "revId": "c9f8d0c5d6d8256c588ba8982e7bacf9fc059fde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d44ee3f_e616b8e3",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-03T16:09:54Z",
+      "side": 1,
+      "message": "bitrateKbps",
+      "range": {
+        "startLine": 46,
+        "startChar": 14,
+        "endLine": 46,
+        "endChar": 24
+      },
+      "revId": "c9f8d0c5d6d8256c588ba8982e7bacf9fc059fde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f4c1faf_4118e5b4",
+        "filename": "telephony/java/android/telephony/ims/AudioCodecAttributes.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-03T16:09:54Z",
+      "side": 1,
+      "message": "bandwidthRangeKhz",
+      "range": {
+        "startLine": 49,
+        "startChar": 14,
+        "endLine": 49,
+        "endChar": 31
+      },
+      "revId": "c9f8d0c5d6d8256c588ba8982e7bacf9fc059fde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42a91b45_0e07403c",
+        "filename": "telephony/java/android/telephony/ims/ImsStreamMediaProfile.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-03T16:09:54Z",
+      "side": 1,
+      "message": "nit: space",
+      "range": {
+        "startLine": 295,
+        "startChar": 36,
+        "endLine": 295,
+        "endChar": 38
+      },
+      "revId": "c9f8d0c5d6d8256c588ba8982e7bacf9fc059fde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
