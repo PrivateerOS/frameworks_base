@@ -278,6 +278,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c1deb336_602ed56a",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-04T16:03:48Z",
+      "side": 1,
+      "message": "+1. Voice and data servcie can be same state in some data technologies but not all.",
+      "parentUuid": "8d7aabf7_3533ea90",
+      "range": {
+        "startLine": 415,
+        "startChar": 34,
+        "endLine": 415,
+        "endChar": 39
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "793ce504_bdadc328",
         "filename": "core/java/android/os/BatteryStatsManager.java",
         "patchSetId": 2
