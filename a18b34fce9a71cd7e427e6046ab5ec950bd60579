@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005916144",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1466491?revision\u003d7",
+      "fixSuggestions": [
+        {
+          "fixId": "e64f0aab_a3dc2a91",
+          "description": "Change to \"telephony/java/android/telephony/ims/ImsCallProfile.java\"",
+          "replacements": [
+            {
+              "path": "telephony/java/android/telephony/ims/ImsCallProfile.java",
+              "range": {
+                "startLine": 1108,
+                "startChar": 68,
+                "endLine": 1108,
+                "endChar": 76
+              },
+              "replacement": "its own"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "ea7a965c_389aa491",
+        "filename": "telephony/java/android/telephony/ims/ImsCallProfile.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1108,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-11-04T00:23:41Z",
+      "side": 1,
+      "message": "Common typo found: \"it\u0027s own\" -- should it be \"its own\"?\nor alternatively, it\u0027s a(n) ...\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 1108,
+        "startChar": 68,
+        "endLine": 1108,
+        "endChar": 76
+      },
+      "revId": "a18b34fce9a71cd7e427e6046ab5ec950bd60579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005916144",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1466491?revision\u003d7",
+      "fixSuggestions": [
+        {
+          "fixId": "3538c4a0_527e423a",
+          "description": "Change to \"telephony/java/android/telephony/ims/ImsCallSession.java\"",
+          "replacements": [
+            {
+              "path": "telephony/java/android/telephony/ims/ImsCallSession.java",
+              "range": {
+                "startLine": 1157,
+                "startChar": 45,
+                "endLine": 1157,
+                "endChar": 55
+              },
+              "replacement": "extensions"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "fe7ecb39_e1e89253",
+        "filename": "telephony/java/android/telephony/ims/ImsCallSession.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1157,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-11-04T00:23:41Z",
+      "side": 1,
+      "message": "Common typo found: \"extentions\" -- should it be \"extensions\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 1157,
+        "startChar": 45,
+        "endLine": 1157,
+        "endChar": 55
+      },
+      "revId": "a18b34fce9a71cd7e427e6046ab5ec950bd60579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
