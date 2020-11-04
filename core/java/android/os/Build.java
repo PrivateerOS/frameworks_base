@@ -105,11 +105,13 @@ public class Build {
     /** The name of the hardware (from the kernel command line or /proc). */
     public static final String HARDWARE = getString("ro.hardware");
 
-    /**
-     * The hardware variant (SKU), if available.
-     */
+    /** The hardware variant (SKU) reported by the bootloader. */
     @NonNull
     public static final String SKU = getString("ro.boot.hardware.sku");
+
+    /** The hardware variant (SKU) reported by ODM customization. */
+    @NonNull
+    public static final String ODM_SKU = getString("ro.boot.product.hardware.sku");
 
     /**
      * Whether this build was for an emulator device.
