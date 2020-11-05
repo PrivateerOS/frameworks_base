@@ -62,6 +62,30 @@
       },
       "revId": "1f20114127f9b989d43503584516ad0bbd0ef9bf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "140872b2_05d2e7f2",
+        "filename": "tests/net/java/com/android/server/connectivity/NetworkNotificationManagerTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-11-05T08:14:28Z",
+      "side": 1,
+      "message": "Yeah, that\u0027s why presubmit failed.",
+      "parentUuid": "2dda214a_f46f43eb",
+      "range": {
+        "startLine": 291,
+        "startChar": 17,
+        "endLine": 291,
+        "endChar": 29
+      },
+      "revId": "1f20114127f9b989d43503584516ad0bbd0ef9bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
