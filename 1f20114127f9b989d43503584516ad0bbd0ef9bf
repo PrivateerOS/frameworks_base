@@ -16,6 +16,52 @@
       "message": "Screenshot for reviewers: https://screenshot.googleplex.com/7K765jbd8RvwL6u",
       "revId": "1f20114127f9b989d43503584516ad0bbd0ef9bf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "101b5f3c_364d51e0",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3355,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-05T07:53:05Z",
+      "side": 1,
+      "message": "How about put the notifictaion descriptions on the top and just describe the usage for each string like below.\n\n\u003c!-- A notification is shown when the system detected no internet access on a mobile network, possibly because the user is out of data, and a webpage is available to get Internet access (possibly by topping up or getting a subscription). --\u003e\n\u003c!-- String for mobile network available no internet notification title --\u003e\n\u003cstring name\u003d\"mobile_network_available_no_internet\"\u003eNo internet\u003c/string\u003e\n\n\u003c!-- String for mobile network available no internet notification message --\u003e\n\u003cstring name\u003d\"mobile_network_available_no_internet_detailed\"\u003eYou\\\u0027re out of data from \u003cxliff:g id\u003d\"network_carrier\" example\u003d\"NetworkCarrierName\"\u003e%1$s\u003c/xliff:g\u003e. Tap to fix.\u003c/string\u003e\n\n\u003c!-- String for mobile network available no internet notification message when the carrier is unknown. --\u003e\n\u003cstring name\u003d\"mobile_network_available_no_internet_detailed_unknown_carrier\"\u003eYou\\\u0027re out of data. Tap to fix.\u003c/string\u003e",
+      "range": {
+        "startLine": 3355,
+        "startChar": 4,
+        "endLine": 3355,
+        "endChar": 280
+      },
+      "revId": "1f20114127f9b989d43503584516ad0bbd0ef9bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2dda214a_f46f43eb",
+        "filename": "tests/net/java/com/android/server/connectivity/NetworkNotificationManagerTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-05T07:53:05Z",
+      "side": 1,
+      "message": "This should be notify(). I have changed it on aosp/1452435",
+      "range": {
+        "startLine": 291,
+        "startChar": 17,
+        "endLine": 291,
+        "endChar": 29
+      },
+      "revId": "1f20114127f9b989d43503584516ad0bbd0ef9bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
