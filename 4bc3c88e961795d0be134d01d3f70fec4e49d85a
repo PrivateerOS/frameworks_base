@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd05b615_529d68ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1414712
+      },
+      "writtenOn": "2020-11-05T10:02:46Z",
+      "side": 1,
+      "message": "Hi,\nFound when config SF_PRIMARY_DISPLAY_ORIENTATION\u003d90 or 270, bootanimation display area is not correct at the beginning.\nWould you please have a check? Thanks for your time.",
+      "revId": "4bc3c88e961795d0be134d01d3f70fec4e49d85a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
