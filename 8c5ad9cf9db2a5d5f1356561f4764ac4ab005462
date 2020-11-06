@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfc63ab2_5f301d92",
+        "filename": "telephony/java/android/telephony/ims/aidl/SipDelegateConnectionAidlWrapper.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-11-06T00:01:14Z",
+      "side": 1,
+      "message": "IIRC this can throw a weird exception under certain circumstances -- do you need to handle it here?",
+      "range": {
+        "startLine": 243,
+        "startChar": 30,
+        "endLine": 243,
+        "endChar": 43
+      },
+      "revId": "8c5ad9cf9db2a5d5f1356561f4764ac4ab005462",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
