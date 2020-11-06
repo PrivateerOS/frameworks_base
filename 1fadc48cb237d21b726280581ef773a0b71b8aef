@@ -45,6 +45,29 @@
       },
       "revId": "1fadc48cb237d21b726280581ef773a0b71b8aef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb97cb0a_4243fdf3",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-06T09:12:59Z",
+      "side": 1,
+      "message": "Maybe also note this in the documentation says that this API will throw RuntimeException",
+      "range": {
+        "startLine": 424,
+        "startChar": 39,
+        "endLine": 424,
+        "endChar": 62
+      },
+      "revId": "1fadc48cb237d21b726280581ef773a0b71b8aef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
