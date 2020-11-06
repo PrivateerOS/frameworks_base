@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a45aea41_bbe4dac3",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1135107
+      },
+      "writtenOn": "2020-11-06T21:44:16Z",
+      "side": 1,
+      "message": "Is it guaranteed (and can OEM override this in NetworkService), or it\u0027s just *likely*?",
+      "range": {
+        "startLine": 41,
+        "startChar": 50,
+        "endLine": 41,
+        "endChar": 57
+      },
+      "revId": "7f190989674ac19640bd5dd9374abe633d1c09f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
