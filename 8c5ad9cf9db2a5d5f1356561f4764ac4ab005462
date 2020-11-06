@@ -22,6 +22,30 @@
       },
       "revId": "8c5ad9cf9db2a5d5f1356561f4764ac4ab005462",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e00a3b63_0e037797",
+        "filename": "telephony/java/android/telephony/ims/aidl/SipDelegateConnectionAidlWrapper.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-11-06T18:30:32Z",
+      "side": 1,
+      "message": "Good point, I think I should - I still do not like that it throws an awkward runtime exception...",
+      "parentUuid": "bfc63ab2_5f301d92",
+      "range": {
+        "startLine": 243,
+        "startChar": 30,
+        "endLine": 243,
+        "endChar": 43
+      },
+      "revId": "8c5ad9cf9db2a5d5f1356561f4764ac4ab005462",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
