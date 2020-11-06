@@ -39,6 +39,30 @@
       },
       "revId": "9a586a95d3cc51b03afb81135db2f48a8648ccc4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e49879e6_8c64d9f3",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-11-06T07:15:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "15cb9e36_00530b91",
+      "range": {
+        "startLine": 386,
+        "startChar": 26,
+        "endLine": 386,
+        "endChar": 42
+      },
+      "revId": "9a586a95d3cc51b03afb81135db2f48a8648ccc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
