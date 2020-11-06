@@ -22,6 +22,30 @@
       },
       "revId": "7f190989674ac19640bd5dd9374abe633d1c09f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c52c05ea_c9a73f80",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2020-11-06T21:46:48Z",
+      "side": 1,
+      "message": "No, OEM will not be able to override this AFAIK. Also, it is all but guaranteed barring extenuating circumstances.",
+      "parentUuid": "a45aea41_bbe4dac3",
+      "range": {
+        "startLine": 41,
+        "startChar": 50,
+        "endLine": 41,
+        "endChar": 57
+      },
+      "revId": "7f190989674ac19640bd5dd9374abe633d1c09f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
