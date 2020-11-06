@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b911e30f_2fcfe874",
+        "filename": "core/java/android/text/format/Time.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1073,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-11-06T12:29:23Z",
+      "side": 1,
+      "message": "As a follow up, you may find it makes sense to move the Core Platform API boundary. e.g. consider moving TimeCalculator or some of the others down for a smaller / simpler / easier to maintain API. I\u0027m not sure myself (I suspect there is a reason it\u0027s split this way - probably deps on android framework here or in the other user), but I know the goal when I wrote this code wasn\u0027t anything to do with modularization or good APIs.",
+      "range": {
+        "startLine": 1073,
+        "startChar": 25,
+        "endLine": 1073,
+        "endChar": 39
+      },
+      "revId": "1925c89f8fc0eb18dc722337d876965e55bff0ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
