@@ -22,6 +22,30 @@
       },
       "revId": "1925c89f8fc0eb18dc722337d876965e55bff0ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5dbab03_9f7fe7fa",
+        "filename": "core/java/android/text/format/Time.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1073,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2020-11-06T18:00:53Z",
+      "side": 1,
+      "message": "Ack. I am trying to cleanup @IntraCoreApi as it\u0027s more urgent. Will take a look at the @CorePlatformApi later.",
+      "parentUuid": "b911e30f_2fcfe874",
+      "range": {
+        "startLine": 1073,
+        "startChar": 25,
+        "endLine": 1073,
+        "endChar": 39
+      },
+      "revId": "1925c89f8fc0eb18dc722337d876965e55bff0ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
