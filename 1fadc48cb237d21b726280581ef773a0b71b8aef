@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34c55f2c_653e0ff4",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-06T07:20:33Z",
+      "side": 1,
+      "message": "Nit: {@link LegacyNetworkType} like what you does in reportPhoneDataConnectionState",
+      "range": {
+        "startLine": 386,
+        "startChar": 65,
+        "endLine": 386,
+        "endChar": 91
+      },
+      "revId": "1fadc48cb237d21b726280581ef773a0b71b8aef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4bfca58b_99e00581",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-06T07:20:33Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 403,
+        "startChar": 65,
+        "endLine": 403,
+        "endChar": 91
+      },
+      "revId": "1fadc48cb237d21b726280581ef773a0b71b8aef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
