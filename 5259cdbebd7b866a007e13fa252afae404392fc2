@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "357b1bcd_1673da18",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-06T03:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ab8c1ad_96790c90",
+      "range": {
+        "startLine": 53,
+        "startChar": 59,
+        "endLine": 53,
+        "endChar": 64
+      },
+      "revId": "5259cdbebd7b866a007e13fa252afae404392fc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a3f73b8c_6f5c59b9",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1c1c30c_d3e3aab4",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-06T03:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3f73b8c_6f5c59b9",
+      "range": {
+        "startLine": 57,
+        "startChar": 6,
+        "endLine": 57,
+        "endChar": 12
+      },
+      "revId": "5259cdbebd7b866a007e13fa252afae404392fc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b085e4ff_63d2d117",
@@ -60,6 +108,30 @@
       "writtenOn": "2020-10-29T00:35:00Z",
       "side": 1,
       "message": "Who can clear the VCN config. Does it need to be the same package, or any package with the same carrier privileges? Is there an allow-list of VCN configurators? Please document.",
+      "range": {
+        "startLine": 74,
+        "startChar": 14,
+        "endLine": 74,
+        "endChar": 31
+      },
+      "revId": "5259cdbebd7b866a007e13fa252afae404392fc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d175f9d8_17c11ddf",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-06T03:43:09Z",
+      "side": 1,
+      "message": "Added documentation.",
+      "parentUuid": "b085e4ff_63d2d117",
       "range": {
         "startLine": 74,
         "startChar": 14,
