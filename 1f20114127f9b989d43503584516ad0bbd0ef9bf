@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2a8bbb17_df3a736a",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3355,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-09T05:31:33Z",
+      "side": 1,
+      "message": "The comment is also automatically picked up by the translation tooling to provide context to translators. See for example: http://shortn/_avYN8D9j07\n\nSo I don\u0027t think I should factor out the comment like that, as otherwise translators would only have \"String for mobile network available no internet notification message\" as context, which is probably not enough to write a good translation.",
+      "parentUuid": "101b5f3c_364d51e0",
+      "range": {
+        "startLine": 3355,
+        "startChar": 4,
+        "endLine": 3355,
+        "endChar": 280
+      },
+      "revId": "1f20114127f9b989d43503584516ad0bbd0ef9bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2dda214a_f46f43eb",
         "filename": "tests/net/java/com/android/server/connectivity/NetworkNotificationManagerTest.java",
         "patchSetId": 2
@@ -78,6 +102,30 @@
       "side": 1,
       "message": "Yeah, that\u0027s why presubmit failed.",
       "parentUuid": "2dda214a_f46f43eb",
+      "range": {
+        "startLine": 291,
+        "startChar": 17,
+        "endLine": 291,
+        "endChar": 29
+      },
+      "revId": "1f20114127f9b989d43503584516ad0bbd0ef9bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6339f24_f3ac5430",
+        "filename": "tests/net/java/com/android/server/connectivity/NetworkNotificationManagerTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-09T05:31:33Z",
+      "side": 1,
+      "message": "Done - thanks !",
+      "parentUuid": "140872b2_05d2e7f2",
       "range": {
         "startLine": 291,
         "startChar": 17,
