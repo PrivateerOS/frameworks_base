@@ -125,6 +125,7 @@ import java.util.function.Consumer;
 public class RemoteViews implements Parcelable, Filter {
 
     private static final String LOG_TAG = "RemoteViews";
+    private static final boolean DEBUG = false;
 
     /**
      * The intent extra that contains the appWidgetId.
@@ -2496,6 +2497,21 @@ public class RemoteViews implements Parcelable, Filter {
         }
         if (mActions == null) {
             mActions = new ArrayList<>();
+        }
+        if (DEBUG) {
+            Log.e(LOG_TAG, "addAction mActions.size = " +  mActions.size() + ", a.getUniqueKey = " + a.getUniqueKey());
+        }
+        final int count = mActions.size();
+        for (int i = 0; i < count; i++) {
+            Action action = mActions.get(i);
+            int mergeBehavior = action.mergeBehavior();
+            if (action.getUniqueKey().equals(a.getUniqueKey()) && mergeBehavior == Action.MERGE_REPLACE) {
+                if (DEBUG) {
+                    Log.e(LOG_TAG, "addAction find same action, replace it. UniqueKey is " + a.getUniqueKey());
+                }
+                mActions.remove(action);
+                break;
+            }
         }
         mActions.add(a);
     }
