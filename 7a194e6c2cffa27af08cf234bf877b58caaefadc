@@ -191,6 +191,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "60db22b5_90e29c81",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-09T19:45:47Z",
+      "side": 1,
+      "message": "So is the idea here to use the slots to selectively invalidate subscriptions by slot? And the race exists because onSubscriptionsChanged() doesn\u0027t tell you what changed?\n\nOk, I\u0027ve got a blurb about this in my infra one-pager.",
+      "parentUuid": "e1640731_8d765447",
+      "range": {
+        "startLine": 88,
+        "startChar": 49,
+        "endLine": 88,
+        "endChar": 69
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "af430347_dc9653ff",
         "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
         "patchSetId": 4
@@ -226,6 +250,30 @@
       "side": 1,
       "message": "It\u0027s functionally a dependency factory; anything that uses static, or non-mockable classes/methods gets proxied thorugh the Dependencies object so we have something to mock for the purposes of testing.\n\nBasically building testability into the code, without static factories and helpers.",
       "parentUuid": "af430347_dc9653ff",
+      "range": {
+        "startLine": 108,
+        "startChar": 21,
+        "endLine": 108,
+        "endChar": 33
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25193ffa_da2a0a56",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-09T19:45:47Z",
+      "side": 1,
+      "message": "So it\u0027s like an Uber-factory that has no defined meaning but rather has class-specific meaning? That seems like a readability nightmare since we don\u0027t know what it\u0027s manufacturing.",
+      "parentUuid": "114b424e_15e7cb21",
       "range": {
         "startLine": 108,
         "startChar": 21,
