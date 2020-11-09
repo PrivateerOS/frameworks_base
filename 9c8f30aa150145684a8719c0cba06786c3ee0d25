@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55a031f9_84b534b6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-11-09T06:36:57Z",
+      "side": 1,
+      "message": "LGTM, not sure if Paul has any concern so let Paul to +2.",
+      "revId": "9c8f30aa150145684a8719c0cba06786c3ee0d25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
