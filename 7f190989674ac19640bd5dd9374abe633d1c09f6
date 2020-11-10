@@ -189,6 +189,30 @@
       },
       "revId": "7f190989674ac19640bd5dd9374abe633d1c09f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5d7835d_96642f85",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1135107
+      },
+      "writtenOn": "2020-11-10T17:25:33Z",
+      "side": 1,
+      "message": "Sure, up to you.",
+      "parentUuid": "3d4245ea_10f291a9",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 96
+      },
+      "revId": "7f190989674ac19640bd5dd9374abe633d1c09f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
