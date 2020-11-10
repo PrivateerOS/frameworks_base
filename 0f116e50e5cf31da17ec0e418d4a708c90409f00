@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8dd34c2_8817e392",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-10T23:48:29Z",
+      "side": 1,
+      "message": "The ones in Telecom/Telephony look fine to me.",
+      "revId": "0f116e50e5cf31da17ec0e418d4a708c90409f00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
