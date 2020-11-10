@@ -94,6 +94,29 @@
       },
       "revId": "7f190989674ac19640bd5dd9374abe633d1c09f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c93249e0_393f2672",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-10T03:21:36Z",
+      "side": 1,
+      "message": "Strictly speaking this is inaccurate. It suggests the system will pool together networks from the ones with NOT_METERED, OEM_PAID and the default network, and then rank them together and give the highest rank. That\u0027s not what we are going to do ; instead, we are going to use a network with NOT_METERED if any is present, and if none then we\u0027ll use a network with OEM_PAID if present, and if none then the default network if present. Difference being : if an OEM_PAID network is higher scoring than a NOT_METERED network, we\u0027ll still use the NOT_METERED network. At least that\u0027s the plan, because that\u0027s what I think OEMs want.\n\nSo I think we don\u0027t need to reference the scoring at all. The scoring here only becomes relevant in a case that won\u0027t really happen : if there are multiple NOT_METERED networks, then we\u0027ll use the highest-scoring one. If there are no unmetered networks but multiple OEM_PAID networks, then we\u0027ll use the highest-scoring one. But I don\u0027t think OEMs care about this detail, nor do I think we\u0027ll have multiple of these anyway.\n\nSo if you think the original wording needs improvement, my suggestion would be :\n• If an unmetered network is available, use it.\n• Otherwise, if a network with the OEM_PAID capability is available, use it.\n• Otherwise, use the general default network.\n\nThoughts ?",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 96
+      },
+      "revId": "7f190989674ac19640bd5dd9374abe633d1c09f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
