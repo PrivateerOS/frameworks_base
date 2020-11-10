@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ed81aa4_6e020f00",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-10T04:44:16Z",
+      "side": 1,
+      "message": "Only thinking of this now but we should probably specify this is the user-paid network and afford for it being not always available (e.g. if the user doesn\u0027t have a plan).\n\nOtherwise, use the user-paid network if available.\n\n...or something.",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 50
+      },
+      "revId": "6eb7e24fdba6128fab223b15a4cdcfbb13e1139c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a28b95ce_5f1ecffa",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-10T04:44:16Z",
+      "side": 1,
+      "message": "You might want to add \"otherwise the app doesn\u0027t get a default network\" or \"note that as opposed to OEM_NETWORK_PREFERENCE_OEM_PAID, this policy does not fall back to the user-paid network\" or something.",
+      "range": {
+        "startLine": 48,
+        "startChar": 5,
+        "endLine": 48,
+        "endChar": 6
+      },
+      "revId": "6eb7e24fdba6128fab223b15a4cdcfbb13e1139c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
