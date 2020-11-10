@@ -141,6 +141,30 @@
       },
       "revId": "7f190989674ac19640bd5dd9374abe633d1c09f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5594c5b3_66954b1d",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1135107
+      },
+      "writtenOn": "2020-11-10T16:35:53Z",
+      "side": 1,
+      "message": "In this case, my original comment is not relevant (we talked about using scoring for picking the network from this list). It\u0027s still good to clarify.\n\nMaybe let\u0027s also mention this order is independent from scoring?",
+      "parentUuid": "faf6a45c_da3c952d",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 96
+      },
+      "revId": "7f190989674ac19640bd5dd9374abe633d1c09f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
