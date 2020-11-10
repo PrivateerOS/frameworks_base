@@ -117,6 +117,30 @@
       },
       "revId": "7f190989674ac19640bd5dd9374abe633d1c09f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "faf6a45c_da3c952d",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2020-11-10T03:57:48Z",
+      "side": 1,
+      "message": "Thanks Jean. I didn\u0027t consider the network filtering logic in the initial comments. I went ahead and updated to what you suggested as it LGTM.",
+      "parentUuid": "c93249e0_393f2672",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 96
+      },
+      "revId": "7f190989674ac19640bd5dd9374abe633d1c09f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
