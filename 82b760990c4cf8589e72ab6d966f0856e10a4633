@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9fb4d304_be35adb3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1418133
+      },
+      "writtenOn": "2020-11-10T02:20:37Z",
+      "side": 1,
+      "message": "Wow. How did no one catch that? This is an argument for enums.",
+      "revId": "82b760990c4cf8589e72ab6d966f0856e10a4633",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
