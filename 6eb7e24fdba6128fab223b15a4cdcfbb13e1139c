@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "987d1f30_ee68da61",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2020-11-10T05:07:05Z",
+      "side": 1,
+      "message": "I\u0027d prefer to avoid \"user-paid\" if possible since it\u0027s possible that the default network is also being paid for by the OEM due to promos, car tier etc. This is why I think \"default\" network should be fine, especially since the consumers of this API are OEMs who should ideally understand what \"default network\" means. Thoughts?",
+      "parentUuid": "4ed81aa4_6e020f00",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 50
+      },
+      "revId": "6eb7e24fdba6128fab223b15a4cdcfbb13e1139c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a28b95ce_5f1ecffa",
         "filename": "core/java/android/net/OemNetworkPreferences.java",
         "patchSetId": 2
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-10T04:44:16Z",
       "side": 1,
       "message": "You might want to add \"otherwise the app doesn\u0027t get a default network\" or \"note that as opposed to OEM_NETWORK_PREFERENCE_OEM_PAID, this policy does not fall back to the user-paid network\" or something.",
+      "range": {
+        "startLine": 48,
+        "startChar": 5,
+        "endLine": 48,
+        "endChar": 6
+      },
+      "revId": "6eb7e24fdba6128fab223b15a4cdcfbb13e1139c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "764deb9f_2be1f8a9",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2020-11-10T05:07:05Z",
+      "side": 1,
+      "message": "I\u0027ll go with \"otherwise the app doesn\u0027t get a default network\" but remove \u0027default\u0027 just for terseness ending up with \"Otherwise, the app doesn\u0027t get a network\".",
+      "parentUuid": "a28b95ce_5f1ecffa",
       "range": {
         "startLine": 48,
         "startChar": 5,
