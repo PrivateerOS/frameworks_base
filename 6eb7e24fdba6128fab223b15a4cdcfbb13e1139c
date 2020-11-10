@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "12fdf60c_07af09a7",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-10T05:35:03Z",
+      "side": 1,
+      "message": "Fair enough.",
+      "parentUuid": "987d1f30_ee68da61",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 50
+      },
+      "revId": "6eb7e24fdba6128fab223b15a4cdcfbb13e1139c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a28b95ce_5f1ecffa",
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "I\u0027ll go with \"otherwise the app doesn\u0027t get a default network\" but remove \u0027default\u0027 just for terseness ending up with \"Otherwise, the app doesn\u0027t get a network\".",
       "parentUuid": "a28b95ce_5f1ecffa",
+      "range": {
+        "startLine": 48,
+        "startChar": 5,
+        "endLine": 48,
+        "endChar": 6
+      },
+      "revId": "6eb7e24fdba6128fab223b15a4cdcfbb13e1139c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8d4598a_d77feaca",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-10T05:35:03Z",
+      "side": 1,
+      "message": "Okay. Of course if the app can still connect if it searches for a network by itself, but as you point out above this is targetted to OEMs who should understand this.",
+      "parentUuid": "764deb9f_2be1f8a9",
       "range": {
         "startLine": 48,
         "startChar": 5,
