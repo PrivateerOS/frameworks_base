@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67ea2f11_847281a9",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-11T19:50:40Z",
+      "side": 1,
+      "message": "since this is an internal-only instance object, I think it\u0027s fine to just lock on \"this\".",
+      "range": {
+        "startLine": 123,
+        "startChar": 8,
+        "endLine": 123,
+        "endChar": 63
+      },
+      "revId": "8fd42dc8fa542de5b288b6ee9169ed1c8a696fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12126afc_4b63478c",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-11T19:50:40Z",
+      "side": 1,
+      "message": "provider is a keyword. Supplier, factory, generator...?",
+      "range": {
+        "startLine": 173,
+        "startChar": 20,
+        "endLine": 173,
+        "endChar": 28
+      },
+      "revId": "8fd42dc8fa542de5b288b6ee9169ed1c8a696fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f637998_1e215a05",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-11T19:50:40Z",
+      "side": 1,
+      "message": "nit, I take it these should be NonNull?",
+      "range": {
+        "startLine": 174,
+        "startChar": 27,
+        "endLine": 174,
+        "endChar": 57
+      },
+      "revId": "8fd42dc8fa542de5b288b6ee9169ed1c8a696fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
