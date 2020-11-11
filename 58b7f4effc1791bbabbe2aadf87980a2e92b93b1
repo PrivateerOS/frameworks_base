@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ffb8517_27c1c93c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1422811
+      },
+      "writtenOn": "2020-11-11T03:30:18Z",
+      "side": 1,
+      "message": "Applications have the same uid, but different pids.\nWhen the foreground service status changed of an application ,\nand this app  has no mediaproject permissions.\nIt will affect the mediaprojection status of other apps\n",
+      "revId": "58b7f4effc1791bbabbe2aadf87980a2e92b93b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
