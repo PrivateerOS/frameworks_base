@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d261643_7a3f2ce2",
+        "filename": "core/java/android/net/vcn/VcnConfig.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-11T19:45:02Z",
+      "side": 1,
+      "message": "nit \".\"",
+      "range": {
+        "startLine": 23,
+        "startChar": 63,
+        "endLine": 23,
+        "endChar": 70
+      },
+      "revId": "e3c64dce23ed0769a74ada39022479ac6630f9a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef0423ad_b6597ece",
+        "filename": "core/java/android/net/vcn/VcnConfig.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-11T19:45:02Z",
+      "side": 1,
+      "message": "@NonNull",
+      "range": {
+        "startLine": 57,
+        "startChar": 23,
+        "endLine": 57,
+        "endChar": 32
+      },
+      "revId": "e3c64dce23ed0769a74ada39022479ac6630f9a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd0abd14_e79ca6db",
+        "filename": "core/java/android/net/vcn/VcnConfig.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-11T19:45:02Z",
+      "side": 1,
+      "message": "@NonNull",
+      "range": {
+        "startLine": 62,
+        "startChar": 23,
+        "endLine": 62,
+        "endChar": 32
+      },
+      "revId": "e3c64dce23ed0769a74ada39022479ac6630f9a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62b911e1_3accba5d",
+        "filename": "core/java/android/net/vcn/VcnConfig.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-11T19:45:02Z",
+      "side": 1,
+      "message": "nit \".\"",
+      "range": {
+        "startLine": 72,
+        "startChar": 36,
+        "endLine": 72,
+        "endChar": 45
+      },
+      "revId": "e3c64dce23ed0769a74ada39022479ac6630f9a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33782ee6_9a2147af",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-11T19:45:02Z",
+      "side": 1,
+      "message": "Can this documentation clarify what happens if a VcnConfig is already set for a given carrier? Is there only one allowed per subscription group? Does this replace? Does it have to be cleared first? I think I know the answer, but the docs should call that scenario out.",
+      "range": {
+        "startLine": 57,
+        "startChar": 28,
+        "endLine": 57,
+        "endChar": 95
+      },
+      "revId": "e3c64dce23ed0769a74ada39022479ac6630f9a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1f842d4c_b7332dd2",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-11T19:45:02Z",
+      "side": 1,
+      "message": "Just to be clear, do we have an opinion on whether a carrier app that didn\u0027t set a config can clear it (multiple carrier apps for the same subscription group scenario)?",
+      "range": {
+        "startLine": 82,
+        "startChar": 19,
+        "endLine": 82,
+        "endChar": 32
+      },
+      "revId": "e3c64dce23ed0769a74ada39022479ac6630f9a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33058005_9ad98b1c",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-11T19:45:02Z",
+      "side": 1,
+      "message": "nit \".\"",
+      "range": {
+        "startLine": 109,
+        "startChar": 50,
+        "endLine": 109,
+        "endChar": 55
+      },
+      "revId": "e3c64dce23ed0769a74ada39022479ac6630f9a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
