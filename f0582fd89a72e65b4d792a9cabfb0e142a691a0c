@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb98dab2_4825b0cf",
+        "filename": "keystore/java/android/security/CheckedRemoteRequest.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-12T17:22:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7fb7847c_790dd224",
+      "range": {
+        "startLine": 22,
+        "startChar": 27,
+        "endLine": 22,
+        "endChar": 31
+      },
+      "revId": "f0582fd89a72e65b4d792a9cabfb0e142a691a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "399ede24_7ddb85c2",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-12T15:55:18Z",
       "side": 1,
       "message": "Do you plan to rename this \"Keystore\" when the transition is complete?",
+      "range": {
+        "startLine": 40,
+        "startChar": 13,
+        "endLine": 40,
+        "endChar": 22
+      },
+      "revId": "f0582fd89a72e65b4d792a9cabfb0e142a691a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3556fc03_f51d3762",
+        "filename": "keystore/java/android/security/KeyStore2.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-12T17:22:05Z",
+      "side": 1,
+      "message": "I am not sure this will be possible but we may.",
+      "parentUuid": "399ede24_7ddb85c2",
       "range": {
         "startLine": 40,
         "startChar": 13,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae8f27d8_61a3a060",
+        "filename": "keystore/java/android/security/KeyStore2.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-12T17:22:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "715d4d3c_946fd132",
+      "range": {
+        "startLine": 44,
+        "startChar": 7,
+        "endLine": 44,
+        "endChar": 45
+      },
+      "revId": "f0582fd89a72e65b4d792a9cabfb0e142a691a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a8655ec9_a5901e27",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc9ac093_258f5360",
+        "filename": "keystore/java/android/security/KeyStore2.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-12T17:22:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a8655ec9_a5901e27",
+      "range": {
+        "startLine": 49,
+        "startChar": 36,
+        "endLine": 49,
+        "endChar": 39
+      },
+      "revId": "f0582fd89a72e65b4d792a9cabfb0e142a691a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "37ee9c36_873c9f1b",
@@ -106,6 +202,30 @@
       "writtenOn": "2020-11-12T15:55:18Z",
       "side": 1,
       "message": "If this is a new paragraph, need a blank line above. If it\u0027s not (and I think it should be), word-wrap it with the previous sentences. Same below, various times; either \"fill\" adjacent sentences or break them into paragraphs separated by blank lines.",
+      "range": {
+        "startLine": 50,
+        "startChar": 7,
+        "endLine": 50,
+        "endChar": 11
+      },
+      "revId": "f0582fd89a72e65b4d792a9cabfb0e142a691a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e182db0b_751eec33",
+        "filename": "keystore/java/android/security/KeyStore2.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-12T17:22:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "37ee9c36_873c9f1b",
       "range": {
         "startLine": 50,
         "startChar": 7,
@@ -140,6 +260,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7087cd38_62424946",
+        "filename": "keystore/java/android/security/KeyStore2.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-12T17:22:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b1cc31ba_774e7f11",
+      "range": {
+        "startLine": 62,
+        "startChar": 85,
+        "endLine": 62,
+        "endChar": 94
+      },
+      "revId": "f0582fd89a72e65b4d792a9cabfb0e142a691a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "32752718_8268210c",
@@ -153,6 +297,30 @@
       "writtenOn": "2020-11-12T15:55:18Z",
       "side": 1,
       "message": "Should this be documented in so much detail here?  It seems likely that no one will remember to update this comment when the algorithm is adjusted in Keystore, making it misleading. Misleading documentation is worse than no documentation.\n\nIf you really think this should be so detailed, please also add comments in the implementation of the algorithm, reminding maintainers to update this as well. I\u0027d suggest both: Reduce the detail here and add the pointer in the implementation.",
+      "range": {
+        "startLine": 66,
+        "startChar": 6,
+        "endLine": 78,
+        "endChar": 40
+      },
+      "revId": "f0582fd89a72e65b4d792a9cabfb0e142a691a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2faa953_445981e0",
+        "filename": "keystore/java/android/security/KeyStore2.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-12T17:22:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "32752718_8268210c",
       "range": {
         "startLine": 66,
         "startChar": 6,
@@ -188,6 +356,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5fe60e07_894ca99f",
+        "filename": "keystore/java/android/security/KeyStore2.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-12T17:22:05Z",
+      "side": 1,
+      "message": "Made it a constant and bumped it to 50ms. I don\u0027t have a better guess at the moment.",
+      "parentUuid": "8d49632d_1e9ebbbb",
+      "range": {
+        "startLine": 133,
+        "startChar": 47,
+        "endLine": 133,
+        "endChar": 49
+      },
+      "revId": "f0582fd89a72e65b4d792a9cabfb0e142a691a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c6ef5c95_7a3be275",
         "filename": "keystore/java/android/security/KeyStore2.java",
         "patchSetId": 13
@@ -200,6 +392,30 @@
       "side": 1,
       "message": "\u003e Common typo found: \"subcomponets\" -- should it be \"subcomponents\"?\n\u003e Note: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.\n\nPlease fix.",
       "parentUuid": "8aafe064_18fad1b2",
+      "range": {
+        "startLine": 241,
+        "startChar": 18,
+        "endLine": 241,
+        "endChar": 30
+      },
+      "revId": "f0582fd89a72e65b4d792a9cabfb0e142a691a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "747d5195_8bce5f75",
+        "filename": "keystore/java/android/security/KeyStore2.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-12T17:22:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c6ef5c95_7a3be275",
       "range": {
         "startLine": 241,
         "startChar": 18,
@@ -233,6 +449,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "75fb9743_206736db",
+        "filename": "keystore/java/android/security/KeyStoreSecurityLevel.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-12T17:22:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e004d9eb_22ffa6d0",
+      "range": {
+        "startLine": 41,
+        "startChar": 13,
+        "endLine": 41,
+        "endChar": 34
+      },
+      "revId": "f0582fd89a72e65b4d792a9cabfb0e142a691a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9ff12835_3b3e77bc",
@@ -246,6 +486,30 @@
       "writtenOn": "2020-11-12T15:55:18Z",
       "side": 1,
       "message": "Autoboxing should do this for you.",
+      "range": {
+        "startLine": 84,
+        "startChar": 32,
+        "endLine": 84,
+        "endChar": 41
+      },
+      "revId": "f0582fd89a72e65b4d792a9cabfb0e142a691a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2fd06337_3f276930",
+        "filename": "keystore/java/android/security/KeyStoreSecurityLevel.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2020-11-12T17:22:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9ff12835_3b3e77bc",
       "range": {
         "startLine": 84,
         "startChar": 32,
