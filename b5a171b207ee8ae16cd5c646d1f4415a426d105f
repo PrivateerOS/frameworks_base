@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd046b48_cd2aa1d2",
+        "filename": "api/current.txt",
+        "patchSetId": 15
+      },
+      "lineNbr": 42962,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-11-12T21:10:16Z",
+      "side": 1,
+      "message": "Some thoughts:\n\n* Could you place this under the existing \"android.security.keystore\" package?  (We typically only surface new packages if we know there are many more classes on the horizon.)\n* Could you consider renaming it \"BackendBusyException\", since it\u0027s already scoped under a \"keystore\" related package?\n* WDYT about offering the typical ctor overrides, such as UserNotAuthenticatedException etc above; ones that accept no-args, String, and String+Throwable?",
+      "range": {
+        "startLine": 42962,
+        "startChar": 15,
+        "endLine": 42962,
+        "endChar": 43
+      },
+      "revId": "b5a171b207ee8ae16cd5c646d1f4415a426d105f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
