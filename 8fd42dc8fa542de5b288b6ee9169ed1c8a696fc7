@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f239bab_728559fe",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-12T23:32:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "67ea2f11_847281a9",
+      "range": {
+        "startLine": 123,
+        "startChar": 8,
+        "endLine": 123,
+        "endChar": 63
+      },
+      "revId": "8fd42dc8fa542de5b288b6ee9169ed1c8a696fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "12126afc_4b63478c",
@@ -49,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e7f8bf3a_cd69416c",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-12T23:32:08Z",
+      "side": 1,
+      "message": "Unfortunately, \"NetworkProvider\" is already API; so we could name this differently, but it\u0027d make it inconsistent with the superclass that it overrides.\n\nThoughts?",
+      "parentUuid": "12126afc_4b63478c",
+      "range": {
+        "startLine": 173,
+        "startChar": 20,
+        "endLine": 173,
+        "endChar": 28
+      },
+      "revId": "8fd42dc8fa542de5b288b6ee9169ed1c8a696fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4f637998_1e215a05",
         "filename": "services/core/java/com/android/server/VcnManagementService.java",
         "patchSetId": 4
@@ -60,6 +108,30 @@
       "writtenOn": "2020-11-11T19:50:40Z",
       "side": 1,
       "message": "nit, I take it these should be NonNull?",
+      "range": {
+        "startLine": 174,
+        "startChar": 27,
+        "endLine": 174,
+        "endChar": 57
+      },
+      "revId": "8fd42dc8fa542de5b288b6ee9169ed1c8a696fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d5af0d4_29f51a04",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-12T23:32:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f637998_1e215a05",
       "range": {
         "startLine": 174,
         "startChar": 27,
