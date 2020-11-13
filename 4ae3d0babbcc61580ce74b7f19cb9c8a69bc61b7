@@ -22,6 +22,30 @@
       },
       "revId": "4ae3d0babbcc61580ce74b7f19cb9c8a69bc61b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e501dee_f7128492",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-13T07:03:19Z",
+      "side": 1,
+      "message": "Yes, I tested it via CTS. Since I am develop it in aosp, it\u0027s not an easier way for me to test it with a play app. ^^:",
+      "parentUuid": "682fa471_61584314",
+      "range": {
+        "startLine": 15,
+        "startChar": 6,
+        "endLine": 15,
+        "endChar": 61
+      },
+      "revId": "4ae3d0babbcc61580ce74b7f19cb9c8a69bc61b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
