@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84d4b479_4a6008ea",
+        "filename": "media/java/android/media/tv/TvRecordingClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2020-11-13T20:21:19Z",
+      "side": 1,
+      "message": "Define error code like RECORDING_ERROR_INSUFFICIENT_SPACE ?",
+      "revId": "986074d2a8d1de1b9c941dc6545e1be5404e84ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
