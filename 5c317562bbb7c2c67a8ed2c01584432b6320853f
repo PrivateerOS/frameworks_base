@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e24a8387_4f7e3fbc",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 6451,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-13T08:15:03Z",
+      "side": 1,
+      "message": "Can you also remove it from NetworkManagementService ? The plan for UidRange is \"Move to apex, remove usage in NPMS (use UidRangeParcel)\".\n\nYou might also be interested in adding @JavaOnlyImmutable to UidRangeParcel.aidl, which would make it less ugly to use (optional).",
+      "range": {
+        "startLine": 6451,
+        "startChar": 36,
+        "endLine": 6451,
+        "endChar": 59
+      },
+      "revId": "5c317562bbb7c2c67a8ed2c01584432b6320853f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
