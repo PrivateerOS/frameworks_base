@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29c2313d_0507eb4a",
+        "filename": "core/java/android/app/KeyguardManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1038763
+      },
+      "writtenOn": "2020-11-13T17:10:21Z",
+      "side": 1,
+      "message": "Remove - we only use that in parameters.",
+      "range": {
+        "startLine": 489,
+        "startChar": 21,
+        "endLine": 489,
+        "endChar": 29
+      },
+      "revId": "a9812ffb34a64f4ebcd30dfd08462106daaf748c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
