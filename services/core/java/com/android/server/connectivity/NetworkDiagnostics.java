@@ -23,7 +23,6 @@ import android.annotation.Nullable;
 import android.net.LinkAddress;
 import android.net.LinkProperties;
 import android.net.Network;
-import android.net.NetworkUtils;
 import android.net.RouteInfo;
 import android.net.TrafficStats;
 import android.net.shared.PrivateDnsConfig;
@@ -39,6 +38,7 @@ import com.android.internal.util.IndentingPrintWriter;
 import com.android.internal.util.TrafficStatsConstants;
 
 import libcore.io.IoUtils;
+import libcore.net.InetAddressUtils;
 
 import java.io.Closeable;
 import java.io.DataInputStream;
@@ -97,9 +97,9 @@ import javax.net.ssl.SSLSocketFactory;
 public class NetworkDiagnostics {
     private static final String TAG = "NetworkDiagnostics";
 
-    private static final InetAddress TEST_DNS4 = NetworkUtils.numericToInetAddress("8.8.8.8");
-    private static final InetAddress TEST_DNS6 = NetworkUtils.numericToInetAddress(
-            "2001:4860:4860::8888");
+    private static final InetAddress TEST_DNS4 = InetAddressUtils.parseNumericAddress("8.8.8.8");
+    private static final InetAddress TEST_DNS6 =
+            InetAddressUtils.parseNumericAddress("2001:4860:4860::8888");
 
     // For brevity elsewhere.
     private static final long now() {

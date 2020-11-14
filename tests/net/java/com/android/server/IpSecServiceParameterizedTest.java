@@ -44,7 +44,6 @@ import android.net.IpSecTunnelInterfaceResponse;
 import android.net.IpSecUdpEncapResponse;
 import android.net.LinkAddress;
 import android.net.Network;
-import android.net.NetworkUtils;
 import android.os.Binder;
 import android.os.INetworkManagementService;
 import android.os.ParcelFileDescriptor;
@@ -52,6 +51,8 @@ import android.system.Os;
 import android.test.mock.MockContext;
 
 import androidx.test.filters.SmallTest;
+
+import libcore.net.InetAddressUtils;
 
 import org.junit.Before;
 import org.junit.Ignore;
@@ -272,7 +273,7 @@ public class IpSecServiceParameterizedTest {
 
         IpSecSpiResponse spi =
                 mIpSecService.allocateSecurityParameterIndex(
-                        NetworkUtils.numericToInetAddress(remoteAddress).getHostAddress(),
+                        InetAddressUtils.parseNumericAddress(remoteAddress).getHostAddress(),
                         IpSecManager.INVALID_SECURITY_PARAMETER_INDEX,
                         new Binder());
         return spi.resourceId;

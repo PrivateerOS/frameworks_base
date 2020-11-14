@@ -24,6 +24,8 @@ import android.os.Build;
 import android.text.TextUtils;
 import android.util.Log;
 
+import libcore.net.InetAddressUtils;
+
 import java.net.InetSocketAddress;
 import java.net.ProxySelector;
 import java.net.URI;
@@ -205,7 +207,7 @@ public final class Proxy {
                 if (host.equalsIgnoreCase("localhost")) {
                     return true;
                 }
-                if (NetworkUtils.numericToInetAddress(host).isLoopbackAddress()) {
+                if (InetAddressUtils.parseNumericAddress(host).isLoopbackAddress()) {
                     return true;
                 }
             }

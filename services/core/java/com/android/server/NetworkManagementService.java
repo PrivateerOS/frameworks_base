@@ -56,7 +56,6 @@ import android.net.Network;
 import android.net.NetworkPolicyManager;
 import android.net.NetworkStack;
 import android.net.NetworkStats;
-import android.net.NetworkUtils;
 import android.net.RouteInfo;
 import android.net.TetherStatsParcel;
 import android.net.UidRange;
@@ -96,6 +95,8 @@ import com.android.internal.util.HexDump;
 import com.android.internal.util.Preconditions;
 
 import com.google.android.collect.Maps;
+
+import libcore.net.InetAddressUtils;
 
 import java.io.BufferedReader;
 import java.io.DataInputStream;
@@ -788,7 +789,7 @@ public class NetworkManagementService extends INetworkManagementService.Stub {
         InterfaceConfiguration cfg = new InterfaceConfiguration();
         cfg.setHardwareAddress(p.hwAddr);
 
-        final InetAddress addr = NetworkUtils.numericToInetAddress(p.ipv4Addr);
+        final InetAddress addr = InetAddressUtils.parseNumericAddress(p.ipv4Addr);
         cfg.setLinkAddress(new LinkAddress(addr, p.prefixLength));
         for (String flag : p.flags) {
             cfg.setFlag(flag);

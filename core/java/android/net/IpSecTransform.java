@@ -39,6 +39,8 @@ import com.android.internal.util.Preconditions;
 
 import dalvik.system.CloseGuard;
 
+import libcore.net.InetAddressUtils;
+
 import java.io.IOException;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
@@ -276,23 +278,26 @@ public final class IpSecTransform implements AutoCloseable {
     /**
      * Start a NAT-T keepalive session for the current transform.
      *
-     * For a transform that is using UDP encapsulated IPv4, NAT-T offloading provides
-     * a power efficient mechanism of sending NAT-T packets at a specified interval.
+     * <p>For a transform that is using UDP encapsulated IPv4, NAT-T offloading provides a power
+     * efficient mechanism of sending NAT-T packets at a specified interval.
      *
      * @param userCallback a {@link #NattKeepaliveCallback} to receive asynchronous status
-     *      information about the requested NAT-T keepalive session.
-     * @param intervalSeconds the interval between NAT-T keepalives being sent. The
-     *      the allowed range is between 20 and 3600 seconds.
+     *     information about the requested NAT-T keepalive session.
+     * @param intervalSeconds the interval between NAT-T keepalives being sent. The the allowed
+     *     range is between 20 and 3600 seconds.
      * @param handler a handler on which to post callbacks when received.
-     *
      * @hide
      */
-    @RequiresPermission(anyOf = {
-            android.Manifest.permission.MANAGE_IPSEC_TUNNELS,
-            android.Manifest.permission.PACKET_KEEPALIVE_OFFLOAD
-    })
-    public void startNattKeepalive(@NonNull NattKeepaliveCallback userCallback,
-            int intervalSeconds, @NonNull Handler handler) throws IOException {
+    @RequiresPermission(
+            anyOf = {
+                android.Manifest.permission.MANAGE_IPSEC_TUNNELS,
+                android.Manifest.permission.PACKET_KEEPALIVE_OFFLOAD
+            })
+    public void startNattKeepalive(
+            @NonNull NattKeepaliveCallback userCallback,
+            int intervalSeconds,
+            @NonNull Handler handler)
+            throws IOException {
         checkNotNull(userCallback);
         if (intervalSeconds < 20 || intervalSeconds > 3600) {
             throw new IllegalArgumentException("Invalid NAT-T keepalive interval");
@@ -309,13 +314,17 @@ public final class IpSecTransform implements AutoCloseable {
             }
 
             mUserKeepaliveCallback = userCallback;
-            ConnectivityManager cm = (ConnectivityManager) mContext.getSystemService(
-                    Context.CONNECTIVITY_SERVICE);
-            mKeepalive = cm.startNattKeepalive(
-                    mConfig.getNetwork(), intervalSeconds, mKeepaliveCallback,
-                    NetworkUtils.numericToInetAddress(mConfig.getSourceAddress()),
-                    4500, // FIXME urgently, we need to get the port number from the Encap socket
-                    NetworkUtils.numericToInetAddress(mConfig.getDestinationAddress()));
+            ConnectivityManager cm =
+                    (ConnectivityManager) mContext.getSystemService(Context.CONNECTIVITY_SERVICE);
+            mKeepalive =
+                    cm.startNattKeepalive(
+                            mConfig.getNetwork(),
+                            intervalSeconds,
+                            mKeepaliveCallback,
+                            InetAddressUtils.parseNumericAddress(mConfig.getSourceAddress()),
+                            4500, // FIXME urgently, we need to get the port number from the Encap
+                                  // socket
+                            InetAddressUtils.parseNumericAddress(mConfig.getDestinationAddress()));
             mCallbackHandler = handler;
         }
     }

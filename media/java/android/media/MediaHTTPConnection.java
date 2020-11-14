@@ -19,12 +19,13 @@ package android.media;
 import static android.media.MediaPlayer.MEDIA_ERROR_UNSUPPORTED;
 
 import android.compat.annotation.UnsupportedAppUsage;
-import android.net.NetworkUtils;
 import android.os.IBinder;
 import android.os.StrictMode;
 import android.util.Log;
 
 import com.android.internal.annotations.GuardedBy;
+
+import libcore.net.InetAddressUtils;
 
 import java.io.BufferedInputStream;
 import java.io.IOException;
@@ -214,7 +215,7 @@ public class MediaHTTPConnection extends IMediaHTTPConnection.Stub {
             if (host.equalsIgnoreCase("localhost")) {
                 return true;
             }
-            if (NetworkUtils.numericToInetAddress(host).isLoopbackAddress()) {
+            if (InetAddressUtils.parseNumericAddress(host).isLoopbackAddress()) {
                 return true;
             }
         } catch (IllegalArgumentException iex) {
