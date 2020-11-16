@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000006165676",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1498281?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f8e27dec_9649a65e",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiLogger.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-11-16T07:58:52Z",
+      "side": 1,
+      "message": "Wrong casing for \"info\". static final variables should be ALL_UPPERCASE.",
+      "range": {
+        "startLine": 95,
+        "startChar": 4,
+        "endLine": 95,
+        "endChar": 26
+      },
+      "revId": "0cf0d27026315aaacb049839803155542fa7124d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000006165675",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1498281?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "d9dcab07_36512b4c",
+          "description": "Change to \"services/core/java/com/android/server/hdmi/OneTouchPlayAction.java\"",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/hdmi/OneTouchPlayAction.java",
+              "range": {
+                "startLine": 52,
+                "startChar": 27,
+                "endLine": 52,
+                "endChar": 33
+              },
+              "replacement": "respond"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "f60abac3_ca4c6a6e",
+        "filename": "services/core/java/com/android/server/hdmi/OneTouchPlayAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-11-16T07:58:52Z",
+      "side": 1,
+      "message": "Common typo found: \"resond\" -- should it be \"respond\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 52,
+        "startChar": 27,
+        "endLine": 52,
+        "endChar": 33
+      },
+      "revId": "0cf0d27026315aaacb049839803155542fa7124d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
