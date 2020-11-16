@@ -16,6 +16,24 @@
       "message": "Define error code like RECORDING_ERROR_INSUFFICIENT_SPACE ?",
       "revId": "986074d2a8d1de1b9c941dc6545e1be5404e84ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab1306f3_d2170b7c",
+        "filename": "media/java/android/media/tv/TvRecordingClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1787495
+      },
+      "writtenOn": "2020-11-16T07:01:20Z",
+      "side": 1,
+      "message": "In case of application which sdk version is older than S call pause request,\nRECORDING_ERROR_UNSUPPORTED should be returned.\n\nIs this same understanding ? If yes, we will add new definition for that.",
+      "parentUuid": "84d4b479_4a6008ea",
+      "revId": "986074d2a8d1de1b9c941dc6545e1be5404e84ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
