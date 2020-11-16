@@ -106,7 +106,6 @@ import android.net.Network;
 import android.net.NetworkAgent;
 import android.net.NetworkAgentConfig;
 import android.net.NetworkCapabilities;
-import android.net.NetworkConfig;
 import android.net.NetworkInfo;
 import android.net.NetworkInfo.DetailedState;
 import android.net.NetworkMonitorManager;
@@ -612,7 +611,9 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
     private UserManager mUserManager;
 
-    private NetworkConfig[] mNetConfigs;
+    // Legacy restore timer for startUsingNetworkFeature.
+    private int[] mLegacyRestoreTimer = new int [ConnectivityManager.MAX_NETWORK_TYPE + 1];
+
     private int mNetworksDefined;
 
     // the set of network types that can only be enabled by system/sig apps
@@ -1026,8 +1027,6 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 com.android.internal.R.integer.config_networkTransitionTimeout);
         mPendingIntentWakeLock = powerManager.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, TAG);
 
-        mNetConfigs = new NetworkConfig[ConnectivityManager.MAX_NETWORK_TYPE+1];
-
         // TODO: What is the "correct" way to do determine if this is a wifi only device?
         boolean wifiOnly = mSystemProperties.getBoolean("ro.radio.noril", false);
         log("wifiOnly=" + wifiOnly);
@@ -1035,55 +1034,48 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 com.android.internal.R.array.networkAttributes);
         for (String naString : naStrings) {
             try {
-                NetworkConfig n = new NetworkConfig(naString);
-                if (VDBG) log("naString=" + naString + " config=" + n);
-                if (n.type > ConnectivityManager.MAX_NETWORK_TYPE) {
-                    loge("Error in networkAttributes - ignoring attempt to define type " +
-                            n.type);
+                final String[] fragments = naString.split(",");
+                int type = Integer.parseInt(fragments[1]);
+                if (VDBG) log("naString=" + naString);
+                if (type > ConnectivityManager.MAX_NETWORK_TYPE) {
+                    loge("Error in networkAttributes - ignoring attempt to define type " + type);
                     continue;
                 }
-                if (wifiOnly && ConnectivityManager.isNetworkTypeMobile(n.type)) {
-                    log("networkAttributes - ignoring mobile as this dev is wifiOnly " +
-                            n.type);
+                if (wifiOnly && ConnectivityManager.isNetworkTypeMobile(type)) {
+                    log("networkAttributes - ignoring mobile as this dev is wifiOnly " + type);
                     continue;
                 }
-                if (mNetConfigs[n.type] != null) {
+                if (mLegacyRestoreTimer[type] != 0) {
                     loge("Error in networkAttributes - ignoring attempt to redefine type " +
-                            n.type);
+                            type);
                     continue;
                 }
-                mLegacyTypeTracker.addSupportedType(n.type);
-
-                mNetConfigs[n.type] = n;
-                mNetworksDefined++;
+                mLegacyTypeTracker.addSupportedType(type);
+                mLegacyRestoreTimer[type] = Integer.parseInt(fragments[4]);
             } catch(Exception e) {
                 // ignore it - leave the entry null
             }
         }
 
         // Forcibly add TYPE_VPN as a supported type, if it has not already been added via config.
-        if (mNetConfigs[TYPE_VPN] == null) {
-            // mNetConfigs is used only for "restore time", which isn't applicable to VPNs, so we
-            // don't need to add TYPE_VPN to mNetConfigs.
+        if (mLegacyRestoreTimer[TYPE_VPN] == 0) {
+            // networkAttributes is used only for "restore time", which isn't applicable to VPNs,
+            // so we don't need to add TYPE_VPN to mLegacyRestoreTimer.
             mLegacyTypeTracker.addSupportedType(TYPE_VPN);
-            mNetworksDefined++;  // used only in the log() statement below.
         }
 
         // Do the same for Ethernet, since it's often not specified in the configs, although many
         // devices can use it via USB host adapters.
-        if (mNetConfigs[TYPE_ETHERNET] == null
+        if (mLegacyRestoreTimer[TYPE_ETHERNET] == 0
                 && mContext.getSystemService(Context.ETHERNET_SERVICE) != null) {
             mLegacyTypeTracker.addSupportedType(TYPE_ETHERNET);
-            mNetworksDefined++;
         }
-
-        if (VDBG) log("mNetworksDefined=" + mNetworksDefined);
 
         mProtectedNetworks = new ArrayList<Integer>();
         int[] protectedNetworks = context.getResources().getIntArray(
                 com.android.internal.R.array.config_protectedNetworks);
         for (int p : protectedNetworks) {
-            if ((mNetConfigs[p] != null) && (mProtectedNetworks.contains(p) == false)) {
+            if ((mLegacyRestoreTimer[p] != 0) && !mProtectedNetworks.contains(p)) {
                 mProtectedNetworks.add(p);
             } else {
                 if (DBG) loge("Ignoring protectedNetwork " + p);
@@ -2493,8 +2485,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
         int ret = RESTORE_DEFAULT_NETWORK_DELAY;
 
         if ((networkType <= ConnectivityManager.MAX_NETWORK_TYPE) &&
-                (mNetConfigs[networkType] != null)) {
-            ret = mNetConfigs[networkType].restoreTime;
+                (mLegacyRestoreTimer[networkType] != 0)) {
+            ret = mLegacyRestoreTimer[networkType];
         }
         return ret;
     }
