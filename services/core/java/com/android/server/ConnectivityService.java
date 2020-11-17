@@ -162,6 +162,7 @@ import android.os.UserManager;
 import android.provider.Settings;
 import android.security.Credentials;
 import android.security.KeyStore;
+import android.sysprop.NetworkProperties;
 import android.telephony.TelephonyManager;
 import android.text.TextUtils;
 import android.util.ArraySet;
@@ -926,6 +927,10 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
         public IBatteryStats getBatteryStatsService() {
             return BatteryStatsService.getService();
+        }
+
+        public boolean getCellular464XlatEnabled() {
+            return NetworkProperties.cellular_464xlat_enabled().orElse(false);
         }
     }
 
