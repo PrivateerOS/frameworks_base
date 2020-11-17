@@ -34,6 +34,24 @@
       "parentUuid": "84d4b479_4a6008ea",
       "revId": "986074d2a8d1de1b9c941dc6545e1be5404e84ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b0596e4_32223ceb",
+        "filename": "media/java/android/media/tv/TvRecordingClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2020-11-17T22:24:34Z",
+      "side": 1,
+      "message": "RECORDING_ERROR_PAUSE_UNSUPPORTED",
+      "parentUuid": "ab1306f3_d2170b7c",
+      "revId": "986074d2a8d1de1b9c941dc6545e1be5404e84ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
