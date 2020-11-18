@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c95daf0_1e628353",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1209463
+      },
+      "writtenOn": "2020-11-18T21:30:17Z",
+      "side": 1,
+      "message": "Please add ref bug to the CL. Thanks",
+      "revId": "baf4b1733e5ee943add08edec42b9044c97f380b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
