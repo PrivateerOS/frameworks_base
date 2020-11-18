@@ -65,6 +65,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0dd06e99_2f6963e4",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3355,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-18T07:34:40Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "2a8bbb17_df3a736a",
+      "range": {
+        "startLine": 3355,
+        "startChar": 4,
+        "endLine": 3355,
+        "endChar": 280
+      },
+      "revId": "1f20114127f9b989d43503584516ad0bbd0ef9bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2dda214a_f46f43eb",
