@@ -213,6 +213,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cdcb569a_2271aed2",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-19T21:51:23Z",
+      "side": 1,
+      "message": "Yep.",
+      "parentUuid": "60db22b5_90e29c81",
+      "range": {
+        "startLine": 88,
+        "startChar": 49,
+        "endLine": 88,
+        "endChar": 69
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "af430347_dc9653ff",
@@ -274,6 +298,30 @@
       "side": 1,
       "message": "So it\u0027s like an Uber-factory that has no defined meaning but rather has class-specific meaning? That seems like a readability nightmare since we don\u0027t know what it\u0027s manufacturing.",
       "parentUuid": "114b424e_15e7cb21",
+      "range": {
+        "startLine": 108,
+        "startChar": 21,
+        "endLine": 108,
+        "endChar": 33
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e2fafa65_7d90855d",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-19T21:51:23Z",
+      "side": 1,
+      "message": "it\u0027s used in quite a few different places already; ConnectivityService and VPN both use this pattern, and it\u0027s functionally equivalent to the dependency injection frameworks (minus the bloat).\n\nMy general take is that this allows for simpler testing, and better isolation, since we can mock out final/static methods.",
+      "parentUuid": "25193ffa_da2a0a56",
       "range": {
         "startLine": 108,
         "startChar": 21,

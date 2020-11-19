@@ -39,6 +39,30 @@
       },
       "revId": "9f431f310a55ef82c7583d86973741a19acc6de3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "210b56e2_cbad0b08",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-19T21:51:23Z",
+      "side": 1,
+      "message": "Correct; for testing. Do you want an explicit annotation? I figured the @VisibleForTesting was an indication that this was intentional",
+      "parentUuid": "c13a4ce6_e4a0bff4",
+      "range": {
+        "startLine": 100,
+        "startChar": 4,
+        "endLine": 100,
+        "endChar": 32
+      },
+      "revId": "9f431f310a55ef82c7583d86973741a19acc6de3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
