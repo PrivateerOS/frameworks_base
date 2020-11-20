@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa44441a_01fa8cc6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-20T00:14:18Z",
+      "side": 1,
+      "message": "The main CL looks good. I\u0027d like some more thought on the unit tests, but I also don\u0027t want to spend a bunch of time refactoring unit tests at the moment. PTAL and see if there\u0027s some low-hanging fruit / a compromise that we can reach to minimize the direct manipulation of internal implementation details?",
+      "revId": "9f431f310a55ef82c7583d86973741a19acc6de3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c13a4ce6_e4a0bff4",
@@ -60,6 +77,76 @@
         "startChar": 4,
         "endLine": 100,
         "endChar": 32
+      },
+      "revId": "9f431f310a55ef82c7583d86973741a19acc6de3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf00d2a0_7610684e",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-20T00:14:18Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "210b56e2_cbad0b08",
+      "range": {
+        "startLine": 100,
+        "startChar": 4,
+        "endLine": 100,
+        "endChar": 32
+      },
+      "revId": "9f431f310a55ef82c7583d86973741a19acc6de3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8466eace_f8e2c081",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-20T00:14:18Z",
+      "side": 1,
+      "message": "Just a thought, it occurs to me that you can use a SparseArray here. Only change if you want to.",
+      "range": {
+        "startLine": 157,
+        "startChar": 12,
+        "endLine": 157,
+        "endChar": 88
+      },
+      "revId": "9f431f310a55ef82c7583d86973741a19acc6de3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3a705d3_3a0997ab",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-20T00:14:18Z",
+      "side": 1,
+      "message": "this actually makes me slightly grumpy. I\u0027d prefer that for testing purposes (as per the unit tests I saw), that we make this a \"setter\" that updates the values in mReadySubIdsBySlotId() or better yet, fakes the Telephony inputs to set this up appropriately, then we can observe the impact of various changes on that setup.\n\nGetter to directly pull at the internal implementation details is not a preferred way unless there really are no other options, but I think there are other options. Can you see how big of a change it would be to eliminate this?",
+      "range": {
+        "startLine": 221,
+        "startChar": 26,
+        "endLine": 221,
+        "endChar": 48
       },
       "revId": "9f431f310a55ef82c7583d86973741a19acc6de3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
