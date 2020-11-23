@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4850aea6_7dcedcf9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1209463
+      },
+      "writtenOn": "2020-11-23T20:48:55Z",
+      "side": 1,
+      "message": "CL needs owner code review vote.Thanks",
+      "revId": "929298ec9944913574d78c369aeeeb59f1860533",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
