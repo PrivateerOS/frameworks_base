@@ -1,0 +1,320 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c1bfc127_47f2ed9a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "This is awesome.",
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50b85de5_0b7bc35c",
+        "filename": "core/java/android/net/NetworkAgent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "Given that accesses to the registry and preconnected queue are all done locked, maybe you don\u0027t need to throw a message for this and the disconnection. You can probably afford to just do it inline, and it might be cleaner (and faster).\n\nIf you do this, then the test in l.448 will need to be done locked.\n\nNot feeling strongly.",
+      "range": {
+        "startLine": 447,
+        "startChar": 21,
+        "endLine": 447,
+        "endChar": 42
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55566f23_2db7f6e9",
+        "filename": "core/java/android/net/NetworkAgent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 733,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "You\u0027re losing the property that the defensive copy has been made when exiting this method, which means if the agent mutates the argument after calling this (as they like to do) you won\u0027t behave the same.\n\nLet\u0027s do the defensive copy before returning instead.",
+      "range": {
+        "startLine": 733,
+        "startChar": 57,
+        "endLine": 733,
+        "endChar": 91
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "daee84b8_3efab35d",
+        "filename": "core/java/android/net/NetworkAgent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "Need a defensive copy here too",
+      "range": {
+        "startLine": 836,
+        "startChar": 62,
+        "endLine": 836,
+        "endChar": 81
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d75c2202_67591f9a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3299,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "registered, or enabled, or finished registering",
+      "range": {
+        "startLine": 3299,
+        "startChar": 40,
+        "endLine": 3299,
+        "endChar": 49
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "005d5e9f_d2b58b61",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3322,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "provider (you can\u0027t have this with a network any more)",
+      "range": {
+        "startLine": 3322,
+        "startChar": 67,
+        "endLine": 3322,
+        "endChar": 74
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76e5a3d2_c8e1c274",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 5494,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "We already have at least NetworkTemplate.toIntArray, PermissionMonitor.toIntArray and TetheringConfiguration.toIntArray just in networking code. Let\u0027s not have a fourth inline implementation.",
+      "range": {
+        "startLine": 5488,
+        "startChar": 0,
+        "endLine": 5494,
+        "endChar": 19
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b2f6470_70e61701",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 5858,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "While you\u0027re here – this contains only a single digit number of networks. Make it an ArraySet and increase performance considerably.",
+      "range": {
+        "startLine": 5858,
+        "startChar": 18,
+        "endLine": 5858,
+        "endChar": 25
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c22d8ca_5f7e32f0",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "As with the AIDL, let\u0027s not call this \"connect\" because it\u0027s very confusing on a NetworkAgent that manages a network connection. With AsyncChannel there wasn\u0027t really a choice in the name, but now we can call this by the real name it has in the API : registration.\n\nSpecifically here, we could call this notifyRegistered or something.",
+      "range": {
+        "startLine": 333,
+        "startChar": 16,
+        "endLine": 333,
+        "endChar": 23
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3000442_9a0fbdfc",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "Let\u0027s try and remove duplication, shorten critical sections, and simplify. How about something like this :\n\n  try {\n    networkAgent.onConnected(new NetworkAgentMessageHandler(mHandler));\n    mDeathMonitor \u003d new AgentDeathMonitor();\n    networkAgent.asBinder().linkToDeath(mDeathMonitor, 0);\n  } catch (RemoteException e) {\n    Log.e(TAG, \"Error connecting NetworkAgent\", e);\n    maybeUnlinkDeathMonitor();\n    mHandler.sendMessage(mHandler.obtainMessage(EVENT_AGENT_CONNECTED,\n     ARG_AGENT_FAILURE, 0, this));\n    return;\n  }\n  mHandler.sendMessage(mHandler.obtainMessage(EVENT_AGENT_CONNECTED,\n   ARG_AGENT_SUCCESS, 0, this));",
+      "range": {
+        "startLine": 346,
+        "startChar": 12,
+        "endLine": 346,
+        "endChar": 79
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce4b0406_372ee81b",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "dis",
+      "range": {
+        "startLine": 358,
+        "startChar": 7,
+        "endLine": 358,
+        "endChar": 14
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "964a5db2_132538c2",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 376,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "Do you really need to do this ? I don\u0027t like that it will let clients re-connect an agent after they have disconnected it.\nAll code paths where the agent disconnects leads to CS immediately forgetting the NAI if I\u0027m not mistaken, so I see no point in nulling out refs (which is an anti-pattern, generally) ; you could even make mDeathMonitor final if you\u0027d make sure unlinkToDeath never crashes.",
+      "range": {
+        "startLine": 376,
+        "startChar": 8,
+        "endLine": 376,
+        "endChar": 29
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a550ffcd_86522f26",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "I\u0027m not too sure this belongs in this class, because it implements backward compatibility for a protocol that is completely internal to ConnectivityService. A TODO is fine for now.",
+      "range": {
+        "startLine": 506,
+        "startChar": 18,
+        "endLine": 506,
+        "endChar": 44
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76787400_392498a7",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 515,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T13:48:41Z",
+      "side": 1,
+      "message": "I think the general style is more like\n\n  handler.obtainMessage(...).sendToTarget()",
+      "range": {
+        "startLine": 515,
+        "startChar": 12,
+        "endLine": 515,
+        "endChar": 32
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
