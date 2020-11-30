@@ -16,6 +16,24 @@
       "message": "Oops, triggered autosubmit on this but I think it also needs to use DevSdkIgnoreRunner if you use the @DevSdkIgnoreRule annotation on the whole class.\nCreated aosp/1512665 for that, PTAL.",
       "revId": "24c8c28b393e89705357f952eb51fd7dcb27c0d3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2b292c8_49d71a5e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2020-11-30T23:47:32Z",
+      "side": 1,
+      "message": "+2 looks good and thanks for catching that!",
+      "parentUuid": "a556d93e_dbf52e13",
+      "revId": "24c8c28b393e89705357f952eb51fd7dcb27c0d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
