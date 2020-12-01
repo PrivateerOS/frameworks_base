@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f5e69e1_8d5f3792",
+        "filename": "core/java/android/security/ConfirmationPrompt.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1678423
+      },
+      "writtenOn": "2020-12-01T19:37:59Z",
+      "side": 1,
+      "message": "I assume this is the same class introduced in this CL. Are you able to use it without importing as they are in two different packages.",
+      "range": {
+        "startLine": 97,
+        "startChar": 12,
+        "endLine": 97,
+        "endChar": 40
+      },
+      "revId": "922bf166ec0c9b01b6bd432163878815a2eca200",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4054dd19_1f14f1ec",
+        "filename": "keystore/java/android/security/AndroidProtectedConfirmation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1678423
+      },
+      "writtenOn": "2020-12-01T19:37:59Z",
+      "side": 1,
+      "message": "What will be the changes in the future?",
+      "range": {
+        "startLine": 28,
+        "startChar": 47,
+        "endLine": 28,
+        "endChar": 59
+      },
+      "revId": "922bf166ec0c9b01b6bd432163878815a2eca200",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "019a2e3a_48f2fb19",
+        "filename": "keystore/java/android/security/AndroidProtectedConfirmation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1678423
+      },
+      "writtenOn": "2020-12-01T19:37:59Z",
+      "side": 1,
+      "message": "Is it required to be made public? i.e. will this be made available to apps, in addition to its use in ConfirmationPrompt?",
+      "range": {
+        "startLine": 28,
+        "startChar": 28,
+        "endLine": 28,
+        "endChar": 39
+      },
+      "revId": "922bf166ec0c9b01b6bd432163878815a2eca200",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
