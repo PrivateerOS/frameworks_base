@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "903148fd_0b66bf50",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-01T07:53:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3388da46_86eca774",
+      "range": {
+        "startLine": 200,
+        "startChar": 45,
+        "endLine": 200,
+        "endChar": 66
+      },
+      "revId": "0eaad09e4c0087669b053e98f164b22703ede509",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "87d5fc30_baa08430",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-25T03:45:49Z",
       "side": 1,
       "message": "Resetting mocks is generally discouraged, see suggestion in verifyAllowOnlyVpnForUids that should allow avoiding this",
+      "range": {
+        "startLine": 364,
+        "startChar": 8,
+        "endLine": 364,
+        "endChar": 21
+      },
+      "revId": "0eaad09e4c0087669b053e98f164b22703ede509",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "391ffa65_ab4f2200",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-01T07:53:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "87d5fc30_baa08430",
       "range": {
         "startLine": 364,
         "startChar": 8,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "42cbad88_7f7a02e9",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 531,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-01T07:53:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f3b55efe_31b504da",
+      "range": {
+        "startLine": 530,
+        "startChar": 25,
+        "endLine": 531,
+        "endChar": 69
+      },
+      "revId": "0eaad09e4c0087669b053e98f164b22703ede509",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e334e42f_a9773a55",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "70e47df5_1f44e4d1",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-01T07:53:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e334e42f_a9773a55",
+      "range": {
+        "startLine": 563,
+        "startChar": 38,
+        "endLine": 563,
+        "endChar": 63
+      },
+      "revId": "0eaad09e4c0087669b053e98f164b22703ede509",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "66760a22_31d9c798",
@@ -106,6 +202,30 @@
       "writtenOn": "2020-11-25T03:45:49Z",
       "side": 1,
       "message": "Nit: does this fit on the previous line ?",
+      "range": {
+        "startLine": 564,
+        "startChar": 16,
+        "endLine": 564,
+        "endChar": 43
+      },
+      "revId": "0eaad09e4c0087669b053e98f164b22703ede509",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "618c78d3_35bc4b84",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-01T07:53:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "66760a22_31d9c798",
       "range": {
         "startLine": 564,
         "startChar": 16,
