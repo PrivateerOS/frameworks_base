@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc674e2e_1ea9c8c5",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1738,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:44:27Z",
+      "side": 1,
+      "message": "I was just addressing a comment from Jean on one of my CLs to avoid duplicating code doing this kind of conversion, so I think it should be applied here...\nCan you have setVpnForcedLocked use UidRangeParcel directly, and use Set.toArray(new UidRangeParcel[0]) or Set.toArray(new UidRangeParcel[Set.size]) ?",
+      "range": {
+        "startLine": 1738,
+        "startChar": 8,
+        "endLine": 1738,
+        "endChar": 11
+      },
+      "revId": "de507fd20927cbf839b1e11564e6c28ac3f147fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17a5700e_c0a11660",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1173,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:44:27Z",
+      "side": 1,
+      "message": "Considering where it\u0027s used, could you change this to \"fromUidRangeStableParcels\" with the same implementation as suggested below, and do:\nargThat(p -\u003e Arrays.equals(uids, fromUidRangeStableParcels(p))\n\n? This would avoid copy-pasting the code to test into the test",
+      "range": {
+        "startLine": 1173,
+        "startChar": 20,
+        "endLine": 1173,
+        "endChar": 41
+      },
+      "revId": "de507fd20927cbf839b1e11564e6c28ac3f147fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e11cc44_bd919e0d",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1184,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:44:27Z",
+      "side": 1,
+      "message": "Since it\u0027s a test, this would be simpler:\nreturn ranges.stream().map(r -\u003e new UidRangeParcel(r.start, r.end)).toArray(UidRangeParcel[]::new);",
+      "range": {
+        "startLine": 1184,
+        "startChar": 29,
+        "endLine": 1184,
+        "endChar": 52
+      },
+      "revId": "de507fd20927cbf839b1e11564e6c28ac3f147fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
