@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7f16b1d4_5c2105a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-12-01T17:02:15Z",
+      "side": 1,
+      "message": "No, it\u0027s not reasonable to add it to the \"main\" stubs. This library is not in the bootclasspath, and only the stubs of the things on the bootclasspath should be in the stubs.\n\nTo use ike, one must add it to `libs` + add the right `\u003cuses-library\u003e` to the manifest (which may be automatic)",
+      "parentUuid": "2ddbc0c0_56cae283",
+      "revId": "74ef46dde028ebaf74e151c19b0a76328e077925",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fa47bb8b_522a0e55",
         "filename": "Android.bp",
         "patchSetId": 1
