@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cc1fcf62_a080cc4c",
+        "filename": "core/java/android/net/NetworkAgent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "When the NetworkAgent and CS are running in the same process, binder transactions may be executed synchronously, so if I drain mPreConnectedQueue inline I\u0027m afraid there could be deadlocks (CS calling into NA, NA calling into CS inline).\nSo I think I\u0027ll leave it as-is for now; if there\u0027s a safe way to do it, I can do it in a change on top though (I\u0027d prefer not to change the threading too much in this one).",
+      "parentUuid": "50b85de5_0b7bc35c",
+      "range": {
+        "startLine": 447,
+        "startChar": 21,
+        "endLine": 447,
+        "endChar": 42
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "55566f23_2db7f6e9",
         "filename": "core/java/android/net/NetworkAgent.java",
         "patchSetId": 9
@@ -54,6 +78,30 @@
       "writtenOn": "2020-11-27T13:48:41Z",
       "side": 1,
       "message": "You\u0027re losing the property that the defensive copy has been made when exiting this method, which means if the agent mutates the argument after calling this (as they like to do) you won\u0027t behave the same.\n\nLet\u0027s do the defensive copy before returning instead.",
+      "range": {
+        "startLine": 733,
+        "startChar": 57,
+        "endLine": 733,
+        "endChar": 91
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "26d47406_075f52db",
+        "filename": "core/java/android/net/NetworkAgent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 733,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Oh good catch, thanks",
+      "parentUuid": "55566f23_2db7f6e9",
       "range": {
         "startLine": 733,
         "startChar": 57,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "60a42625_d3306f56",
+        "filename": "core/java/android/net/NetworkAgent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "daee84b8_3efab35d",
+      "range": {
+        "startLine": 836,
+        "startChar": 62,
+        "endLine": 836,
+        "endChar": 81
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d75c2202_67591f9a",
@@ -100,6 +172,30 @@
       "writtenOn": "2020-11-27T13:48:41Z",
       "side": 1,
       "message": "registered, or enabled, or finished registering",
+      "range": {
+        "startLine": 3299,
+        "startChar": 40,
+        "endLine": 3299,
+        "endChar": 49
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa41ca8c_74582206",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3299,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d75c2202_67591f9a",
       "range": {
         "startLine": 3299,
         "startChar": 40,
@@ -133,6 +229,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c99d2ada_f7d09406",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3322,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "005d5e9f_d2b58b61",
+      "range": {
+        "startLine": 3322,
+        "startChar": 67,
+        "endLine": 3322,
+        "endChar": 74
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "76e5a3d2_c8e1c274",
@@ -146,6 +266,30 @@
       "writtenOn": "2020-11-27T13:48:41Z",
       "side": 1,
       "message": "We already have at least NetworkTemplate.toIntArray, PermissionMonitor.toIntArray and TetheringConfiguration.toIntArray just in networking code. Let\u0027s not have a fourth inline implementation.",
+      "range": {
+        "startLine": 5488,
+        "startChar": 0,
+        "endLine": 5494,
+        "endChar": 19
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71f7f017_72348967",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 5494,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "76e5a3d2_c8e1c274",
       "range": {
         "startLine": 5488,
         "startChar": 0,
@@ -179,6 +323,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3aa442e8_7f05b277",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 5858,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0b2f6470_70e61701",
+      "range": {
+        "startLine": 5858,
+        "startChar": 18,
+        "endLine": 5858,
+        "endChar": 25
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0c22d8ca_5f7e32f0",
@@ -192,6 +360,30 @@
       "writtenOn": "2020-11-27T13:48:41Z",
       "side": 1,
       "message": "As with the AIDL, let\u0027s not call this \"connect\" because it\u0027s very confusing on a NetworkAgent that manages a network connection. With AsyncChannel there wasn\u0027t really a choice in the name, but now we can call this by the real name it has in the API : registration.\n\nSpecifically here, we could call this notifyRegistered or something.",
+      "range": {
+        "startLine": 333,
+        "startChar": 16,
+        "endLine": 333,
+        "endChar": 23
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70c110bb_52094fec",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c22d8ca_5f7e32f0",
       "range": {
         "startLine": 333,
         "startChar": 16,
@@ -225,6 +417,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d94af036_346e1a65",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e3000442_9a0fbdfc",
+      "range": {
+        "startLine": 346,
+        "startChar": 12,
+        "endLine": 346,
+        "endChar": 79
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ce4b0406_372ee81b",
@@ -238,6 +454,30 @@
       "writtenOn": "2020-11-27T13:48:41Z",
       "side": 1,
       "message": "dis",
+      "range": {
+        "startLine": 358,
+        "startChar": 7,
+        "endLine": 358,
+        "endChar": 14
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d60d2fa7_4aa19e3e",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce4b0406_372ee81b",
       "range": {
         "startLine": 358,
         "startChar": 7,
@@ -271,6 +511,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c820ec9_abc8af57",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 376,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Made the DeathMonitor final and added try/catch to ignore errors when it\u0027s not registered.\nThis lets me simplify the code above as suggested too.",
+      "parentUuid": "964a5db2_132538c2",
+      "range": {
+        "startLine": 376,
+        "startChar": 8,
+        "endLine": 376,
+        "endChar": 29
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a550ffcd_86522f26",
@@ -294,6 +558,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "881ba0f3_ac07b0d8",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a550ffcd_86522f26",
+      "range": {
+        "startLine": 506,
+        "startChar": 18,
+        "endLine": 506,
+        "endChar": 44
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "76787400_392498a7",
@@ -307,6 +595,30 @@
       "writtenOn": "2020-11-27T13:48:41Z",
       "side": 1,
       "message": "I think the general style is more like\n\n  handler.obtainMessage(...).sendToTarget()",
+      "range": {
+        "startLine": 515,
+        "startChar": 12,
+        "endLine": 515,
+        "endChar": 32
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db63f0cb_d0bda0d0",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 515,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "76787400_392498a7",
       "range": {
         "startLine": 515,
         "startChar": 12,
