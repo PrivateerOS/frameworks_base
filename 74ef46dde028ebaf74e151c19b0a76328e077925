@@ -55,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ae98b28d_103098c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-12-01T20:02:35Z",
+      "side": 1,
+      "message": "Hi Anton,\n\nThe problem is that we want to make IKE accessible to CarrierConfigManager and CarrierConfigManager will be built into framework-minus-apex. Is there way to achieve that goal without adding IKE to these main stubs?",
+      "parentUuid": "7f16b1d4_5c2105a6",
+      "revId": "74ef46dde028ebaf74e151c19b0a76328e077925",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fa47bb8b_522a0e55",
         "filename": "Android.bp",
         "patchSetId": 1
