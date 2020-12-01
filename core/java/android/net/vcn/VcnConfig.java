@@ -19,6 +19,7 @@ import static com.android.internal.annotations.VisibleForTesting.Visibility;
 
 import android.annotation.NonNull;
 import android.annotation.Nullable;
+import android.content.Context;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.os.PersistableBundle;
@@ -44,10 +45,15 @@ import java.util.Set;
 public final class VcnConfig implements Parcelable {
     @NonNull private static final String TAG = VcnConfig.class.getSimpleName();
 
+    private static final String PACKAGE_NAME_KEY = "mPackageName";
+    @NonNull private final String mPackageName;
+
     private static final String TUNNEL_CONFIGS_KEY = "mTunnelConfigs";
     @NonNull private final Set<VcnGatewayConnectionConfig> mTunnelConfigs;
 
-    private VcnConfig(@NonNull Set<VcnGatewayConnectionConfig> tunnelConfigs) {
+    private VcnConfig(
+            @NonNull String packageName, @NonNull Set<VcnGatewayConnectionConfig> tunnelConfigs) {
+        mPackageName = packageName;
         mTunnelConfigs = Collections.unmodifiableSet(tunnelConfigs);
 
         validate();
@@ -60,6 +66,8 @@ public final class VcnConfig implements Parcelable {
      */
     @VisibleForTesting(visibility = Visibility.PRIVATE)
     public VcnConfig(@NonNull PersistableBundle in) {
+        mPackageName = in.getString(PACKAGE_NAME_KEY);
+
         final PersistableBundle tunnelConfigsBundle = in.getPersistableBundle(TUNNEL_CONFIGS_KEY);
         mTunnelConfigs =
                 new ArraySet<>(
@@ -70,7 +78,18 @@ public final class VcnConfig implements Parcelable {
     }
 
     private void validate() {
+        Objects.requireNonNull(mPackageName, "packageName was null");
         Preconditions.checkCollectionNotEmpty(mTunnelConfigs, "tunnelConfigs");
+    }
+
+    /**
+     * Retrieve the package name of the provisioning app
+     *
+     * @hide
+     */
+    @NonNull
+    public String getProvisioningPackageName() {
+        return mPackageName;
     }
 
     /**
@@ -92,6 +111,8 @@ public final class VcnConfig implements Parcelable {
     public PersistableBundle toPersistableBundle() {
         final PersistableBundle result = new PersistableBundle();
 
+        result.putString(PACKAGE_NAME_KEY, mPackageName);
+
         final PersistableBundle tunnelConfigsBundle =
                 PersistableBundleUtils.fromList(
                         new ArrayList<>(mTunnelConfigs),
@@ -103,7 +124,7 @@ public final class VcnConfig implements Parcelable {
 
     @Override
     public int hashCode() {
-        return Objects.hash(mTunnelConfigs);
+        return Objects.hash(mPackageName, mTunnelConfigs);
     }
 
     @Override
@@ -113,7 +134,7 @@ public final class VcnConfig implements Parcelable {
         }
 
         final VcnConfig rhs = (VcnConfig) other;
-        return mTunnelConfigs.equals(rhs.mTunnelConfigs);
+        return mPackageName.equals(rhs.mPackageName) && mTunnelConfigs.equals(rhs.mTunnelConfigs);
     }
 
     // Parcelable methods
@@ -144,7 +165,14 @@ public final class VcnConfig implements Parcelable {
 
     /** This class is used to incrementally build {@link VcnConfig} objects. */
     public static class Builder {
+        @NonNull private final String mPackageName;
         @NonNull private final Set<VcnGatewayConnectionConfig> mTunnelConfigs = new ArraySet<>();
+
+        public Builder(@NonNull Context context) {
+            Objects.requireNonNull(context, "context was null");
+
+            mPackageName = context.getOpPackageName();
+        }
 
         /**
          * Adds a {@link VcnGatewayConnectionConfig} with the configuration for an individual
@@ -168,7 +196,7 @@ public final class VcnConfig implements Parcelable {
          */
         @NonNull
         public VcnConfig build() {
-            return new VcnConfig(mTunnelConfigs);
+            return new VcnConfig(mPackageName, mTunnelConfigs);
         }
     }
 }
