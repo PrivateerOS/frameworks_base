@@ -33,6 +33,29 @@
       "message": "Adding Anton to CC to highlight Paul\u0027s question.",
       "revId": "74ef46dde028ebaf74e151c19b0a76328e077925",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa47bb8b_522a0e55",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-12-01T15:58:49Z",
+      "side": 1,
+      "message": "FTR, we want this to disappear",
+      "range": {
+        "startLine": 354,
+        "startChar": 11,
+        "endLine": 355,
+        "endChar": 40
+      },
+      "revId": "74ef46dde028ebaf74e151c19b0a76328e077925",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
