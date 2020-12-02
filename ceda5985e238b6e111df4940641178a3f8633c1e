@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9e7ae7d_a30084af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-02T08:25:18Z",
+      "side": 1,
+      "message": "LGTM assuming the test is split as well as the production code.",
+      "revId": "ceda5985e238b6e111df4940641178a3f8633c1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7df192a4_aa44be13",
+        "filename": "tests/net/java/android/net/NetworkUtilsTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-02T08:25:18Z",
+      "side": 1,
+      "message": "Seems like this test should be split into two like the production code, and the test methods for NetworkUtilsInternal should moved to their own NetworkUtilsInternalTest.",
+      "range": {
+        "startLine": 47,
+        "startChar": 13,
+        "endLine": 47,
+        "endChar": 29
+      },
+      "revId": "ceda5985e238b6e111df4940641178a3f8633c1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
