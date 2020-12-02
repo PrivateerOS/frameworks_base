@@ -16,6 +16,29 @@
       "message": "Thanks!",
       "revId": "96c18962f339730d0f61fe915e26fd17f80e397f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a27c4425_1f035226",
+        "filename": "services/core/java/com/android/server/VibratorService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1648,
+      "author": {
+        "id": 1133258
+      },
+      "writtenOn": "2020-12-02T17:22:49Z",
+      "side": 1,
+      "message": "should we just change it to \n if (amplitude \u003e\u003d 0)  ?\nthat way it just set amplitude to 0 rather than turn it off.",
+      "range": {
+        "startLine": 1648,
+        "startChar": 31,
+        "endLine": 1648,
+        "endChar": 48
+      },
+      "revId": "96c18962f339730d0f61fe915e26fd17f80e397f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
