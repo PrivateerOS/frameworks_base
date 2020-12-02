@@ -142,6 +142,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5897b9eb_bf1e05bf",
+        "filename": "core/java/android/net/ConnectivityMetricsEvent.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-02T14:09:49Z",
+      "side": 1,
+      "message": "Ack. The comment about little-endian comes from the docs:\n\nhttps://docs.oracle.com/javase/8/docs/api/java/util/BitSet.html#valueOf-long:A-\n\nlongs - a long array containing a little-endian representation of a sequence of bits to be used as the initial bits of the new bit set\n\n\nI\u0027m not entirely sure what they mean by little-endian means. Given your test results I think it means that the least-significant bit the LSB of longs[0], bit 64 is the LSB of longs[1], etc. In any case the docs say:\n\nBitSet.valueOf(longs).get(n) \u003d\u003d ((longs[n/64] \u0026 (1L\u003c\u003c(n%64))) !\u003d 0)\n\nso if we only have one long like in this case, then as you say, reverse is not necessary.",
+      "parentUuid": "cb7fe314_cef64db5",
+      "range": {
+        "startLine": 87,
+        "startChar": 46,
+        "endLine": 87,
+        "endChar": 74
+      },
+      "revId": "ab3e55f7cddebaf4d655cebc6dfcd8aba0f13ce5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "730feed2_655011ea",
