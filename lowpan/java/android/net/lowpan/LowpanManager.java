@@ -20,10 +20,14 @@ import android.annotation.NonNull;
 import android.annotation.Nullable;
 import android.content.Context;
 import android.os.Handler;
+import android.os.HandlerThread;
 import android.os.IBinder;
 import android.os.Looper;
 import android.os.RemoteException;
 import android.os.ServiceManager;
+
+import com.android.internal.annotations.VisibleForTesting;
+
 import java.lang.ref.WeakReference;
 import java.util.HashMap;
 import java.util.Map;
@@ -37,6 +41,17 @@ import java.util.WeakHashMap;
 // @SystemApi
 public class LowpanManager {
     private static final String TAG = LowpanManager.class.getSimpleName();
+
+    private static class SingletonThread {
+        @NonNull
+        private static final HandlerThread INSTANCE = startThread();
+        @NonNull
+        private static HandlerThread startThread() {
+            final HandlerThread thread = new HandlerThread(TAG);
+            thread.start();
+            return thread;
+        }
+    }
 
     /** @hide */
     // @SystemApi
@@ -97,10 +112,14 @@ public class LowpanManager {
      *
      * @param context the application context
      * @param service the Binder interface
-     * @param looper the default Looper to run callbacks on
      * @hide - hide this because it takes in a parameter of type ILowpanManager, which is a system
      *     private class.
      */
+    public LowpanManager(Context context, ILowpanManager service) {
+        this(context, service, SingletonThread.INSTANCE.getLooper());
+    }
+
+    @VisibleForTesting
     public LowpanManager(Context context, ILowpanManager service, Looper looper) {
         mContext = context;
         mService = service;
