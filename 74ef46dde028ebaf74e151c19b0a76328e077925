@@ -91,6 +91,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dd6716bb_f60c899c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-12-02T20:37:32Z",
+      "side": 1,
+      "message": "Thanks Anton,\n\nI have discussed with the team that wants to use IKE in CarrierConfigManager. Since it seems requiring non-trivial work, they are investigating alternative ways to get around that.\n\nI still have one question about the IKE API stub. If I want to use IKE in framework-minus-apex, to be able to build it, I still need to at least add IKE API stub to `libs` of framework-minus-apex, right? Otherwise I will get compile errors like \"package android.net.ipsec.ike does not exist\"\n\nYes I usually work on aosp and cherry pick CLs to mainline-prod if these CLs need to go to monthly release. One reason is that there are some big features and we don\u0027t want to release the code until we finish and fully test the entire feature.",
+      "parentUuid": "ff40e338_ac25a9b1",
+      "revId": "74ef46dde028ebaf74e151c19b0a76328e077925",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fa47bb8b_522a0e55",
         "filename": "Android.bp",
         "patchSetId": 1
