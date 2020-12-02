@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ff40e338_ac25a9b1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-12-02T11:47:17Z",
+      "side": 1,
+      "message": "This isn\u0027t really about where to add IKE\u0027s stubs. The stubs are correct given the current design.\n\n\u003e we want to make IKE accessible to CarrierConfigManager\n\nPhrased differently, you want to use IKE from app\u0027s processes (because framework-minus-apex is loaded into apps processes). That would probably require one of these approaches:\n- conditionally loading IKE when some particular API that depends on it is used\n- require apps that want to use that API adds \u003cuses-library\u003e for IKE.\n- putting IKE on the bootclasspath.\n\nThe effects of doing one of these need to be investigated. How will it be executed, and is that backward-compatible and forward-compatible?\n\nAside, I note you are working in aosp-master rather than mainline-prod BTW -- how come?",
+      "parentUuid": "ae98b28d_103098c8",
+      "revId": "74ef46dde028ebaf74e151c19b0a76328e077925",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fa47bb8b_522a0e55",
         "filename": "Android.bp",
         "patchSetId": 1
