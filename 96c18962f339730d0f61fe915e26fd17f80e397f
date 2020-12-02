@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a93a6c61_b659b094",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1659539
+      },
+      "writtenOn": "2020-12-02T17:24:36Z",
+      "side": 1,
+      "message": "Thanks!",
+      "revId": "96c18962f339730d0f61fe915e26fd17f80e397f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a27c4425_1f035226",
@@ -31,6 +48,30 @@
       "writtenOn": "2020-12-02T17:22:49Z",
       "side": 1,
       "message": "should we just change it to \n if (amplitude \u003e\u003d 0)  ?\nthat way it just set amplitude to 0 rather than turn it off.",
+      "range": {
+        "startLine": 1648,
+        "startChar": 31,
+        "endLine": 1648,
+        "endChar": 48
+      },
+      "revId": "96c18962f339730d0f61fe915e26fd17f80e397f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9324388f_43e68b16",
+        "filename": "services/core/java/com/android/server/VibratorService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1648,
+      "author": {
+        "id": 1659539
+      },
+      "writtenOn": "2020-12-02T17:24:36Z",
+      "side": 1,
+      "message": "The documentation of the HAL does not expect amplitude 0 to be sent:\nhttps://source.corp.google.com/android/hardware/interfaces/vibrator/aidl/android/hardware/vibrator/IVibrator.aidl;l\u003d120\n\nThat\u0027s why this is turning the vibrator off instead.",
+      "parentUuid": "a27c4425_1f035226",
       "range": {
         "startLine": 1648,
         "startChar": 31,
