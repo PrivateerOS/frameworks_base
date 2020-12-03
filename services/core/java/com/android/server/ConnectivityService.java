@@ -921,7 +921,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
             synchronized (mUidToNetworkRequestCount) {
                 final int requests = mUidToNetworkRequestCount.get(uid, 0);
                 if (requests < 1) {
-                    Slog.wtf(TAG, "BUG: too small request count " + requests + " for UID " + uid);
+                    Log.wtf(TAG, "BUG: too small request count " + requests + " for UID " + uid);
                 } else if (requests == 1) {
                     mUidToNetworkRequestCount.delete(uid);
                 } else {
@@ -3773,19 +3773,6 @@ public class ConnectivityService extends IConnectivityManager.Stub
                         nai.satisfiesImmutableCapabilitiesOf(nri.request)) {
                     updateSignalStrengthThresholds(nai, "RELEASE", nri.request);
                 }
-            }
-        }
-    }
-
-    private void decrementNetworkRequestPerUidCount(final NetworkRequestInfo nri) {
-        synchronized (mUidToNetworkRequestCount) {
-            final int requests = mUidToNetworkRequestCount.get(nri.mUid, 0);
-            if (requests < 1) {
-                Log.wtf(TAG, "BUG: too small request count " + requests + " for UID " + nri.mUid);
-            } else if (requests == 1) {
-                mUidToNetworkRequestCount.removeAt(mUidToNetworkRequestCount.indexOfKey(nri.mUid));
-            } else {
-                mUidToNetworkRequestCount.put(nri.mUid, requests - 1);
             }
         }
     }
