@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "103bda87_96e130ae",
+        "filename": "core/java/android/security/keymaster/KeymasterDefs.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1043663
+      },
+      "writtenOn": "2020-12-03T22:51:32Z",
+      "side": 1,
+      "message": "I think this error code does make sense at this level, but it should be a Keystore error, not a KM error.  Keystore will be the one reporting that the key is exhausted.",
+      "range": {
+        "startLine": 319,
+        "startChar": 2,
+        "endLine": 320,
+        "endChar": 52
+      },
+      "revId": "0bedf9aee7c657898a547bd9d8d5033564724f33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46ab6d4e_a0f420ac",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1572,
+      "author": {
+        "id": 1043663
+      },
+      "writtenOn": "2020-12-03T22:51:32Z",
+      "side": 1,
+      "message": "Please document the fact that some secure hardware may not support this feature at all, in which case it will be enforced in software, some secure hardware may support it but only with maxUsageCount \u003d 1, and some secure hardware may support it with larger values of maxUsageCount.  We\u0027ll need a couple of platform feature flags that devs can query to find out what it supports, and this documentation will need to reference them.",
+      "range": {
+        "startLine": 1572,
+        "startChar": 11,
+        "endLine": 1572,
+        "endChar": 74
+      },
+      "revId": "0bedf9aee7c657898a547bd9d8d5033564724f33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
