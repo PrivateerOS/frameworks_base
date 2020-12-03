@@ -46,6 +46,30 @@
       },
       "revId": "5378b9b21332b5fbb91dab7a491ff189661133e3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "710fdd06_9795bb00",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 8097,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-12-03T22:02:28Z",
+      "side": 1,
+      "message": "sgtm. Process.SYSTEM_UID matches other uid checks in ConnectivityService, such as unregistering NetworkRequestInfo for binderDied (see l.583)\n\nWill leave unresolved so Jean/Lorenzo can weigh in.\n\nhttps://source.corp.google.com/android/frameworks/base/services/core/java/com/android/server/ConnectivityService.java;rcl\u003d3a14814bb09fca94a4e27592b53872a748bffdbc;l\u003d3583",
+      "parentUuid": "533c4688_8dcfcd00",
+      "range": {
+        "startLine": 8097,
+        "startChar": 31,
+        "endLine": 8097,
+        "endChar": 56
+      },
+      "revId": "5378b9b21332b5fbb91dab7a491ff189661133e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
