@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8bc3cb1_7acbb412",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1241863
+      },
+      "writtenOn": "2020-12-03T21:25:44Z",
+      "side": 1,
+      "message": "Eric - this seems like a small change. Are there any concerns based on Shuilong\u0027s feedback that SPDIF is fixed volume while HDMI can be adjusted. ",
+      "revId": "c9b3d4c40c723059e309518ec6f92de09347514f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
