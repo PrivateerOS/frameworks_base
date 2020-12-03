@@ -127,6 +127,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "12be86d0_76270b4f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-12-03T19:25:26Z",
+      "side": 1,
+      "message": "\u003e Yup, correct. But it is intentional that the framework doesn\u0027t build against the ike api stub at the moment.\nMake sense to me\n\u003e Makes sense. I wonder if we could support this better in mainline-prod somehow. Feature flag perhaps?\nYeah I think something like that can help. Also another difficulty of working on mainline-prod is to develop a mainline feature that depends on platform changes (e.g. new platform APIs).",
+      "parentUuid": "98b2052c_b0230445",
+      "revId": "74ef46dde028ebaf74e151c19b0a76328e077925",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fa47bb8b_522a0e55",
         "filename": "Android.bp",
         "patchSetId": 1
