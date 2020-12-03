@@ -33,6 +33,23 @@
       "message": "We can\u0027t land new API in test branches.",
       "revId": "929298ec9944913574d78c369aeeeb59f1860533",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa76bbc0_ed9cd16a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1209463
+      },
+      "writtenOn": "2020-12-03T21:23:22Z",
+      "side": 1,
+      "message": "Please CP this change to android11-tests-dev. Thanks",
+      "revId": "929298ec9944913574d78c369aeeeb59f1860533",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
