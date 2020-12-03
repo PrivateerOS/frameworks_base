@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce6473ad_e152ef93",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-03T03:51:34Z",
+      "side": 1,
+      "message": "Instead of \"just system\", can this be @SystemApi(client \u003d SYSTEM_SERVER) ? Only the system server is supposed to send these stats (from ConnectivityService) right ?",
+      "range": {
+        "startLine": 391,
+        "startChar": 16,
+        "endLine": 391,
+        "endChar": 41
+      },
+      "revId": "5c78d7078a93841081da7a8092eb5d4de6b4b19d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52f86dc2_3b0b987d",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-03T03:51:34Z",
+      "side": 1,
+      "message": "I\u0027m actually replacing this in aosp/1512883 - ag/13155540, because some @LegacyNetworkType constants are not part of the API, and probably should not",
+      "range": {
+        "startLine": 408,
+        "startChar": 16,
+        "endLine": 408,
+        "endChar": 42
+      },
+      "revId": "5c78d7078a93841081da7a8092eb5d4de6b4b19d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
