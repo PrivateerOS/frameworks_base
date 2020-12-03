@@ -16,6 +16,23 @@
       "message": "CL needs owner code review vote.Thanks",
       "revId": "929298ec9944913574d78c369aeeeb59f1860533",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ada8d3cf_99a05ff1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2020-12-03T13:45:00Z",
+      "side": 1,
+      "message": "We can\u0027t land new API in test branches.",
+      "revId": "929298ec9944913574d78c369aeeeb59f1860533",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
