@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6dffff7a_2f1ee2eb",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 8097,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-12-03T19:11:01Z",
+      "side": 1,
+      "message": "Should we also consider NETWORK_STACK_UID here?\n\nAssuming no, as the System Server should be the only other valid caller (via binderDied() on l.7987)",
+      "range": {
+        "startLine": 8097,
+        "startChar": 31,
+        "endLine": 8097,
+        "endChar": 56
+      },
+      "revId": "5378b9b21332b5fbb91dab7a491ff189661133e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
