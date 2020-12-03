@@ -109,6 +109,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "98b2052c_b0230445",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-12-03T14:54:53Z",
+      "side": 1,
+      "message": "\u003e If I want to use IKE in framework-minus-apex, to be able to build it, I still need to at least add IKE API stub to `libs` of framework-minus-apex, right?\n\nYup, correct. But it is intentional that the framework doesn\u0027t build against the ike api stub at the moment.\n\n\u003e One reason is that there are some big features and we don\u0027t want to release the code until we finish and fully test the entire feature.\n\nMakes sense. I wonder if we could support this better in mainline-prod somehow. Feature flag perhaps?",
+      "parentUuid": "dd6716bb_f60c899c",
+      "revId": "74ef46dde028ebaf74e151c19b0a76328e077925",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fa47bb8b_522a0e55",
         "filename": "Android.bp",
         "patchSetId": 1
