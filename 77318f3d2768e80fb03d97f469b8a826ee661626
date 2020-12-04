@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "843db757_875d24f6",
+        "filename": "core/java/com/android/internal/net/NetworkUtilsInternal.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1387063
+      },
+      "writtenOn": "2020-12-04T03:38:53Z",
+      "side": 1,
+      "message": "How about import following method from Guava library instead of implementation here ?\ncom.google.common.net.InternetDomainName.from()",
+      "range": {
+        "startLine": 45,
+        "startChar": 26,
+        "endLine": 45,
+        "endChar": 51
+      },
+      "revId": "77318f3d2768e80fb03d97f469b8a826ee661626",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
