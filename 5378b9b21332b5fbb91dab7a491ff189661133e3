@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bfe596e8_84315829",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-04T01:40:33Z",
+      "side": 1,
+      "message": "LGTM assuming the change from VDBG to DBG.",
+      "revId": "5378b9b21332b5fbb91dab7a491ff189661133e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6dffff7a_2f1ee2eb",
@@ -67,6 +84,29 @@
         "startChar": 31,
         "endLine": 8097,
         "endChar": 56
+      },
+      "revId": "5378b9b21332b5fbb91dab7a491ff189661133e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c1adfa5_ca99a0c6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 8098,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-04T01:40:33Z",
+      "side": 1,
+      "message": "This should never happen, right? If so, then DBG (which is by default true).",
+      "range": {
+        "startLine": 8098,
+        "startChar": 16,
+        "endLine": 8098,
+        "endChar": 20
       },
       "revId": "5378b9b21332b5fbb91dab7a491ff189661133e3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
