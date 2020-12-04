@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ffb51c1b_26ac01f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1346941
+      },
+      "writtenOn": "2020-12-04T15:00:35Z",
+      "side": 1,
+      "message": "Martijn, I believe your internal change has fixed this?",
+      "revId": "88b4d4ce701456d5ff8e51ef57817bd83ec5a54e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
