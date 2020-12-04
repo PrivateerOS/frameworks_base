@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9355314_e248ccb7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2020-12-04T14:07:58Z",
+      "side": 1,
+      "message": "etalvala@\n\nThis is a continuation of the upload from pa/1620206 and pa/1624394\n\nPlease see b/152446017 for reference.",
+      "revId": "9600b1404a6996874de74fd256f94aeeba3a1eaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
