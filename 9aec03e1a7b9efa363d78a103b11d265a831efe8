@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dca24048_2c585b4e",
+        "filename": "media/java/android/media/tv/TvRecordingClient.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2020-12-05T00:05:54Z",
+      "side": 1,
+      "message": "This will impact existing logic: tuning can happen before onRecordingStopped.\nand may reduce performance",
+      "range": {
+        "startLine": 53,
+        "startChar": 1,
+        "endLine": 53,
+        "endChar": 41
+      },
+      "revId": "9aec03e1a7b9efa363d78a103b11d265a831efe8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
