@@ -33,6 +33,24 @@
       "message": "Unavailable doesn\u0027t actually mean \u0027open\u0027, it can also mean \u0027disconnected\u0027; it\u0027s intentionally not meant to be a \u0027camera is open\u0027 signal.\n\nThere is a hidden API for getting actual \u0027camera is open\u0027 signals that\u0027s already in use by sysUI, as part of availability callbacks:\nhttps://source.corp.google.com/android/frameworks/base/core/java/android/hardware/camera2/CameraManager.java;rcl\u003de4320f2acedc19610687efacaa2a067a84ae3b21;l\u003d860 , which is being made into official system API here: ag/12483657\n\n",
       "revId": "9600b1404a6996874de74fd256f94aeeba3a1eaf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c004fe5_df1ab343",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2020-12-05T00:10:53Z",
+      "side": 1,
+      "message": "etalvala@\nThank you for the feedback.\n\nI was not aware of the API in System UI.  Do you have a Change-Id for ag/12483657?  I have no access to that server, but might have access to the branch.",
+      "parentUuid": "3fba1ac9_7a0622a4",
+      "revId": "9600b1404a6996874de74fd256f94aeeba3a1eaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
