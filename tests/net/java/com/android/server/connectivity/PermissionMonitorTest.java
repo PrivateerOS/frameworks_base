@@ -429,20 +429,24 @@ public class PermissionMonitorTest {
         doReturn(NETWORK).when(mPermissionMonitor).highestPermissionForUid(any(),
                 eq(MOCK_PACKAGE1));
 
-        // Add SYSTEM_PACKAGE2, expect only have network permission.
+        // Add MOCK_USER1, expect no permission.
         mPermissionMonitor.onUserAdded(MOCK_USER1);
-        addPackageForUsers(new int[]{MOCK_USER1}, SYSTEM_PACKAGE2, SYSTEM_UID);
+        mNetdMonitor.expectNoPermission(new int[]{MOCK_USER1}, new int[]{SYSTEM_UID, MOCK_UID1});
+        // Add SYSTEM_PACKAGE2 with SYSTEM_UID, expect only have network permission.
+        mPermissionMonitor.onPackageAdded(SYSTEM_PACKAGE2, SYSTEM_UID);
         mNetdMonitor.expectPermission(NETWORK, new int[]{MOCK_USER1}, new int[]{SYSTEM_UID});
 
-        // Add SYSTEM_PACKAGE1, expect permission escalate.
-        addPackageForUsers(new int[]{MOCK_USER1}, SYSTEM_PACKAGE1, SYSTEM_UID);
+        // Add SYSTEM_PACKAGE1 with SYSTEM_UID, expect permission escalate.
+        mPermissionMonitor.onPackageAdded(SYSTEM_PACKAGE1, SYSTEM_UID);
         mNetdMonitor.expectPermission(SYSTEM, new int[]{MOCK_USER1}, new int[]{SYSTEM_UID});
 
+        // Add MOCK_USER2, expect permission for all users.
         mPermissionMonitor.onUserAdded(MOCK_USER2);
         mNetdMonitor.expectPermission(SYSTEM, new int[]{MOCK_USER1, MOCK_USER2},
                 new int[]{SYSTEM_UID});
 
-        addPackageForUsers(new int[]{MOCK_USER1, MOCK_USER2}, MOCK_PACKAGE1, MOCK_UID1);
+        // Add MOCK_PACKAGE1 with MOCK_UID1, expect NETWORK permission for all users with MOCK_UID1.
+        mPermissionMonitor.onPackageAdded(MOCK_PACKAGE1, MOCK_UID1);
         mNetdMonitor.expectPermission(SYSTEM, new int[]{MOCK_USER1, MOCK_USER2},
                 new int[]{SYSTEM_UID});
         mNetdMonitor.expectPermission(NETWORK, new int[]{MOCK_USER1, MOCK_USER2},
@@ -450,21 +454,23 @@ public class PermissionMonitorTest {
 
         // Remove MOCK_UID1, expect no permission left for all user.
         mPermissionMonitor.onPackageRemoved(MOCK_PACKAGE1, MOCK_UID1);
-        removePackageForUsers(new int[]{MOCK_USER1, MOCK_USER2}, MOCK_PACKAGE1, MOCK_UID1);
         mNetdMonitor.expectNoPermission(new int[]{MOCK_USER1, MOCK_USER2}, new int[]{MOCK_UID1});
+        mNetdMonitor.expectPermission(SYSTEM, new int[]{MOCK_USER1, MOCK_USER2},
+                new int[]{SYSTEM_UID});
 
         // Remove SYSTEM_PACKAGE1, expect permission downgrade.
         when(mPackageManager.getPackagesForUid(anyInt())).thenReturn(new String[]{SYSTEM_PACKAGE2});
-        removePackageForUsers(new int[]{MOCK_USER1, MOCK_USER2}, SYSTEM_PACKAGE1, SYSTEM_UID);
+        mPermissionMonitor.onPackageRemoved(SYSTEM_PACKAGE1, SYSTEM_UID);
         mNetdMonitor.expectPermission(NETWORK, new int[]{MOCK_USER1, MOCK_USER2},
                 new int[]{SYSTEM_UID});
 
+        // Remove MOCK_USER1, expect permission for MOCK_USER2 only.
         mPermissionMonitor.onUserRemoved(MOCK_USER1);
         mNetdMonitor.expectPermission(NETWORK, new int[]{MOCK_USER2}, new int[]{SYSTEM_UID});
 
         // Remove all packages, expect no permission left.
         when(mPackageManager.getPackagesForUid(anyInt())).thenReturn(new String[]{});
-        removePackageForUsers(new int[]{MOCK_USER2}, SYSTEM_PACKAGE2, SYSTEM_UID);
+        mPermissionMonitor.onPackageRemoved(SYSTEM_PACKAGE2, SYSTEM_UID);
         mNetdMonitor.expectNoPermission(new int[]{MOCK_USER1, MOCK_USER2},
                 new int[]{SYSTEM_UID, MOCK_UID1});
 
@@ -501,10 +507,9 @@ public class PermissionMonitorTest {
         reset(mNetdService);
 
         // When MOCK_UID1 package is uninstalled and reinstalled, expect Netd to be updated
-        mPermissionMonitor.onPackageRemoved(
-                MOCK_PACKAGE1, UserHandle.getUid(MOCK_USER1, MOCK_UID1));
+        mPermissionMonitor.onPackageRemoved(MOCK_PACKAGE1, MOCK_UID1);
         verify(mNetdService).firewallRemoveUidInterfaceRules(aryEq(new int[] {MOCK_UID1}));
-        mPermissionMonitor.onPackageAdded(MOCK_PACKAGE1, UserHandle.getUid(MOCK_USER1, MOCK_UID1));
+        mPermissionMonitor.onPackageAdded(MOCK_PACKAGE1, MOCK_UID1);
         verify(mNetdService).firewallAddUidInterfaceRules(eq("tun0"),
                 aryEq(new int[] {MOCK_UID1}));
 
@@ -558,21 +563,6 @@ public class PermissionMonitorTest {
                 UserHandle.getUid(MOCK_USER2, MOCK_UID1)}));
     }
 
-    // Normal package add/remove operations will trigger multiple intent for uids corresponding to
-    // each user. To simulate generic package operations, the onPackageAdded/Removed will need to be
-    // called multiple times with the uid corresponding to each user.
-    private void addPackageForUsers(int[] users, String packageName, int uid) {
-        for (final int user : users) {
-            mPermissionMonitor.onPackageAdded(packageName, UserHandle.getUid(user, uid));
-        }
-    }
-
-    private void removePackageForUsers(int[] users, String packageName, int uid) {
-        for (final int user : users) {
-            mPermissionMonitor.onPackageRemoved(packageName, UserHandle.getUid(user, uid));
-        }
-    }
-
     private class NetdServiceMonitor {
         private final HashMap<Integer, Integer> mPermissions = new HashMap<>();
 
@@ -608,18 +598,17 @@ public class PermissionMonitorTest {
         // SYSTEM_UID1: SYSTEM_PACKAGE1 has internet permission and update device stats permission.
         // SYSTEM_UID2: SYSTEM_PACKAGE2 has only update device stats permission.
 
-        SparseIntArray netdPermissionsAppIds = new SparseIntArray();
-        netdPermissionsAppIds.put(MOCK_UID1, PERMISSION_INTERNET);
-        netdPermissionsAppIds.put(MOCK_UID2, PERMISSION_NONE);
-        netdPermissionsAppIds.put(SYSTEM_UID1, PERMISSION_INTERNET
+        final SparseIntArray netdPermissionsUids = new SparseIntArray();
+        netdPermissionsUids.put(MOCK_UID1, PERMISSION_INTERNET);
+        netdPermissionsUids.put(MOCK_UID2, PERMISSION_NONE);
+        netdPermissionsUids.put(SYSTEM_UID1, PERMISSION_INTERNET
                 | PERMISSION_UPDATE_DEVICE_STATS);
-        netdPermissionsAppIds.put(SYSTEM_UID2, PERMISSION_UPDATE_DEVICE_STATS);
+        netdPermissionsUids.put(SYSTEM_UID2, PERMISSION_UPDATE_DEVICE_STATS);
 
         // Send the permission information to netd, expect permission updated.
-        mPermissionMonitor.sendPackagePermissionsToNetd(netdPermissionsAppIds);
+        mPermissionMonitor.sendPackagePermissionsToNetd(netdPermissionsUids);
 
-        mNetdServiceMonitor.expectPermission(PERMISSION_INTERNET,
-                new int[]{MOCK_UID1});
+        mNetdServiceMonitor.expectPermission(PERMISSION_INTERNET, new int[]{MOCK_UID1});
         mNetdServiceMonitor.expectPermission(PERMISSION_NONE, new int[]{MOCK_UID2});
         mNetdServiceMonitor.expectPermission(PERMISSION_INTERNET | PERMISSION_UPDATE_DEVICE_STATS,
                 new int[]{SYSTEM_UID1});
@@ -640,6 +629,10 @@ public class PermissionMonitorTest {
         // Revoke permission from SYSTEM_UID1, expect no permission stored.
         mPermissionMonitor.sendPackagePermissionsForUid(SYSTEM_UID1, PERMISSION_NONE);
         mNetdServiceMonitor.expectPermission(PERMISSION_NONE, new int[]{SYSTEM_UID1});
+
+        // Revoke permission from SYSTEM_UID2, expect no permission stored.
+        mPermissionMonitor.sendPackagePermissionsForUid(SYSTEM_UID2, PERMISSION_UNINSTALLED);
+        mNetdServiceMonitor.expectPermission(PERMISSION_UNINSTALLED, new int[]{SYSTEM_UID2});
     }
 
     private PackageInfo setPackagePermissions(String packageName, int uid, String[] permissions)
@@ -651,11 +644,10 @@ public class PermissionMonitorTest {
         return packageInfo;
     }
 
-    private PackageInfo addPackage(String packageName, int uid, String[] permissions)
+    private void addPackage(String packageName, int uid, String[] permissions)
             throws Exception {
-        PackageInfo packageInfo = setPackagePermissions(packageName, uid, permissions);
+        setPackagePermissions(packageName, uid, permissions);
         mPermissionMonitor.onPackageAdded(packageName, uid);
-        return packageInfo;
     }
 
     @Test
@@ -674,8 +666,7 @@ public class PermissionMonitorTest {
     public void testPackageInstallSharedUid() throws Exception {
         final NetdServiceMonitor mNetdServiceMonitor = new NetdServiceMonitor(mNetdService);
 
-        PackageInfo packageInfo1 = addPackage(MOCK_PACKAGE1, MOCK_UID1,
-                new String[] {INTERNET, UPDATE_DEVICE_STATS});
+        addPackage(MOCK_PACKAGE1, MOCK_UID1, new String[] {INTERNET, UPDATE_DEVICE_STATS});
         mNetdServiceMonitor.expectPermission(PERMISSION_INTERNET | PERMISSION_UPDATE_DEVICE_STATS,
                 new int[]{MOCK_UID1});
 
@@ -726,7 +717,8 @@ public class PermissionMonitorTest {
         addPackage(MOCK_PACKAGE1, MOCK_UID1, new String[] {});
         mNetdServiceMonitor.expectPermission(PERMISSION_NONE, new int[]{MOCK_UID1});
 
-        addPackage(MOCK_PACKAGE1, MOCK_UID1, new String[] {INTERNET});
+        setPackagePermissions(MOCK_PACKAGE1, MOCK_UID1, new String[] {INTERNET});
+        mPermissionMonitor.onPackageChanged(MOCK_PACKAGE1, MOCK_UID1);
         mNetdServiceMonitor.expectPermission(PERMISSION_INTERNET, new int[]{MOCK_UID1});
     }
 
@@ -739,11 +731,15 @@ public class PermissionMonitorTest {
                 new int[]{MOCK_UID1});
 
         // Mock another package with the same uid but different permissions.
-        PackageInfo packageInfo2 = systemPackageInfoWithPermissions(INTERNET);
-        when(mPackageManager.getPackageInfo(eq(MOCK_PACKAGE2), anyInt())).thenReturn(packageInfo2);
-        when(mPackageManager.getPackagesForUid(MOCK_UID1)).thenReturn(new String[]{
-                MOCK_PACKAGE2});
+        setPackagePermissions(MOCK_PACKAGE2, MOCK_UID1, new String[] {INTERNET});
+        when(mPackageManager.getPackagesForUid(MOCK_UID1))
+                .thenReturn(new String[]{MOCK_PACKAGE1, MOCK_PACKAGE2});
+        mPermissionMonitor.onPackageAdded(MOCK_PACKAGE2, MOCK_UID1);
+        mNetdServiceMonitor.expectPermission(PERMISSION_INTERNET | PERMISSION_UPDATE_DEVICE_STATS,
+                new int[]{MOCK_UID1});
 
+        // Remove MOCK_PACKAGE1, expect permission downgrade.
+        when(mPackageManager.getPackagesForUid(MOCK_UID1)).thenReturn(new String[]{MOCK_PACKAGE2});
         mPermissionMonitor.onPackageRemoved(MOCK_PACKAGE1, MOCK_UID1);
         mNetdServiceMonitor.expectPermission(PERMISSION_INTERNET, new int[]{MOCK_UID1});
     }

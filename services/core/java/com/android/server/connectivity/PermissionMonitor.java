@@ -34,6 +34,7 @@ import static android.net.NetworkStack.PERMISSION_MAINLINE_NETWORK_STACK;
 import static android.os.Process.INVALID_UID;
 import static android.os.Process.SYSTEM_UID;
 
+import android.annotation.AppIdInt;
 import android.annotation.NonNull;
 import android.content.Context;
 import android.content.pm.ApplicationInfo;
@@ -349,7 +350,7 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
         return currentPermission;
     }
 
-    private int getPermissionForUid(final int uid) {
+    private int getPermissionForUid(@AppIdInt final int uid) {
         int permission = PERMISSION_NONE;
         // Check all the packages for this UID. The UID has the permission if any of the
         // packages in it has the permission.
@@ -363,7 +364,7 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
                 }
             }
         } else {
-            // The last package of this uid is removed from device. Clean the package up.
+            // The last package of this UID is removed from device. Clean the package up.
             permission = PERMISSION_UNINSTALLED;
         }
         return permission;
@@ -373,12 +374,13 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
      * Called when a package is added.
      *
      * @param packageName The name of the new package.
-     * @param uid The uid of the new package.
+     * @param uid The UID of the new package.
      *
      * @hide
      */
     @Override
-    public synchronized void onPackageAdded(@NonNull final String packageName, final int uid) {
+    public synchronized void onPackageAdded(@NonNull final String packageName,
+            @AppIdInt final int uid) {
         sendPackagePermissionsForUid(uid, getPermissionForUid(uid));
 
         // If multiple packages share a UID (cf: android:sharedUserId) and ask for different
@@ -406,19 +408,20 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
                 }
             }
         }
-        mAllApps.add(UserHandle.getAppId(uid));
+        mAllApps.add(uid);
     }
 
     /**
      * Called when a package is removed.
      *
      * @param packageName The name of the removed package or null.
-     * @param uid containing the integer uid previously assigned to the package.
+     * @param uid containing the integer UID previously assigned to the package.
      *
      * @hide
      */
     @Override
-    public synchronized void onPackageRemoved(@NonNull final String packageName, final int uid) {
+    public synchronized void onPackageRemoved(@NonNull final String packageName,
+            @AppIdInt final int uid) {
         sendPackagePermissionsForUid(uid, getPermissionForUid(uid));
 
         // If the newly-removed package falls within some VPN's uid range, update Netd with it.
@@ -437,7 +440,7 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
         }
         // If the package has been removed from all users on the device, clear it form mAllApps.
         if (mPackageManager.getNameForUid(uid) == null) {
-            mAllApps.remove(UserHandle.getAppId(uid));
+            mAllApps.remove(uid);
         }
 
         final Map<Integer, Boolean> apps = new HashMap<>();
@@ -472,12 +475,13 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
      * Called when a package is changed.
      *
      * @param packageName The name of the changed package.
-     * @param uid The uid of the changed package.
+     * @param uid The UID of the changed package.
      *
      * @hide
      */
     @Override
-    public synchronized void onPackageChanged(@NonNull final String packageName, final int uid) {
+    public synchronized void onPackageChanged(@NonNull final String packageName,
+            @AppIdInt final int uid) {
         sendPackagePermissionsForUid(uid, getPermissionForUid(uid));
     }
 
@@ -625,88 +629,89 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
     }
 
     /**
-     * Called by PackageListObserver when a package is installed/uninstalled. Send the updated
-     * permission information to netd.
+     * Called by PackageListObserver when a package is installed/uninstalled/changed. Send the
+     * updated permission information to netd.
      *
-     * @param uid the app uid of the package installed
-     * @param permissions the permissions the app requested and netd cares about.
+     * @param uid the UID of the package installed/uninstalled/changed.
+     * @param permissions the permissions of the UID and netd cares about.
      *
      * @hide
      */
     @VisibleForTesting
-    void sendPackagePermissionsForUid(int uid, int permissions) {
-        SparseIntArray netdPermissionsAppIds = new SparseIntArray();
-        netdPermissionsAppIds.put(uid, permissions);
-        sendPackagePermissionsToNetd(netdPermissionsAppIds);
+    void sendPackagePermissionsForUid(@AppIdInt final int uid, final int permissions) {
+        SparseIntArray netdPermissionsUid = new SparseIntArray();
+        netdPermissionsUid.put(uid, permissions);
+        sendPackagePermissionsToNetd(netdPermissionsUid);
     }
 
     /**
      * Called by packageManagerService to send IPC to netd. Grant or revoke the INTERNET
-     * and/or UPDATE_DEVICE_STATS permission of the uids in array.
+     * and/or UPDATE_DEVICE_STATS permission of the UIDs in the array.
      *
-     * @param netdPermissionsAppIds integer pairs of uids and the permission granted to it. If the
-     * permission is 0, revoke all permissions of that uid.
+     * @param netdPermissionsUids integer pairs of UIDs and the permission granted to it. If the
+     *                            permission is PERMISSION_UNINSTALLED, revoke all permissions of
+     *                            that UID.
      *
      * @hide
      */
     @VisibleForTesting
-    void sendPackagePermissionsToNetd(SparseIntArray netdPermissionsAppIds) {
+    void sendPackagePermissionsToNetd(SparseIntArray netdPermissionsUids) {
         if (mNetd == null) {
             Log.e(TAG, "Failed to get the netd service");
             return;
         }
-        ArrayList<Integer> allPermissionAppIds = new ArrayList<>();
-        ArrayList<Integer> internetPermissionAppIds = new ArrayList<>();
-        ArrayList<Integer> updateStatsPermissionAppIds = new ArrayList<>();
-        ArrayList<Integer> noPermissionAppIds = new ArrayList<>();
-        ArrayList<Integer> uninstalledAppIds = new ArrayList<>();
-        for (int i = 0; i < netdPermissionsAppIds.size(); i++) {
-            int permissions = netdPermissionsAppIds.valueAt(i);
+        final ArrayList<Integer> allPermissionUids = new ArrayList<>();
+        final ArrayList<Integer> internetPermissionUids = new ArrayList<>();
+        final ArrayList<Integer> updateStatsPermissionUids = new ArrayList<>();
+        final ArrayList<Integer> noPermissionUids = new ArrayList<>();
+        final ArrayList<Integer> uninstalledUids = new ArrayList<>();
+        for (int i = 0; i < netdPermissionsUids.size(); i++) {
+            final int uid = netdPermissionsUids.keyAt(i);
+            final int permissions = netdPermissionsUids.valueAt(i);
             switch(permissions) {
                 case (PERMISSION_INTERNET | PERMISSION_UPDATE_DEVICE_STATS):
-                    allPermissionAppIds.add(netdPermissionsAppIds.keyAt(i));
+                    allPermissionUids.add(uid);
                     break;
                 case PERMISSION_INTERNET:
-                    internetPermissionAppIds.add(netdPermissionsAppIds.keyAt(i));
+                    internetPermissionUids.add(uid);
                     break;
                 case PERMISSION_UPDATE_DEVICE_STATS:
-                    updateStatsPermissionAppIds.add(netdPermissionsAppIds.keyAt(i));
+                    updateStatsPermissionUids.add(uid);
                     break;
                 case PERMISSION_NONE:
-                    noPermissionAppIds.add(netdPermissionsAppIds.keyAt(i));
+                    noPermissionUids.add(uid);
                     break;
                 case PERMISSION_UNINSTALLED:
-                    uninstalledAppIds.add(netdPermissionsAppIds.keyAt(i));
+                    uninstalledUids.add(uid);
                     break;
                 default:
-                    Log.e(TAG, "unknown permission type: " + permissions + "for uid: "
-                            + netdPermissionsAppIds.keyAt(i));
+                    Log.e(TAG, "unknown permission type: " + permissions + " for UID: " + uid);
             }
         }
         try {
             // TODO: add a lock inside netd to protect IPC trafficSetNetPermForUids()
-            if (allPermissionAppIds.size() != 0) {
+            if (allPermissionUids.size() != 0) {
                 mNetd.trafficSetNetPermForUids(
                         PERMISSION_INTERNET | PERMISSION_UPDATE_DEVICE_STATS,
-                        toIntArray(allPermissionAppIds));
+                        toIntArray(allPermissionUids));
             }
-            if (internetPermissionAppIds.size() != 0) {
+            if (internetPermissionUids.size() != 0) {
                 mNetd.trafficSetNetPermForUids(PERMISSION_INTERNET,
-                        toIntArray(internetPermissionAppIds));
+                        toIntArray(internetPermissionUids));
             }
-            if (updateStatsPermissionAppIds.size() != 0) {
+            if (updateStatsPermissionUids.size() != 0) {
                 mNetd.trafficSetNetPermForUids(PERMISSION_UPDATE_DEVICE_STATS,
-                        toIntArray(updateStatsPermissionAppIds));
+                        toIntArray(updateStatsPermissionUids));
             }
-            if (noPermissionAppIds.size() != 0) {
-                mNetd.trafficSetNetPermForUids(PERMISSION_NONE, toIntArray(noPermissionAppIds));
+            if (noPermissionUids.size() != 0) {
+                mNetd.trafficSetNetPermForUids(PERMISSION_NONE, toIntArray(noPermissionUids));
             }
-            if (uninstalledAppIds.size() != 0) {
+            if (uninstalledUids.size() != 0) {
                 mNetd.trafficSetNetPermForUids(PERMISSION_UNINSTALLED,
-                        toIntArray(uninstalledAppIds));
+                        toIntArray(uninstalledUids));
             }
         } catch (RemoteException e) {
-            Log.e(TAG, "Pass appId list of special permission failed." + e);
+            Log.e(TAG, "Pass UID list of special permission failed." + e);
         }
     }
 
