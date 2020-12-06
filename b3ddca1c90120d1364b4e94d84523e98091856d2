@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd8679eb_f3f41074",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1099348
+      },
+      "writtenOn": "2020-12-06T21:31:02Z",
+      "side": 1,
+      "message": "build failure is quite odd I would not expect doclava to failure on an owners files ... if I had to guess the droiddoc rule might have some poor assumptions about the files living in this dir\nhttps://cs.android.com/android/platform/superproject/+/master:frameworks/base/ApiDocs.bp;l\u003d250?q\u003donline-system-api-sdk-docs\n\n\u003e unknown:0: error: Failed to process frameworks/base/docs/html/reference/images/camera2/OWNERS: Invalid file type. Please move the file to frameworks/base/docs/image_sources/... or docs/downloads/... [119]\n\n\nTest failures seem unrelated as well\n\nhttps://android-build.googleplex.com/builds/pending/P18238091/aosp_crosshatch-userdebug/latest/view/logs/error.log?ref\u003djumpToFull",
+      "revId": "b3ddca1c90120d1364b4e94d84523e98091856d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
