@@ -396,11 +396,14 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
         // This needs to happen after the mApps update above, since removeBypassingUids() depends
         // on mApps to check if the package can bypass VPN.
         for (Map.Entry<String, Set<UidRange>> vpn : mVpnUidRanges.entrySet()) {
-            if (UidRange.containsUid(vpn.getValue(), uid)) {
-                final Set<Integer> changedUids = new HashSet<>();
-                changedUids.add(uid);
-                removeBypassingUids(changedUids, /* vpnAppUid */ -1);
-                updateVpnUids(vpn.getKey(), changedUids, true);
+            for (int user : mUsers) {
+                final int uid1 = UserHandle.getUid(user, uid);
+                if (UidRange.containsUid(vpn.getValue(), uid1)) {
+                    final Set<Integer> changedUids = new HashSet<>();
+                    changedUids.add(uid1);
+                    removeBypassingUids(changedUids, /* vpnAppUid */ -1);
+                    updateVpnUids(vpn.getKey(), changedUids, true);
+                }
             }
         }
         mAllApps.add(UserHandle.getAppId(uid));
@@ -422,11 +425,14 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
         // This needs to happen before the mApps update below, since removeBypassingUids() depends
         // on mApps to check if the package can bypass VPN.
         for (Map.Entry<String, Set<UidRange>> vpn : mVpnUidRanges.entrySet()) {
-            if (UidRange.containsUid(vpn.getValue(), uid)) {
-                final Set<Integer> changedUids = new HashSet<>();
-                changedUids.add(uid);
-                removeBypassingUids(changedUids, /* vpnAppUid */ -1);
-                updateVpnUids(vpn.getKey(), changedUids, false);
+            for (int user : mUsers) {
+                final int uid1 = UserHandle.getUid(user, uid);
+                if (UidRange.containsUid(vpn.getValue(), uid1)) {
+                    final Set<Integer> changedUids = new HashSet<>();
+                    changedUids.add(uid1);
+                    removeBypassingUids(changedUids, /* vpnAppUid */ -1);
+                    updateVpnUids(vpn.getKey(), changedUids, false);
+                }
             }
         }
         // If the package has been removed from all users on the device, clear it form mAllApps.
@@ -581,9 +587,9 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
      * @param vpnAppUid The uid of the VPN app
      */
     private void removeBypassingUids(Set<Integer> uids, int vpnAppUid) {
-        uids.remove(vpnAppUid);
         // Use appId (same as a UID) to get value from mApps.
-        uids.removeIf(uid -> mApps.getOrDefault(UserHandle.getAppId(uid), NETWORK) == SYSTEM);
+        uids.removeIf(uid -> (UserHandle.getAppId(uid) == vpnAppUid)
+                || (mApps.getOrDefault(UserHandle.getAppId(uid), NETWORK) == SYSTEM));
     }
 
     /**
