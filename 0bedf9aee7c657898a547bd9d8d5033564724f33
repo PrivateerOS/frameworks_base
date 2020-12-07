@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a7b42af_801eed50",
+        "filename": "core/java/android/security/keymaster/KeymasterDefs.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2020-12-07T14:43:34Z",
+      "side": 1,
+      "message": "Thanks, will add this error code into keystore in later cl.",
+      "parentUuid": "103bda87_96e130ae",
+      "range": {
+        "startLine": 319,
+        "startChar": 2,
+        "endLine": 320,
+        "endChar": 52
+      },
+      "revId": "0bedf9aee7c657898a547bd9d8d5033564724f33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "46ab6d4e_a0f420ac",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-12-03T22:51:32Z",
       "side": 1,
       "message": "Please document the fact that some secure hardware may not support this feature at all, in which case it will be enforced in software, some secure hardware may support it but only with maxUsageCount \u003d 1, and some secure hardware may support it with larger values of maxUsageCount.  We\u0027ll need a couple of platform feature flags that devs can query to find out what it supports, and this documentation will need to reference them.",
+      "range": {
+        "startLine": 1572,
+        "startChar": 11,
+        "endLine": 1572,
+        "endChar": 74
+      },
+      "revId": "0bedf9aee7c657898a547bd9d8d5033564724f33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8eabedc_be155646",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1572,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2020-12-07T14:43:34Z",
+      "side": 1,
+      "message": "`and some secure hardware may support it with larger values of maxUsageCount.`\nMaybe we should not add this when LUK in KeyMint2 is not implemented now?\n\n`We\u0027ll need a couple of platform feature flags that devs can query to find out what it supports, and this documentation will need to reference them.`\nWe will probably only implement SUK in KeyMint1 due to the limited time. So even if the secure hardware (with RPMB) supports this feature, the new key will be enforced in software when the limited size of the trusted storage is exhausted. How about use something like Tag::ROLLBACK_RESISTANT in keymint to indicates whether or not this can be enforced in hardware, and expose a new API in KeyInfo to get this information?",
+      "parentUuid": "46ab6d4e_a0f420ac",
       "range": {
         "startLine": 1572,
         "startChar": 11,
