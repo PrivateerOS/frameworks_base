@@ -22,6 +22,30 @@
       },
       "revId": "9aec03e1a7b9efa363d78a103b11d265a831efe8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "26b274f4_6fadc2ab",
+        "filename": "media/java/android/media/tv/TvRecordingClient.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1787495
+      },
+      "writtenOn": "2020-12-07T03:55:16Z",
+      "side": 1,
+      "message": "Regarding tuning before onRecordingStopped, we don\u0027t change anything for that.\n\nAm I misunderstanding something ?",
+      "parentUuid": "dca24048_2c585b4e",
+      "range": {
+        "startLine": 53,
+        "startChar": 1,
+        "endLine": 53,
+        "endChar": 41
+      },
+      "revId": "9aec03e1a7b9efa363d78a103b11d265a831efe8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
