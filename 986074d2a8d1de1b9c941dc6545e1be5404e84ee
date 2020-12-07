@@ -70,6 +70,24 @@
       "parentUuid": "5b0596e4_32223ceb",
       "revId": "986074d2a8d1de1b9c941dc6545e1be5404e84ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f01abea_08e92709",
+        "filename": "media/java/android/media/tv/TvRecordingClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2020-12-07T18:16:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "18349c3f_2cbafe16",
+      "revId": "986074d2a8d1de1b9c941dc6545e1be5404e84ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

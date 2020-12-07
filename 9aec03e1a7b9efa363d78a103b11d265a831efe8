@@ -46,6 +46,30 @@
       },
       "revId": "9aec03e1a7b9efa363d78a103b11d265a831efe8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ed425bf_79e23378",
+        "filename": "media/java/android/media/tv/TvRecordingClient.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2020-12-07T18:16:05Z",
+      "side": 1,
+      "message": "Before this CL.  Tuning can happen before onRecordingStopped.\nAfter this CL, Tuning can\u0027t happen before onRecordingStopped.\nIt change existing behavior and may reduce tuning performance.",
+      "parentUuid": "26b274f4_6fadc2ab",
+      "range": {
+        "startLine": 53,
+        "startChar": 1,
+        "endLine": 53,
+        "endChar": 41
+      },
+      "revId": "9aec03e1a7b9efa363d78a103b11d265a831efe8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
