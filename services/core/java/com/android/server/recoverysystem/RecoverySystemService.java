@@ -30,6 +30,7 @@ import android.os.RemoteException;
 import android.os.ResultReceiver;
 import android.os.ShellCallback;
 import android.os.SystemProperties;
+import android.provider.DeviceConfig;
 import android.util.Slog;
 
 import com.android.internal.annotations.VisibleForTesting;
@@ -289,6 +290,10 @@ public class RecoverySystemService extends IRecoverySystem.Stub implements Reboo
     @Override // Binder call
     public boolean requestLskf(String updateToken, IntentSender intentSender) {
         mContext.enforceCallingOrSelfPermission(android.Manifest.permission.RECOVERY, null);
+
+        boolean enabled = DeviceConfig.getBoolean(DeviceConfig.NAMESPACE_RESUME_ON_REBOOT,
+                "server_based_ror_enabled", false);
+        Slog.e(TAG, "server based ror enabled: " + enabled);
 
         if (updateToken == null) {
             return false;
