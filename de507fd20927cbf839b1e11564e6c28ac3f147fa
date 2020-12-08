@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d1879af5_a788fcf7",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1738,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-08T10:15:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc674e2e_1ea9c8c5",
+      "range": {
+        "startLine": 1738,
+        "startChar": 8,
+        "endLine": 1738,
+        "endChar": 11
+      },
+      "revId": "de507fd20927cbf839b1e11564e6c28ac3f147fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "17a5700e_c0a11660",
@@ -49,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7bf59043_3caaeadc",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1173,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-08T10:15:56Z",
+      "side": 1,
+      "message": "updated to new annoation to support equals(). We do not need this method now.",
+      "parentUuid": "17a5700e_c0a11660",
+      "range": {
+        "startLine": 1173,
+        "startChar": 20,
+        "endLine": 1173,
+        "endChar": 41
+      },
+      "revId": "de507fd20927cbf839b1e11564e6c28ac3f147fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4e11cc44_bd919e0d",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 6
@@ -60,6 +108,30 @@
       "writtenOn": "2020-12-01T10:44:27Z",
       "side": 1,
       "message": "Since it\u0027s a test, this would be simpler:\nreturn ranges.stream().map(r -\u003e new UidRangeParcel(r.start, r.end)).toArray(UidRangeParcel[]::new);",
+      "range": {
+        "startLine": 1184,
+        "startChar": 29,
+        "endLine": 1184,
+        "endChar": 52
+      },
+      "revId": "de507fd20927cbf839b1e11564e6c28ac3f147fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c12f1af_303603c0",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1184,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-08T10:15:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4e11cc44_bd919e0d",
       "range": {
         "startLine": 1184,
         "startChar": 29,
