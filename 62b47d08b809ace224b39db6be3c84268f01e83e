@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fca85315_e3b4e23e",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8200,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-08T22:46:39Z",
+      "side": 1,
+      "message": "I don\u0027t think multilayer requests make sense for connectivity diagnostics. If they did, then what you wrote is probably best, but I think it\u0027s simply better to reject conndiags requests with multilayer requests ; the requests in conndiags specify what networks about which you want to know when their validation status changes, and it would be pretty confusing for these networks to change when the NRI starts being satisfied by some other layer.\n\nInstead, I suggest we reject multilayered requests in conndiags by throwing an exception at registration time (around l.8386) and here just use .get(0) with a comment explaining conndiags does not support multilayered requests and that they are rejected at registration time.",
+      "range": {
+        "startLine": 8199,
+        "startChar": 0,
+        "endLine": 8200,
+        "endChar": 62
+      },
+      "revId": "62b47d08b809ace224b39db6be3c84268f01e83e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
