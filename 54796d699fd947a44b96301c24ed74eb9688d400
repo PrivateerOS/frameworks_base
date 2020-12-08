@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73654776_7133d7f8",
+        "filename": "core/java/android/net/NetworkAgent.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 773,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-08T05:42:26Z",
+      "side": 1,
+      "message": "Ouch no. null and empty array have different meanings for underlying networks. (specifically, null means \"follow the default network\")",
+      "range": {
+        "startLine": 772,
+        "startChar": 51,
+        "endLine": 773,
+        "endChar": 61
+      },
+      "revId": "54796d699fd947a44b96301c24ed74eb9688d400",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c2f6557_96a3fa5f",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-08T05:42:26Z",
+      "side": 1,
+      "message": "There is no point in doing this in a purely internal function where the only caller already did this. But as I pointed out in NAI.java, we need to keep the distinction.",
+      "range": {
+        "startLine": 566,
+        "startChar": 12,
+        "endLine": 567,
+        "endChar": 73
+      },
+      "revId": "54796d699fd947a44b96301c24ed74eb9688d400",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

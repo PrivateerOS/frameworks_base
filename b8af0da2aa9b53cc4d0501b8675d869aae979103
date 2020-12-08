@@ -65,6 +65,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1af460fd_cfbf82b9",
+        "filename": "core/java/android/net/NetworkAgent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-08T05:42:26Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "cc1fcf62_a080cc4c",
+      "range": {
+        "startLine": 447,
+        "startChar": 21,
+        "endLine": 447,
+        "endChar": 42
+      },
+      "revId": "b8af0da2aa9b53cc4d0501b8675d869aae979103",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "55566f23_2db7f6e9",
