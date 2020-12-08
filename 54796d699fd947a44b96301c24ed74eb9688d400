@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab1077b5_c9f87068",
+        "filename": "core/java/android/net/NetworkAgent.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 773,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-08T10:19:44Z",
+      "side": 1,
+      "message": "Lol I need to learn to read. Somehow I thought this was if null then empty list. Please ignore this",
+      "parentUuid": "60be142e_49448712",
+      "range": {
+        "startLine": 772,
+        "startChar": 51,
+        "endLine": 773,
+        "endChar": 61
+      },
+      "revId": "54796d699fd947a44b96301c24ed74eb9688d400",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6c2f6557_96a3fa5f",
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "I actually need to have an ArrayList and not a List for putParcelableArrayList, so need a copy here; another alternative would be to use an array in the AIDL and work with arrays maybe ?",
       "parentUuid": "6c2f6557_96a3fa5f",
+      "range": {
+        "startLine": 566,
+        "startChar": 12,
+        "endLine": 567,
+        "endChar": 73
+      },
+      "revId": "54796d699fd947a44b96301c24ed74eb9688d400",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21497fc7_8dede609",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-08T10:19:44Z",
+      "side": 1,
+      "message": "Likewise I read this wrong.\n\nThat being said one optimization you could do is\n\n  if (networks instanceOf ArrayList) args.putParcelableArrayList((ArrayList)networks);\n  else args.putParcelableArrayList(networks \u003d\u003d null ? null : new ArrayList\u003c\u003e(networks));\n\nOr, you could mandate ArrayList in the signature",
+      "parentUuid": "03f39250_7904efb5",
       "range": {
         "startLine": 566,
         "startChar": 12,
