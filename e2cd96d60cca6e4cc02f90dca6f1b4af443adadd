@@ -33,6 +33,121 @@
       "message": "Ping.",
       "revId": "e2cd96d60cca6e4cc02f90dca6f1b4af443adadd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7031c022_2cd100ec",
+        "filename": "telephony/java/android/telephony/CellSignalStrengthLte.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 444,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-12-08T23:55:56Z",
+      "side": 1,
+      "message": "Add reference to where this comes from (probably 3GPP spec of some kind).",
+      "range": {
+        "startLine": 444,
+        "startChar": 8,
+        "endLine": 444,
+        "endChar": 52
+      },
+      "revId": "e2cd96d60cca6e4cc02f90dca6f1b4af443adadd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2464260_18abff10",
+        "filename": "telephony/java/android/telephony/CellSignalStrengthNr.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-12-08T23:55:56Z",
+      "side": 1,
+      "message": "Not needed; use intrange.  \nAlso needs an @return annotation.",
+      "range": {
+        "startLine": 297,
+        "startChar": 5,
+        "endLine": 297,
+        "endChar": 20
+      },
+      "revId": "e2cd96d60cca6e4cc02f90dca6f1b4af443adadd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6dc30941_5d3df077",
+        "filename": "telephony/java/android/telephony/CellSignalStrengthNr.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-12-08T23:55:56Z",
+      "side": 1,
+      "message": "Add @IntRange(from \u003d 1, to \u003d 3)",
+      "range": {
+        "startLine": 299,
+        "startChar": 11,
+        "endLine": 299,
+        "endChar": 13
+      },
+      "revId": "e2cd96d60cca6e4cc02f90dca6f1b4af443adadd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4e9615e_5c3bba6d",
+        "filename": "telephony/java/android/telephony/CellSignalStrengthNr.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-12-08T23:55:56Z",
+      "side": 1,
+      "message": "Not needed if using intrange.\n\nAlso needs an @return annotation.",
+      "range": {
+        "startLine": 312,
+        "startChar": 5,
+        "endLine": 312,
+        "endChar": 34
+      },
+      "revId": "e2cd96d60cca6e4cc02f90dca6f1b4af443adadd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c908ef5c_79b0d6b0",
+        "filename": "telephony/java/android/telephony/CellSignalStrengthNr.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-12-08T23:55:56Z",
+      "side": 1,
+      "message": "Add @IntRange(from \u003d 0, to \u003d 15)",
+      "range": {
+        "startLine": 314,
+        "startChar": 4,
+        "endLine": 314,
+        "endChar": 10
+      },
+      "revId": "e2cd96d60cca6e4cc02f90dca6f1b4af443adadd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
