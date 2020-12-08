@@ -26,6 +26,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "be8c6362_b151495b",
+        "filename": "core/java/android/security/ConfirmationPrompt.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1678423
+      },
+      "writtenOn": "2020-12-08T01:09:43Z",
+      "side": 1,
+      "message": "Shouldn\u0027t we call getService() method in AndroidProtectedConfirmation, after making it public (and its constructor private)? Otherwise, it seems to me that mProtectedConfirmation will be null here.",
+      "range": {
+        "startLine": 101,
+        "startChar": 37,
+        "endLine": 101,
+        "endChar": 71
+      },
+      "revId": "922bf166ec0c9b01b6bd432163878815a2eca200",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4054dd19_1f14f1ec",
         "filename": "keystore/java/android/security/AndroidProtectedConfirmation.java",
         "patchSetId": 2
