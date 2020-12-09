@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6628040a_572beb80",
+        "filename": "tests/net/java/com/android/server/connectivity/MultipathPolicyTrackerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-09T11:59:27Z",
+      "side": 1,
+      "message": "Suggest the following wording :\n\n // Since mUserAllContext is the context for UserHandle.ALL, it should return the ID of\n // UserHandle.ALL when queried for a user Id.",
+      "range": {
+        "startLine": 133,
+        "startChar": 8,
+        "endLine": 133,
+        "endChar": 99
+      },
+      "revId": "84a5d0d52de2068725aa1c6b18212edfca7bb4b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
