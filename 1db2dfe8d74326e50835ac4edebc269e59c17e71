@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2650273c_4f34ab90",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 6605,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-09T05:51:23Z",
+      "side": 1,
+      "message": "Thanks for the info. Rollback to previous design.",
+      "parentUuid": "b4ef63eb_67e6b39b",
+      "range": {
+        "startLine": 6605,
+        "startChar": 21,
+        "endLine": 6605,
+        "endChar": 30
+      },
+      "revId": "1db2dfe8d74326e50835ac4edebc269e59c17e71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2cee591d_aabbcf66",
@@ -49,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5f7670a1_9ccf2ae4",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1591,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-09T05:51:23Z",
+      "side": 1,
+      "message": "I think it will need another change to update this. createUserAndRestrictedProfilesRanges will also use to generate the uidRange array for uid in NetworkCapabilities. (Also, others references are still in Vpn.java) That\u0027s a little far from the initial idea for this commit. I will prefer to update it in another patch if that\u0027s ok for you.",
+      "parentUuid": "2cee591d_aabbcf66",
+      "range": {
+        "startLine": 1591,
+        "startChar": 22,
+        "endLine": 1591,
+        "endChar": 30
+      },
+      "revId": "1db2dfe8d74326e50835ac4edebc269e59c17e71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "dd34a616_f4260e04",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 9
@@ -60,6 +108,30 @@
       "writtenOn": "2020-12-09T03:28:38Z",
       "side": 1,
       "message": "To keep previous behavior, should this be \"else if (range.start !\u003d 0)\" (or use nested ifs) ?\n\nThe previous code would remove all ranges where start \u003d\u003d 0",
+      "range": {
+        "startLine": 1603,
+        "startChar": 18,
+        "endLine": 1603,
+        "endChar": 22
+      },
+      "revId": "1db2dfe8d74326e50835ac4edebc269e59c17e71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d486502_4a794e4b",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1603,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-09T05:51:23Z",
+      "side": 1,
+      "message": "yes, it is. Thanks for pointing this out.",
+      "parentUuid": "dd34a616_f4260e04",
       "range": {
         "startLine": 1603,
         "startChar": 18,
