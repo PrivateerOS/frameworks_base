@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9155aca_c8bc6078",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-12-09T14:13:02Z",
+      "side": 1,
+      "message": "Expose TcpRepairwindow as module-lib API is fine. Just provide alternative way here: if CS module has its own JNI, we can move this(TcpRepairwindow and its JNI code) into CS module because the only usage is TcpKeepaliveController(in CS module).",
+      "revId": "81bbd3c1db4ae22fb99c66db61cd36b5ee969201",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
