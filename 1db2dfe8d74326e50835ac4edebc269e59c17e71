@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4ef63eb_67e6b39b",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 6605,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-09T03:28:38Z",
+      "side": 1,
+      "message": "Streams are generally discouraged in framework (non-test) code:\nhttps://groups.google.com/a/google.com/g/android-chatty-eng/c/JMlZzm__iFs/m/aE2kN3f7BwAJ",
+      "range": {
+        "startLine": 6605,
+        "startChar": 21,
+        "endLine": 6605,
+        "endChar": 30
+      },
+      "revId": "1db2dfe8d74326e50835ac4edebc269e59c17e71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2cee591d_aabbcf66",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1591,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-09T03:28:38Z",
+      "side": 1,
+      "message": "We\u0027ll need to figure out a way to handle this, especially considering that it depends on NetworkCapabilities.getUids, which would be in the module but possibly not Vpn...\n\nIf that means UidRange needs to be an API it would affect other refactorings.",
+      "range": {
+        "startLine": 1591,
+        "startChar": 22,
+        "endLine": 1591,
+        "endChar": 30
+      },
+      "revId": "1db2dfe8d74326e50835ac4edebc269e59c17e71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd34a616_f4260e04",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1603,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-09T03:28:38Z",
+      "side": 1,
+      "message": "To keep previous behavior, should this be \"else if (range.start !\u003d 0)\" (or use nested ifs) ?\n\nThe previous code would remove all ranges where start \u003d\u003d 0",
+      "range": {
+        "startLine": 1603,
+        "startChar": 18,
+        "endLine": 1603,
+        "endChar": 22
+      },
+      "revId": "1db2dfe8d74326e50835ac4edebc269e59c17e71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

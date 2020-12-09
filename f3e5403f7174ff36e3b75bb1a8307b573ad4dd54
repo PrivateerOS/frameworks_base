@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c665983c_49f277b9",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1635,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-09T03:28:38Z",
+      "side": 0,
+      "message": "Nit: why change this ? In theory the new code creates a 0-size array, then a collection-sized array right ?",
+      "range": {
+        "startLine": 1635,
+        "startChar": 67,
+        "endLine": 1635,
+        "endChar": 80
+      },
+      "revId": "f3e5403f7174ff36e3b75bb1a8307b573ad4dd54",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
