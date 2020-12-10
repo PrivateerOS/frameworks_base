@@ -22,6 +22,30 @@
       },
       "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21fa052f_26524948",
+        "filename": "core/java/android/os/RecoverySystem.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 1293,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-10T19:25:11Z",
+      "side": 1,
+      "message": "I was thinking of using package name, wdyt? I can put that in the javadoc.",
+      "parentUuid": "81118585_79a1c94e",
+      "range": {
+        "startLine": 1293,
+        "startChar": 0,
+        "endLine": 1293,
+        "endChar": 90
+      },
+      "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
