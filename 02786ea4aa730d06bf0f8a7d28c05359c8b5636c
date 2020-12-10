@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60213f49_716a5caa",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-10T04:27:12Z",
+      "side": 1,
+      "message": "Duplicate with the assertion above ? This just re-verifies the same call as before",
+      "range": {
+        "startLine": 365,
+        "startChar": 0,
+        "endLine": 368,
+        "endChar": 12
+      },
+      "revId": "02786ea4aa730d06bf0f8a7d28c05359c8b5636c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
