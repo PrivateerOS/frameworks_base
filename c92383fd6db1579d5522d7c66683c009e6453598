@@ -16,6 +16,23 @@
       "message": "Solve merge conflict",
       "revId": "c92383fd6db1579d5522d7c66683c009e6453598",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f413af95_15e92721",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-12-10T14:35:44Z",
+      "side": 1,
+      "message": "Carrying forward previous CR+2 due to no delta between PS11-12.",
+      "revId": "c92383fd6db1579d5522d7c66683c009e6453598",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
