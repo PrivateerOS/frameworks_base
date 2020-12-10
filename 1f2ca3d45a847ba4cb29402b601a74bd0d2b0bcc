@@ -46,6 +46,75 @@
       },
       "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74b2a392_98f1b461",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1286860
+      },
+      "writtenOn": "2020-12-10T19:53:20Z",
+      "side": 1,
+      "message": "Can you just use a enum if there is no future plan to extend these results to contain more fields or just int constants if enums are not recommended.",
+      "range": {
+        "startLine": 88,
+        "startChar": 25,
+        "endLine": 88,
+        "endChar": 52
+      },
+      "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "41e3f8e5_1052fbdd",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1286860
+      },
+      "writtenOn": "2020-12-10T19:53:20Z",
+      "side": 1,
+      "message": "Why do you need this check ? Are you foreseeing this happen even if the code works correctly ?",
+      "range": {
+        "startLine": 355,
+        "startChar": 12,
+        "endLine": 361,
+        "endChar": 13
+      },
+      "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3198743_bd997783",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 393,
+      "author": {
+        "id": 1286860
+      },
+      "writtenOn": "2020-12-10T19:53:20Z",
+      "side": 1,
+      "message": "Rename the function since it\u0027s doing three things:\n1. get the intent senders\n2. Remove the entry from pending list\n3. add entry to the prepared list\n\ninstead of simple getter ?\n\nAnd 3 should probably happen after sendPreparedForRebootIntentIfNeeded is done.",
+      "range": {
+        "startLine": 393,
+        "startChar": 44,
+        "endLine": 393,
+        "endChar": 79
+      },
+      "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
