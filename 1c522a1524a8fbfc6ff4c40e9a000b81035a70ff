@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46bb8f92_442c033d",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1429,
+      "author": {
+        "id": 1220282
+      },
+      "writtenOn": "2020-12-10T21:14:53Z",
+      "side": 0,
+      "message": "Still won\u0027t work here..",
+      "range": {
+        "startLine": 1429,
+        "startChar": 17,
+        "endLine": 1429,
+        "endChar": 24
+      },
+      "revId": "1c522a1524a8fbfc6ff4c40e9a000b81035a70ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
