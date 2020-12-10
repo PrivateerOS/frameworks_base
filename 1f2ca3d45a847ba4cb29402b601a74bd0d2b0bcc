@@ -73,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1db7495f_d0f8b75e",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-10T19:58:33Z",
+      "side": 1,
+      "message": "Did one try in patchset 2. But we basically need 4 different types in the enum. Can you check if ps2 meets your expection?",
+      "parentUuid": "74b2a392_98f1b461",
+      "range": {
+        "startLine": 88,
+        "startChar": 25,
+        "endLine": 88,
+        "endChar": 52
+      },
+      "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "41e3f8e5_1052fbdd",
         "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
         "patchSetId": 11
@@ -84,6 +108,30 @@
       "writtenOn": "2020-12-10T19:53:20Z",
       "side": 1,
       "message": "Why do you need this check ? Are you foreseeing this happen even if the code works correctly ?",
+      "range": {
+        "startLine": 355,
+        "startChar": 12,
+        "endLine": 361,
+        "endChar": 13
+      },
+      "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba130b8a_a89e2196",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-10T19:58:33Z",
+      "side": 1,
+      "message": "nope, just for safety",
+      "parentUuid": "41e3f8e5_1052fbdd",
       "range": {
         "startLine": 355,
         "startChar": 12,
