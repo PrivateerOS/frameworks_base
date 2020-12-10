@@ -22,6 +22,30 @@
       },
       "revId": "1c522a1524a8fbfc6ff4c40e9a000b81035a70ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1246cf7f_41d87f47",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1429,
+      "author": {
+        "id": 1220282
+      },
+      "writtenOn": "2020-12-10T21:18:14Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "46bb8f92_442c033d",
+      "range": {
+        "startLine": 1429,
+        "startChar": 17,
+        "endLine": 1429,
+        "endChar": 24
+      },
+      "revId": "1c522a1524a8fbfc6ff4c40e9a000b81035a70ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
