@@ -22,6 +22,30 @@
       },
       "revId": "7cd9363cb6a34231c6b0b1d231972fd1baa37339",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "751d414a_830566d9",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1429,
+      "author": {
+        "id": 1220282
+      },
+      "writtenOn": "2020-12-10T22:00:40Z",
+      "side": 1,
+      "message": "Probably just HFP here.\n\nAll other profiles use BluetoothProfileConnector.",
+      "parentUuid": "9f84de3e_28f97c80",
+      "range": {
+        "startLine": 1429,
+        "startChar": 0,
+        "endLine": 1429,
+        "endChar": 53
+      },
+      "revId": "7cd9363cb6a34231c6b0b1d231972fd1baa37339",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
