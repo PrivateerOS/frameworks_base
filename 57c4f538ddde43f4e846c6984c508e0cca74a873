@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6951ed64_26a1e052",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-12-10T03:46:28Z",
+      "side": 1,
+      "message": "Looks good to me but please fix Aaron\u0027s comment. 😊",
+      "revId": "57c4f538ddde43f4e846c6984c508e0cca74a873",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
