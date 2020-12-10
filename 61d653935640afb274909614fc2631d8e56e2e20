@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "40352878_ea1a0f57",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-12-10T07:10:23Z",
+      "side": 1,
+      "message": "Yeah, you\u0027re right!\nAnd I really need to dump connectivity for testing this change.\nWill update later. 😊",
+      "parentUuid": "4d64794a_2de640b7",
+      "range": {
+        "startLine": 14,
+        "startChar": 12,
+        "endLine": 14,
+        "endChar": 30
+      },
+      "revId": "61d653935640afb274909614fc2631d8e56e2e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a7134654_65a27f82",
@@ -61,6 +85,30 @@
       "writtenOn": "2020-12-10T07:04:02Z",
       "side": 1,
       "message": "Missing ! logical operator.",
+      "range": {
+        "startLine": 2541,
+        "startChar": 12,
+        "endLine": 2541,
+        "endChar": 50
+      },
+      "revId": "61d653935640afb274909614fc2631d8e56e2e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "830952ec_4478aa16",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2541,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-12-10T07:10:23Z",
+      "side": 1,
+      "message": "Thanks for finding this!\nI\u0027ll update it later.",
+      "parentUuid": "a7134654_65a27f82",
       "range": {
         "startLine": 2541,
         "startChar": 12,
