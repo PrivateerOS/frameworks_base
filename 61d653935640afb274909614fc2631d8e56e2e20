@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4d64794a_2de640b7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-12-10T07:05:54Z",
+      "side": 1,
+      "message": "typo *cover",
+      "parentUuid": "0796e70f_780e01f4",
+      "range": {
+        "startLine": 14,
+        "startChar": 12,
+        "endLine": 14,
+        "endChar": 30
+      },
+      "revId": "61d653935640afb274909614fc2631d8e56e2e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a7134654_65a27f82",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
