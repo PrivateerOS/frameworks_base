@@ -16,6 +16,23 @@
       "message": "Adding Siarhei for owner\u0027s review.",
       "revId": "bc245a2a519e33d5b7907be7e1bd60f24a800a7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4f0163c_90c4a9d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2020-12-11T17:32:39Z",
+      "side": 1,
+      "message": "Hey Max,\n\nCould you please add a CTS test for this? There are instructions in https://source.corp.google.com/android/cts/tests/tests/hardware/src/android/hardware/input/cts/tests/",
+      "revId": "bc245a2a519e33d5b7907be7e1bd60f24a800a7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
