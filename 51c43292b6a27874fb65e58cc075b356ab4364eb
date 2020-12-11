@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "956d4407_9da836a2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146013
+      },
+      "writtenOn": "2020-12-11T17:11:41Z",
+      "side": 1,
+      "message": "Continuously failing tests are auto tests that seem to have nothing to do with this CL.",
+      "revId": "51c43292b6a27874fb65e58cc075b356ab4364eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
