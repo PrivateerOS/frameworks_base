@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "07b8c7a9_17935a44",
+        "filename": "core/java/android/os/RecoverySystem.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 1293,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-11T00:57:42Z",
+      "side": 1,
+      "message": "on a 2nd thought, I will put the doc in the API cl.",
+      "parentUuid": "21fa052f_26524948",
+      "range": {
+        "startLine": 1293,
+        "startChar": 0,
+        "endLine": 1293,
+        "endChar": 90
+      },
+      "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "74b2a392_98f1b461",
         "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
         "patchSetId": 11
@@ -109,6 +133,30 @@
       "side": 1,
       "message": "LGTM.",
       "parentUuid": "1db7495f_d0f8b75e",
+      "range": {
+        "startLine": 88,
+        "startChar": 25,
+        "endLine": 88,
+        "endChar": 52
+      },
+      "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e10800d_d4f4e185",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-11T00:57:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "85b1ca60_92e462ff",
       "range": {
         "startLine": 88,
         "startChar": 25,
@@ -190,6 +238,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e19c320a_5db0b6e3",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-11T00:57:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1f161e3e_005075c8",
+      "range": {
+        "startLine": 355,
+        "startChar": 12,
+        "endLine": 361,
+        "endChar": 13
+      },
+      "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d3198743_bd997783",
@@ -203,6 +275,30 @@
       "writtenOn": "2020-12-10T19:53:20Z",
       "side": 1,
       "message": "Rename the function since it\u0027s doing three things:\n1. get the intent senders\n2. Remove the entry from pending list\n3. add entry to the prepared list\n\ninstead of simple getter ?\n\nAnd 3 should probably happen after sendPreparedForRebootIntentIfNeeded is done.",
+      "range": {
+        "startLine": 393,
+        "startChar": 44,
+        "endLine": 393,
+        "endChar": 79
+      },
+      "revId": "1f2ca3d45a847ba4cb29402b601a74bd0d2b0bcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d324d1f_ff44f99a",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 393,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-11T00:57:42Z",
+      "side": 1,
+      "message": "Done. I put the sendintent into the synchronized block if it doesn\u0027t take long. Probably won\u0027t make a difference though. If the caller doesn\u0027t receive it; the caller can prepare ror again and succeed.",
+      "parentUuid": "d3198743_bd997783",
       "range": {
         "startLine": 393,
         "startChar": 44,
