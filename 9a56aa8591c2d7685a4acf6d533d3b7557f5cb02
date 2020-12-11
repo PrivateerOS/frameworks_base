@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9cfc2ed6_63494722",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-11T09:53:05Z",
+      "side": 1,
+      "message": "Done the next change",
+      "parentUuid": "c89708a1_3ce2707c",
+      "range": {
+        "startLine": 105,
+        "startChar": 27,
+        "endLine": 105,
+        "endChar": 43
+      },
+      "revId": "9a56aa8591c2d7685a4acf6d533d3b7557f5cb02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ec37a923_2c11fba6",
@@ -49,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fb0c5f95_60bcd865",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-11T09:53:05Z",
+      "side": 1,
+      "message": "This is pre-existing, so I\u0027d prefer to keep it; at least it gives a slightly better error message.",
+      "parentUuid": "ec37a923_2c11fba6",
+      "range": {
+        "startLine": 183,
+        "startChar": 12,
+        "endLine": 183,
+        "endChar": 46
+      },
+      "revId": "9a56aa8591c2d7685a4acf6d533d3b7557f5cb02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b2df075a_bd86c6e0",
         "filename": "core/java/android/net/EthernetManager.java",
         "patchSetId": 1
@@ -60,6 +108,30 @@
       "writtenOn": "2020-12-10T12:43:18Z",
       "side": 1,
       "message": "Nit: do you want to have the same annnotation?(@NonNull) since you touch it?",
+      "range": {
+        "startLine": 218,
+        "startChar": 31,
+        "endLine": 218,
+        "endChar": 32
+      },
+      "revId": "9a56aa8591c2d7685a4acf6d533d3b7557f5cb02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91541d5f_ae7eeb27",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-11T09:53:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b2df075a_bd86c6e0",
       "range": {
         "startLine": 218,
         "startChar": 31,
