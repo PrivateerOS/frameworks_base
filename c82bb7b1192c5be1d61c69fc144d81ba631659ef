@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f847c55_62fe8da9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-11T07:42:42Z",
+      "side": 1,
+      "message": "Please clarify the comments. The comment about the constant being of the wrong namespace is kind of a bigger problem in a sense, but also the current code does this so... ¯\\_(ツ)_/¯",
+      "revId": "c82bb7b1192c5be1d61c69fc144d81ba631659ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80e04ccc_5b7a0826",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-11T07:42:42Z",
+      "side": 1,
+      "message": "@param isActive indicates if the mobile radio is powered.",
+      "range": {
+        "startLine": 384,
+        "startChar": 7,
+        "endLine": 384,
+        "endChar": 100
+      },
+      "revId": "c82bb7b1192c5be1d61c69fc144d81ba631659ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fab99c51_7b897e18",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-11T07:42:42Z",
+      "side": 1,
+      "message": "I find this a bit difficult to grasp. When the mobile radio is powered on, there can be a UID responsible for that, sure. But :\n• Can isActive be true and uid be -1 at the same time ? If so, what does that mean ?\n• What is the meaning of uid when isActive is false ?\n\nPlease clarify the comments.",
+      "range": {
+        "startLine": 385,
+        "startChar": 5,
+        "endLine": 386,
+        "endChar": 35
+      },
+      "revId": "c82bb7b1192c5be1d61c69fc144d81ba631659ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa682c6b_8cfe9d7c",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-11T07:42:42Z",
+      "side": 1,
+      "message": "This returns a telephony constant, are you sure it makes sense for a wifi power state ?",
+      "range": {
+        "startLine": 410,
+        "startChar": 50,
+        "endLine": 410,
+        "endChar": 63
+      },
+      "revId": "c82bb7b1192c5be1d61c69fc144d81ba631659ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
