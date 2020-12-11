@@ -463,6 +463,9 @@ public final class Parcel {
                 }
             }
         }
+
+        // destroy native objects in a deterministic fashion
+        destroy();
     }
 
     /**
