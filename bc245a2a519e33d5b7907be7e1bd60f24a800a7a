@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "493a954f_402b44ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1524317
+      },
+      "writtenOn": "2020-12-11T12:54:22Z",
+      "side": 1,
+      "message": "Adding Siarhei for owner\u0027s review.",
+      "revId": "bc245a2a519e33d5b7907be7e1bd60f24a800a7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
