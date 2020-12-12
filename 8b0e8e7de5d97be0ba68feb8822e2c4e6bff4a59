@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ba6576c_707eac3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1650665
+      },
+      "writtenOn": "2020-12-12T03:08:13Z",
+      "side": 1,
+      "message": "Adding code owners as reviewers",
+      "revId": "8b0e8e7de5d97be0ba68feb8822e2c4e6bff4a59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
