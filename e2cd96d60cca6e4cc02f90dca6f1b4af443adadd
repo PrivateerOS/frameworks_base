@@ -52,6 +52,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "202df0cb_9faeadc0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1612418
+      },
+      "writtenOn": "2020-12-14T17:56:01Z",
+      "side": 1,
+      "message": "CTS tests added. Thanks for the reminder.",
+      "parentUuid": "33d57a01_c8dcea92",
+      "revId": "e2cd96d60cca6e4cc02f90dca6f1b4af443adadd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7031c022_2cd100ec",
