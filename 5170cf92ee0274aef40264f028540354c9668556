@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8beecdb_f3ab2575",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-14T14:28:33Z",
+      "side": 1,
+      "message": "Nit: ListenerInfo? That would be consistent with what we have elsewhere (NetworkRequestInfo, NetworkAgentInfo, etc.). It would also be useful in case we find in the future that this class would benefit from more members.",
+      "range": {
+        "startLine": 48,
+        "startChar": 28,
+        "endLine": 48,
+        "endChar": 44
+      },
+      "revId": "5170cf92ee0274aef40264f028540354c9668556",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24e3fdf3_d71caefb",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-14T14:28:33Z",
+      "side": 1,
+      "message": "... it would also make this clearer:\n\n    for (ListenerInfo li : mListeners) {\n        li.executor.execute(() -\u003e\n                li.listener.onAvailabilityChanged(...);",
+      "range": {
+        "startLine": 54,
+        "startChar": 46,
+        "endLine": 55,
+        "endChar": 56
+      },
+      "revId": "5170cf92ee0274aef40264f028540354c9668556",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b125a8a_04111ec8",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-14T14:28:33Z",
+      "side": 1,
+      "message": "I wonder if this is going to be too high-latency? When it was introduced in Ie2f11061cebde5f018d7383b3a910fbbd11d5e11 the commit messasge said:\n\n- Background: part of the framework for all processes, for\nwork that is purely background (no timing constraint). For a callback such as this I think there is some sort of reasonable expectation that it be delivered in a timely fashion.\n\nMaybe this is fine for now. Or you could look at some of the other changes in that CL to see what operations went to what threads. You might decide that, say, IOThread is better.\n\nHow about just using a dedicated thread? If the thread is only started when an app creates an EthernetManager, then most apps might never start it.",
+      "range": {
+        "startLine": 159,
+        "startChar": 30,
+        "endLine": 159,
+        "endChar": 46
+      },
+      "revId": "5170cf92ee0274aef40264f028540354c9668556",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09abd872_c0142285",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-14T14:28:33Z",
+      "side": 1,
+      "message": "Generally NPE is used in these cases.",
+      "range": {
+        "startLine": 172,
+        "startChar": 22,
+        "endLine": 172,
+        "endChar": 46
+      },
+      "revId": "5170cf92ee0274aef40264f028540354c9668556",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
