@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecda749d_ab0836a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-14T04:08:22Z",
+      "side": 1,
+      "message": "I\u0027d prefer to keep this simple and just replace the ",
+      "revId": "9270638995a7697732110af884e7ea7327046b22",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f4a13f5_d142eecd",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-14T04:08:22Z",
+      "side": 1,
+      "message": "This is not a common pattern. There are a handful of things that take Looper but I don\u0027t think that\u0027s encouraged these days. Usually API guidelines say that listener/callback registration should take an Executor.\n\nI know this isn\u0027t a public or system API, but if we\u0027re changing this method... is there a reason we can\u0027t use Executor here?\n\nEven simpler - can\u0027t we just replace ConnectivityThread with a static singleton thread that processes events internally? Best for performance would be if we make that thread exist only when a process adds the first listener. But even if we just create it when an app creates an EthernetManager, that\u0027s fine.",
+      "range": {
+        "startLine": 182,
+        "startChar": 55,
+        "endLine": 182,
+        "endChar": 78
+      },
+      "revId": "9270638995a7697732110af884e7ea7327046b22",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd097807_05473527",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-14T04:08:22Z",
+      "side": 1,
+      "message": "Is it wise to depend on the equals() method of a user-supplied object? Can we just use \"\u003d\u003d\" here?",
+      "range": {
+        "startLine": 223,
+        "startChar": 37,
+        "endLine": 223,
+        "endChar": 51
+      },
+      "revId": "9270638995a7697732110af884e7ea7327046b22",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
