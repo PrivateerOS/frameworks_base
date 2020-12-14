@@ -39,6 +39,30 @@
       },
       "revId": "8b0e8e7de5d97be0ba68feb8822e2c4e6bff4a59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "153bb18f_d1969def",
+        "filename": "packages/SettingsProvider/res/values/defaults.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2020-12-14T18:59:07Z",
+      "side": 1,
+      "message": "i don\u0027t think we can without OEM outreach and some sort of migration\n\n[https://android.googlesource.com/platform/frameworks/base/+/refs/heads/master/packages/SettingsProvider/src/com/android/providers/settings/SettingsProvider.java#3671]",
+      "parentUuid": "60d34409_c1041b99",
+      "range": {
+        "startLine": 184,
+        "startChar": 18,
+        "endLine": 184,
+        "endChar": 43
+      },
+      "revId": "8b0e8e7de5d97be0ba68feb8822e2c4e6bff4a59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
