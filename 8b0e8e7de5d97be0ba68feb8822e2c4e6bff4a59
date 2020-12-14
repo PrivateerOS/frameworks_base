@@ -16,6 +16,29 @@
       "message": "Adding code owners as reviewers",
       "revId": "8b0e8e7de5d97be0ba68feb8822e2c4e6bff4a59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60d34409_c1041b99",
+        "filename": "packages/SettingsProvider/res/values/defaults.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2020-12-14T18:29:25Z",
+      "side": 1,
+      "message": "should we change this too?",
+      "range": {
+        "startLine": 184,
+        "startChar": 18,
+        "endLine": 184,
+        "endChar": 43
+      },
+      "revId": "8b0e8e7de5d97be0ba68feb8822e2c4e6bff4a59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
