@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7c8e29e_abf5b543",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-14T09:19:36Z",
+      "side": 1,
+      "message": "Updated to kind of do that: use Executor, and BackgroundThread (which Jeff mentioned in the LowpanManager CL) instead.\n\nI could have just used BackgroundThread instead of ConnectivityThread and made this a 1-line CL, but now that the work to have a nice API is done...",
+      "parentUuid": "5f4a13f5_d142eecd",
+      "range": {
+        "startLine": 182,
+        "startChar": 55,
+        "endLine": 182,
+        "endChar": 78
+      },
+      "revId": "9270638995a7697732110af884e7ea7327046b22",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cd097807_05473527",
@@ -54,6 +78,30 @@
       "writtenOn": "2020-12-14T04:08:22Z",
       "side": 1,
       "message": "Is it wise to depend on the equals() method of a user-supplied object? Can we just use \"\u003d\u003d\" here?",
+      "range": {
+        "startLine": 223,
+        "startChar": 37,
+        "endLine": 223,
+        "endChar": 51
+      },
+      "revId": "9270638995a7697732110af884e7ea7327046b22",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40243899_bd8e50f9",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-14T09:19:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd097807_05473527",
       "range": {
         "startLine": 223,
         "startChar": 37,
