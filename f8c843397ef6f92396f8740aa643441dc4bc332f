@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b80750b1_13f0f1a2",
+        "filename": "core/java/android/os/RecoverySystem.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 638,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2020-12-15T19:29:18Z",
+      "side": 1,
+      "message": "this doesn\u0027t make a lot of sense in AOSP",
+      "range": {
+        "startLine": 638,
+        "startChar": 26,
+        "endLine": 638,
+        "endChar": 93
+      },
+      "revId": "f8c843397ef6f92396f8740aa643441dc4bc332f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6bbfe5fd_92f557d8",
+        "filename": "core/java/android/os/RecoverySystem.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 693,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2020-12-15T19:29:18Z",
+      "side": 1,
+      "message": "nit: OTA",
+      "range": {
+        "startLine": 693,
+        "startChar": 11,
+        "endLine": 693,
+        "endChar": 14
+      },
+      "revId": "f8c843397ef6f92396f8740aa643441dc4bc332f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
