@@ -33,6 +33,23 @@
       "message": "Owners changed in frameworks/base: adding relevant reviewers.",
       "revId": "684a7409e6b935f0c44888a40d46f276af60f289",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7137533_f39c6c53",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-12-15T09:36:26Z",
+      "side": 1,
+      "message": "DevicePolicyManager change LGTM.",
+      "revId": "684a7409e6b935f0c44888a40d46f276af60f289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
