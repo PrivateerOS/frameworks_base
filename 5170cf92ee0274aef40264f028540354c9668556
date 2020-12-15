@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9adaba62_574d19b9",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-15T09:01:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f8beecdb_f3ab2575",
+      "range": {
+        "startLine": 48,
+        "startChar": 28,
+        "endLine": 48,
+        "endChar": 44
+      },
+      "revId": "5170cf92ee0274aef40264f028540354c9668556",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "24e3fdf3_d71caefb",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-12-14T14:28:33Z",
       "side": 1,
       "message": "... it would also make this clearer:\n\n    for (ListenerInfo li : mListeners) {\n        li.executor.execute(() -\u003e\n                li.listener.onAvailabilityChanged(...);",
+      "range": {
+        "startLine": 54,
+        "startChar": 46,
+        "endLine": 55,
+        "endChar": 56
+      },
+      "revId": "5170cf92ee0274aef40264f028540354c9668556",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "275d884c_63dbf56f",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-15T09:01:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "24e3fdf3_d71caefb",
       "range": {
         "startLine": 54,
         "startChar": 46,
@@ -72,6 +120,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b0f11bff_deaee565",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-15T09:01:57Z",
+      "side": 1,
+      "message": "BackgroundThread was suggested by the framework team in aosp/1513142 with the feedback that we\u0027re trying to reduce the number of threads: I think the usage here is similar to LowpanManager (although LowpanManager is less important because it\u0027s basically unused), and considering the ask to avoid additional threads I should probably not add one here.\n\nClients should provide their own executor: added to the comment. Right now this is only used in Settings, which does not have important timing constraints I think.",
+      "parentUuid": "1b125a8a_04111ec8",
+      "range": {
+        "startLine": 159,
+        "startChar": 30,
+        "endLine": 159,
+        "endChar": 46
+      },
+      "revId": "5170cf92ee0274aef40264f028540354c9668556",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "09abd872_c0142285",
         "filename": "core/java/android/net/EthernetManager.java",
         "patchSetId": 5
@@ -83,6 +155,30 @@
       "writtenOn": "2020-12-14T14:28:33Z",
       "side": 1,
       "message": "Generally NPE is used in these cases.",
+      "range": {
+        "startLine": 172,
+        "startChar": 22,
+        "endLine": 172,
+        "endChar": 46
+      },
+      "revId": "5170cf92ee0274aef40264f028540354c9668556",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "caeaad4f_a3faf966",
+        "filename": "core/java/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-15T09:01:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09abd872_c0142285",
       "range": {
         "startLine": 172,
         "startChar": 22,
