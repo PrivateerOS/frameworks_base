@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01b99756_5f4b4a13",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1226721
+      },
+      "writtenOn": "2020-12-15T21:40:59Z",
+      "side": 1,
+      "message": "I have SDN as 2 and FDN as 3 in the ContactsContract, could/should we make them match here? Sorry probably should have given you a heads up on that\n\nBut looking at the other CL it seems this is mirroring IccConstants so I probably need to change my values instead",
+      "range": {
+        "startLine": 253,
+        "startChar": 8,
+        "endLine": 265,
+        "endChar": 43
+      },
+      "revId": "e73fb161ac3556dcf96f5167e01397ae31a367b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
