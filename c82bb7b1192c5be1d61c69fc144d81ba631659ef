@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9fc6c352_3e6e035b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-15T05:31:22Z",
+      "side": 1,
+      "message": "I update some doc and replied the comment. See if it works for you.",
+      "parentUuid": "4f847c55_62fe8da9",
+      "revId": "c82bb7b1192c5be1d61c69fc144d81ba631659ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "80e04ccc_5b7a0826",
@@ -31,6 +49,30 @@
       "writtenOn": "2020-12-11T07:42:42Z",
       "side": 1,
       "message": "@param isActive indicates if the mobile radio is powered.",
+      "range": {
+        "startLine": 384,
+        "startChar": 7,
+        "endLine": 384,
+        "endChar": 100
+      },
+      "revId": "c82bb7b1192c5be1d61c69fc144d81ba631659ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c5b9af6_3f539672",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-15T05:31:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80e04ccc_5b7a0826",
       "range": {
         "startLine": 384,
         "startChar": 7,
@@ -66,6 +108,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6737b355_4a41e8a3",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-15T05:31:22Z",
+      "side": 1,
+      "message": "\u003e • Can isActive be true and uid be -1 at the same time ? If so, what does that mean ?\n\nyes, it\u0027s possible. The trigger point for uid -1 comes from ConnectivityService when it update the idle timer. When a idle timer is set, the radio power state will be set as active; inactive if idle timer is removed. The radio power active does not really trigger be specific app/uid but come from system itself.\n\n\u003e • What is the meaning of uid when isActive is false ?\nSimilar to isActive true case. Uid causes network activity suspended will be set into the uid parameter. However, just like your question, there should not be such a uid that will cause no network activity. So in the practical design, isActive is false always comes with uid -1 which means it\u0027s reported by system itself.",
+      "parentUuid": "fab99c51_7b897e18",
+      "range": {
+        "startLine": 385,
+        "startChar": 5,
+        "endLine": 386,
+        "endChar": 35
+      },
+      "revId": "c82bb7b1192c5be1d61c69fc144d81ba631659ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "aa682c6b_8cfe9d7c",
         "filename": "core/java/android/os/BatteryStatsManager.java",
         "patchSetId": 4
@@ -77,6 +143,30 @@
       "writtenOn": "2020-12-11T07:42:42Z",
       "side": 1,
       "message": "This returns a telephony constant, are you sure it makes sense for a wifi power state ?",
+      "range": {
+        "startLine": 410,
+        "startChar": 50,
+        "endLine": 410,
+        "endChar": 63
+      },
+      "revId": "c82bb7b1192c5be1d61c69fc144d81ba631659ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc9584fa_83c787c0",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-15T05:31:22Z",
+      "side": 1,
+      "message": "Yes, I understand your concern but it referred to the telephony constant when it was introduced cross BatteryStats related class. I am aligning with previous design to prevent breaking its existing design. I leave a TODO here to note that this constant is confusing.",
+      "parentUuid": "aa682c6b_8cfe9d7c",
       "range": {
         "startLine": 410,
         "startChar": 50,
