@@ -26,6 +26,53 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3d9f0029_4f019858",
+        "filename": "core/java/android/os/RecoverySystem.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 638,
+      "author": {
+        "id": 1286860
+      },
+      "writtenOn": "2020-12-15T22:02:21Z",
+      "side": 1,
+      "message": "I think jsharkey suggested internal URL + a TODO to migrate to public doc when it\u0027s available.",
+      "parentUuid": "b80750b1_13f0f1a2",
+      "range": {
+        "startLine": 638,
+        "startChar": 26,
+        "endLine": 638,
+        "endChar": 93
+      },
+      "revId": "f8c843397ef6f92396f8740aa643441dc4bc332f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ae8cfcf_07b5150e",
+        "filename": "core/java/android/os/RecoverySystem.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 678,
+      "author": {
+        "id": 1286860
+      },
+      "writtenOn": "2020-12-15T22:02:21Z",
+      "side": 1,
+      "message": "nit: same comment as above ?",
+      "range": {
+        "startLine": 678,
+        "startChar": 0,
+        "endLine": 678,
+        "endChar": 73
+      },
+      "revId": "f8c843397ef6f92396f8740aa643441dc4bc332f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6bbfe5fd_92f557d8",
         "filename": "core/java/android/os/RecoverySystem.java",
         "patchSetId": 17
@@ -42,6 +89,29 @@
         "startChar": 11,
         "endLine": 693,
         "endChar": 14
+      },
+      "revId": "f8c843397ef6f92396f8740aa643441dc4bc332f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efa8ab65_0be9f12b",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1286860
+      },
+      "writtenOn": "2020-12-15T22:02:21Z",
+      "side": 1,
+      "message": "The logging is not accurate as the permission check is for both the caller and service itself ?",
+      "range": {
+        "startLine": 345,
+        "startChar": 41,
+        "endLine": 345,
+        "endChar": 47
       },
       "revId": "f8c843397ef6f92396f8740aa643441dc4bc332f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
