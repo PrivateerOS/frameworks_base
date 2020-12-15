@@ -46,6 +46,30 @@
       },
       "revId": "e73fb161ac3556dcf96f5167e01397ae31a367b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b384cf6_d05daa81",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1226721
+      },
+      "writtenOn": "2020-12-15T22:31:26Z",
+      "side": 1,
+      "message": "I think it should be easy to change what I have, running the build and stuff for it now.",
+      "parentUuid": "616982c8_ec57b0c0",
+      "range": {
+        "startLine": 253,
+        "startChar": 8,
+        "endLine": 265,
+        "endChar": 43
+      },
+      "revId": "e73fb161ac3556dcf96f5167e01397ae31a367b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
