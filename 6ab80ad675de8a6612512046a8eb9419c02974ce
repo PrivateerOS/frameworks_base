@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0c3a69a_cce59f7b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2020-12-15T02:13:48Z",
+      "side": 1,
+      "message": "TelephonyUtils seems to be a more appropriate place. Wdyt?",
+      "revId": "6ab80ad675de8a6612512046a8eb9419c02974ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
