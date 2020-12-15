@@ -903,7 +903,12 @@ public final class OverlayManagerService extends SystemService {
         @Override
         public void onOverlaysChanged(@NonNull final String targetPackageName, final int userId) {
             schedulePersistSettings();
-            FgThread.getHandler().post(() -> {
+            int delay = 0; //Delay in milliseconds
+            if (targetPackageName.equals("com.google.android.networkstack")) {
+                delay = 10000; // Add delay of 10 seconds
+                Slog.d(TAG, "Delay OVERLAY_CHANGED broadcast for package " + targetPackageName);
+            }
+            FgThread.getHandler().postDelayed(() -> {
                 updateAssets(userId, targetPackageName);
 
                 final Intent intent = new Intent(ACTION_OVERLAY_CHANGED,
@@ -921,7 +926,7 @@ public final class OverlayManagerService extends SystemService {
                 } catch (RemoteException e) {
                     // Intentionally left empty.
                 }
-            });
+            }, delay);
         }
     }
 
