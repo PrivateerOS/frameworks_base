@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df04f314_606704e0",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-12-16T21:28:52Z",
+      "side": 1,
+      "message": "Doh! I just realized that if someone clears the subscription database (it\u0027s possible! ... it happens when someone clears network settings) we should clear our cache as well. This will (and should) tear down the VCN until the subscription DB rebuilds itself. Thus, we might need to differentiate between null and empty here. If you want to do it now, great. if you want to file a bug with a TODO (both please), that\u0027s fine too.",
+      "range": {
+        "startLine": 148,
+        "startChar": 12,
+        "endLine": 148,
+        "endChar": 53
+      },
+      "revId": "9fa108cdba242a864c0d2d7fb88a140bf9f06c16",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5360e040_0df25b1f",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-12-16T21:28:52Z",
+      "side": 1,
+      "message": "nit set.",
+      "range": {
+        "startLine": 261,
+        "startChar": 15,
+        "endLine": 261,
+        "endChar": 19
+      },
+      "revId": "9fa108cdba242a864c0d2d7fb88a140bf9f06c16",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
