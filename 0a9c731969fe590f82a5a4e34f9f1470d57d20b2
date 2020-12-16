@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": true,
       "key": {
         "uuid": "b31037f6_69fd9821",
         "filename": "tools/aosp/aosp_sha.sh",
@@ -20,10 +21,34 @@
         "endChar": 36
       },
       "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ec7c005_763e6499",
+        "filename": "tools/aosp/aosp_sha.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-12-16T19:23:04Z",
+      "side": 1,
+      "message": "Done in https://android-review.googlesource.com/c/platform/frameworks/base/+/753797/2/tools/aosp/aosp_sha.sh",
+      "parentUuid": "b31037f6_69fd9821",
+      "range": {
+        "startLine": 2,
+        "startChar": 22,
+        "endLine": 2,
+        "endChar": 36
+      },
+      "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
       "key": {
         "uuid": "40452d79_276a8b6f",
         "filename": "tools/aosp/aosp_sha.sh",
@@ -43,10 +68,34 @@
         "endChar": 36
       },
       "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "481b7d87_fdad722c",
+        "filename": "tools/aosp/aosp_sha.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-12-16T19:23:04Z",
+      "side": 1,
+      "message": "Done in https://android-review.googlesource.com/c/platform/frameworks/base/+/753797/2/tools/aosp/aosp_sha.sh",
+      "parentUuid": "40452d79_276a8b6f",
+      "range": {
+        "startLine": 4,
+        "startChar": 32,
+        "endLine": 4,
+        "endChar": 36
+      },
+      "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
       "key": {
         "uuid": "fe44f405_decd10a0",
         "filename": "tools/aosp/aosp_sha.sh",
@@ -66,10 +115,10 @@
         "endChar": 4
       },
       "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "823a8c84_c3150993",
         "filename": "tools/aosp/aosp_sha.sh",
@@ -89,10 +138,10 @@
         "endChar": 67
       },
       "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "f55aa9e2_2484ee82",
         "filename": "tools/aosp/aosp_sha.sh",
@@ -112,8 +161,31 @@
         "endChar": 54
       },
       "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59b5f8ff_2e655777",
+        "filename": "tools/aosp/aosp_sha.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-12-16T19:23:04Z",
+      "side": 1,
+      "message": "Done in https://android-review.googlesource.com/c/platform/frameworks/base/+/753797/2/tools/aosp/aosp_sha.sh",
+      "parentUuid": "823a8c84_c3150993",
+      "range": {
+        "startLine": 9,
+        "startChar": 63,
+        "endLine": 9,
+        "endChar": 67
+      },
+      "revId": "0a9c731969fe590f82a5a4e34f9f1470d57d20b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
