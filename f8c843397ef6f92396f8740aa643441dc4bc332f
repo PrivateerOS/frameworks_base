@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b01e24e_873772c9",
+        "filename": "core/java/android/os/RecoverySystem.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 638,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-16T05:16:39Z",
+      "side": 1,
+      "message": "Done. Will prepare public docs and move the pointer there.",
+      "parentUuid": "3d9f0029_4f019858",
+      "range": {
+        "startLine": 638,
+        "startChar": 26,
+        "endLine": 638,
+        "endChar": 93
+      },
+      "revId": "f8c843397ef6f92396f8740aa643441dc4bc332f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0ae8cfcf_07b5150e",
@@ -61,6 +85,30 @@
       "writtenOn": "2020-12-15T22:02:21Z",
       "side": 1,
       "message": "nit: same comment as above ?",
+      "range": {
+        "startLine": 678,
+        "startChar": 0,
+        "endLine": 678,
+        "endChar": 73
+      },
+      "revId": "f8c843397ef6f92396f8740aa643441dc4bc332f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8aff8d44_73ef3f91",
+        "filename": "core/java/android/os/RecoverySystem.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 678,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-16T05:16:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ae8cfcf_07b5150e",
       "range": {
         "startLine": 678,
         "startChar": 0,
@@ -94,6 +142,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "76a435c9_2dd06e37",
+        "filename": "core/java/android/os/RecoverySystem.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 693,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-16T05:16:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6bbfe5fd_92f557d8",
+      "range": {
+        "startLine": 693,
+        "startChar": 11,
+        "endLine": 693,
+        "endChar": 14
+      },
+      "revId": "f8c843397ef6f92396f8740aa643441dc4bc332f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b2ba8ea_2103fac2",
+        "filename": "core/java/android/os/RecoverySystem.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 693,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-16T05:16:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6bbfe5fd_92f557d8",
+      "range": {
+        "startLine": 693,
+        "startChar": 11,
+        "endLine": 693,
+        "endChar": 14
+      },
+      "revId": "f8c843397ef6f92396f8740aa643441dc4bc332f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "efa8ab65_0be9f12b",
@@ -107,6 +203,30 @@
       "writtenOn": "2020-12-15T22:02:21Z",
       "side": 1,
       "message": "The logging is not accurate as the permission check is for both the caller and service itself ?",
+      "range": {
+        "startLine": 345,
+        "startChar": 41,
+        "endLine": 345,
+        "endChar": 47
+      },
+      "revId": "f8c843397ef6f92396f8740aa643441dc4bc332f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02f64b8b_da4f816b",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-16T05:16:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "efa8ab65_0be9f12b",
       "range": {
         "startLine": 345,
         "startChar": 41,
