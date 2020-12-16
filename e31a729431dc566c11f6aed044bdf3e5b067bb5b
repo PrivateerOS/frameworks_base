@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0fac9814_bf5f00da",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 483,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-12-16T18:39:16Z",
+      "side": 1,
+      "message": "This file uses spaces instead of tabs  😞",
+      "range": {
+        "startLine": 483,
+        "startChar": 0,
+        "endLine": 483,
+        "endChar": 1
+      },
+      "revId": "e31a729431dc566c11f6aed044bdf3e5b067bb5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
