@@ -34,6 +34,23 @@
       "parentUuid": "cfd072be_64ce1a9e",
       "revId": "c5a5e6f56f7e39da1c63a6c61ef2357e76d1d46b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20ceec26_b30a68d0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2020-12-17T14:34:48Z",
+      "side": 1,
+      "message": "I\u0027m not familiar with this new area of the code; perhaps ogunwale@ can suggest a good set of OWNERS?",
+      "revId": "c5a5e6f56f7e39da1c63a6c61ef2357e76d1d46b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
