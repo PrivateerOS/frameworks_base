@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4197e437_76007229",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2020-12-17T00:03:31Z",
+      "side": 1,
+      "message": "ArrayMap",
+      "range": {
+        "startLine": 87,
+        "startChar": 72,
+        "endLine": 87,
+        "endChar": 79
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0ffc45f_baf3b5e0",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2020-12-17T00:03:31Z",
+      "side": 1,
+      "message": "ArraySet",
+      "range": {
+        "startLine": 89,
+        "startChar": 61,
+        "endLine": 89,
+        "endChar": 68
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf84ac6d_22f7ff2d",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2020-12-17T00:03:31Z",
+      "side": 1,
+      "message": "It looks like all the enums values are private to this class, consider making this private as well.",
+      "range": {
+        "startLine": 124,
+        "startChar": 4,
+        "endLine": 124,
+        "endChar": 48
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b1b552f_201f9fee",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2020-12-17T00:03:31Z",
+      "side": 1,
+      "message": "It looks like all the enums values are private to this class, consider making this private as well.",
+      "range": {
+        "startLine": 132,
+        "startChar": 4,
+        "endLine": 132,
+        "endChar": 45
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cc0e3a3_87b1f33a",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2020-12-17T00:03:31Z",
+      "side": 1,
+      "message": "Self is system_server which has all the permissions, no need to mention it in the message.",
+      "range": {
+        "startLine": 345,
+        "startChar": 51,
+        "endLine": 345,
+        "endChar": 55
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bdbc03ca_f35c7b03",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2020-12-17T00:03:31Z",
+      "side": 1,
+      "message": "Should it be the other way around? E.g. we log error when updateRoRPreparationStateOnPreparedForReboot is called while there are no clients that are prepared?",
+      "range": {
+        "startLine": 413,
+        "startChar": 3,
+        "endLine": 416,
+        "endChar": 0
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bca583c8_b1bcdb3f",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2020-12-17T00:03:31Z",
+      "side": 1,
+      "message": "Best practices in framework code suggest to avoid using for-each loop, since it creates a temporary iterator which will need to be GCed. Consider using plain-old\n\nfor (int i \u003d 0; i \u003c mCallerPendingRequest.size(); i++) {\n  // Do something with mCallerPendingRequest.keyAt(i);\n}",
+      "range": {
+        "startLine": 418,
+        "startChar": 8,
+        "endLine": 418,
+        "endChar": 88
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48e672bf_e338689c",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2020-12-17T00:03:31Z",
+      "side": 1,
+      "message": "There is no need for entire method to be synchronized, is it? Consider only grabbing a lock when accessing a field guarded by it.",
+      "range": {
+        "startLine": 502,
+        "startChar": 4,
+        "endLine": 502,
+        "endChar": 68
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
