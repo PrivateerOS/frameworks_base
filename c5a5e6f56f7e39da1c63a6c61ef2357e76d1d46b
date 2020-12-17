@@ -16,6 +16,24 @@
       "message": "1. Please group the changes with the topic.\n2. Please add attension owner to the change, I am not sure if it is good to show the attestation name here now.",
       "revId": "c5a5e6f56f7e39da1c63a6c61ef2357e76d1d46b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "673a2329_9bd92d37",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381975
+      },
+      "writtenOn": "2020-12-17T07:19:29Z",
+      "side": 1,
+      "message": "Done. Thanks!",
+      "parentUuid": "cfd072be_64ce1a9e",
+      "revId": "c5a5e6f56f7e39da1c63a6c61ef2357e76d1d46b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
