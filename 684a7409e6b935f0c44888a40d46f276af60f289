@@ -50,6 +50,23 @@
       "message": "DevicePolicyManager change LGTM.",
       "revId": "684a7409e6b935f0c44888a40d46f276af60f289",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "78dc42ec_91ce44c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-17T06:16:41Z",
+      "side": 1,
+      "message": "Friendly ping for Zygote / core/jni owners",
+      "revId": "684a7409e6b935f0c44888a40d46f276af60f289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
