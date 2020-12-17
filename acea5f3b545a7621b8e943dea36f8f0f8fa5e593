@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "aa77c751_1eef581b",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-17T00:23:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "4197e437_76007229",
+      "range": {
+        "startLine": 87,
+        "startChar": 72,
+        "endLine": 87,
+        "endChar": 79
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d0ffc45f_baf3b5e0",
         "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
         "patchSetId": 18
@@ -37,6 +61,30 @@
       "writtenOn": "2020-12-17T00:03:31Z",
       "side": 1,
       "message": "ArraySet",
+      "range": {
+        "startLine": 89,
+        "startChar": 61,
+        "endLine": 89,
+        "endChar": 68
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55a8cbcc_563e931b",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-17T00:23:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d0ffc45f_baf3b5e0",
       "range": {
         "startLine": 89,
         "startChar": 61,
@@ -72,6 +120,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5a28159d_9eb14d34",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-17T00:23:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "bf84ac6d_22f7ff2d",
+      "range": {
+        "startLine": 124,
+        "startChar": 4,
+        "endLine": 124,
+        "endChar": 48
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5b1b552f_201f9fee",
         "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
         "patchSetId": 18
@@ -83,6 +155,30 @@
       "writtenOn": "2020-12-17T00:03:31Z",
       "side": 1,
       "message": "It looks like all the enums values are private to this class, consider making this private as well.",
+      "range": {
+        "startLine": 132,
+        "startChar": 4,
+        "endLine": 132,
+        "endChar": 45
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b8ca5e8_458534dd",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-17T00:23:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "5b1b552f_201f9fee",
       "range": {
         "startLine": 132,
         "startChar": 4,
@@ -118,6 +214,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "51a784a9_f0e1a8b4",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-17T00:23:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "7cc0e3a3_87b1f33a",
+      "range": {
+        "startLine": 345,
+        "startChar": 51,
+        "endLine": 345,
+        "endChar": 55
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bdbc03ca_f35c7b03",
         "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
         "patchSetId": 18
@@ -129,6 +249,30 @@
       "writtenOn": "2020-12-17T00:03:31Z",
       "side": 1,
       "message": "Should it be the other way around? E.g. we log error when updateRoRPreparationStateOnPreparedForReboot is called while there are no clients that are prepared?",
+      "range": {
+        "startLine": 413,
+        "startChar": 3,
+        "endLine": 416,
+        "endChar": 0
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6ba7af1_f05a40a9",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-17T00:23:00Z",
+      "side": 1,
+      "message": "Actually, this function moves callers from pending states -\u003e prepared states. It\u0027s unexpected if there are callers in the prepared states, b/c we shouldn\u0027t issue a 2nd request \u0026 receive onPreparedForReboot when someone has prepared.",
+      "parentUuid": "bdbc03ca_f35c7b03",
       "range": {
         "startLine": 413,
         "startChar": 3,
@@ -164,6 +308,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "414ac8c7_c91629e8",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-17T00:23:00Z",
+      "side": 1,
+      "message": "will do in a follow up.",
+      "parentUuid": "bca583c8_b1bcdb3f",
+      "range": {
+        "startLine": 418,
+        "startChar": 8,
+        "endLine": 418,
+        "endChar": 88
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "48e672bf_e338689c",
         "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
         "patchSetId": 18
@@ -175,6 +343,30 @@
       "writtenOn": "2020-12-17T00:03:31Z",
       "side": 1,
       "message": "There is no need for entire method to be synchronized, is it? Consider only grabbing a lock when accessing a field guarded by it.",
+      "range": {
+        "startLine": 502,
+        "startChar": 4,
+        "endLine": 502,
+        "endChar": 68
+      },
+      "revId": "acea5f3b545a7621b8e943dea36f8f0f8fa5e593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8341a74_34b9d748",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-12-17T00:23:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "48e672bf_e338689c",
       "range": {
         "startLine": 502,
         "startChar": 4,
