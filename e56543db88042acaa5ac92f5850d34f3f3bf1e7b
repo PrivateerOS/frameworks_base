@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ed29325_6e5e5e5f",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-18T02:44:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "83ea6999_f84dab4a",
+      "range": {
+        "startLine": 386,
+        "startChar": 51,
+        "endLine": 386,
+        "endChar": 59
+      },
+      "revId": "e56543db88042acaa5ac92f5850d34f3f3bf1e7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e32697de_bcc93b30",
@@ -54,6 +78,30 @@
       "writtenOn": "2020-12-18T01:30:06Z",
       "side": 1,
       "message": "would make",
+      "range": {
+        "startLine": 421,
+        "startChar": 40,
+        "endLine": 421,
+        "endChar": 45
+      },
+      "revId": "e56543db88042acaa5ac92f5850d34f3f3bf1e7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1837a2e0_24925fb4",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-12-18T02:44:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e32697de_bcc93b30",
       "range": {
         "startLine": 421,
         "startChar": 40,
