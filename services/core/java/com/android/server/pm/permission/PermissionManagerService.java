@@ -83,6 +83,7 @@ import android.content.pm.PackageParser;
 import android.content.pm.ParceledListSlice;
 import android.content.pm.PermissionGroupInfo;
 import android.content.pm.PermissionInfo;
+import android.content.pm.UserInfo;
 import android.content.pm.parsing.component.ParsedPermission;
 import android.content.pm.parsing.component.ParsedPermissionGroup;
 import android.content.pm.permission.SplitPermissionInfoParcelable;
@@ -4651,11 +4652,13 @@ public class PermissionManagerService extends IPermissionManager.Stub {
         mPermissionControllerManager = mContext.getSystemService(PermissionControllerManager.class);
         mPermissionPolicyInternal = LocalServices.getService(PermissionPolicyInternal.class);
 
+        UserManagerService userManagerService = UserManagerService.getInstance();
         int[] grantPermissionsUserIds = EMPTY_INT_ARRAY;
-        for (int userId : UserManagerService.getInstance().getUserIds()) {
-            if (mPackageManagerInt.isPermissionUpgradeNeeded(userId)) {
+        for (UserInfo ui : userManagerService.getUsers(true /* excludePartial */,
+                true /* excludeDying */, false /* excludePreCreated */)) {
+            if (mPackageManagerInt.isPermissionUpgradeNeeded(ui.id)) {
                 grantPermissionsUserIds = ArrayUtils.appendInt(
-                        grantPermissionsUserIds, userId);
+                        grantPermissionsUserIds, ui.id);
             }
         }
         // If we upgraded grant all default permissions before kicking off.
