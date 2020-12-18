@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f4b31d4_77949eb9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-12-18T18:00:55Z",
+      "side": 1,
+      "message": "Can we revert aosp/1529079 and aosp/1529258 instead?",
+      "revId": "98869d5ad970c8291b41ad3f1812d28419fe714c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
