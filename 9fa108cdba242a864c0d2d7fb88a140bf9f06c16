@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "586949b1_2cc8afc1",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-12-18T01:10:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "df04f314_606704e0",
+      "range": {
+        "startLine": 148,
+        "startChar": 12,
+        "endLine": 148,
+        "endChar": 53
+      },
+      "revId": "9fa108cdba242a864c0d2d7fb88a140bf9f06c16",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5360e040_0df25b1f",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-12-16T21:28:52Z",
       "side": 1,
       "message": "nit set.",
+      "range": {
+        "startLine": 261,
+        "startChar": 15,
+        "endLine": 261,
+        "endChar": 19
+      },
+      "revId": "9fa108cdba242a864c0d2d7fb88a140bf9f06c16",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "293c953e_c106cf19",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-12-18T01:10:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5360e040_0df25b1f",
       "range": {
         "startLine": 261,
         "startChar": 15,
