@@ -130,6 +130,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "97407aac_0fe9a850",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-18T01:30:06Z",
+      "side": 1,
+      "message": "Ack ; see my followup on the newer patchset.",
+      "parentUuid": "6737b355_4a41e8a3",
+      "range": {
+        "startLine": 385,
+        "startChar": 5,
+        "endLine": 386,
+        "endChar": 35
+      },
+      "revId": "c82bb7b1192c5be1d61c69fc144d81ba631659ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aa682c6b_8cfe9d7c",
@@ -167,6 +191,30 @@
       "side": 1,
       "message": "Yes, I understand your concern but it referred to the telephony constant when it was introduced cross BatteryStats related class. I am aligning with previous design to prevent breaking its existing design. I leave a TODO here to note that this constant is confusing.",
       "parentUuid": "aa682c6b_8cfe9d7c",
+      "range": {
+        "startLine": 410,
+        "startChar": 50,
+        "endLine": 410,
+        "endChar": 63
+      },
+      "revId": "c82bb7b1192c5be1d61c69fc144d81ba631659ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "660b2716_37bc1d2a",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-18T01:30:06Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "fc9584fa_83c787c0",
       "range": {
         "startLine": 410,
         "startChar": 50,

@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e05c3a1f_22ee26ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-18T01:30:06Z",
+      "side": 1,
+      "message": "Let\u0027s fix the comments and this is good to go.",
+      "revId": "e56543db88042acaa5ac92f5850d34f3f3bf1e7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "83ea6999_f84dab4a",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-18T01:30:06Z",
+      "side": 1,
+      "message": "I liked your explanation in the comment but would have liked this comment to include more of it. Suggested wording :\n\n* @param uid Uid of this event. For the active state it represents the uid that was responsible for waking the radio, or -1 if the system was responsible for waking the radio. For inactive state, the UID should always be -1.\n\nDoes this match the behavior ? If so let\u0027s use this.",
+      "range": {
+        "startLine": 386,
+        "startChar": 51,
+        "endLine": 386,
+        "endChar": 59
+      },
+      "revId": "e56543db88042acaa5ac92f5850d34f3f3bf1e7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e32697de_bcc93b30",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-18T01:30:06Z",
+      "side": 1,
+      "message": "would make",
+      "range": {
+        "startLine": 421,
+        "startChar": 40,
+        "endLine": 421,
+        "endChar": 45
+      },
+      "revId": "e56543db88042acaa5ac92f5850d34f3f3bf1e7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
