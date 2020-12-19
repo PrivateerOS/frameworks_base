@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4eb29bb5_6ccd9af8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-12-19T06:05:32Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "42ddd17b_b85d0839",
+      "range": {
+        "startLine": 13,
+        "startChar": 23,
+        "endLine": 13,
+        "endChar": 56
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3c02efab_f819bd3f",
@@ -332,6 +356,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c6ea03e_61f0f176",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-12-19T06:05:32Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e2fafa65_7d90855d",
+      "range": {
+        "startLine": 108,
+        "startChar": 21,
+        "endLine": 108,
+        "endChar": 33
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "af3d6420_73fadaa0",
@@ -416,6 +464,30 @@
       "side": 1,
       "message": "Done. Made it so that if allSubs goes from non-empty to empty, it is treated as a potentially recoverable/transient error, and is simply ignored. I figure a subscription never makes sense to be deleted, except in a phone factory reset, in which case this isn\u0027t running anyways.\n\nIs that an accurate way of thinking about this?",
       "parentUuid": "6ee96ba9_4ed74a3e",
+      "range": {
+        "startLine": 152,
+        "startChar": 12,
+        "endLine": 152,
+        "endChar": 18
+      },
+      "revId": "7a194e6c2cffa27af08cf234bf877b58caaefadc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4dc8cec_c7df6d8b",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-12-19T06:05:32Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "4e6f5bc6_5ce7bf76",
       "range": {
         "startLine": 152,
         "startChar": 12,
