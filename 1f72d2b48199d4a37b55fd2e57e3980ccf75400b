@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "034c565e_06861e8d",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 8361,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-20T12:20:40Z",
+      "side": 1,
+      "message": "Suggest expliciting that they are rejected at registration time",
+      "range": {
+        "startLine": 8361,
+        "startChar": 94,
+        "endLine": 8361,
+        "endChar": 95
+      },
+      "revId": "1f72d2b48199d4a37b55fd2e57e3980ccf75400b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
