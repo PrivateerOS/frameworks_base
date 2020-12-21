@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f3190be_7ca26be1",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1245797
+      },
+      "writtenOn": "2020-12-21T23:12:28Z",
+      "side": 1,
+      "message": "getPowerState is a bit vague in the realm of BatteryStatsManager\nCould this be getDataConnectionPowerState?",
+      "range": {
+        "startLine": 419,
+        "startChar": 23,
+        "endLine": 419,
+        "endChar": 36
+      },
+      "revId": "2cc7c29e1cd5b23ee878de1c59b0c0d76357605f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
