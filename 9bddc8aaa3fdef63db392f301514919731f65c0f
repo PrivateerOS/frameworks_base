@@ -16,6 +16,24 @@
       "message": "To keep original behavior and support new logic \n---\u003e\u003e\u003e   if ((mIsRecordingStopping \u0026\u0026 mIsPaused) || (mIsRecordingStarted \u0026\u0026 !mIsPaused))   ??",
       "revId": "9bddc8aaa3fdef63db392f301514919731f65c0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "56628bdf_fb54c6ff",
+        "filename": "media/java/android/media/tv/TvRecordingClient.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1787495
+      },
+      "writtenOn": "2020-12-22T05:02:35Z",
+      "side": 1,
+      "message": "Yes, that\u0027s right !",
+      "parentUuid": "fe2ff82e_011e512d",
+      "revId": "9bddc8aaa3fdef63db392f301514919731f65c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
