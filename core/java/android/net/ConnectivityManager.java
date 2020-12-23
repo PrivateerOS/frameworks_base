@@ -3033,9 +3033,9 @@ public class ConnectivityManager {
      *         the {@code ProxyInfo} for the default active network.  Returns
      *         {@code null} when no proxy applies or the caller doesn't have
      *         permission to use {@code network}.
-     * @hide
      */
-    public ProxyInfo getProxyForNetwork(Network network) {
+    @Nullable
+    public ProxyInfo getProxyForNetwork(@Nullable Network network) {
         try {
             return mService.getProxyForNetwork(network);
         } catch (RemoteException e) {
@@ -4568,7 +4568,7 @@ public class ConnectivityManager {
             // Set HTTP proxy system properties to match network.
             // TODO: Deprecate this static method and replace it with a non-static version.
             try {
-                Proxy.setHttpProxySystemProperty(getInstance().getDefaultProxy());
+                Proxy.setHttpProxyConfiguration(getInstance().getDefaultProxy());
             } catch (SecurityException e) {
                 // The process doesn't have ACCESS_NETWORK_STATE, so we can't fetch the proxy.
                 Log.e(TAG, "Can't set proxy properties", e);
