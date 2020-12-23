@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a787a468_79c939d0",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2020-12-23T15:45:14Z",
+      "side": 1,
+      "message": "This will trigger IO everytime we add an override (I know we don\u0027t do that very often). Should we be concerned about that? I guess it\u0027s not trivial making save async.",
+      "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93d76512_cf7fdeae",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2020-12-23T15:45:14Z",
+      "side": 1,
+      "message": "Need to update this comment (and possibly others)",
+      "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b546f77f_144efbca",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 543,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2020-12-23T15:45:14Z",
+      "side": 1,
+      "message": "Is this (and others statements in this method) logging at the level of \u0027informational\u0027?  \n\nProbably should be debug or maybe even could be deleted after you complete this work?",
+      "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
