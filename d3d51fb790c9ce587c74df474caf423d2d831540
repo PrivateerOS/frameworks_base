@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "46dc7f02_f50adb8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 25
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-24T06:21:11Z",
+      "side": 1,
+      "message": "Discussed offline : let\u0027s address the comment in a followup.",
+      "revId": "d3d51fb790c9ce587c74df474caf423d2d831540",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "42f9cbfe_0dbdc896",
