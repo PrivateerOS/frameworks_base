@@ -34,6 +34,24 @@
       "parentUuid": "fe2ff82e_011e512d",
       "revId": "9bddc8aaa3fdef63db392f301514919731f65c0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ccbb628e_5528f83e",
+        "filename": "media/java/android/media/tv/TvRecordingClient.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1787495
+      },
+      "writtenOn": "2020-12-24T01:28:05Z",
+      "side": 1,
+      "message": "Perhaps, do you expect like this ?\n\u003e if (mIsRecordingStarted \u0026\u0026 !mIsPaused)",
+      "parentUuid": "56628bdf_fb54c6ff",
+      "revId": "9bddc8aaa3fdef63db392f301514919731f65c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
