@@ -89,6 +89,7 @@ import android.util.SparseIntArray;
 
 import com.android.internal.annotations.GuardedBy;
 import com.android.internal.app.IBatteryStats;
+import com.android.internal.net.IOemNetd;
 import com.android.internal.util.DumpUtils;
 import com.android.internal.util.HexDump;
 import com.android.internal.util.Preconditions;
@@ -498,6 +499,13 @@ public class NetworkManagementService extends INetworkManagementService.Stub {
 
     private void connectNativeNetdService() {
         mNetdService = mDeps.getNetd();
+
+        try {
+            final IOemNetd oemNetd = IOemNetd.Stub.asInterface(mNetdService.getOemNetd());
+        } catch (Exception e) {
+            throw new RuntimeException("Error calling getOemNetd", e);
+        }
+
         try {
             mNetdService.registerUnsolicitedEventListener(mNetdUnsolicitedEventListener);
             if (DBG) Slog.d(TAG, "Register unsolicited event listener");

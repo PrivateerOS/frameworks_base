@@ -131,6 +131,7 @@ java_library_static {
         "dnsresolver_aidl_interface-java",
         "icu4j_calendar_astronomer",
         "netd_aidl_interfaces-platform-java",
+        "oemnetd_aidl_interface-java",
         "overlayable_policy_aidl-java",
         "SurfaceFlingerProperties",
         "com.android.sysprop.watchdog",
