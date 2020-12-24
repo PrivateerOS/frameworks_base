@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42f9cbfe_0dbdc896",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 568,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-24T02:08:50Z",
+      "side": 1,
+      "message": "Now that this code is creating objects that will no longer cross a process boundary, I think the Bundle is unnecessary (if it wasn\u0027t you could not send a Pair)",
+      "range": {
+        "startLine": 568,
+        "startChar": 12,
+        "endLine": 568,
+        "endChar": 45
+      },
+      "revId": "d3d51fb790c9ce587c74df474caf423d2d831540",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
