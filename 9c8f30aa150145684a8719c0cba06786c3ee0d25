@@ -16,6 +16,52 @@
       "message": "LGTM, not sure if Paul has any concern so let Paul to +2.",
       "revId": "9c8f30aa150145684a8719c0cba06786c3ee0d25",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38bb862c_eef2fbd1",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3359,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-29T00:47:17Z",
+      "side": 1,
+      "message": "This suggests tapping will fix. Don\u0027t we want something like \"tap for suggestions\" or \"tap to manage\" or something ?",
+      "range": {
+        "startLine": 3359,
+        "startChar": 165,
+        "endLine": 3359,
+        "endChar": 175
+      },
+      "revId": "9c8f30aa150145684a8719c0cba06786c3ee0d25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "436b186d_cadb7603",
+        "filename": "tests/net/java/com/android/server/connectivity/NetworkNotificationManagerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-29T00:47:17Z",
+      "side": 1,
+      "message": "Is it possible at all to delegate to the real resources and check that the real notification text does contain the operator name ?\n\nDon\u0027t bother if it\u0027s too difficult to do.",
+      "range": {
+        "startLine": 303,
+        "startChar": 0,
+        "endLine": 303,
+        "endChar": 92
+      },
+      "revId": "9c8f30aa150145684a8719c0cba06786c3ee0d25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
