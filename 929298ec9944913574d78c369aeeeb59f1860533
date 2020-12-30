@@ -50,6 +50,23 @@
       "message": "Please CP this change to android11-tests-dev. Thanks",
       "revId": "929298ec9944913574d78c369aeeeb59f1860533",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4918cecb_08b6afa3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1244622
+      },
+      "writtenOn": "2020-12-30T00:03:03Z",
+      "side": 1,
+      "message": "Please delete the CL if it\u0027s no longer needed (see https://b.corp.google.com/issues/173577458#comment21)",
+      "revId": "929298ec9944913574d78c369aeeeb59f1860533",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
