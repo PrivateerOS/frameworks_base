@@ -70,6 +70,24 @@
       "parentUuid": "6b964ec1_4f41bd8d",
       "revId": "e7d74a68425c0e8570528f6e61eed19d1dfdd046",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1073a4d_e9ba0b3c",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 13766,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2020-12-30T17:35:01Z",
+      "side": 1,
+      "message": "Kalesh has the patches for LostRAM correction poseted: https://android-review.googlesource.com/c/platform/frameworks/base/+/1537842\nMerging this one since it\u0027s a prerequisite for his patches.",
+      "parentUuid": "f948ee74_df18fa00",
+      "revId": "e7d74a68425c0e8570528f6e61eed19d1dfdd046",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
