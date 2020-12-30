@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecc7197d_a208f67d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1524317
+      },
+      "writtenOn": "2020-12-30T16:32:22Z",
+      "side": 1,
+      "message": "applied fix from ag/13275653",
+      "revId": "1eb1f13ea076d5a3c6a1a81f1735816cf03b7c06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
