@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0575b561_3d5b7fc4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337669
+      },
+      "writtenOn": "2020-12-30T16:06:20Z",
+      "side": 1,
+      "message": "Thanks for helping with the review! Here\u0027s the second part of the OWNERS change. Somehow this change can only be uploaded after the first OWNERS change is merged.",
+      "revId": "cd6c76e432e9f4a7af2aee89d23695a396589490",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
