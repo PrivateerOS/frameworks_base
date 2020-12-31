@@ -28,7 +28,11 @@ import android.net.NetworkTemplate.MATCH_MOBILE
 import android.net.NetworkTemplate.MATCH_WIFI
 import android.net.NetworkTemplate.NETWORK_TYPE_5G_NSA
 import android.net.NetworkTemplate.NETWORK_TYPE_ALL
+import android.net.NetworkTemplate.SUBSCRIBER_ID_ANY
+import android.net.NetworkTemplate.buildTemplateWifi
+import android.net.NetworkTemplate.buildTemplateCarrierWildcard
 import android.net.NetworkTemplate.buildTemplateMobileWithRatType
+import android.net.wifi.WifiManager
 import android.telephony.TelephonyManager
 import com.android.testutils.assertParcelSane
 import org.junit.Before
@@ -45,15 +49,17 @@ import kotlin.test.assertTrue
 private const val TEST_IMSI1 = "imsi1"
 private const val TEST_IMSI2 = "imsi2"
 private const val TEST_SSID1 = "ssid1"
+private const val TEST_SSID2 = "ssid2"
 
 @RunWith(JUnit4::class)
 class NetworkTemplateTest {
     private val mockContext = mock(Context::class.java)
+    private val mockWifiManager = mock(WifiManager::class.java)
 
     private fun buildMobileNetworkState(subscriberId: String): NetworkState =
             buildNetworkState(TYPE_MOBILE, subscriberId = subscriberId)
-    private fun buildWifiNetworkState(ssid: String): NetworkState =
-            buildNetworkState(TYPE_WIFI, ssid = ssid)
+    private fun buildWifiNetworkState(subscriberId: String?, ssid: String?): NetworkState =
+            buildNetworkState(TYPE_WIFI, subscriberId = subscriberId, ssid = ssid)
 
     private fun buildNetworkState(
         type: Int,
@@ -81,6 +87,119 @@ class NetworkTemplateTest {
     @Before
     fun setup() {
         MockitoAnnotations.initMocks(this)
+        doReturn(mockWifiManager).`when`(mockContext).getSystemService(Context.WIFI_SERVICE)
+        doReturn(null).`when`(mockWifiManager).getConnectionInfo()
+    }
+
+    @Test
+    fun testWifiMatches() {
+        val templateWifiSsid1 = buildTemplateWifi(null, TEST_SSID1)
+        val templateCarrierWifiAll = buildTemplateWifi(SUBSCRIBER_ID_ANY, null)
+        val templateCarrierWifiWithInvalidAnySubscriberId = buildTemplateWifi(String(), null)
+        val templateCarrierWifiImsi1 = buildTemplateWifi(TEST_IMSI1, null)
+        val templateCarrierWifiAllWithSsid1 = buildTemplateWifi(SUBSCRIBER_ID_ANY, TEST_SSID1)
+        val templateCarrierWifiImsi1WithSsid1 = buildTemplateWifi(TEST_IMSI1, TEST_SSID1)
+
+        val identMobile1 = buildNetworkIdentity(mockContext, buildMobileNetworkState(TEST_IMSI1),
+                false, TelephonyManager.NETWORK_TYPE_UMTS)
+        val identWifiSsid1 = buildNetworkIdentity(
+                mockContext, buildWifiNetworkState(null, TEST_SSID1), true, 0)
+        val identWifiSsid2 = buildNetworkIdentity(
+                mockContext, buildWifiNetworkState(null, TEST_SSID2), true, 0)
+        val identCarrierWifiImsi1 = buildNetworkIdentity(
+                mockContext, buildWifiNetworkState(TEST_IMSI1, null), true, 0)
+        val identCarrierWifiImsi2 = buildNetworkIdentity(
+                mockContext, buildWifiNetworkState(TEST_IMSI2, null), true, 0)
+        val identCarrierWifiSsid1Imsi1 = buildNetworkIdentity(
+                mockContext, buildWifiNetworkState(TEST_IMSI1, TEST_SSID1), true, 0)
+        val identCarrierWifiSsid1Imsi2 = buildNetworkIdentity(
+                mockContext, buildWifiNetworkState(TEST_IMSI2, TEST_SSID1), true, 0)
+        val identCarrierWifiSsid2Imsi1 = buildNetworkIdentity(
+                mockContext, buildWifiNetworkState(TEST_IMSI1, TEST_SSID2), true, 0)
+        val identCarrierWifiSsid2Imsi2 = buildNetworkIdentity(
+                mockContext, buildWifiNetworkState(TEST_IMSI2, TEST_SSID2), true, 0)
+
+        templateWifiSsid1.assertDoesNotMatch(identCarrierWifiImsi1)
+        templateWifiSsid1.assertDoesNotMatch(identCarrierWifiImsi2)
+        templateWifiSsid1.assertMatches(identWifiSsid1)
+        templateWifiSsid1.assertDoesNotMatch(identWifiSsid2)
+        templateWifiSsid1.assertDoesNotMatch(identMobile1)
+        templateWifiSsid1.assertMatches(identCarrierWifiSsid1Imsi1)
+        templateWifiSsid1.assertMatches(identCarrierWifiSsid1Imsi2)
+        templateWifiSsid1.assertDoesNotMatch(identCarrierWifiSsid2Imsi1)
+        templateWifiSsid1.assertDoesNotMatch(identCarrierWifiSsid2Imsi1)
+
+        templateCarrierWifiAll.assertMatches(identCarrierWifiImsi1)
+        templateCarrierWifiAll.assertMatches(identCarrierWifiImsi2)
+        templateCarrierWifiAll.assertDoesNotMatch(identWifiSsid1)
+        templateCarrierWifiAll.assertDoesNotMatch(identWifiSsid2)
+        templateCarrierWifiAll.assertDoesNotMatch(identMobile1)
+        templateCarrierWifiAll.assertDoesNotMatch(identCarrierWifiSsid1Imsi1)
+        templateCarrierWifiAll.assertDoesNotMatch(identCarrierWifiSsid1Imsi2)
+        templateCarrierWifiAll.assertDoesNotMatch(identCarrierWifiSsid2Imsi1)
+        templateCarrierWifiAll.assertDoesNotMatch(identCarrierWifiSsid2Imsi2)
+
+        templateCarrierWifiWithInvalidAnySubscriberId.assertDoesNotMatch(identCarrierWifiImsi1)
+        templateCarrierWifiWithInvalidAnySubscriberId.assertDoesNotMatch(identCarrierWifiImsi2)
+        templateCarrierWifiWithInvalidAnySubscriberId.assertDoesNotMatch(identWifiSsid1)
+        templateCarrierWifiWithInvalidAnySubscriberId.assertDoesNotMatch(identWifiSsid2)
+        templateCarrierWifiWithInvalidAnySubscriberId.assertDoesNotMatch(identMobile1)
+        templateCarrierWifiWithInvalidAnySubscriberId.assertDoesNotMatch(identCarrierWifiSsid1Imsi1)
+        templateCarrierWifiWithInvalidAnySubscriberId.assertDoesNotMatch(identCarrierWifiSsid1Imsi2)
+        templateCarrierWifiWithInvalidAnySubscriberId.assertDoesNotMatch(identCarrierWifiSsid2Imsi1)
+        templateCarrierWifiWithInvalidAnySubscriberId.assertDoesNotMatch(identCarrierWifiSsid2Imsi2)
+
+        templateCarrierWifiImsi1.assertMatches(identCarrierWifiImsi1)
+        templateCarrierWifiImsi1.assertDoesNotMatch(identCarrierWifiImsi2)
+        templateCarrierWifiImsi1.assertDoesNotMatch(identWifiSsid1)
+        templateCarrierWifiImsi1.assertDoesNotMatch(identWifiSsid2)
+        templateCarrierWifiImsi1.assertDoesNotMatch(identMobile1)
+        templateCarrierWifiImsi1.assertDoesNotMatch(identCarrierWifiSsid1Imsi1)
+        templateCarrierWifiImsi1.assertDoesNotMatch(identCarrierWifiSsid1Imsi2)
+        templateCarrierWifiImsi1.assertDoesNotMatch(identCarrierWifiSsid2Imsi1)
+        templateCarrierWifiImsi1.assertDoesNotMatch(identCarrierWifiSsid2Imsi2)
+
+        templateCarrierWifiAllWithSsid1.assertDoesNotMatch(identCarrierWifiImsi1)
+        templateCarrierWifiAllWithSsid1.assertDoesNotMatch(identCarrierWifiImsi2)
+        templateCarrierWifiAllWithSsid1.assertDoesNotMatch(identWifiSsid1)
+        templateCarrierWifiAllWithSsid1.assertDoesNotMatch(identWifiSsid2)
+        templateCarrierWifiAllWithSsid1.assertDoesNotMatch(identMobile1)
+        templateCarrierWifiAllWithSsid1.assertMatches(identCarrierWifiSsid1Imsi1)
+        templateCarrierWifiAllWithSsid1.assertMatches(identCarrierWifiSsid1Imsi2)
+        templateCarrierWifiAllWithSsid1.assertDoesNotMatch(identCarrierWifiSsid2Imsi1)
+        templateCarrierWifiAllWithSsid1.assertDoesNotMatch(identCarrierWifiSsid2Imsi2)
+
+        templateCarrierWifiImsi1WithSsid1.assertDoesNotMatch(identCarrierWifiImsi1)
+        templateCarrierWifiImsi1WithSsid1.assertDoesNotMatch(identCarrierWifiImsi2)
+        templateCarrierWifiImsi1WithSsid1.assertDoesNotMatch(identWifiSsid1)
+        templateCarrierWifiImsi1WithSsid1.assertDoesNotMatch(identWifiSsid2)
+        templateCarrierWifiImsi1WithSsid1.assertDoesNotMatch(identMobile1)
+        templateCarrierWifiImsi1WithSsid1.assertMatches(identCarrierWifiSsid1Imsi1)
+        templateCarrierWifiImsi1WithSsid1.assertDoesNotMatch(identCarrierWifiSsid1Imsi2)
+        templateCarrierWifiImsi1WithSsid1.assertDoesNotMatch(identCarrierWifiSsid2Imsi1)
+        templateCarrierWifiImsi1WithSsid1.assertDoesNotMatch(identCarrierWifiSsid2Imsi2)
+    }
+
+    @Test
+    fun testCarrierWildcardMatches() {
+        val templateCarrierWildcardImsi1 = buildTemplateCarrierWildcard(TEST_IMSI1)
+
+        val identMobile1 = buildNetworkIdentity(mockContext, buildMobileNetworkState(TEST_IMSI1),
+                false, TelephonyManager.NETWORK_TYPE_UMTS)
+        val identMobile2 = buildNetworkIdentity(mockContext, buildMobileNetworkState(TEST_IMSI2),
+                false, TelephonyManager.NETWORK_TYPE_UMTS)
+        val identWifiSsid1 = buildNetworkIdentity(
+                mockContext, buildWifiNetworkState(null, TEST_SSID1), true, 0)
+        val identCarrierWifiImsi1 = buildNetworkIdentity(
+                mockContext, buildWifiNetworkState(TEST_IMSI1, null), true, 0)
+        val identCarrierWifiImsi2 = buildNetworkIdentity(
+                mockContext, buildWifiNetworkState(TEST_IMSI2, null), true, 0)
+
+        templateCarrierWildcardImsi1.assertMatches(identCarrierWifiImsi1)
+        templateCarrierWildcardImsi1.assertDoesNotMatch(identCarrierWifiImsi2)
+        templateCarrierWildcardImsi1.assertDoesNotMatch(identWifiSsid1)
+        templateCarrierWildcardImsi1.assertMatches(identMobile1)
+        templateCarrierWildcardImsi1.assertDoesNotMatch(identMobile2)
     }
 
     @Test
@@ -107,7 +226,7 @@ class NetworkTemplateTest {
         val identImsi2 = buildNetworkIdentity(mockContext, buildMobileNetworkState(TEST_IMSI2),
                 false, TelephonyManager.NETWORK_TYPE_UMTS)
         val identWifi = buildNetworkIdentity(
-                mockContext, buildWifiNetworkState(TEST_SSID1), true, 0)
+                mockContext, buildWifiNetworkState(null, TEST_SSID1), true, 0)
 
         // Assert that identity with the same RAT matches.
         templateUmts.assertMatches(identUmts)
