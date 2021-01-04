@@ -585,6 +585,9 @@ public abstract class AndroidKeyStoreKeyPairGeneratorSpi extends KeyPairGenerato
                     mSpec.getKeyValidityForConsumptionEnd()
             ));
         }
+        if (mSpec.isRollbackResistant()) {
+            params.add(KeyStore2ParameterUtils.makeBool(KeymasterDefs.KM_TAG_ROLLBACK_RESISTANT));
+        }
 
         addAlgorithmSpecificParameters(params);
 

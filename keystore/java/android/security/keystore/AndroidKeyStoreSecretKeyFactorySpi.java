@@ -190,7 +190,11 @@ public class AndroidKeyStoreSecretKeyFactorySpi extends SecretKeyFactorySpi {
                     && !keymasterSecureUserIds.contains(getGateKeeperSecureUserId());
         }
 
-        boolean userConfirmationRequired = keyCharacteristics.hwEnforced.getBoolean(KeymasterDefs.KM_TAG_TRUSTED_CONFIRMATION_REQUIRED);
+        boolean userConfirmationRequired =
+                keyCharacteristics.hwEnforced.getBoolean(
+                        KeymasterDefs.KM_TAG_TRUSTED_CONFIRMATION_REQUIRED);
+        boolean rollbackResistant =
+                keyCharacteristics.hwEnforced.getBoolean(KeymasterDefs.KM_TAG_ROLLBACK_RESISTANT);
 
         return new KeyInfo(entryAlias,
                 insideSecureHardware,
@@ -215,7 +219,8 @@ public class AndroidKeyStoreSecretKeyFactorySpi extends SecretKeyFactorySpi {
                 // Keystore 1.0 does not tell us the exact security level of the key
                 // so we report an unknown but secure security level.
                 insideSecureHardware ? KeyProperties.SECURITY_LEVEL_UNKNOWN_SECURE
-                        : KeyProperties.SECURITY_LEVEL_SOFTWARE);
+                        : KeyProperties.SECURITY_LEVEL_SOFTWARE,
+                rollbackResistant);
     }
 
     private static BigInteger getGateKeeperSecureUserId() throws ProviderException {

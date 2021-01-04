@@ -567,7 +567,9 @@ public abstract class AndroidKeyStoreKeyPairGeneratorSpi extends KeyPairGenerato
 
         if (mSpec.isUniqueIdIncluded())
             args.addBoolean(KeymasterDefs.KM_TAG_INCLUDE_UNIQUE_ID);
-
+        if (mSpec.isRollbackResistant()) {
+            args.addBoolean(KeymasterDefs.KM_TAG_ROLLBACK_RESISTANT);
+        }
         return args;
     }
 

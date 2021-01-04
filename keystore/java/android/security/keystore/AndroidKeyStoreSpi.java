@@ -525,6 +525,9 @@ public class AndroidKeyStoreSpi extends KeyStoreSpi {
                         spec.getKeyValidityForOriginationEnd());
                 importArgs.addDateIfNotNull(KeymasterDefs.KM_TAG_USAGE_EXPIRE_DATETIME,
                         spec.getKeyValidityForConsumptionEnd());
+                if (spec.isRollbackResistant()) {
+                    importArgs.addBoolean(KeymasterDefs.KM_TAG_ROLLBACK_RESISTANT);
+                }
             } catch (IllegalArgumentException | IllegalStateException e) {
                 throw new KeyStoreException(e);
             }
@@ -732,6 +735,9 @@ public class AndroidKeyStoreSpi extends KeyStoreSpi {
                     && (!params.isRandomizedEncryptionRequired())) {
                 // Permit caller-provided IV when encrypting with this key
                 args.addBoolean(KeymasterDefs.KM_TAG_CALLER_NONCE);
+            }
+            if (params.isRollbackResistant()) {
+                args.addBoolean(KeymasterDefs.KM_TAG_ROLLBACK_RESISTANT);
             }
         } catch (IllegalArgumentException | IllegalStateException e) {
             throw new KeyStoreException(e);

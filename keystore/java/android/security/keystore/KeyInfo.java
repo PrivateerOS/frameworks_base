@@ -85,6 +85,7 @@ public class KeyInfo implements KeySpec {
     private final boolean mInvalidatedByBiometricEnrollment;
     private final boolean mUserConfirmationRequired;
     private final @KeyProperties.SecurityLevelEnum int mSecurityLevel;
+    private final boolean mRollbackResistant;
 
     /**
      * @hide
@@ -109,7 +110,8 @@ public class KeyInfo implements KeySpec {
             boolean trustedUserPresenceRequired,
             boolean invalidatedByBiometricEnrollment,
             boolean userConfirmationRequired,
-            @KeyProperties.SecurityLevelEnum int securityLevel) {
+            @KeyProperties.SecurityLevelEnum int securityLevel,
+            boolean rollbackResistant) {
         mKeystoreAlias = keystoreKeyAlias;
         mInsideSecureHardware = insideSecureHardware;
         mOrigin = origin;
@@ -134,6 +136,7 @@ public class KeyInfo implements KeySpec {
         mInvalidatedByBiometricEnrollment = invalidatedByBiometricEnrollment;
         mUserConfirmationRequired = userConfirmationRequired;
         mSecurityLevel = securityLevel;
+        mRollbackResistant = rollbackResistant;
     }
 
     /**
@@ -373,5 +376,13 @@ public class KeyInfo implements KeySpec {
      */
     public @KeyProperties.SecurityLevelEnum int getSecurityLevel() {
         return mSecurityLevel;
+    }
+
+    /**
+     * Returns {@code true} if the key is rollback resistant, meaning that when key is deleted,
+     * it is guaranteed to be permanently deleted and unusable by secure hardware.
+     */
+    public boolean isRollbackResistant() {
+        return mRollbackResistant;
     }
 }

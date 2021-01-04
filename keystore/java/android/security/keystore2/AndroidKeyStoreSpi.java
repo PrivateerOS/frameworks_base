@@ -535,6 +535,11 @@ public class AndroidKeyStoreSpi extends KeyStoreSpi {
                         spec.getKeyValidityForConsumptionEnd()
                 ));
             }
+            if (spec.isRollbackResistant()) {
+                importArgs.add(KeyStore2ParameterUtils.makeBool(
+                        KeymasterDefs.KM_TAG_ROLLBACK_RESISTANT
+                ));
+            }
         } catch (IllegalArgumentException | IllegalStateException e) {
             throw new KeyStoreException(e);
         }
@@ -770,6 +775,11 @@ public class AndroidKeyStoreSpi extends KeyStoreSpi {
                 importArgs.add(KeyStore2ParameterUtils.makeDate(
                         KeymasterDefs.KM_TAG_USAGE_EXPIRE_DATETIME,
                         params.getKeyValidityForConsumptionEnd()
+                ));
+            }
+            if (params.isRollbackResistant()) {
+                importArgs.add(KeyStore2ParameterUtils.makeBool(
+                        KeymasterDefs.KM_TAG_ROLLBACK_RESISTANT
                 ));
             }
         } catch (IllegalArgumentException | IllegalStateException e) {

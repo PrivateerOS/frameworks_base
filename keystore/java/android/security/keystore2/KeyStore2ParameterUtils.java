@@ -177,7 +177,7 @@ public abstract class KeyStore2ParameterUtils {
      * Returns true if the given security level is TEE or Strongbox.
      *
      * @param securityLevel the security level to query
-     * @return truw if the given security level is TEE or Strongbox.
+     * @return true if the given security level is TEE or Strongbox.
      */
     static boolean isSecureHardware(@SecurityLevel int securityLevel) {
         return securityLevel == SecurityLevel.TRUSTED_ENVIRONMENT
