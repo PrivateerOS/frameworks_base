@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9851ea68_70c9a5ab",
+        "filename": "core/java/android/net/vcn/VcnUnderlyingNetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-05T07:16:29Z",
+      "side": 1,
+      "message": "Are we missing a \"parameters\"?\n\nAlso, first line is apparently supposed to be a complete sentence, and end with a period.",
+      "range": {
+        "startLine": 39,
+        "startChar": 66,
+        "endLine": 39,
+        "endChar": 67
+      },
+      "revId": "29e52e8176e2cf897940b58a7d436f28b32bdb79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45b5e690_f957fbfd",
+        "filename": "tests/vcn/java/android/net/vcn/VcnUnderlyingNetworkPolicyTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-05T07:16:29Z",
+      "side": 1,
+      "message": "Can these be constants?",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 40,
+        "endChar": 5
+      },
+      "revId": "29e52e8176e2cf897940b58a7d436f28b32bdb79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
