@@ -28,13 +28,13 @@ import static android.net.NetworkStack.PERMISSION_MAINLINE_NETWORK_STACK;
 import static android.os.Process.INVALID_UID;
 import static android.os.Process.SYSTEM_UID;
 
+import android.annotation.AppIdInt;
 import android.annotation.NonNull;
 import android.content.Context;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.PackageManager.NameNotFoundException;
-import android.content.pm.PackageManagerInternal;
 import android.net.INetd;
 import android.net.UidRange;
 import android.os.Build;
@@ -52,7 +52,6 @@ import com.android.internal.annotations.GuardedBy;
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.util.ArrayUtils;
 import com.android.internal.util.IndentingPrintWriter;
-import com.android.server.LocalServices;
 import com.android.server.SystemConfig;
 
 import java.util.ArrayList;
@@ -63,7 +62,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
 import java.util.Set;
-
+import java.util.concurrent.Executor;
 
 /**
  * A utility class to inform Netd of UID permisisons.
@@ -71,7 +70,7 @@ import java.util.Set;
  *
  * @hide
  */
-public class PermissionMonitor implements PackageManagerInternal.PackageListObserver {
+public class PermissionMonitor extends PackageManager.PackageListUpdateCallback {
     private static final String TAG = "PermissionMonitor";
     private static final boolean DBG = true;
     protected static final Boolean SYSTEM = Boolean.TRUE;
@@ -82,6 +81,7 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
     private final UserManager mUserManager;
     private final INetd mNetd;
     private final Dependencies mDeps;
+    private final Executor mExecutor;
 
     // Values are User IDs.
     @GuardedBy("this")
@@ -126,6 +126,7 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
         mUserManager = (UserManager) context.getSystemService(Context.USER_SERVICE);
         mNetd = netd;
         mDeps = deps;
+        mExecutor = command -> command.run();
     }
 
     // Intended to be called only once at startup, after the system is ready. Installs a broadcast
@@ -133,12 +134,7 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
     public synchronized void startMonitoring() {
         log("Monitoring");
 
-        PackageManagerInternal pmi = LocalServices.getService(PackageManagerInternal.class);
-        if (pmi != null) {
-            pmi.getPackageList(this);
-        } else {
-            loge("failed to get the PackageManagerInternal service");
-        }
+        mPackageManager.registerPackageListUpdateCallback(this, mExecutor);
         List<PackageInfo> apps = mPackageManager.getInstalledPackages(GET_PERMISSIONS
                 | MATCH_ANY_USER);
         if (apps == null) {
@@ -359,25 +355,26 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
     }
 
     /**
-     * Called when a package is added.
+     * Notify that the package was installed to system.
      *
      * @param packageName The name of the new package.
-     * @param uid The uid of the new package.
+     * @param appId The app id (or base uid) of the new package.
      *
      * @hide
      */
     @Override
-    public synchronized void onPackageAdded(@NonNull final String packageName, final int uid) {
-        sendPackagePermissionsForUid(uid, getPermissionForUid(uid));
+    public synchronized void onPackageAdded(@NonNull final String packageName,
+            @AppIdInt final int appId) {
+        sendPackagePermissionsForUid(appId, getPermissionForUid(appId));
 
         // If multiple packages share a UID (cf: android:sharedUserId) and ask for different
         // permissions, don't downgrade (i.e., if it's already SYSTEM, leave it as is).
-        final Boolean permission = highestPermissionForUid(mApps.get(uid), packageName);
-        if (permission != mApps.get(uid)) {
-            mApps.put(uid, permission);
+        final Boolean permission = highestPermissionForUid(mApps.get(appId), packageName);
+        if (permission != mApps.get(appId)) {
+            mApps.put(appId, permission);
 
             Map<Integer, Boolean> apps = new HashMap<>();
-            apps.put(uid, permission);
+            apps.put(appId, permission);
             update(mUsers, apps, true);
         }
 
@@ -385,47 +382,48 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
         // This needs to happen after the mApps update above, since removeBypassingUids() depends
         // on mApps to check if the package can bypass VPN.
         for (Map.Entry<String, Set<UidRange>> vpn : mVpnUidRanges.entrySet()) {
-            if (UidRange.containsUid(vpn.getValue(), uid)) {
+            if (UidRange.containsUid(vpn.getValue(), appId)) {
                 final Set<Integer> changedUids = new HashSet<>();
-                changedUids.add(uid);
+                changedUids.add(appId);
                 removeBypassingUids(changedUids, /* vpnAppUid */ -1);
                 updateVpnUids(vpn.getKey(), changedUids, true);
             }
         }
-        mAllApps.add(UserHandle.getAppId(uid));
+        mAllApps.add(UserHandle.getAppId(appId));
     }
 
     /**
-     * Called when a package is removed.
+     * Notify that the package was removed from system.
      *
-     * @param packageName The name of the removed package or null.
-     * @param uid containing the integer uid previously assigned to the package.
+     * @param packageName The name of the removed package.
+     * @param appId The app id (or base uid) of the removed package.
      *
      * @hide
      */
     @Override
-    public synchronized void onPackageRemoved(@NonNull final String packageName, final int uid) {
-        sendPackagePermissionsForUid(uid, getPermissionForUid(uid));
+    public synchronized void onPackageRemoved(@NonNull final String packageName,
+            @AppIdInt final int appId) {
+        sendPackagePermissionsForUid(appId, getPermissionForUid(appId));
 
         // If the newly-removed package falls within some VPN's uid range, update Netd with it.
         // This needs to happen before the mApps update below, since removeBypassingUids() depends
         // on mApps to check if the package can bypass VPN.
         for (Map.Entry<String, Set<UidRange>> vpn : mVpnUidRanges.entrySet()) {
-            if (UidRange.containsUid(vpn.getValue(), uid)) {
+            if (UidRange.containsUid(vpn.getValue(), appId)) {
                 final Set<Integer> changedUids = new HashSet<>();
-                changedUids.add(uid);
+                changedUids.add(appId);
                 removeBypassingUids(changedUids, /* vpnAppUid */ -1);
                 updateVpnUids(vpn.getKey(), changedUids, false);
             }
         }
         // If the package has been removed from all users on the device, clear it form mAllApps.
-        if (mPackageManager.getNameForUid(uid) == null) {
-            mAllApps.remove(UserHandle.getAppId(uid));
+        if (mPackageManager.getNameForUid(appId) == null) {
+            mAllApps.remove(UserHandle.getAppId(appId));
         }
 
         Map<Integer, Boolean> apps = new HashMap<>();
         Boolean permission = null;
-        String[] packages = mPackageManager.getPackagesForUid(uid);
+        String[] packages = mPackageManager.getPackagesForUid(appId);
         if (packages != null && packages.length > 0) {
             for (String name : packages) {
                 permission = highestPermissionForUid(permission, name);
@@ -437,31 +435,32 @@ public class PermissionMonitor implements PackageManagerInternal.PackageListObse
                 }
             }
         }
-        if (permission == mApps.get(uid)) {
+        if (permission == mApps.get(appId)) {
             // The permissions of this UID have not changed. Nothing to do.
             return;
         } else if (permission != null) {
-            mApps.put(uid, permission);
-            apps.put(uid, permission);
+            mApps.put(appId, permission);
+            apps.put(appId, permission);
             update(mUsers, apps, true);
         } else {
-            mApps.remove(uid);
-            apps.put(uid, NETWORK);  // doesn't matter which permission we pick here
+            mApps.remove(appId);
+            apps.put(appId, NETWORK);  // doesn't matter which permission we pick here
             update(mUsers, apps, false);
         }
     }
 
     /**
-     * Called when a package is changed.
+     * Notify that the package was changed(either installed for a specific user or updated).
      *
      * @param packageName The name of the changed package.
-     * @param uid The uid of the changed package.
+     * @param appId The app id (or base uid) of the changed package.
      *
      * @hide
      */
     @Override
-    public synchronized void onPackageChanged(@NonNull final String packageName, final int uid) {
-        sendPackagePermissionsForUid(uid, getPermissionForUid(uid));
+    public synchronized void onPackageChanged(@NonNull final String packageName,
+            @AppIdInt final int appId) {
+        sendPackagePermissionsForUid(appId, getPermissionForUid(appId));
     }
 
     private static int getNetdPermissionMask(String[] requestedPermissions,
