@@ -16,6 +16,23 @@
       "message": "applied fix from ag/13275653",
       "revId": "1eb1f13ea076d5a3c6a1a81f1735816cf03b7c06",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "621c0f09_beb4204c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2021-01-05T17:33:29Z",
+      "side": 1,
+      "message": "Should we update the copyright years to 2021?",
+      "revId": "1eb1f13ea076d5a3c6a1a81f1735816cf03b7c06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
