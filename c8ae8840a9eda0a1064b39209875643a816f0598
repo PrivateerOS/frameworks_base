@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f9ef35d_c3058c9b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1045544
+      },
+      "writtenOn": "2021-01-05T18:26:38Z",
+      "side": 1,
+      "message": "svv@: the edit lost +2 so you\u0027ll need to reapprove",
+      "revId": "c8ae8840a9eda0a1064b39209875643a816f0598",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
