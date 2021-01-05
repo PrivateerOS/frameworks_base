@@ -33,6 +33,24 @@
       "message": "Hey Max,\n\nCould you please add a CTS test for this? There are instructions in https://source.corp.google.com/android/cts/tests/tests/hardware/src/android/hardware/input/cts/tests/",
       "revId": "bc245a2a519e33d5b7907be7e1bd60f24a800a7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82012a09_78976539",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1498329
+      },
+      "writtenOn": "2021-01-05T03:57:43Z",
+      "side": 1,
+      "message": "Hi Siarhei,\n\nThe CTS test is created at https://googleplex-android-review.git.corp.google.com/c/platform/cts/+/13250858. \nShall we submit this .kl change first since the test is pending on this?\n\nThanks\n\n-Max",
+      "parentUuid": "d4f0163c_90c4a9d5",
+      "revId": "bc245a2a519e33d5b7907be7e1bd60f24a800a7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
