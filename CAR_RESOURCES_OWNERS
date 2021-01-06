@@ -1,0 +1,6 @@
+# OWNERS of resources used on automotive builds
+
+include platform/packages/services/Car:/OWNERS
+
+hseog@google.com
+stenning@google.com
