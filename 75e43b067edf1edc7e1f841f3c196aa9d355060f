@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25e0aff5_7ac49683",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-06T02:26:36Z",
+      "side": 1,
+      "message": "Remind me why is this broken out separately? Is this because we want to puppetmaster the whole thing so that IKE isn\u0027t doing it internally?\n\nAnd it\u0027s big enough that we want it separate from Connecting (it\u0027s part of connecting, in theory, no?).",
+      "range": {
+        "startLine": 64,
+        "startChar": 9,
+        "endLine": 64,
+        "endChar": 27
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82c29537_4c24166a",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-06T02:26:36Z",
+      "side": 1,
+      "message": "I\u0027m surprised there\u0027s no \"disconnecting\" state while teardowns are occurring...",
+      "range": {
+        "startLine": 91,
+        "startChar": 40,
+        "endLine": 91,
+        "endChar": 41
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4dae5163_52eb14c1",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-06T02:26:36Z",
+      "side": 1,
+      "message": "Ok, I started trying to think about this and realized I don\u0027t have enough brainpower left. I\u0027ll continue reviewing from here tomorrow.",
+      "range": {
+        "startLine": 251,
+        "startChar": 16,
+        "endLine": 251,
+        "endChar": 29
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
