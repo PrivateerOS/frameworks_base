@@ -16,6 +16,24 @@
       "message": "(left a comment on the change that added the filegroup)",
       "revId": "92f546d4bd3e7a011a197231deda4ab9c5e7b02c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "25f27ae9_35856974",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 28
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-01-06T01:23:16Z",
+      "side": 1,
+      "message": "Answered there: the binder calls are internal to the module (both NetworkAgent and ConnectivityService are planned to be in the module, and NetworkAgent is the @SystemApi that would be used outside).",
+      "parentUuid": "0196a45e_01dc63c8",
+      "revId": "92f546d4bd3e7a011a197231deda4ab9c5e7b02c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
