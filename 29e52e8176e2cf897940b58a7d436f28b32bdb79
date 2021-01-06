@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e953908_e01f8f87",
+        "filename": "core/java/android/net/vcn/VcnUnderlyingNetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-01-06T00:55:51Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "9851ea68_70c9a5ab",
+      "range": {
+        "startLine": 39,
+        "startChar": 66,
+        "endLine": 39,
+        "endChar": 67
+      },
+      "revId": "29e52e8176e2cf897940b58a7d436f28b32bdb79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "45b5e690_f957fbfd",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-05T07:16:29Z",
       "side": 1,
       "message": "Can these be constants?",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 40,
+        "endChar": 5
+      },
+      "revId": "29e52e8176e2cf897940b58a7d436f28b32bdb79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d30f2b4_199e591c",
+        "filename": "tests/vcn/java/android/net/vcn/VcnUnderlyingNetworkPolicyTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-01-06T00:55:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "45b5e690_f957fbfd",
       "range": {
         "startLine": 29,
         "startChar": 0,
