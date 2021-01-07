@@ -1,0 +1,28 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6bf392b5_2865c207",
+        "filename": "core/res/res/values/attrs.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 8973,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2021-01-07T20:10:48Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "7e61aa69_6e43926f",
+      "range": {
+        "startLine": 8973,
+        "startChar": 0,
+        "endLine": 8973,
+        "endChar": 105
+      },
+      "revId": "7118bf8704911ce80cd1dacc3b4470470abd6e1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
