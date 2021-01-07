@@ -49,6 +49,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c63cbbba_455b5507",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "If we\u0027re tearing everything down, we can just tell IKE to shutdown and exit independently; IKE will continue to perform it\u0027s shutdown sequence asynchronously.\n\nSimilarly, tearing down a NetworkAgent is also async.",
+      "parentUuid": "82c29537_4c24166a",
+      "range": {
+        "startLine": 91,
+        "startChar": 40,
+        "endLine": 91,
+        "endChar": 41
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c5294f15_54fdba15",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 16
@@ -72,6 +96,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "aa5289e6_e373c126",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "Changed it a little; it\u0027s somewhat different from a new network being created/destroyed, since it\u0027s just whatever the UnderlyingNetworkTracker chooses as the underlying network.",
+      "parentUuid": "c5294f15_54fdba15",
+      "range": {
+        "startLine": 123,
+        "startChar": 7,
+        "endLine": 123,
+        "endChar": 94
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fadf68ec_be028537",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 16
@@ -83,6 +131,30 @@
       "writtenOn": "2021-01-06T19:08:40Z",
       "side": 1,
       "message": "There are more-explicit patterns to support this kind of thing. For instance, you can have a messageId and a bespoke Object for each message type... that would allow message type switches but give flexibility in the parameters passed. As a prolific abuser of the existing Message class/arguments structure, I can tell you that I\u0027ve gotten myself into trouble more than once trying to be clever. A standard failure mode is that you forget to update one usage that\u0027s rarely hit but update the rest. :-)\n\nDon\u0027t spend a bunch of time on it, but consider whether there\u0027s an easy way to make this less error-prone.",
+      "range": {
+        "startLine": 129,
+        "startChar": 6,
+        "endLine": 131,
+        "endChar": 69
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "04791d28_fb3d34e9",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "fadf68ec_be028537",
       "range": {
         "startLine": 129,
         "startChar": 6,
@@ -118,6 +190,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "458f27c6_ed42910e",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "Yep, that shouldn\u0027t be a problem. We\u0027d just update the list of addresses resolved, and then perform a mobike switch later.",
+      "parentUuid": "5458911a_f2a7a369",
+      "range": {
+        "startLine": 136,
+        "startChar": 6,
+        "endLine": 136,
+        "endChar": 42
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ee2b25bc_a4404def",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 16
@@ -129,6 +225,30 @@
       "writtenOn": "2021-01-06T19:08:40Z",
       "side": 1,
       "message": "One of the things I was thinking about over break is whether timers are the best approach to retries. I am all for the insanity-based method (try the same thing expecting a different result), but changes to underlying networks/network conditions seem likely to resolve issues (depending on what those issues are), and might provide a better-balanced when-to-retry signal. Let\u0027s neither:\na) lock ourselves into a timer-only approach; nor,\nb) spend time doing anything except timers for now.\n\nThis might impact the naming though, and I don\u0027t know if event-based retries have any other impact on the state machine.",
+      "range": {
+        "startLine": 156,
+        "startChar": 29,
+        "endLine": 156,
+        "endChar": 56
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7209579f_e14407c6",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "Yep, that was actually the plan. If you look at l.460, the javadoc actually notes that we\u0027ll stay in that state until:\n\n1. the timer fires, or\n2. a new network is selected.\n\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/1515258/16/services/core/java/com/android/server/vcn/VcnGatewayConnection.java#489",
+      "parentUuid": "ee2b25bc_a4404def",
       "range": {
         "startLine": 156,
         "startChar": 29,
@@ -162,6 +282,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad2f0c1a_05782565",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2fec1c45_d57436ce",
+      "range": {
+        "startLine": 168,
+        "startChar": 85,
+        "endLine": 168,
+        "endChar": 88
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "563e6aca_fc24a632",
@@ -175,6 +319,30 @@
       "writtenOn": "2021-01-06T19:08:40Z",
       "side": 1,
       "message": "Before submit, can you spend 2-3 minutes and do a formatting scrub? I won\u0027t go nitting this to death.",
+      "range": {
+        "startLine": 210,
+        "startChar": 67,
+        "endLine": 210,
+        "endChar": 76
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8af6215_79c77e32",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "Ack. AIUI, all these are allowed according to javadoc guides; you can have full sentences with periods, or phrases without periods. Changed all of them to sentences just for consistency.\n\nhttps://www.oracle.com/technical-resources/articles/java/javadoc-tool.html",
+      "parentUuid": "563e6aca_fc24a632",
       "range": {
         "startLine": 210,
         "startChar": 67,
@@ -210,6 +378,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f66b8621_512f49e7",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "It\u0027s to separate the events between an arbitrary number of sessions; in the case of multiple active IKE sessions (eg one gracefully shutting down while another is connecting) and maybe even DNS queries active, this identifies the \"sessions\" for which the events are for.\n\nThis is primarily used as an obsolescence window, ensuring that old sessions that may still have additional events fire after they are obsolete (think IKE session shutdown, or something in the handler queue when a IKE Session is torn down, or DNS query is cancelled).",
+      "parentUuid": "fcb0545d_1b333f62",
+      "range": {
+        "startLine": 231,
+        "startChar": 6,
+        "endLine": 231,
+        "endChar": 60
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "259b7eea_28cad449",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 16
@@ -221,6 +413,30 @@
       "writtenOn": "2021-01-06T19:08:40Z",
       "side": 1,
       "message": "nit \"an\".",
+      "range": {
+        "startLine": 238,
+        "startChar": 26,
+        "endLine": 238,
+        "endChar": 27
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "918b294d_ff7493dd",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "259b7eea_28cad449",
       "range": {
         "startLine": 238,
         "startChar": 26,
@@ -254,6 +470,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "67edf51f_dcf1b688",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "4dae5163_52eb14c1",
+      "range": {
+        "startLine": 251,
+        "startChar": 16,
+        "endLine": 251,
+        "endChar": 29
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a91b24d6_22080f29",
@@ -267,6 +507,30 @@
       "writtenOn": "2021-01-06T19:08:40Z",
       "side": 1,
       "message": "nit, suggest: mFailedRetries or mFailedRetryCount? (as opposed to mRemainingAttempts)?",
+      "range": {
+        "startLine": 271,
+        "startChar": 16,
+        "endLine": 271,
+        "endChar": 27
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "66bbd47b_f999533f",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a91b24d6_22080f29",
       "range": {
         "startLine": 271,
         "startChar": 16,
@@ -302,6 +566,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "29ca4930_23fb99f7",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 388,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "Yeah, that\u0027s an optimization that can be made based on these reasons. Ultimately, in most cases we can opt to use kill() to free up resources quickly, and the server will need to handle the timeout anyways.",
+      "parentUuid": "25f6873b_f650b149",
+      "range": {
+        "startLine": 388,
+        "startChar": 20,
+        "endLine": 388,
+        "endChar": 61
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "93650c12_a2f17236",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 16
@@ -313,6 +601,30 @@
       "writtenOn": "2021-01-06T19:08:40Z",
       "side": 1,
       "message": "this feels like it shouldn\u0027t ever be a thing. Is there a way to ensure that getHandler() is never null? If not, can you help me understand why/how the handler could ever be null?",
+      "range": {
+        "startLine": 394,
+        "startChar": 12,
+        "endLine": 394,
+        "endChar": 22
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db38ca21_b19de868",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-07T08:56:26Z",
+      "side": 1,
+      "message": "getHandler() can be null if the statemachine has quit. Why the implementers of StateMachine chose this pattern, I do not know. Even the handler class doesn\u0027t have a shutdown or quit method.\n\nMost StateMachine methods guard against this, but the remove-message-with-token is not re-exposed from the internal SM handler.",
+      "parentUuid": "93650c12_a2f17236",
       "range": {
         "startLine": 394,
         "startChar": 12,
