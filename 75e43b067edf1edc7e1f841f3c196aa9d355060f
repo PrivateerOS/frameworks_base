@@ -73,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4f3463a5_3f724bb6",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-07T19:20:09Z",
+      "side": 1,
+      "message": "From a hygiene perspective, a disconnecting state that can attempt graceful shutdown (and receive affirmative confirmation that it worked) is a really nice thing. It helps you collect info and understand when something didn\u0027t go wrong, and it can also allow certain types of teardowns to \"escalate\". For instance, that\u0027s how we\u0027d call IkeSession.close() and then after some time call IkeSession.kill(). :-)\n\nI\u0027m also wondering about the tracking of resource usage if we have the ability to spin up arbitrary numbers of sessions while others are exiting. Maybe I\u0027m way off the mark here, but my spidey sense tells me that we should have the facility to clean up in an orderly and graceful manner.",
+      "parentUuid": "c63cbbba_455b5507",
+      "range": {
+        "startLine": 91,
+        "startChar": 40,
+        "endLine": 91,
+        "endChar": 41
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c5294f15_54fdba15",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 16
@@ -108,6 +132,30 @@
       "side": 1,
       "message": "Changed it a little; it\u0027s somewhat different from a new network being created/destroyed, since it\u0027s just whatever the UnderlyingNetworkTracker chooses as the underlying network.",
       "parentUuid": "c5294f15_54fdba15",
+      "range": {
+        "startLine": 123,
+        "startChar": 7,
+        "endLine": 123,
+        "endChar": 94
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f38d51c6_a5cc0efb",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-07T19:20:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aa5289e6_e373c126",
       "range": {
         "startLine": 123,
         "startChar": 7,
@@ -402,6 +450,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1c6d477e_852bd08c",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-07T19:20:09Z",
+      "side": 1,
+      "message": "So is it a sessionId? Or a genId that can change multiple times per session (but will always also change on a session boundary)?",
+      "parentUuid": "f66b8621_512f49e7",
+      "range": {
+        "startLine": 231,
+        "startChar": 6,
+        "endLine": 231,
+        "endChar": 60
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "259b7eea_28cad449",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 16
@@ -590,6 +662,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4c41518e_421597ea",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 388,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-07T19:20:09Z",
+      "side": 1,
+      "message": "Kill by default? Yan, have you logged into Ben\u0027s account?\n\nBut seriously, I\u0027m not thrilled with kill-by-default. Comments made elsewhere in the state machine.",
+      "parentUuid": "29ca4930_23fb99f7",
+      "range": {
+        "startLine": 388,
+        "startChar": 20,
+        "endLine": 388,
+        "endChar": 61
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "93650c12_a2f17236",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 16
@@ -625,6 +721,30 @@
       "side": 1,
       "message": "getHandler() can be null if the statemachine has quit. Why the implementers of StateMachine chose this pattern, I do not know. Even the handler class doesn\u0027t have a shutdown or quit method.\n\nMost StateMachine methods guard against this, but the remove-message-with-token is not re-exposed from the internal SM handler.",
       "parentUuid": "93650c12_a2f17236",
+      "range": {
+        "startLine": 394,
+        "startChar": 12,
+        "endLine": 394,
+        "endChar": 22
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b0b07705_cf3e1b06",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-07T19:20:09Z",
+      "side": 1,
+      "message": "Comment plz.",
+      "parentUuid": "db38ca21_b19de868",
       "range": {
         "startLine": 394,
         "startChar": 12,

@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db3133bd_d5a51f02",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-07T19:20:09Z",
+      "side": 1,
+      "message": "nit: it\u0027s idiomatic to use the word \"info\" for this (or omit it entirely since it\u0027s generally clear from context).",
+      "range": {
+        "startLine": 124,
+        "startChar": 27,
+        "endLine": 124,
+        "endChar": 32
+      },
+      "revId": "e6223b929fafdeb9d3c28db6943a011934f8bdd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b4a6e56_2d5fb23b",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-07T19:20:09Z",
+      "side": 1,
+      "message": "This change will pay off.",
+      "range": {
+        "startLine": 140,
+        "startChar": 25,
+        "endLine": 140,
+        "endChar": 58
+      },
+      "revId": "e6223b929fafdeb9d3c28db6943a011934f8bdd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b607ddf_4069d479",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-07T19:20:09Z",
+      "side": 1,
+      "message": "Unless you need to use these, you don\u0027t have to bother with them. The only rule is that you need to either override both or neither.",
+      "range": {
+        "startLine": 147,
+        "startChar": 0,
+        "endLine": 160,
+        "endChar": 9
+      },
+      "revId": "e6223b929fafdeb9d3c28db6943a011934f8bdd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
