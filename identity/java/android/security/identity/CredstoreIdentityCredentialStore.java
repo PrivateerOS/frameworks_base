@@ -163,4 +163,44 @@ class CredstoreIdentityCredentialStore extends IdentityCredentialStore {
         }
     }
 
+
+    @Override
+    public IdentityCredentialStoreCapabilities getCapabilities() {
+        try {
+            SecurityHardwareInfoParcel info;
+            info = mStore.getSecurityHardwareInfo();
+
+            boolean isDirectAccess = info.directAccess;
+            String[] supportedDocTypes = info.supportedDocTypes;
+            boolean isDeleteSupported = false;
+            boolean isUpdateSupported = false;
+            boolean isProveOwnershipSupported = false;
+            boolean isStaticAuthenticationDataExpirationDateSupported = false;
+
+            // Version 202101 features
+            if (info.featureVersion >= 202101) {
+                isDeleteSupported = true;
+                isUpdateSupported = true;
+                isProveOwnershipSupported = true;
+                isStaticAuthenticationDataExpirationDateSupported = true;
+            }
+
+            IdentityCredentialStoreCapabilities capabilities =
+                    new SimpleIdentityCredentialStoreCapabilities(
+                        isDirectAccess,
+                        info.featureVersion,
+                        supportedDocTypes,
+                        isDeleteSupported,
+                        isUpdateSupported,
+                        isProveOwnershipSupported,
+                        isStaticAuthenticationDataExpirationDateSupported);
+
+            return capabilities;
+        } catch (android.os.RemoteException e) {
+            throw new RuntimeException("Unexpected RemoteException ", e);
+        } catch (android.os.ServiceSpecificException e) {
+            throw new RuntimeException("Unexpected ServiceSpecificException with code "
+                    + e.errorCode, e);
+        }
+    }
 }
