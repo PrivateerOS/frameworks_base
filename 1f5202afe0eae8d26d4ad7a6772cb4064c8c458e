@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c32a35df_a2df99d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2021-01-07T17:22:09Z",
+      "side": 1,
+      "message": "John, adding you to resolve the OWNERS changes here since you satisfy both sets.\n\nThis commit is a subset of the internal change sitting at http://ag/13282238. When this lands, that one can move forward.",
+      "revId": "1f5202afe0eae8d26d4ad7a6772cb4064c8c458e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
