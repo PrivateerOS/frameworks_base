@@ -16,6 +16,23 @@
       "message": "I\u0027d recommend asking the TV folks for help with code review in this area, as I\u0027m not a TV expert.",
       "revId": "0ccae22b7ef8d35b79c9b53fd65cf2c052cf1b64",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "856d8323_bd48ac0e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2021-01-08T17:21:06Z",
+      "side": 1,
+      "message": "Hi Jeff,\n\nI reviewed the CL from TV side.\nAdded Sungsoo for TV API-review.\nAdded you to review core/res/res/values/attrs.xml which I can\u0027t find TV folks from the owners.\n",
+      "revId": "0ccae22b7ef8d35b79c9b53fd65cf2c052cf1b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
