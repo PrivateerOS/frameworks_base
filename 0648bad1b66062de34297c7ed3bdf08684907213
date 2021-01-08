@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2853f07a_fd902f2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010363
+      },
+      "writtenOn": "2021-01-08T18:56:20Z",
+      "side": 1,
+      "message": "Clean revert of a Droidfood blocking bug, using Global-Approval to override OWNERS.",
+      "revId": "0648bad1b66062de34297c7ed3bdf08684907213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
