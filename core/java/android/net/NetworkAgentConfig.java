@@ -115,22 +115,6 @@ public final class NetworkAgentConfig implements Parcelable {
     }
 
     /**
-     * For mobile networks, this is the subscriber ID (such as IMSI).
-     *
-     * @hide
-     */
-    public String subscriberId;
-
-    /**
-     * @return the subscriber ID, or null if none.
-     * @hide
-     */
-    @Nullable
-    public String getSubscriberId() {
-        return subscriberId;
-    }
-
-    /**
      * Set to skip 464xlat. This means the device will treat the network as IPv6-only and
      * will not attempt to detect a NAT64 via RFC 7050 DNS lookups.
      *
@@ -265,18 +249,6 @@ public final class NetworkAgentConfig implements Parcelable {
         public Builder setPartialConnectivityAcceptable(
                 final boolean partialConnectivityAcceptable) {
             mConfig.acceptPartialConnectivity = partialConnectivityAcceptable;
-            return this;
-        }
-
-        /**
-         * Sets the subscriber ID for this network.
-         *
-         * @return this builder, to facilitate chaining.
-         * @hide
-         */
-        @NonNull
-        public Builder setSubscriberId(@Nullable String subscriberId) {
-            mConfig.subscriberId = subscriberId;
             return this;
         }
 
