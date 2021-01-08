@@ -33,6 +33,52 @@
       "message": "Hi Jeff,\n\nI reviewed the CL from TV side.\nAdded Sungsoo for TV API-review.\nAdded you to review core/res/res/values/attrs.xml which I can\u0027t find TV folks from the owners.\n",
       "revId": "0ccae22b7ef8d35b79c9b53fd65cf2c052cf1b64",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80442e31_c8234cc5",
+        "filename": "core/res/res/values/public.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 3035,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-01-08T19:38:48Z",
+      "side": 1,
+      "message": "Hmm, we typically don\u0027t reserve these ID values until a platform release is being finalized.  Leaving the ID value undefined will let the system allocate them dynamically.\n\nSince you\u0027re adding this attribute to the \"S\" platform, I believe you should add it into the existing \u003cpublic-group\u003e below at line 3046.",
+      "range": {
+        "startLine": 3029,
+        "startChar": 0,
+        "endLine": 3035,
+        "endChar": 0
+      },
+      "revId": "0ccae22b7ef8d35b79c9b53fd65cf2c052cf1b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bad2520b_57df0548",
+        "filename": "core/res/res/values/public.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 3053,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-01-08T19:38:48Z",
+      "side": 1,
+      "message": "I\u0027m expecting that delta to this file should be a 1 line change which adds your new attribute at this location *without* an ID valid defined.  (The ID will be assigned during S API finalization.)",
+      "range": {
+        "startLine": 3053,
+        "startChar": 0,
+        "endLine": 3053,
+        "endChar": 42
+      },
+      "revId": "0ccae22b7ef8d35b79c9b53fd65cf2c052cf1b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
