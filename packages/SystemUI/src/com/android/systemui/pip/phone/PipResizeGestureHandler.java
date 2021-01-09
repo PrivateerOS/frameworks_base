@@ -292,7 +292,7 @@ public class PipResizeGestureHandler {
     }
 
     private boolean isInValidSysUiState() {
-        return (mSysUiState.getFlags() & INVALID_SYSUI_STATE_MASK) == 0;
+        return (mSysUiState.getFlags(mContext.getDisplayId()) & INVALID_SYSUI_STATE_MASK) == 0;
     }
 
     private void onMotionEvent(MotionEvent ev) {

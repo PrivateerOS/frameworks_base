@@ -109,6 +109,7 @@ public class EdgeBackGestureHandler extends CurrentUserTracker implements Displa
                 public void onQuickSwitchToNewTask(@Surface.Rotation int rotation) {
                     mStartingQuickstepRotation = rotation;
                     updateDisabledForQuickstep();
+                    updateDisabledForQuickstep();
                 }
             };
 
@@ -238,7 +239,11 @@ public class EdgeBackGestureHandler extends CurrentUserTracker implements Displa
                 mContext.getMainThreadHandler(), mContext, this::onNavigationSettingsChanged);
 
         updateCurrentUserResources();
-        sysUiFlagContainer.addCallback(sysUiFlags -> mSysUiFlags = sysUiFlags);
+        sysUiFlagContainer.addCallback((displayId, sysUiFlags) -> {
+            if (mContext.getDisplayId() == displayId) {
+                mSysUiFlags = sysUiFlags;
+            }
+        });
     }
 
     public void updateCurrentUserResources() {

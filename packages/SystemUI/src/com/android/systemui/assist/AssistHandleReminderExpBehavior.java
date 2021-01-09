@@ -398,7 +398,11 @@ final class AssistHandleReminderExpBehavior implements BehaviorController {
         callbackForCurrentState(/* justUnlocked = */ false);
     }
 
-    private void handleSystemUiStateChanged(int sysuiStateFlags) {
+    private void handleSystemUiStateChanged(int displayId, int sysuiStateFlags) {
+        if (mContext.getDisplayId() != displayId) {
+            return;
+        }
+
         boolean isNavBarHidden =
                 (sysuiStateFlags & QuickStepContract.SYSUI_STATE_NAV_BAR_HIDDEN) != 0;
         if (mIsNavBarHidden == isNavBarHidden) {

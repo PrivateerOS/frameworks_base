@@ -271,6 +271,7 @@ public class AssistManager {
                         } else if (SET_ASSIST_GESTURE_CONSTRAINED_ACTION.equals(action)) {
                             mSysUiState.get()
                                     .setFlag(
+                                            DEFAULT_DISPLAY,
                                             SYSUI_STATE_ASSIST_GESTURE_CONSTRAINED,
                                             hints.getBoolean(CONSTRAINED_KEY, false))
                                     .commitUpdate(DEFAULT_DISPLAY);

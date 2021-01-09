@@ -135,7 +135,7 @@ final class AssistHandleLikeHomeBehavior implements BehaviorController {
         callbackForCurrentState();
     }
 
-    private void handleSystemUiStateChange(int sysuiStateFlags) {
+    private void handleSystemUiStateChange(int displayId, int sysuiStateFlags) {
         boolean isHomeHandleHiding = isHomeHandleHiding(sysuiStateFlags);
         if (mIsHomeHandleHiding == isHomeHandleHiding) {
             return;

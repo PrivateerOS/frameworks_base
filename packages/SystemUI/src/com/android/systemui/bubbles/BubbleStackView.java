@@ -1681,7 +1681,7 @@ public class BubbleStackView extends FrameLayout
         hideCurrentInputMethod();
 
         mSysUiState
-                .setFlag(QuickStepContract.SYSUI_STATE_BUBBLES_EXPANDED, shouldExpand)
+                .setFlag(mContext.getDisplayId(), QuickStepContract.SYSUI_STATE_BUBBLES_EXPANDED, shouldExpand)
                 .commitUpdate(mContext.getDisplayId());
 
         if (mIsExpanded) {

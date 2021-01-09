@@ -514,7 +514,7 @@ public class OverviewProxyService extends CurrentUserTracker implements
 
             // Force-update the systemui state flags
             updateSystemUiStateFlags();
-            notifySystemUiStateFlags(mSysUiState.getFlags());
+            notifySystemUiStateFlags(mContext.getDisplayId(), mSysUiState.getFlags(mContext.getDisplayId()));
 
             notifyConnectionChanged();
         }
@@ -595,7 +595,7 @@ public class OverviewProxyService extends CurrentUserTracker implements
         commandQueue.addCallback(new CommandQueue.Callbacks() {
             @Override
             public void onTracingStateChanged(boolean enabled) {
-                mSysUiState.setFlag(SYSUI_STATE_TRACING_ENABLED, enabled)
+                mSysUiState.setFlag(mContext.getDisplayId(), SYSUI_STATE_TRACING_ENABLED, enabled)
                         .commitUpdate(mContext.getDisplayId());
             }
         });
@@ -647,14 +647,14 @@ public class OverviewProxyService extends CurrentUserTracker implements
         }
     }
 
-    private void notifySystemUiStateFlags(int flags) {
+    private void notifySystemUiStateFlags(int displayId, int flags) {
         if (SysUiState.DEBUG) {
             Log.d(TAG_OPS, "Notifying sysui state change to overview service: proxy="
                     + mOverviewProxy + " flags=" + flags);
         }
         try {
             if (mOverviewProxy != null) {
-                mOverviewProxy.onSystemUiStateChanged(flags);
+                mOverviewProxy.onSystemUiStateChanged(displayId, flags);
             }
         } catch (RemoteException e) {
             Log.e(TAG_OPS, "Failed to notify sysui state change", e);
@@ -663,11 +663,11 @@ public class OverviewProxyService extends CurrentUserTracker implements
 
     private void onStatusBarStateChanged(boolean keyguardShowing, boolean keyguardOccluded,
             boolean bouncerShowing) {
-        mSysUiState.setFlag(SYSUI_STATE_STATUS_BAR_KEYGUARD_SHOWING,
+        mSysUiState.setFlag(mContext.getDisplayId(), SYSUI_STATE_STATUS_BAR_KEYGUARD_SHOWING,
                         keyguardShowing && !keyguardOccluded)
-                .setFlag(SYSUI_STATE_STATUS_BAR_KEYGUARD_SHOWING_OCCLUDED,
+                .setFlag(mContext.getDisplayId(), SYSUI_STATE_STATUS_BAR_KEYGUARD_SHOWING_OCCLUDED,
                         keyguardShowing && keyguardOccluded)
-                .setFlag(SYSUI_STATE_BOUNCER_SHOWING, bouncerShowing)
+                .setFlag(mContext.getDisplayId(), SYSUI_STATE_BOUNCER_SHOWING, bouncerShowing)
                 .commitUpdate(mContext.getDisplayId());
     }
 

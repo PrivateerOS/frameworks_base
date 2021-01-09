@@ -779,13 +779,13 @@ public class NavigationBarView extends FrameLayout implements
     public void updateDisabledSystemUiStateFlags() {
         int displayId = mContext.getDisplayId();
 
-        mSysUiFlagContainer.setFlag(SYSUI_STATE_SCREEN_PINNING,
+        mSysUiFlagContainer.setFlag(displayId, SYSUI_STATE_SCREEN_PINNING,
                         ActivityManagerWrapper.getInstance().isScreenPinningActive())
-                .setFlag(SYSUI_STATE_OVERVIEW_DISABLED,
+                .setFlag(displayId, SYSUI_STATE_OVERVIEW_DISABLED,
                         (mDisabledFlags & View.STATUS_BAR_DISABLE_RECENT) != 0)
-                .setFlag(SYSUI_STATE_HOME_DISABLED,
+                .setFlag(displayId, SYSUI_STATE_HOME_DISABLED,
                         (mDisabledFlags & View.STATUS_BAR_DISABLE_HOME) != 0)
-                .setFlag(SYSUI_STATE_SEARCH_DISABLED,
+                .setFlag(displayId, SYSUI_STATE_SEARCH_DISABLED,
                         (mDisabledFlags & View.STATUS_BAR_DISABLE_SEARCH) != 0)
                 .commitUpdate(displayId);
     }
@@ -800,9 +800,9 @@ public class NavigationBarView extends FrameLayout implements
                 Log.d(TAG, "Updating panel sysui state flags: fullyExpanded="
                         + mPanelView.isFullyExpanded() + " inQs=" + mPanelView.isInSettings());
             }
-            mSysUiFlagContainer.setFlag(SYSUI_STATE_NOTIFICATION_PANEL_EXPANDED,
+            mSysUiFlagContainer.setFlag(displayId, SYSUI_STATE_NOTIFICATION_PANEL_EXPANDED,
                     mPanelView.isFullyExpanded() && !mPanelView.isInSettings())
-                    .setFlag(SYSUI_STATE_QUICK_SETTINGS_EXPANDED,
+                    .setFlag(displayId, SYSUI_STATE_QUICK_SETTINGS_EXPANDED,
                             mPanelView.isInSettings())
                     .commitUpdate(displayId);
         }

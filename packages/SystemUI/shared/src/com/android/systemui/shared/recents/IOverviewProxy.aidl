@@ -69,7 +69,7 @@ oneway interface IOverviewProxy {
     /**
      * Sent when some system ui state changes.
      */
-    void onSystemUiStateChanged(int stateFlags) = 16;
+    void onSystemUiStateChanged(int displayId, int stateFlags) = 16;
 
     /**
      * Sent when the split screen is resized
