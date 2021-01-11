@@ -20,16 +20,12 @@ import static android.provider.Settings.Global.NETWORK_AVOID_BAD_WIFI;
 import static android.provider.Settings.Global.NETWORK_METERED_MULTIPATH_PREFERENCE;
 
 import android.annotation.NonNull;
-import android.content.BroadcastReceiver;
 import android.content.ContentResolver;
 import android.content.Context;
-import android.content.Intent;
-import android.content.IntentFilter;
 import android.content.res.Resources;
 import android.database.ContentObserver;
 import android.net.Uri;
 import android.os.Handler;
-import android.os.UserHandle;
 import android.provider.Settings;
 import android.telephony.PhoneStateListener;
 import android.telephony.SubscriptionManager;
@@ -68,10 +64,8 @@ public class MultinetworkPolicyTracker {
     private final List<Uri> mSettingsUris;
     private final ContentResolver mResolver;
     private final SettingObserver mSettingObserver;
-    private final BroadcastReceiver mBroadcastReceiver;
 
     private volatile boolean mAvoidBadWifi = true;
-    private volatile int mMeteredMultipathPreference;
     private int mActiveSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
 
     public MultinetworkPolicyTracker(Context ctx, Handler handler) {
@@ -87,12 +81,6 @@ public class MultinetworkPolicyTracker {
             Settings.Global.getUriFor(NETWORK_METERED_MULTIPATH_PREFERENCE));
         mResolver = mContext.getContentResolver();
         mSettingObserver = new SettingObserver();
-        mBroadcastReceiver = new BroadcastReceiver() {
-            @Override
-            public void onReceive(Context context, Intent intent) {
-                reevaluateInternal();
-            }
-        };
 
         ctx.getSystemService(TelephonyManager.class).listen(
                 new PhoneStateListener(handler.getLooper()) {
@@ -104,7 +92,6 @@ public class MultinetworkPolicyTracker {
         }, PhoneStateListener.LISTEN_ACTIVE_DATA_SUBSCRIPTION_ID_CHANGE);
 
         updateAvoidBadWifi();
-        updateMeteredMultipathPreference();
     }
 
     public void start() {
@@ -112,27 +99,15 @@ public class MultinetworkPolicyTracker {
             mResolver.registerContentObserver(uri, false, mSettingObserver);
         }
 
-        final IntentFilter intentFilter = new IntentFilter();
-        intentFilter.addAction(Intent.ACTION_CONFIGURATION_CHANGED);
-        mContext.registerReceiverAsUser(
-                mBroadcastReceiver, UserHandle.ALL, intentFilter, null, mHandler);
-
         reevaluate();
     }
 
     public void shutdown() {
         mResolver.unregisterContentObserver(mSettingObserver);
-
-        mContext.unregisterReceiver(mBroadcastReceiver);
     }
 
     public boolean getAvoidBadWifi() {
         return mAvoidBadWifi;
-    }
-
-    // TODO: move this to MultipathPolicyTracker.
-    public int getMeteredMultipathPreference() {
-        return mMeteredMultipathPreference;
     }
 
     /**
@@ -170,7 +145,6 @@ public class MultinetworkPolicyTracker {
         if (updateAvoidBadWifi() && mAvoidBadWifiCallback != null) {
             mAvoidBadWifiCallback.run();
         }
-        updateMeteredMultipathPreference();
     }
 
     public boolean updateAvoidBadWifi() {
@@ -178,23 +152,6 @@ public class MultinetworkPolicyTracker {
         final boolean prev = mAvoidBadWifi;
         mAvoidBadWifi = settingAvoidBadWifi || !configRestrictsAvoidBadWifi();
         return mAvoidBadWifi != prev;
-    }
-
-    /**
-     * The default (device and carrier-dependent) value for metered multipath preference.
-     */
-    public int configMeteredMultipathPreference() {
-        return mContext.getResources().getInteger(
-                R.integer.config_networkMeteredMultipathPreference);
-    }
-
-    public void updateMeteredMultipathPreference() {
-        String setting = Settings.Global.getString(mResolver, NETWORK_METERED_MULTIPATH_PREFERENCE);
-        try {
-            mMeteredMultipathPreference = Integer.parseInt(setting);
-        } catch (NumberFormatException e) {
-            mMeteredMultipathPreference = configMeteredMultipathPreference();
-        }
     }
 
     private class SettingObserver extends ContentObserver {
