@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ccfd1942_ce6bb985",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2021-01-11T15:52:28Z",
+      "side": 1,
+      "message": "Should we use xsd for reading/writing the XML, as we do for the compat changes themselves?\n\nhttp://cs/android/frameworks/base/services/core/xsd/platform-compat-config.xsd\n\nThat should mean less XML parsing code to write, and ensures that the file itself is compatible over an OTA.",
+      "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a787a468_79c939d0",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 1
