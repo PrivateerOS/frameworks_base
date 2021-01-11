@@ -313,6 +313,7 @@ java_library_static {
         "framework-wifi.stubs",
         "i18n.module.public.api.stubs",
         "private-stub-annotations-jar",
+        "android.net.ipsec.ike.stubs",
     ],
     defaults: ["android_defaults_stubs_current"],
 }
@@ -332,6 +333,7 @@ java_library_static {
         "framework-wifi.stubs.system",
         "i18n.module.public.api.stubs",
         "private-stub-annotations-jar",
+        "android.net.ipsec.ike.stubs.system",
     ],
     defaults: [
         "android_defaults_stubs_current",
@@ -367,6 +369,7 @@ java_library_static {
         "framework-wifi.stubs.system",
         "i18n.module.public.api.stubs",
         "private-stub-annotations-jar",
+        "android.net.ipsec.ike.stubs.system"
     ],
     defaults: [
         "android_defaults_stubs_current",
