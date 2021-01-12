@@ -284,6 +284,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "92bf1c8b_4483fe66",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T00:54:30Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "458f27c6_ed42910e",
+      "range": {
+        "startLine": 136,
+        "startChar": 6,
+        "endLine": 136,
+        "endChar": 42
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ee2b25bc_a4404def",
@@ -321,6 +345,30 @@
       "side": 1,
       "message": "Yep, that was actually the plan. If you look at l.460, the javadoc actually notes that we\u0027ll stay in that state until:\n\n1. the timer fires, or\n2. a new network is selected.\n\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/1515258/16/services/core/java/com/android/server/vcn/VcnGatewayConnection.java#489",
       "parentUuid": "ee2b25bc_a4404def",
+      "range": {
+        "startLine": 156,
+        "startChar": 29,
+        "endLine": 156,
+        "endChar": 56
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "214c663c_11eb4a7e",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T00:54:30Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "7209579f_e14407c6",
       "range": {
         "startLine": 156,
         "startChar": 29,
@@ -510,6 +558,30 @@
       "side": 1,
       "message": "It\u0027s a sessionId; it can only ever change on session boundaries (now that DNS resolution is given to IKE)",
       "parentUuid": "1c6d477e_852bd08c",
+      "range": {
+        "startLine": 231,
+        "startChar": 6,
+        "endLine": 231,
+        "endChar": 60
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c16e995_ded9a9c0",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T00:54:30Z",
+      "side": 1,
+      "message": "If the token is a sessionId, is there a reason to shy away from calling it sessionId? That really sets the expectation clearly.",
+      "parentUuid": "a42c348a_b0041dc6",
       "range": {
         "startLine": 231,
         "startChar": 6,
@@ -746,6 +818,30 @@
       "side": 1,
       "message": "Done, moved to kill with a disconnecting state.",
       "parentUuid": "4c41518e_421597ea",
+      "range": {
+        "startLine": 388,
+        "startChar": 20,
+        "endLine": 388,
+        "endChar": 61
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16785eb7_aa6b2474",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 388,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T00:54:30Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "c449baee_7cfb43c0",
       "range": {
         "startLine": 388,
         "startChar": 20,
