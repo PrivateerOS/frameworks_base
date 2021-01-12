@@ -6303,6 +6303,7 @@ package android.net {
   }
 
   public class NetworkPolicyManager {
+    method @RequiresPermission(android.Manifest.permission.ACCESS_NETWORK_STATE) public int getRestrictBackgroundByCaller();
     method @RequiresPermission(android.Manifest.permission.OBSERVE_NETWORK_POLICY) public void registerNetworkPolicyCallback(@NonNull java.util.concurrent.Executor, @NonNull android.net.NetworkPolicyManager.NetworkPolicyCallback);
     method @RequiresPermission(android.Manifest.permission.OBSERVE_NETWORK_POLICY) public void unregisterNetworkPolicyCallback(@NonNull android.net.NetworkPolicyManager.NetworkPolicyCallback);
     field public static final int RULE_ALLOW_ALL = 32; // 0x20

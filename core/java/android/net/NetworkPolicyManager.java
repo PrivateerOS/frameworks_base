@@ -510,6 +510,17 @@ public class NetworkPolicyManager {
         }
     }
 
+    /**
+     * Get restrict background by caller.
+     */
+    @RequiresPermission(android.Manifest.permission.ACCESS_NETWORK_STATE)
+    public int getRestrictBackgroundByCaller() {
+        try {
+            return mService.getRestrictBackgroundByCaller();
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
     /** {@hide} */
     @Deprecated
     public static Iterator<Pair<ZonedDateTime, ZonedDateTime>> cycleIterator(NetworkPolicy policy) {

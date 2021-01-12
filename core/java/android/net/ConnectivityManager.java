@@ -831,7 +831,6 @@ public class ConnectivityManager {
     private final Context mContext;
 
     private INetworkManagementService mNMService;
-    private INetworkPolicyManager mNPManager;
     private final TetheringManager mTetheringManager;
 
     /**
@@ -4737,17 +4736,6 @@ public class ConnectivityManager {
     public @interface RestrictBackgroundStatus {
     }
 
-    private INetworkPolicyManager getNetworkPolicyManager() {
-        synchronized (this) {
-            if (mNPManager != null) {
-                return mNPManager;
-            }
-            mNPManager = INetworkPolicyManager.Stub.asInterface(ServiceManager
-                    .getService(Context.NETWORK_POLICY_SERVICE));
-            return mNPManager;
-        }
-    }
-
     /**
      * Determines if the calling application is subject to metered network restrictions while
      * running on background.
@@ -4758,9 +4746,12 @@ public class ConnectivityManager {
      */
     public @RestrictBackgroundStatus int getRestrictBackgroundStatus() {
         try {
-            return getNetworkPolicyManager().getRestrictBackgroundByCaller();
-        } catch (RemoteException e) {
-            throw e.rethrowFromSystemServer();
+            final NetworkPolicyManager netPolicy =
+                    mContext.getSystemService(NetworkPolicyManager.class);
+            return netPolicy.getRestrictBackgroundByCaller();
+        } catch (RuntimeException e) {
+            Log.e(TAG, "Unable to get restrict background status");
+            throw new RuntimeException(e);
         }
     }
 
