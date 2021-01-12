@@ -95,6 +95,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "25e1355c_e7c268aa",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-12T00:41:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f3463a5_3f724bb6",
+      "range": {
+        "startLine": 91,
+        "startChar": 40,
+        "endLine": 91,
+        "endChar": 41
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c5294f15_54fdba15",
@@ -474,6 +498,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a42c348a_b0041dc6",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-12T00:41:14Z",
+      "side": 1,
+      "message": "It\u0027s a sessionId; it can only ever change on session boundaries (now that DNS resolution is given to IKE)",
+      "parentUuid": "1c6d477e_852bd08c",
+      "range": {
+        "startLine": 231,
+        "startChar": 6,
+        "endLine": 231,
+        "endChar": 60
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "259b7eea_28cad449",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 16
@@ -686,6 +734,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c449baee_7cfb43c0",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 388,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-12T00:41:14Z",
+      "side": 1,
+      "message": "Done, moved to kill with a disconnecting state.",
+      "parentUuid": "4c41518e_421597ea",
+      "range": {
+        "startLine": 388,
+        "startChar": 20,
+        "endLine": 388,
+        "endChar": 61
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "93650c12_a2f17236",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 16
@@ -745,6 +817,30 @@
       "side": 1,
       "message": "Comment plz.",
       "parentUuid": "db38ca21_b19de868",
+      "range": {
+        "startLine": 394,
+        "startChar": 12,
+        "endLine": 394,
+        "endChar": 22
+      },
+      "revId": "75e43b067edf1edc7e1f841f3c196aa9d355060f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "656ea693_801e1694",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-12T00:41:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0b07705_cf3e1b06",
       "range": {
         "startLine": 394,
         "startChar": 12,
