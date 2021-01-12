@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a99ce64_06c4c10b",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T01:15:36Z",
+      "side": 1,
+      "message": "Unless this is reallly going to be used in multiple places, it doesn\u0027t feel like it needs to be a constant: it\u0027s just an informational message, eh?",
+      "range": {
+        "startLine": 98,
+        "startChar": 32,
+        "endLine": 98,
+        "endChar": 58
+      },
+      "revId": "c862695a93a2ce62ab79150d5a6c17bcf8b45960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e488ae1e_e71b362c",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T01:15:36Z",
+      "side": 1,
+      "message": "question on earlier patchset, wondering why this isn\u0027t called \"mSessionId\"?",
+      "range": {
+        "startLine": 374,
+        "startChar": 16,
+        "endLine": 374,
+        "endChar": 29
+      },
+      "revId": "c862695a93a2ce62ab79150d5a6c17bcf8b45960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f4ca023_a0139422",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T01:15:36Z",
+      "side": 1,
+      "message": "If this fails, how does a caller know that we\u0027re out of tunnels? do they get the getTunnelInterface() and  see that it\u0027s null or is there a better way? I mean... should this throw a ResourceUnavailableException?",
+      "range": {
+        "startLine": 451,
+        "startChar": 12,
+        "endLine": 451,
+        "endChar": 24
+      },
+      "revId": "c862695a93a2ce62ab79150d5a6c17bcf8b45960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed275a2c_74843efb",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 500,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T01:15:36Z",
+      "side": 1,
+      "message": "AFAICT this event never changes? It\u0027s always the same one?... hmmm...",
+      "range": {
+        "startLine": 500,
+        "startChar": 24,
+        "endLine": 500,
+        "endChar": 52
+      },
+      "revId": "c862695a93a2ce62ab79150d5a6c17bcf8b45960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
