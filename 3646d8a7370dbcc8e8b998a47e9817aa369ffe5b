@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc467a4a_21ee65b2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T11:30:57Z",
+      "side": 1,
+      "message": "I think we could have simplified this as well as maybe simplify future changes/debugging by using TrackRecord for it, but now that you have this code written it\u0027s probably best to keep it rather than redo it based on TrackRecord.\n",
+      "revId": "3646d8a7370dbcc8e8b998a47e9817aa369ffe5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

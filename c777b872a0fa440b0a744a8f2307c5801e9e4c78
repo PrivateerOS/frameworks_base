@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "627eb6da_ddf9c0f6",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1507,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T11:30:57Z",
+      "side": 1,
+      "message": "CompletableFuture has a fairly large surface which is probably going to be more confusing than helpful here. I think ideally you should compose instead, and implement Future\u003cIntent\u003e by delegation. It\u0027s a bit annoying because it\u0027s 5 methods, but it\u0027s not too bad.",
+      "range": {
+        "startLine": 1507,
+        "startChar": 44,
+        "endLine": 1507,
+        "endChar": 61
+      },
+      "revId": "c777b872a0fa440b0a744a8f2307c5801e9e4c78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c7a05c6_289b804b",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1549,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T11:30:57Z",
+      "side": 1,
+      "message": "I don\u0027t understand the point of this ref. ExpectedBroadcast is already a Future, why not call .complete() on it ?",
+      "range": {
+        "startLine": 1549,
+        "startChar": 14,
+        "endLine": 1549,
+        "endChar": 29
+      },
+      "revId": "c777b872a0fa440b0a744a8f2307c5801e9e4c78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
