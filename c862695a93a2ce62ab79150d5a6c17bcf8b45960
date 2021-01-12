@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f0031849_8b75aa85",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-12T05:20:56Z",
+      "side": 1,
+      "message": "Some of them don\u0027t, but it seemed nicer to have all of the major ones as constants, as opposed to some as constants, and others as inline strings.\n\nSpecifically, we will be checking for UNDERLYING_NETWORK_LOST to skip the disconnecting state, so that should be a constant.",
+      "parentUuid": "3a99ce64_06c4c10b",
+      "range": {
+        "startLine": 98,
+        "startChar": 32,
+        "endLine": 98,
+        "endChar": 58
+      },
+      "revId": "c862695a93a2ce62ab79150d5a6c17bcf8b45960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e488ae1e_e71b362c",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 20
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-12T01:15:36Z",
       "side": 1,
       "message": "question on earlier patchset, wondering why this isn\u0027t called \"mSessionId\"?",
+      "range": {
+        "startLine": 374,
+        "startChar": 16,
+        "endLine": 374,
+        "endChar": 29
+      },
+      "revId": "c862695a93a2ce62ab79150d5a6c17bcf8b45960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5dfbb631_c391cb24",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-12T05:20:56Z",
+      "side": 1,
+      "message": "Not much of a reason, just that the word \"Session\" here is ambiguous if there are more than one types of session (DNS and IKE)\n\nUnless you have a strong preference, i\u0027d prefer keeping it as token, since whenever we do multihoming, it\u0027ll require DNS to use tokens too.",
+      "parentUuid": "e488ae1e_e71b362c",
       "range": {
         "startLine": 374,
         "startChar": 16,
@@ -72,6 +120,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e396638c_0a8d2433",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-12T05:20:56Z",
+      "side": 1,
+      "message": "Teardown asynchronously() will (once the todo is addressed) fire callbacks to inform the caller that this failed.",
+      "parentUuid": "9f4ca023_a0139422",
+      "range": {
+        "startLine": 451,
+        "startChar": 12,
+        "endLine": 451,
+        "endChar": 24
+      },
+      "revId": "c862695a93a2ce62ab79150d5a6c17bcf8b45960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ed275a2c_74843efb",
         "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
         "patchSetId": 20
@@ -83,6 +155,30 @@
       "writtenOn": "2021-01-12T01:15:36Z",
       "side": 1,
       "message": "AFAICT this event never changes? It\u0027s always the same one?... hmmm...",
+      "range": {
+        "startLine": 500,
+        "startChar": 24,
+        "endLine": 500,
+        "endChar": 52
+      },
+      "revId": "c862695a93a2ce62ab79150d5a6c17bcf8b45960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8b804ca_67692c9c",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 500,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-12T05:20:56Z",
+      "side": 1,
+      "message": "If you\u0027re asking if we ever disconnect with a different reason, EventDisconnectRequestedInfo is also used in teardown. see l.485.\n\nLater on, we\u0027ll also be using the INTERNAL_ERROR to flag uncaught exceptions in a safeguard method to prevent us from ever crashing the system server.",
+      "parentUuid": "ed275a2c_74843efb",
       "range": {
         "startLine": 500,
         "startChar": 24,
