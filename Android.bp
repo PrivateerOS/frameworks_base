@@ -568,6 +568,7 @@ java_library {
         "ext",
         "framework-updatable-stubs-module_libs_api",
         "unsupportedappusage",
+        "android.net.ipsec.ike.stubs.module_lib",
     ],
     sdk_version: "core_platform",
     static_libs: [
