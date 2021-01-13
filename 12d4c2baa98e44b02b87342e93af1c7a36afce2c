@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b6ef3df_8f48be83",
+        "filename": "keystore/java/android/security/keystore/AndroidKeyStoreSecretKeyFactorySpi.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1043663
+      },
+      "writtenOn": "2021-01-13T06:12:59Z",
+      "side": 1,
+      "message": "I don\u0027t think this is relevant, because the intention is that this version of the code will ship with keystore2.",
+      "range": {
+        "startLine": 219,
+        "startChar": 15,
+        "endLine": 219,
+        "endChar": 66
+      },
+      "revId": "12d4c2baa98e44b02b87342e93af1c7a36afce2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9303b58c_1ed988e9",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1576,
+      "author": {
+        "id": 1043663
+      },
+      "writtenOn": "2021-01-13T06:12:59Z",
+      "side": 1,
+      "message": "How can the developer find out what will be supported on the device?",
+      "range": {
+        "startLine": 1574,
+        "startChar": 3,
+        "endLine": 1576,
+        "endChar": 40
+      },
+      "revId": "12d4c2baa98e44b02b87342e93af1c7a36afce2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
