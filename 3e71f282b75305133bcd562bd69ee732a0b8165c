@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2abad77_dc53bbb2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-13T08:16:49Z",
+      "side": 1,
+      "message": "Please expand on why it\u0027s okay to implement like this, and in particular why you no longer need to call isPrimary if you do this.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 47
+      },
+      "revId": "3e71f282b75305133bcd562bd69ee732a0b8165c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ae9fcac_b27ae8dd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-13T08:16:49Z",
+      "side": 1,
+      "message": "I believe the patch is fine except for the nits, but please have a detailed explanation",
+      "revId": "3e71f282b75305133bcd562bd69ee732a0b8165c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3fde6d4_fc08d907",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4983,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-13T08:16:49Z",
+      "side": 1,
+      "message": "I think you mean !equals()",
+      "range": {
+        "startLine": 4983,
+        "startChar": 30,
+        "endLine": 4983,
+        "endChar": 34
+      },
+      "revId": "3e71f282b75305133bcd562bd69ee732a0b8165c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b33c7498_f9f2008b",
+        "filename": "services/core/java/com/android/server/net/LockdownVpnTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-13T08:16:49Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 285,
+        "startChar": 8,
+        "endLine": 285,
+        "endChar": 26
+      },
+      "revId": "3e71f282b75305133bcd562bd69ee732a0b8165c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
