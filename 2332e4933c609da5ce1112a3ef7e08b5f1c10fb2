@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3cb2254_bfb63faa",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-01-13T02:57:48Z",
+      "side": 1,
+      "message": "1. While you are saying ConnectivityService, the file you are changing is NetworkPolicyManager. Maybe describe the relationship between them?\n\n2. nit: Given that we touch NPM, do we want to fix the usage in NPMS?\nhttps://osscs.corp.google.com/android/platform/superproject/+/master:frameworks/base/services/core/java/com/android/server/net/NetworkPolicyManagerService.java;l\u003d2426?q\u003dUserHandle.isApp\u0026ss\u003dandroid\u0026start\u003d1",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 19
+      },
+      "revId": "2332e4933c609da5ce1112a3ef7e08b5f1c10fb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
