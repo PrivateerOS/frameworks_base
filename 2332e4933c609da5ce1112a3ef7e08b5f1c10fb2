@@ -22,6 +22,30 @@
       },
       "revId": "2332e4933c609da5ce1112a3ef7e08b5f1c10fb2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b05b2414_77785b28",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-01-13T03:24:55Z",
+      "side": 1,
+      "message": "For 1, updated.\n\nFor 2, the main purpose is that module cannot access hidden APIs. There is no such problem in NPMS. It does not mean we need to update every usage for UserHandle.isApp() since NPMS is not the scope of mainline.",
+      "parentUuid": "d3cb2254_bfb63faa",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 19
+      },
+      "revId": "2332e4933c609da5ce1112a3ef7e08b5f1c10fb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
