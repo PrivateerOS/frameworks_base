@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4fbab716_c7691774",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1242162
+      },
+      "writtenOn": "2021-01-14T15:31:18Z",
+      "side": 1,
+      "message": "This code has changed a bit in master, just FYI.\n\nRegarding the feature/behavior change -- this will force all nine-patch draws to always draw filtered. I know there is a comment to this effect, but that has not been the behavior so far. What is the motivation for forcing this on all clients?",
+      "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
