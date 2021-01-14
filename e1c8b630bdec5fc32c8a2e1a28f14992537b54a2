@@ -33,6 +33,24 @@
       "message": "Dear SecurityControllerImpl owners.\nI\u0027m trying to add new NetworkCapabilities at aosp/1549897, \nbut blocked by the failure in the SecurityControllerTest.\nThus we think the SecurityControllerImpl needs a modification.\nPlease kindly help to review this change or forward to reviewers\nwho might be available for reviewing this.",
       "revId": "e1c8b630bdec5fc32c8a2e1a28f14992537b54a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b10bbffe_35a40f7c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-01-14T08:54:12Z",
+      "side": 1,
+      "message": "Searched codebase with keyword \"removeCapabilities(NET_CAPBILITY\" and reviewed.\nAdded in Test session for the tests covered.\nHopefully we don\u0027t miss anything.",
+      "parentUuid": "101491d6_e1149e2e",
+      "revId": "e1c8b630bdec5fc32c8a2e1a28f14992537b54a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
