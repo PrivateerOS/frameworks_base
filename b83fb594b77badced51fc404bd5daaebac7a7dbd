@@ -46,6 +46,30 @@
       },
       "revId": "b83fb594b77badced51fc404bd5daaebac7a7dbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5029431_c6c97d67",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-14T06:57:52Z",
+      "side": 1,
+      "message": "Yes, thanks!",
+      "parentUuid": "bdb084cc_7f064573",
+      "range": {
+        "startLine": 374,
+        "startChar": 5,
+        "endLine": 374,
+        "endChar": 60
+      },
+      "revId": "b83fb594b77badced51fc404bd5daaebac7a7dbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
