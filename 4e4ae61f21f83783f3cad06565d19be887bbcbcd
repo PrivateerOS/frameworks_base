@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8189584_e0cb3c4b",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-01-14T00:12:54Z",
+      "side": 1,
+      "message": "How do you envision the user typically accessing the provider?  I see a lot of these content URI build methods and it is not clear which ones the user would actually use.\n\nCan you add API docs to explain the content URI format used with the provider and make sure only the URI builder methods which it makes sense for the caller to consume are part of the API?",
+      "range": {
+        "startLine": 145,
+        "startChar": 8,
+        "endLine": 147,
+        "endChar": 9
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e93ddef1_693978a1",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-01-14T00:12:54Z",
+      "side": 1,
+      "message": "I would remove these; I don\u0027t see that these provide much value; I presume the caller could just use getContentUri(..,..) instead.",
+      "range": {
+        "startLine": 149,
+        "startChar": 8,
+        "endLine": 178,
+        "endChar": 0
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "087af0d7_cba0f4dd",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-01-14T00:12:54Z",
+      "side": 1,
+      "message": "@ElementaryFiles.EfType",
+      "range": {
+        "startLine": 181,
+        "startChar": 57,
+        "endLine": 181,
+        "endChar": 67
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b41b443_8ab25ab0",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-01-14T00:12:54Z",
+      "side": 1,
+      "message": "Should define a constant for this for re-use.",
+      "range": {
+        "startLine": 272,
+        "startChar": 28,
+        "endLine": 272,
+        "endChar": 46
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19179e2c_199bdb7d",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-01-14T00:12:54Z",
+      "side": 1,
+      "message": "This should be a const, especially since the implementation seems to use it a bunch as well.\n\nSUBSCRIPTION_ID_PATH \u003d \"subscription_id\"",
+      "range": {
+        "startLine": 286,
+        "startChar": 54,
+        "endLine": 286,
+        "endChar": 61
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "538cbb41_76a10105",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-01-14T00:12:54Z",
+      "side": 1,
+      "message": "There are only 3 parcelable exceptions in frameworks/base.  This really sticks out to me as something that probably shouldn\u0027t be done?  \n\nYou should probably check with someone who knows more about Content Providers like Jeff Sharkey whether this is generally okay.",
+      "range": {
+        "startLine": 308,
+        "startChar": 4,
+        "endLine": 309,
+        "endChar": 22
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "195eb11a_8c1b2128",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-01-14T00:12:54Z",
+      "side": 1,
+      "message": "Use the error code intdef here.",
+      "range": {
+        "startLine": 363,
+        "startChar": 37,
+        "endLine": 363,
+        "endChar": 40
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
