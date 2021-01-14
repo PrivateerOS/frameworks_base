@@ -2793,9 +2793,9 @@ public class KeyguardUpdateMonitor implements TrustManager.TrustListener, Dumpab
             data = new SimData(state, slotId, subId);
             mSimDatas.put(subId, data);
             changed = true; // no data yet; force update
-        } else {
-            changed = data.simState != state;
-            data.simState = state;
+        } else {i
+            Log.v(TAG, "data is not null, state : changed is false " );
+            changed = false;
         }
         return changed;
     }
