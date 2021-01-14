@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "101491d6_e1149e2e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-14T06:57:46Z",
+      "side": 1,
+      "message": "Have you surveyed all other places in the tree that create an instance of NetworkCapabilities ? Places like Tethering come to mind. We were lucky to catch this in the tests ; I\u0027m convinced there are other places similar without tests.",
+      "revId": "e1c8b630bdec5fc32c8a2e1a28f14992537b54a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
