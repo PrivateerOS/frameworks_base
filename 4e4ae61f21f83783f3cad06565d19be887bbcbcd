@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "064677aa_0669d592",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-14T18:56:42Z",
+      "side": 1,
+      "message": "I removed the other methods as you suggested. They were just convenience methods wrapping this one.\n\nThe way I see the developers using the API is to query the ElementaryFiles.CONTENT_URI to discover the valid SIM subscription IDs and elementary files. Then they would pass the values retrieved from that query to this method to get a Uri for the specific elementary file they need to query. The getItemUri method is primarily for modifications. When a modification needs to be made to a specific record then the application would use getItemUri passing the record_number of the modified row and then call update/delete with that Uri.\n\nI\u0027ve updated the javadoc to reference ElementaryFiles.CONTENT_URI. Given that and the removal of the other methods do you think it\u0027s clear enough to get away without documenting the Uri format? Part of the reason of having the helper methods was to eliminate the need for such documentation since it would be a bit longer than just specifying it in code. If it\u0027s working as intended there shouldn\u0027t be any supported Uris that don\u0027t have a format matching what is returned by one of the helper methods so knowing the format doesn\u0027t offer any different functionality.",
+      "parentUuid": "b8189584_e0cb3c4b",
+      "range": {
+        "startLine": 145,
+        "startChar": 8,
+        "endLine": 147,
+        "endChar": 9
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e93ddef1_693978a1",
         "filename": "core/java/android/provider/SimPhonebookContract.java",
         "patchSetId": 9
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-14T00:12:54Z",
       "side": 1,
       "message": "I would remove these; I don\u0027t see that these provide much value; I presume the caller could just use getContentUri(..,..) instead.",
+      "range": {
+        "startLine": 149,
+        "startChar": 8,
+        "endLine": 178,
+        "endChar": 0
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dba43291_e7583d7b",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-14T18:56:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e93ddef1_693978a1",
       "range": {
         "startLine": 149,
         "startChar": 8,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "73d955b1_a2ab15a3",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-14T18:56:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "087af0d7_cba0f4dd",
+      "range": {
+        "startLine": 181,
+        "startChar": 57,
+        "endLine": 181,
+        "endChar": 67
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4b41b443_8ab25ab0",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "508b4a15_fca1e0c6",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-14T18:56:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4b41b443_8ab25ab0",
+      "range": {
+        "startLine": 272,
+        "startChar": 28,
+        "endLine": 272,
+        "endChar": 46
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "19179e2c_199bdb7d",
@@ -106,6 +202,30 @@
       "writtenOn": "2021-01-14T00:12:54Z",
       "side": 1,
       "message": "This should be a const, especially since the implementation seems to use it a bunch as well.\n\nSUBSCRIPTION_ID_PATH \u003d \"subscription_id\"",
+      "range": {
+        "startLine": 286,
+        "startChar": 54,
+        "endLine": 286,
+        "endChar": 61
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b800521_64aec1e6",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-14T18:56:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "19179e2c_199bdb7d",
       "range": {
         "startLine": 286,
         "startChar": 54,
@@ -141,6 +261,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "01aba923_56d2b0eb",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-14T18:56:42Z",
+      "side": 1,
+      "message": "Yeah I was pretty undecided about whether to use a custom exception or just throw IllegalStateException and IllegalArgumentException as appropriate. The reason I went with a custom one was that it seemed like most of these errors are something that are expected to occur occasionally (they are not necessarily due to developer error) and a well written client application would want to surface them to the user using different messaging (e.g. \"The SIM is missing\" or \"The SIM is full\") so that the user can take appropriate action.\n\nHowever, a developer can check the above cases ahead of time (or after the fact) by querying the elementary_files and although a race might make it possible for them to still run into one of these errors it\u0027s probably sufficiently rare at that point to not worry about.\n\nData validation is a bit harder. I suppose an alternative would be to provide a validate method or Uri which is basically a dry run to see if the values are actually supported and return the sanitized values if not.\n\nThanks for the recommendation; I\u0027ll check with Jeff Sharkey to see if he has an opinion.",
+      "parentUuid": "538cbb41_76a10105",
+      "range": {
+        "startLine": 308,
+        "startChar": 4,
+        "endLine": 309,
+        "endChar": 22
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "195eb11a_8c1b2128",
         "filename": "core/java/android/provider/SimPhonebookContract.java",
         "patchSetId": 9
@@ -152,6 +296,30 @@
       "writtenOn": "2021-01-14T00:12:54Z",
       "side": 1,
       "message": "Use the error code intdef here.",
+      "range": {
+        "startLine": 363,
+        "startChar": 37,
+        "endLine": 363,
+        "endChar": 40
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac63c739_65378aa0",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-14T18:56:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "195eb11a_8c1b2128",
       "range": {
         "startLine": 363,
         "startChar": 37,
