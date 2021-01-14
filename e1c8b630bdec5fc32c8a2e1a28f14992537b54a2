@@ -69,6 +69,24 @@
       "parentUuid": "b10bbffe_35a40f7c",
       "revId": "e1c8b630bdec5fc32c8a2e1a28f14992537b54a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ac68b14_8f47c830",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-01-14T09:32:58Z",
+      "side": 1,
+      "message": "That\u0027s 300+ occurrence.\nI\u0027d say \"new NetworkRequest.Builder()\" + \"new NetworkRequest(\"\nBut it is still 100+.\nWill take a look in parallel.",
+      "parentUuid": "88d08d5a_a85a0197",
+      "revId": "e1c8b630bdec5fc32c8a2e1a28f14992537b54a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
