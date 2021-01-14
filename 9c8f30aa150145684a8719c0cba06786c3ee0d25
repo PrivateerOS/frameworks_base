@@ -43,6 +43,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "93610967_2b8ab0c1",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3359,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-01-14T04:56:23Z",
+      "side": 1,
+      "message": "This is the text that was agreed on by the UX writers (see thread \"UX strings for mobile captive portals\"). Personally I find \"tap to fix\" short and easy to understand what the next steps should be for resolution, but if you\u0027d really like a different text I guess we can reopen that thread ?",
+      "parentUuid": "38bb862c_eef2fbd1",
+      "range": {
+        "startLine": 3359,
+        "startChar": 165,
+        "endLine": 3359,
+        "endChar": 175
+      },
+      "revId": "9c8f30aa150145684a8719c0cba06786c3ee0d25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "436b186d_cadb7603",
         "filename": "tests/net/java/com/android/server/connectivity/NetworkNotificationManagerTest.java",
         "patchSetId": 3
@@ -54,6 +78,30 @@
       "writtenOn": "2020-12-29T00:47:17Z",
       "side": 1,
       "message": "Is it possible at all to delegate to the real resources and check that the real notification text does contain the operator name ?\n\nDon\u0027t bother if it\u0027s too difficult to do.",
+      "range": {
+        "startLine": 303,
+        "startChar": 0,
+        "endLine": 303,
+        "endChar": 92
+      },
+      "revId": "9c8f30aa150145684a8719c0cba06786c3ee0d25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e18892ec_dda9502c",
+        "filename": "tests/net/java/com/android/server/connectivity/NetworkNotificationManagerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-01-14T04:56:23Z",
+      "side": 1,
+      "message": "Sorry I don\u0027t have time to focus on this change right now; if I change this test it will probably take me a few weeks/months to get back to it so I\u0027d prefer not to delay it.",
+      "parentUuid": "436b186d_cadb7603",
       "range": {
         "startLine": 303,
         "startChar": 0,
