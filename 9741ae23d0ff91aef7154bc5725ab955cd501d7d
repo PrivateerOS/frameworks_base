@@ -88,6 +88,23 @@
       "parentUuid": "a419eb08_2a1e3c88",
       "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a37b8b45_4287fc3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006692
+      },
+      "writtenOn": "2021-01-15T18:40:44Z",
+      "side": 1,
+      "message": "I want to make sure that we are all on the same page that this IS a behavior change and one that is not documented in our public API.  If we go this route we will start ignoring the value that the user set with Paint.setFilterBitmap.  Is there are particular reason why we want to ignore that flag?",
+      "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
