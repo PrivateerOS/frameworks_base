@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8ab0ff0_0c7da81a",
+        "filename": "core/jni/android_os_HwBlob.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-01-15T23:03:25Z",
+      "side": 1,
+      "message": "Why don\u0027t we change the signature of the function to use jint?",
+      "range": {
+        "startLine": 251,
+        "startChar": 40,
+        "endLine": 251,
+        "endChar": 46
+      },
+      "revId": "6ca117bdeae581b19d898f99c74ce54e66a8f46c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
