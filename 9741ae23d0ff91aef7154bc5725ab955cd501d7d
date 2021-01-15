@@ -141,6 +141,42 @@
       "parentUuid": "68c9c4d2_748cea17",
       "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc397a11_2d9a070a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1242162
+      },
+      "writtenOn": "2021-01-15T19:01:36Z",
+      "side": 1,
+      "message": "Yup, looks like I introduced the bug.\n\nI can replicate this fix in master (since the structure of the code has changed)",
+      "parentUuid": "5fbbd47e_afdf53d5",
+      "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "44133c1b_47dd9383",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1242162
+      },
+      "writtenOn": "2021-01-15T19:01:36Z",
+      "side": 1,
+      "message": "I agree that this change would fix the launcher. It will also change the visual results of all other apps that use nine-patches. I am wondering if a different change can also fix launcher, but not affect all the other apps (that may not want this new behavior).",
+      "parentUuid": "1331519f_e84f9241",
+      "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
