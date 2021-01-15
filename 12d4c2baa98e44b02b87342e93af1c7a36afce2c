@@ -93,6 +93,30 @@
       },
       "revId": "12d4c2baa98e44b02b87342e93af1c7a36afce2c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f302d27_61323c4d",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1576,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2021-01-15T17:32:22Z",
+      "side": 1,
+      "message": "And for symmetric keys, probably just not telling this information at all.",
+      "parentUuid": "2584e70f_43657f9e",
+      "range": {
+        "startLine": 1574,
+        "startChar": 3,
+        "endLine": 1576,
+        "endChar": 40
+      },
+      "revId": "12d4c2baa98e44b02b87342e93af1c7a36afce2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
