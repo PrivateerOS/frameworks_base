@@ -105,6 +105,24 @@
       "message": "I want to make sure that we are all on the same page that this IS a behavior change and one that is not documented in our public API.  If we go this route we will start ignoring the value that the user set with Paint.setFilterBitmap.  Is there are particular reason why we want to ignore that flag?",
       "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "68c9c4d2_748cea17",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2021-01-15T18:49:07Z",
+      "side": 1,
+      "message": "No, this fixes a regression. Here\u0027s the Android10 version of this code: https://source.corp.google.com/aosp-android10/frameworks/base/libs/hwui/pipeline/skia/SkiaRecordingCanvas.cpp;l\u003d255\n\n    PaintCoW filteredPaint(paint);\n    // HWUI always draws 9-patches with bilinear filtering, regardless of what is set in the Paint.\n    if (!filteredPaint || filteredPaint-\u003egetFilterQuality() !\u003d kLow_SkFilterQuality) {\n        filteredPaint.writeable().setFilterQuality(kLow_SkFilterQuality);\n    }\n    sk_sp\u003cSkImage\u003e image \u003d bitmap.makeImage();\n    mRecorder.drawImageLattice(image, lattice, dst, filterBitmap(std::move(filteredPaint)),\n                               bitmap.palette());\n\nThe behavior change to not override filter quality appears to have been unintended. If we want to change the behavior we should have that discussion, but it should be intentional, which it doesn\u0027t appear to have been.",
+      "parentUuid": "a37b8b45_4287fc3b",
+      "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
