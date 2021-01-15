@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "80f5e071_b9fc1e42",
+        "filename": "keystore/java/android/security/keystore/AndroidKeyStoreSecretKeyFactorySpi.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2021-01-15T17:16:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b6ef3df_8f48be83",
+      "range": {
+        "startLine": 219,
+        "startChar": 15,
+        "endLine": 219,
+        "endChar": 66
+      },
+      "revId": "12d4c2baa98e44b02b87342e93af1c7a36afce2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9303b58c_1ed988e9",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-13T06:12:59Z",
       "side": 1,
       "message": "How can the developer find out what will be supported on the device?",
+      "range": {
+        "startLine": 1574,
+        "startChar": 3,
+        "endLine": 1576,
+        "endChar": 40
+      },
+      "revId": "12d4c2baa98e44b02b87342e93af1c7a36afce2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2584e70f_43657f9e",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1576,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2021-01-15T17:16:19Z",
+      "side": 1,
+      "message": "Removed this unclear description.\n\nAndroidKeyStore can always generate limited use keys, but with different enforcement level. At least this can be enforced by keystore2 with SecurityLevel::KEYSTORE defined in aosp/1551234.\n\nAnd for asymmetric keys, app developer can find which security level it is enforced in the attestation. For symmetric keys.",
+      "parentUuid": "9303b58c_1ed988e9",
       "range": {
         "startLine": 1574,
         "startChar": 3,
