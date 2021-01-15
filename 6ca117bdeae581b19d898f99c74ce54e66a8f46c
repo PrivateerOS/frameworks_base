@@ -22,6 +22,30 @@
       },
       "revId": "6ca117bdeae581b19d898f99c74ce54e66a8f46c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ca7bebf_6798fe7e",
+        "filename": "core/jni/android_os_HwBlob.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-01-15T23:25:11Z",
+      "side": 1,
+      "message": "Simply because it would require two checks (this function is called in 3 places in this file) to be added, instead of one. I did the smallest change that I could - for this code which has no real maintainer and has no active development. My efforts are fully in the field of deprecating this.",
+      "parentUuid": "f8ab0ff0_0c7da81a",
+      "range": {
+        "startLine": 251,
+        "startChar": 40,
+        "endLine": 251,
+        "endChar": 46
+      },
+      "revId": "6ca117bdeae581b19d898f99c74ce54e66a8f46c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
