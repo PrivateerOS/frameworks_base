@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70c007d4_41234ccd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-15T13:31:40Z",
+      "side": 1,
+      "message": "TH failed because the automerger dropped aosp/1539752 . Retrying after manually cherry-picking into master as ag/13352097 .",
+      "revId": "a59c57555b603cce8ef7e87bae5e2396b398cf38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
