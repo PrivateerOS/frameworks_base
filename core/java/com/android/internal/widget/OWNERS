@@ -1,1 +1,11 @@
 per-file PointerLocationView.java = michaelwr@google.com, svv@google.com
+
+# LockSettings related
+per-file LockPatternChecker.java = jaggies@google.com, kchyn@google.com, rubinxu@google.com
+per-file LockPatternUtils.java = jaggies@google.com, kchyn@google.com, rubinxu@google.com
+per-file LockPatternView.java = jaggies@google.com, kchyn@google.com, rubinxu@google.com
+per-file LockScreenWidgetCallback.java = jaggies@google.com, kchyn@google.com, rubinxu@google.com
+per-file LockScreenWidgetInterface.java = jaggies@google.com, kchyn@google.com, rubinxu@google.com
+per-file LockSettingsInternal.java = jaggies@google.com, kchyn@google.com, rubinxu@google.com
+per-file LockscreenCredential.aidl = jaggies@google.com, kchyn@google.com, rubinxu@google.com
+per-file LockscreenCredential.java = jaggies@google.com, kchyn@google.com, rubinxu@google.com
