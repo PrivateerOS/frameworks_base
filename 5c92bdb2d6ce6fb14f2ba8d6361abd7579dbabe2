@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40b8be18_45109791",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1238642
+      },
+      "writtenOn": "2021-01-15T04:09:16Z",
+      "side": 1,
+      "message": "resolved the comments that actually not required ack.",
+      "revId": "5c92bdb2d6ce6fb14f2ba8d6361abd7579dbabe2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
