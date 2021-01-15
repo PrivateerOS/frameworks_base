@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba5bedf4_baf7e27d",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1507,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-15T11:05:47Z",
+      "side": 1,
+      "message": "Per discussion, left as is and I\u0027ll move this to TrackRecord in a future CL.",
+      "parentUuid": "627eb6da_ddf9c0f6",
+      "range": {
+        "startLine": 1507,
+        "startChar": 44,
+        "endLine": 1507,
+        "endChar": 61
+      },
+      "revId": "c777b872a0fa440b0a744a8f2307c5801e9e4c78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2c7a05c6_289b804b",
@@ -61,6 +85,30 @@
       "side": 1,
       "message": "The reason I have this AtomicReference is that BroadcastReceiver needs to call expected.complete(). But |expected| is not available when the BroadcastReceiver is being constructed. An alternative would be to make ExpectedBroadcast#mReceiver non-final, but that seemed worse. Added a short comment.",
       "parentUuid": "2c7a05c6_289b804b",
+      "range": {
+        "startLine": 1549,
+        "startChar": 14,
+        "endLine": 1549,
+        "endChar": 29
+      },
+      "revId": "c777b872a0fa440b0a744a8f2307c5801e9e4c78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac081453_b419d679",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1549,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-15T11:05:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce3939be_b82a175e",
       "range": {
         "startLine": 1549,
         "startChar": 14,
