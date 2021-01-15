@@ -34,6 +34,24 @@
       "parentUuid": "4fbab716_c7691774",
       "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "987843a5_4713170d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1409821
+      },
+      "writtenOn": "2021-01-15T02:03:51Z",
+      "side": 1,
+      "message": "The problem was reported from Samsung mobile phones quality team. It drove us to change this code. \nWhen the badge of icon in launcher has 1 or 2 digit number, aliasing is shown at badge outline.\nThis is reproducible with a sample app that shows 25x25 resized-image using original 30x30 ninepatch image. This has not been shown in Android Q while being observed from Android R.",
+      "parentUuid": "5c294e62_1aece652",
+      "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
