@@ -52,6 +52,24 @@
       "parentUuid": "5c294e62_1aece652",
       "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a419eb08_2a1e3c88",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1242162
+      },
+      "writtenOn": "2021-01-15T02:27:01Z",
+      "side": 1,
+      "message": "Isn\u0027t another fix to change the calling code in the launch to set filterBitmap in the Paint when it draws the nine-patch?",
+      "parentUuid": "987843a5_4713170d",
+      "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
