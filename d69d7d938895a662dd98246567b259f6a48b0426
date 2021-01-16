@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c71d285_65d875f5",
+        "filename": "core/java/android/net/vcn/VcnUnderlyingNetworkPolicy.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-01-16T00:23:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6da7ef47_4ebf4b5c",
+      "range": {
+        "startLine": 27,
+        "startChar": 66,
+        "endLine": 27,
+        "endChar": 88
+      },
+      "revId": "d69d7d938895a662dd98246567b259f6a48b0426",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "68df20b2_5d1efe7b",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-15T07:35:56Z",
       "side": 1,
       "message": "Suggest: Transports that are bringing up networks capable of acting as a VCN\u0027s underlying network should query for policy state upon major capability changes (e.g. changing of TRUSTED bit), and when prompted by VcnManagementService via VcnUnderlyingNetworkPolicyListener.",
+      "range": {
+        "startLine": 29,
+        "startChar": 6,
+        "endLine": 31,
+        "endChar": 14
+      },
+      "revId": "d69d7d938895a662dd98246567b259f6a48b0426",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bfdb5d0f_28e9ad79",
+        "filename": "core/java/android/net/vcn/VcnUnderlyingNetworkPolicy.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-01-16T00:23:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "68df20b2_5d1efe7b",
       "range": {
         "startLine": 29,
         "startChar": 6,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a80a8186_62c3feb5",
+        "filename": "core/java/android/net/vcn/VcnUnderlyingNetworkPolicy.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-01-16T00:23:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cf541b1b_bab121c1",
+      "range": {
+        "startLine": 53,
+        "startChar": 24,
+        "endLine": 53,
+        "endChar": 28
+      },
+      "revId": "d69d7d938895a662dd98246567b259f6a48b0426",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3b154bfc_73b92840",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-01-15T07:35:56Z",
       "side": 1,
       "message": "Returns the NetworkCapabilities with Carrier VCN policy bits merged into the provided capabilities.",
+      "range": {
+        "startLine": 58,
+        "startChar": 8,
+        "endLine": 58,
+        "endChar": 79
+      },
+      "revId": "d69d7d938895a662dd98246567b259f6a48b0426",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a2f989ad_04d8719f",
+        "filename": "core/java/android/net/vcn/VcnUnderlyingNetworkPolicy.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-01-16T00:23:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b154bfc_73b92840",
       "range": {
         "startLine": 58,
         "startChar": 8,
