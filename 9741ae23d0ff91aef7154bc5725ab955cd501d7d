@@ -177,6 +177,24 @@
       "parentUuid": "1331519f_e84f9241",
       "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96f83a79_7fe2dc36",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1409821
+      },
+      "writtenOn": "2021-01-18T02:08:19Z",
+      "side": 1,
+      "message": "Thank you for discussion. Then don\u0027t I need to submit this?\nThis is my first commit to aosp, so I\u0027m not familiar with aosp gerrit system.\nCan\u0027t I submit this? What should I do next?\n\nAnd have one more question.\nYou\u0027ve said that the code has changed a bit in master.\nBut it seems not to have any changes in this code area in master branch.\nWhat are the changes?\nAnd why do you replicate this in master?",
+      "parentUuid": "dc397a11_2d9a070a",
+      "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
