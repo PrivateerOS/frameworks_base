@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df23ada6_458e96c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-01-18T07:22:48Z",
+      "side": 1,
+      "message": "LGTM except naming.",
+      "revId": "e4fac0676eaf2564642aa749c60982c975cde151",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "018d3d82_7de7ece5",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 8074,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-01-18T07:22:48Z",
+      "side": 1,
+      "message": "IIUC the function will return something weird if passed wifi NC into it.\nThus I think we should name it more specifically.\nmaybe mockMobileNai?",
+      "range": {
+        "startLine": 8074,
+        "startChar": 28,
+        "endLine": 8074,
+        "endChar": 35
+      },
+      "revId": "e4fac0676eaf2564642aa749c60982c975cde151",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
