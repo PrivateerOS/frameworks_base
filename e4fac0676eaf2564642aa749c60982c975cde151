@@ -39,6 +39,30 @@
       },
       "revId": "e4fac0676eaf2564642aa749c60982c975cde151",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9ee1dc7_a706f3bd",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 8074,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-18T07:50:18Z",
+      "side": 1,
+      "message": "Renamed to fakeMobileNai. It\u0027s not a mock because it has no verification capabilities (and in fact it\u0027s a real object).",
+      "parentUuid": "018d3d82_7de7ece5",
+      "range": {
+        "startLine": 8074,
+        "startChar": 28,
+        "endLine": 8074,
+        "endChar": 35
+      },
+      "revId": "e4fac0676eaf2564642aa749c60982c975cde151",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
