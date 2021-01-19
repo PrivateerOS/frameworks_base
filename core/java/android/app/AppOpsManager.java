@@ -1136,9 +1136,18 @@ public class AppOpsManager {
     // TODO: Add as AppProtoEnums
     public static final int OP_RECORD_AUDIO_HOTWORD = 102;
 
+    /**
+     * Access to register for IMS Single Registration.
+     *
+     * @hide
+     */
+    // TODO: Add as AppProtoEnums
+    @UnsupportedAppUsage
+    public static final int OP_CONTROL_IMS_SINGLE_REGISTRATION = 104;
+
     /** @hide */
     @UnsupportedAppUsage
-    public static final int _NUM_OP = 104;
+    public static final int _NUM_OP = 105;
 
     /** Access to coarse location information. */
     public static final String OPSTR_COARSE_LOCATION = "android:coarse_location";
@@ -1485,6 +1494,15 @@ public class AppOpsManager {
      */
     public static final String OPSTR_RECORD_AUDIO_HOTWORD = "android:record_audio_hotword";
 
+    /**
+     * Register for IMS Single Registration
+     *
+     * @hide
+     */
+    @SystemApi
+    public static final String OPSTR_CONTROL_IMS_SINGLE_REGISTRATION =
+            "android:control_ims_single_registration";
+
     /** {@link #sAppOpsToNote} not initialized yet for this op */
     private static final byte SHOULD_COLLECT_NOTE_OP_NOT_INITIALIZED = 0;
     /** Should not collect noting of this app-op in {@link #sAppOpsToNote} */
@@ -1564,6 +1582,7 @@ public class AppOpsManager {
             OP_INTERACT_ACROSS_PROFILES,
             OP_LOADER_USAGE_STATS,
             OP_MANAGE_ONGOING_CALLS,
+            OP_CONTROL_IMS_SINGLE_REGISTRATION,
     };
 
     /**
@@ -1679,6 +1698,7 @@ public class AppOpsManager {
             OP_PHONE_CALL_CAMERA,               // OP_PHONE_CALL_CAMERA
             OP_RECORD_AUDIO_HOTWORD,            // RECORD_AUDIO_HOTWORD
             OP_MANAGE_ONGOING_CALLS,            // MANAGE_ONGOING_CALLS
+            OP_CONTROL_IMS_SINGLE_REGISTRATION, // CONTROL_IMS_SINGLE_REGISTRATION
     };
 
     /**
@@ -1789,6 +1809,7 @@ public class AppOpsManager {
             OPSTR_PHONE_CALL_CAMERA,
             OPSTR_RECORD_AUDIO_HOTWORD,
             OPSTR_MANAGE_ONGOING_CALLS,
+            OPSTR_CONTROL_IMS_SINGLE_REGISTRATION,
     };
 
     /**
@@ -1900,6 +1921,7 @@ public class AppOpsManager {
             "PHONE_CALL_CAMERA",
             "RECORD_AUDIO_HOTWORD",
             "MANAGE_ONGOING_CALLS",
+            "CONTROL_IMS_SINGLE_REGISTRATION",
     };
 
     /**
@@ -2012,6 +2034,7 @@ public class AppOpsManager {
             null, // no permission for OP_PHONE_CALL_CAMERA
             null, // no permission for OP_RECORD_AUDIO_HOTWORD
             Manifest.permission.MANAGE_ONGOING_CALLS,
+            Manifest.permission.CONTROL_IMS_SINGLE_REGISTRATION,
     };
 
     /**
@@ -2124,6 +2147,7 @@ public class AppOpsManager {
             null, // PHONE_CALL_MICROPHONE
             null, // RECORD_AUDIO_HOTWORD
             null, // MANAGE_ONGOING_CALLS
+            null, // IMS_SINGLE_REGISTRATION
     };
 
     /**
@@ -2235,6 +2259,7 @@ public class AppOpsManager {
             null, // PHONE_CALL_CAMERA
             null, // RECORD_AUDIO_HOTWORD
             null, // MANAGE_ONGOING_CALLS
+            null, // IMS_SINGLE_REGISTRATION
     };
 
     /**
@@ -2345,6 +2370,7 @@ public class AppOpsManager {
             AppOpsManager.MODE_ALLOWED, // PHONE_CALL_CAMERA
             AppOpsManager.MODE_ALLOWED, // OP_RECORD_AUDIO_HOTWORD
             AppOpsManager.MODE_DEFAULT, // MANAGE_ONGOING_CALLS
+            AppOpsManager.MODE_ERRORED, // CONTROL_IMS_SINGLE_REGISTRATION
     };
 
     /**
@@ -2459,6 +2485,7 @@ public class AppOpsManager {
             false, // PHONE_CALL_CAMERA
             false, // RECORD_AUDIO_HOTWORD
             true, // MANAGE_ONGOING_CALLS
+            false, // CONTROL_IMS_SINGLE_REGISTRATION
     };
 
     /**
