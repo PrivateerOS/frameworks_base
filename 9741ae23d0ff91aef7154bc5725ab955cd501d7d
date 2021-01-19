@@ -213,6 +213,24 @@
       "parentUuid": "96f83a79_7fe2dc36",
       "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11b39aa2_eb19246e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2021-01-19T17:07:09Z",
+      "side": 1,
+      "message": "\u003e But it seems not to have any changes in this code area in master branch.\n\u003e What are the changes?\n\u003e And why do you replicate this in master?\n\nreed@ was referring to the internal branch. I suspect this will result in a merge conflict, so we\u0027ll need to mark this as \"Merged-In\" or \"SKIP AUTOMERGE\" or something.\n\nIt could also use a CTS test.",
+      "parentUuid": "1595c7e3_7187cc57",
+      "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
