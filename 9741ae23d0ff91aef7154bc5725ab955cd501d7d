@@ -195,6 +195,24 @@
       "parentUuid": "dc397a11_2d9a070a",
       "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1595c7e3_7187cc57",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2021-01-19T15:44:04Z",
+      "side": 1,
+      "message": "This CL should be submitted, but it looks like it was accidentally parented on https://android-review.googlesource.com/c/platform/frameworks/base/+/1550595 so that CL is currently blocking this submission (although that CL also LGTM so they can both just go in together, that\u0027s OK)\n\nYou don\u0027t need to do anything else.",
+      "parentUuid": "96f83a79_7fe2dc36",
+      "revId": "9741ae23d0ff91aef7154bc5725ab955cd501d7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
