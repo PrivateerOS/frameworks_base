@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "438d9f24_13da94fd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-19T22:07:41Z",
+      "side": 1,
+      "message": "Also open to other names for \"global package hibernation\". Package-level hibernation was a bit wordy and hard to use in code",
+      "revId": "1a74d7a2eab813c9e5099c82b3a6e314a174dacc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
