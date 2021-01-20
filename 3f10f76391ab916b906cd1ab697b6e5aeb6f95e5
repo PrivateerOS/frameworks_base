@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2be4709_4b56bcd5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-20T20:59:10Z",
+      "side": 1,
+      "message": "Done; however, the generated XmlWriter (by adding `gen_writer: true,` to the build rule) seems to be borked; I\u0027ve created a bug (linked in the source) to address it and wrote my own with an identical signature, so that once it gets fixed, I can use it as a drop-in replacement.",
+      "parentUuid": "ccfd1942_ce6bb985",
+      "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a787a468_79c939d0",
@@ -31,6 +49,24 @@
       "writtenOn": "2020-12-23T15:45:14Z",
       "side": 1,
       "message": "This will trigger IO everytime we add an override (I know we don\u0027t do that very often). Should we be concerned about that? I guess it\u0027s not trivial making save async.",
+      "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b353a62_d4138f30",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-20T20:59:10Z",
+      "side": 1,
+      "message": "I think it\u0027s probably fine - although it could become a problem with server side overrides.",
+      "parentUuid": "a787a468_79c939d0",
       "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -65,6 +101,47 @@
       "writtenOn": "2020-12-23T15:45:14Z",
       "side": 1,
       "message": "Is this (and others statements in this method) logging at the level of \u0027informational\u0027?  \n\nProbably should be debug or maybe even could be deleted after you complete this work?",
+      "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "06198e05_8e3dce26",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 543,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-20T20:59:10Z",
+      "side": 1,
+      "message": "Ah, added this for debugging purposes while doing manual testing (got a lot of boot loops). Will remove.",
+      "parentUuid": "b546f77f_144efbca",
+      "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ae1639e_63910a07",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 559,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-20T20:59:10Z",
+      "side": 1,
+      "message": "Same as above, will remove.",
+      "range": {
+        "startLine": 559,
+        "startChar": 24,
+        "endLine": 559,
+        "endChar": 87
+      },
       "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
