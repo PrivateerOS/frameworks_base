@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7dc66bf7_1ec92f9c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-01-20T16:46:45Z",
+      "side": 1,
+      "message": "(This isn\u0027t particularly effective at the moment, but perhaps this OWNERS file would make sense in a future packages/modules/common [and linked into various other repos])",
+      "revId": "2df7832825ff19fc86aa8d18547cae209b2a133c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
