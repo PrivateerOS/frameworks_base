@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97ba7b2a_93f1bfa4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1346941
+      },
+      "writtenOn": "2021-01-20T10:30:24Z",
+      "side": 1,
+      "message": "Can this flag name be a bit more generic, maybe something like \u0027app_accessible\u0027 (still thinking of a better name",
+      "revId": "b2d922219ec495d262561f9fe8262d3cf994e600",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
