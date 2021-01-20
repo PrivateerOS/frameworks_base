@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "48de70e4_b665bd25",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132658
+      },
+      "writtenOn": "2021-01-20T02:10:02Z",
+      "side": 1,
+      "message": "Steps:\n1. Start a Activity twice with flag \u0027FLAG_ACTIVITY_CLEAR_TOP\u0027.\n2. adb shell dumpsys activity activities\n      * Hist #2: ActivityRecord{f389fde u0 com.example.myapplication2/.MainActivity2 t68}\n          state\u003dRESUMED stopped\u003dfalse delayedResume\u003dfalse finishing\u003dfalse // The resume Activity\n      * Hist #1: ActivityRecord{5ef4663 u0 com.example.myapplication2/.MainActivity2 t68 f}} \n          state\u003dDESTROYED stopped\u003dfalse delayedResume\u003dfalse finishing\u003dtrue // The leak Activity",
+      "revId": "9f748c3979349c933ef807a470ab04a317e5ed35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
