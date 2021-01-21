@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e44bb2e7_66c3b7c1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2021-01-21T10:44:06Z",
+      "side": 1,
+      "message": "Looks good :)",
+      "revId": "debca41ae595e2c49abe926b0f169f676e810d24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dbac7d5f_230e0bd8",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2021-01-21T10:44:06Z",
+      "side": 1,
+      "message": "this will result in multiple calls to saveOverrides() - maybe not a big deal? (also on line 400)",
+      "range": {
+        "startLine": 386,
+        "startChar": 12,
+        "endLine": 386,
+        "endChar": 23
+      },
+      "revId": "debca41ae595e2c49abe926b0f169f676e810d24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c36d235_ed8b427b",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2021-01-21T10:44:06Z",
+      "side": 1,
+      "message": "nit: ID",
+      "range": {
+        "startLine": 549,
+        "startChar": 40,
+        "endLine": 549,
+        "endChar": 42
+      },
+      "revId": "debca41ae595e2c49abe926b0f169f676e810d24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce2d4403_8322d4df",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2021-01-21T10:44:06Z",
+      "side": 1,
+      "message": "nit: could abbreviate this to \"Skipping overrides for it.\"",
+      "range": {
+        "startLine": 549,
+        "startChar": 94,
+        "endLine": 550,
+        "endChar": 42
+      },
+      "revId": "debca41ae595e2c49abe926b0f169f676e810d24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51e9ea6f_1e0c5a3f",
+        "filename": "services/core/java/com/android/server/compat/overrides/XmlWriter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2021-01-21T10:44:06Z",
+      "side": 1,
+      "message": "note: I\u0027m not reviewing this super carefully on the basis that there\u0027s already a fix out for review on b/177999772",
+      "range": {
+        "startLine": 71,
+        "startChar": 19,
+        "endLine": 71,
+        "endChar": 28
+      },
+      "revId": "debca41ae595e2c49abe926b0f169f676e810d24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
