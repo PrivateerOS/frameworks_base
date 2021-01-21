@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4960adc_f08691c5",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-21T00:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "064677aa_0669d592",
+      "range": {
+        "startLine": 145,
+        "startChar": 8,
+        "endLine": 147,
+        "endChar": 9
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e93ddef1_693978a1",
@@ -273,6 +297,30 @@
       "side": 1,
       "message": "Yeah I was pretty undecided about whether to use a custom exception or just throw IllegalStateException and IllegalArgumentException as appropriate. The reason I went with a custom one was that it seemed like most of these errors are something that are expected to occur occasionally (they are not necessarily due to developer error) and a well written client application would want to surface them to the user using different messaging (e.g. \"The SIM is missing\" or \"The SIM is full\") so that the user can take appropriate action.\n\nHowever, a developer can check the above cases ahead of time (or after the fact) by querying the elementary_files and although a race might make it possible for them to still run into one of these errors it\u0027s probably sufficiently rare at that point to not worry about.\n\nData validation is a bit harder. I suppose an alternative would be to provide a validate method or Uri which is basically a dry run to see if the values are actually supported and return the sanitized values if not.\n\nThanks for the recommendation; I\u0027ll check with Jeff Sharkey to see if he has an opinion.",
       "parentUuid": "538cbb41_76a10105",
+      "range": {
+        "startLine": 308,
+        "startChar": 4,
+        "endLine": 309,
+        "endChar": 22
+      },
+      "revId": "4e4ae61f21f83783f3cad06565d19be887bbcbcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7896873_af17f7d7",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-21T00:06:01Z",
+      "side": 1,
+      "message": "I never heard back from Jeff about the parcelable exception but I think you\u0027re right that it\u0027s unusual and also now seems unnecessary to me. I\u0027ve removed it. Most cases where it was being thrown will now throw IllegalArgumentException. I did add a method to validate the name value.",
+      "parentUuid": "01aba923_56d2b0eb",
       "range": {
         "startLine": 308,
         "startChar": 4,

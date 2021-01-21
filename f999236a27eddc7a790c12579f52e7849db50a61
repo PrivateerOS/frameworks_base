@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "44e1bd64_c7a95012",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-21T00:06:01Z",
+      "side": 1,
+      "message": "I\u0027ve removed the parcelable exception and addressed your other comments. When you get a chance can you take another look and see if you have any concerns with changes I made. Thanks!",
+      "revId": "f999236a27eddc7a790c12579f52e7849db50a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
