@@ -34,6 +34,24 @@
       "parentUuid": "1a17f96e_9bd1dc61",
       "revId": "b172e6a5ca7d55744b9c5d4557618eed606615ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0c152ac_e97a766e",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1812,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2021-01-21T01:05:17Z",
+      "side": 1,
+      "message": "Is it though, on non-MTE hardware?\n\nWhat are the effects of moving this code from PreApplicationInit? Is system_server affected?",
+      "parentUuid": "3a6b1057_31c262a6",
+      "revId": "b172e6a5ca7d55744b9c5d4557618eed606615ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
