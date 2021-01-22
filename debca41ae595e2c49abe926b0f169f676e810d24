@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b90d6cfb_60317bc4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-22T15:36:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "acf33943_bd353855",
+      "revId": "debca41ae595e2c49abe926b0f169f676e810d24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dbac7d5f_230e0bd8",
@@ -81,6 +99,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "242ff9c3_ba22f9f2",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-22T15:36:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c36d235_ed8b427b",
+      "range": {
+        "startLine": 549,
+        "startChar": 40,
+        "endLine": 549,
+        "endChar": 42
+      },
+      "revId": "debca41ae595e2c49abe926b0f169f676e810d24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ce2d4403_8322d4df",
@@ -104,6 +146,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4444c6d9_fc582481",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-22T15:36:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce2d4403_8322d4df",
+      "range": {
+        "startLine": 549,
+        "startChar": 94,
+        "endLine": 550,
+        "endChar": 42
+      },
+      "revId": "debca41ae595e2c49abe926b0f169f676e810d24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "51e9ea6f_1e0c5a3f",
@@ -117,6 +183,30 @@
       "writtenOn": "2021-01-21T10:44:06Z",
       "side": 1,
       "message": "note: I\u0027m not reviewing this super carefully on the basis that there\u0027s already a fix out for review on b/177999772",
+      "range": {
+        "startLine": 71,
+        "startChar": 19,
+        "endLine": 71,
+        "endChar": 28
+      },
+      "revId": "debca41ae595e2c49abe926b0f169f676e810d24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9385fc4_5ce95d2c",
+        "filename": "services/core/java/com/android/server/compat/overrides/XmlWriter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-22T15:36:41Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "51e9ea6f_1e0c5a3f",
       "range": {
         "startLine": 71,
         "startChar": 19,
