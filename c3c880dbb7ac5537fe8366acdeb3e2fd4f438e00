@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4c8e64e_421b2f5d",
+        "filename": "core/java/com/android/internal/app/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1632811
+      },
+      "writtenOn": "2021-01-22T04:25:46Z",
+      "side": 1,
+      "message": "Add *Hotword* too, so the file we\u0027re adding downstream will also be covered",
+      "revId": "c3c880dbb7ac5537fe8366acdeb3e2fd4f438e00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
