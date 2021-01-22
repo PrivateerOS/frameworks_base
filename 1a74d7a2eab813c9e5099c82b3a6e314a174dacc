@@ -16,6 +16,75 @@
       "message": "Also open to other names for \"global package hibernation\". Package-level hibernation was a bit wordy and hard to use in code",
       "revId": "1a74d7a2eab813c9e5099c82b3a6e314a174dacc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c3b9cce_0d284bff",
+        "filename": "services/core/java/com/android/server/apphibernation/AppHibernationService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1248808
+      },
+      "writtenOn": "2021-01-22T20:39:02Z",
+      "side": 1,
+      "message": "Wouldn\u0027t this be always true here ?",
+      "range": {
+        "startLine": 158,
+        "startChar": 19,
+        "endLine": 158,
+        "endChar": 35
+      },
+      "revId": "1a74d7a2eab813c9e5099c82b3a6e314a174dacc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "41b2a1a9_6605da8c",
+        "filename": "services/core/java/com/android/server/apphibernation/AppHibernationService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1248808
+      },
+      "writtenOn": "2021-01-22T20:39:02Z",
+      "side": 1,
+      "message": "Here are the best practices about using final on the local variables: http://go/java-practices/final#params_locals, not sure if platform strictly follows it.",
+      "range": {
+        "startLine": 205,
+        "startChar": 12,
+        "endLine": 206,
+        "endChar": 100
+      },
+      "revId": "1a74d7a2eab813c9e5099c82b3a6e314a174dacc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0bf2391d_73a08804",
+        "filename": "services/core/java/com/android/server/apphibernation/AppHibernationService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1248808
+      },
+      "writtenOn": "2021-01-22T20:39:02Z",
+      "side": 1,
+      "message": "Should we consistently use counted for loop for lists ? \nhttps://developer.android.com/training/articles/perf-tips#Loops",
+      "range": {
+        "startLine": 316,
+        "startChar": 8,
+        "endLine": 316,
+        "endChar": 45
+      },
+      "revId": "1a74d7a2eab813c9e5099c82b3a6e314a174dacc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
