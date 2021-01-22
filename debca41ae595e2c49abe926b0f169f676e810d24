@@ -76,6 +76,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d6fddbf_4726daad",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-22T18:05:49Z",
+      "side": 1,
+      "message": "Added private \u0027unsafe\u0027 variants that do not save overrides nor invalidate cache and using them for the larger use cases. I hope this will never be actually necessary.",
+      "parentUuid": "dbac7d5f_230e0bd8",
+      "range": {
+        "startLine": 386,
+        "startChar": 12,
+        "endLine": 386,
+        "endChar": 23
+      },
+      "revId": "debca41ae595e2c49abe926b0f169f676e810d24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9c36d235_ed8b427b",
