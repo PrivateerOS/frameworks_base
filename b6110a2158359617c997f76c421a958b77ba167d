@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a1b22bb_f295f6c5",
+        "filename": "telephony/java/com/android/internal/telephony/ITelephony.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 2396,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2021-01-23T01:26:34Z",
+      "side": 1,
+      "message": "Should this be added here?",
+      "range": {
+        "startLine": 2385,
+        "startChar": 0,
+        "endLine": 2396,
+        "endChar": 35
+      },
+      "revId": "b6110a2158359617c997f76c421a958b77ba167d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
