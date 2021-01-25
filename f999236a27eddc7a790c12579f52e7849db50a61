@@ -16,6 +16,23 @@
       "message": "I\u0027ve removed the parcelable exception and addressed your other comments. When you get a chance can you take another look and see if you have any concerns with changes I made. Thanks!",
       "revId": "f999236a27eddc7a790c12579f52e7849db50a61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cdb7d22f_3bbc67e2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-01-25T18:19:10Z",
+      "side": 1,
+      "message": "This seems like a reasonable compromise.  Presume the caller would likely know the rules of what is supported but could call the validate method to get specific details if required on failure.",
+      "revId": "f999236a27eddc7a790c12579f52e7849db50a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
