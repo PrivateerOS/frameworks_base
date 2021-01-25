@@ -22,6 +22,30 @@
       },
       "revId": "b6110a2158359617c997f76c421a958b77ba167d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69de7e86_2239fe23",
+        "filename": "telephony/java/com/android/internal/telephony/ITelephony.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 2396,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-01-25T17:05:54Z",
+      "side": 1,
+      "message": "Oh wait yeah I put it above on purpose because of merge conflicts downstream. :)",
+      "parentUuid": "7a1b22bb_f295f6c5",
+      "range": {
+        "startLine": 2385,
+        "startChar": 0,
+        "endLine": 2396,
+        "endChar": 35
+      },
+      "revId": "b6110a2158359617c997f76c421a958b77ba167d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
