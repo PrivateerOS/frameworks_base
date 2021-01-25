@@ -33,6 +33,29 @@
       "message": "Thanks! Reaching the home stretch 😊",
       "revId": "ee22b8347b56f97f6ea3ad71df410c311885d6d1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02919ebb_a60f0d35",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 573,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2021-01-25T10:01:48Z",
+      "side": 1,
+      "message": "Maybe this should be inside the synchronized block so we don\u0027t try and write them simultaneously?",
+      "range": {
+        "startLine": 573,
+        "startChar": 12,
+        "endLine": 573,
+        "endChar": 43
+      },
+      "revId": "ee22b8347b56f97f6ea3ad71df410c311885d6d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
