@@ -7218,10 +7218,11 @@ package android.os {
   public final class BugreportParams {
     ctor public BugreportParams(int);
     method public int getMode();
+    field public static final int BUGREPORT_MODE_CONNECTIVITY = 4; // 0x4
     field public static final int BUGREPORT_MODE_FULL = 0; // 0x0
     field public static final int BUGREPORT_MODE_INTERACTIVE = 1; // 0x1
     field public static final int BUGREPORT_MODE_REMOTE = 2; // 0x2
-    field public static final int BUGREPORT_MODE_TELEPHONY = 4; // 0x4
+    field @Deprecated public static final int BUGREPORT_MODE_TELEPHONY = 4; // 0x4
     field public static final int BUGREPORT_MODE_WEAR = 3; // 0x3
     field public static final int BUGREPORT_MODE_WIFI = 5; // 0x5
   }

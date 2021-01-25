@@ -77,8 +77,11 @@ class BugreportManagerServiceImpl extends IDumpstate.Stub {
         validateBugreportMode(bugreportMode);
 
         int callingUid = Binder.getCallingUid();
-        enforcePermission(callingPackage, callingUid, bugreportMode
-                == BugreportParams.BUGREPORT_MODE_TELEPHONY /* checkCarrierPrivileges */);
+        enforcePermission(
+                callingPackage,
+                callingUid,
+                /* checkCarrierPrivileges= */ bugreportMode
+                        == BugreportParams.BUGREPORT_MODE_CONNECTIVITY);
         final long identity = Binder.clearCallingIdentity();
         try {
             ensureIsPrimaryUser();
@@ -125,7 +128,7 @@ class BugreportManagerServiceImpl extends IDumpstate.Stub {
                 && mode != BugreportParams.BUGREPORT_MODE_INTERACTIVE
                 && mode != BugreportParams.BUGREPORT_MODE_REMOTE
                 && mode != BugreportParams.BUGREPORT_MODE_WEAR
-                && mode != BugreportParams.BUGREPORT_MODE_TELEPHONY
+                && mode != BugreportParams.BUGREPORT_MODE_CONNECTIVITY
                 && mode != BugreportParams.BUGREPORT_MODE_WIFI) {
             Slog.w(TAG, "Unknown bugreport mode: " + mode);
             throw new IllegalArgumentException("Unknown bugreport mode: " + mode);

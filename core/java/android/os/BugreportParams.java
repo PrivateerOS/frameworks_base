@@ -41,17 +41,20 @@ public final class BugreportParams {
 
     /**
      * Defines acceptable types of bugreports.
+     *
      * @hide
      */
     @Retention(RetentionPolicy.SOURCE)
-    @IntDef(prefix = { "BUGREPORT_MODE_" }, value = {
-            BUGREPORT_MODE_FULL,
-            BUGREPORT_MODE_INTERACTIVE,
-            BUGREPORT_MODE_REMOTE,
-            BUGREPORT_MODE_WEAR,
-            BUGREPORT_MODE_TELEPHONY,
-            BUGREPORT_MODE_WIFI
-    })
+    @IntDef(
+            prefix = {"BUGREPORT_MODE_"},
+            value = {
+                BUGREPORT_MODE_FULL,
+                BUGREPORT_MODE_INTERACTIVE,
+                BUGREPORT_MODE_REMOTE,
+                BUGREPORT_MODE_WEAR,
+                BUGREPORT_MODE_CONNECTIVITY,
+                BUGREPORT_MODE_WIFI
+            })
     public @interface BugreportMode {}
 
     /**
@@ -78,10 +81,19 @@ public final class BugreportParams {
     public static final int BUGREPORT_MODE_WEAR = IDumpstate.BUGREPORT_MODE_WEAR;
 
     /**
-     * Options for a lightweight version of bugreport that only includes a few, urgent
-     * sections used to report telephony bugs.
+     * Options for a lightweight version of bugreport that only includes a few, urgent sections used
+     * to report telephony/wifi/core networking bugs.
+     *
+     * @deprecated use {@link #BUGREPORT_MODE_CONNECTIVITY} instead.
      */
-    public static final int BUGREPORT_MODE_TELEPHONY = IDumpstate.BUGREPORT_MODE_TELEPHONY;
+    @Deprecated
+    public static final int BUGREPORT_MODE_TELEPHONY = IDumpstate.BUGREPORT_MODE_CONNECTIVITY;
+
+    /**
+     * Options for a lightweight version of bugreport that only includes a few, urgent sections used
+     * to report telephony/wifi/core networking bugs.
+     */
+    public static final int BUGREPORT_MODE_CONNECTIVITY = IDumpstate.BUGREPORT_MODE_CONNECTIVITY;
 
     /**
      * Options for a lightweight bugreport that only includes a few sections related to

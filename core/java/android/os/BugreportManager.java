@@ -248,7 +248,7 @@ public final class BugreportManager {
         startBugreport(
                 bugreportFd,
                 null /* screenshotFd */,
-                new BugreportParams(BugreportParams.BUGREPORT_MODE_TELEPHONY),
+                new BugreportParams(BugreportParams.BUGREPORT_MODE_CONNECTIVITY),
                 executor,
                 callback);
     }
