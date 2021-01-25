@@ -56,6 +56,30 @@
       },
       "revId": "ee22b8347b56f97f6ea3ad71df410c311885d6d1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e62e414_a71d2656",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 573,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-25T17:05:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "02919ebb_a60f0d35",
+      "range": {
+        "startLine": 573,
+        "startChar": 12,
+        "endLine": 573,
+        "endChar": 43
+      },
+      "revId": "ee22b8347b56f97f6ea3ad71df410c311885d6d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
