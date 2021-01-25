@@ -70,6 +70,24 @@
       "parentUuid": "e0c152ac_e97a766e",
       "revId": "b172e6a5ca7d55744b9c5d4557618eed606615ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "68694c73_adb3c967",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1812,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2021-01-25T21:28:40Z",
+      "side": 1,
+      "message": "Done.\n\nPrevious:\n  - nativeForkSystemServer / nativeForkAndSpecialize\n    - ForkCommon\n       - PreApplicationInit\n       - process_disable_memory_mitigations\n    - SpecializeCommon\n       - mallopt(M_BIONIC_SET_HEAP_TAGGING_LEVEL, ...)\n\nNow\n  - nativeForkSystemServer / nativeForkAndSpecialize\n    - ForkCommon\n       - PreApplicationInit\n         - (nothing of interest)\n    - SpecializeCommon\n       - mallopt(M_BIONIC_SET_HEAP_TAGGING_LEVEL, ...)\n       - mallopt(M_BIONIC_ZERO_INIT, 0)\n\n... I don\u0027t see any meaningful changes to the system server.",
+      "parentUuid": "75571c2a_4b9a960d",
+      "revId": "b172e6a5ca7d55744b9c5d4557618eed606615ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
