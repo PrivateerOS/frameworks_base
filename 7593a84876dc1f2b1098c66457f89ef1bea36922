@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f739b05_62fb9647",
+        "filename": "core/java/com/android/internal/app/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-01-25T19:21:05Z",
+      "side": 1,
+      "message": "Completely optional, but I\u0027d be supportive of using \"*Voice*\" here to help cover future classes.",
+      "range": {
+        "startLine": 6,
+        "startChar": 9,
+        "endLine": 6,
+        "endChar": 15
+      },
+      "revId": "7593a84876dc1f2b1098c66457f89ef1bea36922",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
