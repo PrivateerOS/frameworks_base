@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "4d998b12_5c10ece9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1651020
+      },
+      "writtenOn": "2021-01-26T15:55:59Z",
+      "side": 1,
+      "message": "Thanks.",
+      "parentUuid": "1dce5ebb_1f528f5a",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 29
+      },
+      "revId": "0f56739793455f6b69f6d29f8504ee4a2dfceb9a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "72b1d132_df07d99b",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
@@ -54,6 +78,30 @@
       "writtenOn": "2021-01-22T08:10:07Z",
       "side": 1,
       "message": "Instead of reading the value only when CEC is (re)initialized, would it be applicable to add both HDMI_CONTROL_AUTO_WAKEUP_ENABLED and HDMI_CONTROL_AUTO_DEVICE_OFF_ENABLED to the SettingsObserver and update the values in HdmiCecLocalDeviceTv for every change?",
+      "range": {
+        "startLine": 623,
+        "startChar": 16,
+        "endLine": 623,
+        "endChar": 34
+      },
+      "revId": "0f56739793455f6b69f6d29f8504ee4a2dfceb9a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b076862_f83f674a",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiControlService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 623,
+      "author": {
+        "id": 1651020
+      },
+      "writtenOn": "2021-01-26T15:55:59Z",
+      "side": 1,
+      "message": "Resolving as this fixes the edge case.",
+      "parentUuid": "842a0840_c987ec72",
       "range": {
         "startLine": 623,
         "startChar": 16,
