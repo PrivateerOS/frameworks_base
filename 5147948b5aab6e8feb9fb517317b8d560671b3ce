@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9e131e1_30e3b44e",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiControlService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1241863
+      },
+      "writtenOn": "2021-01-26T17:27:36Z",
+      "side": 1,
+      "message": "failure is on missing definition of setAutoWakeup",
+      "range": {
+        "startLine": 628,
+        "startChar": 0,
+        "endLine": 628,
+        "endChar": 50
+      },
+      "revId": "5147948b5aab6e8feb9fb517317b8d560671b3ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
