@@ -717,10 +717,10 @@ public final class BatteryStatsService extends IBatteryStats.Stub
         }
     }
 
-    public void noteConnectivityChanged(int type, String extra) {
+    public void noteConnectivityChanged(int[] transportType, String extra) {
         enforceCallingPermission();
         synchronized (mStats) {
-            mStats.noteConnectivityChangedLocked(type, extra);
+            mStats.noteConnectivityChangedLocked(transportType, extra);
         }
     }
 

@@ -101,6 +101,7 @@ import com.android.internal.util.FastPrintWriter;
 import com.android.internal.util.FastXmlSerializer;
 import com.android.internal.util.FrameworkStatsLog;
 import com.android.internal.util.XmlUtils;
+import com.android.net.module.util.NetworkCapabilitiesUtils;
 
 import libcore.util.EmptyArray;
 
@@ -4871,11 +4872,12 @@ public class BatteryStatsImpl extends BatteryStats {
         }
     }
 
-    public void noteConnectivityChangedLocked(int type, String extra) {
+    public void noteConnectivityChangedLocked(int[] transportType, String extra) {
+        final int displayTransport = NetworkCapabilitiesUtils.getDisplayTransport(transportType);
         final long elapsedRealtime = mClocks.elapsedRealtime();
         final long uptime = mClocks.uptimeMillis();
         addHistoryEventLocked(elapsedRealtime, uptime, HistoryItem.EVENT_CONNECTIVITY_CHANGED,
-                extra, type);
+                extra, displayTransport);
         mNumConnectivityChange++;
     }
 

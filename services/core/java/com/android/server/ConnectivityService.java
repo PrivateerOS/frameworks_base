@@ -2287,6 +2287,10 @@ public class ConnectivityService extends IConnectivityManager.Stub
         sendGeneralBroadcast(info, CONNECTIVITY_ACTION);
     }
 
+    private void sendConnectedBroadcast(NetworkAgentInfo nai) {
+        sendGeneralBroadcast(nai, CONNECTIVITY_ACTION);
+    }
+
     private void sendInetConditionBroadcast(NetworkInfo info) {
         sendGeneralBroadcast(info, ConnectivityManager.INET_CONDITION_ACTION);
     }
@@ -2321,6 +2325,18 @@ public class ConnectivityService extends IConnectivityManager.Stub
         sendStickyBroadcast(makeGeneralIntent(info, bcastType));
     }
 
+    private void sendGeneralBroadcast(NetworkAgentInfo nai, String bcastType) {
+        sendStickyBroadcast(makeGeneralIntent(nai.networkInfo, bcastType));
+        try {
+            if (ConnectivityManager.CONNECTIVITY_ACTION.equals(bcastType)) {
+                final IBatteryStats bs = mDeps.getBatteryStatsService();
+                bs.noteConnectivityChanged(nai.networkCapabilities.getTransportTypes(),
+                        nai.networkInfo.getState().toString());
+            }
+        } catch (RemoteException e) {
+        }
+    }
+
     private void sendStickyBroadcast(Intent intent) {
         synchronized (this) {
             if (!mSystemReady
@@ -2340,13 +2356,6 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 final BroadcastOptions opts = BroadcastOptions.makeBasic();
                 opts.setMaxManifestReceiverApiLevel(Build.VERSION_CODES.M);
                 options = opts.toBundle();
-                final IBatteryStats bs = mDeps.getBatteryStatsService();
-                try {
-                    bs.noteConnectivityChanged(intent.getIntExtra(
-                            ConnectivityManager.EXTRA_NETWORK_TYPE, ConnectivityManager.TYPE_NONE),
-                            ni.getState().toString());
-                } catch (RemoteException e) {
-                }
                 intent.addFlags(Intent.FLAG_RECEIVER_VISIBLE_TO_INSTANT_APPS);
             }
             try {
@@ -7701,7 +7710,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         info.setType(type);
         if (state != DetailedState.DISCONNECTED) {
             info.setDetailedState(state, null, info.getExtraInfo());
-            sendConnectedBroadcast(info);
+            sendConnectedBroadcast(nai);
         } else {
             info.setDetailedState(state, info.getReason(), info.getExtraInfo());
             Intent intent = new Intent(ConnectivityManager.CONNECTIVITY_ACTION);
@@ -7731,7 +7740,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     mDefaultInetConditionPublished);
             sendStickyBroadcast(intent);
             if (newDefaultAgent != null) {
-                sendConnectedBroadcast(newDefaultAgent.networkInfo);
+                sendConnectedBroadcast(newDefaultAgent);
             }
         }
     }
