@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "614eafc9_fafee1a7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2021-01-27T17:56:09Z",
+      "side": 1,
+      "message": "See inline API feedback.  Note that we\u0027re still waiting on confirmation that this is part of an SC approved feature, so this feedback is purely informative, and not a guarantee that the CL can be merged.",
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7478908_25b4781f",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 799,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2021-01-27T17:56:09Z",
+      "side": 1,
+      "message": "I\u0027d recommend getting this value into the public API so that developers can check against it.",
+      "range": {
+        "startLine": 799,
+        "startChar": 28,
+        "endLine": 799,
+        "endChar": 52
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "529f1ee8_929ce8b0",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1579,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2021-01-27T17:56:09Z",
+      "side": 1,
+      "message": "For developers to check these values, they\u0027ll also need to be in the public API; have they been added in a separate CL already, or are they coming in a future CL?  (I\u0027d recommend writing these doc comments as {@link } style javadoc blocks.)",
+      "range": {
+        "startLine": 1579,
+        "startChar": 59,
+        "endLine": 1579,
+        "endChar": 81
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "267fd8b5_2ce6084d",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1588,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2021-01-27T17:56:09Z",
+      "side": 1,
+      "message": "Same feedback as later in CL; consider allowing developers to set UNRESTRICTED_USAGE_COUNT.",
+      "range": {
+        "startLine": 1588,
+        "startChar": 0,
+        "endLine": 1588,
+        "endChar": 37
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "426c3374_9b75a4bc",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1591,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2021-01-27T17:56:09Z",
+      "side": 1,
+      "message": "For devices that only offer FEATURE_LIMITED_USE_KEY, will the HAL end up throwing if someone requests \u003e1 values here?",
+      "range": {
+        "startLine": 1591,
+        "startChar": 12,
+        "endLine": 1591,
+        "endChar": 26
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "087473ac_0443d671",
+        "filename": "keystore/java/android/security/keystore/KeyProtection.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1058,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2021-01-27T17:56:09Z",
+      "side": 1,
+      "message": "Can you expand these (and the other related docs) to describe exactly what counts as a \"usage\" which will decrement this counter?\n\nIn addition, can you update those methods to document what exception/failure will be thrown when the usage count has been exceeded?",
+      "range": {
+        "startLine": 1058,
+        "startChar": 55,
+        "endLine": 1058,
+        "endChar": 74
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ecd1cde2_d6c8fdda",
+        "filename": "keystore/java/android/security/keystore/KeyProtection.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1064,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2021-01-27T17:56:09Z",
+      "side": 1,
+      "message": "I\u0027d recommend letting developers set your special UNRESTRICTED_USAGE_COUNT value just in case they want to be sure of the value.  (It also enables them to copy \"valid\" data values from an existing object to a new one.)\n\nSo checking to allow UNRESTRICTED_USAGE_COUNT or \u003e 0 would SGTM.",
+      "range": {
+        "startLine": 1064,
+        "startChar": 0,
+        "endLine": 1064,
+        "endChar": 37
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
