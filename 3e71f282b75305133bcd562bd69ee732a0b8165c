@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "df3ba2cf_d8014bd2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-27T10:03:55Z",
+      "side": 1,
+      "message": "I forgot to mention an important point. Please insert the following paragraph :\n\n\u003c\u003c\u003c\nFinally, startAlwaysOnVpn is always a no-op when called with the primary user when lockdown is on, because in that case the VPN package name is VpnConfig.LEGACY_VPN. So it is fine to call it in all cases.\n\u003e\u003e\u003e\n\n...just before the last paragraph.",
+      "parentUuid": "5e5bfa16_07dbb918",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 47
+      },
+      "revId": "3e71f282b75305133bcd562bd69ee732a0b8165c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "3ae9fcac_b27ae8dd",
