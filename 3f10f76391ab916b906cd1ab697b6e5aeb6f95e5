@@ -71,6 +71,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce5a83fa_60b48424",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-27T18:16:59Z",
+      "side": 1,
+      "message": "Actually made it less update less often, still not async.",
+      "parentUuid": "2b353a62_d4138f30",
+      "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "93d76512_cf7fdeae",
@@ -84,6 +102,24 @@
       "writtenOn": "2020-12-23T15:45:14Z",
       "side": 1,
       "message": "Need to update this comment (and possibly others)",
+      "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "849a1ea8_3b06118a",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-01-27T18:16:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "93d76512_cf7fdeae",
       "revId": "3f10f76391ab916b906cd1ab697b6e5aeb6f95e5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
