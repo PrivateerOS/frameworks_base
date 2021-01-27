@@ -22,6 +22,30 @@
       },
       "revId": "5147948b5aab6e8feb9fb517317b8d560671b3ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "83e8325b_d740aa07",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiControlService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2021-01-27T02:06:31Z",
+      "side": 1,
+      "message": "We check that setAutoWakeup() is defined around line #1608 of HdmiCecLocalDeviceTv.java.\nAnd it is also called on line #699 of HdmiControlService.java.\nIs there any missing part or any conditional checking that we should add?",
+      "parentUuid": "d9e131e1_30e3b44e",
+      "range": {
+        "startLine": 628,
+        "startChar": 0,
+        "endLine": 628,
+        "endChar": 50
+      },
+      "revId": "5147948b5aab6e8feb9fb517317b8d560671b3ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
