@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "77be4b53_2b7fe133",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-27T10:04:41Z",
+      "side": 1,
+      "message": "...and of course, make sure tests are either already testing for this code, or add new code to testLegacyLockdownVpn to make sure this continues working in the future.",
+      "parentUuid": "df3ba2cf_d8014bd2",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 47
+      },
+      "revId": "3e71f282b75305133bcd562bd69ee732a0b8165c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "3ae9fcac_b27ae8dd",
