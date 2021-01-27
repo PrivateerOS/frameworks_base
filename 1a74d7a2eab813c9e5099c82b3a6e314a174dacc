@@ -112,6 +112,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f05974e_280094d4",
+        "filename": "services/core/java/com/android/server/apphibernation/AppHibernationService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-27T21:09:58Z",
+      "side": 1,
+      "message": "Outdated reply. Ended up removing it entirely in newest patch due to new way that global hibernation works.",
+      "parentUuid": "4b441396_327690b4",
+      "range": {
+        "startLine": 205,
+        "startChar": 12,
+        "endLine": 206,
+        "endChar": 100
+      },
+      "revId": "1a74d7a2eab813c9e5099c82b3a6e314a174dacc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0bf2391d_73a08804",
