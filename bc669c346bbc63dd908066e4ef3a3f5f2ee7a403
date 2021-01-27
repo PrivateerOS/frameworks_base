@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c74624a_a238cf36",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2021-01-27T13:08:08Z",
+      "side": 1,
+      "message": "Could you move the second sentence into its own paragraph?",
+      "revId": "bc669c346bbc63dd908066e4ef3a3f5f2ee7a403",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
