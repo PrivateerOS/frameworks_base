@@ -46,6 +46,30 @@
       },
       "revId": "5147948b5aab6e8feb9fb517317b8d560671b3ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "510762d6_8cfa6c0f",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiControlService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1651020
+      },
+      "writtenOn": "2021-01-27T08:59:28Z",
+      "side": 1,
+      "message": "This is unfortunately effectively a merge conflict with internal master. \n\nMichal, can you chime in on how to best resolve this? Should this change add DO NOT MERGE? Or can this be resolved differently? Thanks.",
+      "parentUuid": "83e8325b_d740aa07",
+      "range": {
+        "startLine": 628,
+        "startChar": 0,
+        "endLine": 628,
+        "endChar": 50
+      },
+      "revId": "5147948b5aab6e8feb9fb517317b8d560671b3ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
