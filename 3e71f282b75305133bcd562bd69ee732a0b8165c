@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e5bfa16_07dbb918",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-27T09:53:33Z",
+      "side": 1,
+      "message": "Suggested explanation :\n\n\nThe lockdown VPN tracker is only ever started or stopped in updateLockdownVpn. The control has to call this method for anything to change in that space.\n\nCurrently, there are four calls to this :\n• systemReady and the broadcast receiver for ACTION_USER_PRESENT, both of which call updateLockdownVpn unconditionally.\n• onUserUnlocked and onUserStarted, which only call it when the user being unlocked/started is the primary user.\n\nThis implies that no matter what other users may be present or unlocked on the phone, the tracker will always be set if lockdown is turned on for the primary user. This is true both because onUser{Unlocked,Started} won\u0027t change the state if the user is not primary, and because ACTION_USER_PRESENT (which doesn\u0027t even say which user is present) calls it unconditionally which will start the tracker if lockdown is on.\n\nWhat that means is, as long as updateLockdownVpn doesn\u0027t care about the user, it can be called no matter what user is being unlocked/started. In other words, if a non-primary user is unlocked/started, as long as updateLockdownVpn makes sure the tracker is up iff lockdown is on, it can be called unconditionally in all cases. So these conditions can be removed iff updateLockdownVpn is idempotent.\n\nAs it turns out, updateLockdownVpn is almost idempotent already, because it will simply look at the lockdown setting and start it or stop it accordingly. Stopping it is only a matter of setting it to null, so this is always idempotent. So as long as starting it is idempotent, we can call updateLockdownVpn at any time no matter the user.\n\nToday starting the tracker is not really idempotent, because calling setLockdownVpnTracker with a non-null argument will stop any existing VPN tracker, and start a new one. This is the correct behavior if something has changed in the tracker (e.g. the VPN profile), but otherwise it will cause an intempestive connectivity blip as it brings down the VPN and brings up again an identical VPN.\n\nSo if we can simply avoid this connectivity blip when nothing has changed between the old tracker and the new tracker, we can remove the conditions. The simplest way to do this is to have a meaningful .equals() method on LockdownVpnTracker. This is what this patch implements, in a pretty simple way.\n\n\n\nInterestingly, ACTION_USER_PRESENT calling updateLockdownVpn unconditionally already argues that calling it is actually idempotent anyway. Before this patch, USER_PRESENT probably was calling a connectivity blip, which was a bug that we didn\u0027t know about, but this patch should fix it.",
+      "parentUuid": "f2abad77_dc53bbb2",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 47
+      },
+      "revId": "3e71f282b75305133bcd562bd69ee732a0b8165c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "3ae9fcac_b27ae8dd",
