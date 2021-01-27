@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "920900b1_d1777b8c",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 8
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2021-01-27T19:50:18Z",
+      "side": 1,
+      "message": "Why does phone need this?",
+      "range": {
+        "startLine": 154,
+        "startChar": 8,
+        "endLine": 154,
+        "endChar": 79
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec67d3fc_6e9cebda",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2021-01-27T19:50:18Z",
+      "side": 1,
+      "message": "Please also add reference to CONTACTS permission -\u003e @RequiresPermission(allOf \u003d {Manifest.permission.ACCESS_USER_CAPABILITY_EXCHANGE,\n            Manifest.permission.READ_CONTACTS})",
+      "range": {
+        "startLine": 472,
+        "startChar": 44,
+        "endLine": 472,
+        "endChar": 75
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "456ad286_fa18df90",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 557,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2021-01-27T19:50:18Z",
+      "side": 1,
+      "message": "Please also add reference to CONTACTS permission -\u003e @RequiresPermission(allOf \u003d {Manifest.permission.ACCESS_USER_CAPABILITY_EXCHANGE,\n            Manifest.permission.READ_CONTACTS})",
+      "range": {
+        "startLine": 557,
+        "startChar": 44,
+        "endLine": 557,
+        "endChar": 75
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efe2a489_fb746c76",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 632,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2021-01-27T19:50:18Z",
+      "side": 1,
+      "message": "This can stay READ_PRIVILEGED_PHONE_STATE",
+      "range": {
+        "startLine": 632,
+        "startChar": 44,
+        "endLine": 632,
+        "endChar": 75
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d494f403_696b83d3",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 672,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2021-01-27T19:50:18Z",
+      "side": 1,
+      "message": "This can stay READ_PRIVILEGED_PHONE_STATE",
+      "range": {
+        "startLine": 672,
+        "startChar": 16,
+        "endLine": 672,
+        "endChar": 48
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a888b32d_fc88dae7",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 716,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2021-01-27T19:50:18Z",
+      "side": 1,
+      "message": "This can stay READ_PRIVILEGED_PHONE_STATE",
+      "range": {
+        "startLine": 716,
+        "startChar": 44,
+        "endLine": 716,
+        "endChar": 75
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
