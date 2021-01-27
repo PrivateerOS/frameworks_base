@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6b59be9_5b3f2246",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-27T21:08:13Z",
+      "side": 1,
+      "message": "New patch with the notable change that setHibernatingGlobally is a new system API since we want to allow an app to be hibernating at a package level while not being hibernated at a user level (so that we don\u0027t hibernate a stopped users apps and give them a spook them when they start again and see all the hibernation notifications). This will also be set by the policy code in PermissionController",
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

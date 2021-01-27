@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "505eabdc_5c144dab",
+        "filename": "services/core/java/com/android/server/apphibernation/AppHibernationService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-27T21:08:13Z",
+      "side": 1,
+      "message": "Yes, must\u0027ve written this by mistake. Fixed in this CL. Good catch.",
+      "parentUuid": "6c3b9cce_0d284bff",
+      "range": {
+        "startLine": 158,
+        "startChar": 19,
+        "endLine": 158,
+        "endChar": 35
+      },
+      "revId": "1a74d7a2eab813c9e5099c82b3a6e314a174dacc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "41b2a1a9_6605da8c",
@@ -64,6 +88,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b441396_327690b4",
+        "filename": "services/core/java/com/android/server/apphibernation/AppHibernationService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-27T21:08:13Z",
+      "side": 1,
+      "message": "I\u0027ve seen it around but don\u0027t feel strongly about it either way, so I\u0027ll follow the best practices here",
+      "parentUuid": "41b2a1a9_6605da8c",
+      "range": {
+        "startLine": 205,
+        "startChar": 12,
+        "endLine": 206,
+        "endChar": 100
+      },
+      "revId": "1a74d7a2eab813c9e5099c82b3a6e314a174dacc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0bf2391d_73a08804",
@@ -77,6 +125,30 @@
       "writtenOn": "2021-01-22T20:39:02Z",
       "side": 1,
       "message": "Should we consistently use counted for loop for lists ? \nhttps://developer.android.com/training/articles/perf-tips#Loops",
+      "range": {
+        "startLine": 316,
+        "startChar": 8,
+        "endLine": 316,
+        "endChar": 45
+      },
+      "revId": "1a74d7a2eab813c9e5099c82b3a6e314a174dacc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "51e05fb6_1207c863",
+        "filename": "services/core/java/com/android/server/apphibernation/AppHibernationService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-27T21:08:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0bf2391d_73a08804",
       "range": {
         "startLine": 316,
         "startChar": 8,
