@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "210704a6_dad283e1",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-28T09:44:42Z",
+      "side": 1,
+      "message": "Here is the documentation that I converged on with the Enigma team.\n\n\u003c\u003c\u003c\nIndicates that this network is not subsumed by a {@link VirtualCarrierNetwork VirtualCarrierNetworkManager}.\n\u003cp\u003eTo provide an experience on a VCN similar to a single traditional carrier network, in some cases the system sets this bit is set by default in application\u0027s network requests, and may choose to remove it at its own discretion when matching the request to a network.\n\u003cp\u003eApplications that want to know about a Virtual Carrier Network\u0027s underlying networks, for example to use them for multipath purposes, should remove this bit from their network requests ; the system will not add it back once removed.\n\u003e\u003e\u003e\n\nIn a followup is fine.",
+      "range": {
+        "startLine": 406,
+        "startChar": 0,
+        "endLine": 406,
+        "endChar": 60
+      },
+      "revId": "a125e1a6cc67f5c82d3cd9e977a8fc9f8319274e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "848f6a49_1ccbfdee",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1700,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-28T09:44:42Z",
+      "side": 1,
+      "message": "I think your new constant should be used here. Otherwise you\u0027ll wtf in your test, which will also crash the test process on eng builds and prevent people from running their own tests",
+      "range": {
+        "startLine": 1700,
+        "startChar": 0,
+        "endLine": 1700,
+        "endChar": 85
+      },
+      "revId": "a125e1a6cc67f5c82d3cd9e977a8fc9f8319274e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
