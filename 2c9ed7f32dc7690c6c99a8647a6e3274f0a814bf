@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5391c361_e3738200",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-28T06:29:53Z",
+      "side": 1,
+      "message": "Essentially identical to ag/13414865 which is already merged.",
+      "revId": "2c9ed7f32dc7690c6c99a8647a6e3274f0a814bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
