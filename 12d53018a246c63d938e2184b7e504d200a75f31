@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "454d0098_4b319c7e",
+        "filename": "keystore/java/android/security/keystore/KeyProtection.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 1061,
+      "author": {
+        "id": 1043663
+      },
+      "writtenOn": "2021-01-28T17:02:32Z",
+      "side": 1,
+      "message": "Is that right?  If the key is deleted won\u0027t it throw an exception that indicates the key can\u0027t be found?",
+      "range": {
+        "startLine": 1060,
+        "startChar": 35,
+        "endLine": 1061,
+        "endChar": 53
+      },
+      "revId": "12d53018a246c63d938e2184b7e504d200a75f31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
