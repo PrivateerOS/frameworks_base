@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6666dca0_90824b66",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 799,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2021-01-28T15:30:24Z",
+      "side": 1,
+      "message": "Got it, removed @hide annotation for this value now.",
+      "parentUuid": "f7478908_25b4781f",
+      "range": {
+        "startLine": 799,
+        "startChar": 28,
+        "endLine": 799,
+        "endChar": 52
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "529f1ee8_929ce8b0",
@@ -54,6 +78,30 @@
       "writtenOn": "2021-01-27T17:56:09Z",
       "side": 1,
       "message": "For developers to check these values, they\u0027ll also need to be in the public API; have they been added in a separate CL already, or are they coming in a future CL?  (I\u0027d recommend writing these doc comments as {@link } style javadoc blocks.)",
+      "range": {
+        "startLine": 1579,
+        "startChar": 59,
+        "endLine": 1579,
+        "endChar": 81
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af629a3c_983dd8be",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1579,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2021-01-28T15:30:24Z",
+      "side": 1,
+      "message": "Yes, these are introduced in this aosp/1552315, added @link annotation now, thanks!",
+      "parentUuid": "529f1ee8_929ce8b0",
       "range": {
         "startLine": 1579,
         "startChar": 59,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9a35e91b_92944f35",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1588,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2021-01-28T15:30:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "267fd8b5_2ce6084d",
+      "range": {
+        "startLine": 1588,
+        "startChar": 0,
+        "endLine": 1588,
+        "endChar": 37
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "426c3374_9b75a4bc",
@@ -100,6 +172,30 @@
       "writtenOn": "2021-01-27T17:56:09Z",
       "side": 1,
       "message": "For devices that only offer FEATURE_LIMITED_USE_KEY, will the HAL end up throwing if someone requests \u003e1 values here?",
+      "range": {
+        "startLine": 1591,
+        "startChar": 12,
+        "endLine": 1591,
+        "endChar": 26
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30ee02ff_daf4ae10",
+        "filename": "keystore/java/android/security/keystore/KeyGenParameterSpec.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1591,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2021-01-28T15:30:24Z",
+      "side": 1,
+      "message": "No, these devices (which can only offer FEATURE_SINGLE_USE_KEY or even cannot offer anything) will then enforce it in software.",
+      "parentUuid": "426c3374_9b75a4bc",
       "range": {
         "startLine": 1591,
         "startChar": 12,
@@ -133,6 +229,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "154e0d45_467a72e5",
+        "filename": "keystore/java/android/security/keystore/KeyProtection.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1058,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2021-01-28T15:30:24Z",
+      "side": 1,
+      "message": "Added more details now, thanks!",
+      "parentUuid": "087473ac_0443d671",
+      "range": {
+        "startLine": 1058,
+        "startChar": 55,
+        "endLine": 1058,
+        "endChar": 74
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ecd1cde2_d6c8fdda",
@@ -146,6 +266,30 @@
       "writtenOn": "2021-01-27T17:56:09Z",
       "side": 1,
       "message": "I\u0027d recommend letting developers set your special UNRESTRICTED_USAGE_COUNT value just in case they want to be sure of the value.  (It also enables them to copy \"valid\" data values from an existing object to a new one.)\n\nSo checking to allow UNRESTRICTED_USAGE_COUNT or \u003e 0 would SGTM.",
+      "range": {
+        "startLine": 1064,
+        "startChar": 0,
+        "endLine": 1064,
+        "endChar": 37
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d206874_18fbbb62",
+        "filename": "keystore/java/android/security/keystore/KeyProtection.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1064,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2021-01-28T15:30:24Z",
+      "side": 1,
+      "message": "Done, thx!",
+      "parentUuid": "ecd1cde2_d6c8fdda",
       "range": {
         "startLine": 1064,
         "startChar": 0,
