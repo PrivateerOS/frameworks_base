@@ -2745,7 +2745,9 @@ class StorageManagerService extends IStorageManager.Stub
             mMoveTargetUuid = volumeUuid;
 
             // We need all the users unlocked to move their primary storage
-            final List<UserInfo> users = mContext.getSystemService(UserManager.class).getUsers();
+            // TODO(b/178725371): ideally, we shouldn't take into account pre-created users.
+            final List<UserInfo> users = mContext.getSystemService(UserManager.class).getUsers(
+                    /*excludePartial=*/ true, /*excludeDying=*/ false, /*excludePreCreated=*/ false);
             for (UserInfo user : users) {
                 if (StorageManager.isFileEncryptedNativeOrEmulated()
                         && !isUserKeyUnlocked(user.id)) {
