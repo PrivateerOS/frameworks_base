@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bab27070_e4582d7d",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-28T13:01:07Z",
+      "side": 1,
+      "message": "Sure. We also want to unblock this, but we want Lorenzo\u0027s review of the comment.",
+      "parentUuid": "b262923e_6a07df48",
+      "range": {
+        "startLine": 406,
+        "startChar": 0,
+        "endLine": 406,
+        "endChar": 60
+      },
+      "revId": "a125e1a6cc67f5c82d3cd9e977a8fc9f8319274e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "848f6a49_1ccbfdee",
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "IIUC it is already included in MUTABLE_CAPABILITIES at l.430.\nOr is there anything I missed?",
       "parentUuid": "848f6a49_1ccbfdee",
+      "range": {
+        "startLine": 1700,
+        "startChar": 0,
+        "endLine": 1700,
+        "endChar": 85
+      },
+      "revId": "a125e1a6cc67f5c82d3cd9e977a8fc9f8319274e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ee08cb5_359c50f6",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1700,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-28T13:01:07Z",
+      "side": 1,
+      "message": "Ah, no, my bad. Sorry. I misread this.",
+      "parentUuid": "c183bb49_67a877ab",
       "range": {
         "startLine": 1700,
         "startChar": 0,
