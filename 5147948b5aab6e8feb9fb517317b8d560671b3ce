@@ -70,6 +70,30 @@
       },
       "revId": "5147948b5aab6e8feb9fb517317b8d560671b3ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f81a8f4_fdc0129c",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiControlService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1241863
+      },
+      "writtenOn": "2021-01-28T15:44:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "510762d6_8cfa6c0f",
+      "range": {
+        "startLine": 628,
+        "startChar": 0,
+        "endLine": 628,
+        "endChar": 50
+      },
+      "revId": "5147948b5aab6e8feb9fb517317b8d560671b3ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
