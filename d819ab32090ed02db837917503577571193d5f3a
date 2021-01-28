@@ -22,6 +22,30 @@
       },
       "revId": "d819ab32090ed02db837917503577571193d5f3a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6469021_e39dac75",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-28T22:54:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5f73bca7_52118ed1",
+      "range": {
+        "startLine": 354,
+        "startChar": 49,
+        "endLine": 354,
+        "endChar": 51
+      },
+      "revId": "d819ab32090ed02db837917503577571193d5f3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
