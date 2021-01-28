@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "70a2dffa_b312fa48",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 1417,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-28T23:34:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f8d2e62b_ffa42d91",
+      "range": {
+        "startLine": 1417,
+        "startChar": 26,
+        "endLine": 1417,
+        "endChar": 39
+      },
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ea302329_d2369a18",
@@ -64,6 +88,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "313e40c8_3a6b71f9",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 1418,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-28T23:34:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea302329_d2369a18",
+      "range": {
+        "startLine": 1418,
+        "startChar": 23,
+        "endLine": 1418,
+        "endChar": 37
+      },
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d0eb7e2b_debcdbc5",
@@ -77,6 +125,30 @@
       "writtenOn": "2021-01-28T20:50:26Z",
       "side": 1,
       "message": "Should we also have any API like isHibernatingGlobally ?",
+      "range": {
+        "startLine": 1419,
+        "startChar": 4,
+        "endLine": 1419,
+        "endChar": 72
+      },
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8af1861c_780888b5",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 1419,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-28T23:34:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0eb7e2b_debcdbc5",
       "range": {
         "startLine": 1419,
         "startChar": 4,
@@ -112,6 +184,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4112d13f_85c9f16d",
+        "filename": "services/core/java/com/android/server/apphibernation/AppHibernationService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-28T23:34:34Z",
+      "side": 1,
+      "message": "Force-stop is a per-user state, so this would have to occur for all users here. This goes back to our discussion on stopped user scenarios where we\u0027d like to avoid modifying user state for users who are stopped, similar to how auto-revoke does not revoke permissions for a stopped user.\n\nThis does lead to the question of what happens when the user is started again. In this case, apps may be globally hibernated but not force stopped because it was never hibernated at the user level. IMO, to fix this, when a user is started, we should simply unhibernate a package globally if the starting user does not have it hibernated. I plan to add this in a follow up CL.",
+      "parentUuid": "624cef80_5d00fa4a",
+      "range": {
+        "startLine": 276,
+        "startChar": 3,
+        "endLine": 276,
+        "endChar": 73
+      },
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b603f85c_f2672926",
         "filename": "services/tests/servicestests/src/com/android/server/apphibernation/AppHibernationServiceTest.java",
         "patchSetId": 2
@@ -123,6 +219,30 @@
       "writtenOn": "2021-01-28T20:50:26Z",
       "side": 1,
       "message": "These lines are common to all test methods. Would it be a good idea to move it to setUp ?",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 79
+      },
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "063f1e01_eda14755",
+        "filename": "services/tests/servicestests/src/com/android/server/apphibernation/AppHibernationServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-28T23:34:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b603f85c_f2672926",
       "range": {
         "startLine": 102,
         "startChar": 0,
