@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "81b8cf6b_bbee4e10",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1798566
+      },
+      "writtenOn": "2021-01-28T16:56:04Z",
+      "side": 1,
+      "message": "As discussed yesterday over chat, we confirmed that this is part of the SC approved feature: b/160623310.",
+      "parentUuid": "614eafc9_fafee1a7",
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f7478908_25b4781f",
