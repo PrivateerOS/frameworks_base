@@ -39,6 +39,23 @@
       },
       "revId": "a49fd47980294c1617a0772e40e5bdb70b315ccd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd9e68e0_0166a1f8",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-28T04:35:25Z",
+      "side": 1,
+      "message": "Optional : You might benefit from making this file a separate change, to avoid blocking this comparatively smaller patch on the other bigger patch in the same topic.",
+      "revId": "a49fd47980294c1617a0772e40e5bdb70b315ccd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
