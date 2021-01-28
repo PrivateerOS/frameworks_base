@@ -16,6 +16,121 @@
       "message": "New patch with the notable change that setHibernatingGlobally is a new system API since we want to allow an app to be hibernating at a package level while not being hibernated at a user level (so that we don\u0027t hibernate a stopped users apps and give them a spook them when they start again and see all the hibernation notifications). This will also be set by the policy code in PermissionController",
       "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8d2e62b_ffa42d91",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 1417,
+      "author": {
+        "id": 1248808
+      },
+      "writtenOn": "2021-01-28T20:50:26Z",
+      "side": 1,
+      "message": "Would it be a good idea to call this isHibernatingForUser now ?",
+      "range": {
+        "startLine": 1417,
+        "startChar": 26,
+        "endLine": 1417,
+        "endChar": 39
+      },
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea302329_d2369a18",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 1418,
+      "author": {
+        "id": 1248808
+      },
+      "writtenOn": "2021-01-28T20:50:26Z",
+      "side": 1,
+      "message": "Would it be a good idea to call this setHibernatingForUser ?",
+      "range": {
+        "startLine": 1418,
+        "startChar": 23,
+        "endLine": 1418,
+        "endChar": 37
+      },
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0eb7e2b_debcdbc5",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 1419,
+      "author": {
+        "id": 1248808
+      },
+      "writtenOn": "2021-01-28T20:50:26Z",
+      "side": 1,
+      "message": "Should we also have any API like isHibernatingGlobally ?",
+      "range": {
+        "startLine": 1419,
+        "startChar": 4,
+        "endLine": 1419,
+        "endChar": 72
+      },
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "624cef80_5d00fa4a",
+        "filename": "services/core/java/com/android/server/apphibernation/AppHibernationService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1248808
+      },
+      "writtenOn": "2021-01-28T20:50:26Z",
+      "side": 1,
+      "message": "Would the package need to be in stopped state here also ?",
+      "range": {
+        "startLine": 276,
+        "startChar": 3,
+        "endLine": 276,
+        "endChar": 73
+      },
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b603f85c_f2672926",
+        "filename": "services/tests/servicestests/src/com/android/server/apphibernation/AppHibernationServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1248808
+      },
+      "writtenOn": "2021-01-28T20:50:26Z",
+      "side": 1,
+      "message": "These lines are common to all test methods. Would it be a good idea to move it to setUp ?",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 79
+      },
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
