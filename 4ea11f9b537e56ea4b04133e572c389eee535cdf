@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c359e2da_e30dc710",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 13746,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2021-01-29T22:55:35Z",
+      "side": 1,
+      "message": "This can return -1 if kernel does not support the required interfaces (think 4.19). We need to handle that possibility correctly.",
+      "range": {
+        "startLine": 13746,
+        "startChar": 55,
+        "endLine": 13746,
+        "endChar": 79
+      },
+      "revId": "4ea11f9b537e56ea4b04133e572c389eee535cdf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "839d0816_50f09191",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 14568,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2021-01-29T22:55:35Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 14568,
+        "startChar": 51,
+        "endLine": 14568,
+        "endChar": 75
+      },
+      "revId": "4ea11f9b537e56ea4b04133e572c389eee535cdf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
