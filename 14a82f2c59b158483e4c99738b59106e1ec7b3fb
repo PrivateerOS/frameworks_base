@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1a177d7_1a8648f4",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 8
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2021-01-29T17:58:43Z",
+      "side": 1,
+      "message": "-----\n------\nE System  : java.lang.IllegalStateException: Signature|privileged permissions not in privapp-permissions whitelist: {com.android.phone (/system/priv-app/TeleService): android.permission.ACCESS_USER_CAPABILITY_EXCHANGE}\nE System  : \tat com.android.server.pm.permission.PermissionManagerService.systemReady(PermissionManagerService.java:4647)\nE System  : \tat com.android.server.pm.permission.PermissionManagerService.access$500(PermissionManagerService.java:178)\nE System  : \tat com.android.server.pm.permission.PermissionManagerService$PermissionManagerServiceInternalImpl.systemReady(PermissionManagerService.java:4730)\nE System  : \tat com.android.server.pm.PackageManagerService.systemReady(PackageManagerService.java:21627)\nE System  : \tat com.android.server.SystemServer.startOtherServices(SystemServer.java:2273)\nE System  : \tat com.android.server.SystemServer.run(SystemServer.java:667)\nE System  : \tat com.android.server.SystemServer.main(SystemServer.java:482)\nE System  : \tat java.lang.reflect.Method.invoke(Native Method)\nE System  : \tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)\nE System  : \tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:956)\nD SystemServerTiming: MakePackageManagerServiceReady took to complete: 100ms",
+      "parentUuid": "99312c2b_a51f8ecf",
+      "range": {
+        "startLine": 154,
+        "startChar": 8,
+        "endLine": 154,
+        "endChar": 79
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ec67d3fc_6e9cebda",
