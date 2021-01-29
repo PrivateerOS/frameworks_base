@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "99312c2b_a51f8ecf",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 8
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2021-01-29T17:54:36Z",
+      "side": 1,
+      "message": "It seems that it would cause the error if I remove the permission from phone:\n\n---\nPackageManager: Privileged permission android.permission.ACCESS_USER_CAPABILITY_EXCHANGE for package com.android.phone (/system/priv-app/TeleService) not in privapp-permissions whitelist",
+      "parentUuid": "920900b1_d1777b8c",
+      "range": {
+        "startLine": 154,
+        "startChar": 8,
+        "endLine": 154,
+        "endChar": 79
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ec67d3fc_6e9cebda",
