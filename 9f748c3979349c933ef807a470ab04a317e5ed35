@@ -169,6 +169,24 @@
       "message": "Hi, Louis:\n\nAccording Android Q,\nStart a ‘Intent.FLAG_ACTIVITY_CLEAR_TOP|FLAG_ACTIVITY_SINGLE_TOP\u0027 Activity twice, will reuse Activity.\nStart a ‘Intent.FLAG_ACTIVITY_CLEAR_TOP\u0027 Activity twice, won\u0027t reuse Activity.\n\nAnd \u0027addChild\u0027 here will lead to Activity leak.\nWe can see the leak Activity by command ‘adb shell dumpsys activity activities’.\nAnd the LEAK Activity cause the Activity\u0027s animation to disappear when go home or back to App from home. \n\nReproductivity: always.\n\nI would be grateful if you have sometime on the codereview.",
       "revId": "9f748c3979349c933ef807a470ab04a317e5ed35",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17861332_fc049b1b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2021-01-29T04:00:37Z",
+      "side": 1,
+      "message": "Thanks for the heads up! Would you mind report a bug on Android issue tracker and describe the bug in details?",
+      "parentUuid": "2f3403b5_a94260a9",
+      "revId": "9f748c3979349c933ef807a470ab04a317e5ed35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
