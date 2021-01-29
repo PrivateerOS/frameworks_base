@@ -47,6 +47,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "92a2d7af_6cdd88de",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2021-01-29T15:14:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ec67d3fc_6e9cebda",
+      "range": {
+        "startLine": 472,
+        "startChar": 44,
+        "endLine": 472,
+        "endChar": 75
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "456ad286_fa18df90",
@@ -60,6 +84,30 @@
       "writtenOn": "2021-01-27T19:50:18Z",
       "side": 1,
       "message": "Please also add reference to CONTACTS permission -\u003e @RequiresPermission(allOf \u003d {Manifest.permission.ACCESS_USER_CAPABILITY_EXCHANGE,\n            Manifest.permission.READ_CONTACTS})",
+      "range": {
+        "startLine": 557,
+        "startChar": 44,
+        "endLine": 557,
+        "endChar": 75
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "28f29f54_b2e13598",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 557,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2021-01-29T15:14:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "456ad286_fa18df90",
       "range": {
         "startLine": 557,
         "startChar": 44,
@@ -93,6 +141,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7788a92f_942ffa71",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 632,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2021-01-29T15:14:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "efe2a489_fb746c76",
+      "range": {
+        "startLine": 632,
+        "startChar": 44,
+        "endLine": 632,
+        "endChar": 75
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d494f403_696b83d3",
@@ -116,6 +188,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f797943_419c683f",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 672,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2021-01-29T15:14:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d494f403_696b83d3",
+      "range": {
+        "startLine": 672,
+        "startChar": 16,
+        "endLine": 672,
+        "endChar": 48
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a888b32d_fc88dae7",
@@ -129,6 +225,30 @@
       "writtenOn": "2021-01-27T19:50:18Z",
       "side": 1,
       "message": "This can stay READ_PRIVILEGED_PHONE_STATE",
+      "range": {
+        "startLine": 716,
+        "startChar": 44,
+        "endLine": 716,
+        "endChar": 75
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acbdd8ea_6145e4b1",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 716,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2021-01-29T15:14:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a888b32d_fc88dae7",
       "range": {
         "startLine": 716,
         "startChar": 44,
