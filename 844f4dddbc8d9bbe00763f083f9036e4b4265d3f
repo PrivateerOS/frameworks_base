@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007734672",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1565194?revision\u003d3",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "afebec2e_cc099af2",
+        "filename": "services/core/java/com/android/server/display/ColorFade.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-29T13:43:44Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 449,
+        "startChar": 0,
+        "endLine": 449,
+        "endChar": 109
+      },
+      "revId": "844f4dddbc8d9bbe00763f083f9036e4b4265d3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
