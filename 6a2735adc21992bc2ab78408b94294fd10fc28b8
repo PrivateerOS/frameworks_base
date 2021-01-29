@@ -206,6 +206,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a989564c_18f91b3f",
+        "filename": "services/core/java/com/android/server/apphibernation/AppHibernationService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1248808
+      },
+      "writtenOn": "2021-01-29T00:27:29Z",
+      "side": 1,
+      "message": "Sounds good. Let\u0027s capture this in the design doc.",
+      "parentUuid": "4112d13f_85c9f16d",
+      "range": {
+        "startLine": 276,
+        "startChar": 3,
+        "endLine": 276,
+        "endChar": 73
+      },
+      "revId": "6a2735adc21992bc2ab78408b94294fd10fc28b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b603f85c_f2672926",
