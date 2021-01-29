@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "51aa7c05_2444b21b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-01-29T19:15:46Z",
+      "side": 1,
+      "message": "Alright added Andrii. Thanks",
+      "parentUuid": "0e1ee351_f845d972",
+      "revId": "55bc4b9db53292524b2bd8c2c0c481058b80c316",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6916f07e_cc494f1a",
