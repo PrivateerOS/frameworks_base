@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a31ad057_d9c94e7e",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 1026,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-29T04:05:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "001b1ccc_b121c413",
+      "range": {
+        "startLine": 1026,
+        "startChar": 9,
+        "endLine": 1026,
+        "endChar": 22
+      },
+      "revId": "7cca271778bbbbe97c467e44eebf944f4230b13d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7d5979d1_e4e246bc",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-28T06:24:48Z",
       "side": 1,
       "message": "Likewise",
+      "range": {
+        "startLine": 1029,
+        "startChar": 33,
+        "endLine": 1029,
+        "endChar": 40
+      },
+      "revId": "7cca271778bbbbe97c467e44eebf944f4230b13d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05ffb216_68d55f06",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 1029,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-29T04:05:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7d5979d1_e4e246bc",
       "range": {
         "startLine": 1029,
         "startChar": 33,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "42fc4e76_d2a1919d",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 3458,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-29T04:05:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9b280495_a23fee98",
+      "range": {
+        "startLine": 3458,
+        "startChar": 0,
+        "endLine": 3458,
+        "endChar": 67
+      },
+      "revId": "7cca271778bbbbe97c467e44eebf944f4230b13d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9636edd9_3e2495d8",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-01-28T06:24:48Z",
       "side": 1,
       "message": "This member should now be useless, because this functionally is an NRI, and the default NRI could in principle be multilayer. So this should just be replaced with a NRI member called, say, mFallbackNri.",
+      "range": {
+        "startLine": 6044,
+        "startChar": 0,
+        "endLine": 6046,
+        "endChar": 55
+      },
+      "revId": "7cca271778bbbbe97c467e44eebf944f4230b13d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a926ff5_d766d627",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 6046,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-29T04:05:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9636edd9_3e2495d8",
       "range": {
         "startLine": 6044,
         "startChar": 0,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f5624a8_d362920a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 6049,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-29T04:05:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "49aa6084_d44df5b0",
+      "range": {
+        "startLine": 6049,
+        "startChar": 18,
+        "endLine": 6049,
+        "endChar": 44
+      },
+      "revId": "7cca271778bbbbe97c467e44eebf944f4230b13d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ebaa7bd9_bd5bd2ea",
@@ -129,6 +249,30 @@
       "writtenOn": "2021-01-28T06:24:48Z",
       "side": 1,
       "message": "add a TODO to remove this in favor of one that takes the UID.",
+      "range": {
+        "startLine": 6064,
+        "startChar": 52,
+        "endLine": 6064,
+        "endChar": 54
+      },
+      "revId": "7cca271778bbbbe97c467e44eebf944f4230b13d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f78f613_c4bc2c98",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 6064,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-29T04:05:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ebaa7bd9_bd5bd2ea",
       "range": {
         "startLine": 6064,
         "startChar": 52,
@@ -162,6 +306,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "150d1a01_9bfc4fe5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 6069,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-29T04:05:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2cb5dab2_9e2cb4ef",
+      "range": {
+        "startLine": 6069,
+        "startChar": 31,
+        "endLine": 6069,
+        "endChar": 50
+      },
+      "revId": "7cca271778bbbbe97c467e44eebf944f4230b13d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dc2572bd_90eba20c",
@@ -175,6 +343,30 @@
       "writtenOn": "2021-01-28T06:24:48Z",
       "side": 1,
       "message": "At this point it is already nri.mSatisfier",
+      "range": {
+        "startLine": 7217,
+        "startChar": 12,
+        "endLine": 7217,
+        "endChar": 63
+      },
+      "revId": "7cca271778bbbbe97c467e44eebf944f4230b13d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9cd790e_22d8248a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 7217,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-29T04:05:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc2572bd_90eba20c",
       "range": {
         "startLine": 7217,
         "startChar": 12,
