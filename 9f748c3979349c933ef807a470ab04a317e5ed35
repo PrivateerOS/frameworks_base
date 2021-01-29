@@ -152,6 +152,23 @@
       "message": "Hi 艳凯 杨, it looks like Louis Chang was the last author to touch this code (from git blame) so I\u0027ve kept Louis as the only person on the attention set.\n\n(By the way, I\u0027d recommend for future changes to not add as many reviewers and instead focus on just one OWNER and/or git blame author, as in practice it seems to actually hurt your chances of getting any individual to review the change the more reviewers are present. Everyone thinks that everyone else will handle it!)",
       "revId": "9f748c3979349c933ef807a470ab04a317e5ed35",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f3403b5_a94260a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132658
+      },
+      "writtenOn": "2021-01-29T02:36:10Z",
+      "side": 1,
+      "message": "Hi, Louis:\n\nAccording Android Q,\nStart a ‘Intent.FLAG_ACTIVITY_CLEAR_TOP|FLAG_ACTIVITY_SINGLE_TOP\u0027 Activity twice, will reuse Activity.\nStart a ‘Intent.FLAG_ACTIVITY_CLEAR_TOP\u0027 Activity twice, won\u0027t reuse Activity.\n\nAnd \u0027addChild\u0027 here will lead to Activity leak.\nWe can see the leak Activity by command ‘adb shell dumpsys activity activities’.\nAnd the LEAK Activity cause the Activity\u0027s animation to disappear when go home or back to App from home. \n\nReproductivity: always.\n\nI would be grateful if you have sometime on the codereview.",
+      "revId": "9f748c3979349c933ef807a470ab04a317e5ed35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
