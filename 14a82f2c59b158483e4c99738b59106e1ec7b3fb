@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e83e05bb_36847204",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 8
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2021-01-30T02:11:03Z",
+      "side": 1,
+      "message": "THis is happening because ACCESS_USER_CAPABILITY_EXCHANGE is defined in packages/Services/Telephony  AndroidManifest.xml. The question is why this is defined in AndroidManifest of packages/Services/Telephony? ACCESS_USER_CAPABILITY_EXCHANGE is only required for apps using the request* APIs.",
+      "parentUuid": "b1a177d7_1a8648f4",
+      "range": {
+        "startLine": 154,
+        "startChar": 8,
+        "endLine": 154,
+        "endChar": 79
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ec67d3fc_6e9cebda",
         "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
         "patchSetId": 8
