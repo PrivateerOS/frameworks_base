@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "df784a76_bf6cd758",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 13746,
+      "author": {
+        "id": 1120612
+      },
+      "writtenOn": "2021-01-30T05:08:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c359e2da_e30dc710",
+      "range": {
+        "startLine": 13746,
+        "startChar": 55,
+        "endLine": 13746,
+        "endChar": 79
+      },
+      "revId": "4ea11f9b537e56ea4b04133e572c389eee535cdf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "839d0816_50f09191",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-29T22:55:35Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 14568,
+        "startChar": 51,
+        "endLine": 14568,
+        "endChar": 75
+      },
+      "revId": "4ea11f9b537e56ea4b04133e572c389eee535cdf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "48bba0c3_d57078de",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 14568,
+      "author": {
+        "id": 1120612
+      },
+      "writtenOn": "2021-01-30T05:08:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "839d0816_50f09191",
       "range": {
         "startLine": 14568,
         "startChar": 51,
