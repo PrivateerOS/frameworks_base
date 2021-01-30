@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007756294",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1565194?revision\u003d5",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "aeb8c68d_3237b16a",
+        "filename": "services/core/java/com/android/server/display/ColorFade.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-30T07:21:14Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 449,
+        "startChar": 76,
+        "endLine": 449,
+        "endChar": 77
+      },
+      "revId": "f5c96e83b532be67a9c476e8e142f4c244b29d5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
