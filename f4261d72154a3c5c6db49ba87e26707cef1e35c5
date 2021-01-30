@@ -16,6 +16,24 @@
       "message": "\"Globally\" is kind of odd, but I can\u0027t think of phrasing that\u0027s any better, just similar -- DeviceWide, AllUsers (which can sound like it applies user-level for all users) or PackageLevel (and correspondingly UserLevel instead of ForUser).",
       "revId": "f4261d72154a3c5c6db49ba87e26707cef1e35c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80291d00_07ef1276",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-01-30T00:35:24Z",
+      "side": 1,
+      "message": "Yea, that\u0027s what I was thinking. I considered \"PackageLevel\" but it\u0027s weird to incorporate that with \"setHibernating\" (i.e. \"setHibernatingAtPackageLevel\" \"setPackageLevelHibernating\"), so for now, I suppose we\u0027ll just stick with global and ensure it\u0027s documented appropriately.",
+      "parentUuid": "31f4ec2e_a3de2561",
+      "revId": "f4261d72154a3c5c6db49ba87e26707cef1e35c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
