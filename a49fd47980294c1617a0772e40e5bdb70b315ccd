@@ -61,6 +61,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "63f5703a_5ac77a59",
+        "filename": "core/java/android/net/metrics/ConnectStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2021-01-31T09:17:23Z",
+      "side": 1,
+      "message": "I checked through all 3 approaches and the least time consuming one seems to be the first one. I will go with that one unless you have other preference.",
+      "parentUuid": "1fd77ecb_654e7f91",
+      "range": {
+        "startLine": 141,
+        "startChar": 25,
+        "endLine": 141,
+        "endChar": 31
+      },
+      "revId": "a49fd47980294c1617a0772e40e5bdb70b315ccd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "dd9e68e0_0166a1f8",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
@@ -72,6 +96,24 @@
       "writtenOn": "2021-01-28T04:35:25Z",
       "side": 1,
       "message": "Optional : You might benefit from making this file a separate change, to avoid blocking this comparatively smaller patch on the other bigger patch in the same topic.",
+      "revId": "a49fd47980294c1617a0772e40e5bdb70b315ccd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c6f6b720_8575f50b",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2021-01-31T09:17:23Z",
+      "side": 1,
+      "message": "Acknowledged. As suggested in another CL, moving this to different CL, along with other 78 file migrations.",
+      "parentUuid": "dd9e68e0_0166a1f8",
       "revId": "a49fd47980294c1617a0772e40e5bdb70b315ccd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
