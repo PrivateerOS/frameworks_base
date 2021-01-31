@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c790d148_9ff8213a",
+        "filename": "core/java/android/net/metrics/ConnectStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2021-01-31T00:49:24Z",
+      "side": 1,
+      "message": "Not sure, I was not aware of IpConnectivity metric removal, how can I check that?",
+      "parentUuid": "e8e2e544_9f15d9e4",
+      "revId": "a49fd47980294c1617a0772e40e5bdb70b315ccd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1fd77ecb_654e7f91",
         "filename": "core/java/android/net/metrics/ConnectStats.java",
         "patchSetId": 2
