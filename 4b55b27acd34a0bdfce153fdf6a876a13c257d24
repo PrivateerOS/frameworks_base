@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e86dec3_ec55d8a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2021-01-31T09:19:12Z",
+      "side": 1,
+      "message": "I will add Lorenzo once I get approval fro Jean and/or Remi",
+      "revId": "4b55b27acd34a0bdfce153fdf6a876a13c257d24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
