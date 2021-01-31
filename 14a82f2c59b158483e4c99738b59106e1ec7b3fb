@@ -96,6 +96,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f52cfef6_6bdb26b1",
+        "filename": "data/etc/privapp-permissions-platform.xml",
+        "patchSetId": 8
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2021-01-31T22:16:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e83e05bb_36847204",
+      "range": {
+        "startLine": 154,
+        "startChar": 8,
+        "endLine": 154,
+        "endChar": 79
+      },
+      "revId": "14a82f2c59b158483e4c99738b59106e1ec7b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ec67d3fc_6e9cebda",
