@@ -187,6 +187,24 @@
       "parentUuid": "2f3403b5_a94260a9",
       "revId": "9f748c3979349c933ef807a470ab04a317e5ed35",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f3baeaa_485da103",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132658
+      },
+      "writtenOn": "2021-02-01T03:08:04Z",
+      "side": 1,
+      "message": "My colleague\u0027s submission：\nhttps://issuetracker.google.com/issues/178734693\nThe link below zip file contains bugreport,screen recording,screenshot.\nhttps://drive.google.com/file/d/1TkApxfVODb7VuLH5kADnJ6H_TV8L5liQ/view?usp\u003ddrive_web \n\nSteps of recurrence ： Start a flag ‘Intent.FLAG_ACTIVITY_CLEAR_TOP\u0027 Activity twice on Pixel.\n\nMainActivity is normal. SecondActivity started with flag  ‘Intent.FLAG_ACTIVITY_CLEAR_TOP\u0027.\nWhen start SecondActivity twice, and back to MainActivity.\nWe can see the leak Activity by command ‘adb shell dumpsys activity activities’.",
+      "parentUuid": "17861332_fc049b1b",
+      "revId": "9f748c3979349c933ef807a470ab04a317e5ed35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
