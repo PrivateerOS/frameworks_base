@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e38f7ca_1e1eee4a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T07:47:15Z",
+      "side": 1,
+      "message": "Changes to tests/net LGTM.\n\nFor frameworks/base/Android.bp, then I don\u0027t think I know enough to know that the CL is correct/safe. If someone from art or mainline modularization (or otherwise someone who is familiar with this code) explained what is going on and why it\u0027s correct, I\u0027d be happy to add a +1 for OWNERS approval.",
+      "revId": "59444d5be73ea34e990479dcf63d8898c782c39c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
