@@ -16,6 +16,24 @@
       "message": "Changes to tests/net LGTM.\n\nFor frameworks/base/Android.bp, then I don\u0027t think I know enough to know that the CL is correct/safe. If someone from art or mainline modularization (or otherwise someone who is familiar with this code) explained what is going on and why it\u0027s correct, I\u0027d be happy to add a +1 for OWNERS approval.",
       "revId": "59444d5be73ea34e990479dcf63d8898c782c39c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "44c0e0d9_0cdf356d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1604402
+      },
+      "writtenOn": "2021-02-01T13:00:57Z",
+      "side": 1,
+      "message": "Since BouncyCastle APIs are exposed as CorePlatformApi and BouncyCastle does not guarantee backward compatibility, we can\u0027t expose BC as part of ART\u0027s API surface, hence platform has to use its own copy of BC.",
+      "parentUuid": "4e38f7ca_1e1eee4a",
+      "revId": "59444d5be73ea34e990479dcf63d8898c782c39c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
