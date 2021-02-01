@@ -273,6 +273,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "16f5a900_7afb92c5",
+        "filename": "keystore/java/android/security/keystore/KeyProtection.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1058,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-02-01T21:03:39Z",
+      "side": 1,
+      "message": "Hmm, actually I\u0027m still trying to figure out what exactly counts as a \"usage\".  Could you help developers connect the dots some specific invocations that would cause the count to decrement?\n\nFor example, based on my reading below, it sounds like Cipher.wrap() operations don\u0027t count (because public key), but Cipher.unwrap() operations do count (using private key)?",
+      "parentUuid": "154e0d45_467a72e5",
+      "range": {
+        "startLine": 1058,
+        "startChar": 55,
+        "endLine": 1058,
+        "endChar": 74
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ecd1cde2_d6c8fdda",
         "filename": "keystore/java/android/security/keystore/KeyProtection.java",
         "patchSetId": 13
