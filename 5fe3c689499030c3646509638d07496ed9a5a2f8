@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007775652",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1564996?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "256f9331_d8d27615",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecLocalDevice.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 982,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-02-01T10:22:01Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 982,
+        "startChar": 0,
+        "endLine": 982,
+        "endChar": 106
+      },
+      "revId": "5fe3c689499030c3646509638d07496ed9a5a2f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007775657",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1564996?revision\u003d2",
+      "fixSuggestions": [
+        {
+          "fixId": "3ee8f053_32b3db91",
+          "description": "Change to \"services/core/java/com/android/server/hdmi/OneTouchPlayAction.java\"",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/hdmi/OneTouchPlayAction.java",
+              "range": {
+                "startLine": 52,
+                "startChar": 27,
+                "endLine": 52,
+                "endChar": 33
+              },
+              "replacement": "respond"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "492125ce_0451854f",
+        "filename": "services/core/java/com/android/server/hdmi/OneTouchPlayAction.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-02-01T10:22:01Z",
+      "side": 1,
+      "message": "Common typo found: \"resond\" -- should it be \"respond\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 52,
+        "startChar": 27,
+        "endLine": 52,
+        "endChar": 33
+      },
+      "revId": "5fe3c689499030c3646509638d07496ed9a5a2f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
