@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22658119_7ebc6249",
+        "filename": "services/core/java/com/android/server/power/ShutdownThread.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-02-01T19:55:50Z",
+      "side": 1,
+      "message": "what\u0027s qca?\n\nthis looks like vendor specific code - shouldn\u0027t this be in the vendor partition somewhere? (if the BT implementation isn\u0027t cleaning up correctly - that\u0027s a problem with the BT implementation)",
+      "range": {
+        "startLine": 608,
+        "startChar": 16,
+        "endLine": 609,
+        "endChar": 33
+      },
+      "revId": "ab278bc76d1a1b8c13485b427b0a47256c6e8c75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
