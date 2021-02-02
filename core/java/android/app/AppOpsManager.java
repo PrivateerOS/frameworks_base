@@ -1145,7 +1145,7 @@ public class AppOpsManager {
 
     /** @hide */
     @UnsupportedAppUsage
-    public static final int _NUM_OP = 104;
+    public static final int _NUM_OP = 105;
 
     /** Access to coarse location information. */
     public static final String OPSTR_COARSE_LOCATION = "android:coarse_location";
