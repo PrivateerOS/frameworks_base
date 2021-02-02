@@ -295,6 +295,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2241e201_edae54e6",
+        "filename": "keystore/java/android/security/keystore/KeyProtection.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1058,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2021-02-02T07:57:40Z",
+      "side": 1,
+      "message": "Sorry, I misunderstood before. Update the document to indicate when will the use counter decrease now, thanks!",
+      "parentUuid": "16f5a900_7afb92c5",
+      "range": {
+        "startLine": 1058,
+        "startChar": 55,
+        "endLine": 1058,
+        "endChar": 74
+      },
+      "revId": "0f3cc88c06e06b7a346d9c7811b335010fd4062f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ecd1cde2_d6c8fdda",
