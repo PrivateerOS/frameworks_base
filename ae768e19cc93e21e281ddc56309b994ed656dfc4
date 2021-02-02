@@ -1,0 +1,303 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1d6a6d6_342e56da",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 1027,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "Maybe just mFallbackRequest (I find it a bit confusing as is because it\u0027s not a NetworkRequest, it\u0027s an NRI). Or, mFallbackNri or mFallbackRequestInfo.",
+      "range": {
+        "startLine": 1027,
+        "startChar": 17,
+        "endLine": 1027,
+        "endChar": 24
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36bcb53f_c6c7f1e3",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 2585,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "fallback",
+      "range": {
+        "startLine": 2585,
+        "startChar": 31,
+        "endLine": 2585,
+        "endChar": 38
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a7d2291_98473963",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 4262,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "If you can get bothered, make this getFallbackRequest (I *think* it no longer overrides anything ; if I\u0027m wrong then leave it as is, if I\u0027m right rename and remove the tag)",
+      "range": {
+        "startLine": 4262,
+        "startChar": 29,
+        "endLine": 4262,
+        "endChar": 36
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58307b3f_fa48646b",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 6050,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "Let\u0027s remove \"device wide\". It doesn\u0027t have much to do with the device, it\u0027s just the networks that apps without a specific default network fall back to. In fact I think \"The fallback network request\" is useless considering the name of the var and it\u0027s fine to remove it. If you think we still should have something, I suggest \"The always-on request for an Internet-capable networks that apps without a specific default fall back to\".",
+      "range": {
+        "startLine": 6050,
+        "startChar": 11,
+        "endLine": 6050,
+        "endChar": 22
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f5d633b_6e716b90",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 6069,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "fallback",
+      "range": {
+        "startLine": 6069,
+        "startChar": 53,
+        "endLine": 6069,
+        "endChar": 69
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "811e4db5_331af004",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 6088,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "Try making this Fallback if it\u0027s not too much work (give up if you have to make changes in some other repo)",
+      "range": {
+        "startLine": 6088,
+        "startChar": 24,
+        "endLine": 6088,
+        "endChar": 31
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee65e2ed_1280f9f1",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 6158,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "Fallback (also below)",
+      "range": {
+        "startLine": 6158,
+        "startChar": 37,
+        "endLine": 6158,
+        "endChar": 50
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75e7bd9a_c4fa13b6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 7210,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "If reassignment is null, this can\u0027t possibly be true (both will be null). It\u0027s pretty clear really : if this request wasn\u0027t reassigned, then this default hasn\u0027t changed.\n\nI think the loop is better written with \"if (null \u003d\u003d reassignment) continue;\" in l.7205, then you can remove the null checks in ll.7206 and 7208. Of course, m{Old,New}Network can still be null as part of the reassignment.",
+      "range": {
+        "startLine": 7210,
+        "startChar": 16,
+        "endLine": 7210,
+        "endChar": 57
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cebaa293_e28aa56c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 7218,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "...in ?\n\nI think maybe this comment is better reworded as \"hold a wakelock for a short to help apps migrating\" or something ?",
+      "range": {
+        "startLine": 7218,
+        "startChar": 75,
+        "endLine": 7218,
+        "endChar": 77
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c167b42_389e20b4",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 7224,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "I hoped we could avoid passing either the old or the new one. I think it we have to pass one of them it\u0027s cleaner if we pass both (the signature right now doesn\u0027t make a lot of sense).",
+      "range": {
+        "startLine": 7224,
+        "startChar": 12,
+        "endLine": 7224,
+        "endChar": 63
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1638c09b_b8e611c0",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 7588,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "Let\u0027s avoid calling a getter here. This depends on the state having been modified by this function since obtaining the ref to oldFallbackNetwork, which is very difficult to ascertain and to refactor later. Instead, keep the old style of finding the new fallback network out of the reassignment.\n\nIn fact, and this is my fault, the old code already should not have called this in what used to be l.7463. Considering you don\u0027t need either local, you could simply fish the RequestReassignment for the fallback request from the list of changes right here, and use .mOldNetwork and .mNewNetwork, which I\u0027d find actually easier to read because it can\u0027t have been changed since it was computed.",
+      "range": {
+        "startLine": 7588,
+        "startChar": 36,
+        "endLine": 7588,
+        "endChar": 56
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16d82bbe_77f34b0a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 7688,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "Fallback",
+      "range": {
+        "startLine": 7688,
+        "startChar": 77,
+        "endLine": 7688,
+        "endChar": 89
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d388ef1_3864eb47",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 8018,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-02T12:58:29Z",
+      "side": 1,
+      "message": "fallback",
+      "range": {
+        "startLine": 8018,
+        "startChar": 31,
+        "endLine": 8018,
+        "endChar": 45
+      },
+      "revId": "ae768e19cc93e21e281ddc56309b994ed656dfc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
