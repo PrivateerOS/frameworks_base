@@ -137,7 +137,6 @@ abstract class HdmiCecLocalDeviceSource extends HdmiCecLocalDevice {
         if (!getActiveSource().equals(activeSource)) {
             setActiveSource(activeSource);
         }
-        setIsActiveSource(physicalAddress == mService.getPhysicalAddress());
         updateDevicePowerStatus(logicalAddress, HdmiControlManager.POWER_STATUS_ON);
         if (isRoutingControlFeatureEnabled()) {
             switchInputOnReceivingNewActivePath(physicalAddress);
@@ -171,9 +170,6 @@ abstract class HdmiCecLocalDeviceSource extends HdmiCecLocalDevice {
                 setAndBroadcastActiveSource(message, physicalAddress);
             } else {
                 setIsActiveSource(false);
-                // The logical address will be updated when the specified source
-                // device broadcasts <Active Source>.
-                setActiveSource(Constants.ADDR_UNREGISTERED, physicalAddress);
             }
         }
     }
@@ -244,7 +240,20 @@ abstract class HdmiCecLocalDeviceSource extends HdmiCecLocalDevice {
     @ServiceThreadOnly
     void setIsActiveSource(boolean on) {
         assertRunOnServiceThread();
-        mIsActiveSource = on;
+        if (mDeviceType == HdmiDeviceInfo.DEVICE_PLAYBACK) {
+            HdmiLogger.info("setIsActiveSource currentState:" + mIsActiveSource + " new state:" + on);
+            updateActiveness(on);
+            mIsActiveSource = on;
+        }
+    }
+
+    @ServiceThreadOnly
+    private void updateActiveness(boolean on) {
+        if (on) {
+            mService.setActiveness(HdmiCecActiveness.CEC_ACTIVE);
+        } else {
+            mService.setActiveness(HdmiCecActiveness.CEC_INACTIVE);
+        }
     }
 
     @ServiceThreadOnly
