@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc4a55f1_8fb0deb8",
+        "filename": "core/java/android/net/NetworkPolicyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2021-02-02T01:26:01Z",
+      "side": 1,
+      "message": "I think there is a way to indicate that the API is only used from modules. May be this http://cs/android/packages/modules/Permission/framework-s/java/android/app/role/RoleManager.java?l\u003d648\u0026rcl\u003d3f0627b185f0a94847be8907a800428abb420cda? I think this applies here?",
+      "range": {
+        "startLine": 62,
+        "startChar": 1,
+        "endLine": 62,
+        "endChar": 10
+      },
+      "revId": "179c1603771f68265c63f0b076cadc27d9a73b25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c2fbbb4_b2809d69",
+        "filename": "core/java/android/net/NetworkPolicyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2021-02-02T01:26:01Z",
+      "side": 1,
+      "message": "Could you update this to \"Get the restrict background status of the caller\". Also, could you mention that the return value could be one of RESTRICT_BACKGROUND_STATUS_{DISABLED,ENABLED,WHITELISTED} values.",
+      "range": {
+        "startLine": 514,
+        "startChar": 7,
+        "endLine": 514,
+        "endChar": 41
+      },
+      "revId": "179c1603771f68265c63f0b076cadc27d9a73b25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "79934d94_04a5bcdc",
+        "filename": "core/java/android/net/NetworkPolicyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2021-02-02T01:26:01Z",
+      "side": 1,
+      "message": "Let\u0027s rename it to getRestrictBackground().",
+      "range": {
+        "startLine": 517,
+        "startChar": 15,
+        "endLine": 517,
+        "endChar": 44
+      },
+      "revId": "179c1603771f68265c63f0b076cadc27d9a73b25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ac482b0_d567dead",
+        "filename": "core/java/android/net/NetworkPolicyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2021-02-02T01:26:01Z",
+      "side": 1,
+      "message": "Could you annotate the return value with @RestrictBackgroundStatus?",
+      "range": {
+        "startLine": 517,
+        "startChar": 11,
+        "endLine": 517,
+        "endChar": 14
+      },
+      "revId": "179c1603771f68265c63f0b076cadc27d9a73b25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
