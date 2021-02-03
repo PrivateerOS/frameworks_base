@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d37ed61_b5754243",
+        "filename": "services/core/java/com/android/server/connectivity/ProxyTracker.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-03T07:32:48Z",
+      "side": 1,
+      "message": "This variable is write-only ?",
+      "range": {
+        "startLine": 86,
+        "startChar": 25,
+        "endLine": 86,
+        "endChar": 32
+      },
+      "revId": "d60a2998064f269597aff70d53cf5fbb4cdc89ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9ed87ea_aaeb6f4d",
+        "filename": "services/core/java/com/android/server/connectivity/ProxyTracker.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-03T07:32:48Z",
+      "side": 1,
+      "message": "Please don\u0027t do side effects in getters. Someone calling \"shouldSendBroadcast\" does not expect a member being assigned in there.",
+      "range": {
+        "startLine": 253,
+        "startChar": 11,
+        "endLine": 253,
+        "endChar": 32
+      },
+      "revId": "d60a2998064f269597aff70d53cf5fbb4cdc89ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
