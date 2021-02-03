@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55417641_2067ecf0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 19
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1801328
+      },
+      "writtenOn": "2021-02-03T04:36:01Z",
+      "side": 1,
+      "message": "Fixed the {@link} references.",
+      "revId": "3a1e92817bb0199efcc8752012339588e49a4bfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
