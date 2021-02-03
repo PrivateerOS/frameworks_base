@@ -222,6 +222,24 @@
       "message": "Easy to reproduce the issue.\nAny update?\n\nSincerely.",
       "revId": "9f748c3979349c933ef807a470ab04a317e5ed35",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1cd6b4c_067f94fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2021-02-03T09:42:03Z",
+      "side": 1,
+      "message": "LGTM, can you submit the CL? Thanks!",
+      "parentUuid": "a20c7ba7_c3df6c40",
+      "revId": "9f748c3979349c933ef807a470ab04a317e5ed35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
