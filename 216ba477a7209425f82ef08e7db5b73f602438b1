@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e2d54be_02e53efc",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 13756,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2021-02-04T17:34:44Z",
+      "side": 1,
+      "message": "How about this instead:\n\nfinal long gpuUsage \u003d Debug.getGpuTotalUsageKb();\nlong gpuPrivateUsage \u003d 0;\nif (gpuUsage \u003e\u003d 0) {\n    final long gpuDmaBufUsage \u003d Debug.getGpuDmaBufUsageKb();\n    if (gpuDmaBufUsage \u003e\u003d 0) {\n        gpuPrivateUsage \u003d gpuUsage - gpuDmaBufUsage;\n        pw.print(\"      GPU: \"); pw.println(stringifyKBSize(gpuUsage));\n        pw.print(\" (\");\n        pw.print(\" dmabuf + \");\n        pw.print(stringifyKBSize(gpuDmaBufUsage));\n        pw.print(\" private + \");\n        pw.print(stringifyKBSize(gpuPrivateUsage));\n        pw.print(\" )\");\n    } else {\n        pw.print(\"      GPU: \"); pw.println(stringifyKBSize(gpuUsage));\n    }\n}",
+      "range": {
+        "startLine": 13748,
+        "startChar": 12,
+        "endLine": 13756,
+        "endChar": 13
+      },
+      "revId": "216ba477a7209425f82ef08e7db5b73f602438b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5464ca87_9b029f81",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 14577,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2021-02-04T17:34:44Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 14572,
+        "startChar": 8,
+        "endLine": 14577,
+        "endChar": 0
+      },
+      "revId": "216ba477a7209425f82ef08e7db5b73f602438b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
