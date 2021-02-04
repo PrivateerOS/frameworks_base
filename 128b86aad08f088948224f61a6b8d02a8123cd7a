@@ -16,6 +16,24 @@
       "message": "So if this function returns an empty collection, this will return 0, not -1?",
       "revId": "128b86aad08f088948224f61a6b8d02a8123cd7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "91726c03_f74d2dcf",
+        "filename": "core/jni/android_os_Debug.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 830,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2021-02-04T23:27:05Z",
+      "side": 1,
+      "message": "It\u0027s unlikely but I don\u0027t think it should be error if there aren\u0027t any devices that have mapped at least 1 shared dmabuf.",
+      "parentUuid": "6118fc54_1eeb0ec6",
+      "revId": "128b86aad08f088948224f61a6b8d02a8123cd7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
