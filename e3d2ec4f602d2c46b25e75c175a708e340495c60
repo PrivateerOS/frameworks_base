@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8599038_02c4605d",
+        "filename": "core/jni/android_os_Debug.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 808,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2021-02-04T19:09:31Z",
+      "side": 1,
+      "message": "I guess we\u0027re using long type intentionally here? You know it\u0027ll become an integer in 32 bits build, while it\u0027s still possible that the buffer size could be larger than 2GB someday, which will make the size as a negative number",
+      "range": {
+        "startLine": 808,
+        "startChar": 3,
+        "endLine": 808,
+        "endChar": 17
+      },
+      "revId": "e3d2ec4f602d2c46b25e75c175a708e340495c60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "336ad0a0_c5941890",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 13757,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2021-02-04T19:09:31Z",
+      "side": 1,
+      "message": "nit: trailing space",
+      "range": {
+        "startLine": 13757,
+        "startChar": 42,
+        "endLine": 13757,
+        "endChar": 43
+      },
+      "revId": "e3d2ec4f602d2c46b25e75c175a708e340495c60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
