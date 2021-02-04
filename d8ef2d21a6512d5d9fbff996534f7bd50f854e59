@@ -34,6 +34,24 @@
       "parentUuid": "c7c5099e_02b494e1",
       "revId": "d8ef2d21a6512d5d9fbff996534f7bd50f854e59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd570d08_e1401f05",
+        "filename": "core/java/android/util/LocalLog.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2021-02-04T04:56:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6d0717a7_a3aae8ca",
+      "revId": "d8ef2d21a6512d5d9fbff996534f7bd50f854e59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
