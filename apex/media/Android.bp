@@ -17,4 +17,9 @@ package {
         "//frameworks/av/apex",
         "//frameworks/av/apex/testing",
     ],
+// http://go/android-license-faq
+    // A large-scale-change added 'default_applicable_licenses' to import
+    // the below license kinds from "frameworks_base_license":
+    //   SPDX-license-identifier-Apache-2.0
+    default_applicable_licenses: ["frameworks_base_license"],
 }
