@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "063b7dfc_22eb57a7",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 460,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T02:56:16Z",
+      "side": 1,
+      "message": "The proxy callbacks in l.1282 we don\u0027t, and are removed.\n\nThis part we do need, since we need to mock the ChildSessionConfiguration. :)",
+      "parentUuid": "c9f0b6aa_c352421a",
+      "range": {
+        "startLine": 460,
+        "startChar": 12,
+        "endLine": 460,
+        "endChar": 40
+      },
+      "revId": "a05cf412d875ca32421fc434e19e4d5ad143d98c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f8176535_7c78d7fc",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-02-03T20:30:15Z",
       "side": 1,
       "message": "Please document that this is the unfortunate result of a final class in frameworks base, so not mockable or extensible. Only needed for testing, and should be a 1:1 transparent passthrough.",
+      "range": {
+        "startLine": 1444,
+        "startChar": 24,
+        "endLine": 1444,
+        "endChar": 52
+      },
+      "revId": "a05cf412d875ca32421fc434e19e4d5ad143d98c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6023cae3_a9f3f018",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 1444,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T02:56:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f8176535_7c78d7fc",
       "range": {
         "startLine": 1444,
         "startChar": 24,
