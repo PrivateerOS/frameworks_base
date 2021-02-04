@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db752d94_b2971f5d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1079143
+      },
+      "writtenOn": "2021-02-04T23:50:45Z",
+      "side": 1,
+      "message": "Hi Adrian, could you approve adding this OWNERS file?\nVictor is the author of this ApkVerityTest.\nThanks,",
+      "revId": "9766981939f3a56354cd0b1ae55cca6a5d38ca89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
