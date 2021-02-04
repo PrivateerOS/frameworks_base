@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b7a5c2e_caadc317",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T06:01:03Z",
+      "side": 1,
+      "message": "We probably can address this here too just by checking isActive or isRunning",
+      "range": {
+        "startLine": 662,
+        "startChar": 19,
+        "endLine": 662,
+        "endChar": 36
+      },
+      "revId": "2f998460cedf8396550a89a64563c89ed1a4404f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
