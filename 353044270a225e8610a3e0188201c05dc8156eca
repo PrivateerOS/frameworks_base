@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07134463_facbf67b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2021-02-04T05:33:19Z",
+      "side": 1,
+      "message": "Hi Andrii,\n\nPlease take a look at this small change, just follow the guid: go/android-native-flag-api-manual to enable connectivity namespace for native flag access. Thanks!",
+      "revId": "353044270a225e8610a3e0188201c05dc8156eca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
