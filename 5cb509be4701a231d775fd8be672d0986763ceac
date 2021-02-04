@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3687076_6adbc4ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T22:05:48Z",
+      "side": 1,
+      "message": "overall looks go",
+      "revId": "5cb509be4701a231d775fd8be672d0986763ceac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4dc61d10_b3632a05",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T22:05:48Z",
+      "side": 1,
+      "message": "Suggest a comment noting why this needs to be an AtomicBoolean, and what the true/false represents:\n\n/**\n * Whether this Vcn instance is active and running\n *\n * \u003cp\u003eWhile running, the value will be {@code true}, and will be {@code false} if the VCN has\n * been shut down, or has entered safe mode\n *\n * \u003cp\u003eThis AtomicBoolean is required in order to ensure consistency and correctness across\n * multiple threads. Unlike the rest of the Vcn, this is queried synchronously on Binder\n * threads, and therefore cannot rely on guarantees of running on the VCN Looper.\n */",
+      "range": {
+        "startLine": 108,
+        "startChar": 32,
+        "endLine": 108,
+        "endChar": 41
+      },
+      "revId": "5cb509be4701a231d775fd8be672d0986763ceac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7a5a8f5_41c65be5",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T22:05:48Z",
+      "side": 1,
+      "message": "Can we add a todo for exiting safemode? Either here, or on the isActive boolean",
+      "range": {
+        "startLine": 152,
+        "startChar": 0,
+        "endLine": 152,
+        "endChar": 69
+      },
+      "revId": "5cb509be4701a231d775fd8be672d0986763ceac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
