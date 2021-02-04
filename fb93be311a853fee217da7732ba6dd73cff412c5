@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f81bd940_7e885817",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T04:41:35Z",
+      "side": 1,
+      "message": "Nit: \"in\" or \"for\" but not both :)",
+      "range": {
+        "startLine": 7,
+        "startChar": 17,
+        "endLine": 7,
+        "endChar": 23
+      },
+      "revId": "fb93be311a853fee217da7732ba6dd73cff412c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c98d07d3_cd3110c6",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T04:41:35Z",
+      "side": 1,
+      "message": "Is it possible to avoid tracking yet another list by having this be a property of the Vcn class? Essentially, it already is a property of the Vcn (isRunning), so we can just check that. To make sure we handle all threading/concurrency concerns, we can add a lock in Vcn for that field access.\n\nApparently grabbing a lock when there is little to no contention is super cheap, so this shouldn\u0027t be a performance problem either.",
+      "range": {
+        "startLine": 162,
+        "startChar": 34,
+        "endLine": 162,
+        "endChar": 47
+      },
+      "revId": "fb93be311a853fee217da7732ba6dd73cff412c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02302e9e_236a0352",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 698,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T04:41:35Z",
+      "side": 1,
+      "message": "Do we ever remove from this set? Either on VCN teardown or on exiting safe mode?",
+      "range": {
+        "startLine": 698,
+        "startChar": 30,
+        "endLine": 698,
+        "endChar": 33
+      },
+      "revId": "fb93be311a853fee217da7732ba6dd73cff412c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7fbd11c_42069ffd",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 699,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T04:41:35Z",
+      "side": 1,
+      "message": "Do we need to also notify all underlying network policy listeners?",
+      "revId": "fb93be311a853fee217da7732ba6dd73cff412c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4575ac1b_12383c47",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T04:41:35Z",
+      "side": 1,
+      "message": "Nit, can we move this above the dependencies? These are functional / not exclusively for testing.\n\nI personally believe it helps readability to have all the test-only things at the end of the class, so we can just ignore them as we read through :)",
+      "range": {
+        "startLine": 321,
+        "startChar": 0,
+        "endLine": 335,
+        "endChar": 1
+      },
+      "revId": "fb93be311a853fee217da7732ba6dd73cff412c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99aa153d_4373b04b",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-04T04:41:35Z",
+      "side": 1,
+      "message": "Oh, this is because we\u0027re splitting the capabilities up on purpose. It really confused me the first time I read it. Perhaps noting that would help:\n\n// Each Capability in EXPOSED_CAPS was split into a separate VcnGatewayConnection above. Expect\n// one VcnGatewayConnection per capability.",
+      "range": {
+        "startLine": 157,
+        "startChar": 11,
+        "endLine": 157,
+        "endChar": 78
+      },
+      "revId": "fb93be311a853fee217da7732ba6dd73cff412c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
