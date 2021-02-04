@@ -153,6 +153,11 @@ module_libs =
         "client=android.annotation.SystemApi.Client.MODULE_LIBRARIES" +
     "\\)"
 
+module_libs_in_stubs =
+" --show-for-stub-purposes-annotation android.annotation.SystemApi\\(" +
+"client=android.annotation.SystemApi.Client.MODULE_LIBRARIES" +
+"\\)"
+
 droidstubs {
     name: "system-api-stubs-docs-non-updatable",
     defaults: ["metalava-non-updatable-api-stubs-default"],
@@ -192,7 +197,7 @@ droidstubs {
 droidstubs {
     name: "test-api-stubs-docs-non-updatable",
     defaults: ["metalava-non-updatable-api-stubs-default"],
-    args: metalava_framework_docs_args + test + priv_apps_in_stubs,
+    args: metalava_framework_docs_args + test + priv_apps_in_stubs + module_libs_in_stubs,
     check_api: {
         current: {
             api_file: "core/api/test-current.txt",
