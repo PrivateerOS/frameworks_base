@@ -72,6 +72,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a438d6df_f39f9953",
+        "filename": "core/java/android/net/metrics/ConnectStats.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2021-02-04T03:27:42Z",
+      "side": 1,
+      "message": "Thanks Frank, I will remove this file from CL then",
+      "parentUuid": "0f3ab79c_7d52cf6d",
+      "revId": "a49fd47980294c1617a0772e40e5bdb70b315ccd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1fd77ecb_654e7f91",
