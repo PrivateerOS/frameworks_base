@@ -16,6 +16,24 @@
       "message": "Jean, I see that we need external approval to add Deprecated tag here. Do you think we can avoid doing it or do it in separate CL?",
       "revId": "d8ef2d21a6512d5d9fbff996534f7bd50f854e59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d0717a7_a3aae8ca",
+        "filename": "core/java/android/util/LocalLog.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-04T03:33:51Z",
+      "side": 1,
+      "message": "We can do it in a separate patch if that\u0027s useful. I can\u0027t see what external approval you need though ?",
+      "parentUuid": "c7c5099e_02b494e1",
+      "revId": "d8ef2d21a6512d5d9fbff996534f7bd50f854e59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
