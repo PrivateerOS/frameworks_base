@@ -16,6 +16,23 @@
       "message": "Sweet, thanks!  😊",
       "revId": "81d75b4c5276f67921d199ff0dfac1f0bb19ca67",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86908d73_17203847",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1726181
+      },
+      "writtenOn": "2021-02-05T06:19:41Z",
+      "side": 1,
+      "message": "This was submitted before I was added as a reviewer, but LGTM to remove it from my incoming reviews",
+      "revId": "81d75b4c5276f67921d199ff0dfac1f0bb19ca67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
