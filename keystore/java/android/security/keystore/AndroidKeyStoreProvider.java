@@ -19,6 +19,7 @@ package android.security.keystore;
 import android.annotation.NonNull;
 import android.annotation.SystemApi;
 import android.compat.annotation.UnsupportedAppUsage;
+import android.os.Process;
 import android.security.KeyStore;
 import android.security.keymaster.ExportResult;
 import android.security.keymaster.KeyCharacteristics;
@@ -435,13 +436,20 @@ public class AndroidKeyStoreProvider extends Provider {
     public static java.security.KeyStore getKeyStoreForUid(int uid)
             throws KeyStoreException, NoSuchProviderException {
         String providerName = PROVIDER_NAME;
+        java.security.KeyStore.LoadStoreParameter loadParameter =
+                new AndroidKeyStoreLoadStoreParameter(uid);
         if (android.security.keystore2.AndroidKeyStoreProvider.isInstalled()) {
-            providerName = "AndroidKeyStoreLegacy";
+            if (uid == Process.WIFI_UID) {
+                loadParameter = new android.security.keystore2.AndroidKeyStoreLoadStoreParameter(
+                        KeyProperties.NAMESPACE_WIFI);
+            } else {
+                providerName = "AndroidKeyStoreLegacy";
+            }
         }
         java.security.KeyStore result =
                 java.security.KeyStore.getInstance(providerName);
         try {
-            result.load(new AndroidKeyStoreLoadStoreParameter(uid));
+            result.load(loadParameter);
         } catch (NoSuchAlgorithmException | CertificateException | IOException e) {
             throw new KeyStoreException(
                     "Failed to load AndroidKeyStore KeyStore for UID " + uid, e);
