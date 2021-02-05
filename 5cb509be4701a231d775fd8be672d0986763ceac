@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "88b58958_c331e65b",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-05T01:01:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4dc61d10_b3632a05",
+      "range": {
+        "startLine": 108,
+        "startChar": 32,
+        "endLine": 108,
+        "endChar": 41
+      },
+      "revId": "5cb509be4701a231d775fd8be672d0986763ceac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f7a5a8f5_41c65be5",
@@ -54,6 +78,30 @@
       "writtenOn": "2021-02-04T22:05:48Z",
       "side": 1,
       "message": "Can we add a todo for exiting safemode? Either here, or on the isActive boolean",
+      "range": {
+        "startLine": 152,
+        "startChar": 0,
+        "endLine": 152,
+        "endChar": 69
+      },
+      "revId": "5cb509be4701a231d775fd8be672d0986763ceac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4789083f_7a45589e",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-05T01:01:42Z",
+      "side": 1,
+      "message": "added to isActive AtomicBoolean\n\nDone",
+      "parentUuid": "f7a5a8f5_41c65be5",
       "range": {
         "startLine": 152,
         "startChar": 0,
