@@ -1,0 +1,258 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1282a98d_32cfeb82",
+        "filename": "core/java/android/app/SystemServiceRegistry.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 1,
+      "message": "Looks like this just changes indentation ? LGTM but if you get merge conflicts you might want to drop this file.",
+      "range": {
+        "startLine": 364,
+        "startChar": 20,
+        "endLine": 364,
+        "endChar": 40
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ddbb42d_8a9a9c5d",
+        "filename": "core/java/android/net/IVpnManager.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 1,
+      "message": "\u003e Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.\n\nSeems like a good opportunity to fix ?",
+      "parentUuid": "14299694_cd30a9ee",
+      "range": {
+        "startLine": 47,
+        "startChar": 36,
+        "endLine": 47,
+        "endChar": 45
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c5f036a_fe092fce",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1072,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 1,
+      "message": "How about adding @Deprecated and @deprecated javadoc on all of these ? So at least people using IDEs see they shouldn\u0027t add new dependencies on these, until they\u0027re removed",
+      "range": {
+        "startLine": 1072,
+        "startChar": 14,
+        "endLine": 1072,
+        "endChar": 18
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82fbb8b8_66bfab67",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4838,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 1,
+      "message": "Can this be removed now ? I think you\u0027re removing the only usage (which is called by getVpnManager so that may have thrown a StackOverflowError anyway)",
+      "range": {
+        "startLine": 4835,
+        "startChar": 3,
+        "endLine": 4838,
+        "endChar": 5
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f6a1abe_b466712e",
+        "filename": "packages/Connectivity/framework/src/android/net/VpnManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 1,
+      "message": "VPN",
+      "range": {
+        "startLine": 293,
+        "startChar": 18,
+        "endLine": 293,
+        "endChar": 30
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48f4ab85_c2488413",
+        "filename": "packages/Connectivity/framework/src/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 1,
+      "message": "Should this be \"VpnManager\" ?",
+      "range": {
+        "startLine": 173,
+        "startChar": 75,
+        "endLine": 173,
+        "endChar": 94
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7fa0b060_2bad408f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1036,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 1,
+      "message": "Nit: that seems to be logged regardless of VPN status, maybe not necessary ?",
+      "range": {
+        "startLine": 1036,
+        "startChar": 53,
+        "endLine": 1036,
+        "endChar": 80
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e56bb7a_60a457d2",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4875,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 1,
+      "message": "This was removed from the intentFilter, so I think it won\u0027t be called anymore ?",
+      "range": {
+        "startLine": 4875,
+        "startChar": 23,
+        "endLine": 4875,
+        "endChar": 63
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3f08393_1150d3e2",
+        "filename": "services/core/java/com/android/server/VpnManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 1,
+      "message": "VpnManager ?",
+      "range": {
+        "startLine": 365,
+        "startChar": 43,
+        "endLine": 365,
+        "endChar": 62
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64d18fbd_644f5d66",
+        "filename": "services/core/java/com/android/server/VpnManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 874,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 1,
+      "message": "VpnManagerService",
+      "range": {
+        "startLine": 874,
+        "startChar": 36,
+        "endLine": 874,
+        "endChar": 55
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4719af1_88e43196",
+        "filename": "services/core/java/com/android/server/VpnManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 888,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 1,
+      "message": "Can you use com.android.net.module.util.PermissionUtils.enforceAnyPermissionOf ?",
+      "range": {
+        "startLine": 888,
+        "startChar": 17,
+        "endLine": 888,
+        "endChar": 39
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

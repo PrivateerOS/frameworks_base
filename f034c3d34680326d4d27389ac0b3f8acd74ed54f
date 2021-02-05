@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62eafa38_1bfbd74d",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5104,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-05T05:42:14Z",
+      "side": 0,
+      "message": "Looks like this was the only place where it may be set to true, so this is always false now ?",
+      "range": {
+        "startLine": 5104,
+        "startChar": 11,
+        "endLine": 5104,
+        "endChar": 54
+      },
+      "revId": "f034c3d34680326d4d27389ac0b3f8acd74ed54f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
