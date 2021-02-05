@@ -16,6 +16,23 @@
       "message": "Hi Adrian, could you approve adding this OWNERS file?\nVictor is the author of this ApkVerityTest.\nThanks,",
       "revId": "9766981939f3a56354cd0b1ae55cca6a5d38ca89",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39c19e57_a80c77de",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2021-02-05T15:42:53Z",
+      "side": 1,
+      "message": "+toddke, ebiggers who originally approved ag/6282349.",
+      "revId": "9766981939f3a56354cd0b1ae55cca6a5d38ca89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
