@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c51cc5a3_b4df13a3",
+        "filename": "core/jni/android_os_Debug.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 808,
+      "author": {
+        "id": 1120612
+      },
+      "writtenOn": "2021-02-05T00:08:36Z",
+      "side": 1,
+      "message": "Fixed it to be a unit64_t instead.",
+      "parentUuid": "d8599038_02c4605d",
+      "range": {
+        "startLine": 808,
+        "startChar": 3,
+        "endLine": 808,
+        "endChar": 17
+      },
+      "revId": "e3d2ec4f602d2c46b25e75c175a708e340495c60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "29760b2a_7da9f946",
@@ -49,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4b0ce5e4_4cbb556f",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 13732,
+      "author": {
+        "id": 1120612
+      },
+      "writtenOn": "2021-02-05T00:08:36Z",
+      "side": 1,
+      "message": "Yes you are right, the function is actually named incorrectly since its measuring the size of all mapped DMA-BUFs(irrespective of whether they were allocated from ION). I uploaded another CL to rename it to getDmabufMappedSizeKb().",
+      "parentUuid": "29760b2a_7da9f946",
+      "range": {
+        "startLine": 13732,
+        "startChar": 44,
+        "endLine": 13732,
+        "endChar": 62
+      },
+      "revId": "e3d2ec4f602d2c46b25e75c175a708e340495c60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "336ad0a0_c5941890",
         "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
         "patchSetId": 3
@@ -60,6 +108,30 @@
       "writtenOn": "2021-02-04T19:09:31Z",
       "side": 1,
       "message": "nit: trailing space",
+      "range": {
+        "startLine": 13757,
+        "startChar": 42,
+        "endLine": 13757,
+        "endChar": 43
+      },
+      "revId": "e3d2ec4f602d2c46b25e75c175a708e340495c60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71bd9aa3_0f7a6a6d",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 13757,
+      "author": {
+        "id": 1120612
+      },
+      "writtenOn": "2021-02-05T00:08:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "336ad0a0_c5941890",
       "range": {
         "startLine": 13757,
         "startChar": 42,
