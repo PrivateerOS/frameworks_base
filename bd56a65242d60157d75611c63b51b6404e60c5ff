@@ -424,6 +424,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "228b9d01_97a48009",
+        "filename": "services/core/java/com/android/server/VpnManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 874,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T07:54:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "64d18fbd_644f5d66",
+      "range": {
+        "startLine": 874,
+        "startChar": 36,
+        "endLine": 874,
+        "endChar": 55
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c4719af1_88e43196",
@@ -437,6 +461,30 @@
       "writtenOn": "2021-02-05T05:42:14Z",
       "side": 1,
       "message": "Can you use com.android.net.module.util.PermissionUtils.enforceAnyPermissionOf ?",
+      "range": {
+        "startLine": 888,
+        "startChar": 17,
+        "endLine": 888,
+        "endChar": 39
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0527eeda_885b8050",
+        "filename": "services/core/java/com/android/server/VpnManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 888,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T07:54:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c4719af1_88e43196",
       "range": {
         "startLine": 888,
         "startChar": 17,

@@ -22,6 +22,30 @@
       },
       "revId": "f034c3d34680326d4d27389ac0b3f8acd74ed54f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3bff2873_75e37249",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5104,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T07:54:31Z",
+      "side": 0,
+      "message": "Good catch. That was a bug in this patchset. It\u0027s now set to true elsewhere.",
+      "parentUuid": "62eafa38_1bfbd74d",
+      "range": {
+        "startLine": 5104,
+        "startChar": 11,
+        "endLine": 5104,
+        "endChar": 54
+      },
+      "revId": "f034c3d34680326d4d27389ac0b3f8acd74ed54f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
