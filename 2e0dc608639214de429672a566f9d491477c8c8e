@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "489b6b79_48555b84",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 678,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-08T21:28:15Z",
+      "side": 1,
+      "message": "Nit: We\u0027re storing enough here that it\u0027s not just about BinderDeath. Suggest VcnStatusCallbackRecord or VcnStatusCallbackInfo",
+      "range": {
+        "startLine": 678,
+        "startChar": 27,
+        "endLine": 678,
+        "endChar": 38
+      },
+      "revId": "2e0dc608639214de429672a566f9d491477c8c8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e135ebe8_edb824eb",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 686,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-08T21:28:15Z",
+      "side": 1,
+      "message": "Do we also need to store UID for permission checks (eg location permission)?",
+      "range": {
+        "startLine": 686,
+        "startChar": 32,
+        "endLine": 686,
+        "endChar": 39
+      },
+      "revId": "2e0dc608639214de429672a566f9d491477c8c8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e183ca40_305e08ca",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-08T21:28:15Z",
+      "side": 1,
+      "message": "Heh, this looks like a fruity product. suggest \"cbBinder\"",
+      "range": {
+        "startLine": 727,
+        "startChar": 22,
+        "endLine": 727,
+        "endChar": 29
+      },
+      "revId": "2e0dc608639214de429672a566f9d491477c8c8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
