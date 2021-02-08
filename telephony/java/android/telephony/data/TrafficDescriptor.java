@@ -18,7 +18,6 @@ package android.telephony.data;
 
 import android.annotation.NonNull;
 import android.annotation.Nullable;
-import android.annotation.SystemApi;
 import android.os.Parcel;
 import android.os.Parcelable;
 
@@ -29,9 +28,7 @@ import java.util.Objects;
  * matching as described in 3GPP TS 24.526 Section 4.2.2. It includes an optional DNN, which,
  * if present, must be used for traffic matching; it does not specify the end point to be used for
  * the data call.
- * @hide
  */
-@SystemApi
 public final class TrafficDescriptor implements Parcelable {
     private final String mDnn;
     private final String mOsAppId;
