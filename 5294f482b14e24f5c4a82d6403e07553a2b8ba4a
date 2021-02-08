@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "481cc708_e9c0b90b",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8463,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T06:42:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd02e0f1_0fd1dd75",
+      "range": {
+        "startLine": 8463,
+        "startChar": 47,
+        "endLine": 8463,
+        "endChar": 63
+      },
+      "revId": "5294f482b14e24f5c4a82d6403e07553a2b8ba4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c5920855_9fb25273",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-02-08T02:41:22Z",
       "side": 1,
       "message": "Is it better to \nif (checkNetworkStackPermission()) return uid;",
+      "range": {
+        "startLine": 8488,
+        "startChar": 8,
+        "endLine": 8488,
+        "endChar": 43
+      },
+      "revId": "5294f482b14e24f5c4a82d6403e07553a2b8ba4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "78369813_16a354eb",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8488,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T06:42:16Z",
+      "side": 1,
+      "message": "Yes, thanks. Done.",
+      "parentUuid": "c5920855_9fb25273",
       "range": {
         "startLine": 8488,
         "startChar": 8,
