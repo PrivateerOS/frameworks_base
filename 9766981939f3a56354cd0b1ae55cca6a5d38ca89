@@ -33,6 +33,24 @@
       "message": "+toddke, ebiggers who originally approved ag/6282349.",
       "revId": "9766981939f3a56354cd0b1ae55cca6a5d38ca89",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a55434b_3455640b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1079143
+      },
+      "writtenOn": "2021-02-08T23:04:32Z",
+      "side": 1,
+      "message": "Thanks. Could you approve this CL now?\nEric gave +2, but they don\u0027t have OWNERS-ship to approve this CL.",
+      "parentUuid": "39c19e57_a80c77de",
+      "revId": "9766981939f3a56354cd0b1ae55cca6a5d38ca89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
