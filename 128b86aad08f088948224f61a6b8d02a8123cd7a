@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "da21fd15_7fdf2d88",
+        "filename": "core/jni/android_os_Debug.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 830,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2021-02-08T16:01:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "81b124f3_e5fecc0c",
+      "revId": "128b86aad08f088948224f61a6b8d02a8123cd7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5f0df875_5c97bc16",
@@ -67,6 +85,30 @@
       "writtenOn": "2021-02-08T06:50:47Z",
       "side": 1,
       "message": "Kalesh, wouldn\u0027t we also need a change to not include egl/graphics memory from memtrack HAL into totalPSS?",
+      "range": {
+        "startLine": 14599,
+        "startChar": 19,
+        "endLine": 14599,
+        "endChar": 27
+      },
+      "revId": "128b86aad08f088948224f61a6b8d02a8123cd7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f68237d_8a5558e8",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 14599,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2021-02-08T16:01:29Z",
+      "side": 1,
+      "message": "Yes you are right. But lets handle that portion in separate change with b/174546244.",
+      "parentUuid": "5f0df875_5c97bc16",
       "range": {
         "startLine": 14599,
         "startChar": 19,
