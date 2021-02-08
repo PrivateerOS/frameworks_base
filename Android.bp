@@ -327,6 +327,8 @@ filegroup {
 
         // AIDL sources from external directories
         ":android.system.keystore2-java-source",
+        ":android.hardware.security.keymint-java-source",
+        ":android.hardware.security.secureclock-java-source",
         ":credstore_aidl",
         ":dumpstate_aidl",
         ":framework_native_aidl",
