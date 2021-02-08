@@ -29465,6 +29465,10 @@ package android.opengl {
 
 package android.os {
 
+  public final class ArtManager {
+    method @NonNull public String getMsg();
+  }
+
   @Deprecated public abstract class AsyncTask<Params, Progress, Result> {
     ctor @Deprecated public AsyncTask();
     method @Deprecated public final boolean cancel(boolean);
