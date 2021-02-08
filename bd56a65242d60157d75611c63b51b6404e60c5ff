@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d53ba047_336031e6",
+        "filename": "core/java/android/net/IVpnManager.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T07:38:04Z",
+      "side": 1,
+      "message": "Yes. Done.",
+      "parentUuid": "1ddbb42d_8a9a9c5d",
+      "range": {
+        "startLine": 47,
+        "startChar": 36,
+        "endLine": 47,
+        "endChar": 45
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3c5f036a_fe092fce",
@@ -61,6 +85,30 @@
       "writtenOn": "2021-02-05T05:42:14Z",
       "side": 1,
       "message": "How about adding @Deprecated and @deprecated javadoc on all of these ? So at least people using IDEs see they shouldn\u0027t add new dependencies on these, until they\u0027re removed",
+      "range": {
+        "startLine": 1072,
+        "startChar": 14,
+        "endLine": 1072,
+        "endChar": 18
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1490f38b_87052198",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1072,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T07:38:04Z",
+      "side": 1,
+      "message": "Added the @Deprecated annotation for the IDE. I\u0027m not sure @deprecated is useful, since it\u0027s presumably parsed by metalava which wouldn\u0027t look at the method anyway (since it\u0027s @hide).",
+      "parentUuid": "3c5f036a_fe092fce",
       "range": {
         "startLine": 1072,
         "startChar": 14,
@@ -94,6 +142,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a11ac0d2_49437a39",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4838,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T07:38:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "82fbb8b8_66bfab67",
+      "range": {
+        "startLine": 4835,
+        "startChar": 3,
+        "endLine": 4838,
+        "endChar": 5
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6f6a1abe_b466712e",
@@ -107,6 +179,30 @@
       "writtenOn": "2021-02-05T05:42:14Z",
       "side": 1,
       "message": "VPN",
+      "range": {
+        "startLine": 293,
+        "startChar": 18,
+        "endLine": 293,
+        "endChar": 30
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c932214a_093d9010",
+        "filename": "packages/Connectivity/framework/src/android/net/VpnManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T07:38:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f6a1abe_b466712e",
       "range": {
         "startLine": 293,
         "startChar": 18,
@@ -140,6 +236,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5859cde2_8d6eacd9",
+        "filename": "packages/Connectivity/framework/src/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T07:38:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "48f4ab85_c2488413",
+      "range": {
+        "startLine": 173,
+        "startChar": 75,
+        "endLine": 173,
+        "endChar": 94
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7fa0b060_2bad408f",
@@ -153,6 +273,30 @@
       "writtenOn": "2021-02-05T05:42:14Z",
       "side": 1,
       "message": "Nit: that seems to be logged regardless of VPN status, maybe not necessary ?",
+      "range": {
+        "startLine": 1036,
+        "startChar": 53,
+        "endLine": 1036,
+        "endChar": 80
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf6b5f10_1c2492e1",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1036,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T07:38:04Z",
+      "side": 1,
+      "message": "Yes, sorry, this was left over from local testing. :-)",
+      "parentUuid": "7fa0b060_2bad408f",
       "range": {
         "startLine": 1036,
         "startChar": 53,
@@ -186,6 +330,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b05c87a1_5ba25136",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4875,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T07:38:04Z",
+      "side": 1,
+      "message": "Ouch! this was necessary. :-(\n\nPut back into the intentFilter.",
+      "parentUuid": "5e56bb7a_60a457d2",
+      "range": {
+        "startLine": 4875,
+        "startChar": 23,
+        "endLine": 4875,
+        "endChar": 63
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d3f08393_1150d3e2",
@@ -199,6 +367,30 @@
       "writtenOn": "2021-02-05T05:42:14Z",
       "side": 1,
       "message": "VpnManager ?",
+      "range": {
+        "startLine": 365,
+        "startChar": 43,
+        "endLine": 365,
+        "endChar": 62
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "187757e9_e73e88f1",
+        "filename": "services/core/java/com/android/server/VpnManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-08T07:38:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d3f08393_1150d3e2",
       "range": {
         "startLine": 365,
         "startChar": 43,
