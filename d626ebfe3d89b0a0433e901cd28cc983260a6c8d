@@ -93,6 +93,30 @@
       },
       "revId": "d626ebfe3d89b0a0433e901cd28cc983260a6c8d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d1969f0_4b035b26",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7280,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-02-09T03:02:36Z",
+      "side": 1,
+      "message": "Just to close the loop on this, turns out that I only moved/added to this particular log but the portion in question is not new as I originally thought but an existing log. Going to leave in place for the time being and let the associated bug be triaged appropriately to decide how to handle this. Thanks Remi!",
+      "parentUuid": "328e393e_c7d543d6",
+      "range": {
+        "startLine": 7280,
+        "startChar": 22,
+        "endLine": 7280,
+        "endChar": 39
+      },
+      "revId": "d626ebfe3d89b0a0433e901cd28cc983260a6c8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
