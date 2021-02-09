@@ -22,6 +22,30 @@
       },
       "revId": "d626ebfe3d89b0a0433e901cd28cc983260a6c8d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6f05e00_cdffed04",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7280,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-02-09T02:42:26Z",
+      "side": 1,
+      "message": "Thanks Remi. In this particular case, if it helps, I was the one who added this particular log and we actually don\u0027t need this particular info in this spot so it is ok to remove (IMO), especially since we can always cross-reference on netId. Thanks!",
+      "parentUuid": "9def514a_5353b7df",
+      "range": {
+        "startLine": 7280,
+        "startChar": 22,
+        "endLine": 7280,
+        "endChar": 39
+      },
+      "revId": "d626ebfe3d89b0a0433e901cd28cc983260a6c8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
