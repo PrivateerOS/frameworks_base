@@ -46,6 +46,53 @@
       },
       "revId": "d626ebfe3d89b0a0433e901cd28cc983260a6c8d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "328e393e_c7d543d6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7280,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-09T02:53:32Z",
+      "side": 1,
+      "message": "Right, sorry - as discussed in chat, this is a new log line added recently, the NetworkAgentInfo is already logged in registerNetworkAgent. It\u0027s better to use a short string at least to reduce the log size.",
+      "parentUuid": "9def514a_5353b7df",
+      "range": {
+        "startLine": 7280,
+        "startChar": 22,
+        "endLine": 7280,
+        "endChar": 39
+      },
+      "revId": "d626ebfe3d89b0a0433e901cd28cc983260a6c8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e9f2d9c_2818ee5a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7280,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-09T02:53:32Z",
+      "side": 1,
+      "message": "newDefaultNetwork is @Nullable, so this should have a null check",
+      "range": {
+        "startLine": 7280,
+        "startChar": 40,
+        "endLine": 7280,
+        "endChar": 53
+      },
+      "revId": "d626ebfe3d89b0a0433e901cd28cc983260a6c8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
