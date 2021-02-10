@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fab9326e_34ed2fdd",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-10T01:07:55Z",
+      "side": 1,
+      "message": "A VCN will be put into safe mode if any of the gateway connections were unable to establish a connection within a system-determined timeout (while underlying networks were available).",
+      "range": {
+        "startLine": 303,
+        "startChar": 14,
+        "endLine": 304,
+        "endChar": 40
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d53fa00d_2872d846",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-10T01:07:55Z",
+      "side": 1,
+      "message": "A VCN-configuring app may opt to exit safe mode by (re)setting the VCN configuration via ...",
+      "range": {
+        "startLine": 306,
+        "startChar": 14,
+        "endLine": 307,
+        "endChar": 72
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eea7743d_b0bd2f94",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-10T01:07:55Z",
+      "side": 1,
+      "message": "may only be registered for one subscription at a time.",
+      "range": {
+        "startLine": 317,
+        "startChar": 38,
+        "endLine": 317,
+        "endChar": 68
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c72ef60_932134c2",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-10T01:07:55Z",
+      "side": 1,
+      "message": "at the time of invocation",
+      "range": {
+        "startLine": 320,
+        "startChar": 48,
+        "endLine": 320,
+        "endChar": 49
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2703a5f6_1ff3c133",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-10T01:07:55Z",
+      "side": 1,
+      "message": "currently",
+      "range": {
+        "startLine": 325,
+        "startChar": 55,
+        "endLine": 325,
+        "endChar": 62
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0cbd4222_b63ef8db",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-10T01:07:55Z",
+      "side": 1,
+      "message": "No need to have this on all of them.",
+      "range": {
+        "startLine": 705,
+        "startChar": 0,
+        "endLine": 705,
+        "endChar": 59
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
