@@ -16,6 +16,23 @@
       "message": "Since this is a platform code I think we should have owners be folks on the platform team to make sure things are properly implemented.",
       "revId": "2cb73a6713386312fbbfb76f9dcbcc99a13e53d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9e1981c_2b89c969",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1022261
+      },
+      "writtenOn": "2021-02-10T23:18:23Z",
+      "side": 1,
+      "message": "I\u0027d be happy for someone on Eugenio\u0027s team to own it too. Our team has been ad-hoc owning the TTS api so far, it would be good if there was a team owning/supporting it.",
+      "revId": "2cb73a6713386312fbbfb76f9dcbcc99a13e53d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
