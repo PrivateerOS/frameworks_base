@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7cb3f303_e48ba493",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1052644
+      },
+      "writtenOn": "2021-02-10T13:24:16Z",
+      "side": 1,
+      "message": "Looking at presubmits currently running (https://android-build.googleplex.com/builds/treetop/android-review/1569020?ref\u003dCOMMENT\u0026revision\u003d14\u0026revisionAttempt\u003d1\u0026attemptKey\u003dpresubmit-1), there\u0027s already a merge conflict in `core/java/android/content/ContentResolver.java` in `sc-dev` downstream (https://android-build.googleplex.com/builds/pending/P19665382/aosp_cf_x86_64_phone-userdebug/latest/view/logs/git.log), so we\u0027ll need to merge the `sc-dev` changes first.",
+      "revId": "3f22cb1106019a85bbd059496c20d148a11d6d23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
