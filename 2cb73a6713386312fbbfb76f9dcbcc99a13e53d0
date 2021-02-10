@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "064209d4_85085944",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003338
+      },
+      "writtenOn": "2021-02-10T22:10:06Z",
+      "side": 1,
+      "message": "Since this is a platform code I think we should have owners be folks on the platform team to make sure things are properly implemented.",
+      "revId": "2cb73a6713386312fbbfb76f9dcbcc99a13e53d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
