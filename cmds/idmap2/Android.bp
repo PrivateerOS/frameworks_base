@@ -227,6 +227,7 @@ cc_binary {
     ],
     host_supported: false,
     srcs: [
+        "idmap2d/Dump.cpp",
         "idmap2d/Idmap2Service.cpp",
         "idmap2d/Main.cpp",
     ],

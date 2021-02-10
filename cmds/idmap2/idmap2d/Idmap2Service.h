@@ -19,6 +19,8 @@
 
 #include <android-base/unique_fd.h>
 #include <binder/BinderService.h>
+#include <utils/String16.h>
+#include <utils/Vector.h>
 
 #include <string>
 
@@ -31,6 +33,8 @@ class Idmap2Service : public BinderService<Idmap2Service>, public BnIdmap2 {
   static char const* getServiceName() {
     return "idmap";
   }
+
+  status_t dump(int fd, const Vector<String16>& args16) override;
 
   binder::Status getIdmapPath(const std::string& overlay_apk_path, int32_t user_id,
                               std::string* _aidl_return) override;

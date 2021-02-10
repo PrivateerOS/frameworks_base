@@ -25,23 +25,32 @@
 #include <fstream>
 #include <memory>
 #include <ostream>
+#include <sstream>
 #include <string>
+#include <vector>
 
 #include "android-base/macros.h"
 #include "android-base/stringprintf.h"
 #include "binder/IPCThreadState.h"
 #include "idmap2/BinaryStreamVisitor.h"
+#include "idmap2/CommandLineOptions.h"
 #include "idmap2/FileUtils.h"
 #include "idmap2/Idmap.h"
+#include "idmap2/PrettyPrintVisitor.h"
 #include "idmap2/Result.h"
 #include "idmap2/SysTrace.h"
 #include "idmap2/ZipFile.h"
+#include "idmap2d/Dump.h"
+#include "utils/Errors.h"
+#include "utils/String16.h"
 #include "utils/String8.h"
+#include "utils/Vector.h"
 
 using android::IPCThreadState;
 using android::base::StringPrintf;
 using android::binder::Status;
 using android::idmap2::BinaryStreamVisitor;
+using android::idmap2::CommandLineOptions;
 using android::idmap2::GetPackageCrc;
 using android::idmap2::Idmap;
 using android::idmap2::IdmapHeader;
@@ -49,6 +58,9 @@ using android::idmap2::ZipFile;
 using android::idmap2::utils::kIdmapCacheDir;
 using android::idmap2::utils::kIdmapFilePermissionMask;
 using android::idmap2::utils::UidHasWriteAccessToPath;
+using android::idmap2d::dump::DumpAllIdmapFiles;
+using android::idmap2d::dump::FileDescriptorBuffer;
+using android::idmap2d::dump::ListAllIdmapFiles;
 
 using PolicyBitmask = android::ResTable_overlayable_policy_header::PolicyBitmask;
 
@@ -87,6 +99,41 @@ Status GetCrc(const std::string& apk_path, uint32_t* out_crc) {
 }  // namespace
 
 namespace android::os {
+
+status_t Idmap2Service::dump(int fd, const Vector<String16>& args16) {
+  std::vector<std::string> args;
+  for (auto& a : args16) {
+    args.emplace_back(String8(a).string());
+  }
+
+  FileDescriptorBuffer fdbuf(fd);
+
+  bool _ignored = false;
+  bool list_files = false;
+  bool verbose = false;
+  std::string idmap_path;
+  const CommandLineOptions opts =
+      CommandLineOptions("dumpsys idmap")
+          .OptionalFlag("--list", "only list idmap files; do not print their contents", &list_files)
+          .OptionalOption("--idmap-path", "dump only the specified file", &idmap_path)
+          .OptionalFlag("--verbose", "annotate every byte of the idmap", &verbose)
+          .OptionalFlag("-a", "ignored: flag accepted for compatibility with 'dumpsys'", &_ignored);
+  const auto opts_ok = opts.Parse(args);
+  if (!opts_ok) {
+    fdbuf.stream() << opts_ok.GetErrorMessage() << std::endl;
+    return android::BAD_VALUE;
+  }
+
+  status_t status;
+  if (list_files) {
+    status = ListAllIdmapFiles(fdbuf) ? android::OK : android::UNKNOWN_ERROR;
+  } else if (!idmap_path.empty()) {
+    status = DumpIdmapFile(fdbuf, idmap_path, verbose) ? android::OK : android::UNKNOWN_ERROR;
+  } else {
+    status = DumpAllIdmapFiles(fdbuf, verbose) ? android::OK : android::UNKNOWN_ERROR;
+  }
+  return status;
+}
 
 Status Idmap2Service::getIdmapPath(const std::string& overlay_apk_path,
                                    int32_t user_id ATTRIBUTE_UNUSED, std::string* _aidl_return) {
