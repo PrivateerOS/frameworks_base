@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3ef6d35_625fd539",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 13
+      },
+      "lineNbr": 2361,
+      "author": {
+        "id": 1003338
+      },
+      "writtenOn": "2021-02-11T20:04:23Z",
+      "side": 1,
+      "message": "What apps need to access this? If this is well defined app we should be using a role protection instead. Please work with zhanghai@ on my team to figure that out and implement as role if needed.",
+      "range": {
+        "startLine": 2361,
+        "startChar": 49,
+        "endLine": 2361,
+        "endChar": 80
+      },
+      "revId": "4eb5d6334c88b3fe7b935fd42a73ff6d0b0fd843",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
