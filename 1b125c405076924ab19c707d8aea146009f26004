@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "107e8390_b756a6bd",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-11T21:45:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fab9326e_34ed2fdd",
+      "range": {
+        "startLine": 303,
+        "startChar": 14,
+        "endLine": 304,
+        "endChar": 40
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d53fa00d_2872d846",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-02-10T01:07:55Z",
       "side": 1,
       "message": "A VCN-configuring app may opt to exit safe mode by (re)setting the VCN configuration via ...",
+      "range": {
+        "startLine": 306,
+        "startChar": 14,
+        "endLine": 307,
+        "endChar": 72
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62a68da8_96cf91a4",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-11T21:45:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d53fa00d_2872d846",
       "range": {
         "startLine": 306,
         "startChar": 14,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "24a4e7a8_2befb59d",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-11T21:45:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eea7743d_b0bd2f94",
+      "range": {
+        "startLine": 317,
+        "startChar": 38,
+        "endLine": 317,
+        "endChar": 68
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9c72ef60_932134c2",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-02-10T01:07:55Z",
       "side": 1,
       "message": "at the time of invocation",
+      "range": {
+        "startLine": 320,
+        "startChar": 48,
+        "endLine": 320,
+        "endChar": 49
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba998a16_664bf196",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-11T21:45:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c72ef60_932134c2",
       "range": {
         "startLine": 320,
         "startChar": 48,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6336df6a_76c2b6e3",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-11T21:45:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2703a5f6_1ff3c133",
+      "range": {
+        "startLine": 325,
+        "startChar": 55,
+        "endLine": 325,
+        "endChar": 62
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0cbd4222_b63ef8db",
@@ -129,6 +249,30 @@
       "writtenOn": "2021-02-10T01:07:55Z",
       "side": 1,
       "message": "No need to have this on all of them.",
+      "range": {
+        "startLine": 705,
+        "startChar": 0,
+        "endLine": 705,
+        "endChar": 59
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70179dc0_b446e6f5",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-11T21:45:05Z",
+      "side": 1,
+      "message": "ack - in that case, should we avoid the getters and make the fields visible instead?",
+      "parentUuid": "0cbd4222_b63ef8db",
       "range": {
         "startLine": 705,
         "startChar": 0,
