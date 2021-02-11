@@ -69,6 +69,24 @@
       "parentUuid": "861191a0_e2eac3bd",
       "revId": "2cb73a6713386312fbbfb76f9dcbcc99a13e53d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "016dce3a_a7ffa799",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1022261
+      },
+      "writtenOn": "2021-02-11T16:51:38Z",
+      "side": 1,
+      "message": "There\u0027s not really an urgency so to speak.\n\nBack story here is that I am the default assignee for \"Android \u003e Android OS \u0026 Apps \u003e Speech \u003eText-To-Speech\" for reasons I do not understand. All the bugs in the platform APIs come to this component.\n\nOur team has been so far volunteering our time to fix bugs in the code. Most recently, b/147839993, b/131276728. We also fix up CTS (b/74203864) and keep documentation up to date (b/155091482).\n\nConsequently, we thought having someone from our team in owners would help with upkeep of the code, since it is our understanding that this section of the codebase is effectively unstaffed.\n\nWe are more than happy to transfer ownership of the code and the buganizer component to someone on another team. Just let us know who.",
+      "parentUuid": "53ce00b3_71e815a2",
+      "revId": "2cb73a6713386312fbbfb76f9dcbcc99a13e53d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
