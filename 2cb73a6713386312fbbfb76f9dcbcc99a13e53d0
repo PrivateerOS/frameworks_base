@@ -33,6 +33,24 @@
       "message": "I\u0027d be happy for someone on Eugenio\u0027s team to own it too. Our team has been ad-hoc owning the TTS api so far, it would be good if there was a team owning/supporting it.",
       "revId": "2cb73a6713386312fbbfb76f9dcbcc99a13e53d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "861191a0_e2eac3bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1108178
+      },
+      "writtenOn": "2021-02-11T01:47:18Z",
+      "side": 1,
+      "message": "Glad to change this CL to point to someone on the platform team, just lmk who 😊",
+      "parentUuid": "064209d4_85085944",
+      "revId": "2cb73a6713386312fbbfb76f9dcbcc99a13e53d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
