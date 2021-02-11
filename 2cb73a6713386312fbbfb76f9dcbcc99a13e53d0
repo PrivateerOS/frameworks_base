@@ -51,6 +51,24 @@
       "parentUuid": "064209d4_85085944",
       "revId": "2cb73a6713386312fbbfb76f9dcbcc99a13e53d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53ce00b3_71e815a2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1554094
+      },
+      "writtenOn": "2021-02-11T14:28:31Z",
+      "side": 1,
+      "message": "I\u0027d be more comfortable if both me (and volnov@) had owernship of android/speech and sign off on all these changes (especially the small ones to start with). However, am I missing any particular urgency to change ownership now?\n\nI\u0027m ok with this on a temporary basis if Svet oks and it is really needed, but the common practice is what Svet mentioned.",
+      "parentUuid": "861191a0_e2eac3bd",
+      "revId": "2cb73a6713386312fbbfb76f9dcbcc99a13e53d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
