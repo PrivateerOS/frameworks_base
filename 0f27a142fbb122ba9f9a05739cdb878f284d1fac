@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "235d2861_34f0b564",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2021-02-11T00:02:22Z",
+      "side": 1,
+      "message": "lost RAM will be updated in aosp/1583744",
+      "revId": "0f27a142fbb122ba9f9a05739cdb878f284d1fac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
