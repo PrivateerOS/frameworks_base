@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46e182af_baa7a6ba",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 13769,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2021-02-11T18:04:32Z",
+      "side": 1,
+      "message": "Actually, I realized that gpuPrivateUsage is part of the kernel memory usage, so let\u0027s include it the same way we include totalExportedDmabuf:\n\nkernelUsed +\u003d gpuPrivateUsage;",
+      "range": {
+        "startLine": 13769,
+        "startChar": 20,
+        "endLine": 13769,
+        "endChar": 44
+      },
+      "revId": "adaff4e3a4d937f228343529edde72bcd3fc6218",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
