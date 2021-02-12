@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b7d2fea_d217b5fe",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 8045,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-12T02:56:46Z",
+      "side": 1,
+      "message": "Per comment on other CL, let\u0027s try to use NetworkStateSnapshot everywhere if we can. Maybe that\u0027s not yet possible in this CL.",
+      "range": {
+        "startLine": 8045,
+        "startChar": 44,
+        "endLine": 8045,
+        "endChar": 62
+      },
+      "revId": "025750d438a2f095ff2878d04a1461e78b2ce0f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80d9f476_6a9c1d84",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1382,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-12T02:56:46Z",
+      "side": 1,
+      "message": "This is not useful unless you add some more text to it :)",
+      "range": {
+        "startLine": 1382,
+        "startChar": 7,
+        "endLine": 1382,
+        "endChar": 19
+      },
+      "revId": "025750d438a2f095ff2878d04a1461e78b2ce0f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
