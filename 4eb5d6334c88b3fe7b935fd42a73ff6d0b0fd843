@@ -87,6 +87,30 @@
       },
       "revId": "4eb5d6334c88b3fe7b935fd42a73ff6d0b0fd843",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc481a97_b782500a",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 13
+      },
+      "lineNbr": 2361,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2021-02-12T00:51:34Z",
+      "side": 1,
+      "message": "I am also aware that there are limited roles.. has this policy changed for Android S? Is adding a contacts system role the correct way to handle this?",
+      "parentUuid": "b29fd39f_460a574e",
+      "range": {
+        "startLine": 2361,
+        "startChar": 49,
+        "endLine": 2361,
+        "endChar": 80
+      },
+      "revId": "4eb5d6334c88b3fe7b935fd42a73ff6d0b0fd843",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
