@@ -111,6 +111,30 @@
       },
       "revId": "4eb5d6334c88b3fe7b935fd42a73ff6d0b0fd843",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b4aa102_cf4b017f",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 13
+      },
+      "lineNbr": 2361,
+      "author": {
+        "id": 1351609
+      },
+      "writtenOn": "2021-02-12T01:03:42Z",
+      "side": 1,
+      "message": "Yes, it is possible to add a system-app-only invisible role - Please see the doc.",
+      "parentUuid": "bc481a97_b782500a",
+      "range": {
+        "startLine": 2361,
+        "startChar": 49,
+        "endLine": 2361,
+        "endChar": 80
+      },
+      "revId": "4eb5d6334c88b3fe7b935fd42a73ff6d0b0fd843",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
