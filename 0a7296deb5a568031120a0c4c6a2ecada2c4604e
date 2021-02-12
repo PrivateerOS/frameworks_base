@@ -1,0 +1,56 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008144836",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1587778?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "13fa2ba1_9da8faa0",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 784,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-02-12T23:43:02Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 784,
+        "startChar": 0,
+        "endLine": 784,
+        "endChar": 146
+      },
+      "revId": "0a7296deb5a568031120a0c4c6a2ecada2c4604e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008144836",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1587778?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "03546693_46324a6e",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 853,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-02-12T23:43:02Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 853,
+        "startChar": 0,
+        "endLine": 853,
+        "endChar": 149
+      },
+      "revId": "0a7296deb5a568031120a0c4c6a2ecada2c4604e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
