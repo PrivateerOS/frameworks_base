@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d38dfaf4_7c5cd564",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-02-12T23:13:39Z",
+      "side": 1,
+      "message": "This CL will prevent the device from booting until an updated compiler is available that properly handles the interactions between __attribute__((no_stack_protector)) and function inlining.  That update is included in the next compiler candidate, and can be tracked here: b/179065588",
+      "revId": "a3b21c8e9c3081a1bc1787831393099684ea2a56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
