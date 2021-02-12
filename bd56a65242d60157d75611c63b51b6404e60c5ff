@@ -119,6 +119,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a969548_b9945077",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1072,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-12T10:40:37Z",
+      "side": 1,
+      "message": "@deprecated is also useful in the IDE to show in the documentation text (Ctrl+Q in intellij) and give instructions on what to do instead; but LGTM as-is.",
+      "parentUuid": "1490f38b_87052198",
+      "range": {
+        "startLine": 1072,
+        "startChar": 14,
+        "endLine": 1072,
+        "endChar": 18
+      },
+      "revId": "bd56a65242d60157d75611c63b51b6404e60c5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "82fbb8b8_66bfab67",
