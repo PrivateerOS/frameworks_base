@@ -63,6 +63,30 @@
       },
       "revId": "4eb5d6334c88b3fe7b935fd42a73ff6d0b0fd843",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b29fd39f_460a574e",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 13
+      },
+      "lineNbr": 2361,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2021-02-12T00:49:46Z",
+      "side": 1,
+      "message": "I do not think the role based system will work for this permission, as there will be three apps (that I know of) that will require this: dialer, SMS, and contacts app.\n\nDialer and SMS apps have a role associated with them, however the contacts app does not. It was for this reason that I decided to use the existing \"signature|privileged\" pattern.",
+      "parentUuid": "b08a76ef_f33a5615",
+      "range": {
+        "startLine": 2361,
+        "startChar": 49,
+        "endLine": 2361,
+        "endChar": 80
+      },
+      "revId": "4eb5d6334c88b3fe7b935fd42a73ff6d0b0fd843",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
