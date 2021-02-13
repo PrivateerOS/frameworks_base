@@ -281,6 +281,30 @@
       },
       "revId": "1b125c405076924ab19c707d8aea146009f26004",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "15d5b542_28bc7eb4",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-02-13T00:00:01Z",
+      "side": 1,
+      "message": "Only if they can be final. Otherwise, the entire class is VisibleForTesting, that should be sufficient.",
+      "parentUuid": "70179dc0_b446e6f5",
+      "range": {
+        "startLine": 705,
+        "startChar": 0,
+        "endLine": 705,
+        "endChar": 59
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
