@@ -1,0 +1,211 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34825834_4694cd6f",
+        "filename": "core/java/android/net/vcn/IVcnStatusCallback.aidl",
+        "patchSetId": 21
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-13T01:16:13Z",
+      "side": 1,
+      "message": "M",
+      "range": {
+        "startLine": 21,
+        "startChar": 22,
+        "endLine": 21,
+        "endChar": 23
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7361c3bc_7082156b",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-13T01:16:13Z",
+      "side": 1,
+      "message": "May I ask why we\u0027re caching these here? Generally speaking, I don\u0027t think we need to do that. Binder magic will hold the reference alive cross-process even if the user doesn\u0027t. :-)",
+      "range": {
+        "startLine": 79,
+        "startChar": 12,
+        "endLine": 79,
+        "endChar": 39
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ce6241e_4a30e7a6",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-13T01:16:13Z",
+      "side": 1,
+      "message": "nit Listener (unless you plan on extending it).\n\nhttps://g3doc.corp.google.com/company/teams/android-api-council/guidelines/index.md?cl\u003dhead#callbacks-listener",
+      "range": {
+        "startLine": 299,
+        "startChar": 30,
+        "endLine": 299,
+        "endChar": 39
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "973c7061_d9d2e52d",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-13T01:16:13Z",
+      "side": 1,
+      "message": "general comment. SafeMode or \"safe mode\".",
+      "range": {
+        "startLine": 301,
+        "startChar": 91,
+        "endLine": 301,
+        "endChar": 99
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71e5c1fa_ec9386d7",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 327,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-13T01:16:13Z",
+      "side": 1,
+      "message": "nit, consider ISE for this.",
+      "range": {
+        "startLine": 327,
+        "startChar": 15,
+        "endLine": 327,
+        "endChar": 39
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbe29e95_4dd835c1",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-13T01:16:13Z",
+      "side": 1,
+      "message": "Not that it\u0027s a big problem, but do we need a global lock or for the VcnStatusCallbacks is it sufficient to lock on the mRegisteredStatusCallback object?",
+      "range": {
+        "startLine": 178,
+        "startChar": 16,
+        "endLine": 178,
+        "endChar": 21
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e74e403_077e5cff",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 327,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-13T01:16:13Z",
+      "side": 1,
+      "message": "This seems not to be used here...",
+      "range": {
+        "startLine": 327,
+        "startChar": 8,
+        "endLine": 327,
+        "endChar": 34
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97e47aa8_1faf97e1",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-13T01:16:13Z",
+      "side": 1,
+      "message": "I think we need a call to checkPackage() here to validate the pkgName.",
+      "range": {
+        "startLine": 744,
+        "startChar": 45,
+        "endLine": 744,
+        "endChar": 81
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ce55e19_e937a784",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-13T01:16:13Z",
+      "side": 1,
+      "message": "technically I don\u0027t think this needs to be synchronized.\n\nI think there\u0027s a very subtle bug though that occurs if a call to unregister() occurs before the register() call has called linkToDeath(). I actually don\u0027t remember what happens if you unlink something that\u0027s not linked. There are at least 2 easy solutions though.",
+      "range": {
+        "startLine": 771,
+        "startChar": 14,
+        "endLine": 771,
+        "endChar": 15
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
