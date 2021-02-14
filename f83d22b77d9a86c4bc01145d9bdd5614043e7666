@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a6cd9ef1_201159ea",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 5475,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-14T08:58:46Z",
+      "side": 0,
+      "message": "Why remove this ?",
+      "range": {
+        "startLine": 5475,
+        "startChar": 12,
+        "endLine": 5475,
+        "endChar": 52
+      },
+      "revId": "f83d22b77d9a86c4bc01145d9bdd5614043e7666",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

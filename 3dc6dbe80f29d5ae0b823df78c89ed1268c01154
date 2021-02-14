@@ -22,6 +22,30 @@
       },
       "revId": "3dc6dbe80f29d5ae0b823df78c89ed1268c01154",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc8b4f5e_5ae6079c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 4812,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-14T08:58:46Z",
+      "side": 1,
+      "message": "It\u0027s called by LegacyLockdownVpnTracker (as it should)",
+      "parentUuid": "1a15757d_f995571f",
+      "range": {
+        "startLine": 4812,
+        "startChar": 16,
+        "endLine": 4812,
+        "endChar": 43
+      },
+      "revId": "3dc6dbe80f29d5ae0b823df78c89ed1268c01154",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
