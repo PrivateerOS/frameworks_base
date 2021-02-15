@@ -22,6 +22,30 @@
       },
       "revId": "f83d22b77d9a86c4bc01145d9bdd5614043e7666",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "013c9fb3_348a5cb2",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 5475,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-15T00:58:51Z",
+      "side": 0,
+      "message": "I removed it for testability reasons.\n\nThe BroadcastInterceptingContext class used by ConnectivityServiceTest can only deliver a given broadcast to one thread at a time, and it ignores all the Handlers passed in to registerReceiver.\n\nBut the ACTION_USER_ADDED broadcast needs to be processed both by CS (on its handler thread) and VpnManagerService (on its handler thread). So the test must choose which thread to post the broadcast to. I chose to post it to the VMS handler since it\u0027s the more complex one, and since ConnectivityServiceTest doesn\u0027t do much with this broadcast.\n\nI\u0027ve uploaded aosp/1589251 to fix the the limitation in BroadcastInterceptingContext, but it may not be easy to get that in, since there may be lots of tests that rely on its current behaviour, and fixing those tests might involve changing a variety of different branches.\n\nAdded a TODO to aosp/1585566 to put it back.",
+      "parentUuid": "a6cd9ef1_201159ea",
+      "range": {
+        "startLine": 5475,
+        "startChar": 12,
+        "endLine": 5475,
+        "endChar": 52
+      },
+      "revId": "f83d22b77d9a86c4bc01145d9bdd5614043e7666",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
