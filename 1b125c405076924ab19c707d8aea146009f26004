@@ -305,6 +305,30 @@
       },
       "revId": "1b125c405076924ab19c707d8aea146009f26004",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "029c2f04_7c9b2d07",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-15T01:53:40Z",
+      "side": 1,
+      "message": "Since they are already all final, updated to make all fields visible.\n\nDone",
+      "parentUuid": "15d5b542_28bc7eb4",
+      "range": {
+        "startLine": 705,
+        "startChar": 0,
+        "endLine": 705,
+        "endChar": 59
+      },
+      "revId": "1b125c405076924ab19c707d8aea146009f26004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

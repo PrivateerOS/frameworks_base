@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b991b072_e78ca3eb",
+        "filename": "core/java/android/net/vcn/IVcnStatusCallback.aidl",
+        "patchSetId": 21
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-15T01:53:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "34825834_4694cd6f",
+      "range": {
+        "startLine": 21,
+        "startChar": 22,
+        "endLine": 21,
+        "endChar": 23
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7361c3bc_7082156b",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-02-13T01:16:13Z",
       "side": 1,
       "message": "May I ask why we\u0027re caching these here? Generally speaking, I don\u0027t think we need to do that. Binder magic will hold the reference alive cross-process even if the user doesn\u0027t. :-)",
+      "range": {
+        "startLine": 79,
+        "startChar": 12,
+        "endLine": 79,
+        "endChar": 39
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab5fdde9_26d95868",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-15T01:53:40Z",
+      "side": 1,
+      "message": "Binder magic will keep the reference alive but afaik we can\u0027t enforce the \"only register CBs once\" without this. Also, I\u0027m not sure how unregistering would work if we don\u0027t have a way to connect the user CB to its binder\n\nThoughts?",
+      "parentUuid": "7361c3bc_7082156b",
       "range": {
         "startLine": 79,
         "startChar": 12,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a93f774c_3d5c5040",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-15T01:53:40Z",
+      "side": 1,
+      "message": "onGatewayConnectionError() is added in aosp/1582713\n\nLeaving as-is unless you think they should be separate listeners",
+      "parentUuid": "9ce6241e_4a30e7a6",
+      "range": {
+        "startLine": 299,
+        "startChar": 30,
+        "endLine": 299,
+        "endChar": 39
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "973c7061_d9d2e52d",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a00b935a_0d55b1e5",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-15T01:53:40Z",
+      "side": 1,
+      "message": "Updated all naming required for the API + VcnManagementService here. Created aosp/1587700 to address all other \u0027safemode\u0027 naming updates so this CL would stay reasonably sized.\n\nDone",
+      "parentUuid": "973c7061_d9d2e52d",
+      "range": {
+        "startLine": 301,
+        "startChar": 91,
+        "endLine": 301,
+        "endChar": 99
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "71e5c1fa_ec9386d7",
@@ -106,6 +202,30 @@
       "writtenOn": "2021-02-13T01:16:13Z",
       "side": 1,
       "message": "nit, consider ISE for this.",
+      "range": {
+        "startLine": 327,
+        "startChar": 15,
+        "endLine": 327,
+        "endChar": 39
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e1e7c4f_06d7cd1b",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 327,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-15T01:53:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "71e5c1fa_ec9386d7",
       "range": {
         "startLine": 327,
         "startChar": 15,
@@ -141,6 +261,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6c0038f3_451d41f9",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-15T01:53:40Z",
+      "side": 1,
+      "message": "This was intended to be a tradeoff for simplicity as it does not seem that mLock will be highly contested. There is also a precedence for using mLock on registered binder CBs (see mRegisteredPolicyListeners).\n\nDo we want to change both locking approaches to only lock on the data structure?",
+      "parentUuid": "fbe29e95_4dd835c1",
+      "range": {
+        "startLine": 178,
+        "startChar": 16,
+        "endLine": 178,
+        "endChar": 21
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5e74e403_077e5cff",
         "filename": "services/core/java/com/android/server/VcnManagementService.java",
         "patchSetId": 21
@@ -152,6 +296,30 @@
       "writtenOn": "2021-02-13T01:16:13Z",
       "side": 1,
       "message": "This seems not to be used here...",
+      "range": {
+        "startLine": 327,
+        "startChar": 8,
+        "endLine": 327,
+        "endChar": 34
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef46d4e8_38f09e7e",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 327,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-15T01:53:40Z",
+      "side": 1,
+      "message": "Used in the next CL - moved there\n\nDone",
+      "parentUuid": "5e74e403_077e5cff",
       "range": {
         "startLine": 327,
         "startChar": 8,
@@ -185,6 +353,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d48c2bd_99038254",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-15T01:53:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "97e47aa8_1faf97e1",
+      "range": {
+        "startLine": 744,
+        "startChar": 45,
+        "endLine": 744,
+        "endChar": 81
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8ce55e19_e937a784",
@@ -198,6 +390,30 @@
       "writtenOn": "2021-02-13T01:16:13Z",
       "side": 1,
       "message": "technically I don\u0027t think this needs to be synchronized.\n\nI think there\u0027s a very subtle bug though that occurs if a call to unregister() occurs before the register() call has called linkToDeath(). I actually don\u0027t remember what happens if you unlink something that\u0027s not linked. There are at least 2 easy solutions though.",
+      "range": {
+        "startLine": 771,
+        "startChar": 14,
+        "endLine": 771,
+        "endChar": 15
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71bfaf32_839e51fa",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-15T01:53:40Z",
+      "side": 1,
+      "message": "After thinking about this more, linkToDeath() can be attempted before the synchronized block. If this fails, simply exit as the cb hasn\u0027t been added to mRegisteredStatusCallbacks yet. I\u0027m not sure what the right approach is to make sure VcnManager also unregisters it though - should we throw something instead of exiting (and unregister in the \u0027rethrowFromSystemServer\u0027 block?\n\nAlternatively, we can also do everything in the synchronized block. This would mean that the registration (or failure) occurs atomically\n\nFor clarify, IBinder#unlinkToDeath documentation says that it throws if the Binder was never registered\nhttp://cs/android/frameworks/base/core/java/android/os/IBinder.java?l\u003d358\u0026rcl\u003da40ca15a2574d2f5a95a4abcbc2b1976d82bfd2d",
+      "parentUuid": "8ce55e19_e937a784",
       "range": {
         "startLine": 771,
         "startChar": 14,
