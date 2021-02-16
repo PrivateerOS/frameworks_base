@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e270da7_6a4fd4e2",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4989,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-16T07:19:45Z",
+      "side": 1,
+      "message": "Also return ?",
+      "range": {
+        "startLine": 4989,
+        "startChar": 12,
+        "endLine": 4989,
+        "endChar": 13
+      },
+      "revId": "9918c67c38a3fc31b332292de023a7c040457f28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
