@@ -97,6 +97,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0075f943_96f0874e",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-16T18:23:14Z",
+      "side": 1,
+      "message": "I think this is the reason to make the callbacks an abstract base class. The pattern then becomes \"stash the ICallback in the user\u0027s callback\".\n\nI don\u0027t know about any kind of long-term implications of one versus the other. I have seen the abstract base pattern used quite often, but there could be some benefits to using an interface that I am missing. Think about it and lmk?",
+      "parentUuid": "ab5fdde9_26d95868",
+      "range": {
+        "startLine": 79,
+        "startChar": 12,
+        "endLine": 79,
+        "endChar": 39
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9ce6241e_4a30e7a6",
         "filename": "core/java/android/net/vcn/VcnManager.java",
         "patchSetId": 21
@@ -132,6 +156,30 @@
       "side": 1,
       "message": "onGatewayConnectionError() is added in aosp/1582713\n\nLeaving as-is unless you think they should be separate listeners",
       "parentUuid": "9ce6241e_4a30e7a6",
+      "range": {
+        "startLine": 299,
+        "startChar": 30,
+        "endLine": 299,
+        "endChar": 39
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "83a52f14_20a7470d",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-16T18:23:14Z",
+      "side": 1,
+      "message": "sg.",
+      "parentUuid": "a93f774c_3d5c5040",
       "range": {
         "startLine": 299,
         "startChar": 30,
@@ -285,6 +333,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d8598f2e_79eb0353",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-16T18:23:14Z",
+      "side": 1,
+      "message": "meh. Simple is good.",
+      "parentUuid": "6c0038f3_451d41f9",
+      "range": {
+        "startLine": 178,
+        "startChar": 16,
+        "endLine": 178,
+        "endChar": 21
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5e74e403_077e5cff",
         "filename": "services/core/java/com/android/server/VcnManagementService.java",
         "patchSetId": 21
@@ -414,6 +486,30 @@
       "side": 1,
       "message": "After thinking about this more, linkToDeath() can be attempted before the synchronized block. If this fails, simply exit as the cb hasn\u0027t been added to mRegisteredStatusCallbacks yet. I\u0027m not sure what the right approach is to make sure VcnManager also unregisters it though - should we throw something instead of exiting (and unregister in the \u0027rethrowFromSystemServer\u0027 block?\n\nAlternatively, we can also do everything in the synchronized block. This would mean that the registration (or failure) occurs atomically\n\nFor clarify, IBinder#unlinkToDeath documentation says that it throws if the Binder was never registered\nhttp://cs/android/frameworks/base/core/java/android/os/IBinder.java?l\u003d358\u0026rcl\u003da40ca15a2574d2f5a95a4abcbc2b1976d82bfd2d",
       "parentUuid": "8ce55e19_e937a784",
+      "range": {
+        "startLine": 771,
+        "startChar": 14,
+        "endLine": 771,
+        "endChar": 15
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7dbc3c5_1e8133a5",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-16T18:23:14Z",
+      "side": 1,
+      "message": "Ok, so unlink() throwing is definitely a problem. I don\u0027t have a preference on whether to cleverly scope the lock (and reorder) or whether to just synchronize and make the whole operation atomic. Choose the one that is safe and simple. I don\u0027t think performance is a big concern here: safety and readability are.",
+      "parentUuid": "71bfaf32_839e51fa",
       "range": {
         "startLine": 771,
         "startChar": 14,
