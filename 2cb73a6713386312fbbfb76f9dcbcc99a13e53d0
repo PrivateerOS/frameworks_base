@@ -87,6 +87,24 @@
       "parentUuid": "53ce00b3_71e815a2",
       "revId": "2cb73a6713386312fbbfb76f9dcbcc99a13e53d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "093eb753_744fc336",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1022261
+      },
+      "writtenOn": "2021-02-16T16:58:56Z",
+      "side": 1,
+      "message": "Also to add here, whoever takes owners on the code should also take owners on the tests.\n\nIt doesn\u0027t make sense for me to be the owner of the tests and someone else to own the code.\n\nhttps://source.corp.google.com/aosp-android10/cts/tests/tests/speech/OWNERS",
+      "parentUuid": "016dce3a_a7ffa799",
+      "revId": "2cb73a6713386312fbbfb76f9dcbcc99a13e53d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
