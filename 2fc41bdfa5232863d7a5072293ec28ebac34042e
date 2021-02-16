@@ -119,6 +119,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "957623cb_6b9635af",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-16T22:44:06Z",
+      "side": 1,
+      "message": "Updated to make the Binder a private field inside the abstract callback class. However, the API linter requires that register() take an Executor, so the field must be set in register and can\u0027t be final.\n\nAlternatively, we can keep the current approach (used for VcnUnderlyingNetworkPolicyListeners and also ConnectivityDiagnosticsCallbacks)\n\nFor context, it looks like the API Council prefers Interfaces for stateless (from an API perspective) callbacks but it is not a hard requirement.\n\nhttps://g3doc.corp.google.com/company/teams/android-api-council/guidelines/index.md?cl\u003dhead#classes-interfaces",
+      "parentUuid": "0075f943_96f0874e",
+      "range": {
+        "startLine": 79,
+        "startChar": 12,
+        "endLine": 79,
+        "endChar": 39
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9ce6241e_4a30e7a6",
@@ -345,6 +369,30 @@
       "side": 1,
       "message": "meh. Simple is good.",
       "parentUuid": "6c0038f3_451d41f9",
+      "range": {
+        "startLine": 178,
+        "startChar": 16,
+        "endLine": 178,
+        "endChar": 21
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5de91eb4_5895ef99",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-16T22:44:06Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d8598f2e_79eb0353",
       "range": {
         "startLine": 178,
         "startChar": 16,
