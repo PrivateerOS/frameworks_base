@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e301d3e3_dcf5f843",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 33
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-17T05:43:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f1407233_2bfbbbd8",
+      "range": {
+        "startLine": 322,
+        "startChar": 80,
+        "endLine": 322,
+        "endChar": 84
+      },
+      "revId": "44a5cfe18d66506df220d770726d3c0fae837aa0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4c70833a_f6c2484f",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-02-17T04:32:48Z",
       "side": 1,
       "message": "Binder.withCleanCallingIdentity()",
+      "range": {
+        "startLine": 383,
+        "startChar": 12,
+        "endLine": 383,
+        "endChar": 21
+      },
+      "revId": "44a5cfe18d66506df220d770726d3c0fae837aa0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3b456bc_3ca6d735",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 33
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-17T05:43:50Z",
+      "side": 1,
+      "message": "Thought I fixed these. My bad.\n\nDone",
+      "parentUuid": "4c70833a_f6c2484f",
       "range": {
         "startLine": 383,
         "startChar": 12,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c34a7bb_906db145",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 33
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-17T05:43:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e2993c9_1f58efff",
+      "range": {
+        "startLine": 404,
+        "startChar": 12,
+        "endLine": 404,
+        "endChar": 21
+      },
+      "revId": "44a5cfe18d66506df220d770726d3c0fae837aa0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "74b8e908_a54e90f3",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-02-17T04:32:48Z",
       "side": 1,
       "message": "just FYI, while this is clean (please don\u0027t rush to change it), you can use either the older pattern of doing:\n\nfinal long identity \u003d Binder.clearCallingIdentity();\ntry {\n....\n} finally {\nBinder.resotreCallingIdentity(identity);\n}\n\nor... just put everything inside the capturing lambda. These can both save you writing an additional method.",
+      "range": {
+        "startLine": 732,
+        "startChar": 17,
+        "endLine": 732,
+        "endChar": 48
+      },
+      "revId": "44a5cfe18d66506df220d770726d3c0fae837aa0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74df4bf1_21af5b13",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 33
+      },
+      "lineNbr": 732,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-17T05:43:50Z",
+      "side": 1,
+      "message": "used this approach since the checkPackage() call can\u0027t be inside it (afaik anyways).\n\nMoved to suggested try { } finally { } approach.\n\ndone.",
+      "parentUuid": "74b8e908_a54e90f3",
       "range": {
         "startLine": 732,
         "startChar": 17,
