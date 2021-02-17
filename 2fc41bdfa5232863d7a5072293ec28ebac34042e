@@ -167,6 +167,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ea30fbcc_6e844e3d",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-17T03:27:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5d045aff_ab0449df",
+      "range": {
+        "startLine": 79,
+        "startChar": 12,
+        "endLine": 79,
+        "endChar": 39
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9ce6241e_4a30e7a6",
@@ -582,6 +606,30 @@
       "side": 1,
       "message": "Ok, so unlink() throwing is definitely a problem. I don\u0027t have a preference on whether to cleverly scope the lock (and reorder) or whether to just synchronize and make the whole operation atomic. Choose the one that is safe and simple. I don\u0027t think performance is a big concern here: safety and readability are.",
       "parentUuid": "71bfaf32_839e51fa",
+      "range": {
+        "startLine": 771,
+        "startChar": 14,
+        "endLine": 771,
+        "endChar": 15
+      },
+      "revId": "2fc41bdfa5232863d7a5072293ec28ebac34042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "58ac4238_5236358b",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-17T03:27:28Z",
+      "side": 1,
+      "message": "Updated to scope the lock + reorder.\n\nDone",
+      "parentUuid": "f7dbc3c5_1e8133a5",
       "range": {
         "startLine": 771,
         "startChar": 14,
