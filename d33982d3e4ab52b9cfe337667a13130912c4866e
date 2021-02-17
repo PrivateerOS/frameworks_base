@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "079e4d43_9142d151",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-02-17T18:05:54Z",
+      "side": 1,
+      "message": "Does anyone have a preference on keeping the logging statement or not?",
+      "revId": "d33982d3e4ab52b9cfe337667a13130912c4866e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
