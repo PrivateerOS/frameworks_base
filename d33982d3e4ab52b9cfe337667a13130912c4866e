@@ -16,6 +16,24 @@
       "message": "Does anyone have a preference on keeping the logging statement or not?",
       "revId": "d33982d3e4ab52b9cfe337667a13130912c4866e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a87005f_62a56ceb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-02-17T18:08:42Z",
+      "side": 1,
+      "message": "Silly question.  The stack cookie is supposed to be a secret.  Now, being able to read the log and build an exploit off of it would be impressive in its own right, but we probably shouldn\u0027t leave the opportunity for such a thing in the code.",
+      "parentUuid": "079e4d43_9142d151",
+      "revId": "d33982d3e4ab52b9cfe337667a13130912c4866e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
