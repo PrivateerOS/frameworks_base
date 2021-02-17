@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f80acbb3_04f29701",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-17T01:32:17Z",
+      "side": 1,
+      "message": "if you get a RemoteException is it safe to assume that the callback is unregistered?",
+      "range": {
+        "startLine": 354,
+        "startChar": 17,
+        "endLine": 354,
+        "endChar": 32
+      },
+      "revId": "76967fdf0ec9e1352e834a628ee394ebad495aee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d13c1937_23686d01",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-17T01:32:17Z",
+      "side": 1,
+      "message": "Binder.withCleanCallingIdentity() ?",
+      "range": {
+        "startLine": 399,
+        "startChar": 12,
+        "endLine": 399,
+        "endChar": 21
+      },
+      "revId": "76967fdf0ec9e1352e834a628ee394ebad495aee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bece978e_783334e7",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-17T01:32:17Z",
+      "side": 1,
+      "message": "I just realized that for all methods that have a public-facing API, we should use binder.clearCallingIdentity() before we do any \"work\" inside the binder. It\u0027s much better long-term.\n\nPlease don\u0027t do it in this CL, but please file a bug for someone to scrub ALL methods in VcnManagementService that have public API to do this.",
+      "revId": "76967fdf0ec9e1352e834a628ee394ebad495aee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8294e63d_04c29a16",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 765,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-17T01:32:17Z",
+      "side": 1,
+      "message": "Ok, so I think it might be overkill to have VcnManagementService pass its own callback into the Vcn instances. Since this isn\u0027t being done in a thread-ordered / async way... They can actually just use knowledge of VcnManagementService to call a method directly. I think what\u0027s here is fine, but it might be a more-complex-than-needed solution for something internal to VCN and VcnManagementService.\n\nIf you want to get more mileage out of a solution like this, you can have the VcnManagementService implement an interface that provides a strong guarantee of what methods would be availableo to VCN objects... that would avoid leaking the entirety of VcnManagementService (again, technically not needed), but it does provide some nice abstraction... perhaps other shapes can be discussed post-IC.\n\nFor now, please file a bug to make this simpler (and perhaps more generalizable), but this code isn\u0027t hurting anything.",
+      "range": {
+        "startLine": 765,
+        "startChar": 21,
+        "endLine": 765,
+        "endChar": 40
+      },
+      "revId": "76967fdf0ec9e1352e834a628ee394ebad495aee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
