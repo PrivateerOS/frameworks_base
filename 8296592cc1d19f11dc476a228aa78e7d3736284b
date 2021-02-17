@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "29039c81_b386d997",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-02-17T23:35:14Z",
+      "side": 1,
+      "message": "For some reason, when I rebased, it created a new version of this particular CL and the old one says \"not current\" in the previous dependency chain.",
+      "revId": "8296592cc1d19f11dc476a228aa78e7d3736284b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
