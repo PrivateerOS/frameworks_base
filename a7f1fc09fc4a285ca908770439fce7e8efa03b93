@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008209845",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1587778?revision\u003d17",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "104532d3_d2a905e0",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 974,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-02-17T04:16:46Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 974,
+        "startChar": 0,
+        "endLine": 974,
+        "endChar": 117
+      },
+      "revId": "a7f1fc09fc4a285ca908770439fce7e8efa03b93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
