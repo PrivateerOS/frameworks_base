@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff0ffbd2_b3a0e499",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2021-02-17T18:59:58Z",
+      "side": 1,
+      "message": "This will affect aosp/1540230, but it\u0027s probably good to submit this first.",
+      "revId": "b57d5ce3ad501f0102119bf21a6ee22f3afd320b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
