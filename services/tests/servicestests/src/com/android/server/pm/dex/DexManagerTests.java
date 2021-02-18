@@ -696,7 +696,7 @@ public class DexManagerTests {
                     ? classLoaderContexts[i] : PackageDexUsage.UNSUPPORTED_CLASS_LOADER_CONTEXT);
         }
         mDexManager.notifyDexLoadInternal(testData.mPackageInfo.applicationInfo, dexPathMapping,
-                testData.mLoaderIsa, loaderUserId);
+                testData.mLoaderIsa, loaderUserId, /*loaderIsIsolatedProcess=*/ false);
     }
 
     private String[] computeClassLoaderContexts(List<String> classLoaders,
