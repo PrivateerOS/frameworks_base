@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e2c9af89_986cb540",
+        "filename": "core/java/android/net/NetworkStack.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-18T03:51:12Z",
+      "side": 1,
+      "message": "Nit: Also add @Deprecated to the method, and @deprecated in the javadoc so that people using an IDE see that they shouldn\u0027t be using this one.",
+      "range": {
+        "startLine": 79,
+        "startChar": 13,
+        "endLine": 79,
+        "endChar": 31
+      },
+      "revId": "2e17e677be6225ee7dc0fc489fbd77eee5c60e28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49662acd_41165446",
+        "filename": "core/java/android/net/NetworkStack.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-18T03:51:12Z",
+      "side": 1,
+      "message": "Since you\u0027re adding the test to PermissionUtils tests, how about removing testCheckNetworkStackPermission from NetworkStackTest ?\nThis is not an API so it\u0027s fine if the test is not in CTS.",
+      "range": {
+        "startLine": 96,
+        "startChar": 23,
+        "endLine": 96,
+        "endChar": 52
+      },
+      "revId": "2e17e677be6225ee7dc0fc489fbd77eee5c60e28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
