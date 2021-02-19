@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "25e170f4_23aa040f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-19T07:49:13Z",
+      "side": 1,
+      "message": "The failures are all in FrameworksServicesTests, in particular OOM errors due to b/180636644. This is a test-only change that does not affect FrameworksServicesTests, so the failures are unrelated.",
+      "revId": "fd490bff4533f32cf10f884476ee14e2bb61d654",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
