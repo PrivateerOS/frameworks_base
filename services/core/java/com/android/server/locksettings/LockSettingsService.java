@@ -91,6 +91,7 @@ import android.provider.Settings.Secure;
 import android.provider.Settings.SettingNotFoundException;
 import android.security.Authorization;
 import android.security.KeyStore;
+import android.security.KeyStore2;
 import android.security.keystore.AndroidKeyStoreProvider;
 import android.security.keystore.KeyProperties;
 import android.security.keystore.KeyProtection;
@@ -489,8 +490,8 @@ public class LockSettingsService extends ILockSettings.Stub {
             return KeyStore.getInstance();
         }
 
-        public RecoverableKeyStoreManager getRecoverableKeyStoreManager(KeyStore keyStore) {
-            return RecoverableKeyStoreManager.getInstance(mContext, keyStore);
+        public RecoverableKeyStoreManager getRecoverableKeyStoreManager(KeyStore2 keyStore2) {
+            return RecoverableKeyStoreManager.getInstance(mContext, keyStore2);
         }
 
         public IStorageManager getStorageManager() {
@@ -571,7 +572,8 @@ public class LockSettingsService extends ILockSettings.Stub {
         mInjector = injector;
         mContext = injector.getContext();
         mKeyStore = injector.getKeyStore();
-        mRecoverableKeyStoreManager = injector.getRecoverableKeyStoreManager(mKeyStore);
+        KeyStore2 keyStore2 = KeyStore2.getInstance();
+        mRecoverableKeyStoreManager = injector.getRecoverableKeyStoreManager(keyStore2);
         mHandler = injector.getHandler(injector.getServiceThread());
         mStrongAuth = injector.getStrongAuth();
         mActivityManager = injector.getActivityManager();

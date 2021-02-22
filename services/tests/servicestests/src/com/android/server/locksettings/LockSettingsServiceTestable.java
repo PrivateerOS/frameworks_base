@@ -30,6 +30,7 @@ import android.os.RemoteException;
 import android.os.UserManagerInternal;
 import android.os.storage.IStorageManager;
 import android.security.KeyStore;
+import android.security.KeyStore2;
 import android.security.keystore.KeyPermanentlyInvalidatedException;
 
 import com.android.internal.widget.LockscreenCredential;
@@ -150,7 +151,7 @@ public class LockSettingsServiceTestable extends LockSettingsService {
         }
 
         @Override
-        public RecoverableKeyStoreManager getRecoverableKeyStoreManager(KeyStore keyStore) {
+        public RecoverableKeyStoreManager getRecoverableKeyStoreManager(KeyStore2 keyStore2) {
             return mRecoverableKeyStoreManager;
         }
 
