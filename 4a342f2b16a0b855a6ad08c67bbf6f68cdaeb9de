@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9359d703_ae7dc27a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-22T15:16:58Z",
+      "side": 1,
+      "message": "LGTM except this should be module-lib API not system API.\n\nAlso I don\u0027t think we should be changing the code to use Builder objects in this CL. I\u0027m not sure we should do it at all actually, but if we do, it should be in its own CL\n",
+      "revId": "4a342f2b16a0b855a6ad08c67bbf6f68cdaeb9de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9271477c_1f84f9b8",
+        "filename": "packages/Connectivity/framework/src/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1466,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-22T15:16:58Z",
+      "side": 1,
+      "message": "Is there a @RequiresPermission that makes sense here? NETWORK_SETTINGS, perhaps? ConnectivityService will redact the UIDs if the app doesn\u0027t have NETWORK_SETTINGS, right?",
+      "range": {
+        "startLine": 1466,
+        "startChar": 5,
+        "endLine": 1466,
+        "endChar": 7
+      },
+      "revId": "4a342f2b16a0b855a6ad08c67bbf6f68cdaeb9de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fd03ce6_22cd2d6d",
+        "filename": "packages/Connectivity/framework/src/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1467,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-22T15:16:58Z",
+      "side": 1,
+      "message": "Why system API instead of module-lib API?",
+      "range": {
+        "startLine": 1467,
+        "startChar": 4,
+        "endLine": 1467,
+        "endChar": 14
+      },
+      "revId": "4a342f2b16a0b855a6ad08c67bbf6f68cdaeb9de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21bee100_dcea786a",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-22T15:16:58Z",
+      "side": 1,
+      "message": "Have you checked that creating a NC with a Builder and creating it with the constructor add the same default capabilities?",
+      "range": {
+        "startLine": 443,
+        "startChar": 31,
+        "endLine": 443,
+        "endChar": 64
+      },
+      "revId": "4a342f2b16a0b855a6ad08c67bbf6f68cdaeb9de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e16aa01b_b709bd69",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-22T15:16:58Z",
+      "side": 1,
+      "message": "Why allocate a new objects to make a defensive copy here? Can\u0027t you just use .setUids() and setTransportInfo on the existing NC object?",
+      "range": {
+        "startLine": 507,
+        "startChar": 0,
+        "endLine": 509,
+        "endChar": 90
+      },
+      "revId": "4a342f2b16a0b855a6ad08c67bbf6f68cdaeb9de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
