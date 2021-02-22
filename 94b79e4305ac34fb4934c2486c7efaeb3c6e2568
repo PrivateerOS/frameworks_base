@@ -16,6 +16,24 @@
       "message": "Please make sure there is test coverage – as it is I fear this doesn\u0027t work because the service might not be accessible outside of the system server.",
       "revId": "94b79e4305ac34fb4934c2486c7efaeb3c6e2568",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f9c7841_f353621d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2021-02-22T08:42:31Z",
+      "side": 1,
+      "message": "Yeah, you are right. This change doesn\u0027t work. I tried to call the method but CM couldn\u0027t get the NetworkWatchlistManager.\n\n02-22 16:36:05.700  5157  5833 E ConnectivityManager: Unable to get NetworkWatchlistManager",
+      "parentUuid": "2eed3f73_eb26d7d5",
+      "revId": "94b79e4305ac34fb4934c2486c7efaeb3c6e2568",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
