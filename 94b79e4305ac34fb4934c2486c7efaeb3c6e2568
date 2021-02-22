@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2eed3f73_eb26d7d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-22T03:20:52Z",
+      "side": 1,
+      "message": "Please make sure there is test coverage – as it is I fear this doesn\u0027t work because the service might not be accessible outside of the system server.",
+      "revId": "94b79e4305ac34fb4934c2486c7efaeb3c6e2568",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
