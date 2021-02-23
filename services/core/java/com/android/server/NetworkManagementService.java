@@ -977,7 +977,7 @@ public class NetworkManagementService extends INetworkManagementService.Stub {
     public void setDnsForwarders(Network network, String[] dns) {
         NetworkStack.checkNetworkStackPermission(mContext);
 
-        int netId = (network != null) ? network.netId : ConnectivityManager.NETID_UNSET;
+        int netId = (network != null) ? network.getNetId() : ConnectivityManager.NETID_UNSET;
 
         try {
             mNetdService.tetherDnsSet(netId, dns);
