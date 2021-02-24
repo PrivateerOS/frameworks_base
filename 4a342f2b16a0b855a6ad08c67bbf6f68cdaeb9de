@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "800d72a9_010feca2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-02-24T06:43:01Z",
+      "side": 1,
+      "message": "I separate the change to use Builder in aosp/1605095.",
+      "parentUuid": "9359d703_ae7dc27a",
+      "revId": "4a342f2b16a0b855a6ad08c67bbf6f68cdaeb9de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9271477c_1f84f9b8",
@@ -31,6 +49,30 @@
       "writtenOn": "2021-02-22T15:16:58Z",
       "side": 1,
       "message": "Is there a @RequiresPermission that makes sense here? NETWORK_SETTINGS, perhaps? ConnectivityService will redact the UIDs if the app doesn\u0027t have NETWORK_SETTINGS, right?",
+      "range": {
+        "startLine": 1466,
+        "startChar": 5,
+        "endLine": 1466,
+        "endChar": 7
+      },
+      "revId": "4a342f2b16a0b855a6ad08c67bbf6f68cdaeb9de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "08552e10_e3147027",
+        "filename": "packages/Connectivity/framework/src/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1466,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-02-24T06:43:01Z",
+      "side": 1,
+      "message": "Yes, it should. NETWORK_SETTINGS makes sense here",
+      "parentUuid": "9271477c_1f84f9b8",
       "range": {
         "startLine": 1466,
         "startChar": 5,
@@ -64,6 +106,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a06e21e_612d4a5e",
+        "filename": "packages/Connectivity/framework/src/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1467,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-02-24T06:43:01Z",
+      "side": 1,
+      "message": "Update to module-lib API.",
+      "parentUuid": "1fd03ce6_22cd2d6d",
+      "range": {
+        "startLine": 1467,
+        "startChar": 4,
+        "endLine": 1467,
+        "endChar": 14
+      },
+      "revId": "4a342f2b16a0b855a6ad08c67bbf6f68cdaeb9de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "21bee100_dcea786a",
@@ -87,6 +153,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "22017d9e_3f04251f",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-02-24T06:43:01Z",
+      "side": 1,
+      "message": "Yes, new NetworkCapabilities.Builder() will just do new NetworkCapabilities().",
+      "parentUuid": "21bee100_dcea786a",
+      "range": {
+        "startLine": 443,
+        "startChar": 31,
+        "endLine": 443,
+        "endChar": 64
+      },
+      "revId": "4a342f2b16a0b855a6ad08c67bbf6f68cdaeb9de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e16aa01b_b709bd69",
@@ -100,6 +190,30 @@
       "writtenOn": "2021-02-22T15:16:58Z",
       "side": 1,
       "message": "Why allocate a new objects to make a defensive copy here? Can\u0027t you just use .setUids() and setTransportInfo on the existing NC object?",
+      "range": {
+        "startLine": 507,
+        "startChar": 0,
+        "endLine": 509,
+        "endChar": 90
+      },
+      "revId": "4a342f2b16a0b855a6ad08c67bbf6f68cdaeb9de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0eb0b17_ffdad617",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-02-24T06:43:01Z",
+      "side": 1,
+      "message": "NC.setUids and NC.setTransportInfo are both hidden APIs. VPN will not able to access it. I think we need to build new NC when we like to update it since we exposed Builder as a formal interface to update it. Does that make sense?",
+      "parentUuid": "e16aa01b_b709bd69",
       "range": {
         "startLine": 507,
         "startChar": 0,
