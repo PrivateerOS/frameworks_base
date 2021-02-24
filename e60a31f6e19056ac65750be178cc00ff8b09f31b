@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f46c903_f2240d31",
+        "filename": "packages/Connectivity/framework/src/android/net/NetworkCapabilities.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1464,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-24T17:05:04Z",
+      "side": 1,
+      "message": "Previously, nc could have a null set of UIDs or non-null, but empty, set of UIDs. In this CL, you\u0027re removing that distinction. It can only have an empty set of UIDs. Are you sure this is correct? For example, how do you know there are no callers that don\u0027t depend on the current behaviour, and will break if they see an empty set?",
+      "range": {
+        "startLine": 1464,
+        "startChar": 8,
+        "endLine": 1464,
+        "endChar": 51
+      },
+      "revId": "e60a31f6e19056ac65750be178cc00ff8b09f31b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
