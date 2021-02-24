@@ -16,6 +16,41 @@
       "message": "This code usually only applies to A2DP and Hearing aid devices which currently are not considered by the safe media volume logic. Do you have a cl to implement safe media volume for A2DP?\n",
       "revId": "834b5336d6c627ad47722a3eb56a4045d7f97de2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2d5d6b1_221edf4f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1422811
+      },
+      "writtenOn": "2021-02-24T08:57:38Z",
+      "side": 1,
+      "message": "yes ,i hope ad2p device can support safe media volume .i will submit a change to support a2dp device",
+      "revId": "834b5336d6c627ad47722a3eb56a4045d7f97de2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b93cb57_d9f8e3eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1422811
+      },
+      "writtenOn": "2021-02-24T08:57:38Z",
+      "side": 1,
+      "message": "yes ,i hope ad2p device can support safe media volume .i will submit a change to support a2dp device",
+      "parentUuid": "7eeeed91_3135a193",
+      "revId": "834b5336d6c627ad47722a3eb56a4045d7f97de2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
