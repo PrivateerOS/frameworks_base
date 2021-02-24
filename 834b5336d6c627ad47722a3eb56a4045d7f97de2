@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7eeeed91_3135a193",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2021-02-24T08:44:06Z",
+      "side": 1,
+      "message": "This code usually only applies to A2DP and Hearing aid devices which currently are not considered by the safe media volume logic. Do you have a cl to implement safe media volume for A2DP?\n",
+      "revId": "834b5336d6c627ad47722a3eb56a4045d7f97de2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
