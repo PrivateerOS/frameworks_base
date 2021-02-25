@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa9550ef_599bdcb4",
+        "filename": "packages/Connectivity/framework/src/android/net/NetworkCapabilities.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1459,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-25T15:05:08Z",
+      "side": 1,
+      "message": "This should say what null means. Something like:\n\nthe list of UIDs this network applies to. If {@code null}, then the network applies to all UIDs.",
+      "range": {
+        "startLine": 1459,
+        "startChar": 15,
+        "endLine": 1459,
+        "endChar": 55
+      },
+      "revId": "c0b24c39d3ad89b6e4731626402b1a0a22c0ea56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4876065f_34c71bdd",
+        "filename": "packages/Connectivity/framework/src/android/net/NetworkCapabilities.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2552,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-25T15:05:08Z",
+      "side": 1,
+      "message": ", or {@code null} if this network applies to all UIDs.",
+      "range": {
+        "startLine": 2552,
+        "startChar": 63,
+        "endLine": 2552,
+        "endChar": 64
+      },
+      "revId": "c0b24c39d3ad89b6e4731626402b1a0a22c0ea56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
