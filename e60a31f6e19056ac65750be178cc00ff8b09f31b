@@ -46,6 +46,30 @@
       },
       "revId": "e60a31f6e19056ac65750be178cc00ff8b09f31b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e651d68_6ebb8270",
+        "filename": "packages/Connectivity/framework/src/android/net/NetworkCapabilities.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1464,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-02-25T06:37:36Z",
+      "side": 1,
+      "message": "Update to @Nullable as discussion in the meeting.",
+      "parentUuid": "fda63bb5_6c2b8a09",
+      "range": {
+        "startLine": 1464,
+        "startChar": 8,
+        "endLine": 1464,
+        "endChar": 51
+      },
+      "revId": "e60a31f6e19056ac65750be178cc00ff8b09f31b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
