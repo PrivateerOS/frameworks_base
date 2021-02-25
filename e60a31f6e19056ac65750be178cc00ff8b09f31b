@@ -22,6 +22,30 @@
       },
       "revId": "e60a31f6e19056ac65750be178cc00ff8b09f31b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fda63bb5_6c2b8a09",
+        "filename": "packages/Connectivity/framework/src/android/net/NetworkCapabilities.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1464,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-02-25T01:25:22Z",
+      "side": 1,
+      "message": "The API rule prefer that the APIs that return a collection should be @NonNull. That\u0027s  why I changed it. \n\nPreviously, it not a API. Isn\u0027t the behavior guaranteed for non-formal APIs?",
+      "parentUuid": "5f46c903_f2240d31",
+      "range": {
+        "startLine": 1464,
+        "startChar": 8,
+        "endLine": 1464,
+        "endChar": 51
+      },
+      "revId": "e60a31f6e19056ac65750be178cc00ff8b09f31b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
