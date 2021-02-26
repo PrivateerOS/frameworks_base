@@ -39,6 +39,30 @@
       },
       "revId": "aee41a9ac9fd67e5a76adcf3d764423bfc9b6417",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5cf43fb_60c16e24",
+        "filename": "services/core/java/com/android/server/LocalManagerRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-02-26T18:13:24Z",
+      "side": 1,
+      "message": "The original CL was began in 2020 and then submitted in 2021.  This is a cherry-pick of that CL.  If we change this here it will be different than the version in internal/master.\n\nI\u0027m fine with using whichever date is appropriate, this just seems like a non-obvious situation.  Are we sure that 2021 is the correct choice?",
+      "parentUuid": "37602559_7b123663",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "aee41a9ac9fd67e5a76adcf3d764423bfc9b6417",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
