@@ -63,6 +63,30 @@
       },
       "revId": "aee41a9ac9fd67e5a76adcf3d764423bfc9b6417",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96f36989_7ff55df6",
+        "filename": "services/core/java/com/android/server/LocalManagerRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-02-26T23:26:40Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "b5cf43fb_60c16e24",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "aee41a9ac9fd67e5a76adcf3d764423bfc9b6417",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
