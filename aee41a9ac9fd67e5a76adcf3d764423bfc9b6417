@@ -16,6 +16,29 @@
       "message": "@Todd PTAL? It\u0027s a cherry-pick from goog/...",
       "revId": "aee41a9ac9fd67e5a76adcf3d764423bfc9b6417",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37602559_7b123663",
+        "filename": "services/core/java/com/android/server/LocalManagerRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2021-02-26T17:29:15Z",
+      "side": 1,
+      "message": "nit: 2021",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "aee41a9ac9fd67e5a76adcf3d764423bfc9b6417",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
