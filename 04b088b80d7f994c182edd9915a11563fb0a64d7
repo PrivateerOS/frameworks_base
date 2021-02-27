@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1464638f_b036bf3f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-27T01:26:36Z",
+      "side": 1,
+      "message": "This commit handles ConfigRequest in a different way from the way we did in IPsec module.",
+      "revId": "04b088b80d7f994c182edd9915a11563fb0a64d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
