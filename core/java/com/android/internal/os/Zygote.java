@@ -331,6 +331,12 @@ public final class Zygote {
      * in the file descriptor table check.
      * @param startChildZygote if true, the new child process will itself be a
      * new zygote process.
+     * @param madviseSizeVdex Size to control madvize WILLNEED on vdex file for the app being
+     * launched.
+     * @param madviseSizeOdex Size to control madvize WILLNEED on odex file for the app being
+     * launched.
+     * @param madviseSizeArt Size to control madvize WILLNEED on art file for the app being
+     * launched.
      * @param instructionSet null-ok the instruction set to use.
      * @param appDataDir null-ok the data directory of the app.
      * @param isTopApp true if the process is for top (high priority) application.
@@ -345,14 +351,18 @@ public final class Zygote {
      */
     static int forkAndSpecialize(int uid, int gid, int[] gids, int runtimeFlags,
             int[][] rlimits, int mountExternal, String seInfo, String niceName, int[] fdsToClose,
-            int[] fdsToIgnore, boolean startChildZygote, String instructionSet, String appDataDir,
+            int[] fdsToIgnore, boolean startChildZygote,
+            long madviseSizeVdex, long madviseSizeOdex, long madviseSizeArt,
+            String instructionSet, String appDataDir,
             boolean isTopApp, String[] pkgDataInfoList, String[] whitelistedDataInfoList,
             boolean bindMountAppDataDirs, boolean bindMountAppStorageDirs) {
         ZygoteHooks.preFork();
 
         int pid = nativeForkAndSpecialize(
                 uid, gid, gids, runtimeFlags, rlimits, mountExternal, seInfo, niceName, fdsToClose,
-                fdsToIgnore, startChildZygote, instructionSet, appDataDir, isTopApp,
+                fdsToIgnore, startChildZygote,
+                madviseSizeVdex, madviseSizeOdex, madviseSizeArt,
+                instructionSet, appDataDir, isTopApp,
                 pkgDataInfoList, whitelistedDataInfoList, bindMountAppDataDirs,
                 bindMountAppStorageDirs);
         if (pid == 0) {
@@ -374,8 +384,9 @@ public final class Zygote {
 
     private static native int nativeForkAndSpecialize(int uid, int gid, int[] gids,
             int runtimeFlags, int[][] rlimits, int mountExternal, String seInfo, String niceName,
-            int[] fdsToClose, int[] fdsToIgnore, boolean startChildZygote, String instructionSet,
-            String appDataDir, boolean isTopApp, String[] pkgDataInfoList,
+            int[] fdsToClose, int[] fdsToIgnore, boolean startChildZygote,
+            long madviseSizeVdex, long madviseSizeOdex, long madviseSizeArt,
+            String instructionSet, String appDataDir, boolean isTopApp, String[] pkgDataInfoList,
             String[] whitelistedDataInfoList, boolean bindMountAppDataDirs,
             boolean bindMountAppStorageDirs);
 
@@ -410,11 +421,15 @@ public final class Zygote {
      */
     private static void specializeAppProcess(int uid, int gid, int[] gids, int runtimeFlags,
             int[][] rlimits, int mountExternal, String seInfo, String niceName,
-            boolean startChildZygote, String instructionSet, String appDataDir, boolean isTopApp,
+            boolean startChildZygote, long mMadviseSizeVdex,
+            long mMadviseSizeOdex, long mMadviseSizeArt,
+            String instructionSet, String appDataDir, boolean isTopApp,
             String[] pkgDataInfoList, String[] whitelistedDataInfoList,
             boolean bindMountAppDataDirs, boolean bindMountAppStorageDirs) {
         nativeSpecializeAppProcess(uid, gid, gids, runtimeFlags, rlimits, mountExternal, seInfo,
-                niceName, startChildZygote, instructionSet, appDataDir, isTopApp,
+                niceName, startChildZygote,
+                mMadviseSizeVdex, mMadviseSizeOdex, mMadviseSizeArt,
+                instructionSet, appDataDir, isTopApp,
                 pkgDataInfoList, whitelistedDataInfoList,
                 bindMountAppDataDirs, bindMountAppStorageDirs);
 
@@ -439,7 +454,9 @@ public final class Zygote {
 
     private static native void nativeSpecializeAppProcess(int uid, int gid, int[] gids,
             int runtimeFlags, int[][] rlimits, int mountExternal, String seInfo, String niceName,
-            boolean startChildZygote, String instructionSet, String appDataDir, boolean isTopApp,
+            boolean startChildZygote, long mMadviseSizeVdex,
+            long mMadviseSizeOdex, long mMadviseSizeArt,
+            String instructionSet, String appDataDir, boolean isTopApp,
             String[] pkgDataInfoList, String[] whitelistedDataInfoList,
             boolean bindMountAppDataDirs, boolean bindMountAppStorageDirs);
 
@@ -818,6 +835,7 @@ public final class Zygote {
             specializeAppProcess(args.mUid, args.mGid, args.mGids,
                                  args.mRuntimeFlags, rlimits, args.mMountExternal,
                                  args.mSeInfo, args.mNiceName, args.mStartChildZygote,
+                                 args.mMadviseSizeVdex, args.mMadviseSizeOdex, args.mMadviseSizeArt,
                                  args.mInstructionSet, args.mAppDataDir, args.mIsTopApp,
                                  args.mPkgDataInfoList, args.mWhitelistedDataInfoList,
                                  args.mBindMountAppDataDirs, args.mBindMountAppStorageDirs);
@@ -1077,8 +1095,11 @@ public final class Zygote {
     // This function is called from native code in com_android_internal_os_Zygote.cpp
     @SuppressWarnings("unused")
     private static void callPostForkChildHooks(int runtimeFlags, boolean isSystemServer,
-            boolean isZygote, String instructionSet) {
-        ZygoteHooks.postForkChild(runtimeFlags, isSystemServer, isZygote, instructionSet);
+            boolean isZygote, long madviseSizeVdex, long madviseSizeOdex,
+            long madviseSizeArt, String instructionSet) {
+        ZygoteHooks.postForkChild(runtimeFlags, isSystemServer, isZygote,
+                madviseSizeVdex, madviseSizeOdex, madviseSizeArt,
+                instructionSet);
     }
 
     /**

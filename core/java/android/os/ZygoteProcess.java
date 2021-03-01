@@ -783,6 +783,10 @@ public class ZygoteProcess {
             argsForZygote.add(sb.toString());
         }
 
+        argsForZygote.add("--madvise-size-vdex=" + fetchMadviseSizeVdexProp());
+        argsForZygote.add("--madvise-size-odex=" + fetchMadviseSizeOdexProp());
+        argsForZygote.add("--madvise-size-art=" + fetchMadviseSizeArtProp());
+
         argsForZygote.add(processClass);
 
         if (extraArgs != null) {
@@ -817,6 +821,18 @@ public class ZygoteProcess {
         }
 
         return valueChanged;
+    }
+
+    private String fetchMadviseSizeVdexProp() {
+        return SystemProperties.get("persist.runtime.madvise.vdexfile.value", "-1");
+    }
+
+    private String fetchMadviseSizeOdexProp() {
+        return SystemProperties.get("persist.runtime.madvise.odexfile.value", "-1");
+    }
+
+    private String fetchMadviseSizeArtProp() {
+        return SystemProperties.get("persist.runtime.madvise.artfile.value", "-1");
     }
 
     private boolean mIsFirstPropCheck = true;

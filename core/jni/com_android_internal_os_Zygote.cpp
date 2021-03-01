@@ -1542,7 +1542,9 @@ static void SpecializeCommon(JNIEnv* env, uid_t uid, gid_t gid, jintArray gids,
                              jlong permitted_capabilities, jlong effective_capabilities,
                              jint mount_external, jstring managed_se_info,
                              jstring managed_nice_name, bool is_system_server,
-                             bool is_child_zygote, jstring managed_instruction_set,
+                             bool is_child_zygote, jlong madvise_size_vdex,
+                             jlong madvise_size_odex, jlong madvise_size_art,
+                             jstring managed_instruction_set,
                              jstring managed_app_data_dir, bool is_top_app,
                              jobjectArray pkg_data_info_list,
                              jobjectArray whitelisted_data_info_list,
@@ -1763,7 +1765,9 @@ static void SpecializeCommon(JNIEnv* env, uid_t uid, gid_t gid, jintArray gids,
   }
 
   env->CallStaticVoidMethod(gZygoteClass, gCallPostForkChildHooks, runtime_flags,
-                            is_system_server, is_child_zygote, managed_instruction_set);
+                            is_system_server, is_child_zygote,
+                            madvise_size_vdex, madvise_size_odex, madvise_size_art,
+                            managed_instruction_set);
 
   // Reset the process priority to the default value.
   setpriority(PRIO_PROCESS, 0, PROCESS_PRIORITY_DEFAULT);
@@ -2099,6 +2103,7 @@ static jint com_android_internal_os_Zygote_nativeForkAndSpecialize(
         jint runtime_flags, jobjectArray rlimits,
         jint mount_external, jstring se_info, jstring nice_name,
         jintArray managed_fds_to_close, jintArray managed_fds_to_ignore, jboolean is_child_zygote,
+        jlong madvise_size_vdex, jlong madvise_size_odex, jlong madvise_size_art,
         jstring instruction_set, jstring app_data_dir, jboolean is_top_app,
         jobjectArray pkg_data_info_list, jobjectArray whitelisted_data_info_list,
         jboolean mount_data_dirs, jboolean mount_storage_dirs) {
@@ -2138,7 +2143,9 @@ static jint com_android_internal_os_Zygote_nativeForkAndSpecialize(
       SpecializeCommon(env, uid, gid, gids, runtime_flags, rlimits,
                        capabilities, capabilities,
                        mount_external, se_info, nice_name, false,
-                       is_child_zygote == JNI_TRUE, instruction_set, app_data_dir,
+                       is_child_zygote == JNI_TRUE,
+                       madvise_size_vdex, madvise_size_odex, madvise_size_art,
+                       instruction_set, app_data_dir,
                        is_top_app == JNI_TRUE, pkg_data_info_list,
                        whitelisted_data_info_list,
                        mount_data_dirs == JNI_TRUE,
@@ -2177,7 +2184,7 @@ static jint com_android_internal_os_Zygote_nativeForkSystemServer(
       SpecializeCommon(env, uid, gid, gids, runtime_flags, rlimits,
                        permitted_capabilities, effective_capabilities,
                        MOUNT_EXTERNAL_DEFAULT, nullptr, nullptr, true,
-                       false, nullptr, nullptr, /* is_top_app= */ false,
+                       false, 0, 0, 0, nullptr, nullptr, /* is_top_app= */ false,
                        /* pkg_data_info_list */ nullptr,
                        /* whitelisted_data_info_list */ nullptr, false, false);
   } else if (pid > 0) {
@@ -2317,6 +2324,9 @@ static void com_android_internal_os_Zygote_nativeInstallSeccompUidGidFilter(
  * @param se_info  SELinux policy information
  * @param nice_name  New name for this process
  * @param is_child_zygote  If the process is to become a WebViewZygote
+ * @param madvise_size_vdex Size limit for madvising vdex files to MADV_WILLNEED
+ * @param madvise_size_odex Size limit for madvising vdex files to MADV_WILLNEED
+ * @param madvise_size_art Size limit for madvising vdex files to MADV_WILLNEED
  * @param instruction_set  The instruction set expected/requested by the new application
  * @param app_data_dir  Path to the application's data directory
  * @param is_top_app  If the process is for top (high priority) application
@@ -2325,7 +2335,9 @@ static void com_android_internal_os_Zygote_nativeSpecializeAppProcess(
     JNIEnv* env, jclass, jint uid, jint gid, jintArray gids,
     jint runtime_flags, jobjectArray rlimits,
     jint mount_external, jstring se_info, jstring nice_name,
-    jboolean is_child_zygote, jstring instruction_set, jstring app_data_dir, jboolean is_top_app,
+    jboolean is_child_zygote, jlong madvise_size_vdex,
+    jlong madvise_size_odex, jlong madvise_size_art,
+    jstring instruction_set, jstring app_data_dir, jboolean is_top_app,
     jobjectArray pkg_data_info_list, jobjectArray whitelisted_data_info_list,
     jboolean mount_data_dirs, jboolean mount_storage_dirs) {
   jlong capabilities = CalculateCapabilities(env, uid, gid, gids, is_child_zygote);
@@ -2333,7 +2345,9 @@ static void com_android_internal_os_Zygote_nativeSpecializeAppProcess(
   SpecializeCommon(env, uid, gid, gids, runtime_flags, rlimits,
                    capabilities, capabilities,
                    mount_external, se_info, nice_name, false,
-                   is_child_zygote == JNI_TRUE, instruction_set, app_data_dir,
+                   is_child_zygote == JNI_TRUE,
+                   madvise_size_vdex, madvise_size_odex, madvise_size_art,
+                   instruction_set, app_data_dir,
                    is_top_app == JNI_TRUE, pkg_data_info_list, whitelisted_data_info_list,
                    mount_data_dirs == JNI_TRUE, mount_storage_dirs == JNI_TRUE);
 }
@@ -2582,7 +2596,7 @@ static jint com_android_internal_os_Zygote_nativeCurrentTaggingLevel(JNIEnv* env
 
 static const JNINativeMethod gMethods[] = {
         {"nativeForkAndSpecialize",
-         "(II[II[[IILjava/lang/String;Ljava/lang/String;[I[IZLjava/lang/String;Ljava/lang/"
+         "(II[II[[IILjava/lang/String;Ljava/lang/String;[I[IZJJJLjava/lang/String;Ljava/lang/"
          "String;Z[Ljava/lang/String;[Ljava/lang/String;ZZ)I",
          (void*)com_android_internal_os_Zygote_nativeForkAndSpecialize},
         {"nativeForkSystemServer", "(II[II[[IJJ)I",
@@ -2598,7 +2612,7 @@ static const JNINativeMethod gMethods[] = {
         {"nativeAddUsapTableEntry", "(II)V",
          (void*)com_android_internal_os_Zygote_nativeAddUsapTableEntry},
         {"nativeSpecializeAppProcess",
-         "(II[II[[IILjava/lang/String;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/"
+         "(II[II[[IILjava/lang/String;Ljava/lang/String;ZJJJLjava/lang/String;Ljava/lang/"
          "String;Z[Ljava/lang/String;[Ljava/lang/String;ZZ)V",
          (void*)com_android_internal_os_Zygote_nativeSpecializeAppProcess},
         {"nativeInitNativeState", "(Z)V",
@@ -2636,8 +2650,7 @@ int register_com_android_internal_os_Zygote(JNIEnv* env) {
                                                           "callPostForkSystemServerHooks",
                                                           "(I)V");
   gCallPostForkChildHooks = GetStaticMethodIDOrDie(env, gZygoteClass, "callPostForkChildHooks",
-                                                   "(IZZLjava/lang/String;)V");
-
+                                                   "(IZZJJJLjava/lang/String;)V");
   return RegisterMethodsOrDie(env, "com/android/internal/os/Zygote", gMethods, NELEM(gMethods));
 }
 }  // namespace android

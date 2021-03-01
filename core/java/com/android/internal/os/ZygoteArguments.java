@@ -243,6 +243,21 @@ class ZygoteArguments {
     boolean mBindMountAppDataDirs;
 
     /**
+     * Size to control madvise WILLNEED on vdex file.
+     */
+    long mMadviseSizeVdex = 0;
+
+    /**
+     * Size to control madvise WILLNEED on odex file.
+     */
+    long mMadviseSizeOdex = 0;
+
+    /**
+     * Size to control madvise WILL need on art file.
+     */
+    long mMadviseSizeArt = 0;
+
+    /**
      * Constructs instance and parses args
      *
      * @param args zygote command-line args as ZygoteCommandBuffer, positioned after argument count.
@@ -489,6 +504,30 @@ class ZygoteArguments {
                 mBindMountAppStorageDirs = true;
             } else if (arg.equals(Zygote.BIND_MOUNT_APP_DATA_DIRS)) {
                 mBindMountAppDataDirs = true;
+            } else if (arg.startsWith("--madvise-size-vdex=")) {
+                String valStr = getAssignmentValue(arg);
+                try {
+                    mMadviseSizeVdex = Long.parseLong(valStr);
+                } catch (NumberFormatException nfe) {
+                    throw new IllegalArgumentException(
+                        "Invalid madvise size value for vdex file: " + mMadviseSizeVdex, nfe);
+                }
+            } else if (arg.startsWith("--madvise-size-odex=")) {
+                String valStr = getAssignmentValue(arg);
+                try {
+                    mMadviseSizeOdex = Long.parseLong(valStr);
+                } catch (NumberFormatException nfe) {
+                    throw new IllegalArgumentException(
+                        "Invalid madvise size value for odex file: " + mMadviseSizeOdex, nfe);
+                }
+            } else if (arg.startsWith("--madvise-size-art=")) {
+                String valStr = getAssignmentValue(arg);
+                try {
+                    mMadviseSizeArt = Long.parseLong(valStr);
+                } catch (NumberFormatException nfe) {
+                    throw new IllegalArgumentException(
+                        "Invalid madvise value for art file: " + mMadviseSizeArt, nfe);
+                }
             } else {
                 unprocessedArg = arg;
                 break;
