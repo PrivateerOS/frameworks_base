@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "06ce5f1a_fb54a7f6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 8045,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-03-02T08:57:10Z",
+      "side": 1,
+      "message": "TODO added.\nStill not feasible until getAllNetworkStateSnapshot is done. (On Aaron\u0027s plate)\nWill revisit this when it is feasible.",
+      "parentUuid": "5b7d2fea_d217b5fe",
+      "range": {
+        "startLine": 8045,
+        "startChar": 44,
+        "endLine": 8045,
+        "endChar": 62
+      },
+      "revId": "025750d438a2f095ff2878d04a1461e78b2ce0f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "80d9f476_6a9c1d84",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-02-12T02:56:46Z",
       "side": 1,
       "message": "This is not useful unless you add some more text to it :)",
+      "range": {
+        "startLine": 1382,
+        "startChar": 7,
+        "endLine": 1382,
+        "endChar": 19
+      },
+      "revId": "025750d438a2f095ff2878d04a1461e78b2ce0f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8be68ec_0ee927be",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 1382,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-03-02T08:57:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80d9f476_6a9c1d84",
       "range": {
         "startLine": 1382,
         "startChar": 7,
