@@ -22,6 +22,30 @@
       },
       "revId": "52a608f9fc6f2d7719d54c39d4f42b5f7e6739e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20f0477a_d5f3f236",
+        "filename": "services/core/java/com/android/server/am/BatteryStatsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-03-02T05:40:11Z",
+      "side": 1,
+      "message": "Thanks for reviewing. It does not necessary to be on the AMS handler. I apply the internal design to create a separate handler thread to handle this. The event should be safer to be handled in the new handler thread.",
+      "parentUuid": "cd0a3861_9fe66ef2",
+      "range": {
+        "startLine": 255,
+        "startChar": 90,
+        "endLine": 255,
+        "endChar": 98
+      },
+      "revId": "52a608f9fc6f2d7719d54c39d4f42b5f7e6739e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
