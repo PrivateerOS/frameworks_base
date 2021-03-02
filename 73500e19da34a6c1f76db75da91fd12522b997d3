@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79d523f7_8a172f13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-02T11:15:42Z",
+      "side": 1,
+      "message": "General shape of the API seems reasonable given that we\u0027re just converting legacy behaviour. Not sure about the permissions though.\n\nDmitri: I see that most of the reportXyz APIs in BatteryStatsManager require the UPDATE_DEVICE_STATS permission (which is held, for example, by GmsCore). But AFAICT they were all also added several years ago.\n\nShould we be consistent with that, and make these new APIs require UPDATE_DEVICE_STATS? Or should we make these take a system-only permission (say, NETWORK_STACK), given that the only caller was in ConnectivityService?",
+      "revId": "73500e19da34a6c1f76db75da91fd12522b997d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f4a31cd_5b9d8dd7",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 426,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-02T11:15:42Z",
+      "side": 1,
+      "message": "Generally we do not put unchecked exceptions into javadoc. So you might want to remove this.\n\nIf you do not remove this, you should say when this exception is thrown.",
+      "range": {
+        "startLine": 426,
+        "startChar": 0,
+        "endLine": 426,
+        "endChar": 31
+      },
+      "revId": "73500e19da34a6c1f76db75da91fd12522b997d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ae69eeb_cf91d94c",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-02T11:15:42Z",
+      "side": 1,
+      "message": "Will fit on one line.",
+      "range": {
+        "startLine": 432,
+        "startChar": 0,
+        "endLine": 433,
+        "endChar": 36
+      },
+      "revId": "73500e19da34a6c1f76db75da91fd12522b997d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bee9360f_c13f463b",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 453,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-02T11:15:42Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 453,
+        "startChar": 0,
+        "endLine": 453,
+        "endChar": 31
+      },
+      "revId": "73500e19da34a6c1f76db75da91fd12522b997d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
