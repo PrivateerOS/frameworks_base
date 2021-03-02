@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd0a3861_9fe66ef2",
+        "filename": "services/core/java/com/android/server/am/BatteryStatsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1245797
+      },
+      "writtenOn": "2021-03-02T03:01:54Z",
+      "side": 1,
+      "message": "Is it necessary for this to be on the ActivityManagerService handler?\nIs DataConnectStats particularly expensive and/or is ok to be serialized with large ActivityManager/BatteryStats operations?\nIt would probably be safer to start a separate handler thread fro the DataConnectionStats, considering it already was on separate thread from ActivityManager.",
+      "range": {
+        "startLine": 255,
+        "startChar": 90,
+        "endLine": 255,
+        "endChar": 98
+      },
+      "revId": "52a608f9fc6f2d7719d54c39d4f42b5f7e6739e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
