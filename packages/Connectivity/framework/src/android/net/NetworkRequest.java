@@ -515,6 +515,16 @@ public class NetworkRequest implements Parcelable {
     }
 
     /**
+     * Returns true iff. this NetworkRequest is of type TRACK_DEFAULT.
+     *
+     * @hide
+     */
+    @SystemApi
+    public boolean isTrackDefault() {
+        return type == Type.TRACK_DEFAULT;
+    }
+
+    /**
      * @see Builder#addCapability(int)
      */
     public boolean hasCapability(@NetCapability int capability) {

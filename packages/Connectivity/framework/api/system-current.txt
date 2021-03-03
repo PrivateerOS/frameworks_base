@@ -314,6 +314,7 @@ package android.net {
   public class NetworkRequest implements android.os.Parcelable {
     method @Nullable public String getRequestorPackageName();
     method public int getRequestorUid();
+    method public boolean isTrackDefault();
   }
 
   public static class NetworkRequest.Builder {
