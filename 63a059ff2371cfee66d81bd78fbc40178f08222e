@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "205714fb_e171ebfd",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-03-03T09:23:27Z",
+      "side": 1,
+      "message": "From what I can see this is only called on new interfaces, so that seems correct.",
+      "parentUuid": "62ce475f_ca25cb5f",
+      "range": {
+        "startLine": 423,
+        "startChar": 7,
+        "endLine": 423,
+        "endChar": 40
+      },
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e9ea7e27_f33d5065",
         "filename": "core/java/android/os/BatteryStatsManager.java",
         "patchSetId": 11
@@ -59,6 +83,29 @@
         "startChar": 65,
         "endLine": 452,
         "endChar": 72
+      },
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18b7aba1_d4d0e0c8",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-03-03T09:23:27Z",
+      "side": 1,
+      "message": "Looks like this is missing @SystemApi annotations (does it build ?)\nAfter discussion with Lorenzo, how about @SystemApi(client \u003d MODULE_LIBRARIES) ?",
+      "range": {
+        "startLine": 458,
+        "startChar": 4,
+        "endLine": 458,
+        "endChar": 10
       },
       "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
