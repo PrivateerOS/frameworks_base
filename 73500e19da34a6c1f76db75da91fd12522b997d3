@@ -20,6 +20,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0010d47d_e982e4e9",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 10
+      },
+      "lineNbr": 7141,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-03T05:30:09Z",
+      "side": 1,
+      "message": "Unless Dmitri has other opinions, I think this should require either NETWORK_STACK or MAINLINE_NETWORK_STACK for now. If you do this, remember to change the actual permission check in BatteryStatsService#noteNetworkInterfaceForTransports.",
+      "range": {
+        "startLine": 7141,
+        "startChar": 31,
+        "endLine": 7141,
+        "endChar": 78
+      },
+      "revId": "73500e19da34a6c1f76db75da91fd12522b997d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39ba42d5_f1e11314",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 10
+      },
+      "lineNbr": 7142,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-03T05:30:09Z",
+      "side": 1,
+      "message": "this one too",
+      "range": {
+        "startLine": 7142,
+        "startChar": 59,
+        "endLine": 7142,
+        "endChar": 78
+      },
+      "revId": "73500e19da34a6c1f76db75da91fd12522b997d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8f4a31cd_5b9d8dd7",
         "filename": "core/java/android/os/BatteryStatsManager.java",
         "patchSetId": 10
