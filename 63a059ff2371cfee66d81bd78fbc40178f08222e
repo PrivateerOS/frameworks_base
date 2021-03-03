@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e1a3190_f46a2f91",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-03T08:10:33Z",
+      "side": 1,
+      "message": "LGTM except minor comments on the documentation",
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62ce475f_ca25cb5f",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-03T08:10:33Z",
+      "side": 1,
+      "message": "This docstring doesn\u0027t seem to make much sense. Generally, interfaces don\u0027t change transports. What does this method actually do? Maybe say something like \"Notifies the battery stats a new interface, and the transport types of the network that includes that interface.\"? But I don\u0027t know if it\u0027s only called for new interfaces, or all the time, or...",
+      "range": {
+        "startLine": 423,
+        "startChar": 7,
+        "endLine": 423,
+        "endChar": 40
+      },
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9ea7e27_f33d5065",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-03T08:10:33Z",
+      "side": 1,
+      "message": "What does \"visible\" mean here? \"available\", perhaps?",
+      "range": {
+        "startLine": 452,
+        "startChar": 65,
+        "endLine": 452,
+        "endChar": 72
+      },
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
