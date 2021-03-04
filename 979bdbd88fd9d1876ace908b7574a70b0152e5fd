@@ -20,6 +20,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "bbb96860_fae61789",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-04T10:26:18Z",
+      "side": 1,
+      "message": "Code LGTM but I think the API should be MODULE_LIBRARIES, not plain @SystemApi.",
+      "revId": "979bdbd88fd9d1876ace908b7574a70b0152e5fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "ffd8e14f_75373fa3",
         "filename": "core/java/android/os/BatteryStatsManager.java",
         "patchSetId": 12
@@ -36,6 +53,29 @@
         "startChar": 33,
         "endLine": 420,
         "endChar": 34
+      },
+      "revId": "979bdbd88fd9d1876ace908b7574a70b0152e5fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d56014d_073af0ce",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 426,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-04T10:26:18Z",
+      "side": 1,
+      "message": "Can we make this @SystemApi(client \u003d MODULE_LIBRARIES) instead of just @SystemApi?",
+      "range": {
+        "startLine": 426,
+        "startChar": 4,
+        "endLine": 426,
+        "endChar": 72
       },
       "revId": "979bdbd88fd9d1876ace908b7574a70b0152e5fd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
