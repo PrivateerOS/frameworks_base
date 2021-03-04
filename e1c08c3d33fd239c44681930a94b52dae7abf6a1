@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008666103",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/568062?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b969be4d_221d283d",
+        "filename": "services/core/jni/com_android_server_input_InputManagerService.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 1550,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:29:39Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027valid\u0027, \u0027validity check\u0027 or \u0027initial check\u0027; see https://source.android.com/setup/contribute/respectful-code for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 1550,
+        "startChar": 11,
+        "endLine": 1550,
+        "endChar": 17
+      },
+      "revId": "e1c08c3d33fd239c44681930a94b52dae7abf6a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
