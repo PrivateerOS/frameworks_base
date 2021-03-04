@@ -132,6 +132,30 @@
       },
       "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e05768d_b3a3f1e4",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-03-04T02:41:12Z",
+      "side": 1,
+      "message": "Yes, I move out DataConnectStats outside the module and have it created from BattertStatsService which is in the platform, so we will not need this API",
+      "parentUuid": "e8d468e7_89c67424",
+      "range": {
+        "startLine": 458,
+        "startChar": 16,
+        "endLine": 458,
+        "endChar": 46
+      },
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
