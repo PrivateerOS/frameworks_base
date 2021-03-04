@@ -109,6 +109,29 @@
       },
       "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8d468e7_89c67424",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-04T02:34:33Z",
+      "side": 1,
+      "message": "Per discussion in the meeting today, this may no longer be needed. Chiachang, can you confirm?",
+      "range": {
+        "startLine": 458,
+        "startChar": 16,
+        "endLine": 458,
+        "endChar": 46
+      },
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
