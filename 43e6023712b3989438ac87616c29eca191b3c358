@@ -16,6 +16,52 @@
       "message": "Android.bp LGTM",
       "revId": "43e6023712b3989438ac87616c29eca191b3c358",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa737b6e_1a9a01c8",
+        "filename": "services/core/java/com/android/server/am/BatteryStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-04T07:28:22Z",
+      "side": 1,
+      "message": "Why did you create a new HandlerThread for this? In the system serer, threads aren\u0027t free, they take up memory permanently. There is already a handler in this class. Couldn\u0027t you use that? I don\u0027t think DataConnectionStats does anything dangerous on that handler like grab locks, does it?",
+      "range": {
+        "startLine": 234,
+        "startChar": 0,
+        "endLine": 236,
+        "endChar": 59
+      },
+      "revId": "43e6023712b3989438ac87616c29eca191b3c358",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27310c1c_d3b17cb3",
+        "filename": "services/core/java/com/android/server/am/BatteryStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-04T07:28:22Z",
+      "side": 1,
+      "message": "Optional: in a future CL you could pass in this BatteryStats instance to the DataConnectionStats object, and have it use that instead of fetching it from the service manager. You could add a TODO to consider this.",
+      "range": {
+        "startLine": 262,
+        "startChar": 79,
+        "endLine": 262,
+        "endChar": 99
+      },
+      "revId": "43e6023712b3989438ac87616c29eca191b3c358",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
