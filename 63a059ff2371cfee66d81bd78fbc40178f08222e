@@ -252,6 +252,30 @@
       },
       "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4bb5e2ab_49af0683",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-03-04T09:49:43Z",
+      "side": 1,
+      "message": "Hmm I guess Wifi uses reportFullWifiLockReleasedFromSource so you\u0027re right, for consistency just @SystemApi also makes sense.\nI\u0027ll leave this up to Lorenzo for the API review but LGTM.",
+      "parentUuid": "8c2ee0be_39a06d4a",
+      "range": {
+        "startLine": 458,
+        "startChar": 4,
+        "endLine": 458,
+        "endChar": 10
+      },
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

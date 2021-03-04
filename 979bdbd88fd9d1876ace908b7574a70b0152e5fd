@@ -16,6 +16,29 @@
       "message": "I also revert the @RequiresPermission to UPDATE_DEVICE_STATS and change it in aosp/1618839.",
       "revId": "979bdbd88fd9d1876ace908b7574a70b0152e5fd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ffd8e14f_75373fa3",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-03-04T09:49:43Z",
+      "side": 1,
+      "message": "Nit: of a new interface\nMaybe not worth respinning though; could be done separately.",
+      "range": {
+        "startLine": 420,
+        "startChar": 33,
+        "endLine": 420,
+        "endChar": 34
+      },
+      "revId": "979bdbd88fd9d1876ace908b7574a70b0152e5fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
