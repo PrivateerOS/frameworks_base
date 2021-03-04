@@ -58,6 +58,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "16d2df01_09b1924d",
+        "filename": "services/core/java/com/android/server/am/BatteryStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-03-04T08:00:32Z",
+      "side": 1,
+      "message": "The HandlerThread design is synced from internal. The thought here is to prevent blocking AM thread. It also aligns with previous design in ConnectivityService to handle the event in other handler thread.",
+      "parentUuid": "aa737b6e_1a9a01c8",
+      "range": {
+        "startLine": 234,
+        "startChar": 0,
+        "endLine": 236,
+        "endChar": 59
+      },
+      "revId": "43e6023712b3989438ac87616c29eca191b3c358",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "27310c1c_d3b17cb3",
@@ -71,6 +95,30 @@
       "writtenOn": "2021-03-04T07:28:22Z",
       "side": 1,
       "message": "Optional: in a future CL you could pass in this BatteryStats instance to the DataConnectionStats object, and have it use that instead of fetching it from the service manager. You could add a TODO to consider this.",
+      "range": {
+        "startLine": 262,
+        "startChar": 79,
+        "endLine": 262,
+        "endChar": 99
+      },
+      "revId": "43e6023712b3989438ac87616c29eca191b3c358",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34740bfe_6d760f51",
+        "filename": "services/core/java/com/android/server/am/BatteryStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-03-04T08:00:32Z",
+      "side": 1,
+      "message": "I will prepare a follow up for this.",
+      "parentUuid": "27310c1c_d3b17cb3",
       "range": {
         "startLine": 262,
         "startChar": 79,
