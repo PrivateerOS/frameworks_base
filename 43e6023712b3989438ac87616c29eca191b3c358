@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dfcca87a_396b2d4f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-04T07:29:10Z",
+      "side": 1,
+      "message": "LGTM since the internal CL is already merged (sorry for missing these comments last time), but please look at the comment about reusing the Handler.",
+      "revId": "43e6023712b3989438ac87616c29eca191b3c358",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aa737b6e_1a9a01c8",
