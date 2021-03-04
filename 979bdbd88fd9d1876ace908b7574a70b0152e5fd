@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d0d4a08_2847fc11",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-03-04T08:44:46Z",
+      "side": 1,
+      "message": "I also revert the @RequiresPermission to UPDATE_DEVICE_STATS and change it in aosp/1618839.",
+      "revId": "979bdbd88fd9d1876ace908b7574a70b0152e5fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

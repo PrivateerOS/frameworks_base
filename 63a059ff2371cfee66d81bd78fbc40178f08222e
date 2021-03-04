@@ -65,6 +65,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd0dda4c_35d66675",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-03-04T08:44:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "205714fb_e171ebfd",
+      "range": {
+        "startLine": 423,
+        "startChar": 7,
+        "endLine": 423,
+        "endChar": 40
+      },
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e9ea7e27_f33d5065",
@@ -78,6 +102,30 @@
       "writtenOn": "2021-03-03T08:10:33Z",
       "side": 1,
       "message": "What does \"visible\" mean here? \"available\", perhaps?",
+      "range": {
+        "startLine": 452,
+        "startChar": 65,
+        "endLine": 452,
+        "endChar": 72
+      },
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f3e2f4e_e9b5db63",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-03-04T08:44:46Z",
+      "side": 1,
+      "message": "Code is removed.",
+      "parentUuid": "e9ea7e27_f33d5065",
       "range": {
         "startLine": 452,
         "startChar": 65,
@@ -153,6 +201,54 @@
         "startChar": 16,
         "endLine": 458,
         "endChar": 46
+      },
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2dc25658_46824704",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-03-04T08:44:46Z",
+      "side": 1,
+      "message": "Removed.",
+      "parentUuid": "1e05768d_b3a3f1e4",
+      "range": {
+        "startLine": 458,
+        "startChar": 16,
+        "endLine": 458,
+        "endChar": 46
+      },
+      "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c2ee0be_39a06d4a",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-03-04T08:44:46Z",
+      "side": 1,
+      "message": "The @SystemApi annotation was added at l.47, most methods in this class are system APIs. So do we still want to make reportNetworkInterfaceForTransports as @SystemApi(client \u003d MODULE_LIBRARIES)?",
+      "parentUuid": "18b7aba1_d4d0e0c8",
+      "range": {
+        "startLine": 458,
+        "startChar": 4,
+        "endLine": 458,
+        "endChar": 10
       },
       "revId": "63a059ff2371cfee66d81bd78fbc40178f08222e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
