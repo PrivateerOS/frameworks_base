@@ -1,0 +1,134 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008666595",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/406852?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c7dfb2fa_8cc6b8ac",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiControlService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:32:47Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 180,
+        "startChar": 0,
+        "endLine": 180,
+        "endChar": 117
+      },
+      "revId": "dd7026a11faf0a976ad9ba74eb1f63e0cdf5701f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008665646",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/406852?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a3ff5bf1_a9c1cfdb",
+        "filename": "services/core/java/com/android/server/hdmi/MenuRequestAction.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:32:47Z",
+      "side": 1,
+      "message": "Unrecognized finding :\nherein...expressly...prior written...agree...applicable laws\n",
+      "range": {
+        "startLine": 5,
+        "startChar": 53,
+        "endLine": 14,
+        "endChar": 35
+      },
+      "revId": "dd7026a11faf0a976ad9ba74eb1f63e0cdf5701f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008665646",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/406852?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "67a59edd_0b6a6f8d",
+        "filename": "services/core/java/com/android/server/hdmi/MenuRequestAction.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:32:47Z",
+      "side": 1,
+      "message": "Unrecognized finding :\nlicenses...third parties...hereby agree...agree...hereby expressly disclaimed...merchantability...fitness...agree...waive...liable...incidental...damages...agree...otherwise agreed\n",
+      "range": {
+        "startLine": 23,
+        "startChar": 39,
+        "endLine": 45,
+        "endChar": 67
+      },
+      "revId": "dd7026a11faf0a976ad9ba74eb1f63e0cdf5701f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008665646",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/406852?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "82acf1d7_2c8f88b8",
+        "filename": "services/core/java/com/android/server/hdmi/MenuRequestAction.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:32:47Z",
+      "side": 1,
+      "message": "Unrecognized finding :\nagree...otherwise agreed...warranty disclaimer set forth...herein...right to...trademark...whatsoever...governed...the laws of...hereto\n",
+      "range": {
+        "startLine": 52,
+        "startChar": 26,
+        "endLine": 67,
+        "endChar": 63
+      },
+      "revId": "dd7026a11faf0a976ad9ba74eb1f63e0cdf5701f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008666595",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/406852?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c3ad6574_dfe1d94e",
+        "filename": "services/core/java/com/android/server/hdmi/MenuRequestAction.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:32:47Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 124,
+        "startChar": 0,
+        "endLine": 124,
+        "endChar": 102
+      },
+      "revId": "dd7026a11faf0a976ad9ba74eb1f63e0cdf5701f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
