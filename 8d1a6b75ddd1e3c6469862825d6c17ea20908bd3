@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3f985aa_bac1518b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1044446
+      },
+      "writtenOn": "2021-03-05T17:58:28Z",
+      "side": 1,
+      "message": "You\u0027ll need a separate code reviewer for CR+2.",
+      "revId": "8d1a6b75ddd1e3c6469862825d6c17ea20908bd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
