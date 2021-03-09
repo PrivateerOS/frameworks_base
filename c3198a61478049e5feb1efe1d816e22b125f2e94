@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2cdbc29e_28e29aad",
+        "filename": "core/java/android/os/VibrationEffect.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1087,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2021-03-09T00:19:39Z",
+      "side": 1,
+      "message": "We eventually want to expand Compositions to support more than just primitives, so maybe this should be \"previous component\" or something along those lines?",
+      "range": {
+        "startLine": 1087,
+        "startChar": 49,
+        "endLine": 1087,
+        "endChar": 67
+      },
+      "revId": "c3198a61478049e5feb1efe1d816e22b125f2e94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
