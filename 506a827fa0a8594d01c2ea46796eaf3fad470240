@@ -135,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c22b4497_a1318216",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-03-09T10:32:01Z",
+      "side": 1,
+      "message": "this method is removed from API.",
+      "parentUuid": "750752ce_9698862d",
+      "range": {
+        "startLine": 387,
+        "startChar": 46,
+        "endLine": 387,
+        "endChar": 50
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "74f2abea_b8509c4a",
@@ -195,6 +219,30 @@
       "writtenOn": "2020-10-27T11:06:30Z",
       "side": 1,
       "message": "Nit: Ditto opinion like above. I guess the networkType here is the legacy type. We may use NetworkCapababilites. This type is used for checking interface is wifi or cell. It should be fine to use transport type and also have a update in BatteryStatsImpl.\n\nBut I am not sure if we would like to do this now or later. Feel free to ignore if it\u0027s fine from API review level.",
+      "range": {
+        "startLine": 402,
+        "startChar": 70,
+        "endLine": 402,
+        "endChar": 81
+      },
+      "revId": "506a827fa0a8594d01c2ea46796eaf3fad470240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49932964_08faa5b3",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-03-09T10:32:01Z",
+      "side": 1,
+      "message": "This is refactored by Remi\u0027s patch",
+      "parentUuid": "4907da6a_0b4674f4",
       "range": {
         "startLine": 402,
         "startChar": 70,
