@@ -2167,6 +2167,41 @@ public abstract class PackageManager {
 
     /**
      * Feature for {@link #getSystemAvailableFeatures} and
+     * {@link #hasSystemFeature(String, int)}: If this feature is supported, the device implements
+     * the <a href="https://source.android.com/security/keystore/">Hardware-Backed Keystore</a>
+     * using the KeyMint HAL at the given version.
+     * <p>
+     * The feature version number is the same which is returned in the
+     * <a href="https://source.android.com/security/keystore/attestation#attestation-extension">
+     * Android Attestation Extension</a> in the <code>attestationVersion</code> field. For
+     * KeyMint version 1, version <code>100</code> is used.
+     * <p>
+     * If this feature is not supported the device may still implement Hardware-Backed Keystore,
+     * it's just not implemented using KeyMint.
+     */
+    @SdkConstant(SdkConstantType.FEATURE)
+    public static final String FEATURE_KEYMINT = "android.hardware.security.keymint";
+
+    /**
+     * Feature for {@link #getSystemAvailableFeatures} and
+     * {@link #hasSystemFeature(String, int)}: If this feature is supported, the device implements
+     * the <a href="https://source.android.com/security/best-practices/hardware#strongbox-keymaster">
+     * StrongBox Hardware-Backed Keystore</a> using the KeyMint HAL at the given version.
+     * <p>
+     * The feature version number is the same which is returned in the
+     * <a href="https://source.android.com/security/keystore/attestation#attestation-extension">
+     * Android Attestation Extension</a> in the <code>attestationVersion</code> field. For
+     * KeyMint version 1, version <code>100</code> is used.
+     * <p>
+     * If this feature is not supported the device may still implement StrongBox Hardware-Backed
+     * Keystore, it's just not implemented using KeyMint.
+     */
+    @SdkConstant(SdkConstantType.FEATURE)
+    public static final String FEATURE_KEYMINT_STRONGBOX =
+            "android.hardware.security.keymint.strongbox";
+
+    /**
+     * Feature for {@link #getSystemAvailableFeatures} and
      * {@link #hasSystemFeature}: The device supports one or more methods of
      * reporting current location.
      */
