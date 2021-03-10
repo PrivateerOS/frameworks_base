@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b769e387_092c8a2b",
+        "filename": "TEST_MAPPING",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1237790
+      },
+      "writtenOn": "2021-03-10T18:02:57Z",
+      "side": 1,
+      "message": "Dan, it should be a.p.t.a.postsubmit if tests running only in postsubmit?",
+      "range": {
+        "startLine": 96,
+        "startChar": 32,
+        "endLine": 96,
+        "endChar": 75
+      },
+      "revId": "c14368ec565ee34c1b4f2d8917c2017f44c2b790",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
