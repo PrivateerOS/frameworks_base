@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2577dccb_b41707c9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2021-03-10T10:20:01Z",
+      "side": 1,
+      "message": "Given that this new method will only be called from ConnectivityService, we should create a new NetworkPolicyManagerLocal class that\u0027s available only to other system services (similar to http://ag/c/platform/frameworks/base/+/13698131/4/services/core/java/com/android/server/am/ActivityManagerLocal.java).",
+      "revId": "179c1603771f68265c63f0b076cadc27d9a73b25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cc4a55f1_8fb0deb8",
