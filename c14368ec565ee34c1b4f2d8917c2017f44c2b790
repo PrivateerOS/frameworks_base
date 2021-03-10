@@ -94,6 +94,30 @@
       },
       "revId": "c14368ec565ee34c1b4f2d8917c2017f44c2b790",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c01fc80_776106f4",
+        "filename": "TEST_MAPPING",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-03-10T18:57:56Z",
+      "side": 1,
+      "message": "Scratch that; looks like we need to keep this similar to the current test setup. Otherwise when I ran locally, tons of the tests failed.",
+      "parentUuid": "7e00650c_85a3e8a9",
+      "range": {
+        "startLine": 96,
+        "startChar": 32,
+        "endLine": 96,
+        "endChar": 75
+      },
+      "revId": "c14368ec565ee34c1b4f2d8917c2017f44c2b790",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
