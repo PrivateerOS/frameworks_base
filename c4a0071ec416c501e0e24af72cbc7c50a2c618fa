@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ba0946f_d07c8635",
+        "filename": "core/java/android/net/netstats/provider/NetworkStatsProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-10T14:29:51Z",
+      "side": 1,
+      "message": "Implement\n\nBut I\u0027m not sure we should say this. A provider that wants to receive warnings on newer Android versions, but continue to work on older Android versions (e.g., Tethering), must implement both methods, right?",
+      "range": {
+        "startLine": 198,
+        "startChar": 19,
+        "endLine": 198,
+        "endChar": 22
+      },
+      "revId": "c4a0071ec416c501e0e24af72cbc7c50a2c618fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
