@@ -91,6 +91,30 @@
       },
       "revId": "179c1603771f68265c63f0b076cadc27d9a73b25",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71b99dae_e3df77ba",
+        "filename": "core/java/android/net/NetworkPolicyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-03-10T08:27:31Z",
+      "side": 1,
+      "message": "There\u0027s already a method called getRestrictBackground() at l.402, both in this file and NPMS. Any suggestion for another name?",
+      "parentUuid": "79934d94_04a5bcdc",
+      "range": {
+        "startLine": 517,
+        "startChar": 15,
+        "endLine": 517,
+        "endChar": 44
+      },
+      "revId": "179c1603771f68265c63f0b076cadc27d9a73b25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
