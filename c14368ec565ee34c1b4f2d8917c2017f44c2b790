@@ -46,6 +46,30 @@
       },
       "revId": "c14368ec565ee34c1b4f2d8917c2017f44c2b790",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fddaaccc_ac5ddcb2",
+        "filename": "TEST_MAPPING",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1088076
+      },
+      "writtenOn": "2021-03-10T18:09:53Z",
+      "side": 1,
+      "message": "I thought you want to validate the tests before moving it to presubmit group?\nIf you plan to keep them in postsubmit, you can certainly remove that annotation.",
+      "parentUuid": "8bf62d18_4b52325f",
+      "range": {
+        "startLine": 96,
+        "startChar": 32,
+        "endLine": 96,
+        "endChar": 75
+      },
+      "revId": "c14368ec565ee34c1b4f2d8917c2017f44c2b790",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
