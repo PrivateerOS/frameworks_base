@@ -70,6 +70,30 @@
       },
       "revId": "c14368ec565ee34c1b4f2d8917c2017f44c2b790",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e00650c_85a3e8a9",
+        "filename": "TEST_MAPPING",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-03-10T18:12:56Z",
+      "side": 1,
+      "message": "Let\u0027s remove it for now and we can always add/change it in the future if and when it makes sense. Thanks!",
+      "parentUuid": "fddaaccc_ac5ddcb2",
+      "range": {
+        "startLine": 96,
+        "startChar": 32,
+        "endLine": 96,
+        "endChar": 75
+      },
+      "revId": "c14368ec565ee34c1b4f2d8917c2017f44c2b790",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
