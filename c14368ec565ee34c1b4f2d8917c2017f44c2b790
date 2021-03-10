@@ -22,6 +22,30 @@
       },
       "revId": "c14368ec565ee34c1b4f2d8917c2017f44c2b790",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8bf62d18_4b52325f",
+        "filename": "TEST_MAPPING",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-03-10T18:08:26Z",
+      "side": 1,
+      "message": "Good catch. Dan, let me know what you want me to do with this. Thanks!",
+      "parentUuid": "b769e387_092c8a2b",
+      "range": {
+        "startLine": 96,
+        "startChar": 32,
+        "endLine": 96,
+        "endChar": 75
+      },
+      "revId": "c14368ec565ee34c1b4f2d8917c2017f44c2b790",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
