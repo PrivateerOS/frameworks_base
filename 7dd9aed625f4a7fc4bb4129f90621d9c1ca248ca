@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73d7dcd0_c0fa0805",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-03-11T19:14:13Z",
+      "side": 1,
+      "message": "Suggest using an iterator that can do this in a single loop. Otherwise a clear comment would help.",
+      "range": {
+        "startLine": 259,
+        "startChar": 12,
+        "endLine": 270,
+        "endChar": 0
+      },
+      "revId": "7dd9aed625f4a7fc4bb4129f90621d9c1ca248ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "411ddc8e_8f28fafc",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 351,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-03-11T19:14:13Z",
+      "side": 1,
+      "message": "Is it possible to hit this and remove a live VcnGatewayConnection?\n\nie, we go into safe mode, immediately get a new config (before the VcnGatewayConnection fully quits), and then a new one gets started, and then removed by the exiting gatwayconnection?\n\nGatewayConn A is running\nSafe mode; GatewayConn A is tearing down asynchronously\nNew config; GatewayConn B starts up with the same config\nGatewayConn A exits, removes config from running list, B is removed, but still running\n\nMaybe we only ever remove in this codepath? so we trigger teardownAsync() and let it remove itself when it\u0027s done?",
+      "range": {
+        "startLine": 351,
+        "startChar": 31,
+        "endLine": 351,
+        "endChar": 37
+      },
+      "revId": "7dd9aed625f4a7fc4bb4129f90621d9c1ca248ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
