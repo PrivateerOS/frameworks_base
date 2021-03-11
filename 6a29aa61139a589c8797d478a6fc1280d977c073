@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb1c9b8e_6d2ba1e3",
+        "filename": "packages/Connectivity/framework/api/system-current.txt",
+        "patchSetId": 9
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-11T15:38:54Z",
+      "side": 1,
+      "message": "Actually it doesn\u0027t make sense for Builder#setUids to be SystemApi if the getter is module-lib API. In general, the setter should require the same or higher privileges than the getter. But in the current CL the getter requires higher privileges (module-lib) than the setter.\n\nEither make this module-lib as well, or make the getter SystemApi.",
+      "range": {
+        "startLine": 300,
+        "startChar": 132,
+        "endLine": 300,
+        "endChar": 139
+      },
+      "revId": "6a29aa61139a589c8797d478a6fc1280d977c073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
