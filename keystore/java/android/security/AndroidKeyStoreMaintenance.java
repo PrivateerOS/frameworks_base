@@ -21,6 +21,7 @@ import android.annotation.Nullable;
 import android.os.ServiceManager;
 import android.os.ServiceSpecificException;
 import android.security.maintenance.IKeystoreMaintenance;
+import android.security.maintenance.UserState;
 import android.system.keystore2.Domain;
 import android.system.keystore2.ResponseCode;
 import android.util.Log;
@@ -121,4 +122,29 @@ public class AndroidKeyStoreMaintenance {
             return SYSTEM_ERROR;
         }
     }
+
+    /**
+     * Queries user state from Keystore 2.0.
+     * @param userId   - Android user id of the user.
+     * @return State if successful or an error
+     */
+    public static KeyStore.State getState(int userId) {
+        try {
+            int userState = getService().getState(userId);
+            switch (userState) {
+                case UserState.UNINITIALIZED: return KeyStore.State.UNINITIALIZED;
+                case UserState.LSKF_UNLOCKED: return KeyStore.State.UNLOCKED;
+                case UserState.LSKF_LOCKED: return KeyStore.State.LOCKED;
+                default: throw new AssertionError(KeyStore.VALUE_CORRUPTED);
+            }
+        } catch (ServiceSpecificException e) {
+            Log.e(TAG, "getState failed", e);
+            throw new AssertionError(e);
+        } catch (Exception e) {
+            Log.e(TAG, "Can not connect to keystore", e);
+            throw new AssertionError(e);
+        }
+    }
+
+
 }
