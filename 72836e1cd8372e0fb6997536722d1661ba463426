@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c5c61bc_7c248e0c",
+        "filename": "services/core/java/com/android/server/apphibernation/AppHibernationService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1561157
+      },
+      "writtenOn": "2021-03-11T19:54:42Z",
+      "side": 1,
+      "message": "Typo: getHibernatingPackagesCountForUser",
+      "range": {
+        "startLine": 291,
+        "startChar": 29,
+        "endLine": 291,
+        "endChar": 60
+      },
+      "revId": "72836e1cd8372e0fb6997536722d1661ba463426",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
