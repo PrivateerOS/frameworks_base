@@ -16,6 +16,24 @@
       "message": "I checked this out and don\u0027t see the usual arm64 `mrs.* TPIDR_EL0` instructions in the appropriately marked functions. Is it possible that other functions in `ForkCommon` before the actual fork need to handle this differently (perhaps re: signal handlers)?",
       "revId": "3da18919e180e0a4e2151627dec1b82e33c65848",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae66d490_538a18af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-03-12T17:54:47Z",
+      "side": 1,
+      "message": "do we have an actual crash that\u0027s been through `stack`?",
+      "parentUuid": "9d9f5507_edf30e1a",
+      "revId": "3da18919e180e0a4e2151627dec1b82e33c65848",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
