@@ -33,6 +33,19 @@ filegroup {
     srcs: ["android/tracing/ITracingServiceProxy.aidl"],
 }
 
+// Used by lower-level components, e.g. art/ or libcore/, to annotate its APIs.
+filegroup {
+    name: "frameworks_api_annotation_files",
+    srcs: [
+        "android/annotation/SystemApi.java",
+        "android/annotation/TestApi.java",
+    ],
+    visibility: [
+        "//art:__subpackages__",
+        "//libcore:__subpackages__",
+    ],
+}
+
 // These are subset of framework-core-sources that are needed by the
 // android.test.mock library. The implementation of android.test.mock references
 // private members of various components to allow mocking of classes that cannot
@@ -40,6 +53,7 @@ filegroup {
 filegroup {
     name: "framework-core-sources-for-test-mock",
     srcs: [
+        ":frameworks_api_annotation_files",
         "android/accounts/AccountManagerCallback.java",
         "android/accounts/AccountManagerFuture.java",
         "android/accounts/AccountManager.java",
@@ -78,9 +92,7 @@ filegroup {
         "android/annotation/StyleableRes.java",
         "android/annotation/StyleRes.java",
         "android/annotation/SuppressLint.java",
-        "android/annotation/SystemApi.java",
         "android/annotation/SystemService.java",
-        "android/annotation/TestApi.java",
         "android/annotation/UserIdInt.java",
         "android/annotation/XmlRes.java",
         "android/app/Application.java",
