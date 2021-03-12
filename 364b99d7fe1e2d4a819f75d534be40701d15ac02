@@ -1,0 +1,56 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008950261",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1634481?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1200afe9_aabbb6dd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-12T22:08:15Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 7,
+        "startChar": 30,
+        "endLine": 7,
+        "endChar": 39
+      },
+      "revId": "364b99d7fe1e2d4a819f75d534be40701d15ac02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008950261",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1634481?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "2a74f828_79f1b67c",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 14528,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-12T22:08:15Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 14528,
+        "startChar": 33,
+        "endLine": 14528,
+        "endChar": 42
+      },
+      "revId": "364b99d7fe1e2d4a819f75d534be40701d15ac02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
