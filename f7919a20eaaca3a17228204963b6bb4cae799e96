@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86788fa6_41e0e79d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301960
+      },
+      "writtenOn": "2021-03-12T13:24:22Z",
+      "side": 1,
+      "message": "Hi Nikita, may I have the owner review? Thanks.",
+      "revId": "f7919a20eaaca3a17228204963b6bb4cae799e96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
