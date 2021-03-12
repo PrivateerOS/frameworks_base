@@ -37,7 +37,6 @@ import android.util.Log;
 import com.android.connectivity.aidl.INetworkAgent;
 import com.android.connectivity.aidl.INetworkAgentRegistry;
 import com.android.internal.annotations.VisibleForTesting;
-import com.android.internal.util.Protocol;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
@@ -125,15 +124,13 @@ public abstract class NetworkAgent {
      */
     public final int providerId;
 
-    private static final int BASE = Protocol.BASE_NETWORK_AGENT;
-
     /**
      * Sent by ConnectivityService to the NetworkAgent to inform it of
      * suspected connectivity problems on its network.  The NetworkAgent
      * should take steps to verify and correct connectivity.
      * @hide
      */
-    public static final int CMD_SUSPECT_BAD = BASE;
+    public static final int CMD_SUSPECT_BAD = 1;
 
     /**
      * Sent by the NetworkAgent (note the EVENT vs CMD prefix) to
@@ -142,7 +139,7 @@ public abstract class NetworkAgent {
      * obj = NetworkInfo
      * @hide
      */
-    public static final int EVENT_NETWORK_INFO_CHANGED = BASE + 1;
+    public static final int EVENT_NETWORK_INFO_CHANGED = 2;
 
     /**
      * Sent by the NetworkAgent to ConnectivityService to pass the current
@@ -150,7 +147,7 @@ public abstract class NetworkAgent {
      * obj = NetworkCapabilities
      * @hide
      */
-    public static final int EVENT_NETWORK_CAPABILITIES_CHANGED = BASE + 2;
+    public static final int EVENT_NETWORK_CAPABILITIES_CHANGED = 3;
 
     /**
      * Sent by the NetworkAgent to ConnectivityService to pass the current
@@ -158,7 +155,7 @@ public abstract class NetworkAgent {
      * obj = NetworkProperties
      * @hide
      */
-    public static final int EVENT_NETWORK_PROPERTIES_CHANGED = BASE + 3;
+    public static final int EVENT_NETWORK_PROPERTIES_CHANGED = 4;
 
     /**
      * Centralize the place where base network score, and network score scaling, will be
@@ -173,7 +170,7 @@ public abstract class NetworkAgent {
      * arg1 = network score int
      * @hide
      */
-    public static final int EVENT_NETWORK_SCORE_CHANGED = BASE + 4;
+    public static final int EVENT_NETWORK_SCORE_CHANGED = 5;
 
     /**
      * Sent by the NetworkAgent to ConnectivityService to pass the current
@@ -181,7 +178,7 @@ public abstract class NetworkAgent {
      * obj = array of Network objects
      * @hide
      */
-    public static final int EVENT_UNDERLYING_NETWORKS_CHANGED = BASE + 5;
+    public static final int EVENT_UNDERLYING_NETWORKS_CHANGED = 6;
 
     /**
      * Sent by ConnectivityService to the NetworkAgent to inform the agent of the
@@ -194,7 +191,7 @@ public abstract class NetworkAgent {
      *       or mapping to {@code null} otherwise.
      * @hide
      */
-    public static final int CMD_REPORT_NETWORK_STATUS = BASE + 7;
+    public static final int CMD_REPORT_NETWORK_STATUS = 8;
 
 
     /**
@@ -237,7 +234,7 @@ public abstract class NetworkAgent {
      * obj = boolean indicating whether to use this network even if unvalidated
      * @hide
      */
-    public static final int EVENT_SET_EXPLICITLY_SELECTED = BASE + 8;
+    public static final int EVENT_SET_EXPLICITLY_SELECTED = 9;
 
     /**
      * Sent by ConnectivityService to the NetworkAgent to inform the agent of
@@ -248,14 +245,14 @@ public abstract class NetworkAgent {
      * arg1 = 1 if true, 0 if false
      * @hide
      */
-    public static final int CMD_SAVE_ACCEPT_UNVALIDATED = BASE + 9;
+    public static final int CMD_SAVE_ACCEPT_UNVALIDATED = 10;
 
     /**
      * Sent by ConnectivityService to the NetworkAgent to inform the agent to pull
      * the underlying network connection for updated bandwidth information.
      * @hide
      */
-    public static final int CMD_REQUEST_BANDWIDTH_UPDATE = BASE + 10;
+    public static final int CMD_REQUEST_BANDWIDTH_UPDATE = 11;
 
     /**
      * Sent by ConnectivityService to the NetworkAgent to request that the specified packet be sent
@@ -268,7 +265,7 @@ public abstract class NetworkAgent {
      * Also used internally by ConnectivityService / KeepaliveTracker, with different semantics.
      * @hide
      */
-    public static final int CMD_START_SOCKET_KEEPALIVE = BASE + 11;
+    public static final int CMD_START_SOCKET_KEEPALIVE = 12;
 
     /**
      * Requests that the specified keepalive packet be stopped.
@@ -278,7 +275,7 @@ public abstract class NetworkAgent {
      * Also used internally by ConnectivityService / KeepaliveTracker, with different semantics.
      * @hide
      */
-    public static final int CMD_STOP_SOCKET_KEEPALIVE = BASE + 12;
+    public static final int CMD_STOP_SOCKET_KEEPALIVE = 13;
 
     /**
      * Sent by the NetworkAgent to ConnectivityService to provide status on a socket keepalive
@@ -292,7 +289,7 @@ public abstract class NetworkAgent {
      * arg2 = error code
      * @hide
      */
-    public static final int EVENT_SOCKET_KEEPALIVE = BASE + 13;
+    public static final int EVENT_SOCKET_KEEPALIVE = 14;
 
     /**
      * Sent by ConnectivityService to inform this network transport of signal strength thresholds
@@ -301,7 +298,7 @@ public abstract class NetworkAgent {
      *   obj = int[] describing signal strength thresholds.
      * @hide
      */
-    public static final int CMD_SET_SIGNAL_STRENGTH_THRESHOLDS = BASE + 14;
+    public static final int CMD_SET_SIGNAL_STRENGTH_THRESHOLDS = 15;
 
     /**
      * Sent by ConnectivityService to the NeworkAgent to inform the agent to avoid
@@ -309,7 +306,7 @@ public abstract class NetworkAgent {
      * when user selects "No" option on the "Stay connected?" dialog box.
      * @hide
      */
-    public static final int CMD_PREVENT_AUTOMATIC_RECONNECT = BASE + 15;
+    public static final int CMD_PREVENT_AUTOMATIC_RECONNECT = 16;
 
     /**
      * Sent by the KeepaliveTracker to NetworkAgent to add a packet filter.
@@ -322,7 +319,7 @@ public abstract class NetworkAgent {
      * obj = the keepalive packet to send repeatedly.
      * @hide
      */
-    public static final int CMD_ADD_KEEPALIVE_PACKET_FILTER = BASE + 16;
+    public static final int CMD_ADD_KEEPALIVE_PACKET_FILTER = 17;
 
     /**
      * Sent by the KeepaliveTracker to NetworkAgent to remove a packet filter. See
@@ -330,18 +327,18 @@ public abstract class NetworkAgent {
      * arg1 = hardware slot number of the keepalive packet filter to remove.
      * @hide
      */
-    public static final int CMD_REMOVE_KEEPALIVE_PACKET_FILTER = BASE + 17;
+    public static final int CMD_REMOVE_KEEPALIVE_PACKET_FILTER = 18;
 
     /**
      * Sent by ConnectivityService to the NetworkAgent to complete the bidirectional connection.
      * obj = INetworkAgentRegistry
      */
-    private static final int EVENT_AGENT_CONNECTED = BASE + 18;
+    private static final int EVENT_AGENT_CONNECTED = 19;
 
     /**
      * Sent by ConnectivityService to the NetworkAgent to inform the agent that it was disconnected.
      */
-    private static final int EVENT_AGENT_DISCONNECTED = BASE + 19;
+    private static final int EVENT_AGENT_DISCONNECTED = 20;
 
     /**
      * Sent by QosCallbackTracker to {@link NetworkAgent} to register a new filter with
@@ -351,7 +348,7 @@ public abstract class NetworkAgent {
      * obj = {@link QosFilter}
      * @hide
      */
-    public static final int CMD_REGISTER_QOS_CALLBACK = BASE + 20;
+    public static final int CMD_REGISTER_QOS_CALLBACK = 21;
 
     /**
      * Sent by QosCallbackTracker to {@link NetworkAgent} to unregister a callback.
@@ -359,7 +356,7 @@ public abstract class NetworkAgent {
      * arg1 = QoS agent callback ID
      * @hide
      */
-    public static final int CMD_UNREGISTER_QOS_CALLBACK = BASE + 21;
+    public static final int CMD_UNREGISTER_QOS_CALLBACK = 22;
 
     private static NetworkInfo getLegacyNetworkInfo(final NetworkAgentConfig config) {
         // The subtype can be changed with (TODO) setLegacySubtype, but it starts
