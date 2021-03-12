@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0de0662_b20a6ae6",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-03-12T23:22:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f52a709e_a7097182",
+      "range": {
+        "startLine": 117,
+        "startChar": 32,
+        "endLine": 117,
+        "endChar": 40
+      },
+      "revId": "c10dd16f32c1197a07f7fe2b198de0157112b8fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dcb599f3_09e337f4",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-03-12T19:35:34Z",
       "side": 1,
       "message": "suggest @link handleNetworkRequested()",
+      "range": {
+        "startLine": 118,
+        "startChar": 88,
+        "endLine": 118,
+        "endChar": 89
+      },
+      "revId": "c10dd16f32c1197a07f7fe2b198de0157112b8fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "527938a9_72a091c4",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-03-12T23:22:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dcb599f3_09e337f4",
       "range": {
         "startLine": 118,
         "startChar": 88,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "99d43936_e97946f5",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-03-12T23:22:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "61c8f979_c7712dc9",
+      "range": {
+        "startLine": 120,
+        "startChar": 32,
+        "endLine": 120,
+        "endChar": 40
+      },
+      "revId": "c10dd16f32c1197a07f7fe2b198de0157112b8fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f753542a_05453742",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-03-12T19:35:34Z",
       "side": 1,
       "message": "Nit: suggest a comment that gatewayConnectionConfig must exactly match; otherwise authentication or connection details may have changed.",
+      "range": {
+        "startLine": 268,
+        "startChar": 16,
+        "endLine": 268,
+        "endChar": 18
+      },
+      "revId": "c10dd16f32c1197a07f7fe2b198de0157112b8fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "da78e933_eb331133",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-03-12T23:22:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f753542a_05453742",
       "range": {
         "startLine": 268,
         "startChar": 16,
