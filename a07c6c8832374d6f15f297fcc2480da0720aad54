@@ -22,6 +22,30 @@
       },
       "revId": "a07c6c8832374d6f15f297fcc2480da0720aad54",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8547459a_97a9722b",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2582,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-03-15T05:27:52Z",
+      "side": 1,
+      "message": "This should be better to use android.sysprop.NetworkProperties and define it in PlatformProperties-current.",
+      "parentUuid": "a78c6f00_42e089ee",
+      "range": {
+        "startLine": 2582,
+        "startChar": 59,
+        "endLine": 2582,
+        "endChar": 86
+      },
+      "revId": "a07c6c8832374d6f15f297fcc2480da0720aad54",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
