@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a78c6f00_42e089ee",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2582,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-15T03:12:48Z",
+      "side": 1,
+      "message": "I don\u0027t think we have a formal definition for this property, so you can\u0027t read it from the mainline module.\n\n+chiachangwang, you probably know this part better than I do ; can you please advise ?",
+      "range": {
+        "startLine": 2582,
+        "startChar": 59,
+        "endLine": 2582,
+        "endChar": 86
+      },
+      "revId": "a07c6c8832374d6f15f297fcc2480da0720aad54",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
