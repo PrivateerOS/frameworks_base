@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "51303a28_da08c6e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-15T15:27:28Z",
+      "side": 1,
+      "message": "LGTM assuming comments addressed (in a follow-up CL is fine).",
+      "revId": "12839988594859b3cafb82d2f23995aa53b6b6e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2f87ea0_bd64ac64",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4259,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-15T15:27:28Z",
+      "side": 1,
+      "message": "{@link #registerNetworkCallback} and its variants and",
+      "range": {
+        "startLine": 4259,
+        "startChar": 7,
+        "endLine": 4259,
+        "endChar": 38
+      },
+      "revId": "12839988594859b3cafb82d2f23995aa53b6b6e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
