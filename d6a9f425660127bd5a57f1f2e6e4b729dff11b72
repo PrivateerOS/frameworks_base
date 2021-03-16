@@ -16,6 +16,24 @@
       "message": "Should these all be checking both properties at least for a release or two? It looks like this emulator change is just now happening, I imagine there will be at least a short period of time where people try using the newest SDK images on a not-newest emulator.",
       "revId": "d6a9f425660127bd5a57f1f2e6e4b729dff11b72",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f13304e0_b0028c0d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-03-16T15:56:15Z",
+      "side": 1,
+      "message": "For now I am not making any changes in the emulator, all changes will go the system image side (init to set properties and here to consume). Once I collect all changes in init, I will move them to androidboot with a feature gate per system image. Old system images will keep the old behavior.",
+      "parentUuid": "9bbbdeb5_4a5ff56c",
+      "revId": "d6a9f425660127bd5a57f1f2e6e4b729dff11b72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
