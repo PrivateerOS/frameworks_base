@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "568714df_85559263",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5861,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-16T07:50:12Z",
+      "side": 1,
+      "message": "Today all callers are in the system server, and you can do REAL damage by calling this.\n\nI\u0027m not sure I trust all actors with the NETWORK_FACTORY permission to call this, in fact. So let\u0027s here add the additional requirement that it must be called by the system server process.\n\nSince this is mainline code, we can easily relax this requirement later if necessary.\n\nSo let\u0027s make sure the system server is the one calling this, and then harcode SYSTEM_UID in l.5863.\n\nSomething like :\n\n        } else {\n            enforceNetworkFactoryPermission();\n        }\n        if (Process.SYSTEM_UID !\u003d mDeps.getCallingUid()) {\n            throw new SecurityException(\"Insufficient permissions to call declareNetworkRequestUnfulfillable\");\n        }\n        final NetworkRequestInfo nri \u003d mNetworkRequests.get(request);\n        if (nri !\u003d null) {\n        ...\n            mHandler.post(() -\u003e handleReleaseNetworkRequest(\n                    nri.mRequests.get(0), Process.SYSTEM_UID, true));",
+      "range": {
+        "startLine": 5861,
+        "startChar": 0,
+        "endLine": 5861,
+        "endChar": 57
+      },
+      "revId": "56166b88856f65ed3881d3eda0eced9c88703ab6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
