@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14718aca_370238cc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-03-16T17:49:34Z",
+      "side": 1,
+      "message": "From a naming perspective, I think it\u0027s always a given that the network must \"match\" the request, so may I suggest simplifying to \"registerBestNetworkCallback()\"?",
+      "revId": "1eda2f668901f7bd4759b4ccb758a16375125cc1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
