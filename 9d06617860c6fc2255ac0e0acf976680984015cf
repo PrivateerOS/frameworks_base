@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d469984_19eb6c0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-03-16T01:51:53Z",
+      "side": 1,
+      "message": "Carry-forward lorenzo\u0027s +2 since trivial comment is addressed.",
+      "revId": "9d06617860c6fc2255ac0e0acf976680984015cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
