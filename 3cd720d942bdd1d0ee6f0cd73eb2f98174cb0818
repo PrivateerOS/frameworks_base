@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b829c35_53a923db",
+        "filename": "core/java/android/os/Process.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2021-03-16T11:45:35Z",
+      "side": 1,
+      "message": "aosp/1639657 is a draft to remove VPN_UID from ConnectivityService.java.\nBut after discussing, we think we don\u0027t have time to evaluate the impact in depth in S.\nSo we still need to expose this constant.",
+      "parentUuid": "a71e1cf4_104a9786",
+      "range": {
+        "startLine": 109,
+        "startChar": 0,
+        "endLine": 109,
+        "endChar": 40
+      },
+      "revId": "3cd720d942bdd1d0ee6f0cd73eb2f98174cb0818",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6c268076_52852428",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-03-10T13:55:46Z",
       "side": 1,
       "message": "I don\u0027t think we should do this.\n\nIt looks like this is used only in one place : ConnectivityService#getNriForAppRequest. If my reading is correct, this is only called from places where the UID will be the system server or from declareNetworkRequestUnfulfillable.\n\nBut everything is broken in there.\n\n❶ I don\u0027t think declareNetworkRequestUnfulfillable even ever comes from the network stack. The check was added in aosp/1134635 which says WiFi was going to run in the network stack, but that has never become true. The WiFi module runs in the system server, so it runs with the system UID.\n❷ aosp/1202604 which introduces declareNetworkRequestUnfulfillable calls Binder.getCallingUid in the lambda that runs on the handler thread, which is incorrect and will just return the system UID – and nobody noticed that. The code was changed multiple times afterwards, but this was never noticed or corrected.\n❸ I have a comment on the patch above saying this was only a stopgap measure waiting for a permission for network factories. We now have a permission for factories, and the method checks it. This was added in the same release, so we never actually had a security issue there.\n\nI think we can simply remove the reference to NETWORK_STACK_UID in ConnectivityService. It\u0027s just not possible the calling UID is NETWORK_STACK_UID, unless it\u0027s also the UID in the NRI.",
+      "range": {
+        "startLine": 212,
+        "startChar": 0,
+        "endLine": 212,
+        "endChar": 40
+      },
+      "revId": "3cd720d942bdd1d0ee6f0cd73eb2f98174cb0818",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "39a96aa1_1f332507",
+        "filename": "core/java/android/os/Process.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2021-03-16T11:45:35Z",
+      "side": 1,
+      "message": "NETWORK_STACK_UID has been removed at aosp/1635323.",
+      "parentUuid": "6c268076_52852428",
       "range": {
         "startLine": 212,
         "startChar": 0,
