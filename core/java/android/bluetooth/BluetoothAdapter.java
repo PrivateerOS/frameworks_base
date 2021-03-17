@@ -52,6 +52,8 @@ import android.os.SystemProperties;
 import android.util.Log;
 import android.util.Pair;
 
+import com.android.internal.util.Preconditions;
+
 import java.io.IOException;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
@@ -3116,6 +3118,18 @@ public final class BluetoothAdapter {
             }
         }
         return true;
+    }
+
+    /**
+     * Determines whether a String Bluetooth address, such as "00:43:A8:23:10:F0"
+     * is a RANDOM address that is resolvable by an IRK.
+     *
+     * @param address Bluetooth address as string
+     * @return true if the 2 Least Significant Bits of the address.
+     */
+    public static boolean isAddressRandomResolvable(@NonNull String address) {
+        Preconditions.checkNotNull(address);
+        return checkBluetoothAddress(address) && (Integer.parseInt(address.split(":")[5], 16) & 0b11) == 0b10;
     }
 
     @UnsupportedAppUsage
