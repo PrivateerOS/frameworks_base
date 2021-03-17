@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "77b199e2_4fffc6cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-03-17T10:58:51Z",
+      "side": 1,
+      "message": "Carrying over +2 from original change that had the comment removed",
+      "revId": "94b26e8bb44f1bca851e742baa68cf5a7778ba38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
