@@ -1,0 +1,354 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8704e8ba_c73c6a87",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "overall shape looks good to me!",
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "13b726b3_3f374129",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1028,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "Do we have any of these in practice?",
+      "range": {
+        "startLine": 1027,
+        "startChar": 4,
+        "endLine": 1028,
+        "endChar": 67
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97c05c5c_cbe69e23",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "is assumed?",
+      "range": {
+        "startLine": 586,
+        "startChar": 73,
+        "endLine": 586,
+        "endChar": 83
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df061e1e_ededcf1c",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 598,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "\u003e Please remove the trailing whitespace.\n\nPlease fix.",
+      "parentUuid": "0ebd4fd7_721aba4e",
+      "range": {
+        "startLine": 598,
+        "startChar": 10,
+        "endLine": 598,
+        "endChar": 11
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0029048_8934ccfc",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "d42eef7a_161d2b06",
+      "range": {
+        "startLine": 602,
+        "startChar": 0,
+        "endLine": 602,
+        "endChar": 112
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "640aa611_450bde3d",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 612,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "da2527d9_e39f418e",
+      "range": {
+        "startLine": 612,
+        "startChar": 0,
+        "endLine": 612,
+        "endChar": 102
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ffd28ac_87465b70",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 617,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "AddressType",
+      "range": {
+        "startLine": 617,
+        "startChar": 38,
+        "endLine": 617,
+        "endChar": 48
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2a629d1_07cafec4",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 621,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "\u003e Please remove the trailing whitespace.\n\nPlease fix.",
+      "parentUuid": "4d2b0600_1ed1f87b",
+      "range": {
+        "startLine": 621,
+        "startChar": 10,
+        "endLine": 621,
+        "endChar": 11
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d21c532_a06d1bf2",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "ea2cff47_c4f11813",
+      "range": {
+        "startLine": 625,
+        "startChar": 0,
+        "endLine": 625,
+        "endChar": 112
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "770c31c2_3d02fa73",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 637,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "27d36aef_005a0e95",
+      "range": {
+        "startLine": 637,
+        "startChar": 0,
+        "endLine": 637,
+        "endChar": 123
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52ef1915_a2eb9811",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 649,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "\u003e Please remove the trailing whitespace.\n\nPlease fix.",
+      "parentUuid": "553d6cb4_b051e14e",
+      "range": {
+        "startLine": 649,
+        "startChar": 10,
+        "endLine": 649,
+        "endChar": 11
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30a53ad6_1bfb1741",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 653,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "9de59ca7_d939e20b",
+      "range": {
+        "startLine": 653,
+        "startChar": 0,
+        "endLine": 653,
+        "endChar": 112
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e42b4ab_52dec7f7",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "d90f15ed_a1a92946",
+      "range": {
+        "startLine": 654,
+        "startChar": 0,
+        "endLine": 654,
+        "endChar": 107
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a18bc986_00048c8a",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "8d4d219e_2231a018",
+      "range": {
+        "startLine": 663,
+        "startChar": 0,
+        "endLine": 663,
+        "endChar": 133
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b600e952_3779f17f",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 668,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T17:53:03Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "7c16478d_d872fd7e",
+      "range": {
+        "startLine": 668,
+        "startChar": 0,
+        "endLine": 668,
+        "endChar": 136
+      },
+      "revId": "fe42eb22516d41f7102f6cc9f03511d0b37f9f39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
