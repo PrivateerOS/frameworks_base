@@ -1,0 +1,28 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9cbad88_9b30cc04",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 677,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-03-17T23:59:12Z",
+      "side": 1,
+      "message": "\u003e Please remove the trailing whitespace.\n\nPlease fix.",
+      "parentUuid": "baca8e69_35eb1f0a",
+      "range": {
+        "startLine": 677,
+        "startChar": 65,
+        "endLine": 677,
+        "endChar": 66
+      },
+      "revId": "3d31f8af7a6aa83ff288c2e8ccfb10ff9aa79da6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
