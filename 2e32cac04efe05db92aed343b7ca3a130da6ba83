@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0eb07339_92a0f935",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T21:55:52Z",
+      "side": 1,
+      "message": "+2 with nits fixed",
+      "revId": "2e32cac04efe05db92aed343b7ca3a130da6ba83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9749a472_d42b3a8e",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 629,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T21:55:52Z",
+      "side": 1,
+      "message": "Key",
+      "range": {
+        "startLine": 629,
+        "startChar": 78,
+        "endLine": 629,
+        "endChar": 85
+      },
+      "revId": "2e32cac04efe05db92aed343b7ca3a130da6ba83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3febbb0_2481b2ef",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 660,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2021-03-17T21:55:52Z",
+      "side": 1,
+      "message": "Key",
+      "range": {
+        "startLine": 660,
+        "startChar": 78,
+        "endLine": 660,
+        "endChar": 85
+      },
+      "revId": "2e32cac04efe05db92aed343b7ca3a130da6ba83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
