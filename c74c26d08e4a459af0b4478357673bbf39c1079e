@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62f427d5_3c984407",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4579,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-03-17T18:28:21Z",
+      "side": 1,
+      "message": "FYI. ServiceState#getDataNetworkType can not be used in javadoc if not exposed. This will cause linker error in build time:\nhttps://android-build.googleplex.com/builds/pending/P20755448/aosp_crosshatch-userdebug/latest/view/logs/build_error.log",
+      "revId": "c74c26d08e4a459af0b4478357673bbf39c1079e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
