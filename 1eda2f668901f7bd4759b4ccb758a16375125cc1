@@ -16,6 +16,24 @@
       "message": "From a naming perspective, I think it\u0027s always a given that the network must \"match\" the request, so may I suggest simplifying to \"registerBestNetworkCallback()\"?",
       "revId": "1eda2f668901f7bd4759b4ccb758a16375125cc1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1bcb113b_2ec9d792",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-03-17T07:57:38Z",
+      "side": 1,
+      "message": "Naming was discussed in aosp/1620899, while this is the first proposed name.\nMaybe defer this to API council to prevent bike-shedding?",
+      "parentUuid": "14718aca_370238cc",
+      "revId": "1eda2f668901f7bd4759b4ccb758a16375125cc1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
