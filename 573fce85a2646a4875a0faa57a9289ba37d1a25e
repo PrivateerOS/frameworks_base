@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0574abab_721a5283",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4577,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-03-17T22:57:47Z",
+      "side": 1,
+      "message": "Nit, suggest an @see annotation pointing to either TelephonyManager#getDataNetworkType()",
+      "range": {
+        "startLine": 4577,
+        "startChar": 36,
+        "endLine": 4577,
+        "endChar": 40
+      },
+      "revId": "573fce85a2646a4875a0faa57a9289ba37d1a25e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
