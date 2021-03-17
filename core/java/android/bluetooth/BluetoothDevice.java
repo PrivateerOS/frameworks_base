@@ -1002,6 +1002,27 @@ public final class BluetoothDevice implements Parcelable {
     public static final String EXTRA_MAS_INSTANCE =
             "android.bluetooth.device.extra.MAS_INSTANCE";
 
+    /** @hide */
+    @Retention(RetentionPolicy.SOURCE)
+    @IntDef(
+        prefix = { "ADDRESS_TYPE_" },
+        value = {
+            ADDRESS_TYPE_PUBLIC,
+            /* Address resolvable by IRK; 0x00 */
+            ADDRESS_TYPE_RANDOM_PRIVATE_RESOLVABLE,
+            /* Address _NOT_ resolvable by IRK; Changes every few minutes; 0x01 */
+            ADDRESS_TYPE_RANDOM_PRIVATE_NON_RESOLVABLE,
+        }
+    )
+    public @interface AddressType {}
+
+    /** MAC Address of the device */
+    public static final int ADDRESS_TYPE_PUBLIC = 0;
+    /** Address MAY be resolved with an IRK */
+    public static final int ADDRESS_TYPE_RANDOM_PRIVATE_RESOLVABLE = 1;
+    /** Address MAY NOT be resolved ever.  Uncommon, sometimes used for beacons. */
+    public static final int ADDRESS_TYPE_RANDOM_PRIVATE_NON_RESOLVABLE = 2;
+
     /**
      * Lazy initialization. Guaranteed final after first object constructed, or
      * getService() called.
@@ -1010,6 +1031,7 @@ public final class BluetoothDevice implements Parcelable {
     private static volatile IBluetooth sService;
 
     private final String mAddress;
+    @AddressType private final int mAddressType;
 
     /*package*/
     @UnsupportedAppUsage
@@ -1064,6 +1086,7 @@ public final class BluetoothDevice implements Parcelable {
         }
 
         mAddress = address;
+        mAddressType = ADDRESS_TYPE_PUBLIC;
     }
 
     @Override
