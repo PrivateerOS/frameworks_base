@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3bedd0c6_1356594f",
+        "filename": "packages/SystemUI/tests/src/com/android/systemui/qs/SecureSettingTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2021-03-18T19:36:13Z",
+      "side": 1,
+      "message": "No need, see other comment.",
+      "parentUuid": "f68010f6_97f49261",
+      "range": {
+        "startLine": 48,
+        "startChar": 69,
+        "endLine": 48,
+        "endChar": 88
+      },
+      "revId": "5a50d0ee5b943d458caecb962e937e7679ae495b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8291f931_3e395efa",
@@ -54,6 +78,24 @@
       "writtenOn": "2021-03-18T19:24:21Z",
       "side": 1,
       "message": "Won\u0027t this assertion be false on the second time you run this test?\nGiven that you set it to false on line 66.\n\nI believe we need to reset the value of the setting at the end of the test",
+      "revId": "5a50d0ee5b943d458caecb962e937e7679ae495b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b489e8f2_b8bf6e93",
+        "filename": "packages/SystemUI/tests/src/com/android/systemui/qs/SecureSettingTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2021-03-18T19:36:13Z",
+      "side": 1,
+      "message": "As far as I can tell we run under within a TestableContext that creates a special SettingProvider instance that stores the data and clobbers them every time we exit from the test.\nI just run the test twice to be sure, and indeed it does.",
+      "parentUuid": "8291f931_3e395efa",
       "revId": "5a50d0ee5b943d458caecb962e937e7679ae495b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
