@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7e97692_e506ca08",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1024,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2021-03-18T00:15:54Z",
+      "side": 1,
+      "message": "Per discussion, I think just ADDRESS_TYPE_RANDOM should be ok. \n\nWhether it is resolvable or not can be inferred from the address itself. \n\n* if public, then it is a standard 48 bit IEEE address in the format of [--- 23 bits OUI ---] [---- 23 bits device id ----]\n* if random, then it follows the format of [---- 46 bits of randomly selected bits (static or rotating) ----] [--- 2 feature bits indicate if it is resolvable ---]",
+      "range": {
+        "startLine": 1021,
+        "startChar": 0,
+        "endLine": 1024,
+        "endChar": 75
+      },
+      "revId": "d9ea3fd6e1116ce8d84fad932877b3f0265db570",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
