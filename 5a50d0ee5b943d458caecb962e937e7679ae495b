@@ -16,6 +16,46 @@
       "message": "This seems to do the job",
       "revId": "5a50d0ee5b943d458caecb962e937e7679ae495b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f68010f6_97f49261",
+        "filename": "packages/SystemUI/tests/src/com/android/systemui/qs/SecureSettingTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2021-03-18T19:24:21Z",
+      "side": 1,
+      "message": "let\u0027s use a setting that doesn\u0027t exist, so we don\u0027t change doze state on development phones",
+      "range": {
+        "startLine": 48,
+        "startChar": 69,
+        "endLine": 48,
+        "endChar": 88
+      },
+      "revId": "5a50d0ee5b943d458caecb962e937e7679ae495b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8291f931_3e395efa",
+        "filename": "packages/SystemUI/tests/src/com/android/systemui/qs/SecureSettingTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2021-03-18T19:24:21Z",
+      "side": 1,
+      "message": "Won\u0027t this assertion be false on the second time you run this test?\nGiven that you set it to false on line 66.\n\nI believe we need to reset the value of the setting at the end of the test",
+      "revId": "5a50d0ee5b943d458caecb962e937e7679ae495b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
