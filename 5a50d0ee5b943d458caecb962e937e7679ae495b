@@ -35,6 +35,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4000fd31_6cc86392",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2021-03-18T21:53:47Z",
+      "side": 1,
+      "message": "It\u0027s a merge conflict. I\u0027ll cherry-pick it and upload it to our internal branch.",
+      "revId": "5a50d0ee5b943d458caecb962e937e7679ae495b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f68010f6_97f49261",
