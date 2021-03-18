@@ -22,6 +22,30 @@
       },
       "revId": "d9ea3fd6e1116ce8d84fad932877b3f0265db570",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86d36918_6962252c",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1024,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2021-03-18T00:21:14Z",
+      "side": 1,
+      "message": "RANDOM STATIC: (addr \u0026 0b11) \u003d\u003d 0b11\nRANDOM RESOLVABLE: (addr \u0026 0b11) \u003d\u003d 0b10\nRANDOM non-RESOLVABLE: (addr \u0026 0b11) \u003d\u003d 0b00",
+      "parentUuid": "b7e97692_e506ca08",
+      "range": {
+        "startLine": 1021,
+        "startChar": 0,
+        "endLine": 1024,
+        "endChar": 75
+      },
+      "revId": "d9ea3fd6e1116ce8d84fad932877b3f0265db570",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
