@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f0753ec_7aa8a716",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2021-03-18T11:51:00Z",
+      "side": 1,
+      "message": "We added a few tiles that don\u0027t default to 0 on some configurations and currently SecureSetting assumes everything defaults to 0 which isn\u0027t always true.\nThis isn\u0027t really UI related, just functionality so I thought it would be accepted in AOSP",
+      "revId": "a69c4b3ab151b389474ee240663e7b0ccb3b7572",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
