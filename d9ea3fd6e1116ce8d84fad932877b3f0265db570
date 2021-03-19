@@ -46,6 +46,30 @@
       },
       "revId": "d9ea3fd6e1116ce8d84fad932877b3f0265db570",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47b6d65d_ad556acf",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1024,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-03-19T04:01:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86d36918_6962252c",
+      "range": {
+        "startLine": 1021,
+        "startChar": 0,
+        "endLine": 1024,
+        "endChar": 75
+      },
+      "revId": "d9ea3fd6e1116ce8d84fad932877b3f0265db570",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

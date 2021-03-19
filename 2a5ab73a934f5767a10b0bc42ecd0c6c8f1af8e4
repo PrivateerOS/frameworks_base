@@ -1,0 +1,28 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "440e3ab0_6ff935b9",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 3132,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-03-19T04:01:12Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "a16ee63e_77fc0b65",
+      "range": {
+        "startLine": 3132,
+        "startChar": 0,
+        "endLine": 3132,
+        "endChar": 110
+      },
+      "revId": "2a5ab73a934f5767a10b0bc42ecd0c6c8f1af8e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
