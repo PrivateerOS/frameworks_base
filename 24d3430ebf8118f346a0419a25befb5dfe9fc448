@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e04acb26_4f658090",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6598,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-19T09:02:32Z",
+      "side": 1,
+      "message": "Presumably you\u0027re switching this to the new code with no fallback because nothing in the tree uses it?",
+      "range": {
+        "startLine": 6598,
+        "startChar": 20,
+        "endLine": 6598,
+        "endChar": 65
+      },
+      "revId": "24d3430ebf8118f346a0419a25befb5dfe9fc448",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
