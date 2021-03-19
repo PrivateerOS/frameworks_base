@@ -70,6 +70,29 @@
       },
       "revId": "2a5ab73a934f5767a10b0bc42ecd0c6c8f1af8e4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "818a4412_b367a22f",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 691,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2021-03-19T10:07:27Z",
+      "side": 1,
+      "message": "this check is not necessary as the address used in the IRK API is the Peer\u0027s Identity Address, which can be public or random static and would not be resolvable.",
+      "range": {
+        "startLine": 690,
+        "startChar": 12,
+        "endLine": 691,
+        "endChar": 92
+      },
+      "revId": "2a5ab73a934f5767a10b0bc42ecd0c6c8f1af8e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
