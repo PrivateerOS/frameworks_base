@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5788cefd_85d4d3ae",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/policy/NetworkControllerImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-03-19T05:19:12Z",
+      "side": 1,
+      "message": "When trying to determine if the phone supports mobile data (not whether it has a cellular radio, for example for airplane mode), you should actually use:\nTelephonyManager.isDataCapable",
+      "range": {
+        "startLine": 220,
+        "startChar": 32,
+        "endLine": 220,
+        "endChar": 98
+      },
+      "revId": "e393a967042a507d16f6077f3b7cef7d003a4a06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
