@@ -1,0 +1,52 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20847af0_c9ab025a",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 629,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-03-19T21:35:12Z",
+      "side": 1,
+      "message": "\u003e Please remove the trailing whitespace.\n\nPlease fix.",
+      "parentUuid": "adf79463_575376e3",
+      "range": {
+        "startLine": 629,
+        "startChar": 93,
+        "endLine": 629,
+        "endChar": 94
+      },
+      "revId": "e011a43023564f826f6b0d4037d40262dad14142",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5cc22421_2e69f78b",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 692,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-03-19T21:35:12Z",
+      "side": 1,
+      "message": "\u003e Common typo found: \"Adress\" -- should it be \"Address\"?\n\u003e Note: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.\n\nPlease fix.",
+      "parentUuid": "c06c4e3a_5a1151a2",
+      "range": {
+        "startLine": 692,
+        "startChar": 68,
+        "endLine": 692,
+        "endChar": 74
+      },
+      "revId": "e011a43023564f826f6b0d4037d40262dad14142",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
