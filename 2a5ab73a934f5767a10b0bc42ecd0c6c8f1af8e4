@@ -49,6 +49,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5072853f_a1eabe39",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 608,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-03-19T21:33:38Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "f4f4fe07_bbb84c2e",
+      "range": {
+        "startLine": 608,
+        "startChar": 0,
+        "endLine": 608,
+        "endChar": 113
+      },
+      "revId": "2a5ab73a934f5767a10b0bc42ecd0c6c8f1af8e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbab8a16_9ef4380f",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-03-19T21:33:38Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "a2e4eca2_a0b5712e",
+      "range": {
+        "startLine": 628,
+        "startChar": 0,
+        "endLine": 628,
+        "endChar": 102
+      },
+      "revId": "2a5ab73a934f5767a10b0bc42ecd0c6c8f1af8e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0ef59542_798ad007",
@@ -72,6 +120,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2112e15e_dad9a8cf",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 639,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-03-19T21:33:38Z",
+      "side": 1,
+      "message": "Seems like we have this implemented backwards.  If we get passed an IRK the address should ONLY BE PUBLIC or RANDOM STATIC. As we cannot resolve a RANDOM (resolvable/nonresolvable) address from a RANDOM (resolvable/nonresolvable) address with the IRK.\n\nModified as discussed",
+      "parentUuid": "0ef59542_798ad007",
+      "range": {
+        "startLine": 639,
+        "startChar": 40,
+        "endLine": 639,
+        "endChar": 90
+      },
+      "revId": "2a5ab73a934f5767a10b0bc42ecd0c6c8f1af8e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "818a4412_b367a22f",
@@ -85,6 +157,54 @@
       "writtenOn": "2021-03-19T10:07:27Z",
       "side": 1,
       "message": "this check is not necessary as the address used in the IRK API is the Peer\u0027s Identity Address, which can be public or random static and would not be resolvable.",
+      "range": {
+        "startLine": 690,
+        "startChar": 12,
+        "endLine": 691,
+        "endChar": 92
+      },
+      "revId": "2a5ab73a934f5767a10b0bc42ecd0c6c8f1af8e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95c1cd44_d2ad3b43",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 691,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-03-19T21:33:38Z",
+      "side": 1,
+      "message": "fixed as we discussed",
+      "parentUuid": "818a4412_b367a22f",
+      "range": {
+        "startLine": 690,
+        "startChar": 12,
+        "endLine": 691,
+        "endChar": 92
+      },
+      "revId": "2a5ab73a934f5767a10b0bc42ecd0c6c8f1af8e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59e2b809_6bd8f458",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 691,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-03-19T21:33:38Z",
+      "side": 1,
+      "message": "Seems like we have this implemented backwards.  If we get passed an IRK the address should ONLY BE PUBLIC. As we cannot resolve a RANDOM address from a RANDOM address with the IRK.\n\nThus we want to set the target deviceAddress and the IRK to use in order to resolve the address and detect a match.",
+      "parentUuid": "818a4412_b367a22f",
       "range": {
         "startLine": 690,
         "startChar": 12,
