@@ -47,6 +47,29 @@
       },
       "revId": "2a5ab73a934f5767a10b0bc42ecd0c6c8f1af8e4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ef59542_798ad007",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 639,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2021-03-19T10:01:44Z",
+      "side": 1,
+      "message": "I just realized that the deviceAddress we put in here is the Peer Identity Address, which is either a Public Address or a Random Static Address. Therefore, we would still need the address type argument.",
+      "range": {
+        "startLine": 639,
+        "startChar": 40,
+        "endLine": 639,
+        "endChar": 90
+      },
+      "revId": "2a5ab73a934f5767a10b0bc42ecd0c6c8f1af8e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
