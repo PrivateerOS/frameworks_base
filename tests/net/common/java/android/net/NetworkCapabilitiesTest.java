@@ -35,18 +35,18 @@ import static android.net.NetworkCapabilities.NET_CAPABILITY_OEM_PRIVATE;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_PARTIAL_CONNECTIVITY;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_VALIDATED;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_WIFI_P2P;
-import static android.net.NetworkCapabilities.RESTRICTED_CAPABILITIES;
 import static android.net.NetworkCapabilities.SIGNAL_STRENGTH_UNSPECIFIED;
 import static android.net.NetworkCapabilities.TRANSPORT_CELLULAR;
 import static android.net.NetworkCapabilities.TRANSPORT_TEST;
 import static android.net.NetworkCapabilities.TRANSPORT_VPN;
 import static android.net.NetworkCapabilities.TRANSPORT_WIFI;
 import static android.net.NetworkCapabilities.TRANSPORT_WIFI_AWARE;
-import static android.net.NetworkCapabilities.UNRESTRICTED_CAPABILITIES;
 import static android.os.Process.INVALID_UID;
 
 import static com.android.modules.utils.build.SdkLevel.isAtLeastR;
 import static com.android.modules.utils.build.SdkLevel.isAtLeastS;
+import static com.android.net.module.util.NetworkCapabilitiesUtils.RESTRICTED_CAPABILITIES;
+import static com.android.net.module.util.NetworkCapabilitiesUtils.UNRESTRICTED_CAPABILITIES;
 import static com.android.testutils.MiscAsserts.assertEmpty;
 import static com.android.testutils.MiscAsserts.assertThrows;
 import static com.android.testutils.ParcelUtils.assertParcelSane;
@@ -72,6 +72,7 @@ import android.util.ArraySet;
 
 import androidx.test.runner.AndroidJUnit4;
 
+import com.android.net.module.util.NetworkCapabilitiesUtils;
 import com.android.testutils.CompatUtil;
 import com.android.testutils.DevSdkIgnoreRule;
 import com.android.testutils.DevSdkIgnoreRule.IgnoreUpTo;
@@ -947,20 +948,20 @@ public class NetworkCapabilitiesTest {
     public void testDeduceRestrictedCapability() {
         final NetworkCapabilities nc = new NetworkCapabilities();
         // Default capabilities don't have restricted capability.
-        assertFalse(nc.deduceRestrictedCapability());
+        assertFalse(NetworkCapabilitiesUtils.inferRestrictedCapability(nc));
         // If there is a force restricted capability, then the network capabilities is restricted.
         nc.addCapability(NET_CAPABILITY_OEM_PAID);
         nc.addCapability(NET_CAPABILITY_INTERNET);
-        assertTrue(nc.deduceRestrictedCapability());
+        assertTrue(NetworkCapabilitiesUtils.inferRestrictedCapability(nc));
         // Except for the force restricted capability, if there is any unrestricted capability in
         // capabilities, then the network capabilities is not restricted.
         nc.removeCapability(NET_CAPABILITY_OEM_PAID);
         nc.addCapability(NET_CAPABILITY_CBS);
-        assertFalse(nc.deduceRestrictedCapability());
+        assertFalse(NetworkCapabilitiesUtils.inferRestrictedCapability(nc));
         // Except for the force restricted capability, the network capabilities will only be treated
         // as restricted when there is no any unrestricted capability.
         nc.removeCapability(NET_CAPABILITY_INTERNET);
-        assertTrue(nc.deduceRestrictedCapability());
+        assertTrue(NetworkCapabilitiesUtils.inferRestrictedCapability(nc));
     }
 
     private void assertNoTransport(NetworkCapabilities nc) {
