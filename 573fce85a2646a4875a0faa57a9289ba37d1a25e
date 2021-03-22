@@ -39,6 +39,30 @@
       },
       "revId": "573fce85a2646a4875a0faa57a9289ba37d1a25e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23f7d5a4_5a7b9f73",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4577,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-03-22T18:19:08Z",
+      "side": 1,
+      "message": "This is done in the first patch. But ServiceState#getDataNetworkType is hidden and we don\u0027t want to public it now. Add the javadoc here brought us a link error and fail to pass the build.",
+      "parentUuid": "0574abab_721a5283",
+      "range": {
+        "startLine": 4577,
+        "startChar": 36,
+        "endLine": 4577,
+        "endChar": 40
+      },
+      "revId": "573fce85a2646a4875a0faa57a9289ba37d1a25e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
