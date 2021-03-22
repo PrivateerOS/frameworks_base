@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "406b4a9f_5e21f7a4",
+        "filename": "tests/net/common/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 948,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-22T06:09:37Z",
+      "side": 1,
+      "message": "Infer ?",
+      "range": {
+        "startLine": 948,
+        "startChar": 20,
+        "endLine": 948,
+        "endChar": 26
+      },
+      "revId": "8e67d9112cdff14ac7db3c4fc75e7cf67f6ea8ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e21c091e_972c625f",
+        "filename": "tests/net/common/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 948,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-22T06:09:37Z",
+      "side": 1,
+      "message": "This should be testing maybeMarkCapabilitiesRestricted instead. It\u0027s the method in NC.\n\nYou may want to test inferRestrictedCapabilities but ideally that should be in the frameworks/libs/net test.",
+      "range": {
+        "startLine": 948,
+        "startChar": 0,
+        "endLine": 948,
+        "endChar": 50
+      },
+      "revId": "8e67d9112cdff14ac7db3c4fc75e7cf67f6ea8ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
