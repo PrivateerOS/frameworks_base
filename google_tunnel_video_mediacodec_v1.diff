@@ -1,0 +1,47 @@
+commit 550ba8e32ece77d42fb6f2b3484a45d37ab27bdf
+Author: ted.sun <ted.sun@mediatek.com>
+Date:   Fri Jul 24 11:59:42 2020 +0800
+
+    MediaCodec: support changing audio-hw-sync-id during playback.
+    
+    Bug: 151997287
+    Test: local test ok.
+    Change-Id: I63df19288401b9720a2409c4d5978a0436a57280
+
+diff --git a/media/java/android/media/MediaCodec.java b/media/java/android/media/MediaCodec.java
+index 62d76c0d..99a41092 100644
+--- a/media/java/android/media/MediaCodec.java
++++ b/media/java/android/media/MediaCodec.java
+@@ -4411,14 +4411,25 @@ final public class MediaCodec {
+ 
+         int i = 0;
+         for (final String key: params.keySet()) {
+-            keys[i] = key;
+-            Object value = params.get(key);
+-
+-            // Bundle's byte array is a byte[], JNI layer only takes ByteBuffer
+-            if (value instanceof byte[]) {
+-                values[i] = ByteBuffer.wrap((byte[])value);
++            if (key.equals(MediaFormat.KEY_AUDIO_SESSION_ID)) {
++                int sessionId = 0;
++                try {
++                    sessionId = (Integer)params.get(key);
++                } catch (Exception e) {
++                    throw new IllegalArgumentException("Wrong Session ID Parameter!");
++                }
++                keys[i] = "audio-hw-sync";
++                values[i] = AudioSystem.getAudioHwSyncForSession(sessionId);
+             } else {
+-                values[i] = value;
++                keys[i] = key;
++                Object value = params.get(key);
++
++                // Bundle's byte array is a byte[], JNI layer only takes ByteBuffer
++                if (value instanceof byte[]) {
++                    values[i] = ByteBuffer.wrap((byte[])value);
++                } else {
++                    values[i] = value;
++                }
+             }
+             ++i;
+         }
