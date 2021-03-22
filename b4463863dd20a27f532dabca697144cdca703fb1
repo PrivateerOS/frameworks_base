@@ -22,6 +22,30 @@
       },
       "revId": "b4463863dd20a27f532dabca697144cdca703fb1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a993c936_6fe9a925",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 4577,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-03-22T18:56:37Z",
+      "side": 1,
+      "message": "Hi Tyler. \n\n@link was add in the patch #1 and we got link error since ServiceState#getDataNetworkType is not public.\n\nWe have to remove it to pass build. We think it is NOT a good time to expose ServiceState#getDataNetworkType at current stage.\nThanks",
+      "parentUuid": "df306a61_7ec99360",
+      "range": {
+        "startLine": 4577,
+        "startChar": 36,
+        "endLine": 4577,
+        "endChar": 41
+      },
+      "revId": "b4463863dd20a27f532dabca697144cdca703fb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
