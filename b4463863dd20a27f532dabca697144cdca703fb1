@@ -46,6 +46,30 @@
       },
       "revId": "b4463863dd20a27f532dabca697144cdca703fb1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "646c4553_c26347e8",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 4577,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-03-22T19:27:38Z",
+      "side": 1,
+      "message": "Tyler, thanks for help offline.\n\nThe javadoc is updated, with the link to TelephonyManager#getDataNetworkType(). Nathan actually provided the same comments, I mis-understood it.",
+      "parentUuid": "a993c936_6fe9a925",
+      "range": {
+        "startLine": 4577,
+        "startChar": 36,
+        "endLine": 4577,
+        "endChar": 41
+      },
+      "revId": "b4463863dd20a27f532dabca697144cdca703fb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
