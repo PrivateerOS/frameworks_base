@@ -16,6 +16,24 @@
       "message": "Looks like you need to update the following test: com.android.systemui.volume.VolumeDialogImplTest#testVibrateOnRingerChangedToVibrate ",
       "revId": "e547daced04e4ce734b008155c2638d19f1dc621",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f27ae25_c27b9e44",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2021-03-22T20:28:02Z",
+      "side": 1,
+      "message": "I think it\u0027s another case of internal only test.",
+      "parentUuid": "856a4788_53c1943e",
+      "revId": "e547daced04e4ce734b008155c2638d19f1dc621",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
