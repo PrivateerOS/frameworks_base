@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dfea57fc_103d7890",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-03-23T04:44:35Z",
+      "side": 1,
+      "message": "Feel free to submit to unblock the OTA, but can we follow up with the change that will pass a non null package stats. It will be good to get telemetry out of dex2oat-otas as well.",
+      "revId": "6e10a407598f94098f601db6a849c8cf5ff4541f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
