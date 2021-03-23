@@ -69,6 +69,24 @@
       "message": "I\u0027m cherry-picking this one as well and writing the test ;-)",
       "revId": "e547daced04e4ce734b008155c2638d19f1dc621",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc20c502_d05b6c64",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1090594
+      },
+      "writtenOn": "2021-03-23T22:15:18Z",
+      "side": 1,
+      "message": "thank you~",
+      "parentUuid": "e2c747f4_8c30c53a",
+      "revId": "e547daced04e4ce734b008155c2638d19f1dc621",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
