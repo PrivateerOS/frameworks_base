@@ -16,6 +16,24 @@
       "message": "Feel free to submit to unblock the OTA, but can we follow up with the change that will pass a non null package stats. It will be good to get telemetry out of dex2oat-otas as well.",
       "revId": "6e10a407598f94098f601db6a849c8cf5ff4541f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3e745fe_5b401542",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047769
+      },
+      "writtenOn": "2021-03-23T15:52:02Z",
+      "side": 1,
+      "message": "We can\u0027t OTAPreopt uses the dexopt call to collect the list of dexs to compile in the chroot. See https://cs.android.com/android/platform/superproject/+/master:frameworks/base/services/core/java/com/android/server/pm/OtaDexoptService.java;l\u003d348?q\u003dOtaDexOpt\u0026ss\u003dandroid%2Fplatform%2Fsuperproject\n\nAlso this needs to be merged into SC-dev first so ptal go/ag/13971766",
+      "parentUuid": "dfea57fc_103d7890",
+      "revId": "6e10a407598f94098f601db6a849c8cf5ff4541f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
