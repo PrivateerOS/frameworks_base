@@ -69,6 +69,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e43fee4a_f12c8b3d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2021-03-23T17:12:10Z",
+      "side": 1,
+      "message": "Nice, thanks.\nHave a good day!",
+      "parentUuid": "284c5a4c_f2f489ca",
+      "revId": "5a50d0ee5b943d458caecb962e937e7679ae495b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f68010f6_97f49261",
