@@ -52,6 +52,23 @@
       "parentUuid": "856a4788_53c1943e",
       "revId": "e547daced04e4ce734b008155c2638d19f1dc621",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2c747f4_8c30c53a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2021-03-23T22:13:09Z",
+      "side": 1,
+      "message": "I\u0027m cherry-picking this one as well and writing the test ;-)",
+      "revId": "e547daced04e4ce734b008155c2638d19f1dc621",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
