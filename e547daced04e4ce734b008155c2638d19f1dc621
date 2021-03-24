@@ -121,6 +121,24 @@
       "message": "Those comments were on the other (abandoned) cl, but the comment about this not happening when DND state changes and that method being @hide are still valid",
       "revId": "e547daced04e4ce734b008155c2638d19f1dc621",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7d2e216_041183c0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1090594
+      },
+      "writtenOn": "2021-03-24T02:23:38Z",
+      "side": 1,
+      "message": "\u003eHow does this change the vibration?\n\nIt makes it so that VolumeDialogImpl::onStateChangedH() does not vibrate when the dialog isn\u0027t shown.\n\n\u003einitDialog appears to be performing the same logic?\n\nI don\u0027t really understand...\n\n\u003eAlso if this were a problem, wouldn\u0027t you have extra haptics every time the DND state changed?\n\nIt seems to do exactly that. If I set my phone to AudioManager.RINGER_MODE_VIBRATE and then set DND to \u0027total silence\u0027 I do get haptics vibration on disabling DND as it\u0027s switching back to AudioManager.RINGER_MODE_VIBRATE.\n\n\u003ePlus setRingerModeInternal is an @hide api\n\nYeah, I\u0027m using it from system app so that I can switch ringer mode on alert slider key events.",
+      "parentUuid": "4c8f14cd_2ee7b30f",
+      "revId": "e547daced04e4ce734b008155c2638d19f1dc621",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
