@@ -16,6 +16,23 @@
       "message": "Maybe wrapping the whole body in a try/catch block would be more future proof and could handle any non caught exception too.\nCan\u0027t we add a nothrow annotation to the main?",
       "revId": "db15f909e1aee8dd032a69e98b27385a691f0f19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9decf3ba_4510d0ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2021-03-24T23:16:51Z",
+      "side": 1,
+      "message": "Hmm, I\u0027ve done that, but I\u0027m concerned that even that might not be enough. I booted the patched image on the M1 and ran \"monkey\", which gave me this tombstone.\n\n*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***\nBuild fingerprint: \u0027Android/sdk_phone_arm64/emulator_arm64:S/AOSP.MASTER/eng.pcc.20210317.131853:userdebug/test-keys\u0027\nRevision: \u00270\u0027\nABI: \u0027arm64\u0027\nTimestamp: 2021-03-24 13:50:58.059935149-0700\npid: 3453, tid: 3453, name: ocessService0:0  \u003e\u003e\u003e com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 \u003c\u003c\u003c\nuid: 99000\nsignal 0 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr --------\n    x0  0000000012c43dd0  x1  0000000000000001  x2  0000000000000000  x3  0000000000000000\n    x4  0000007fd27c03c0  x5  0000007bf154a8be  x6  0000000000000000  x7  0000000000000000\n    x8  1fee3d275f07edb0  x9  1fee3d275f07edb0  x10 000000000000004c  x11 0000000000000000\n    x12 0000007ea1464988  x13 0000007ea1464990  x14 0000007fd27bfc00  x15 0000000000000030\n    x16 0000007fd27bfe70  x17 0000000000000089  x18 0000007eb10de000  x19 0000007fd27c03c0\n    x20 b400007d67d54be0  x21 000000006ff541e8  x22 0000000000000008  x23 0000007fd27c01b0\n    x24 000000006ff541e8  x25 b400007cd7d59cc0  x26 0000007eb0234000  x27 000000000000008d\n    x28 0000000000000001  x29 0000007fd27c0110\n    lr  0020007bf3b7f878  sp  0000007fd27c00e0  pc  0020007bf3b7f878  pst 0000000060001000\n\nbacktrace:\n      #00 pc 0020007bf3b7f878  \u003cunknown\u003e\n\nI haven\u0027t yet figured out why the backtrace isn\u0027t working. But if I symbolize the top two frames manually I get:\n\nart::interpreter::ArtInterpreterToCompiledCodeBridge(art::Thread*, art::ArtMethod*, art::ShadowFrame*, unsigned short, art::JValue*)\nart/runtime/interpreter/interpreter_common.cc:0:11\nbool art::interpreter::DoCallCommon\u003cfalse, false\u003e(art::ArtMethod*, art::Thread*, art::ShadowFrame\u0026, art::JValue*, unsigned short, unsigned int (\u0026) [5], unsigned int)\nart/runtime/interpreter/interpreter_common.cc:0:0\nbool art::interpreter::DoCall\u003cfalse, false\u003e(art::ArtMethod*, art::Thread*, art::ShadowFrame\u0026, art::Instruction const*, unsigned short, art::JValue*)\nart/runtime/interpreter/interpreter_common.cc:1432:10\n\nSo I\u0027m wondering whether ART can insert an \"interpreter frame\" in the stack trace, which could invalidate this entire approach, which seems to be based on an assumption that no C++ frames appear anywhere between the Java main and HandlePAuthKeyChange.\n\nI wonder whether it would be better to reset IA on each thread, rather than on each zygote child. The downside is that the main thread in each zygote child would have the same IA, but as far as I know not a lot of code runs on the zygote\u0027s main thread anyway.",
+      "revId": "db15f909e1aee8dd032a69e98b27385a691f0f19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
