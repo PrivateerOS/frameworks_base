@@ -104,6 +104,23 @@
       "message": "Some comments from Julia:\n\nHow does this change the vibration? initDialog appears to be performing the same logic?\nAlso if this were a problem, wouldn\u0027t you have extra haptics every time the DND state changed? \nPlus setRingerModeInternal is an @hide api",
       "revId": "e547daced04e4ce734b008155c2638d19f1dc621",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "325df3f1_8a7d7f71",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2021-03-24T02:19:52Z",
+      "side": 1,
+      "message": "Those comments were on the other (abandoned) cl, but the comment about this not happening when DND state changes and that method being @hide are still valid",
+      "revId": "e547daced04e4ce734b008155c2638d19f1dc621",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
