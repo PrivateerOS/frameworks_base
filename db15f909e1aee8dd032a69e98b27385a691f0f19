@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5369cf4a_5398fc8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470412
+      },
+      "writtenOn": "2021-03-24T13:10:10Z",
+      "side": 1,
+      "message": "Maybe wrapping the whole body in a try/catch block would be more future proof and could handle any non caught exception too.\nCan\u0027t we add a nothrow annotation to the main?",
+      "revId": "db15f909e1aee8dd032a69e98b27385a691f0f19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
