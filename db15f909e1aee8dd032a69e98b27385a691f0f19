@@ -51,6 +51,24 @@
       "parentUuid": "9decf3ba_4510d0ba",
       "revId": "db15f909e1aee8dd032a69e98b27385a691f0f19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52150d74_e4e71717",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2021-03-25T01:26:30Z",
+      "side": 1,
+      "message": "If I rebuild WebView with the sandbox changed to allow the prctl, i.e.\n\ndiff --git a/sandbox/linux/seccomp-bpf-helpers/syscall_parameters_restrictions.cc b/sandbox/linux/seccomp-bpf-helpers/syscall_parameters_restricti\nons.cc\nindex 2a97d3916c89..8ff0595d826a 100644\n--- a/sandbox/linux/seccomp-bpf-helpers/syscall_parameters_restrictions.cc\n+++ b/sandbox/linux/seccomp-bpf-helpers/syscall_parameters_restrictions.cc\n@@ -159,6 +159,10 @@ ResultExpr RestrictCloneToThreadsAndEPERMFork() {\n       .Else(CrashSIGSYSClone());\n }\n \n+#ifndef PR_PAC_RESET_KEYS\n+#define PR_PAC_RESET_KEYS 54\n+#endif\n+\n ResultExpr RestrictPrctl() {\n   // Will need to add seccomp compositing in the future. PR_SET_PTRACER is\n   // used by breakpad but not needed anymore.\n@@ -167,7 +171,7 @@ ResultExpr RestrictPrctl() {\n       .CASES((PR_GET_NAME, PR_SET_NAME, PR_GET_DUMPABLE, PR_SET_DUMPABLE\n #if defined(OS_ANDROID)\n               , PR_SET_VMA, PR_SET_PTRACER, PR_SET_TIMERSLACK\n-              , PR_GET_NO_NEW_PRIVS\n+              , PR_GET_NO_NEW_PRIVS, PR_PAC_RESET_KEYS\n \n // Enable PR_SET_TIMERSLACK_PID, an Android custom prctl which is used in:\n // https://android.googlesource.com/platform/system/core/+/lollipop-release/libcutils/sched_policy.c.\n\nWebView seems to work fine, and monkey produces no tombstones.\n\nSo I\u0027m inclined to say that we should just do things this way instead.",
+      "parentUuid": "6db033e8_8d8901d0",
+      "revId": "db15f909e1aee8dd032a69e98b27385a691f0f19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
