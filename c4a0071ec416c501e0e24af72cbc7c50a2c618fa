@@ -46,6 +46,30 @@
       },
       "revId": "c4a0071ec416c501e0e24af72cbc7c50a2c618fa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2caf14e_8966949b",
+        "filename": "core/java/android/net/netstats/provider/NetworkStatsProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-03-25T01:36:55Z",
+      "side": 1,
+      "message": "Removed",
+      "parentUuid": "c93fd4d1_d2cc6cd0",
+      "range": {
+        "startLine": 198,
+        "startChar": 19,
+        "endLine": 198,
+        "endChar": 22
+      },
+      "revId": "c4a0071ec416c501e0e24af72cbc7c50a2c618fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
