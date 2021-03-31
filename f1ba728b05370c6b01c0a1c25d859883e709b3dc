@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b95b893d_667a4712",
+        "filename": "core/java/android/speech/SpeechRecognizer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2021-03-31T18:00:09Z",
+      "side": 1,
+      "message": "remove? \u003cpre\u003e{@code ...}\u003c/pre\u003e should be enough to render the code block",
+      "range": {
+        "startLine": 210,
+        "startChar": 12,
+        "endLine": 210,
+        "endChar": 18
+      },
+      "revId": "f1ba728b05370c6b01c0a1c25d859883e709b3dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
