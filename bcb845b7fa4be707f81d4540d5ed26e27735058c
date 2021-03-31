@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7bb26fe_610ab889",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9539,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-31T03:50:44Z",
+      "side": 1,
+      "message": "Let\u0027s not mention CTS explicitly. It\u0027s just for testing purposes, and it\u0027s fine because we can\u0027t do damage with these test networks.",
+      "range": {
+        "startLine": 9539,
+        "startChar": 71,
+        "endLine": 9539,
+        "endChar": 74
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5abb7d07_60346e80",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9541,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-31T03:50:44Z",
+      "side": 1,
+      "message": "Maybe we don\u0027t need this context",
+      "range": {
+        "startLine": 9539,
+        "startChar": 89,
+        "endLine": 9541,
+        "endChar": 89
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b69d6a3_b072f8c0",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9542,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-31T03:50:44Z",
+      "side": 1,
+      "message": "I do think it would be clearer in terms of structure if this method didn\u0027t do any permissions checks and just returned whether this is a test object. Then you could have the permission checks in an else{} block here.\n\nThen rename to isTestOemNetworkPreference or something.",
+      "range": {
+        "startLine": 9542,
+        "startChar": 13,
+        "endLine": 9542,
+        "endChar": 48
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1a2d71b_3d856f7a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9570,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-31T03:50:44Z",
+      "side": 1,
+      "message": "I don\u0027t think we should be testing the package, only the permission.",
+      "range": {
+        "startLine": 9570,
+        "startChar": 8,
+        "endLine": 9570,
+        "endChar": 56
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f98f9ad5_de22f230",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9586,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-31T03:50:44Z",
+      "side": 1,
+      "message": "Can\u0027t we just say \u003e 0 ? And in fact \u003c\u003d MAX_PREFERENCE ?",
+      "range": {
+        "startLine": 9586,
+        "startChar": 29,
+        "endLine": 9586,
+        "endChar": 37
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebe90719_3502b4ff",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 10566,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-31T03:50:44Z",
+      "side": 1,
+      "message": "Considering this is the only diff from the method above let\u0027s cut down on the copy-paste",
+      "range": {
+        "startLine": 10566,
+        "startChar": 16,
+        "endLine": 10566,
+        "endChar": 48
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3d83eda_f3724c53",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 10749,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-31T03:50:44Z",
+      "side": 1,
+      "message": "To avoid having the two confusing names, let\u0027s have an overload that takes a boolean that indicates whether FEATURE_AUTOMOTIVE is on.",
+      "range": {
+        "startLine": 10742,
+        "startChar": 0,
+        "endLine": 10749,
+        "endChar": 30
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
