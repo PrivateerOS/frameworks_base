@@ -16,6 +16,24 @@
       "message": "Thanks for fixing this. But... a better fix might be to store a boolean (or a pointer) in NetworkRequestInfo indicating which counter was incremented, and then on unregister, decrement that counter.\n\nIt\u0027s possible, at least in theory, happen that a request is unregistered by a different party than the one that registered it (e.g., the system server unregistering an NRI that an app registered). In fact I think there\u0027s an actual codepath that does it: declareNetworkRequestUnfulfillable -\u003e handleReleaseNetworkRequest -\u003e handleRemoveNetworkRequest.",
       "revId": "20722044afb462e3121928173418639b8aacc6b4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dcfc3f98_6dc1b2e1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-04-01T08:59:12Z",
+      "side": 1,
+      "message": "I prefer the \"pointer\" approach and will pursue that.\n\nIt doesn\u0027t matter that the process unregistering the request is different – what matters is whether the callback\u0027s stored UID currently has MAINLINE_NETWORK_STACK. So there is no actual crash in the production code at all, because there is no way for a process to gain or lose this permission.",
+      "parentUuid": "6b9919b8_f31a5d29",
+      "revId": "20722044afb462e3121928173418639b8aacc6b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
