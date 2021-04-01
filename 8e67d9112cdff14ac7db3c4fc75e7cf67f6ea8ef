@@ -45,6 +45,54 @@
       },
       "revId": "8e67d9112cdff14ac7db3c4fc75e7cf67f6ea8ef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9232016_fe4fd510",
+        "filename": "tests/net/common/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 948,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-04-01T11:37:42Z",
+      "side": 1,
+      "message": "Done, l.105 already covered maybeMarkCapabilitiesRestricted so move this test to frameworks/libs/net\nAlso move the test of restricted/unrestricted constants to libs/net test.",
+      "parentUuid": "e21c091e_972c625f",
+      "range": {
+        "startLine": 948,
+        "startChar": 0,
+        "endLine": 948,
+        "endChar": 50
+      },
+      "revId": "8e67d9112cdff14ac7db3c4fc75e7cf67f6ea8ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13ff6146_e2b2004a",
+        "filename": "tests/net/common/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 948,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-04-01T11:37:42Z",
+      "side": 1,
+      "message": "Done, move to libs/net test.",
+      "parentUuid": "406b4a9f_5e21f7a4",
+      "range": {
+        "startLine": 948,
+        "startChar": 20,
+        "endLine": 948,
+        "endChar": 26
+      },
+      "revId": "8e67d9112cdff14ac7db3c4fc75e7cf67f6ea8ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
