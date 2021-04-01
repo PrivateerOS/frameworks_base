@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b9919b8_f31a5d29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-04-01T08:53:38Z",
+      "side": 1,
+      "message": "Thanks for fixing this. But... a better fix might be to store a boolean (or a pointer) in NetworkRequestInfo indicating which counter was incremented, and then on unregister, decrement that counter.\n\nIt\u0027s possible, at least in theory, happen that a request is unregistered by a different party than the one that registered it (e.g., the system server unregistering an NRI that an app registered). In fact I think there\u0027s an actual codepath that does it: declareNetworkRequestUnfulfillable -\u003e handleReleaseNetworkRequest -\u003e handleRemoveNetworkRequest.",
+      "revId": "20722044afb462e3121928173418639b8aacc6b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
