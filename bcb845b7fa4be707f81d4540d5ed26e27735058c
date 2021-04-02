@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "210f260d_df54ff68",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9539,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-04-02T00:32:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7bb26fe_610ab889",
+      "range": {
+        "startLine": 9539,
+        "startChar": 71,
+        "endLine": 9539,
+        "endChar": 74
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5abb7d07_60346e80",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-03-31T03:50:44Z",
       "side": 1,
       "message": "Maybe we don\u0027t need this context",
+      "range": {
+        "startLine": 9539,
+        "startChar": 89,
+        "endLine": 9541,
+        "endChar": 89
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ea3b786b_cf5f330f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9541,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-04-02T00:32:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5abb7d07_60346e80",
       "range": {
         "startLine": 9539,
         "startChar": 89,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8929a768_306b08a5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9542,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-04-02T00:32:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0b69d6a3_b072f8c0",
+      "range": {
+        "startLine": 9542,
+        "startChar": 13,
+        "endLine": 9542,
+        "endChar": 48
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c1a2d71b_3d856f7a",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-03-31T03:50:44Z",
       "side": 1,
       "message": "I don\u0027t think we should be testing the package, only the permission.",
+      "range": {
+        "startLine": 9570,
+        "startChar": 8,
+        "endLine": 9570,
+        "endChar": 56
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4f172a0_fe561b8d",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9570,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-04-02T00:32:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c1a2d71b_3d856f7a",
       "range": {
         "startLine": 9570,
         "startChar": 8,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd72b534_d7a1203e",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9586,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-04-02T00:32:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f98f9ad5_de22f230",
+      "range": {
+        "startLine": 9586,
+        "startChar": 29,
+        "endLine": 9586,
+        "endChar": 37
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ebe90719_3502b4ff",
@@ -139,6 +259,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb0ee23e_19646613",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 10566,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-04-02T00:32:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ebe90719_3502b4ff",
+      "range": {
+        "startLine": 10566,
+        "startChar": 16,
+        "endLine": 10566,
+        "endChar": 48
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d3d83eda_f3724c53",
@@ -152,6 +296,30 @@
       "writtenOn": "2021-03-31T03:50:44Z",
       "side": 1,
       "message": "To avoid having the two confusing names, let\u0027s have an overload that takes a boolean that indicates whether FEATURE_AUTOMOTIVE is on.",
+      "range": {
+        "startLine": 10742,
+        "startChar": 0,
+        "endLine": 10749,
+        "endChar": 30
+      },
+      "revId": "bcb845b7fa4be707f81d4540d5ed26e27735058c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1780411d_80888037",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 10749,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-04-02T00:32:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d3d83eda_f3724c53",
       "range": {
         "startLine": 10742,
         "startChar": 0,
