@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2f6f9f4_8f70c819",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 10550,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-04-06T02:02:36Z",
+      "side": 1,
+      "message": "Please add a comment saying that calling setOemNetworkPreference with PREF_TEST requires MANAGE_TEST_NETWORKS",
+      "range": {
+        "startLine": 10550,
+        "startChar": 16,
+        "endLine": 10550,
+        "endChar": 79
+      },
+      "revId": "7e2cfe17ebcdf2cbbfbba917417d60ff118f4228",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "672dea57_e4721358",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 11078,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-04-06T02:02:36Z",
+      "side": 1,
+      "message": "It no longer has to be this particular package",
+      "range": {
+        "startLine": 11078,
+        "startChar": 65,
+        "endLine": 11078,
+        "endChar": 80
+      },
+      "revId": "7e2cfe17ebcdf2cbbfbba917417d60ff118f4228",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
