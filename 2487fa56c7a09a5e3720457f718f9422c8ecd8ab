@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c00ae3b1_52916eac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550939
+      },
+      "writtenOn": "2021-04-06T10:30:54Z",
+      "side": 1,
+      "message": "Looks like there is some stale code in the tests (on presubmit):\n\n  error: frameworks/base/core/tests/coretests/Android.bp:10:1: \"FrameworksCoreTests\" depends on undefined module \"framework-atb-backward-compatibility\"",
+      "revId": "2487fa56c7a09a5e3720457f718f9422c8ecd8ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
