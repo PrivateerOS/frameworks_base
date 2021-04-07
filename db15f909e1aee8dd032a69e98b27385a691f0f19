@@ -87,6 +87,24 @@
       "parentUuid": "52150d74_e4e71717",
       "revId": "db15f909e1aee8dd032a69e98b27385a691f0f19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c42bd764_4537681f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1268141
+      },
+      "writtenOn": "2021-04-07T12:54:41Z",
+      "side": 1,
+      "message": "A missing RA_NEGATE_STATE directive can also cause this.",
+      "parentUuid": "5692df5e_41ffe90a",
+      "revId": "db15f909e1aee8dd032a69e98b27385a691f0f19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
