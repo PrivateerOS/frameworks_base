@@ -34,6 +34,23 @@
       "parentUuid": "63a13737_dbaa5ca1",
       "revId": "b10e457a02440eb36b7028bd0965b5a15a861dc8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2385f222_50cec457",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1220972
+      },
+      "writtenOn": "2021-04-09T03:34:36Z",
+      "side": 1,
+      "message": "\u003e Patch Set 3: Code-Review+2\n\u003e \n\u003e By voting Code-Review+2 the following files are now code-owner approved by Makoto Onuki:\n\u003e * core/java/android/app/ActivityThread.java\n\u003e \n\nHi makoto\n\nCan you help me get the build error info by Robot",
+      "revId": "b10e457a02440eb36b7028bd0965b5a15a861dc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
