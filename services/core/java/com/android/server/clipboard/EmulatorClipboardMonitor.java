@@ -115,30 +115,36 @@ class EmulatorClipboardMonitor implements Consumer<ClipData> {
     }
 
     EmulatorClipboardMonitor(final Consumer<ClipData> setAndroidClipboard) {
-        this.mHostMonitorThread = new Thread(() -> {
-            while (!Thread.interrupted()) {
-                try {
-                    // There's no guarantee that QEMU pipes will be ready at the moment
-                    // this method is invoked. We simply try to get the pipe open and
-                    // retry on failure indefinitely.
-                    while (!openPipe()) {
-                        Thread.sleep(100);
-                    }
+        this.mHostMonitorThread =
+                new Thread(
+                        () -> {
+                            while (!Thread.interrupted()) {
+                                try {
+                                    // There's no guarantee that QEMU pipes will be ready at the
+                                    // moment
+                                    // this method is invoked. We simply try to get the pipe open
+                                    // and
+                                    // retry on failure indefinitely.
+                                    while (!openPipe()) {
+                                        Thread.sleep(100);
+                                    }
 
-                    final byte[] receivedData = receiveMessage();
+                                    final byte[] receivedData = receiveMessage();
 
-                    final String str = new String(receivedData);
-                    final ClipData clip = new ClipData("host clipboard",
-                                                       new String[]{"text/plain"},
-                                                       new ClipData.Item(str));
+                                    final String str = new String(receivedData);
+                                    final ClipData clip =
+                                            new ClipData(
+                                                    "host clipboard",
+                                                    new String[] {"text/plain"},
+                                                    new ClipData.Item(str));
 
-                    setAndroidClipboard.accept(clip);
-                } catch (ErrnoException | InterruptedIOException e) {
-                    closePipe();
-                } catch (InterruptedException | IllegalArgumentException e) {
-                }
-            }
-        });
+                                    setAndroidClipboard.accept(clip);
+                                } catch (ErrnoException | InterruptedIOException e) {
+                                    closePipe();
+                                } catch (InterruptedException | IllegalArgumentException e) {
+                                }
+                            }
+                        });
 
         this.mHostMonitorThread.start();
     }

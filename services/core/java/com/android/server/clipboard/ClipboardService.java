@@ -113,11 +113,14 @@ public class ClipboardService extends SystemService {
         final IBinder permOwner = mUgmInternal.newUriPermissionOwner("clipboard");
         mPermissionOwner = permOwner;
         if (IS_EMULATOR) {
-            mEmulatorClipboardMonitor = new EmulatorClipboardMonitor((clip) -> {
-                synchronized (this) {
-                    setPrimaryClipInternal(getClipboard(0), clip, android.os.Process.SYSTEM_UID);
-                }
-            });
+            mEmulatorClipboardMonitor =
+                    new EmulatorClipboardMonitor(
+                            (clip) -> {
+                                synchronized (this) {
+                                    setPrimaryClipInternal(
+                                            getClipboard(0), clip, android.os.Process.SYSTEM_UID);
+                                }
+                            });
         } else {
             mEmulatorClipboardMonitor = (clip) -> {};
         }
