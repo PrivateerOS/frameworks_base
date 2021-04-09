@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ee8907a_103425e3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-04-09T20:20:27Z",
+      "side": 1,
+      "message": "diff -r on unzipped android.jar seems to show no diffs, however I did get different information showing in zipinfo, for example:\n\nDifferent zip version, different file modes?\n\n--rw-r-----  3.0 unx      243 b- defN 08-Jan-01 00:00 java/security/PrivateKey.class\n+-rw----     2.0 fat      243 bl defN 08-Jan-01 00:00 java/security/PrivateKey.class\n\nDifferent file modes?\n\n--rw-r-----  3.0 unx      679 t- defN 08-Jan-01 00:00 res/raw/loaderror.html\n+-rw-r-----  3.0 unx      679 b- defN 08-Jan-01 00:00 res/raw/loaderror.html\n\nAny idea why? is make zip different from soong zip?",
+      "range": {
+        "startLine": 20,
+        "startChar": 14,
+        "endLine": 21,
+        "endChar": 35
+      },
+      "revId": "45efafd53812472d2bfccdd212b487908c1bdeca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
