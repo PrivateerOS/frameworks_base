@@ -22,6 +22,30 @@
       },
       "revId": "45efafd53812472d2bfccdd212b487908c1bdeca",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f43c9a7_6254cfee",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-04-09T20:22:47Z",
+      "side": 1,
+      "message": "oh, one diff is that prior to my change, make-zip was run on the whole jar including class files, after my change it only runs on resources.\n\n- That might explain the \"2.0 fat\" in the \"after\" case. We get whatever PrivateKey.class some other tool in the build produced\n\n- Not sure about the text vs binary interpretation of loaderror.html though\n\n(or whether either of these matter)",
+      "parentUuid": "1ee8907a_103425e3",
+      "range": {
+        "startLine": 20,
+        "startChar": 14,
+        "endLine": 21,
+        "endChar": 35
+      },
+      "revId": "45efafd53812472d2bfccdd212b487908c1bdeca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
