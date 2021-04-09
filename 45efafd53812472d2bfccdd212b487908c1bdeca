@@ -46,6 +46,30 @@
       },
       "revId": "45efafd53812472d2bfccdd212b487908c1bdeca",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7dc00fc9_4ec6689a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-04-09T20:25:08Z",
+      "side": 1,
+      "message": "FTR, resources.arsc shows up identical in zipinfo before and after the change, if that is what matters:\n\n-rw-r-----  3.0 unx 33265996 b- defN 08-Jan-01 00:00 resources.arsc",
+      "parentUuid": "9f43c9a7_6254cfee",
+      "range": {
+        "startLine": 20,
+        "startChar": 14,
+        "endLine": 21,
+        "endChar": 35
+      },
+      "revId": "45efafd53812472d2bfccdd212b487908c1bdeca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
