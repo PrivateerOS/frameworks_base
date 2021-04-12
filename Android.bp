@@ -172,36 +172,6 @@ java_library {
     ],
 }
 
-// AIDL files under these paths are mixture of public and private ones.
-// They shouldn't be exported across module boundaries.
-java_defaults {
-    name: "framework-aidl-export-defaults",
-    aidl: {
-        export_include_dirs: [
-            "core/java",
-            "drm/java",
-            "graphics/java",
-            "identity/java",
-            "keystore/java",
-            "location/java",
-            "lowpan/java",
-            "media/java",
-            "media/mca/effect/java",
-            "media/mca/filterfw/java",
-            "media/mca/filterpacks/java",
-            "mms/java",
-            "opengl/java",
-            "rs/java",
-            "sax/java",
-            "telecomm/java",
-
-            "apex/media/aidl/stable",
-            // TODO(b/147699819): remove this
-            "telephony/java",
-        ],
-    },
-}
-
 // Collection of classes that are generated from non-Java files that are not listed in
 // framework_srcs. These have no or very limited dependency to the framework.
 java_library {
@@ -290,7 +260,6 @@ filegroup {
 
 java_library {
     name: "framework-minus-apex",
-    defaults: ["framework-aidl-export-defaults"],
     srcs: [
         ":framework-non-updatable-sources",
         ":framework-connectivity-sources",
@@ -298,6 +267,28 @@ java_library {
     ],
     aidl: {
         generate_get_transaction_name: true,
+        export_include_dirs: [
+            "core/java",
+            "drm/java",
+            "graphics/java",
+            "identity/java",
+            "keystore/java",
+            "location/java",
+            "lowpan/java",
+            "media/java",
+            "media/mca/effect/java",
+            "media/mca/filterfw/java",
+            "media/mca/filterpacks/java",
+            "mms/java",
+            "opengl/java",
+            "rs/java",
+            "sax/java",
+            "telecomm/java",
+
+            "apex/media/aidl/stable",
+            // TODO(b/147699819): remove this
+            "telephony/java",
+        ],
     },
     dxflags: [
         "--core-library",
