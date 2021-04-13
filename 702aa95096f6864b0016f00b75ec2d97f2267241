@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "abee9476_082afc4e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2021-04-13T09:16:05Z",
+      "side": 1,
+      "message": "+2 since internal one was +2\u0027d by Nona.",
+      "revId": "702aa95096f6864b0016f00b75ec2d97f2267241",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
