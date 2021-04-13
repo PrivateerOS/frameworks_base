@@ -68,6 +68,23 @@
       "message": "Dears \nHow can I get the build errors?",
       "revId": "b10e457a02440eb36b7028bd0965b5a15a861dc8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd902e79_d4f274ce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1220972
+      },
+      "writtenOn": "2021-04-13T01:06:42Z",
+      "side": 1,
+      "message": "\u003e Patch Set 3: Code-Review+2\n\u003e \n\u003e By voting Code-Review+2 the following files are now code-owner approved by Makoto Onuki:\n\u003e * core/java/android/app/ActivityThread.java\n\u003e \nHi Makoto\nCould you help to get the build errors?\n\nBR",
+      "revId": "b10e457a02440eb36b7028bd0965b5a15a861dc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
