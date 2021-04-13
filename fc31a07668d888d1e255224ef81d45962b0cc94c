@@ -22,6 +22,30 @@
       },
       "revId": "fc31a07668d888d1e255224ef81d45962b0cc94c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "631fc4e3_a4cf69c9",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 534,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-13T21:24:30Z",
+      "side": 1,
+      "message": "I think this would likely end up as a change-detector tests, and given how much context of other NetworkFactory\u0027s scores is required to determine this value, adding a test just codifies the output of the context, rather than the reasoning itself.",
+      "parentUuid": "2fb76ae5_93116787",
+      "range": {
+        "startLine": 532,
+        "startChar": 4,
+        "endLine": 534,
+        "endChar": 5
+      },
+      "revId": "fc31a07668d888d1e255224ef81d45962b0cc94c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
