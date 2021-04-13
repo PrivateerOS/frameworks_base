@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4cc71379_5e81b5f1",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2021-04-13T04:29:51Z",
+      "side": 1,
+      "message": "Can you add the \u0027action\u0027 related to 4G_ONLY? Is it KEY_SHOW_4G_ONLY_BOOL?\n\nLet\u0027s discuss the use-case over chat.",
+      "range": {
+        "startLine": 472,
+        "startChar": 31,
+        "endLine": 472,
+        "endChar": 47
+      },
+      "revId": "c0a25add663724701b00b55bd7ee4237572b39d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
