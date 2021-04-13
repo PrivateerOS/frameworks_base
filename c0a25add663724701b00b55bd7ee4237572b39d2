@@ -22,6 +22,30 @@
       },
       "revId": "c0a25add663724701b00b55bd7ee4237572b39d2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6931aa0_429475ef",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-04-13T04:52:18Z",
+      "side": 1,
+      "message": "KEY_PREFER_2G_BOOL, does not have SHOW. So kept KEY_4G_ONLY_BOOL\n\nUpdated the action",
+      "parentUuid": "4cc71379_5e81b5f1",
+      "range": {
+        "startLine": 472,
+        "startChar": 31,
+        "endLine": 472,
+        "endChar": 47
+      },
+      "revId": "c0a25add663724701b00b55bd7ee4237572b39d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
