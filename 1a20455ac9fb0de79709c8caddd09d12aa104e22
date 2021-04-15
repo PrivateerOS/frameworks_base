@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75a40c4e_c3c7af8c",
+        "filename": "packages/Connectivity/framework/src/android/net/LinkProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 689,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-04-15T08:19:38Z",
+      "side": 1,
+      "message": "s/, if/. If there is/",
+      "range": {
+        "startLine": 689,
+        "startChar": 62,
+        "endLine": 689,
+        "endChar": 66
+      },
+      "revId": "1a20455ac9fb0de79709c8caddd09d12aa104e22",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28074c68_001c6ea0",
+        "filename": "packages/Connectivity/framework/src/android/net/LinkProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-04-15T08:19:38Z",
+      "side": 1,
+      "message": "s/the /",
+      "range": {
+        "startLine": 690,
+        "startChar": 46,
+        "endLine": 690,
+        "endChar": 50
+      },
+      "revId": "1a20455ac9fb0de79709c8caddd09d12aa104e22",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
