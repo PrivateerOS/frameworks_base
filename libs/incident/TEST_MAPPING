@@ -3,5 +3,10 @@
     {
       "name": "libincident_test"
     }
+  ],
+  "mainline-presubmit": [
+    {
+      "name": "libincident_test[com.google.android.os.statsd.apex]"
+    }
   ]
 }
