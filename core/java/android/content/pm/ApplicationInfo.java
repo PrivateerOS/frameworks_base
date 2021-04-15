@@ -2330,6 +2330,7 @@ public class ApplicationInfo extends PackageItemInfo implements Parcelable {
     public int getGwpAsanMode() { return gwpAsanMode; }
     @MemtagMode
     public int getMemtagMode() { return memtagMode; }
+    @SuppressWarnings("AutoBoxing")
     @Nullable
     public Boolean isNativeHeapZeroInit() { return nativeHeapZeroInit; }
 }
