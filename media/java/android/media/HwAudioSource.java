@@ -141,7 +141,7 @@ public class HwAudioSource extends PlayerBase {
      * @return true if currently playing, false otherwise
      */
     public boolean isPlaying() {
-        return mNativeHandle != 0;
+        return mNativeHandle > 0;
     }
 
     /**
