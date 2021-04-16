@@ -1,0 +1,166 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ef075d8_177da259",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2021-04-16T16:00:55Z",
+      "side": 1,
+      "message": "To align with other variables, I think this should be \"mSkipSetAudioPortGain\"",
+      "range": {
+        "startLine": 122,
+        "startChar": 20,
+        "endLine": 122,
+        "endChar": 42
+      },
+      "revId": "48c161737ac374d780841bceb6ee47a37e867323",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d2d8fc4_4df482eb",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2021-04-16T16:00:55Z",
+      "side": 1,
+      "message": "Please coding style. A space is needed before \"(\".",
+      "range": {
+        "startLine": 567,
+        "startChar": 10,
+        "endLine": 567,
+        "endChar": 11
+      },
+      "revId": "48c161737ac374d780841bceb6ee47a37e867323",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "baaa92f5_947688a7",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2021-04-16T16:00:55Z",
+      "side": 1,
+      "message": "A space here too",
+      "range": {
+        "startLine": 567,
+        "startChar": 75,
+        "endLine": 567,
+        "endChar": 76
+      },
+      "revId": "48c161737ac374d780841bceb6ee47a37e867323",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4367a7d3_e1a1e081",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 569,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2021-04-16T16:00:55Z",
+      "side": 1,
+      "message": "\u003e Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.\n\nPlease fix.",
+      "parentUuid": "f4a3550a_08bef6e1",
+      "range": {
+        "startLine": 569,
+        "startChar": 0,
+        "endLine": 569,
+        "endChar": 102
+      },
+      "revId": "48c161737ac374d780841bceb6ee47a37e867323",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6bb2cc9_a99c534e",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 579,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2021-04-16T16:00:55Z",
+      "side": 1,
+      "message": "A space here too",
+      "range": {
+        "startLine": 579,
+        "startChar": 10,
+        "endLine": 579,
+        "endChar": 11
+      },
+      "revId": "48c161737ac374d780841bceb6ee47a37e867323",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33d0ff98_128fc086",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 579,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2021-04-16T16:00:55Z",
+      "side": 1,
+      "message": "A space here too",
+      "range": {
+        "startLine": 579,
+        "startChar": 42,
+        "endLine": 579,
+        "endChar": 43
+      },
+      "revId": "48c161737ac374d780841bceb6ee47a37e867323",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "257a142c_43256151",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1071,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2021-04-16T16:00:55Z",
+      "side": 1,
+      "message": "I think we prefer \"!getSkipSetAudioPortGain()\" here",
+      "range": {
+        "startLine": 1071,
+        "startChar": 48,
+        "endLine": 1071,
+        "endChar": 82
+      },
+      "revId": "48c161737ac374d780841bceb6ee47a37e867323",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
