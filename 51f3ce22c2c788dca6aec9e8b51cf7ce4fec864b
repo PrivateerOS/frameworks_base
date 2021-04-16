@@ -1,0 +1,108 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000009971610",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1675676?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b7cc776b_5555b424",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2507,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-04-16T16:06:18Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 2507,
+        "startChar": 31,
+        "endLine": 2507,
+        "endChar": 40
+      },
+      "revId": "51f3ce22c2c788dca6aec9e8b51cf7ce4fec864b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000009971610",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1675676?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "00b032d4_ecd88737",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2517,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-04-16T16:06:18Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 2517,
+        "startChar": 24,
+        "endLine": 2517,
+        "endChar": 33
+      },
+      "revId": "51f3ce22c2c788dca6aec9e8b51cf7ce4fec864b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000009971610",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1675676?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3b5eb1a8_aec310e6",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2707,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-04-16T16:06:18Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 2707,
+        "startChar": 31,
+        "endLine": 2707,
+        "endChar": 40
+      },
+      "revId": "51f3ce22c2c788dca6aec9e8b51cf7ce4fec864b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000009971610",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1675676?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5cb1ee38_545dda9d",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2718,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-04-16T16:06:18Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 2718,
+        "startChar": 29,
+        "endLine": 2718,
+        "endChar": 38
+      },
+      "revId": "51f3ce22c2c788dca6aec9e8b51cf7ce4fec864b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
