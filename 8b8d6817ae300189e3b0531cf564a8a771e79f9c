@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8af7c857_8d5d91fc",
+        "filename": "telephony/java/android/telephony/ims/SipDelegateManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2021-04-19T19:08:13Z",
+      "side": 1,
+      "message": "can you do an individual checkNotNull on each of the arguments? that way you\u0027d know from logs which one was responsible.",
+      "range": {
+        "startLine": 325,
+        "startChar": 0,
+        "endLine": 325,
+        "endChar": 94
+      },
+      "revId": "8b8d6817ae300189e3b0531cf564a8a771e79f9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60178e9a_2115988b",
+        "filename": "telephony/java/android/telephony/ims/SipDelegateManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2021-04-19T19:08:13Z",
+      "side": 1,
+      "message": "can you make this message more descriptive of what happened (i.e. say it\u0027s null)",
+      "range": {
+        "startLine": 359,
+        "startChar": 44,
+        "endLine": 359,
+        "endChar": 91
+      },
+      "revId": "8b8d6817ae300189e3b0531cf564a8a771e79f9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
