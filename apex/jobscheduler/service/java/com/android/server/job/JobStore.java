@@ -16,6 +16,9 @@
 
 package com.android.server.job;
 
+import static android.net.NetworkCapabilities.NET_CAPABILITY_TEMPORARILY_NOT_METERED;
+import static android.net.NetworkCapabilities.TRANSPORT_TEST;
+
 import static com.android.server.job.JobSchedulerService.sElapsedRealtimeClock;
 import static com.android.server.job.JobSchedulerService.sSystemClock;
 
@@ -62,6 +65,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
+import java.util.StringJoiner;
 import java.util.function.Consumer;
 import java.util.function.Predicate;
 
@@ -529,6 +533,15 @@ public final class JobStore {
             return copy;
         }
 
+        // Convert Int Array to String.
+        private String intArraytoString(int[] values) {
+            StringJoiner sj = new StringJoiner(",");
+            for (int value : values) {
+                sj.add(String.valueOf(value));
+            }
+            return sj.toString();
+        }
+
         /**
          * Write out a tag with data identifying this job's constraints. If the constraint isn't here
          * it doesn't apply.
@@ -540,15 +553,12 @@ public final class JobStore {
             out.startTag(null, XML_TAG_PARAMS_CONSTRAINTS);
             if (jobStatus.hasConnectivityConstraint()) {
                 final NetworkRequest network = jobStatus.getJob().getRequiredNetwork();
-                // STOPSHIP b/183071974: improve the scheme for backward compatibility and
-                // mainline cleanliness.
-                out.attribute(null, "net-capabilities", Long.toString(
-                        BitUtils.packBits(network.getCapabilities())));
-                out.attribute(null, "net-unwanted-capabilities", Long.toString(
-                        BitUtils.packBits(network.getUnwantedCapabilities())));
-
-                out.attribute(null, "net-transport-types", Long.toString(
-                        BitUtils.packBits(network.getTransportTypes())));
+                out.attribute(null, "net-capabilities-array", intArraytoString(
+                        network.getCapabilities()));
+                out.attribute(null, "net-unwanted-capabilities-array", intArraytoString(
+                        network.getUnwantedCapabilities()));
+                out.attribute(null, "net-transport-types-array", intArraytoString(
+                        network.getTransportTypes()));
             }
             if (jobStatus.hasIdleConstraint()) {
                 out.attribute(null, "idle", Boolean.toString(true));
@@ -964,29 +974,99 @@ public final class JobStore {
             return new JobInfo.Builder(jobId, cname);
         }
 
+        // Convert String to Int Array.
+        private int[] stringtoIntArray(String str) {
+            String[] arr = str.split(",");
+            int[] values = new int[arr.length];
+            for (int i = 0; i < arr.length; i++) {
+                values[i] = Integer.parseInt(arr[i]);
+            }
+            return values;
+        }
+
+        private Boolean isNotEmptyStr(String str) {
+            return (str != null && !str.isEmpty());
+        }
+
+        /**
+         * In S, there has been a change in format to make the code more robust and more
+         * maintainable.
+         * If the capabities are bits 4, 14, 15, the format in R, it is a long string as
+         * netCapabilitiesLong = '49168' from the old XML file attribute "net-capabilities".
+         * The format in S is the int array string as netCapabilitiesIntArray = '4,14,15'
+         * from the new XML file attribute "net-capabilities-array".
+         * For backward compatibility, when reading old XML the old format is still supported in
+         * reading, but that to avoid issues with OEM-defined flags, the accepted capabilities are
+         * limited to that(maxNetCapabilityInR & maxTransportInR) defined in R.
+         */
         private void buildConstraintsFromXml(JobInfo.Builder jobBuilder, XmlPullParser parser) {
             String val;
+            String netCapabilitiesLong = null;
+            String netUnwantedCapabilitieslong = null;
+            String netTransportTypesLong = null;
 
-            final String netCapabilities = parser.getAttributeValue(null, "net-capabilities");
-            final String netUnwantedCapabilities = parser.getAttributeValue(
-                    null, "net-unwanted-capabilities");
-            final String netTransportTypes = parser.getAttributeValue(null, "net-transport-types");
-            if (netCapabilities != null && netTransportTypes != null) {
+            final String netCapabilitiesIntArray = parser.getAttributeValue(
+                    null, "net-capabilities-array");
+            final String netUnwantedCapabilitiesIntArray = parser.getAttributeValue(
+                    null, "net-unwanted-capabilities-array");
+            final String netTransportTypesIntArray = parser.getAttributeValue(
+                    null, "net-transport-types-array");
+            if (netCapabilitiesIntArray == null || netTransportTypesIntArray == null) {
+                netCapabilitiesLong = parser.getAttributeValue(null, "net-capabilities");
+                netUnwantedCapabilitieslong = parser.getAttributeValue(
+                        null, "net-unwanted-capabilities");
+                netTransportTypesLong = parser.getAttributeValue(null, "net-transport-types");
+            }
+
+            if ((netCapabilitiesIntArray != null) && (netTransportTypesIntArray != null)) {
                 final NetworkRequest.Builder builder = new NetworkRequest.Builder()
                         .clearCapabilities();
-                final long unwantedCapabilities = netUnwantedCapabilities != null
-                        ? Long.parseLong(netUnwantedCapabilities)
-                        : BitUtils.packBits(builder.build().getUnwantedCapabilities());
+
                 // We're okay throwing NFE here; caught by caller
-                for (int capability : BitUtils.unpackBits(Long.parseLong(netCapabilities))) {
-                    builder.addCapability(capability);
+                if (isNotEmptyStr(netCapabilitiesIntArray)) {
+                    for (int capability : stringtoIntArray(netCapabilitiesIntArray)) {
+                        builder.addCapability(capability);
+                    }
                 }
-                for (int unwantedCapability : BitUtils.unpackBits(
-                        Long.parseLong(netUnwantedCapabilities))) {
-                    builder.addUnwantedCapability(unwantedCapability);
+
+                if (isNotEmptyStr(netUnwantedCapabilitiesIntArray)) {
+                    for (int capability : stringtoIntArray(netUnwantedCapabilitiesIntArray)) {
+                        builder.addUnwantedCapability(capability);
+                    }
                 }
-                for (int transport : BitUtils.unpackBits(Long.parseLong(netTransportTypes))) {
-                    builder.addTransportType(transport);
+
+                if (isNotEmptyStr(netTransportTypesIntArray)) {
+                    for (int capability : stringtoIntArray(netTransportTypesIntArray)) {
+                        builder.addTransportType(capability);
+                    }
+                }
+                jobBuilder.setRequiredNetwork(builder.build());
+            } else if (netCapabilitiesLong != null && netTransportTypesLong != null) {
+                final NetworkRequest.Builder builder = new NetworkRequest.Builder()
+                        .clearCapabilities();
+                final int maxNetcapabilityInR = NET_CAPABILITY_TEMPORARILY_NOT_METERED;
+                for (int capability : BitUtils.unpackBits(Long.parseLong(
+                        netCapabilitiesLong))) {
+                    if (capability <= maxNetcapabilityInR) {
+                        builder.addCapability(capability);
+                    }
+                }
+
+                if (netUnwantedCapabilitieslong != null) {
+                    for (int unwantedCapability : BitUtils.unpackBits(Long.parseLong(
+                            netUnwantedCapabilitieslong))) {
+                        if (unwantedCapability <= maxNetcapabilityInR) {
+                            builder.addUnwantedCapability(unwantedCapability);
+                        }
+                    }
+                }
+
+                final int maxTransportInR = TRANSPORT_TEST;
+                for (int transport : BitUtils.unpackBits(Long.parseLong(
+                        netTransportTypesLong))) {
+                    if (transport <= maxTransportInR) {
+                        builder.addTransportType(transport);
+                    }
                 }
                 jobBuilder.setRequiredNetwork(builder.build());
             } else {
