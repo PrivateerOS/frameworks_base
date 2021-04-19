@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eed5bbe1_4a6d7f0f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-19T20:34:45Z",
+      "side": 1,
+      "message": "Clean cherry-pick from internal",
+      "revId": "78f9acd7e7d600b2f04c041c0c23a9f46bb91808",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
