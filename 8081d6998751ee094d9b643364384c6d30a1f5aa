@@ -33,6 +33,23 @@
       "message": "Okay it looks like it\u0027s a bit painful to merge it due to the conflicts.\n\nI think we\u0027ll just fix it in the internal tree.",
       "revId": "8081d6998751ee094d9b643364384c6d30a1f5aa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9295d91_5558c0da",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-04-19T18:48:07Z",
+      "side": 1,
+      "message": "Hi @Tang Ding, thanks for the CL -- but unfortunately it seems a bit painful to fix it in AOSP, so we\u0027ll fix it internally for S. I filed an internal bug b/185806813 for this.",
+      "revId": "8081d6998751ee094d9b643364384c6d30a1f5aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
