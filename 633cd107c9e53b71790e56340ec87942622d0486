@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "70d2dd6c_d78c708b",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2021-04-19T19:07:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd65f494_97584148",
+      "range": {
+        "startLine": 362,
+        "startChar": 23,
+        "endLine": 362,
+        "endChar": 79
+      },
+      "revId": "633cd107c9e53b71790e56340ec87942622d0486",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5ad1280b_d10cec0c",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c379fb99_f9faeee3",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2021-04-19T19:07:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5ad1280b_d10cec0c",
+      "range": {
+        "startLine": 370,
+        "startChar": 23,
+        "endLine": 370,
+        "endChar": 79
+      },
+      "revId": "633cd107c9e53b71790e56340ec87942622d0486",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d0a24c64_4ee96dbc",
@@ -60,6 +108,30 @@
       "writtenOn": "2021-04-18T23:58:22Z",
       "side": 1,
       "message": "We probably shouldn\u0027t be calling calculateSizeForCompressedApex and reserveSpaceForCompressedApex on devices without APEX support. I slightly prefer if we throw UnsupportedOperationException and do isUpdatableApexSupported checks on the caller side.",
+      "range": {
+        "startLine": 1181,
+        "startChar": 20,
+        "endLine": 1181,
+        "endChar": 50
+      },
+      "revId": "633cd107c9e53b71790e56340ec87942622d0486",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4c45f73_1eedcbef",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1181,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2021-04-19T19:07:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0a24c64_4ee96dbc",
       "range": {
         "startLine": 1181,
         "startChar": 20,
