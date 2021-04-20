@@ -50,6 +50,24 @@
       "message": "Hi @Tang Ding, thanks for the CL -- but unfortunately it seems a bit painful to fix it in AOSP, so we\u0027ll fix it internally for S. I filed an internal bug b/185806813 for this.",
       "revId": "8081d6998751ee094d9b643364384c6d30a1f5aa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b293772_819c240f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1220972
+      },
+      "writtenOn": "2021-04-20T00:56:10Z",
+      "side": 1,
+      "message": "Dear Makoto\n\nMay I know more details about the merge confilicts ?Is there some changes not available for outers currently ?",
+      "parentUuid": "6d636b88_2202ff8e",
+      "revId": "8081d6998751ee094d9b643364384c6d30a1f5aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
