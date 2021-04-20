@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1572751a_7d74b0e4",
+        "filename": "media/java/android/media/MediaFormat.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2021-04-20T12:05:13Z",
+      "side": 1,
+      "message": "MIMETYPE_AUDIO_MPEGH_MHA1 and MIMETYPE_AUDIO_MPEGH_MHM1 are already defined in internal master.\nwe should cherry-pick the internal master CL to AOSP and modify this CL to only add the keys above",
+      "range": {
+        "startLine": 172,
+        "startChar": 31,
+        "endLine": 172,
+        "endChar": 50
+      },
+      "revId": "61c2494b2f2fa8828368d84293df86d89c5e44c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
