@@ -104,6 +104,23 @@
       "parentUuid": "afa0c64f_74e6569f",
       "revId": "8081d6998751ee094d9b643364384c6d30a1f5aa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "993a9db5_22e5f1f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-04-21T15:12:23Z",
+      "side": 1,
+      "message": "Thanks for the patch, Tang!\n\n-2 because we merged it to sc-dev internally, with the same change ID.",
+      "revId": "8081d6998751ee094d9b643364384c6d30a1f5aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
