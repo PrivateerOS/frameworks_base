@@ -1,0 +1,82 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000010128909",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1683327?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "eecc6d8a_eb86a5b4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-04-21T14:52:28Z",
+      "side": 1,
+      "message": "\"manual testing\" is not a valid test stanza. Expected one of: gd/cert/run (--device|--rust|--rhost) (\u003cfilter\u003e) OR gd/fuzz/run (--host) \u003ctest\u003e OR atest (--host) \u003ctest\u003e",
+      "range": {
+        "startLine": 12,
+        "startChar": 5,
+        "endLine": 12,
+        "endChar": 21
+      },
+      "revId": "dc137b290dab60b77be509d656851bc295462d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000010128911",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1683327?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ae3fa67f_e5dc5b8e",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-04-21T14:52:28Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 77,
+        "startChar": 0,
+        "endLine": 77,
+        "endChar": 108
+      },
+      "revId": "dc137b290dab60b77be509d656851bc295462d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000010128911",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1683327?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "129e3fbb_33af2510",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-04-21T14:52:28Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 127,
+        "startChar": 0,
+        "endLine": 127,
+        "endChar": 113
+      },
+      "revId": "dc137b290dab60b77be509d656851bc295462d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
