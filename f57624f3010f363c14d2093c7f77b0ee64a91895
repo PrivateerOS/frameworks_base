@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "32b2d4f5_eeacc587",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2021-04-21T02:47:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1cbf88b6_562275f9",
+      "range": {
+        "startLine": 427,
+        "startChar": 7,
+        "endLine": 427,
+        "endChar": 74
+      },
+      "revId": "f57624f3010f363c14d2093c7f77b0ee64a91895",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0e951da5_8fdd353e",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-04-21T02:26:55Z",
       "side": 1,
       "message": "It should be linked in previous description. Maybe not needed? I do not see it\u0027s used in the doc of other actions.",
+      "range": {
+        "startLine": 429,
+        "startChar": 7,
+        "endLine": 429,
+        "endChar": 53
+      },
+      "revId": "f57624f3010f363c14d2093c7f77b0ee64a91895",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "38f0548c_bdf1e57a",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 429,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2021-04-21T02:47:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e951da5_8fdd353e",
       "range": {
         "startLine": 429,
         "startChar": 7,
