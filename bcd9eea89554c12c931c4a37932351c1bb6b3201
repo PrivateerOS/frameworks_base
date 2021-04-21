@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73450b08_0534f479",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-21T05:59:54Z",
+      "side": 1,
+      "message": "Moved to avoid conflicts with sensors. PTAL again.",
+      "revId": "bcd9eea89554c12c931c4a37932351c1bb6b3201",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
