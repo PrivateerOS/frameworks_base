@@ -473,6 +473,10 @@ package android.telephony {
     method @Deprecated public void stop() throws android.os.RemoteException;
   }
 
+  public final class PhysicalChannelConfig implements android.os.Parcelable {
+    method @Deprecated public int getChannelNumber();
+  }
+
   public class TelephonyManager {
     method @Deprecated @RequiresPermission(android.Manifest.permission.ACCESS_COARSE_LOCATION) public java.util.List<android.telephony.NeighboringCellInfo> getNeighboringCellInfo();
     method @Deprecated @RequiresPermission(allOf={android.Manifest.permission.MODIFY_PHONE_STATE, android.Manifest.permission.ACCESS_FINE_LOCATION}) public android.telephony.NetworkScan requestNetworkScan(android.telephony.NetworkScanRequest, android.telephony.TelephonyScanManager.NetworkScanCallback);

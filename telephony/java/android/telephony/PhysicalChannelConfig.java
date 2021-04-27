@@ -185,6 +185,7 @@ public final class PhysicalChannelConfig implements Parcelable {
      * @return the absolute radio frequency channel number for this physical channel,
      * {@link #CHANNEL_NUMBER_UNKNOWN} if unknown.
      * @deprecated Use {@link #getDownlinkChannelNumber()} to get the channel number.
+     * @removed
      */
     @Deprecated
     public int getChannelNumber() {
