@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d7ec080c_d122db4c",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2021-04-27T19:45:24Z",
+      "side": 1,
+      "message": "No need for this method. You can check if updatable apex is supported by querying android.sysprop.ApexProperties.updatable() property (see signleton definition at the top of this class",
+      "range": {
+        "startLine": 366,
+        "startChar": 11,
+        "endLine": 366,
+        "endChar": 55
+      },
+      "revId": "f23dda6091ff14842ca7d80e903bdf2081b8f2c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7330182_f6c59c85",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2021-04-27T19:45:24Z",
+      "side": 1,
+      "message": "UnsupportedOperationException is a runtime exception, no need to specify it in the method signature.",
+      "range": {
+        "startLine": 374,
+        "startChar": 36,
+        "endLine": 374,
+        "endChar": 65
+      },
+      "revId": "f23dda6091ff14842ca7d80e903bdf2081b8f2c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e10c12a_f3a2888b",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 932,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2021-04-27T19:45:24Z",
+      "side": 1,
+      "message": "We usually try not to handle RemoteException straight away. Since apexd is a trusted process and we should always be able to call into it, I think it\u0027s fine to re-throw it as a runtime exception.",
+      "range": {
+        "startLine": 932,
+        "startChar": 23,
+        "endLine": 932,
+        "endChar": 38
+      },
+      "revId": "f23dda6091ff14842ca7d80e903bdf2081b8f2c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d68264d2_b7c1a425",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 938,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2021-04-27T19:45:24Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 938,
+        "startChar": 23,
+        "endLine": 938,
+        "endChar": 38
+      },
+      "revId": "f23dda6091ff14842ca7d80e903bdf2081b8f2c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
