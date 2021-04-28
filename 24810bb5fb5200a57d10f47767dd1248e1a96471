@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "573f621b_29d38c15",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1857200
+      },
+      "writtenOn": "2021-04-28T16:16:55Z",
+      "side": 1,
+      "message": "See other comment, I no longer remove all override if no change ids are provided.",
+      "parentUuid": "dca47d85_030c4dce",
+      "revId": "24810bb5fb5200a57d10f47767dd1248e1a96471",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "54b55723_a7ce8f2a",
@@ -31,6 +49,30 @@
       "writtenOn": "2021-04-28T14:37:24Z",
       "side": 1,
       "message": "What\u0027s the use case for this?",
+      "range": {
+        "startLine": 207,
+        "startChar": 7,
+        "endLine": 207,
+        "endChar": 93
+      },
+      "revId": "24810bb5fb5200a57d10f47767dd1248e1a96471",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71b44580_5ffcd2d6",
+        "filename": "core/java/com/android/internal/compat/IPlatformCompat.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1857200
+      },
+      "writtenOn": "2021-04-28T16:16:55Z",
+      "side": 1,
+      "message": "The use case is when an app is uninstalled we can easily remove all overrides for it, but I actually didn\u0027t think about the plausible case where other teams add overrides for the same app we do, and we wouldn\u0027t want to remove their overrides.\n\nRemoved this behavior.",
+      "parentUuid": "54b55723_a7ce8f2a",
       "range": {
         "startLine": 207,
         "startChar": 7,
