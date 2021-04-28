@@ -16,6 +16,29 @@
       "message": "Thanks!",
       "revId": "c7781c8e3e30c9d61a344cf15b8267589d2bb043",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b47ab18_1fcb0b1a",
+        "filename": "services/core/java/com/android/server/compat/PlatformCompat.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1061116
+      },
+      "writtenOn": "2021-04-28T16:23:54Z",
+      "side": 1,
+      "message": "Should we just inline those?",
+      "range": {
+        "startLine": 411,
+        "startChar": 0,
+        "endLine": 418,
+        "endChar": 5
+      },
+      "revId": "c7781c8e3e30c9d61a344cf15b8267589d2bb043",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
