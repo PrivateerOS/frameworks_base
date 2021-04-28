@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dca47d85_030c4dce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-04-28T14:37:24Z",
+      "side": 1,
+      "message": "Looks good overall, not sure if it makes sense to allow removing all overrides with an empty change id list; if there\u0027s a strong use case for it, it should probably be documented at all levels.",
+      "revId": "24810bb5fb5200a57d10f47767dd1248e1a96471",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54b55723_a7ce8f2a",
+        "filename": "core/java/com/android/internal/compat/IPlatformCompat.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-04-28T14:37:24Z",
+      "side": 1,
+      "message": "What\u0027s the use case for this?",
+      "range": {
+        "startLine": 207,
+        "startChar": 7,
+        "endLine": 207,
+        "endChar": 93
+      },
+      "revId": "24810bb5fb5200a57d10f47767dd1248e1a96471",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
