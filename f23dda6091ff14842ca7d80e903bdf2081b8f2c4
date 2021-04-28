@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5d4caf56_9653bfc3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2021-04-28T14:25:37Z",
+      "side": 1,
+      "message": "If this CL is intended to be a fix for b/185862111 , put Bug: 185862111 in your commit msg.",
+      "range": {
+        "startLine": 9,
+        "startChar": 6,
+        "endLine": 9,
+        "endChar": 7
+      },
+      "revId": "f23dda6091ff14842ca7d80e903bdf2081b8f2c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d7ec080c_d122db4c",
         "filename": "services/core/java/com/android/server/pm/ApexManager.java",
         "patchSetId": 2
@@ -14,6 +37,30 @@
       "writtenOn": "2021-04-27T19:45:24Z",
       "side": 1,
       "message": "No need for this method. You can check if updatable apex is supported by querying android.sysprop.ApexProperties.updatable() property (see signleton definition at the top of this class",
+      "range": {
+        "startLine": 366,
+        "startChar": 11,
+        "endLine": 366,
+        "endChar": 55
+      },
+      "revId": "f23dda6091ff14842ca7d80e903bdf2081b8f2c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3769e790_bf18b169",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2021-04-28T14:25:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d7ec080c_d122db4c",
       "range": {
         "startLine": 366,
         "startChar": 11,
@@ -47,6 +94,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bb679e2_6f992de6",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2021-04-28T14:25:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c7330182_f6c59c85",
+      "range": {
+        "startLine": 374,
+        "startChar": 36,
+        "endLine": 374,
+        "endChar": 65
+      },
+      "revId": "f23dda6091ff14842ca7d80e903bdf2081b8f2c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1e10c12a_f3a2888b",
@@ -70,6 +141,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c88f7d06_57a22a10",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 932,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2021-04-28T14:25:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1e10c12a_f3a2888b",
+      "range": {
+        "startLine": 932,
+        "startChar": 23,
+        "endLine": 932,
+        "endChar": 38
+      },
+      "revId": "f23dda6091ff14842ca7d80e903bdf2081b8f2c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d68264d2_b7c1a425",
@@ -83,6 +178,30 @@
       "writtenOn": "2021-04-27T19:45:24Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 938,
+        "startChar": 23,
+        "endLine": 938,
+        "endChar": 38
+      },
+      "revId": "f23dda6091ff14842ca7d80e903bdf2081b8f2c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4819227_2a65497a",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 938,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2021-04-28T14:25:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d68264d2_b7c1a425",
       "range": {
         "startLine": 938,
         "startChar": 23,
