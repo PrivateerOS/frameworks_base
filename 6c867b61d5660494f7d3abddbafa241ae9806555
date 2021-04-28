@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd8b4f79_b5e4c33a",
+        "filename": "core/java/android/net/vcn/VcnTransportInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-04-28T00:58:57Z",
+      "side": 1,
+      "message": "Ack. Mainline is regressing code readability. Love it.",
+      "parentUuid": "66d4c62d_6f4ec1d7",
+      "range": {
+        "startLine": 20,
+        "startChar": 46,
+        "endLine": 20,
+        "endChar": 73
+      },
+      "revId": "6c867b61d5660494f7d3abddbafa241ae9806555",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dd76d18c_c217fd16",
