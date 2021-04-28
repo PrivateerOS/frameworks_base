@@ -121,6 +121,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7aaf35e2_787133f8",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2021-04-28T19:37:17Z",
+      "side": 1,
+      "message": "Opps forgot to upload the ps",
+      "parentUuid": "c7751894_7f2698cc",
+      "range": {
+        "startLine": 366,
+        "startChar": 11,
+        "endLine": 366,
+        "endChar": 55
+      },
+      "revId": "f23dda6091ff14842ca7d80e903bdf2081b8f2c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c7330182_f6c59c85",
         "filename": "services/core/java/com/android/server/pm/ApexManager.java",
         "patchSetId": 2
@@ -203,6 +227,30 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "1e10c12a_f3a2888b",
+      "range": {
+        "startLine": 932,
+        "startChar": 23,
+        "endLine": 932,
+        "endChar": 38
+      },
+      "revId": "f23dda6091ff14842ca7d80e903bdf2081b8f2c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7d8b855_d5205343",
+        "filename": "services/core/java/com/android/server/pm/ApexManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 932,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2021-04-28T19:37:17Z",
+      "side": 1,
+      "message": "handled on caller side by re-throwing as runtime exception.",
+      "parentUuid": "c88f7d06_57a22a10",
       "range": {
         "startLine": 932,
         "startChar": 23,
