@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "66d4c62d_6f4ec1d7",
+        "filename": "core/java/android/net/vcn/VcnTransportInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-28T00:17:22Z",
+      "side": 1,
+      "message": "Yes, but because it\u0027s @hide and in a mainline module, my understanding is that we can\u0027t use it. Remi actually went though and removed some of our intdefs because of that issue (aosp/1552499).\n\nWifi similarly removed the intdefs when defining their methods (see https://source.corp.google.com/android/packages/modules/Wifi/framework/java/android/net/wifi/WifiInfo.java;l\u003d1547?q\u003dwifiinfo\u0026ct\u003dos\u0026sq\u003dpackage:%5Eandroid$)",
+      "parentUuid": "e17e8cfb_b723fe06",
+      "range": {
+        "startLine": 20,
+        "startChar": 46,
+        "endLine": 20,
+        "endChar": 73
+      },
+      "revId": "6c867b61d5660494f7d3abddbafa241ae9806555",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "dd76d18c_c217fd16",
         "filename": "core/java/android/net/vcn/VcnTransportInfo.java",
         "patchSetId": 2
@@ -37,6 +61,30 @@
       "writtenOn": "2021-04-27T23:18:38Z",
       "side": 1,
       "message": "By the time we get to createFromParcel, the info that this is a VcnTransportInfo has already come across the binder. Are we optionless to have the binder just take an empty Parcel (or a null)?",
+      "range": {
+        "startLine": 181,
+        "startChar": 23,
+        "endLine": 181,
+        "endChar": 39
+      },
+      "revId": "6c867b61d5660494f7d3abddbafa241ae9806555",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67a9a17b_4658c680",
+        "filename": "core/java/android/net/vcn/VcnTransportInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-28T00:17:22Z",
+      "side": 1,
+      "message": "Yes and no; if the recipient of the NetworkCapabilities (caller of an API, or registrant of a NetworkCallback) does not have the relevant permission (NETWORK_SETTINGS), the data is redacted in l.168. This means that the data is never sent across the binder.\n\nOn the other side of the binder, we\u0027re mapping the \"fully redacted\" VcnTransportInfo data to a null to avoid leaking that information.\n\nWe have to do that in two steps because there\u0027s no way to write null as the VcnTransportInfo from this layer (that\u0027d have to be done the layer above), so we basically send sentinel values over, and then remove it on the other side.",
+      "parentUuid": "dd76d18c_c217fd16",
       "range": {
         "startLine": 181,
         "startChar": 23,
