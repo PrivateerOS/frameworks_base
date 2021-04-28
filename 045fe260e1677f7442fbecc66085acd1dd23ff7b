@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "efd67965_d88d2839",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-04-28T15:56:09Z",
+      "side": 1,
+      "message": "Bumping to get out of my \"your turn\" view",
+      "revId": "045fe260e1677f7442fbecc66085acd1dd23ff7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "02f41d70_89bce1b6",
@@ -14,6 +31,24 @@
       "writtenOn": "2021-03-23T00:17:17Z",
       "side": 1,
       "message": "Should it be setDeviceAddress(deviceAddress, BluetoothDevice.ADDRESS_TYPE_PUBLIC) ?",
+      "revId": "045fe260e1677f7442fbecc66085acd1dd23ff7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "afeb0fb8_aa36af6b",
+        "filename": "core/java/android/bluetooth/le/ScanFilter.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 590,
+      "author": {
+        "id": 1132614
+      },
+      "writtenOn": "2021-04-28T15:56:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "02f41d70_89bce1b6",
       "revId": "045fe260e1677f7442fbecc66085acd1dd23ff7b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
