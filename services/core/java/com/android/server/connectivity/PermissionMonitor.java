@@ -24,6 +24,7 @@ import static android.Manifest.permission.UPDATE_DEVICE_STATS;
 import static android.content.pm.PackageInfo.REQUESTED_PERMISSION_GRANTED;
 import static android.content.pm.PackageManager.GET_PERMISSIONS;
 import static android.content.pm.PackageManager.MATCH_ANY_USER;
+import static android.net.ConnectivitySettingsManager.RESTRICTED_ALLOWED_APPS;
 import static android.net.NetworkStack.PERMISSION_MAINLINE_NETWORK_STACK;
 import static android.os.Process.INVALID_UID;
 import static android.os.Process.SYSTEM_UID;
@@ -39,6 +40,7 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.PackageManager.NameNotFoundException;
+import android.database.ContentObserver;
 import android.net.ConnectivitySettingsManager;
 import android.net.INetd;
 import android.net.UidRange;
@@ -49,6 +51,7 @@ import android.os.ServiceSpecificException;
 import android.os.SystemConfigManager;
 import android.os.UserHandle;
 import android.os.UserManager;
+import android.provider.Settings;
 import android.system.OsConstants;
 import android.util.Log;
 import android.util.SparseArray;
@@ -66,7 +69,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
 import java.util.Set;
-
 
 /**
  * A utility class to inform Netd of UID permisisons.
@@ -144,6 +146,22 @@ public class PermissionMonitor {
         public int getDeviceFirstSdkInt() {
             return Build.VERSION.FIRST_SDK_INT;
         }
+
+        /**
+         * Get restricted allowed apps via ConnectivitySettingsManager.
+         */
+        public Set<String> getRestrictedAllowedApps(@NonNull Context context) {
+            return ConnectivitySettingsManager.getRestrictedAllowedApps(context);
+        }
+
+        /**
+         * Register ContentObserver for given Uri.
+         */
+        public void registerContentObserver(@NonNull Context context, @NonNull Uri uri,
+                boolean notifyForDescendants, @NonNull ContentObserver observer) {
+            context.getContentResolver().registerContentObserver(
+                    uri, notifyForDescendants, observer);
+        }
     }
 
     public PermissionMonitor(@NonNull final Context context, @NonNull final INetd netd) {
@@ -166,16 +184,29 @@ public class PermissionMonitor {
     public synchronized void startMonitoring() {
         log("Monitoring");
 
+        final Context userAllContext = mContext.createContextAsUser(UserHandle.ALL, 0 /* flags */);
         final IntentFilter intentFilter = new IntentFilter();
         intentFilter.addAction(Intent.ACTION_PACKAGE_ADDED);
         intentFilter.addAction(Intent.ACTION_PACKAGE_REMOVED);
         intentFilter.addDataScheme("package");
-        mContext.createContextAsUser(UserHandle.ALL, 0 /* flags */).registerReceiver(
+        userAllContext.registerReceiver(
                 mIntentReceiver, intentFilter, null /* broadcastPermission */,
                 null /* scheduler */);
 
         // Read RESTRICTED_ALLOWED_APPS setting and update mRestrictedAllowedApps.
-        updateRestrictedAllowedApps(ConnectivitySettingsManager.getRestrictedAllowedApps(mContext));
+        updateRestrictedAllowedApps(mDeps.getRestrictedAllowedApps(mContext));
+
+        // Register RESTRICTED_ALLOWED_APPS setting observer
+        mDeps.registerContentObserver(
+                userAllContext,
+                Settings.Secure.getUriFor(RESTRICTED_ALLOWED_APPS),
+                false /* notifyForDescendants */,
+                new ContentObserver(null) {
+                    @Override
+                    public void onChange(boolean selfChange) {
+                        onSettingChanged();
+                    }
+                });
 
         List<PackageInfo> apps = mPackageManager.getInstalledPackages(GET_PERMISSIONS
                 | MATCH_ANY_USER);
@@ -435,6 +466,20 @@ public class PermissionMonitor {
         mAllApps.add(UserHandle.getAppId(uid));
     }
 
+    private Boolean highestUidNetworkPermission(int uid) {
+        Boolean permission = null;
+        String[] packages = mPackageManager.getPackagesForUid(uid);
+        if (packages != null && packages.length > 0) {
+            for (String name : packages) {
+                permission = highestPermissionForUid(permission, name);
+                if (permission == SYSTEM) {
+                    break;
+                }
+            }
+        }
+        return permission;
+    }
+
     /**
      * Called when a package is removed.
      *
@@ -465,19 +510,14 @@ public class PermissionMonitor {
         }
 
         Map<Integer, Boolean> apps = new HashMap<>();
-        Boolean permission = null;
-        String[] packages = mPackageManager.getPackagesForUid(uid);
-        if (packages != null && packages.length > 0) {
-            for (String name : packages) {
-                permission = highestPermissionForUid(permission, name);
-                if (permission == SYSTEM) {
-                    // An app with this UID still has the SYSTEM permission.
-                    // Therefore, this UID must already have the SYSTEM permission.
-                    // Nothing to do.
-                    return;
-                }
-            }
+        final Boolean permission = highestUidNetworkPermission(uid);
+        if (permission == SYSTEM) {
+            // An app with this UID still has the SYSTEM permission.
+            // Therefore, this UID must already have the SYSTEM permission.
+            // Nothing to do.
+            return;
         }
+
         if (permission == mApps.get(uid)) {
             // The permissions of this UID have not changed. Nothing to do.
             return;
@@ -728,6 +768,49 @@ public class PermissionMonitor {
     @VisibleForTesting
     public Set<UidRange> getVpnUidRanges(String iface) {
         return mVpnUidRanges.get(iface);
+    }
+
+    private synchronized void onSettingChanged() {
+        // Step1. Keep old set and update mRestrictedAllowedApps from setting.
+        final Set<String> oldRestrictedAllowedApps = new HashSet<>(mRestrictedAllowedApps);
+        updateRestrictedAllowedApps(mDeps.getRestrictedAllowedApps(mContext));
+
+        final Map<Integer, Boolean> updateApps = new HashMap<>();
+        final Map<Integer, Boolean> removeApps = new HashMap<>();
+
+        // Step2. Check old restricted allowed apps permission with updated mRestrictedAllowedApps.
+        for (String app : oldRestrictedAllowedApps) {
+            final PackageInfo info = getPackageInfo(app);
+            if (info != null && info.applicationInfo != null) {
+                final int uid = info.applicationInfo.uid;
+                final Boolean permission = highestUidNetworkPermission(uid);
+                if (permission == SYSTEM) continue;
+
+                if (permission != null) {
+                    updateApps.put(uid, permission);
+                    mApps.put(uid, permission);
+                } else {
+                    removeApps.put(uid, NETWORK); // Doesn't matter which permission is set here.
+                    mApps.remove(uid);
+                }
+            }
+        }
+
+        // Step3. Grant SYSTEM permission for apps listed in new settings.
+        for (String app : mRestrictedAllowedApps) {
+            final PackageInfo info = getPackageInfo(app);
+            if (info != null && info.applicationInfo != null) {
+                final int uid = info.applicationInfo.uid;
+                if (mApps.get(uid) == SYSTEM) continue;
+
+                updateApps.put(uid, SYSTEM);
+                mApps.put(uid, SYSTEM);
+            }
+        }
+
+        // Step4. Update or revoke permission for uids to netd.
+        update(mUsers, updateApps, true /* add */);
+        update(mUsers, removeApps, false /* add */);
     }
 
     /** Dump info to dumpsys */
