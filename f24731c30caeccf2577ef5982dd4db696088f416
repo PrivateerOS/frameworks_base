@@ -103,6 +103,30 @@
       },
       "revId": "f24731c30caeccf2577ef5982dd4db696088f416",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72859706_c082f4e2",
+        "filename": "core/jni/android_os_VintfObject.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-29T20:40:24Z",
+      "side": 1,
+      "message": "By the way, there are some headers that defines major / minor as macros, so avoid using those names as variable names",
+      "parentUuid": "95cbbae0_06cf2ce8",
+      "range": {
+        "startLine": 130,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 46
+      },
+      "revId": "f24731c30caeccf2577ef5982dd4db696088f416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
