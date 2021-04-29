@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bae825aa_f4edbd3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-04-29T13:42:25Z",
+      "side": 1,
+      "message": "Just a preview",
+      "revId": "c8e2a9f032a8071a800f848ce04dfe551b7c79b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6a9d9a89_6f249999",
+        "filename": "ApiDocs.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-04-29T13:42:25Z",
+      "side": 1,
+      "message": "this line and the above are optional",
+      "revId": "c8e2a9f032a8071a800f848ce04dfe551b7c79b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20b96b20_9fb1bcc6",
+        "filename": "ApiDocs.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-04-29T13:42:25Z",
+      "side": 1,
+      "message": "this is still a POC, I might add other lines to pick up other SystemApis if needed (e.g. system server)",
+      "revId": "c8e2a9f032a8071a800f848ce04dfe551b7c79b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
