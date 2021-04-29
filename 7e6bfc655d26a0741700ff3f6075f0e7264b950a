@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7a52513_ef11a830",
+        "filename": "core/java/android/app/compat/CompatChanges.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2021-04-29T14:03:21Z",
+      "side": 1,
+      "message": "Is this different from:\n\n setPackageOverride(packageName, emptySet())\n\n? If so, please document the difference; if not, seems like this API isn\u0027t necessary.",
+      "range": {
+        "startLine": 132,
+        "startChar": 23,
+        "endLine": 132,
+        "endChar": 43
+      },
+      "revId": "7e6bfc655d26a0741700ff3f6075f0e7264b950a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
