@@ -55,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "980031e7_4559190d",
+        "filename": "ApiDocs.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-04-29T14:31:43Z",
+      "side": 1,
+      "message": "oh right, we can\u0027t leave out the jar folder, but the db filename I think needn\u0027t change.\n\nI think we should probably be more explicit with the jar folder and give it the complete path/pattern.",
+      "parentUuid": "70f8a3a1_5f984dfb",
+      "revId": "c8e2a9f032a8071a800f848ce04dfe551b7c79b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "20b96b20_9fb1bcc6",
         "filename": "ApiDocs.bp",
         "patchSetId": 1
