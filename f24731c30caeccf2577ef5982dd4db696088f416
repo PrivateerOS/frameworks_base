@@ -16,6 +16,75 @@
       "message": "I\u0027m afraid that it might be too late, but can I get API review?",
       "revId": "f24731c30caeccf2577ef5982dd4db696088f416",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0f62625_db84f2ad",
+        "filename": "core/api/test-lint-baseline.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 1494,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-29T20:38:50Z",
+      "side": 1,
+      "message": "Maybe just add nullability to this new API?",
+      "range": {
+        "startLine": 1494,
+        "startChar": 0,
+        "endLine": 1494,
+        "endChar": 18
+      },
+      "revId": "f24731c30caeccf2577ef5982dd4db696088f416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8cfb7557_7b6f1916",
+        "filename": "core/jni/android_os_VintfObject.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-29T20:38:50Z",
+      "side": 1,
+      "message": "Why does it get the latest but not all? Are the previous versions not interesting to be recorded in CTS runs?",
+      "range": {
+        "startLine": 131,
+        "startChar": 4,
+        "endLine": 131,
+        "endChar": 25
+      },
+      "revId": "f24731c30caeccf2577ef5982dd4db696088f416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95cbbae0_06cf2ce8",
+        "filename": "core/jni/android_os_VintfObject.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-29T20:38:50Z",
+      "side": 1,
+      "message": "This whole logic could be\n\n```\nVersion latest;\nfor (const auto\u0026 range : matrix-\u003egetSepolicyVersions()) {\n  latest \u003d std::max(latest, range.maxVer());\n}\nreturn env-\u003eNewStringUTF(to_string(Version).c_str());\n```",
+      "range": {
+        "startLine": 130,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 46
+      },
+      "revId": "f24731c30caeccf2577ef5982dd4db696088f416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
