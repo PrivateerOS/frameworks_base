@@ -38,6 +38,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "3d5c0e57_32f8437a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-30T18:44:24Z",
+      "side": 1,
+      "message": "I looked at CL:1688279 and realize that, what Inseob was doing in patchset 1 of that CL is actually the correct way of doing things. So we should still try to push this if it is possible.\n\nSorry, Inseob, for giving out wrong instructions!\n\nNarayan, do you think this can go into S? It only changes test APIs.",
+      "revId": "f24731c30caeccf2577ef5982dd4db696088f416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "f0f62625_db84f2ad",
         "filename": "core/api/test-lint-baseline.txt",
         "patchSetId": 1
