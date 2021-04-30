@@ -142,6 +142,30 @@
       },
       "revId": "7e6bfc655d26a0741700ff3f6075f0e7264b950a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50d7da00_8297bc75",
+        "filename": "core/java/android/app/compat/CompatChanges.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1857200
+      },
+      "writtenOn": "2021-04-30T18:26:30Z",
+      "side": 1,
+      "message": "I\u0027ve renamed the methods to addPackageOverrides and removePackageOverrides. I will rename setOverridesOnReleaseBuild in a follow up.",
+      "parentUuid": "30d9730d_8d1f3bb9",
+      "range": {
+        "startLine": 132,
+        "startChar": 23,
+        "endLine": 132,
+        "endChar": 43
+      },
+      "revId": "7e6bfc655d26a0741700ff3f6075f0e7264b950a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
