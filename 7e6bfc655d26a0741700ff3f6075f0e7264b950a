@@ -94,6 +94,30 @@
       },
       "revId": "7e6bfc655d26a0741700ff3f6075f0e7264b950a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e55a53f_359a1012",
+        "filename": "core/java/android/app/compat/CompatChanges.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2021-04-30T17:13:02Z",
+      "side": 1,
+      "message": "Yeah this should use add/remove prefixes.\n\nThere probably should also be a get...() to retrieve the current set of overrides.\n\nYou could also consider changing set...() to actually setting the entire set of overrides - that might be a bit more straight-forward to use, rather than having to keep track of what the delta between previous and desired state is.",
+      "parentUuid": "02e0321f_558bff54",
+      "range": {
+        "startLine": 132,
+        "startChar": 23,
+        "endLine": 132,
+        "endChar": 43
+      },
+      "revId": "7e6bfc655d26a0741700ff3f6075f0e7264b950a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
