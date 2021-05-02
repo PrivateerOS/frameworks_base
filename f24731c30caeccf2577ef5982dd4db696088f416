@@ -162,6 +162,30 @@
       },
       "revId": "f24731c30caeccf2577ef5982dd4db696088f416",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d700271_cc622ea6",
+        "filename": "core/jni/android_os_VintfObject.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2021-05-02T23:53:57Z",
+      "side": 1,
+      "message": "Thank you for fixing this!",
+      "parentUuid": "72859706_c082f4e2",
+      "range": {
+        "startLine": 130,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 46
+      },
+      "revId": "f24731c30caeccf2577ef5982dd4db696088f416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
