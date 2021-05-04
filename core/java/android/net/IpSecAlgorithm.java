@@ -334,7 +334,7 @@ public final class IpSecAlgorithm implements Parcelable {
      */
     @NonNull
     public static Set<String> getSupportedAlgorithms() {
-        return ENABLED_ALGOS;
+        return ALGO_TO_REQUIRED_FIRST_SDK.keySet();
     }
 
     /** @hide */
