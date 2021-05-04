@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "077989ca_6d2eedf3",
+        "filename": "core/java/android/app/compat/CompatChanges.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1097438
+      },
+      "writtenOn": "2021-05-04T00:43:56Z",
+      "side": 1,
+      "message": "nit: Please update this part of the comment to say \u0027add\u0027 vs \u0027set\u0027",
+      "range": {
+        "startLine": 103,
+        "startChar": 7,
+        "endLine": 105,
+        "endChar": 75
+      },
+      "revId": "f52f6f2905dbe59f215c80e992a8721221157da2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cff6cc53_89a81822",
+        "filename": "core/java/com/android/internal/compat/IPlatformCompat.aidl",
+        "patchSetId": 10
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1097438
+      },
+      "writtenOn": "2021-05-04T00:43:56Z",
+      "side": 1,
+      "message": "Do you mind adding the CL to update this and other methods to the same topic?",
+      "range": {
+        "startLine": 171,
+        "startChar": 9,
+        "endLine": 171,
+        "endChar": 36
+      },
+      "revId": "f52f6f2905dbe59f215c80e992a8721221157da2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
