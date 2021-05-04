@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66624571_94b32fa2",
+        "filename": "core/java/android/os/VintfObject.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2021-05-04T12:36:20Z",
+      "side": 1,
+      "message": "Looking at the CTS test, it doesn\u0027t seem like any of the calling code actually handles null. Should this just be @NonNull and then throw an exception instead? Otherwise you\u0027re just going to get a nullptr later in the test with less context.",
+      "range": {
+        "startLine": 122,
+        "startChar": 25,
+        "endLine": 122,
+        "endChar": 34
+      },
+      "revId": "7e913656f98a396ace7e431bcf62948a69c66d28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
