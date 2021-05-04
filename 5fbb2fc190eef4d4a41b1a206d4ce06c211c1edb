@@ -39,6 +39,30 @@
       },
       "revId": "5fbb2fc190eef4d4a41b1a206d4ce06c211c1edb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ab34a0c_ca027012",
+        "filename": "core/api/test-lint-baseline.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 1496,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2021-05-04T12:32:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b9fce1c6_6b032bb0",
+      "range": {
+        "startLine": 1494,
+        "startChar": 0,
+        "endLine": 1496,
+        "endChar": 0
+      },
+      "revId": "5fbb2fc190eef4d4a41b1a206d4ce06c211c1edb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
