@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0401f9c_bf540c80",
+        "filename": "core/java/android/app/compat/CompatChanges.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1857200
+      },
+      "writtenOn": "2021-05-04T08:18:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "077989ca_6d2eedf3",
+      "range": {
+        "startLine": 103,
+        "startChar": 7,
+        "endLine": 105,
+        "endChar": 75
+      },
+      "revId": "f52f6f2905dbe59f215c80e992a8721221157da2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cff6cc53_89a81822",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-05-04T00:43:56Z",
       "side": 1,
       "message": "Do you mind adding the CL to update this and other methods to the same topic?",
+      "range": {
+        "startLine": 171,
+        "startChar": 9,
+        "endLine": 171,
+        "endChar": 36
+      },
+      "revId": "f52f6f2905dbe59f215c80e992a8721221157da2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cff9ab6a_455c366a",
+        "filename": "core/java/com/android/internal/compat/IPlatformCompat.aidl",
+        "patchSetId": 10
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1857200
+      },
+      "writtenOn": "2021-05-04T08:18:52Z",
+      "side": 1,
+      "message": "Done. I renamed the method both here and in ag/14424456.",
+      "parentUuid": "cff6cc53_89a81822",
       "range": {
         "startLine": 171,
         "startChar": 9,
