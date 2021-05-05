@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05c35761_8f0bd99a",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsBaseTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-05-05T10:26:47Z",
+      "side": 1,
+      "message": "Question: IIUC this copy here implies the one in TestUtils cannot be accessed.\nIf so, is it feasible to move TestUtils to somewhere accessible from here to prevent duplication?",
+      "range": {
+        "startLine": 53,
+        "startChar": 16,
+        "endLine": 53,
+        "endChar": 30
+      },
+      "revId": "c15deb13a4421e82aca12bb5486885c6159c3205",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
