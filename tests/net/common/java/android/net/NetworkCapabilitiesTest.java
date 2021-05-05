@@ -549,6 +549,18 @@ public class NetworkCapabilitiesTest {
         assertFalse(nc1.satisfiedByNetworkCapabilities(nc2));
     }
 
+    @Test @IgnoreUpTo(Build.VERSION_CODES.R)
+    public void testIsPrivateDnsBroken() {
+        NetworkCapabilities nc1 = new NetworkCapabilities();
+        nc1.setPrivateDnsBroken(true);
+        NetworkCapabilities nc2 = new NetworkCapabilities();
+        nc2.setPrivateDnsBroken(true);
+        assertTrue(nc1.isPrivateDnsBroken());
+        assertEquals(nc1, nc2);
+        nc1.setPrivateDnsBroken(false);
+        assertFalse(nc1.isPrivateDnsBroken());
+    }
+
     private ArraySet<Range<Integer>> uidRanges(int from, int to) {
         final ArraySet<Range<Integer>> range = new ArraySet<>(1);
         range.add(uidRange(from, to));
