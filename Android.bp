@@ -473,6 +473,20 @@ metalava_framework_docs_args = "--manifest $(location core/res/AndroidManifest.x
     "--api-lint-ignore-prefix junit. " +
     "--api-lint-ignore-prefix org. "
 
+// This argument to metalava makes it ignore code outside these packages for its outputs
+// (stubs, api files etc).
+metalava_framework_docs_args += "--stub-packages " +
+    "android.*:" +
+    "dalvik.*:" +
+    "java.*:" +
+    "javax.*:" +
+    "junit.*:" +
+    "org.apache.http.*:" +
+    "org.json.*:" +
+    "org.w3c.dom.*:" +
+    "org.xml.sax.*:" +
+    "org.xmlpull.*"
+
 filegroup {
     name: "framework-non-updatable-stub-sources",
     srcs: [
