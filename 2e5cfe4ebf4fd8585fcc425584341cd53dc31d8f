@@ -16,6 +16,23 @@
       "message": "It\u0027s a clean cherry-pick.",
       "revId": "2e5cfe4ebf4fd8585fcc425584341cd53dc31d8f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2244375e_bbec0800",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2021-05-07T07:02:07Z",
+      "side": 1,
+      "message": "It\u0027s a clean cherry-pick.",
+      "revId": "2e5cfe4ebf4fd8585fcc425584341cd53dc31d8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
