@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0f85e05_5100d412",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-05-11T05:46:39Z",
+      "side": 1,
+      "message": "Per discussion in chat, I think you should provide more information about why you are making this change. The current commit message has\n\n\u003d\u003d\u003d\u003d\u003d\u003d\u003d\nThe previous matches mobile includes metered check.\nAdd metered check for carrier matches rule.\n\u003d\u003d\u003d\u003d\u003d\u003d\u003d\n\nwhich is difficult to understand; for example, it\u0027s not clear that by \"matches mobile\" you actually mean a method in NetworkTemplate.\n\nYou could say that this is a new method that we want to use in settings, and that settings will use it instead of the existing method which is called \u003cwhatever it\u0027s called\u003e, and that the behaviour won\u0027t change because \u003cwhy it won\u0027t change\u003e\n\nand that instead of making this new template only match metered networks you\u0027re allowing the caller to pass in the desired meteredness because \u003cwell, I don\u0027t know why, but presumably we think it will be useful in the future\u003e",
+      "revId": "0d405d709224e7e2f1963780291544f3a988ca93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
