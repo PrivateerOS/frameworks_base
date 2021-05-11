@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "314d32b6_7ffdbeda",
+        "filename": "core/java/android/net/NetworkTemplate.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-05-11T06:07:26Z",
+      "side": 1,
+      "message": "Is most of the code going to be calling this with true, or with false? If so, might want to add a convenience method such as buildTemplateCarrierMetered(String).",
+      "range": {
+        "startLine": 280,
+        "startChar": 20,
+        "endLine": 280,
+        "endChar": 29
+      },
+      "revId": "3e09f8b27d1722147b17c8c0c8e212a5aea779f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
