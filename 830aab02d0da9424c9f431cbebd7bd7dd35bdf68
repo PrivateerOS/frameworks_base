@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aba0c803_d2420fe3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-05-11T06:05:40Z",
+      "side": 1,
+      "message": "This CL modifies NetworkTemplate#buildTemplateCarrier to take a metered argument. This method was introduced recently and has no callers.\n\nThis method will be used in Settings and NetworkPolicyManagerService to display and manage data usage on carrier metered networks.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 40
+      },
+      "revId": "830aab02d0da9424c9f431cbebd7bd7dd35bdf68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f0c3aca_ea6672b4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-05-11T06:05:40Z",
+      "side": 1,
+      "message": "What does the word \"merged\" mean here?",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 6
+      },
+      "revId": "830aab02d0da9424c9f431cbebd7bd7dd35bdf68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba3d837f_52ff252d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-05-11T06:05:40Z",
+      "side": 1,
+      "message": "the existing buildTemplateMobileAll method",
+      "range": {
+        "startLine": 17,
+        "startChar": 60,
+        "endLine": 18,
+        "endChar": 45
+      },
+      "revId": "830aab02d0da9424c9f431cbebd7bd7dd35bdf68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0efc5fc7_4087c5bf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-05-11T06:05:40Z",
+      "side": 1,
+      "message": ", which only matches metered networks.",
+      "range": {
+        "startLine": 18,
+        "startChar": 46,
+        "endLine": 19,
+        "endChar": 18
+      },
+      "revId": "830aab02d0da9424c9f431cbebd7bd7dd35bdf68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b9e5350_5e4984d1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-05-11T06:05:40Z",
+      "side": 1,
+      "message": "I don\u0027t understand what this sentence means. Do you mean something like:\n\nThat code will change from matching metered mobile networks to matching metered carrier networks.",
+      "range": {
+        "startLine": 19,
+        "startChar": 20,
+        "endLine": 20,
+        "endChar": 71
+      },
+      "revId": "830aab02d0da9424c9f431cbebd7bd7dd35bdf68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
