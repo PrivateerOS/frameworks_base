@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2eb8b50c_4e692ae7",
+        "filename": "core/java/android/net/NetworkTemplate.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1368080
+      },
+      "writtenOn": "2021-05-11T07:24:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "314d32b6_7ffdbeda",
+      "range": {
+        "startLine": 280,
+        "startChar": 20,
+        "endLine": 280,
+        "endChar": 29
+      },
+      "revId": "3e09f8b27d1722147b17c8c0c8e212a5aea779f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "21d6184e_cb2bab91",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-05-11T06:23:12Z",
       "side": 1,
       "message": "Consider storing these in locals to make the code easier to read:\n\n    val mobile1 \u003d buildMobileNetworkState(TEST_IMSI1)\n    val mobile1Unmetered \u003d buildMobileNetworkState(TEST_IMSI1, ...)\n    val mobile2 \u003d ...\n\n    val identMobile1 \u003d buildNetworkIdentity(mockContext,\n                mobile1, false /* defaultNetwork */,\n                TelephonyManager.NETWORK_TYPE_UMTS)\n    val identMobile1Unmetered \u003d ...",
+      "range": {
+        "startLine": 179,
+        "startChar": 16,
+        "endLine": 180,
+        "endChar": 36
+      },
+      "revId": "3e09f8b27d1722147b17c8c0c8e212a5aea779f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c58de61_2590c89d",
+        "filename": "tests/net/java/android/net/NetworkTemplateTest.kt",
+        "patchSetId": 8
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1368080
+      },
+      "writtenOn": "2021-05-11T07:24:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "21d6184e_cb2bab91",
       "range": {
         "startLine": 179,
         "startChar": 16,

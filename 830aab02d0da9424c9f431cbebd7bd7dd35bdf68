@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "89b0305d_324dd57b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1368080
+      },
+      "writtenOn": "2021-05-11T07:24:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aba0c803_d2420fe3",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 40
+      },
+      "revId": "830aab02d0da9424c9f431cbebd7bd7dd35bdf68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9f0c3aca_ea6672b4",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-05-11T06:05:40Z",
       "side": 1,
       "message": "What does the word \"merged\" mean here?",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 6
+      },
+      "revId": "830aab02d0da9424c9f431cbebd7bd7dd35bdf68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba47ef1c_43934dfd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1368080
+      },
+      "writtenOn": "2021-05-11T07:24:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9f0c3aca_ea6672b4",
       "range": {
         "startLine": 15,
         "startChar": 0,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec068182_4ed71491",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1368080
+      },
+      "writtenOn": "2021-05-11T07:24:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ba3d837f_52ff252d",
+      "range": {
+        "startLine": 17,
+        "startChar": 60,
+        "endLine": 18,
+        "endChar": 45
+      },
+      "revId": "830aab02d0da9424c9f431cbebd7bd7dd35bdf68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0efc5fc7_4087c5bf",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2427783_42720f02",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1368080
+      },
+      "writtenOn": "2021-05-11T07:24:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0efc5fc7_4087c5bf",
+      "range": {
+        "startLine": 18,
+        "startChar": 46,
+        "endLine": 19,
+        "endChar": 18
+      },
+      "revId": "830aab02d0da9424c9f431cbebd7bd7dd35bdf68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2b9e5350_5e4984d1",
@@ -106,6 +202,30 @@
       "writtenOn": "2021-05-11T06:05:40Z",
       "side": 1,
       "message": "I don\u0027t understand what this sentence means. Do you mean something like:\n\nThat code will change from matching metered mobile networks to matching metered carrier networks.",
+      "range": {
+        "startLine": 19,
+        "startChar": 20,
+        "endLine": 20,
+        "endChar": 71
+      },
+      "revId": "830aab02d0da9424c9f431cbebd7bd7dd35bdf68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf5c2be8_2eedd971",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1368080
+      },
+      "writtenOn": "2021-05-11T07:24:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b9e5350_5e4984d1",
       "range": {
         "startLine": 19,
         "startChar": 20,
