@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a72391c3_89b369d4",
+        "filename": "ApiDocs.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-05-12T13:59:36Z",
+      "side": 1,
+      "message": "module_lib",
+      "range": {
+        "startLine": 134,
+        "startChar": 28,
+        "endLine": 134,
+        "endChar": 34
+      },
+      "revId": "83b461c23633a4924bc111ebe3e482c3b2e23a41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
