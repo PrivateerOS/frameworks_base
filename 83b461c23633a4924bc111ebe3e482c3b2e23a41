@@ -46,6 +46,30 @@
       },
       "revId": "83b461c23633a4924bc111ebe3e482c3b2e23a41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f576742b_78c717aa",
+        "filename": "ApiDocs.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-05-12T14:33:28Z",
+      "side": 1,
+      "message": "The previous versions of the SystemApi(client \u003d MODULE_LIBRARIES) apis are in prebuilts/sdk/*/module_lib/android.jar",
+      "parentUuid": "26c1c32e_177fec87",
+      "range": {
+        "startLine": 134,
+        "startChar": 28,
+        "endLine": 134,
+        "endChar": 34
+      },
+      "revId": "83b461c23633a4924bc111ebe3e482c3b2e23a41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
