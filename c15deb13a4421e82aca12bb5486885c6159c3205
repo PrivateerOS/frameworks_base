@@ -22,6 +22,30 @@
       },
       "revId": "c15deb13a4421e82aca12bb5486885c6159c3205",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b3bc458_8932c539",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsBaseTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2021-05-13T13:25:51Z",
+      "side": 1,
+      "message": "Yeah, you\u0027re correct. Moved this function to a class that\u0027s available across different parts of frameowrk and now it\u0027s in the single place in tests/utils/testutils/java/com/android/internal/util/test/FsUtil.java",
+      "parentUuid": "05c35761_8f0bd99a",
+      "range": {
+        "startLine": 53,
+        "startChar": 16,
+        "endLine": 53,
+        "endChar": 30
+      },
+      "revId": "c15deb13a4421e82aca12bb5486885c6159c3205",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
