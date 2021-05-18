@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18b229d8_78bc47ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-05-18T20:55:51Z",
+      "side": 1,
+      "message": "makes sense to me, but +jsharkey for OWNERS on this file...",
+      "revId": "9fbe8a82795a335a5c1452a92c691696dffda4c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
