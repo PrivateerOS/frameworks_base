@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86fc3df2_13c2994c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-05-18T12:58:20Z",
+      "side": 1,
+      "message": "You\u0027ll definitely need to check if you can still make API changes in S at this point; it should be fine, considering it\u0027s a system API rename.",
+      "revId": "44381382468dfda92541548aa58137f7eade1add",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
