@@ -16,6 +16,23 @@
       "message": "Gently ping for reviewing",
       "revId": "d9b6ed80b9e1ba679e4e7c81ef59e674aaa83bcd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92920201_c2ab3ea2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1368080
+      },
+      "writtenOn": "2021-05-18T10:40:20Z",
+      "side": 1,
+      "message": "Ping for review.",
+      "revId": "d9b6ed80b9e1ba679e4e7c81ef59e674aaa83bcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
