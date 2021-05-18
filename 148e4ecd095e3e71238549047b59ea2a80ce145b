@@ -1,0 +1,82 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000010892559",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1710292?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a29a6d3b_90df5834",
+        "filename": "core/java/android/content/pm/PackageManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3350,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-05-18T08:57:59Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 3350,
+        "startChar": 0,
+        "endLine": 3350,
+        "endChar": 106
+      },
+      "revId": "148e4ecd095e3e71238549047b59ea2a80ce145b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000010892559",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1710292?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "652baed6_075d39c1",
+        "filename": "core/java/android/content/pm/PackageManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3357,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-05-18T08:57:59Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 3357,
+        "startChar": 47,
+        "endLine": 3357,
+        "endChar": 48
+      },
+      "revId": "148e4ecd095e3e71238549047b59ea2a80ce145b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000010892559",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1710292?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "76180225_461b9a1e",
+        "filename": "core/java/android/content/pm/PackageManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3374,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-05-18T08:57:59Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 3374,
+        "startChar": 83,
+        "endLine": 3374,
+        "endChar": 85
+      },
+      "revId": "148e4ecd095e3e71238549047b59ea2a80ce145b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
