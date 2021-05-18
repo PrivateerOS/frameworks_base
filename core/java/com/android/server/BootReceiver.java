@@ -42,10 +42,13 @@ import com.android.internal.util.FastXmlSerializer;
 import com.android.internal.util.FrameworkStatsLog;
 import com.android.internal.util.XmlUtils;
 
+import libcore.io.Streams;
+
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
 import org.xmlpull.v1.XmlSerializer;
 
+import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
@@ -259,8 +262,18 @@ public class BootReceiver extends BroadcastReceiver {
         HashMap<String, Long> timestamps = readTimestamps();
         try {
             final String headers = getBootHeadersToLogAndUpdate();
-            addFileToDropBox(db, timestamps, headers, tombstone.getPath(), LOG_SIZE,
-                    proto ? TAG_TOMBSTONE_PROTO : TAG_TOMBSTONE);
+            if (proto) {
+                byte[] bytes;
+                try (FileInputStream in = new FileInputStream(tombstone);
+                        ByteArrayOutputStream out = new ByteArrayOutputStream()) {
+                    Streams.copy(in, out);
+                    bytes = out.toByteArray();
+                }
+                db.addData(TAG_TOMBSTONE_PROTO, bytes, 0);
+            } else {
+                addFileToDropBox(db, timestamps, headers, tombstone.getPath(), LOG_SIZE,
+                        TAG_TOMBSTONE);
+            }
         } catch (IOException e) {
             Slog.e(TAG, "Can't log tombstone", e);
         }
