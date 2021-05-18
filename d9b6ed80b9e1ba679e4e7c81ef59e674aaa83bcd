@@ -33,6 +33,23 @@
       "message": "Ping for review.",
       "revId": "d9b6ed80b9e1ba679e4e7c81ef59e674aaa83bcd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2963be73_6683e212",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1368080
+      },
+      "writtenOn": "2021-05-18T13:00:57Z",
+      "side": 1,
+      "message": "Remove topic since it can merge independency.",
+      "revId": "d9b6ed80b9e1ba679e4e7c81ef59e674aaa83bcd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
