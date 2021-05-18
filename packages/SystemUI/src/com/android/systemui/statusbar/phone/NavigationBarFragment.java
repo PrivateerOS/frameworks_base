@@ -21,6 +21,7 @@ import static android.app.StatusBarManager.WINDOW_STATE_SHOWING;
 import static android.app.StatusBarManager.WindowType;
 import static android.app.StatusBarManager.WindowVisibleState;
 import static android.app.StatusBarManager.windowStateToString;
+import static android.provider.Settings.Global.DEVELOPMENT_FORCE_DESKTOP_MODE_ON_EXTERNAL_DISPLAYS;
 import static android.view.InsetsState.ITYPE_NAVIGATION_BAR;
 import static android.view.InsetsState.containsType;
 import static android.view.WindowInsetsController.APPEARANCE_LOW_PROFILE_BARS;
@@ -530,6 +531,8 @@ public class NavigationBarFragment extends LifecycleFragment implements Callback
             mAssistHandlerViewController =
                 new AssistHandleViewController(mHandler, mNavigationBarView);
             getBarTransitions().addDarkIntensityListener(mAssistHandlerViewController);
+        } else if (savedInstanceState == null) {
+            update3ButtonIfNeeded();
         }
 
         initSecondaryHomeHandleForRotation();
@@ -1486,5 +1489,17 @@ public class NavigationBarFragment extends LifecycleFragment implements Callback
     @VisibleForTesting
     int getNavigationIconHints() {
         return mNavigationIconHints;
+    }
+
+    boolean isDeskTopMode(){
+        return Settings.Global.getInt(getContext().getContentResolver(),
+                 DEVELOPMENT_FORCE_DESKTOP_MODE_ON_EXTERNAL_DISPLAYS, 0) == 1;
+    }
+
+    private void update3ButtonIfNeeded() {
+        if (isDeskTopMode()
+                && mNavigationModeController != null) {
+               mNavigationModeController.update3ButtonIfNeeded();
+        }
     }
 }

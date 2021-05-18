@@ -17,9 +17,13 @@
 package com.android.systemui.statusbar.phone;
 
 import static android.content.Intent.ACTION_OVERLAY_CHANGED;
+import static android.view.WindowManagerPolicyConstants.NAV_BAR_MODE_3BUTTON_OVERLAY;
 import static android.view.WindowManagerPolicyConstants.NAV_BAR_MODE_GESTURAL;
 import static android.view.WindowManagerPolicyConstants.NAV_BAR_MODE_GESTURAL_OVERLAY;
 
+import android.app.Notification;
+import android.app.NotificationManager;
+import android.app.PendingIntent;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
@@ -38,9 +42,11 @@ import android.util.Log;
 
 import com.android.systemui.Dumpable;
 import com.android.systemui.dagger.qualifiers.UiBackground;
+import com.android.systemui.R;
 import com.android.systemui.shared.system.ActivityManagerWrapper;
 import com.android.systemui.statusbar.policy.ConfigurationController;
 import com.android.systemui.statusbar.policy.DeviceProvisionedController;
+import com.android.systemui.util.NotificationChannels;
 
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
@@ -58,6 +64,11 @@ public class NavigationModeController implements Dumpable {
 
     private static final String TAG = NavigationModeController.class.getSimpleName();
     private static final boolean DEBUG = true;
+
+    private static final String SETTINGS_PACKAGE = "com.android.settings";
+    private static final String SUB_SETTINGS_PACKAGE = "com.android.settings.SubSettings";
+    private static final String EXTRA_SYSTEMNAVIGATION_FRAGMENT = ":settings:show_fragment";
+    private static final String SYSTEMNAVIGATION_CLASS_NAME = "com.android.settings.gestures.SystemNavigationGestureSettings";
 
     public interface ModeChangedListener {
         void onNavigationModeChanged(int mode);
@@ -126,6 +137,45 @@ public class NavigationModeController implements Dumpable {
         });
 
         updateCurrentInteractionMode(false /* notify */);
+    }
+
+    public void update3ButtonIfNeeded() {
+        mCurrentUserContext = getCurrentUserContext();
+        int mode = getCurrentInteractionMode(mCurrentUserContext);
+        if (mode == NAV_BAR_MODE_GESTURAL) {
+            final int userId = mCurrentUserContext.getUserId();
+            try {
+                final IOverlayManager om = IOverlayManager.Stub.asInterface(
+                        ServiceManager.getService(Context.OVERLAY_SERVICE));
+                final OverlayInfo info = om.getOverlayInfo(NAV_BAR_MODE_3BUTTON_OVERLAY, userId);
+                if (info != null && !info.isEnabled()) {
+                    om.setEnabledExclusiveInCategory(NAV_BAR_MODE_3BUTTON_OVERLAY, userId);
+                    showNotification(mCurrentUserContext
+                            ,R.string.notification_content_system_nav_changed);
+                }
+            } catch (SecurityException | IllegalStateException | RemoteException e) {
+                Log.e(TAG, "Failed to switch to 3 button nav overlay for user " + userId);
+            }
+        }
+    }
+
+    private void showNotification(Context context, int resId) {
+        final CharSequence message = context.getResources().getString(resId);
+        if (DEBUG) {
+            Log.d(TAG, "showNotification: message=" + message);
+        }
+
+        final Intent intent = new Intent(Intent.ACTION_MAIN);
+        intent.setClassName(SETTINGS_PACKAGE, SUB_SETTINGS_PACKAGE);
+        intent.putExtra(EXTRA_SYSTEMNAVIGATION_FRAGMENT, SYSTEMNAVIGATION_CLASS_NAME);
+        final Notification.Builder builder =
+                new Notification.Builder(mContext, NotificationChannels.ALERTS)
+                        .setContentText(message)
+                        .setStyle(new Notification.BigTextStyle())
+                        .setSmallIcon(R.drawable.ic_info)
+                        .setAutoCancel(true)
+                        .setContentIntent(PendingIntent.getActivity(context, 0, intent, 0));
+        context.getSystemService(NotificationManager.class).notify(TAG, 0, builder.build());
     }
 
     public void updateCurrentInteractionMode(boolean notify) {
