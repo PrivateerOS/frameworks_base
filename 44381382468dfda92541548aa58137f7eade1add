@@ -16,6 +16,29 @@
       "message": "You\u0027ll definitely need to check if you can still make API changes in S at this point; it should be fine, considering it\u0027s a system API rename.",
       "revId": "44381382468dfda92541548aa58137f7eade1add",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db7a5fdc_28f86f7e",
+        "filename": "core/java/android/app/compat/CompatChanges.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1097438
+      },
+      "writtenOn": "2021-05-19T20:31:34Z",
+      "side": 1,
+      "message": "Do we also need to update the javadocs?",
+      "range": {
+        "startLine": 103,
+        "startChar": 7,
+        "endLine": 103,
+        "endChar": 11
+      },
+      "revId": "44381382468dfda92541548aa58137f7eade1add",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
