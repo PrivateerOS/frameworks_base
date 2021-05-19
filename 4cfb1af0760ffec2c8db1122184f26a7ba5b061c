@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0730f6fe_e79bbbdc",
+        "filename": "packages/Connectivity/service/src/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9198,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-05-19T23:07:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "27f16915_7b8c68a7",
+      "range": {
+        "startLine": 9195,
+        "startChar": 0,
+        "endLine": 9198,
+        "endChar": 67
+      },
+      "revId": "4cfb1af0760ffec2c8db1122184f26a7ba5b061c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "20c2682f_f03a40b3",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd51f302_bc4a7f7a",
+        "filename": "packages/Connectivity/service/src/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9222,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-05-19T23:07:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "20c2682f_f03a40b3",
+      "range": {
+        "startLine": 9222,
+        "startChar": 49,
+        "endLine": 9222,
+        "endChar": 71
+      },
+      "revId": "4cfb1af0760ffec2c8db1122184f26a7ba5b061c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4f472e2f_93d6ef68",
@@ -60,6 +108,30 @@
       "writtenOn": "2021-05-19T22:14:25Z",
       "side": 1,
       "message": "Should this be last? to prevent location access?",
+      "range": {
+        "startLine": 9259,
+        "startChar": 17,
+        "endLine": 9259,
+        "endChar": 56
+      },
+      "revId": "4cfb1af0760ffec2c8db1122184f26a7ba5b061c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "215d6f9f_bf69f7b3",
+        "filename": "packages/Connectivity/service/src/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9259,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-05-19T23:07:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f472e2f_93d6ef68",
       "range": {
         "startLine": 9259,
         "startChar": 17,
