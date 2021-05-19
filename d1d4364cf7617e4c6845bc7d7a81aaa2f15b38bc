@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "911f19c8_69daeecd",
+        "filename": "packages/Connectivity/service/src/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 9216,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-05-19T23:15:02Z",
+      "side": 1,
+      "message": "Suggest a comment on why this doesn\u0027t break the guarantees that we provide",
+      "range": {
+        "startLine": 9216,
+        "startChar": 75,
+        "endLine": 9216,
+        "endChar": 95
+      },
+      "revId": "d1d4364cf7617e4c6845bc7d7a81aaa2f15b38bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
