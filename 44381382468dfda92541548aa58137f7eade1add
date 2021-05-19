@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "926382c0_49984065",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1857200
+      },
+      "writtenOn": "2021-05-19T21:06:19Z",
+      "side": 1,
+      "message": "Thanks!",
+      "revId": "44381382468dfda92541548aa58137f7eade1add",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "db7a5fdc_28f86f7e",
@@ -31,6 +48,30 @@
       "writtenOn": "2021-05-19T20:31:34Z",
       "side": 1,
       "message": "Do we also need to update the javadocs?",
+      "range": {
+        "startLine": 103,
+        "startChar": 7,
+        "endLine": 103,
+        "endChar": 11
+      },
+      "revId": "44381382468dfda92541548aa58137f7eade1add",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2554d685_2d5948c9",
+        "filename": "core/java/android/app/compat/CompatChanges.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1857200
+      },
+      "writtenOn": "2021-05-19T21:06:19Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "db7a5fdc_28f86f7e",
       "range": {
         "startLine": 103,
         "startChar": 7,
