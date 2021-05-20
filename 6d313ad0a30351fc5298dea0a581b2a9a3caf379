@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfaf02b7_2c6855cc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-05-20T00:50:08Z",
+      "side": 1,
+      "message": "Comments are minor. Formatting/style and for the blocked thing, maybe L would like to weigh in. I don\u0027t see any other problems; of course, I\u0027m not an expert in connectivity service.",
+      "revId": "6d313ad0a30351fc5298dea0a581b2a9a3caf379",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9330950d_b2098164",
+        "filename": "packages/Connectivity/service/src/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5005,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-05-20T00:50:08Z",
+      "side": 1,
+      "message": "For the everConnected case above, it seems fine to silently drop because that\u0027s not yet a valid network.\n\nIs a \"blocked\" network a valid network, and if so should this fire an onConnectivityReported()? It seems like it should at glance. Sounds like an edge case. Let\u0027s think more about this.",
+      "range": {
+        "startLine": 5003,
+        "startChar": 0,
+        "endLine": 5005,
+        "endChar": 9
+      },
+      "revId": "6d313ad0a30351fc5298dea0a581b2a9a3caf379",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2627eb53_de7d8f12",
+        "filename": "packages/Connectivity/service/src/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 9030,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-05-20T00:50:08Z",
+      "side": 1,
+      "message": "I don\u0027t think it\u0027s possible for these to be actually private. It looks like they can\u0027t be used, but I believe it\u0027s the outer class that has access to them. In which case, we have something accessing inner.mFoo which looks weird. Let\u0027s just make them public final?",
+      "range": {
+        "startLine": 9030,
+        "startChar": 8,
+        "endLine": 9030,
+        "endChar": 47
+      },
+      "revId": "6d313ad0a30351fc5298dea0a581b2a9a3caf379",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07c605e7_77f0ecd6",
+        "filename": "packages/Connectivity/service/src/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 9214,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-05-20T00:50:08Z",
+      "side": 1,
+      "message": "A comment here explaining that even networks which never undergo validation will have a cached report indicating that validation was \"SKIPPED\" should suffice to ensure that the cachedReport won\u0027t be null.",
+      "range": {
+        "startLine": 9214,
+        "startChar": 29,
+        "endLine": 9214,
+        "endChar": 37
+      },
+      "revId": "6d313ad0a30351fc5298dea0a581b2a9a3caf379",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cec43d31_868fb0ab",
+        "filename": "packages/Connectivity/service/src/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 9236,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-05-20T00:50:08Z",
+      "side": 1,
+      "message": "It would be clearer if SYSTEM_UID was somehow explicitly marked to indicate that it\u0027s \"match all\" callbacks.",
+      "range": {
+        "startLine": 9236,
+        "startChar": 61,
+        "endLine": 9236,
+        "endChar": 71
+      },
+      "revId": "6d313ad0a30351fc5298dea0a581b2a9a3caf379",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
