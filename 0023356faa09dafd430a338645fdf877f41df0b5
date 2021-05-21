@@ -16,6 +16,41 @@
       "message": "Seems sensible to me (having tried to come up with an elegant way to do the sorting solution on the bug already).",
       "revId": "0023356faa09dafd430a338645fdf877f41df0b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3de19a98_4726f2ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-05-21T16:30:16Z",
+      "side": 1,
+      "message": "yeah, sorry for not just following your advice straight away! i did wonder for a while about not sorting at all, and just removing the oldest, and looping until we\u0027re back down under \"max\" and/or have nothing old enough to drop. but i worried that in the kind of pathological case where we\u0027re seeing the current problem (which is, i assume \"everything is crashing, non-stop\"), that the loop either never terminates because we\u0027re creating new ones as fast as we\u0027re removing them, or just takes long enough [especially because \"max\" can be arbitrarily high if you\u0027ve set the system property, and is set pretty high on CI machines] to hang AMS for long enough to cause _other_ problems...\n\n...so, yeah, since we\u0027ve seen this exactly once, and no \u0027real fix\u0027 seems at all easy, sweeping it under the carpet (but logging, so anyone who\u0027s hurt by this at least knows what we did) seemed like the least worst choice after all.",
+      "parentUuid": "bc3e89fc_b6957f97",
+      "revId": "0023356faa09dafd430a338645fdf877f41df0b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e07b405b_a4c26ed8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-05-21T16:30:16Z",
+      "side": 1,
+      "message": "thanks both!",
+      "revId": "0023356faa09dafd430a338645fdf877f41df0b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
