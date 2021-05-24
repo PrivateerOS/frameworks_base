@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e3e42bd_8b3bfc88",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/StatusBarKeyguardViewManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 807,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2021-05-24T22:40:35Z",
+      "side": 1,
+      "message": "Is this change related, if not can you move it into another CL with a tracking issue?",
+      "revId": "aa3b600f1cda500ef1375efa584e1cec8c2506e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
