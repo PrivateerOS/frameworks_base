@@ -39,6 +39,30 @@
       },
       "revId": "65a6811a9b99b03442d6c5d2a4f036cfd1ccfc14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4966b3c2_d94e000a",
+        "filename": "packages/Connectivity/service/src/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 9237,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-05-24T19:53:33Z",
+      "side": 1,
+      "message": "Was attempting to abstract this value as the originator for the ConnDiags event - will use System.INVALID_UID as a catch-all instead.",
+      "parentUuid": "7cf4c68b_444b56b6",
+      "range": {
+        "startLine": 9237,
+        "startChar": 20,
+        "endLine": 9237,
+        "endChar": 21
+      },
+      "revId": "65a6811a9b99b03442d6c5d2a4f036cfd1ccfc14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
