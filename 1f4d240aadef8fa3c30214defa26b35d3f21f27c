@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0faffb57_d0b4144d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2021-05-25T01:19:20Z",
+      "side": 1,
+      "message": "Understood why previous patch didn\u0027t work.\nNo sure why current patch will address the issue and potential side effect.\nCan you elaborate it ?",
+      "revId": "1f4d240aadef8fa3c30214defa26b35d3f21f27c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
