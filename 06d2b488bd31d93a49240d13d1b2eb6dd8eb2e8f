@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13b7078a_bbb4d8d4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1334152
+      },
+      "writtenOn": "2021-05-26T07:55:12Z",
+      "side": 1,
+      "message": "See comment on bug. I think there\u0027s a case here for fixing the branch which this breaks rather than reverting everywhere else, but feel free to override my -1 if this is actually blocking anyone.",
+      "revId": "06d2b488bd31d93a49240d13d1b2eb6dd8eb2e8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
