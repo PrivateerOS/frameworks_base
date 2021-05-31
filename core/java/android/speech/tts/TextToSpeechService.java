@@ -1152,11 +1152,6 @@ public abstract class TextToSpeechService extends Service {
         }
 
         @Override
-        public String getUtteranceId() {
-            return getStringParam(mParams, Engine.KEY_PARAM_UTTERANCE_ID, null);
-        }
-
-        @Override
         AudioOutputParams getAudioParams() {
             return AudioOutputParams.createFromParamsBundle(mParams, false);
         }
