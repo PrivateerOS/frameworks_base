@@ -268,7 +268,6 @@ public final class ShutdownThread extends Thread {
         //  Path 1a: uncrypt needed
         //   Condition: if /cache/recovery/uncrypt_file exists but
         //              /cache/recovery/block.map doesn't.
-        //   UI: determinate progress bar (mRebootHasProgressBar == True)
         //
         // * Path 1a is expected to be removed once the GmsCore shipped on
         //   device always calls uncrypt prior to reboot.
@@ -286,11 +285,12 @@ public final class ShutdownThread extends Thread {
 
         // mReason could be "recovery-update" or "recovery-update,quiescent".
         if (mReason != null && mReason.startsWith(PowerManager.REBOOT_RECOVERY_UPDATE)) {
-            // We need the progress bar if uncrypt will be invoked during the
-            // reboot, which might be time-consuming.
             mRebootHasProgressBar = RecoverySystem.UNCRYPT_PACKAGE_FILE.exists()
                     && !(RecoverySystem.BLOCK_MAP_FILE.exists());
             pd.setTitle(context.getText(com.android.internal.R.string.reboot_to_update_title));
+            if (showSysuiReboot()) {
+                return null;
+            }
             if (mRebootHasProgressBar) {
                 pd.setMax(100);
                 pd.setProgress(0);
@@ -300,9 +300,6 @@ public final class ShutdownThread extends Thread {
                 pd.setMessage(context.getText(
                             com.android.internal.R.string.reboot_to_update_prepare));
             } else {
-                if (showSysuiReboot()) {
-                    return null;
-                }
                 pd.setIndeterminate(true);
                 pd.setMessage(context.getText(
                             com.android.internal.R.string.reboot_to_update_reboot));
