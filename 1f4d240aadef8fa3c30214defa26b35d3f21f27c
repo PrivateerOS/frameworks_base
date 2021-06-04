@@ -34,6 +34,24 @@
       "parentUuid": "0faffb57_d0b4144d",
       "revId": "1f4d240aadef8fa3c30214defa26b35d3f21f27c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85804fe1_9f3fd9df",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2021-06-04T17:15:03Z",
+      "side": 1,
+      "message": "Who confirm that changing \"volume \u003d mSourceVolume * getMediaStreamVolume();\" to \"volume \u003d mSourceVolume\" won\u0027t have side effect.\n\nalternative, in previous solution, you may store original mCurrentIndex and recover it when exit from SPDIF stage,",
+      "parentUuid": "8be671e0_0ada055e",
+      "revId": "1f4d240aadef8fa3c30214defa26b35d3f21f27c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
