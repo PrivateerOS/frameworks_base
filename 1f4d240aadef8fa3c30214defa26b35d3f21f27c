@@ -16,6 +16,24 @@
       "message": "Understood why previous patch didn\u0027t work.\nNo sure why current patch will address the issue and potential side effect.\nCan you elaborate it ?",
       "revId": "1f4d240aadef8fa3c30214defa26b35d3f21f27c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8be671e0_0ada055e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2021-06-04T09:50:03Z",
+      "side": 1,
+      "message": "————》please review below case.\nAfter apply previous upstream solution ,we encounter another side effect issue as  below steps.\nstep 1:Home launcher preview DTV (OK)\nstep 2:RC key vol \u003d 0 ,spdif have sound ,speaker no  sound(OK)\nstep 3:enter LiveTV APK play DTV source ,speaker no  sound(OK)\nstep 4: Vol+ still no sound (NG)\n\nBecause step2 Vol- continuously let mCurrentIndex to 0，step3 updateAudioConfigLocked  float volume is 0 , and setAudioPortGain(0) finally ,\nbut step4 Vol+ is SkipedSetAudioPortGain, so Vol+ key can\u0027t recover sound.\nFor handle this issue , we change  float volume \u003d mSourceVolume * getMediaStreamVolume() to float volume \u003d mSourceVolume.\nafter discussed with audio expert seems no potential sideeffect.\n        private void updateAudioConfigLocked() {\n            boolean sinkUpdated \u003d updateAudioSinkLocked();\n            boolean sourceUpdated \u003d updateAudioSourceLocked();\n            // We can\u0027t do updated \u003d updateAudioSinkLocked() || updateAudioSourceLocked() here\n            // because Java won\u0027t evaluate the latter if the former is true.\n\n            if (mAudioSource \u003d\u003d null || mAudioSink.isEmpty() || mActiveConfig \u003d\u003d null) {\n                if (mAudioPatch !\u003d null) {\n                    mAudioManager.releaseAudioPatch(mAudioPatch);\n                    mAudioPatch \u003d null;\n                }\n                return;\n            }\n\n            updateVolume();\n            // we change  to float volume \u003d mSourceVolume.\n            float volume \u003d mSourceVolume * getMediaStreamVolume();\n            AudioGainConfig sourceGainConfig \u003d null;",
+      "parentUuid": "0faffb57_d0b4144d",
+      "revId": "1f4d240aadef8fa3c30214defa26b35d3f21f27c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
