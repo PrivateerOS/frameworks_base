@@ -70,6 +70,24 @@
       "parentUuid": "85804fe1_9f3fd9df",
       "revId": "1f4d240aadef8fa3c30214defa26b35d3f21f27c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1afe3942_022c33de",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2021-06-07T23:56:56Z",
+      "side": 1,
+      "message": "I still don\u0027t get why there isn\u0027t side effect if we change changing \"volume \u003d mSourceVolume * getMediaStreamVolume();\" to \"volume \u003d mSourceVolume\"",
+      "parentUuid": "d0c03358_b7333ad0",
+      "revId": "1f4d240aadef8fa3c30214defa26b35d3f21f27c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
