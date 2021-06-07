@@ -52,6 +52,24 @@
       "parentUuid": "8be671e0_0ada055e",
       "revId": "1f4d240aadef8fa3c30214defa26b35d3f21f27c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0c03358_b7333ad0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2021-06-07T09:50:02Z",
+      "side": 1,
+      "message": "As [b/183085047] report [Fix suggestion] part description. \"we should avoid to set audio port configure during RC mute or adjust source volume to zero. \".\n\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/1644267\n\nthis patch is agreed by google members. it means stream volumes shouldn\u0027t affect to audio port configure.\nfor example，setSurface will call in updateAudioConfigLocked， it means will set source volume to zero when change source(setSurface) and stream volumes is 0.\nso we suggestion changing \"volume \u003d mSourceVolume * getMediaStreamVolume();\" to \"volume \u003d mSourceVolume\" ,\nalways avoid to set audio port configure during RC mute or adjust source volume to zero.\n\nanyways, we will do more test and more scenes to reduce risk.\nthanks",
+      "parentUuid": "85804fe1_9f3fd9df",
+      "revId": "1f4d240aadef8fa3c30214defa26b35d3f21f27c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
