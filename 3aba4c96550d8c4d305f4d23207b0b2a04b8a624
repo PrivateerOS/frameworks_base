@@ -16,6 +16,24 @@
       "message": "Is the conflict just due to these 2 CLs getting submitted together?\n\nThis CL presumably only targets master?\n\nI expect there is a very high probability of having to revert this change. I expect it makes sense to submit it separately from, and after the formatting change.\n\nI would suggest boot-testing this locally (or on cf), since any violations will presumably result in a boot loop.\n\nOther than that, LGTM.",
       "revId": "3aba4c96550d8c4d305f4d23207b0b2a04b8a624",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "46dfa873_69d80f78",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-06-15T22:29:09Z",
+      "side": 1,
+      "message": "Testing locally now.  We can\u0027t make any changes to this file without angering the linter so we\u0027ll have to submit after the formatting change merge issues are resolved :-)",
+      "parentUuid": "d2e2c7dd_7a82afce",
+      "revId": "3aba4c96550d8c4d305f4d23207b0b2a04b8a624",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
