@@ -50,6 +50,24 @@
       "message": "Friendly ping : )",
       "revId": "b4befa45377935e1862a2fe9f7791b077027f794",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14dc0565_67492edb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121894
+      },
+      "writtenOn": "2021-06-16T22:12:48Z",
+      "side": 1,
+      "message": "you need an owner to review this.",
+      "parentUuid": "3c24e946_7cdd5421",
+      "revId": "b4befa45377935e1862a2fe9f7791b077027f794",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
