@@ -86,6 +86,24 @@
       "parentUuid": "14dc0565_67492edb",
       "revId": "b4befa45377935e1862a2fe9f7791b077027f794",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ad184de_8b9fce73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121894
+      },
+      "writtenOn": "2021-06-16T22:27:38Z",
+      "side": 1,
+      "message": "I mean... I can +2 ofc but if you have no owner on the review it\u0027s pointless",
+      "parentUuid": "28bdb287_a3b4574d",
+      "revId": "b4befa45377935e1862a2fe9f7791b077027f794",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
