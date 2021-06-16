@@ -1,0 +1,108 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000011797156",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1737026?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "9adfde88_838a93f5",
+        "filename": "core/jni/fd_utils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-06-16T01:38:02Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027they\u0027, \u0027them\u0027, or \u0027person\u0027; see https://developers.google.com/style/word-list#gender for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 411,
+        "startChar": 17,
+        "endLine": 411,
+        "endChar": 20
+      },
+      "revId": "fb3df4839ccb1a199522ce8f96bb2dba6ee089ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000011797156",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1737026?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "87ce926c_e29de691",
+        "filename": "core/jni/fd_utils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 537,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-06-16T01:38:02Z",
+      "side": 1,
+      "message": "TODO statements should not reference a specific human; consider using a bug number instead; see https://source.android.com/setup/contribute/code-style#use-todo-comments for more details.",
+      "range": {
+        "startLine": 537,
+        "startChar": 15,
+        "endLine": 537,
+        "endChar": 28
+      },
+      "revId": "fb3df4839ccb1a199522ce8f96bb2dba6ee089ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000011797156",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1737026?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "9321a305_04e8cdfe",
+        "filename": "core/jni/fd_utils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 574,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-06-16T01:38:02Z",
+      "side": 1,
+      "message": "TODO statements should not reference a specific human; consider using a bug number instead; see https://source.android.com/setup/contribute/code-style#use-todo-comments for more details.",
+      "range": {
+        "startLine": 574,
+        "startChar": 11,
+        "endLine": 574,
+        "endChar": 24
+      },
+      "revId": "fb3df4839ccb1a199522ce8f96bb2dba6ee089ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000011797156",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1737026?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "38101486_17548481",
+        "filename": "core/jni/fd_utils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 578,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-06-16T01:38:02Z",
+      "side": 1,
+      "message": "TODO statements should not reference a specific human; consider using a bug number instead; see https://source.android.com/setup/contribute/code-style#use-todo-comments for more details.",
+      "range": {
+        "startLine": 578,
+        "startChar": 11,
+        "endLine": 578,
+        "endChar": 24
+      },
+      "revId": "fb3df4839ccb1a199522ce8f96bb2dba6ee089ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
