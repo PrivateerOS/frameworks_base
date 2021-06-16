@@ -68,6 +68,24 @@
       "parentUuid": "3c24e946_7cdd5421",
       "revId": "b4befa45377935e1862a2fe9f7791b077027f794",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "28bdb287_a3b4574d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1358301
+      },
+      "writtenOn": "2021-06-16T22:23:57Z",
+      "side": 1,
+      "message": "From my experience last time with the internal change (ag/14793547), the owner on the CL didn\u0027t give an owner vote until someone more familiar with the context of the change (in that case you) gave a +2. I think this is how owner reviews work in a lot of cases (team member with context to +2, owner to approve with +1).\n\nSince this target will be used and managed by us two teams, I think we are justified to +2 this ourselves, and since you filed the initial bug it seems the correct roles here are I as the implementor and you as the reviewer. I\u0027ll get an owner to look at this once this looks fully good to you.",
+      "parentUuid": "14dc0565_67492edb",
+      "revId": "b4befa45377935e1862a2fe9f7791b077027f794",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
