@@ -33,6 +33,23 @@
       "message": "Julien, could you mind giving a +2 similar to the internal change (since this will be managed by us, and has no other dependencies at this point)? Once you do, I\u0027ll get an owner to review.",
       "revId": "b4befa45377935e1862a2fe9f7791b077027f794",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c24e946_7cdd5421",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1358301
+      },
+      "writtenOn": "2021-06-16T20:29:06Z",
+      "side": 1,
+      "message": "Friendly ping : )",
+      "revId": "b4befa45377935e1862a2fe9f7791b077027f794",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
