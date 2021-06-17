@@ -777,8 +777,9 @@ class StorageManagerService extends IStorageManager.Stub
                     break;
                 }
                 case H_VOLUME_BROADCAST: {
-                    final StorageVolume userVol = (StorageVolume) msg.obj;
-                    final String envState = userVol.getState();
+                    final SomeArgs args = (SomeArgs) msg.obj;
+                    final StorageVolume userVol = (StorageVolume) args.arg1;
+                    final String envState = (String) args.arg2;
                     Slog.d(TAG, "Volume " + userVol.getId() + " broadcasting " + envState + " to "
                             + userVol.getOwner());
 
@@ -1200,9 +1201,12 @@ class StorageManagerService extends IStorageManager.Stub
                 final VolumeInfo vol = mVolumes.valueAt(i);
                 if (vol.isVisibleForRead(userId) && vol.isMountedReadable()) {
                     final StorageVolume userVol = vol.buildStorageVolume(mContext, userId, false);
-                    mHandler.obtainMessage(H_VOLUME_BROADCAST, userVol).sendToTarget();
-
                     final String envState = VolumeInfo.getEnvironmentForState(vol.getState());
+                    final SomeArgs args = SomeArgs.obtain();
+                    args.arg1 = userVol;
+                    args.arg2 = envState;
+                    mHandler.obtainMessage(H_VOLUME_BROADCAST, args).sendToTarget();
+
                     mCallbacks.notifyStorageStateChanged(userVol.getPath(), envState, envState);
                 }
             }
@@ -1674,7 +1678,10 @@ class StorageManagerService extends IStorageManager.Stub
                     if (vol.isVisibleForRead(userId)) {
                         final StorageVolume userVol = vol.buildStorageVolume(mContext, userId,
                                 false);
-                        mHandler.obtainMessage(H_VOLUME_BROADCAST, userVol).sendToTarget();
+                        final SomeArgs args = SomeArgs.obtain();
+                        args.arg1 = userVol;
+                        args.arg2 = newStateEnv;
+                        mHandler.obtainMessage(H_VOLUME_BROADCAST, args).sendToTarget();
 
                         mCallbacks.notifyStorageStateChanged(userVol.getPath(), oldStateEnv,
                                 newStateEnv);
