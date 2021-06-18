@@ -16,6 +16,23 @@
       "message": "Forrest run of apct/system_ui/unit_test-cloud-tf shows many fewer failures after this CL: http://android-build.googleplex.com/builds/tests/view?invocationId\u003dI15700009523184658\u0026testResultId\u003dTR97925768755120947",
       "revId": "dc5057e9d4d8d4d3ae4ccc8e615f339d2b747691",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c05065b_0aac691f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2021-06-18T23:00:27Z",
+      "side": 1,
+      "message": "Seems like a requirement from androidx, +Dave in case he has other thoughts",
+      "revId": "dc5057e9d4d8d4d3ae4ccc8e615f339d2b747691",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
