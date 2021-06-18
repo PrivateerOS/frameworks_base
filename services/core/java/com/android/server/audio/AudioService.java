@@ -6252,6 +6252,7 @@ public class AudioService extends IAudioService.Stub
                 mVolumeChanged.putExtra(AudioManager.EXTRA_PREV_VOLUME_STREAM_VALUE, oldIndex);
                 mVolumeChanged.putExtra(AudioManager.EXTRA_VOLUME_STREAM_TYPE_ALIAS,
                         mStreamVolumeAlias[mStreamType]);
+                mVolumeChanged.putExtra(AudioManager.EXTRA_VOLUME_STREAM_DEVICES, device);
                 sendBroadcastToAll(mVolumeChanged);
             }
             return changed;
