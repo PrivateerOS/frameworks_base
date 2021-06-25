@@ -292,6 +292,7 @@ java_library {
         "protolog.conf.json.gz",
         "services-platform-compat-config",
         "documents-ui-compat-config",
+        "TeleService-platform-compat-config",
     ],
     libs: [
         "app-compat-annotations",
