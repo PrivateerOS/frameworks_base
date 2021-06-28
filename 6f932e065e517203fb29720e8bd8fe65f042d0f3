@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000012364170",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1708486?revision\u003d7",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "4a062705_a867a587",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-06-28T11:37:57Z",
+      "side": 1,
+      "message": "\"Set LE audio device as active\" is not a valid test stanza. Expected one of: gd/cert/run (--device|--rust|--rhost) (\u003cfilter\u003e) OR gd/fuzz/run (--host) \u003ctest\u003e OR atest (--host) \u003ctest\u003e",
+      "range": {
+        "startLine": 12,
+        "startChar": 5,
+        "endLine": 12,
+        "endChar": 35
+      },
+      "revId": "6f932e065e517203fb29720e8bd8fe65f042d0f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
