@@ -16,6 +16,23 @@
       "message": "update",
       "revId": "d1e28d34ce8bebd6d0dd05bf63413bb97bfca823",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfcbd1cc_1052c7ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1422811
+      },
+      "writtenOn": "2021-06-29T02:02:29Z",
+      "side": 1,
+      "message": "when some apps using same system uid，if app1 has started foreground services\nof type，but app2  is not configured .when app2 foreground  services changed,projected will be stopped",
+      "revId": "d1e28d34ce8bebd6d0dd05bf63413bb97bfca823",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
