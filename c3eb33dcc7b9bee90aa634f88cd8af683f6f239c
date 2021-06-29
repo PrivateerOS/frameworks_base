@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0a2f4f5b_53aa69eb",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-06-29T21:51:59Z",
+      "side": 1,
+      "message": "I believe that is the case.  This should only be available to the System Server and projects compiled against the system_server API.",
+      "parentUuid": "2da0cba8_70696ce1",
+      "range": {
+        "startLine": 35,
+        "startChar": 1,
+        "endLine": 35,
+        "endChar": 10
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f4243634_22c40f95",
         "filename": "core/java/android/os/ServiceManager.java",
         "patchSetId": 1
@@ -54,6 +78,30 @@
       "writtenOn": "2021-06-29T19:57:01Z",
       "side": 1,
       "message": "why change the visibility?",
+      "range": {
+        "startLine": 109,
+        "startChar": 4,
+        "endLine": 109,
+        "endChar": 11
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac67b6bb_a5d8d151",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-06-29T21:51:59Z",
+      "side": 1,
+      "message": "Required by linter.  Because this is a purely static class it is required to have no publicly visible constructor.",
+      "parentUuid": "f4243634_22c40f95",
       "range": {
         "startLine": 109,
         "startChar": 4,
@@ -89,6 +137,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2236016f_1009a573",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-06-29T21:51:59Z",
+      "side": 1,
+      "message": "This was required by Metalava.  Because the API is now visible to the SystemServer API it must have nullability annotations.  Without these the target won\u0027t build.",
+      "parentUuid": "42a73919_c4c76da9",
+      "range": {
+        "startLine": 130,
+        "startChar": 38,
+        "endLine": 130,
+        "endChar": 45
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fa15eb54_30711c16",
         "filename": "core/java/android/os/ServiceManager.java",
         "patchSetId": 1
@@ -100,6 +172,30 @@
       "writtenOn": "2021-06-29T19:47:07Z",
       "side": 1,
       "message": "I thought nullptr is used over an empty list in a lot of framework code to avoid extra allocations?",
+      "range": {
+        "startLine": 289,
+        "startChar": 19,
+        "endLine": 289,
+        "endChar": 32
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6aeb8c2_72c90dce",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-06-29T21:51:59Z",
+      "side": 1,
+      "message": "Metalava requires that collections be nonnull.  This necessitated the return of an empty list.",
+      "parentUuid": "fa15eb54_30711c16",
       "range": {
         "startLine": 289,
         "startChar": 19,
@@ -135,6 +231,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1bb4ae4d_19b755f9",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/development/SystemPropPoker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-06-29T21:51:59Z",
+      "side": 1,
+      "message": "This was a knock-on effect from Metalava requiring the listServices() return type to be annotated @NonNull.",
+      "parentUuid": "627c83fb_4393bf3a",
+      "range": {
+        "startLine": 77,
+        "startChar": 25,
+        "endLine": 77,
+        "endChar": 31
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fb8cd673_7abcd27e",
         "filename": "services/core/Android.bp",
         "patchSetId": 1
@@ -146,6 +266,30 @@
       "writtenOn": "2021-06-29T19:57:01Z",
       "side": 1,
       "message": "nit: I\u0027d avoid unrelated changes like this if you can. You could end up with merge conflicts that complicates the life unnecessary.",
+      "range": {
+        "startLine": 48,
+        "startChar": 6,
+        "endLine": 48,
+        "endChar": 8
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62fa093f_03b29098",
+        "filename": "services/core/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-06-29T21:51:59Z",
+      "side": 1,
+      "message": "This was required by the pre-upload hooks.",
+      "parentUuid": "fb8cd673_7abcd27e",
       "range": {
         "startLine": 48,
         "startChar": 6,

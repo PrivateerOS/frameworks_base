@@ -34,6 +34,24 @@
       "parentUuid": "ae133467_30c310bc",
       "revId": "309f87e0f89065f1db02f7b48f3cc8f6fedd4d5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62c0f02a_55e4980f",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-06-29T21:51:59Z",
+      "side": 0,
+      "message": "While having @UnsupportedAppUsage annotations on members seems to be fine, attaching it to any of the function causes an abort in hidden_api.cc (https://osscs.corp.google.com/android/platform/superproject/+/master:art/tools/veridex/hidden_api.cc;l\u003d38?q\u003dhidden_api.cc\u0026ss\u003dandroid)\n\nhidden_api.cc:38] Check failed: success Unknown ApiList flag: Landroid/os/ServiceManager;-\u003eaddService(Ljava/lang/String;Landroid/os/IBinder;)V,public-ap\ni,sdk,system-api,test-api,unsupported\n\nAdding public-api and system-api to the kDomainApiNames in hiddenapi_flags.h would be simple enough but it looks like we\u0027d also need to strip the mangled name that somehow ended up on the list.  I didn\u0027t feel qualified to make that call and after discussing it with Calin thought it would be safer to simply remove the annotation.\n\nI\u0027m happy to proceed however people decide is best.",
+      "parentUuid": "784f7434_a4014261",
+      "revId": "309f87e0f89065f1db02f7b48f3cc8f6fedd4d5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
