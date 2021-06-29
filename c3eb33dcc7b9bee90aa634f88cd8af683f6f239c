@@ -16,6 +16,52 @@
       "message": "The changes to ServiceManager are a topic for discussion and need input from API council members.  If the changes are not approved we will add a proxy file like the StatsD project did.",
       "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2da0cba8_70696ce1",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-06-29T19:47:07Z",
+      "side": 1,
+      "message": "this implies that it\u0027s also not an app API, right?",
+      "range": {
+        "startLine": 35,
+        "startChar": 1,
+        "endLine": 35,
+        "endChar": 10
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa15eb54_30711c16",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-06-29T19:47:07Z",
+      "side": 1,
+      "message": "I thought nullptr is used over an empty list in a lot of framework code to avoid extra allocations?",
+      "range": {
+        "startLine": 289,
+        "startChar": 19,
+        "endLine": 289,
+        "endChar": 32
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

@@ -16,6 +16,24 @@
       "message": "I believe you need to keep those. It makes it explicit these methods/fields are used by apps.",
       "revId": "309f87e0f89065f1db02f7b48f3cc8f6fedd4d5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "784f7434_a4014261",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-06-29T19:47:07Z",
+      "side": 0,
+      "message": "+1",
+      "parentUuid": "ae133467_30c310bc",
+      "revId": "309f87e0f89065f1db02f7b48f3cc8f6fedd4d5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
