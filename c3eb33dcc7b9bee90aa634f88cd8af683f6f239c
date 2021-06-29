@@ -43,6 +43,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f4243634_22c40f95",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-06-29T19:57:01Z",
+      "side": 1,
+      "message": "why change the visibility?",
+      "range": {
+        "startLine": 109,
+        "startChar": 4,
+        "endLine": 109,
+        "endChar": 11
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42a73919_c4c76da9",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-06-29T19:57:01Z",
+      "side": 1,
+      "message": "fyi: I don\u0027t mind fixing the annotation but historically the framework team wasn\u0027t keen on unrelated changes like this. Did they ask for it?",
+      "range": {
+        "startLine": 130,
+        "startChar": 38,
+        "endLine": 130,
+        "endChar": 45
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fa15eb54_30711c16",
         "filename": "core/java/android/os/ServiceManager.java",
         "patchSetId": 1
@@ -59,6 +105,52 @@
         "startChar": 19,
         "endLine": 289,
         "endChar": 32
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "627c83fb_4393bf3a",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/development/SystemPropPoker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-06-29T19:57:01Z",
+      "side": 1,
+      "message": "unrelated change?",
+      "range": {
+        "startLine": 77,
+        "startChar": 25,
+        "endLine": 77,
+        "endChar": 31
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb8cd673_7abcd27e",
+        "filename": "services/core/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-06-29T19:57:01Z",
+      "side": 1,
+      "message": "nit: I\u0027d avoid unrelated changes like this if you can. You could end up with merge conflicts that complicates the life unnecessary.",
+      "range": {
+        "startLine": 48,
+        "startChar": 6,
+        "endLine": 48,
+        "endChar": 8
       },
       "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
