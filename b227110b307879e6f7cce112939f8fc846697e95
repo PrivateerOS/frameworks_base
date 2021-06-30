@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7066b697_e0cd7fc9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1879482
+      },
+      "writtenOn": "2021-06-30T09:50:26Z",
+      "side": 1,
+      "message": "You could remove the second line in CL description.\nUnder \"Test:\" you could mention the exact atest command you ran. Eg here you could run \"atest PackageParserTest\". Though in this case it really shouldn\u0027t fail but still a good opportunity to get familiar with atest.\n ",
+      "revId": "b227110b307879e6f7cce112939f8fc846697e95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
