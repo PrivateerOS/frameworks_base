@@ -88,6 +88,24 @@
       "parentUuid": "d7b60dea_8583c76e",
       "revId": "309f87e0f89065f1db02f7b48f3cc8f6fedd4d5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49037fe4_94125168",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-06-30T15:09:00Z",
+      "side": 0,
+      "message": "It used to. Maybe still? I always though that\u0027s why we have (client \u003d Client.SYSTEM_SERVER) now :)",
+      "parentUuid": "d6c115de_76162a39",
+      "revId": "309f87e0f89065f1db02f7b48f3cc8f6fedd4d5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
