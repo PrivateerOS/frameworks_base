@@ -1,0 +1,47 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000012530475",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1752180?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "09c69088_7dee07ca",
+          "description": "Change to \"services/core/java/com/android/server/am/PendingIntentController.java\"",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/am/PendingIntentController.java",
+              "range": {
+                "startLine": 414,
+                "startChar": 29,
+                "endLine": 414,
+                "endChar": 36
+              },
+              "replacement": "the"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "6f86bd6a_bbc42d12",
+        "filename": "services/core/java/com/android/server/am/PendingIntentController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 414,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-06-30T10:02:36Z",
+      "side": 1,
+      "message": "Common typo found: \"the the\" -- should it be \"the\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 414,
+        "startChar": 29,
+        "endLine": 414,
+        "endChar": 36
+      },
+      "revId": "95f0524f6a16d3fb4fb640187b302fd34eedf6d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
