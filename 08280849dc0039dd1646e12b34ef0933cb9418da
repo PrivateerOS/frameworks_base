@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "f651e590_ce41f27f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1472174
+      },
+      "writtenOn": "2021-07-01T14:10:37Z",
+      "side": 1,
+      "message": "If I understand directly, it is the instrumentation process running the test ?\nIf getUiAutomation with the new instance is failed due to mUiAutomationService.onAdded(), it causes the instrumentation process crash. After that, the new process trying get uiAutomation would also fail because the mUiAutomationService doesn\u0027t have chance to reset.",
+      "range": {
+        "startLine": 10,
+        "startChar": 380,
+        "endLine": 10,
+        "endChar": 422
+      },
+      "revId": "08280849dc0039dd1646e12b34ef0933cb9418da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "1403a486_e0670df4",
