@@ -74,6 +74,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "d5feb760_bd3a1172",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2021-07-01T19:21:29Z",
+      "side": 1,
+      "message": "You can see the stack trace in the bug number as mentioned in the commit comment.",
+      "parentUuid": "ec7dc6cb_cd43f09f",
+      "range": {
+        "startLine": 10,
+        "startChar": 380,
+        "endLine": 10,
+        "endChar": 422
+      },
+      "revId": "08280849dc0039dd1646e12b34ef0933cb9418da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "1403a486_e0670df4",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -102,6 +126,30 @@
       "writtenOn": "2021-07-01T18:40:49Z",
       "side": 1,
       "message": "I think calling other methods with the lock held that aren\u0027t designed to be called when locked is problematic, but in practice both of these methods look safe to me.\n\nSince we\u0027re in a lock, I don\u0027t think it matters when onAdded is called. It may in principle make more sense to link to death as soon as possible, but what\u0027s in onAdded appears to be setting up a list of displays, which can be done before or after.",
+      "range": {
+        "startLine": 126,
+        "startChar": 12,
+        "endLine": 129,
+        "endChar": 0
+      },
+      "revId": "08280849dc0039dd1646e12b34ef0933cb9418da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5691145a_8c563c81",
+        "filename": "services/accessibility/java/com/android/server/accessibility/UiAutomationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2021-07-01T19:21:29Z",
+      "side": 1,
+      "message": "For what do we bother to \"linkToDeath\"? Obviously, it is for cleaning up/resetting the mUiAutomationService when the client process dies!\n\nSo, we should make sure to accomplish the \"linkToDeath\" even in the case exception happening.  Only in this way, can we guarantee that we can reset the mUiAutomationService when client process dies.",
+      "parentUuid": "3bbdcade_395ca5fd",
       "range": {
         "startLine": 126,
         "startChar": 12,
