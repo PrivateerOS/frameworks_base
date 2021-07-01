@@ -106,6 +106,24 @@
       "parentUuid": "d6c115de_76162a39",
       "revId": "309f87e0f89065f1db02f7b48f3cc8f6fedd4d5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d726d619_2fe70000",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-07-01T21:37:00Z",
+      "side": 0,
+      "message": "Did we get a resolution on this one? Chris do you have a path to move forward?",
+      "parentUuid": "49037fe4_94125168",
+      "revId": "309f87e0f89065f1db02f7b48f3cc8f6fedd4d5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
