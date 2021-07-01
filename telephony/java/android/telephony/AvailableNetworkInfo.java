@@ -83,6 +83,18 @@ public final class AvailableNetworkInfo implements Parcelable {
     private ArrayList<Integer> mBands;
 
     /**
+     * Returns the access network type associated with the available network. Opportunistic
+     * network service will use this to determine which bands to scan for.
+     *
+     * When no specific access network type is specified, {@link
+     * AccessNetworkConstants.AccessNetworkType.EUTRAN} will be assumed by Opportunistic network
+     * service.
+     *
+     * @hide
+     */
+    private int mAccessNetworkType;
+
+    /**
      * Return subscription Id of the available network.
      * This value must be one of the entry retrieved from
      * {@link SubscriptionManager#getOpportunisticSubscriptions}
@@ -129,6 +141,20 @@ public final class AvailableNetworkInfo implements Parcelable {
         return (List<Integer>) mBands.clone();
     }
 
+    /**
+     * Returns the access network type associated with the available network.
+     *
+     * the returned value is one of {@link AccessNetworkConstants.AccessNetworkType}. When no
+     * specific access network type is specified, {@link
+     * AccessNetworkConstants.AccessNetworkType.EUTRAN} will be assumed by Opportunistic network
+     * service.
+     * @return the access network type associated with the available network.
+     * @hide
+     */
+    public int getAccessNetworkType() {
+        return mAccessNetworkType;
+    }
+
     @Override
     public int describeContents() {
         return 0;
@@ -153,10 +179,16 @@ public final class AvailableNetworkInfo implements Parcelable {
 
     public AvailableNetworkInfo(int subId, int priority, @NonNull List<String> mccMncs,
             @NonNull List<Integer> bands) {
+        AvailableNetworkInfo(subId, priority, mccMncs, bands, 0);
+    }
+
+    public AvailableNetworkInfo(int subId, int priority, @NonNull List<String> mccMncs,
+            @NonNull List<Integer> bands, int accessNetworkType) {
         mSubId = subId;
         mPriority = priority;
         mMccMncs = new ArrayList<String>(mccMncs);
         mBands = new ArrayList<Integer>(bands);
+        mAccessNetworkType = accessNetworkType;
     }
 
     @Override
@@ -177,12 +209,13 @@ public final class AvailableNetworkInfo implements Parcelable {
             && mPriority == ani.mPriority
             && (((mMccMncs != null)
             && mMccMncs.equals(ani.mMccMncs)))
-            && mBands.equals(ani.mBands));
+            && mBands.equals(ani.mBands))
+            && mAccessNetworkType == ani.getAccessNetworkType();
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(mSubId, mPriority, mMccMncs, mBands);
+        return Objects.hash(mSubId, mPriority, mMccMncs, mBands, mAccessNetworkType);
     }
 
     public static final @android.annotation.NonNull Parcelable.Creator<AvailableNetworkInfo> CREATOR =
@@ -204,6 +237,7 @@ public final class AvailableNetworkInfo implements Parcelable {
             + " mSubId: " + mSubId
             + " mPriority: " + mPriority
             + " mMccMncs: " + Arrays.toString(mMccMncs.toArray())
-            + " mBands: " + Arrays.toString(mBands.toArray()));
+            + " mBands: " + Arrays.toString(mBands.toArray()))
+            + " mAccessNetworkType: " + mAccessNetworkType;
     }
 }
