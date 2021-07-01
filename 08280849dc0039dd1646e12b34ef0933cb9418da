@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec7dc6cb_cd43f09f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1092253
+      },
+      "writtenOn": "2021-07-01T18:40:49Z",
+      "side": 1,
+      "message": "Can you provide a stack trace of the exception in onAdded()? I believe it\u0027s an internal call (see the other comment), so we should be able to fix that issue.",
+      "parentUuid": "bf008da9_a7aa766c",
+      "range": {
+        "startLine": 10,
+        "startChar": 380,
+        "endLine": 10,
+        "endChar": 422
+      },
+      "revId": "08280849dc0039dd1646e12b34ef0933cb9418da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "1403a486_e0670df4",
@@ -61,6 +85,29 @@
       "writtenOn": "2021-07-01T04:19:18Z",
       "side": 1,
       "message": "hi, all: please help to review the patch.  Thank you in advance!",
+      "revId": "08280849dc0039dd1646e12b34ef0933cb9418da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3bbdcade_395ca5fd",
+        "filename": "services/accessibility/java/com/android/server/accessibility/UiAutomationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1092253
+      },
+      "writtenOn": "2021-07-01T18:40:49Z",
+      "side": 1,
+      "message": "I think calling other methods with the lock held that aren\u0027t designed to be called when locked is problematic, but in practice both of these methods look safe to me.\n\nSince we\u0027re in a lock, I don\u0027t think it matters when onAdded is called. It may in principle make more sense to link to death as soon as possible, but what\u0027s in onAdded appears to be setting up a list of displays, which can be done before or after.",
+      "range": {
+        "startLine": 126,
+        "startChar": 12,
+        "endLine": 129,
+        "endChar": 0
+      },
       "revId": "08280849dc0039dd1646e12b34ef0933cb9418da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
