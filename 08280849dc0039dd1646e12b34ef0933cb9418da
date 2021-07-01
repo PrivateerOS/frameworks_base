@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "bf008da9_a7aa766c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2021-07-01T16:23:49Z",
+      "side": 1,
+      "message": "Yes, exactly!\n\nIn our auto test script,\n\non the 1st time, when the instrumentation process calls getUiAutomation, the \"mUiAutomationService.onAdded()\" may possibly throw an exception\", which making \"getUiAutomation\" fail, and, the \"mServiceInterface\" process(the instrumentation process) dies.  And, binder death notification is lost because the exception prohibits the \"linkToDeath\".  So, mUiAutomationService is still NON-null.\n\nAnd, later, we start a new instrumentation process to try again, but, it will always run into the following failure upon each retry:\n\n  if (mUiAutomationService !\u003d null) {\n                throw new IllegalStateException(\"UiAutomationService \" + serviceClient\n                        + \"already registered!\");\n  }\n  \nso, we can see, that our instrumentation process die again and again, which only get the complain exception \"already registered\".",
+      "parentUuid": "f651e590_ce41f27f",
+      "range": {
+        "startLine": 10,
+        "startChar": 380,
+        "endLine": 10,
+        "endChar": 422
+      },
+      "revId": "08280849dc0039dd1646e12b34ef0933cb9418da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "1403a486_e0670df4",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
