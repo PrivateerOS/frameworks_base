@@ -183,6 +183,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "79911915_6b64e5f3",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-07-02T18:20:05Z",
+      "side": 1,
+      "message": "ditto: if this is just linter complaining, I\u0027d ignore or check with Framework reviewers they are ok.",
+      "parentUuid": "2236016f_1009a573",
+      "range": {
+        "startLine": 130,
+        "startChar": 38,
+        "endLine": 130,
+        "endChar": 45
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fa15eb54_30711c16",
