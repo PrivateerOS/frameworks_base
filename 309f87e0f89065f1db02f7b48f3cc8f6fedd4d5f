@@ -124,6 +124,24 @@
       "parentUuid": "49037fe4_94125168",
       "revId": "309f87e0f89065f1db02f7b48f3cc8f6fedd4d5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c9da4c5_a71f9a63",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2021-07-02T17:50:06Z",
+      "side": 0,
+      "message": "Marking the class @hide results in it not being visible to libartservice.\n\nI\u0027ve filed a bug for the hidden_api issue: b/192609830",
+      "parentUuid": "d726d619_2fe70000",
+      "revId": "309f87e0f89065f1db02f7b48f3cc8f6fedd4d5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
