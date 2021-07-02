@@ -158,6 +158,30 @@
       },
       "revId": "08280849dc0039dd1646e12b34ef0933cb9418da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c25b935f_73ff3696",
+        "filename": "services/accessibility/java/com/android/server/accessibility/UiAutomationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1472174
+      },
+      "writtenOn": "2021-07-02T01:58:39Z",
+      "side": 1,
+      "message": "I am thinking that if it is necessary to add window token to wm for uiAutomationService. I don\u0027t see we expose any API to give uiautomation to show a11y overlay.",
+      "parentUuid": "5691145a_8c563c81",
+      "range": {
+        "startLine": 126,
+        "startChar": 12,
+        "endLine": 129,
+        "endChar": 0
+      },
+      "revId": "08280849dc0039dd1646e12b34ef0933cb9418da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
