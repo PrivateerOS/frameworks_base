@@ -112,6 +112,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "150ca8c5_25c99349",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-07-02T18:18:51Z",
+      "side": 1,
+      "message": "If this is just a linter problem and not a functional one I would personally ignore and force --no-verify for everything else, or get a confirmation from a framework reviewer they are OK with the changes.",
+      "parentUuid": "ac67b6bb_a5d8d151",
+      "range": {
+        "startLine": 109,
+        "startChar": 4,
+        "endLine": 109,
+        "endChar": 11
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "42a73919_c4c76da9",
@@ -253,6 +277,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "10fef9c5_cb95bf71",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/development/SystemPropPoker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-07-02T18:18:51Z",
+      "side": 1,
+      "message": "ditto.",
+      "parentUuid": "1bb4ae4d_19b755f9",
+      "range": {
+        "startLine": 77,
+        "startChar": 25,
+        "endLine": 77,
+        "endChar": 31
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fb8cd673_7abcd27e",
@@ -290,6 +338,30 @@
       "side": 1,
       "message": "This was required by the pre-upload hooks.",
       "parentUuid": "fb8cd673_7abcd27e",
+      "range": {
+        "startLine": 48,
+        "startChar": 6,
+        "endLine": 48,
+        "endChar": 8
+      },
+      "revId": "c3eb33dcc7b9bee90aa634f88cd8af683f6f239c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e8d2362_2f52335d",
+        "filename": "services/core/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-07-02T18:18:51Z",
+      "side": 1,
+      "message": "ditto.",
+      "parentUuid": "62fa093f_03b29098",
       "range": {
         "startLine": 48,
         "startChar": 6,
