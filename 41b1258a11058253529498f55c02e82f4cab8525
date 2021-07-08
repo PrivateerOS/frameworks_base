@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86fa419b_25daa17e",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-07-08T17:45:57Z",
+      "side": 1,
+      "message": "Why not make it into \"public enum\" ? all fields are then public static final by default, and no need for private constructor.\nSame in classes below",
+      "range": {
+        "startLine": 34,
+        "startChar": 3,
+        "endLine": 37,
+        "endChar": 9
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c9cae94_1223db82",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-07-08T17:45:57Z",
+      "side": 1,
+      "message": "1.0 ?",
+      "range": {
+        "startLine": 77,
+        "startChar": 81,
+        "endLine": 77,
+        "endChar": 87
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

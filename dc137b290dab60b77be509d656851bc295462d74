@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84acc34b_288e888d",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-07-08T17:45:57Z",
+      "side": 1,
+      "message": "2021 ?",
+      "range": {
+        "startLine": 2,
+        "startChar": 13,
+        "endLine": 2,
+        "endChar": 17
+      },
+      "revId": "dc137b290dab60b77be509d656851bc295462d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
