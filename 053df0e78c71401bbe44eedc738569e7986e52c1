@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08d75680_4bd9bd16",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2021-07-09T06:46:03Z",
+      "side": 1,
+      "message": "Did you paste the wrong bug id? I don\u0027t get the relation between this commit and the bug.\nOr you just found this problem when running the test that b/187935317 needs to verify?",
+      "range": {
+        "startLine": 17,
+        "startChar": 5,
+        "endLine": 17,
+        "endChar": 14
+      },
+      "revId": "053df0e78c71401bbe44eedc738569e7986e52c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
