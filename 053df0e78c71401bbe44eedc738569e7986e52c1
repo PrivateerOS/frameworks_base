@@ -22,6 +22,30 @@
       },
       "revId": "053df0e78c71401bbe44eedc738569e7986e52c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae294b2d_40a3353c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-07-09T09:58:11Z",
+      "side": 1,
+      "message": "Not really, that\u0027s a general bug to make ConnectivityCoverageTests ready for use. Right now it still has some failing methods due to such issues.\n\nI could file a different bug for just these failures, but not sure that\u0027s worth it. For reference, here\u0027s a failing run in postsubmit:\n\nhttps://android-build.googleplex.com/builds/tests/view?invocationId\u003dI97200009892752647\u0026testResultId\u003dTR41127410655243103",
+      "parentUuid": "08d75680_4bd9bd16",
+      "range": {
+        "startLine": 17,
+        "startChar": 5,
+        "endLine": 17,
+        "endChar": 14
+      },
+      "revId": "053df0e78c71401bbe44eedc738569e7986e52c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
