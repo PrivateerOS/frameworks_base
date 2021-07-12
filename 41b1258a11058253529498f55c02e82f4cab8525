@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "484d4e90_a0281cd0",
+        "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "fccfbc90_8e29ea17",
+      "range": {
+        "startLine": 2,
+        "startChar": 13,
+        "endLine": 2,
+        "endChar": 17
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5c94e0ba_ca71003c",
         "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
         "patchSetId": 2
@@ -49,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b4393068_dd794295",
+        "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "This represents a request that peer makes to play, pause, etc. a media activity.\nIt is indeed an action made by peer by doing write on a Control Point Characteristic, but I don\u0027t think that\u0027s relevant at the frameworks level. Conceptually it\u0027s just a request and control point characteristic write is just a GATT protocol detail.",
+      "parentUuid": "5c94e0ba_ca71003c",
+      "range": {
+        "startLine": 28,
+        "startChar": 19,
+        "endLine": 28,
+        "endChar": 50
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "eab64e3a_9f9be77a",
         "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
         "patchSetId": 2
@@ -60,6 +108,30 @@
       "writtenOn": "2021-07-08T23:47:22Z",
       "side": 1,
       "message": "mOpcode",
+      "range": {
+        "startLine": 29,
+        "startChar": 16,
+        "endLine": 29,
+        "endChar": 22
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d718d4bf_ab148e4c",
+        "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "eab64e3a_9f9be77a",
       "range": {
         "startLine": 29,
         "startChar": 16,
@@ -164,6 +236,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "abea0515_6ff467b2",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "In this Media Control Profile we act as a media player which is controlled by a remote BT device through a media control point characteristic write requests, but I\u0027m not sure about bringing these protocol details up to the API level.\nDo you think it\u0027s ok to do that, or maybe we could figure out a higher level concept for this search request made by  a peer device without involving the GATT terminology or GATT service implementation details?",
+      "parentUuid": "e987a68c_2aac09dc",
+      "range": {
+        "startLine": 28,
+        "startChar": 20,
+        "endLine": 28,
+        "endChar": 45
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ea4e0e8f_6ac4db75",
         "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
         "patchSetId": 2
@@ -210,6 +306,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b8e8df3e_525572a4",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "3c748841_97be6fd0",
+      "range": {
+        "startLine": 37,
+        "startChar": 30,
+        "endLine": 37,
+        "endChar": 37
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6fd83770_cd3b3388",
         "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
         "patchSetId": 2
@@ -221,6 +341,30 @@
       "writtenOn": "2021-07-08T23:47:22Z",
       "side": 1,
       "message": "type?",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 72,
+        "endChar": 14
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "153ffa54_723a3872",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "6fd83770_cd3b3388",
       "range": {
         "startLine": 72,
         "startChar": 8,
@@ -256,6 +400,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dc9a7193_69744863",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "cdcf37a9_e5ca2bdb",
+      "range": {
+        "startLine": 74,
+        "startChar": 26,
+        "endLine": 74,
+        "endChar": 39
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6f6afbfa_4475be48",
         "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
         "patchSetId": 2
@@ -267,6 +435,30 @@
       "writtenOn": "2021-07-08T23:47:22Z",
       "side": 1,
       "message": "Is it BluetoothMcp, BluetoothMcs or BluetoothMcpService? McsService is more like \"Media Control Service Service.\"",
+      "range": {
+        "startLine": 25,
+        "startChar": 13,
+        "endLine": 25,
+        "endChar": 32
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1643c910_e7c55fff",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "6f6afbfa_4475be48",
       "range": {
         "startLine": 25,
         "startChar": 13,
@@ -302,6 +494,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7a3efc88_6448da9d",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "I guess you cant use biwise operators on that enum directly, or can you? I guess we would have to provide a custom constructor, an integer field and getter method to somehow use bitwise operators on it. But the result would still have to be of an integral type since the result wouldn\u0027t have a value of any of the enumerations of that enum. It seems like we would be reinventing the primitive integral type traits inside a custom enum class wrapper. Sounds like an overkill.\n\nMaybe the other classes would fit better for these java-style enums.",
+      "parentUuid": "86fa419b_25daa17e",
+      "range": {
+        "startLine": 34,
+        "startChar": 3,
+        "endLine": 37,
+        "endChar": 9
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0c9cae94_1223db82",
         "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
         "patchSetId": 2
@@ -313,6 +529,30 @@
       "writtenOn": "2021-07-08T17:45:57Z",
       "side": 1,
       "message": "1.0 ?",
+      "range": {
+        "startLine": 77,
+        "startChar": 81,
+        "endLine": 77,
+        "endChar": 87
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db548be5_8d1a26b2",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "0c9cae94_1223db82",
       "range": {
         "startLine": 77,
         "startChar": 81,
@@ -348,6 +588,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "19ea9ca7_38b05cfb",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Yes. These can change, especially when you switch between multiple players or change the playing content to let\u0027s say a live media stream which does not support forward seek.",
+      "parentUuid": "585dba82_dcab5f23",
+      "range": {
+        "startLine": 97,
+        "startChar": 7,
+        "endLine": 97,
+        "endChar": 37
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bc31f16a_8d218116",
         "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
         "patchSetId": 2
@@ -359,6 +623,30 @@
       "writtenOn": "2021-07-08T23:47:22Z",
       "side": 1,
       "message": "Do we support the player state for the next track, the current track id, and the current group?",
+      "range": {
+        "startLine": 100,
+        "startChar": 30,
+        "endLine": 100,
+        "endChar": 46
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34863834_a4ec5d8d",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Not sure I understand the question. If for example you want to know what is the next track, then there\u0027s another service which adds to MCS functionality, called OTS (Object Transfer Service). It allows remote devices to get the available media content details, while MCS only exposes ObjectIDs from the OTS object database. We do not have OTS implementation.\n\nDoes that answer your question?",
+      "parentUuid": "bc31f16a_8d218116",
       "range": {
         "startLine": 100,
         "startChar": 30,
@@ -394,6 +682,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "56ec6382_4e6d1b02",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "119ba69e_ca0538eb",
+      "range": {
+        "startLine": 138,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 20
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "07b74d6a_3dfb79b7",
         "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
         "patchSetId": 2
@@ -405,6 +717,30 @@
       "writtenOn": "2021-07-08T23:47:22Z",
       "side": 1,
       "message": "Why do we need to define it with multiply 0xFFFFFFFF by 10 and divided it by 10 in used? The MCS specification define it with 0xFFFFFFFF. The same with TRACK_DURATION_UNAVAILABLE. How about to define it following the specification, and operate it in code when it needed.",
+      "range": {
+        "startLine": 142,
+        "startChar": 80,
+        "endLine": 142,
+        "endChar": 98
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f71f4a3_809405b5",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "At the GATT service level the track position is represented as a multiple of 0.01 second which is 10ms. The more natural and widely used time interval at the frameworks level is 1ms. Since the API accepts track position interval in the de facto standard millisecond intervals and then translates it to 10ms intervals by dividing it by 10, these \u0027magic\u0027 numbers are multiplied by 10 to become proper \u0027magic\u0027 value at the GATT service level.\n\nIf we just leave it 0xFFFFFFFF here and still want to keep the common millisecond intervals in the API, then we would exclude this normally valid interval value of 0xFFFFFFFF milliseconds. We could also introduce some other special value but how does that differ from the 0xFFFFFFFF * 10 ? At least now these values are from the same domain (milliseconds at the frameworks level, and 10 milliseconds at the GATT service level).",
+      "parentUuid": "07b74d6a_3dfb79b7",
       "range": {
         "startLine": 142,
         "startChar": 80,
@@ -440,6 +776,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8fe977fa_d2e14a64",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "But the STATE_MAX is the maximal valid state, where 0x04 is not a valid state. These are conceptually different things. STATE_MIN would become conceptually different from STATE_MAX unless we change STATE_MIN to -1 to also become the invalid state.",
+      "parentUuid": "5f907171_0c8e7d5c",
+      "range": {
+        "startLine": 166,
+        "startChar": 0,
+        "endLine": 167,
+        "endChar": 52
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2b798224_ab7b772f",
         "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
         "patchSetId": 2
@@ -463,6 +823,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2cccdc06_693370e3",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "2b798224_ab7b772f",
+      "range": {
+        "startLine": 171,
+        "startChar": 7,
+        "endLine": 171,
+        "endChar": 30
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "75099e52_d137f08a",
         "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
         "patchSetId": 2
@@ -474,6 +858,30 @@
       "writtenOn": "2021-07-08T23:47:22Z",
       "side": 1,
       "message": "playing order",
+      "range": {
+        "startLine": 191,
+        "startChar": 17,
+        "endLine": 191,
+        "endChar": 41
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0a81775_96bd2ab5",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T11:33:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "75099e52_d137f08a",
       "range": {
         "startLine": 191,
         "startChar": 17,
