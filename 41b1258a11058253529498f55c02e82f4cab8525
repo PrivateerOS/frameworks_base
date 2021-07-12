@@ -518,6 +518,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5b53fc58_2655cb6f",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-12T12:14:32Z",
+      "side": 1,
+      "message": "...other classes here are used in .aidl interfaces as simple integeres but I guess if we would provide each one with his own .aidl (or maybe a single one for the entire BluetoothMcsService.java if possible), then they should be accessible from other .aidls. Not sure if we gain anything from this though.",
+      "parentUuid": "7a3efc88_6448da9d",
+      "range": {
+        "startLine": 34,
+        "startChar": 3,
+        "endLine": 37,
+        "endChar": 9
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0c9cae94_1223db82",
         "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
         "patchSetId": 2
