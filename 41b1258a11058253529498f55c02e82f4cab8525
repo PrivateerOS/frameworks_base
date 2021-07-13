@@ -801,6 +801,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "77bfbfdb_851b6d03",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-13T13:12:51Z",
+      "side": 1,
+      "message": "Not sure if I got the \"keep the 0.01 second time domain inside the MCP GATT service level\" part right. Do you propose to use 0.01s intervals in the McpService.java API and make the API user to deal with the time domain conversions?\n\nI understand the confusion around these defines. We could probably use -1 just like PlaybackState.java does for the PLAYBACK_POSITION_UNKNOWN. We would then have to check for these magic numbers before putting the interval value into the GATT attribute value, but at least they would be less confusing at this level, and we could still keep the more convenient 1ms API. The 0xFFFFFFFF * 10 values were used just for the utility reason to avoid these checks. I guess I assumed the user should not care about the exact value of the PLAYBACK_POSITION_UNKNOWN and treat it as any other magic define. But I guess this one happened to be more \u0027magical\u0027 then most of the others are. ;)",
+      "parentUuid": "1a1daf02_46797d6d",
+      "range": {
+        "startLine": 142,
+        "startChar": 80,
+        "endLine": 142,
+        "endChar": 98
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5f907171_0c8e7d5c",
         "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
         "patchSetId": 2
