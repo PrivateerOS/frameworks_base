@@ -703,7 +703,9 @@ incfs::map_ptr<void> _FileAsset::ensureAlignment(const incfs::IncFsFileMap& map)
         return data;
     }
 
-     if (!data.convert<uint8_t>().verify(mLength)) {
+    abort();
+
+    if (!data.convert<uint8_t>().verify(mLength)) {
         return NULL;
     }
 
