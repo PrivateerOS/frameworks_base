@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c615b00_c8160cbb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-07-13T18:18:17Z",
+      "side": 1,
+      "message": "Could you expand the commit description to include the nice details you have in your MediaProvider CL?  (You can just copy/paste it verbatim if you\u0027d like.)\n\nIt can help us track down the origin of where we found these MIME types defined publicly when investigating many years in the future.",
+      "revId": "09bb60f8cfbc6c454802d6f58f432ca6a486ea60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1149c645_a9a54bc9",
+        "filename": "mime/java-res/android.mime.types",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-07-13T18:18:17Z",
+      "side": 1,
+      "message": "Hmm, the link you provided in your other CL seems to say this should be \"text/x-ssa\", not \"application/\"?\n\nhttps://github.com/google/ExoPlayer/blob/release-v2/library/common/src/main/java/com/google/android/exoplayer2/util/MimeTypes.java#L91",
+      "range": {
+        "startLine": 75,
+        "startChar": 0,
+        "endLine": 75,
+        "endChar": 26
+      },
+      "revId": "09bb60f8cfbc6c454802d6f58f432ca6a486ea60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
