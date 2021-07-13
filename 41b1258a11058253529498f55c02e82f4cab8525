@@ -777,6 +777,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1a1daf02_46797d6d",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-07-13T03:25:46Z",
+      "side": 1,
+      "message": "I would recommend to keep the 0.01 second time domain inside the MCP GATT service level. It\u0027s match the specification concept. Also to have a time domain transform function to deal with the difference. It\u0027s more clear.\n\nIt is a little confused that TRACK_DURATION_UNAVAILABLE and TRACK_POSITION_UNAVAILABLE is used to report the status is unavailable. We don\u0027t really need to use the calculated value. It maybe better to align the definition with the MCS specification.",
+      "parentUuid": "4f71f4a3_809405b5",
+      "range": {
+        "startLine": 142,
+        "startChar": 80,
+        "endLine": 142,
+        "endChar": 98
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5f907171_0c8e7d5c",
         "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
         "patchSetId": 2
@@ -812,6 +836,30 @@
       "side": 1,
       "message": "But the STATE_MAX is the maximal valid state, where 0x04 is not a valid state. These are conceptually different things. STATE_MIN would become conceptually different from STATE_MAX unless we change STATE_MIN to -1 to also become the invalid state.",
       "parentUuid": "5f907171_0c8e7d5c",
+      "range": {
+        "startLine": 166,
+        "startChar": 0,
+        "endLine": 167,
+        "endChar": 52
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "35a458ce_fd23d1a6",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-07-13T03:25:46Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8fe977fa_d2e14a64",
       "range": {
         "startLine": 166,
         "startChar": 0,
