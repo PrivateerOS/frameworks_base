@@ -1,0 +1,47 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000013210502",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1763368?revision\u003d3",
+      "fixSuggestions": [
+        {
+          "fixId": "44009a12_83d41083",
+          "description": "Change to \"core/java/android/net/nsd/NsdManager.java\"",
+          "replacements": [
+            {
+              "path": "core/java/android/net/nsd/NsdManager.java",
+              "range": {
+                "startLine": 132,
+                "startChar": 26,
+                "endLine": 132,
+                "endChar": 36
+              },
+              "replacement": "targeting"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "ffbf1f0d_f5c7170c",
+        "filename": "core/java/android/net/nsd/NsdManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-07-14T10:05:58Z",
+      "side": 1,
+      "message": "Common typo found: \"targetting\" -- should it be \"targeting\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 132,
+        "startChar": 26,
+        "endLine": 132,
+        "endChar": 36
+      },
+      "revId": "a76a4a596d09dcd561eab2b449c2d0f7fcba4efb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
