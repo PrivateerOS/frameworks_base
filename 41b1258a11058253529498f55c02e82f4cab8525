@@ -95,6 +95,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "09e64da6_d0677c84",
+        "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-07-14T04:16:16Z",
+      "side": 1,
+      "message": "It may get confused when we support the media control client role in the future, but I think maybe we could have another folder or figure out it later when we support that role.",
+      "parentUuid": "b4393068_dd794295",
+      "range": {
+        "startLine": 28,
+        "startChar": 19,
+        "endLine": 28,
+        "endChar": 50
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "eab64e3a_9f9be77a",
@@ -248,6 +272,30 @@
       "side": 1,
       "message": "In this Media Control Profile we act as a media player which is controlled by a remote BT device through a media control point characteristic write requests, but I\u0027m not sure about bringing these protocol details up to the API level.\nDo you think it\u0027s ok to do that, or maybe we could figure out a higher level concept for this search request made by  a peer device without involving the GATT terminology or GATT service implementation details?",
       "parentUuid": "e987a68c_2aac09dc",
+      "range": {
+        "startLine": 28,
+        "startChar": 20,
+        "endLine": 28,
+        "endChar": 45
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e6c8ad5_a6bf103e",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-07-14T04:16:16Z",
+      "side": 1,
+      "message": "It may get confused when we support the media control client role in the future, but I think maybe we could have another folder or figure out it later when we support that role.",
+      "parentUuid": "abea0515_6ff467b2",
       "range": {
         "startLine": 28,
         "startChar": 20,
