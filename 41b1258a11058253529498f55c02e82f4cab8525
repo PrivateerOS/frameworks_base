@@ -634,6 +634,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd49f1c1_88f6dfc7",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-07-14T04:05:02Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "19ea9ca7_38b05cfb",
+      "range": {
+        "startLine": 97,
+        "startChar": 7,
+        "endLine": 97,
+        "endChar": 37
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bc31f16a_8d218116",
@@ -671,6 +695,30 @@
       "side": 1,
       "message": "Not sure I understand the question. If for example you want to know what is the next track, then there\u0027s another service which adds to MCS functionality, called OTS (Object Transfer Service). It allows remote devices to get the available media content details, while MCS only exposes ObjectIDs from the OTS object database. We do not have OTS implementation.\n\nDoes that answer your question?",
       "parentUuid": "bc31f16a_8d218116",
+      "range": {
+        "startLine": 100,
+        "startChar": 30,
+        "endLine": 100,
+        "endChar": 46
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aaf53f08_dd67408f",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-07-14T04:05:02Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "34863834_a4ec5d8d",
       "range": {
         "startLine": 100,
         "startChar": 30,
@@ -813,6 +861,30 @@
       "side": 1,
       "message": "Not sure if I got the \"keep the 0.01 second time domain inside the MCP GATT service level\" part right. Do you propose to use 0.01s intervals in the McpService.java API and make the API user to deal with the time domain conversions?\n\nI understand the confusion around these defines. We could probably use -1 just like PlaybackState.java does for the PLAYBACK_POSITION_UNKNOWN. We would then have to check for these magic numbers before putting the interval value into the GATT attribute value, but at least they would be less confusing at this level, and we could still keep the more convenient 1ms API. The 0xFFFFFFFF * 10 values were used just for the utility reason to avoid these checks. I guess I assumed the user should not care about the exact value of the PLAYBACK_POSITION_UNKNOWN and treat it as any other magic define. But I guess this one happened to be more \u0027magical\u0027 then most of the others are. ;)",
       "parentUuid": "1a1daf02_46797d6d",
+      "range": {
+        "startLine": 142,
+        "startChar": 80,
+        "endLine": 142,
+        "endChar": 98
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36bc4be2_df49bdd6",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-07-14T04:05:02Z",
+      "side": 1,
+      "message": "I would suggest to add some comments for the usage on the source code to explain why we would like to define those items by this way.",
+      "parentUuid": "77bfbfdb_851b6d03",
       "range": {
         "startLine": 142,
         "startChar": 80,
