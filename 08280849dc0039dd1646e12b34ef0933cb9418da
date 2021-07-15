@@ -147,6 +147,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "94364e16_71d49b39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1472174
+      },
+      "writtenOn": "2021-07-15T05:31:14Z",
+      "side": 1,
+      "message": "It seems presumbit test is failed but the debugging info doesn\u0027t provide much details. I will retrigger it to see if it is fixed by others.",
+      "parentUuid": "f23e127f_60d9dd4b",
+      "revId": "08280849dc0039dd1646e12b34ef0933cb9418da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3bbdcade_395ca5fd",
