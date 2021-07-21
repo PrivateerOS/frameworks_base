@@ -781,6 +781,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a2d111ad_049d2b9e",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:27:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1643c910_e7c55fff",
+      "range": {
+        "startLine": 25,
+        "startChar": 13,
+        "endLine": 25,
+        "endChar": 32
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "86fa419b_25daa17e",
@@ -889,6 +913,30 @@
       "side": 1,
       "message": "Ack",
       "parentUuid": "0c9cae94_1223db82",
+      "range": {
+        "startLine": 77,
+        "startChar": 81,
+        "endLine": 77,
+        "endChar": 87
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc5a9593_f678e055",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:27:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db548be5_8d1a26b2",
       "range": {
         "startLine": 77,
         "startChar": 81,
@@ -1088,6 +1136,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0bed4d80_20edb84d",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:27:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "56ec6382_4e6d1b02",
+      "range": {
+        "startLine": 138,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 20
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "07b74d6a_3dfb79b7",
@@ -1197,6 +1269,30 @@
       "side": 1,
       "message": "I would suggest to add some comments for the usage on the source code to explain why we would like to define those items by this way.",
       "parentUuid": "77bfbfdb_851b6d03",
+      "range": {
+        "startLine": 142,
+        "startChar": 80,
+        "endLine": 142,
+        "endChar": 98
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d244aa6_9cbcc42c",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:27:48Z",
+      "side": 1,
+      "message": "I\u0027ve set it -1 just like PlaybackState.java does for the PLAYBACK_POSITION_UNKNOWN. I hope that\u0027s ok.",
+      "parentUuid": "36bc4be2_df49bdd6",
       "range": {
         "startLine": 142,
         "startChar": 80,
@@ -1325,6 +1421,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "51e0b3b5_fb2d32f8",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:27:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2cccdc06_693370e3",
+      "range": {
+        "startLine": 171,
+        "startChar": 7,
+        "endLine": 171,
+        "endChar": 30
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "75099e52_d137f08a",
@@ -1362,6 +1482,30 @@
       "side": 1,
       "message": "Ack",
       "parentUuid": "75099e52_d137f08a",
+      "range": {
+        "startLine": 191,
+        "startChar": 17,
+        "endLine": 191,
+        "endChar": 41
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba5ef0d6_d727143f",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:27:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e0a81775_96bd2ab5",
       "range": {
         "startLine": 191,
         "startChar": 17,
