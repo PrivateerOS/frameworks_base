@@ -878,6 +878,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "64d2cc0b_4e8fe87b",
+        "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:32:18Z",
+      "side": 1,
+      "message": "I saw only cons and no pros of such change so I left it unchanged. Let me know what you think.",
+      "parentUuid": "5b53fc58_2655cb6f",
+      "range": {
+        "startLine": 34,
+        "startChar": 3,
+        "endLine": 37,
+        "endChar": 9
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0c9cae94_1223db82",
         "filename": "core/java/android/bluetooth/BluetoothMcsService.java",
         "patchSetId": 2
