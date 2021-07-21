@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "26b510a7_bd94f78c",
+        "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:22:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "484d4e90_a0281cd0",
+      "range": {
+        "startLine": 2,
+        "startChar": 13,
+        "endLine": 2,
+        "endChar": 17
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5c94e0ba_ca71003c",
@@ -119,6 +143,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "25168042_09775524",
+        "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:22:30Z",
+      "side": 1,
+      "message": "There\u0027s no role specific logic here so I guess both roles could use it.",
+      "parentUuid": "09e64da6_d0677c84",
+      "range": {
+        "startLine": 28,
+        "startChar": 19,
+        "endLine": 28,
+        "endChar": 50
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "eab64e3a_9f9be77a",
@@ -166,6 +214,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "19b5a2e5_acd969e7",
+        "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:22:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d718d4bf_ab148e4c",
+      "range": {
+        "startLine": 29,
+        "startChar": 16,
+        "endLine": 29,
+        "endChar": 22
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4f520e2d_c423c4da",
@@ -179,6 +251,30 @@
       "writtenOn": "2021-07-08T23:47:22Z",
       "side": 1,
       "message": "mOpcode \u003d opcode\nThe similar with the int_arg.",
+      "range": {
+        "startLine": 118,
+        "startChar": 12,
+        "endLine": 118,
+        "endChar": 33
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acbf0cfa_21ddc754",
+        "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:22:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f520e2d_c423c4da",
       "range": {
         "startLine": 118,
         "startChar": 12,
@@ -212,6 +308,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f52ceac0_f256d878",
+        "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:22:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4af04921_36604716",
+      "range": {
+        "startLine": 131,
+        "startChar": 0,
+        "endLine": 131,
+        "endChar": 65
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c02f7df1_f2a6b7f2",
@@ -225,6 +345,30 @@
       "writtenOn": "2021-07-08T23:47:22Z",
       "side": 1,
       "message": "2021",
+      "range": {
+        "startLine": 2,
+        "startChar": 13,
+        "endLine": 2,
+        "endChar": 17
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c356ad1_26025f2a",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:22:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c02f7df1_f2a6b7f2",
       "range": {
         "startLine": 2,
         "startChar": 13,
@@ -306,6 +450,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b6e6ea3_c5669a29",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:22:30Z",
+      "side": 1,
+      "message": "There\u0027s no role specific logic here so I guess both roles could use it.",
+      "parentUuid": "2e6c8ad5_a6bf103e",
+      "range": {
+        "startLine": 28,
+        "startChar": 20,
+        "endLine": 28,
+        "endChar": 45
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ea4e0e8f_6ac4db75",
@@ -319,6 +487,30 @@
       "writtenOn": "2021-07-08T23:47:22Z",
       "side": 1,
       "message": "Media control service search control point. The same for the other similar pattern in the file.",
+      "range": {
+        "startLine": 33,
+        "startChar": 7,
+        "endLine": 33,
+        "endChar": 35
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3e316f4_a8e9f132",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:22:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea4e0e8f_6ac4db75",
       "range": {
         "startLine": 33,
         "startChar": 7,
@@ -376,6 +568,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "55c9023a_5c9b8ad0",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:22:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b8e8df3e_525572a4",
+      "range": {
+        "startLine": 37,
+        "startChar": 30,
+        "endLine": 37,
+        "endChar": 37
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6fd83770_cd3b3388",
@@ -423,6 +639,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3af2938d_2fdbe00a",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:22:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "153ffa54_723a3872",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 72,
+        "endChar": 14
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cdcf37a9_e5ca2bdb",
@@ -460,6 +700,30 @@
       "side": 1,
       "message": "Ack",
       "parentUuid": "cdcf37a9_e5ca2bdb",
+      "range": {
+        "startLine": 74,
+        "startChar": 26,
+        "endLine": 74,
+        "endChar": 39
+      },
+      "revId": "41b1258a11058253529498f55c02e82f4cab8525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "235af44f_8ab3de3a",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1532219
+      },
+      "writtenOn": "2021-07-21T17:22:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc9a7193_69744863",
       "range": {
         "startLine": 74,
         "startChar": 26,
