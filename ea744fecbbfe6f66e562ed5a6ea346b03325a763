@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0d87dff_faff9b4b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-07-23T02:31:50Z",
+      "side": 1,
+      "message": "How is this used (SharedMemory is already Parcelable) - also will need test for API review?",
+      "revId": "ea744fecbbfe6f66e562ed5a6ea346b03325a763",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
