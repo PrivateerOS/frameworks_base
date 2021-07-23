@@ -3,6 +3,121 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7e423ed2_65e7dcd9",
+        "filename": "core/java/android/bluetooth/BluetoothMcpService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-07-23T07:31:16Z",
+      "side": 1,
+      "message": "Never used in frameworks. Move to p/a/B project, into com.android.bluetooth.mcp namespace.\n\nRename, i.e. \"McpConstants\", or split into separate classes where convinient",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 34
+      },
+      "revId": "d46b770ddb765a4bb56c342313a0e3a253ce07a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e95c64c_601a51c1",
+        "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-07-23T07:31:16Z",
+      "side": 1,
+      "message": "Get rid of this class entirely. Move fields definition into .aidl file definition (see comment in system/bt )",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 28
+      },
+      "revId": "d46b770ddb765a4bb56c342313a0e3a253ce07a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18f2846a_b188454a",
+        "filename": "core/java/android/bluetooth/BluetoothMcsMediaControlRequest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-07-23T07:31:16Z",
+      "side": 1,
+      "message": "These constants are used just in p/a/B project, move them there.\n\nOptionally move \"opcodes\" definition into parcelable, if it\u0027s convenient.",
+      "range": {
+        "startLine": 37,
+        "startChar": 2,
+        "endLine": 108,
+        "endChar": 5
+      },
+      "revId": "d46b770ddb765a4bb56c342313a0e3a253ce07a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a60e58a_5a1aa8bc",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-07-23T07:31:16Z",
+      "side": 1,
+      "message": "Do same as with other parcelable - move definition to .aidl file, and move constants definition to p/a/B",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 68
+      },
+      "revId": "d46b770ddb765a4bb56c342313a0e3a253ce07a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b1c9b5cb_bd6b9b4b",
+        "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-07-23T07:31:16Z",
+      "side": 1,
+      "message": "Never used ?",
+      "range": {
+        "startLine": 57,
+        "startChar": 0,
+        "endLine": 63,
+        "endChar": 5
+      },
+      "revId": "d46b770ddb765a4bb56c342313a0e3a253ce07a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "91f024e4_c41f554a",
         "filename": "core/java/android/bluetooth/BluetoothMcsSearchRequest.java",
         "patchSetId": 3
