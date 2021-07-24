@@ -70,6 +70,30 @@
       },
       "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a01b9fc3_9e4cbc5d",
+        "filename": "services/core/java/com/android/server/adb/AdbService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-07-24T02:30:47Z",
+      "side": 1,
+      "message": "No, particularly because `IAdbManager` has an API that returns a Map, and I have to use this API in C++ (servicedispatcher).",
+      "parentUuid": "7bfd563a_98768f8b",
+      "range": {
+        "startLine": 110,
+        "startChar": 0,
+        "endLine": 110,
+        "endChar": 38
+      },
+      "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
