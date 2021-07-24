@@ -46,6 +46,30 @@
       },
       "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7bfd563a_98768f8b",
+        "filename": "services/core/java/com/android/server/adb/AdbService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-07-24T01:19:47Z",
+      "side": 1,
+      "message": "This shouldn\u0027t be too many resources, but could you combine it in the existing service which would save some?",
+      "parentUuid": "7a4fed23_6a7bd7c8",
+      "range": {
+        "startLine": 110,
+        "startChar": 0,
+        "endLine": 110,
+        "endChar": 38
+      },
+      "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
