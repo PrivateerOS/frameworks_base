@@ -22,6 +22,30 @@
       },
       "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a4fed23_6a7bd7c8",
+        "filename": "services/core/java/com/android/server/adb/AdbService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-07-24T00:57:41Z",
+      "side": 1,
+      "message": "Yes, it can. It\u0027ll just require a bit more resources since this is an extra binder service running and registered.",
+      "parentUuid": "3fb38308_983c959b",
+      "range": {
+        "startLine": 110,
+        "startChar": 0,
+        "endLine": 110,
+        "endChar": 38
+      },
+      "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
