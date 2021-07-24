@@ -94,6 +94,30 @@
       },
       "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57e07239_9d4c026c",
+        "filename": "services/core/java/com/android/server/adb/AdbService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-07-24T02:33:57Z",
+      "side": 1,
+      "message": "Though, the only place where that API is used is here:\n\nhttps://cs.android.com/android/platform/superproject/+/master:packages/apps/Settings/src/com/android/settings/development/WirelessDebuggingFragment.java;l\u003d313;drc\u003d76d2afb832b75ad888ba4a80e247cb96e0c5a31d\n\nso maybe it is a better idea to change Map into one of the options you suggested before.\n\nI forgot what they were; would you remind me? Thanks!",
+      "parentUuid": "a01b9fc3_9e4cbc5d",
+      "range": {
+        "startLine": 110,
+        "startChar": 0,
+        "endLine": 110,
+        "endChar": 38
+      },
+      "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
