@@ -34,6 +34,24 @@
       "parentUuid": "e0d87dff_faff9b4b",
       "revId": "ea744fecbbfe6f66e562ed5a6ea346b03325a763",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f335b70e_abd499aa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1133258
+      },
+      "writtenOn": "2021-07-26T17:21:27Z",
+      "side": 1,
+      "message": "I had to cherrypick this CL as it modified module-lib-current.txt so I can\u0027t pass pre-submit for the following CL modifies module-lib-current.txt. \nKeunyoung, can we merge your CL to aosp to allow future changes to module-lib-current.txt?  Thanks!",
+      "parentUuid": "a7a76e38_71a7ae7c",
+      "revId": "ea744fecbbfe6f66e562ed5a6ea346b03325a763",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
