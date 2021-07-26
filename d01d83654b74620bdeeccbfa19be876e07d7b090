@@ -43,6 +43,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "8674ad50_6acccd7e",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 938,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-07-26T11:27:14Z",
+      "side": 1,
+      "message": "Given that this is usually going to be at most 2-3 interfaces long, it should be very fast and I think it\u0027s not worth flagging it off. Hopefully we\u0027ll get to the bottom of the issue quickly and at that point we\u0027ll just remove these logs.",
+      "parentUuid": "3695b153_ad370238",
+      "range": {
+        "startLine": 938,
+        "startChar": 8,
+        "endLine": 938,
+        "endChar": 10
+      },
+      "revId": "d01d83654b74620bdeeccbfa19be876e07d7b090",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "7a8779c1_cba15ff2",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 1
