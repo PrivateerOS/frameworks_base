@@ -88,6 +88,24 @@
       "parentUuid": "6328416d_2efb6cd7",
       "revId": "ea744fecbbfe6f66e562ed5a6ea346b03325a763",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d00c9ca_bbff6e01",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-07-26T21:39:38Z",
+      "side": 1,
+      "message": "Yeah - okay, that makes sense. There is one other option (introducing NdkOnlyStableParcelable, to match up with JavaOnlyStableParcelable). There is some discussion of this on b/162794619. If this happens too much, we should probably fix the infrastructure to allow the type to be used in AIDL directly, but thanks for the confirmation. I can\u0027t think of any other way forward now.",
+      "parentUuid": "20ffeb5f_8a4066cf",
+      "revId": "ea744fecbbfe6f66e562ed5a6ea346b03325a763",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
