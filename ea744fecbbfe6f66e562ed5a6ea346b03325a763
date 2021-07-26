@@ -52,6 +52,24 @@
       "parentUuid": "a7a76e38_71a7ae7c",
       "revId": "ea744fecbbfe6f66e562ed5a6ea346b03325a763",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6328416d_2efb6cd7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-07-26T17:36:15Z",
+      "side": 1,
+      "message": "This original CL is exposing the underlying kernel object which is used in order to represent a SharedMemory object (presumably because SharedMemory is parcelable, but it is not compatible w/ stable AIDL). Okay, maybe this is not so bad, given that MODULE_LIBRARIES are strictly newer than the platform.\n\nStill, if this is only needed in Java (not C++/NDK backends), then we should prefer @JavaOnlyStableParcelable so that the AIDL interface is more typesafe. Given this is a recent API addition, could we check to see if this would work?",
+      "parentUuid": "f335b70e_abd499aa",
+      "revId": "ea744fecbbfe6f66e562ed5a6ea346b03325a763",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
