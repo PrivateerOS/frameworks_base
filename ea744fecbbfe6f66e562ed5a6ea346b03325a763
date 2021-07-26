@@ -70,6 +70,24 @@
       "parentUuid": "f335b70e_abd499aa",
       "revId": "ea744fecbbfe6f66e562ed5a6ea346b03325a763",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20ffeb5f_8a4066cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010465
+      },
+      "writtenOn": "2021-07-26T19:50:13Z",
+      "side": 1,
+      "message": "This is for handling shared memory passed from C++ side through parcel file descriptor.\nWe don\u0027t need C++ side change for this: For C++ side, we can handle it with existing C++ apis. Test has landed in p/s/Car (mainline consumer side) for java side. system api test will be later added as GTS.\nSo I don\u0027t see a needs to use this in C++ side.\nMy original change landed in master and is only for T release.",
+      "parentUuid": "6328416d_2efb6cd7",
+      "revId": "ea744fecbbfe6f66e562ed5a6ea346b03325a763",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
