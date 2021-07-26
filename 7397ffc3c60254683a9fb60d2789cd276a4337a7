@@ -142,6 +142,30 @@
       },
       "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c036f306_2eb7645f",
+        "filename": "services/core/java/com/android/server/adb/AdbService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-07-26T20:33:22Z",
+      "side": 1,
+      "message": "(and note that as far as the wifi stuff is concerned, joshuaduong@ is the meaningful reviewer, even if not strictly an OWNER. the API in question isn\u0027t part of the module interface, right, so should be fine?)",
+      "parentUuid": "441a7661_ab428dcf",
+      "range": {
+        "startLine": 110,
+        "startChar": 0,
+        "endLine": 110,
+        "endChar": 38
+      },
+      "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
