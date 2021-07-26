@@ -118,6 +118,30 @@
       },
       "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "441a7661_ab428dcf",
+        "filename": "services/core/java/com/android/server/adb/AdbService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-07-26T18:14:08Z",
+      "side": 1,
+      "message": "Yeah, lol - the code doesn\u0027t even really take advantage of the map :) it just iterates. Though - unfortunately \n\nSuggest:\n- add \u0027parcelable NamedPairDevice { String keyFingerprint; PairDevice device; }\n- change AIDL to \u0027NamedPairDevice[] getPairedDevices();\u0027\n- add a comment note to b/146545408 (if you want) which should address this problem in the long run\n- do this in a separate CL\n- get ack from OWNERS before you do the work (I can\u0027t see what reason they\u0027d have against it)",
+      "parentUuid": "57e07239_9d4c026c",
+      "range": {
+        "startLine": 110,
+        "startChar": 0,
+        "endLine": 110,
+        "endChar": 38
+      },
+      "revId": "7397ffc3c60254683a9fb60d2789cd276a4337a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
