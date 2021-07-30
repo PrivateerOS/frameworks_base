@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad9a0c53_a9d350bb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2021-07-30T16:12:07Z",
+      "side": 1,
+      "message": "Can you please add a test that reproduces this issue without the patch?",
+      "revId": "0dbe6f7ad53ed706acfcd3a9c23213ec53c1ae2e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
