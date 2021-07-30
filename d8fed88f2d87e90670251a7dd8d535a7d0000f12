@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4655efb0_fbeb7c6b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-07-30T08:56:18Z",
+      "side": 1,
+      "message": "I think this is a good change, but just to clarify, aosp/1782807 on its own is sufficient to fix b/192114565 right ?",
+      "revId": "d8fed88f2d87e90670251a7dd8d535a7d0000f12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
