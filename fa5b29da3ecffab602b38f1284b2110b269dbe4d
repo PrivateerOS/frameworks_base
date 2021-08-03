@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8a83e29_6ea29d2d",
+        "filename": "core/java/android/debug/IAdbCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-08-03T21:11:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "93eb11e9_f87e454c",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 24
+      },
+      "revId": "fa5b29da3ecffab602b38f1284b2110b269dbe4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a97dcf53_c3b59adc",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6933097f_71b5a08c",
+        "filename": "core/java/android/debug/IAdbCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-08-03T21:11:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a97dcf53_c3b59adc",
+      "range": {
+        "startLine": 30,
+        "startChar": 16,
+        "endLine": 30,
+        "endChar": 32
+      },
+      "revId": "fa5b29da3ecffab602b38f1284b2110b269dbe4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "05abff48_833a648d",
@@ -60,6 +108,30 @@
       "writtenOn": "2021-08-03T19:00:13Z",
       "side": 1,
       "message": "For symmetry, could you add an \"unregister\" method too to support graceful shutdown use-cases?",
+      "range": {
+        "startLine": 119,
+        "startChar": 0,
+        "endLine": 119,
+        "endChar": 49
+      },
+      "revId": "fa5b29da3ecffab602b38f1284b2110b269dbe4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2eecd95_e102f9d4",
+        "filename": "core/java/android/debug/IAdbManager.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-08-03T21:11:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "05abff48_833a648d",
       "range": {
         "startLine": 119,
         "startChar": 0,
