@@ -91,6 +91,30 @@
       },
       "revId": "fa5b29da3ecffab602b38f1284b2110b269dbe4d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74f95f3a_19ec8e38",
+        "filename": "services/core/java/com/android/server/adb/AdbService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-08-03T20:23:48Z",
+      "side": 1,
+      "message": "No and no. The problem is that AdbService does not know about the current state. It merely receives callback when the option in Settings is changed.",
+      "parentUuid": "4f87c71f_5f78011c",
+      "range": {
+        "startLine": 422,
+        "startChar": 0,
+        "endLine": 422,
+        "endChar": 38
+      },
+      "revId": "fa5b29da3ecffab602b38f1284b2110b269dbe4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
