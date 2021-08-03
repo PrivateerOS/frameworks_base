@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93eb11e9_f87e454c",
+        "filename": "core/java/android/debug/IAdbCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-08-03T19:00:13Z",
+      "side": 1,
+      "message": "nit: you might consider marking the entire interface as \"oneway\", to ensure that some future callback methods don\u0027t forget to add it.",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 24
+      },
+      "revId": "fa5b29da3ecffab602b38f1284b2110b269dbe4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a97dcf53_c3b59adc",
+        "filename": "core/java/android/debug/IAdbCallback.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-08-03T19:00:13Z",
+      "side": 1,
+      "message": "nit: callback methods like this are typically named \"onDebuggingChanged\".",
+      "range": {
+        "startLine": 30,
+        "startChar": 16,
+        "endLine": 30,
+        "endChar": 32
+      },
+      "revId": "fa5b29da3ecffab602b38f1284b2110b269dbe4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05abff48_833a648d",
+        "filename": "core/java/android/debug/IAdbManager.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-08-03T19:00:13Z",
+      "side": 1,
+      "message": "For symmetry, could you add an \"unregister\" method too to support graceful shutdown use-cases?",
+      "range": {
+        "startLine": 119,
+        "startChar": 0,
+        "endLine": 119,
+        "endChar": 49
+      },
+      "revId": "fa5b29da3ecffab602b38f1284b2110b269dbe4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f87c71f_5f78011c",
+        "filename": "services/core/java/com/android/server/adb/AdbService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-08-03T19:00:13Z",
+      "side": 1,
+      "message": "nit: does the caller already have the methods they need to obtain the current state?  If not, should the current state always be dispatched to newly registered listeners?",
+      "range": {
+        "startLine": 422,
+        "startChar": 0,
+        "endLine": 422,
+        "endChar": 38
+      },
+      "revId": "fa5b29da3ecffab602b38f1284b2110b269dbe4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
