@@ -103,15 +103,19 @@ final class TvInputHal implements Handler.Callback {
     public int removeStream(int deviceId, TvStreamConfig streamConfig) {
         synchronized (mLock) {
             if (mPtr == 0) {
+                Slog.d(TAG, "removeStream ERROR_NO_INIT");
                 return ERROR_NO_INIT;
             }
             int generation = mStreamConfigGenerations.get(deviceId, 0);
             if (generation != streamConfig.getGeneration()) {
+                Slog.d(TAG, "removeStream ERROR_STALE_CONFIG");
                 return ERROR_STALE_CONFIG;
             }
             if (nativeRemoveStream(mPtr, deviceId, streamConfig.getStreamId()) == 0) {
+                Slog.d(TAG, "removeStream SUCCESS");
                 return SUCCESS;
             } else {
+                Slog.d(TAG, "removeStream ERROR_UNKNOWN");
                 return ERROR_UNKNOWN;
             }
         }
@@ -128,7 +132,7 @@ final class TvInputHal implements Handler.Callback {
     private void retrieveStreamConfigsLocked(int deviceId) {
         int generation = mStreamConfigGenerations.get(deviceId, 0) + 1;
         mStreamConfigs.put(deviceId, nativeGetStreamConfigs(mPtr, deviceId, generation));
-        mStreamConfigGenerations.put(deviceId, generation);
+        //mStreamConfigGenerations.put(deviceId, generation);
     }
 
     // Called from native
