@@ -44,6 +44,7 @@ import static com.android.server.NetworkManagementSocketTagger.PROP_QTAGUID_ENAB
 import android.annotation.NonNull;
 import android.app.ActivityManager;
 import android.content.Context;
+import android.net.IDnsResolver;
 import android.net.INetd;
 import android.net.INetdUnsolicitedEventListener;
 import android.net.INetworkManagementEventObserver;
@@ -56,6 +57,7 @@ import android.net.LinkAddress;
 import android.net.NetworkPolicyManager;
 import android.net.NetworkStack;
 import android.net.NetworkStats;
+import android.net.ResolverOptionsParcel;
 import android.net.RouteInfo;
 import android.net.TetherStatsParcel;
 import android.net.UidRangeParcel;
@@ -132,6 +134,11 @@ public class NetworkManagementService extends INetworkManagementService.Stub {
         }
     }
 
+    private static IDnsResolver getDnsResolver() {
+        return IDnsResolver.Stub
+                .asInterface(ServiceManager.getService("dnsresolver"));
+    }
+
     private static final String TAG = "NetworkManagement";
     private static final boolean DBG = Log.isLoggable(TAG, Log.DEBUG);
 
@@ -158,6 +165,7 @@ public class NetworkManagementService extends INetworkManagementService.Stub {
     private final Dependencies mDeps;
 
     private INetd mNetdService;
+    private IDnsResolver mDnsResolver;
 
     private final NetdUnsolicitedEventListener mNetdUnsolicitedEventListener;
 
@@ -264,6 +272,9 @@ public class NetworkManagementService extends INetworkManagementService.Stub {
         if (DBG) Slog.d(TAG, "Connecting native netd service");
         service.connectNativeNetdService();
         if (DBG) Slog.d(TAG, "Connected");
+        Log.w(TAG, "Connecting native dnsresolver service");
+        service.connectNativeDnsResolverService();
+        Log.w(TAG, "Connected dnsresolver service");
         return service;
     }
 
@@ -425,6 +436,16 @@ public class NetworkManagementService extends INetworkManagementService.Stub {
             for (int i = 0; i < rules.size(); i++) {
                 setFirewallUidRuleLocked(chain, rules.keyAt(i), rules.valueAt(i));
             }
+        }
+    }
+
+    private void connectNativeDnsResolverService() {
+        mDnsResolver = getDnsResolver();
+        try {
+            ResolverOptionsParcel option = new ResolverOptionsParcel();
+            mDnsResolver.setResolverOptions(30, option);
+        } catch (RemoteException | ServiceSpecificException e) {
+            Log.d(TAG, "expected " + e);
         }
     }
 
