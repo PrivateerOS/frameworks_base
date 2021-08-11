@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "79b60f12_c37af672",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2021-08-11T00:00:28Z",
+      "side": 1,
+      "message": "Should we check for the service in the cache like getService() and checkService()?\n\n```IBinder service \u003d sCache.get(name);```",
+      "range": {
+        "startLine": 260,
+        "startChar": 63,
+        "endLine": 260,
+        "endChar": 64
+      },
+      "revId": "bdb21faf4e58e5233cee1b7995cb5fa9532d28da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
