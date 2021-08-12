@@ -1,0 +1,125 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000014353287",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1794250?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "91b4da6c_bbcd3cce",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-08-12T09:53:13Z",
+      "side": 1,
+      "message": "Change must include a \"Tag:\" stanza. Valid tags are #compatibility #stability #security #feature #floss #gd-refactor #refactor",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 0
+      },
+      "revId": "1150ade474fcb09c30acd134a3037af1fc60dd68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000014353287",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1794250?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "0c9208fe_fffcca57",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-08-12T09:53:13Z",
+      "side": 1,
+      "message": "\"Take two headphone to test the dual mode behavior\" is not a valid test stanza. Expected one of: gd/cert/run (--device|--rust|--rhost) (\u003cfilter\u003e) OR gd/fuzz/run (--host) \u003ctest\u003e OR atest (--host) \u003ctest\u003e",
+      "range": {
+        "startLine": 15,
+        "startChar": 5,
+        "endLine": 15,
+        "endChar": 55
+      },
+      "revId": "1150ade474fcb09c30acd134a3037af1fc60dd68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000014353290",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1794250?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "b5e32cda_df0cb78a",
+          "description": "Change to \"core/java/android/bluetooth/BluetoothDevice.java\"",
+          "replacements": [
+            {
+              "path": "core/java/android/bluetooth/BluetoothDevice.java",
+              "range": {
+                "startLine": 1642,
+                "startChar": 82,
+                "endLine": 1642,
+                "endChar": 90
+              },
+              "replacement": "specific"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "cf3a6a42_5a77c476",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1642,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-08-12T09:53:13Z",
+      "side": 1,
+      "message": "Common typo found: \"sepcific\" -- should it be \"specific\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 1642,
+        "startChar": 82,
+        "endLine": 1642,
+        "endChar": 90
+      },
+      "revId": "1150ade474fcb09c30acd134a3037af1fc60dd68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000014353288",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1794250?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "2ef80031_8eb2e9e7",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDevice.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-08-12T09:53:13Z",
+      "side": 1,
+      "message": "TODO statements should not reference a specific human; consider using a bug number instead; see https://source.android.com/setup/contribute/code-style#use-todo-comments for more details.",
+      "range": {
+        "startLine": 61,
+        "startChar": 7,
+        "endLine": 61,
+        "endChar": 23
+      },
+      "revId": "1150ade474fcb09c30acd134a3037af1fc60dd68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
