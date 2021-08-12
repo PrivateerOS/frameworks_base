@@ -256,6 +256,13 @@ public class HdmiCecMessageValidator {
             HdmiLogger.warning("Unexpected source: " + message);
             return ERROR_SOURCE;
         }
+
+        //Check if the source and the destination are the same.
+        if (message.getSource() == message.getDestination()) {
+            HdmiLogger.warning("Unexpected source and destination: message send from itself, " + message);
+            return ERROR_SOURCE;
+        }
+
         // Check the destination field.
         if (message.getDestination() == Constants.ADDR_BROADCAST) {
             if ((info.addressType & DEST_BROADCAST) == 0) {
