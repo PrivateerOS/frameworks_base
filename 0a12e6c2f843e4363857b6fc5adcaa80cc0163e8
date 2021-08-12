@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4346ac91_6bdda97f",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1896,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-08-12T13:58:20Z",
+      "side": 1,
+      "message": "By doing so, we never really know what kind of device we get, specially if hearing aid is mixed with a2dp (idk if it\u0027s possible or not).\nI think we should modify the `int profiles` to give more control to the caller\nSomething like:\nACTIVE_DEVICE_AUDIO       \u003d 1 \u003c\u003c 0;\nACTIVE_DEVICE_PHONE_CALL  \u003d 1 \u003c\u003c 1;\nACTIVE_DEVICE_HEARING_AID \u003d 1 \u003c\u003c 2;\nACTIVE_DEVICE_ALL         \u003d ACTIVE_DEVICE_AUDIO\n                          | ACTIVE_DEVICE_PHONE_CALL\n                          | ACTIVE_DEVICE_HEARING_AID;\n                          \nWhat do you think ?",
+      "range": {
+        "startLine": 1896,
+        "startChar": 80,
+        "endLine": 1896,
+        "endChar": 88
+      },
+      "revId": "0a12e6c2f843e4363857b6fc5adcaa80cc0163e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
