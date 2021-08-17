@@ -50,6 +50,24 @@
       "message": "On the second thought -- I can understand the rationale behind the original code. The point of the check is to detect FD leaks, and when there\u0027s a leak, the number of FDs should keep increasing, and in that case, at some point, there\u0027ll be a situation where there\u0027s no \"holes\" in the FDs and getMaxFd() actually returns the number of open FDs.\n\nGiven the check frequency (one every two minutes), and the number of dogfooders we have, the original check should work good enough if there\u0027s actually a leak, and use a lot less RAM compared to this approach.\n\n\nAgain I\u0027ll still defer to Josh but I actually prefer the original code -- but if the intention was above, that should be commented so.\n",
       "revId": "4075b5a4cff606ee48ae734bb75d81a14c5c863f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "359bec8d_e7b9f13b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1076798
+      },
+      "writtenOn": "2021-08-17T17:29:20Z",
+      "side": 1,
+      "message": "Yeah, that was the rationale: if there\u0027s genuinely a leak, we\u0027ll eventually fill up all the holes. Not only does this construct a bunch of java Strings, it\u0027s going to be significantly slower on the native side, because it\u0027s going to materialize the entire list of FDs with opendir/readdir.",
+      "parentUuid": "bf8c7341_cdead297",
+      "revId": "4075b5a4cff606ee48ae734bb75d81a14c5c863f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
