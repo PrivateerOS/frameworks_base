@@ -1,0 +1,28 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33d13dd5_64e27ef6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2021-08-17T06:49:42Z",
+      "side": 1,
+      "message": "\u003e Please remove the trailing whitespace.\n\nPlease fix.",
+      "parentUuid": "b9abb627_671fb0dd",
+      "range": {
+        "startLine": 9,
+        "startChar": 327,
+        "endLine": 9,
+        "endChar": 329
+      },
+      "revId": "eb8ad54b9abcad814f9b80cd29c2e3fe9c01c3c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
