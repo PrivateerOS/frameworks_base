@@ -16,6 +16,23 @@
       "message": "Seems reasonable, but I\u0027ll defer to Josh.",
       "revId": "4075b5a4cff606ee48ae734bb75d81a14c5c863f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fbb1934b_1ab92151",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-08-17T15:43:51Z",
+      "side": 1,
+      "message": "... Except, it\u0027ll internally create a lot of java Strings, which would pressure the GC, which is not actually necessary because what we want to know is just the number of entries. (800+ on my phone, and doing it every two minutes would be not super negligible.)\n\n\n@Josh is there any better way?",
+      "revId": "4075b5a4cff606ee48ae734bb75d81a14c5c863f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
