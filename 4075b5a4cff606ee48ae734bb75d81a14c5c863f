@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0a62a59a_24d3276b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-08-17T15:39:06Z",
+      "side": 1,
+      "message": "Seems reasonable, but I\u0027ll defer to Josh.",
+      "revId": "4075b5a4cff606ee48ae734bb75d81a14c5c863f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
