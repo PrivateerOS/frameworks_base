@@ -33,6 +33,23 @@
       "message": "... Except, it\u0027ll internally create a lot of java Strings, which would pressure the GC, which is not actually necessary because what we want to know is just the number of entries. (800+ on my phone, and doing it every two minutes would be not super negligible.)\n\n\n@Josh is there any better way?",
       "revId": "4075b5a4cff606ee48ae734bb75d81a14c5c863f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf8c7341_cdead297",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-08-17T16:05:14Z",
+      "side": 1,
+      "message": "On the second thought -- I can understand the rationale behind the original code. The point of the check is to detect FD leaks, and when there\u0027s a leak, the number of FDs should keep increasing, and in that case, at some point, there\u0027ll be a situation where there\u0027s no \"holes\" in the FDs and getMaxFd() actually returns the number of open FDs.\n\nGiven the check frequency (one every two minutes), and the number of dogfooders we have, the original check should work good enough if there\u0027s actually a leak, and use a lot less RAM compared to this approach.\n\n\nAgain I\u0027ll still defer to Josh but I actually prefer the original code -- but if the intention was above, that should be commented so.\n",
+      "revId": "4075b5a4cff606ee48ae734bb75d81a14c5c863f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
