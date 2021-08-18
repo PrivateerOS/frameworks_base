@@ -85,6 +85,23 @@
       "message": "Thanks Josh, then let\u0027s not do it.\n\n@Josh it\u0027d be great if you can add a comment about it. :D",
       "revId": "4075b5a4cff606ee48ae734bb75d81a14c5c863f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64f9c4cb_405c69b1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2021-08-18T03:45:57Z",
+      "side": 1,
+      "message": "Thanks for review!",
+      "revId": "4075b5a4cff606ee48ae734bb75d81a14c5c863f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
