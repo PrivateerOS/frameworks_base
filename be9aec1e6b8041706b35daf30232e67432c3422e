@@ -56,6 +56,29 @@
       },
       "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59c2b567_b8effe41",
+        "filename": "core/java/android/os/SharedMemory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2021-08-18T21:43:57Z",
+      "side": 1,
+      "message": "(+1 to Jeff\u0027s feedback)\n\nThis needs to either dup the FD or detach it from the PFD. SharedMemory assumes ownership of the FileDescriptor and will close it, which in this case will result in a double-close as PFD will also close the FD.",
+      "range": {
+        "startLine": 106,
+        "startChar": 32,
+        "endLine": 106,
+        "endChar": 54
+      },
+      "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
