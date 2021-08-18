@@ -9,9 +9,11 @@ package {
 
 java_defaults {
     name: "services_defaults",
-    plugins: [
-        "error_prone_android_framework",
-    ],
+    errorprone: {
+        extra_check_modules: [
+            "error_prone_android_framework",
+        ],
+    },
 }
 
 filegroup {
