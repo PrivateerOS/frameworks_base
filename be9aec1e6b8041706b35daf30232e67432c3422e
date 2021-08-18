@@ -16,6 +16,46 @@
       "message": "Thanks a lot Amith!\nHi Jeff, can you do the API-Review and +1?  Thanks!",
       "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f93331e_2c462355",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-08-18T21:26:08Z",
+      "side": 1,
+      "message": "See notes inline; you may also want to get feedback from jreck@ who may have opinions in this area.",
+      "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "384ef31d_7fc522ab",
+        "filename": "core/java/android/os/SharedMemory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-08-18T21:26:08Z",
+      "side": 1,
+      "message": "Two pieces of feedback:\n\n-- Could you consider naming this \"fromFileDescriptor\", since it\u0027s not actually \"creating\" a shared memory region; it\u0027s wrapping an existing region.  This matches the naming style of ParcelFileDescriptor.fromSocket(), etc.\n-- This looks like a generally useful API to all developers, so I\u0027d suggest promoting it to be a public API, completely unhidden.  More details here:\n\nhttps://g3doc.corp.google.com/company/teams/android-api-council/guidelines/rules-of-engagement.md?cl\u003dhead#systemapi",
+      "range": {
+        "startLine": 104,
+        "startChar": 0,
+        "endLine": 106,
+        "endChar": 0
+      },
+      "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
