@@ -52,6 +52,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "59771d99_498f2810",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1133258
+      },
+      "writtenOn": "2021-08-19T17:52:33Z",
+      "side": 1,
+      "message": "\u003e Merging with internal makes things little bit more complex. How about creating a separate CL to address the comments and merging this as it is? Reverting in internal is more complex as there are already multiple depending CLs.\n\nThanks a lot Keun-young, that sounds good to me.\nJust chatted with Keun-young, we will address the comments with a separate CL, upload a CL on internal master, and get all stakholders to approve.  Once the fix get landed on internal, we can merge it along with this into aosp. That will unblock the ServiceManager change that is crucial to WIFI Aidl.",
+      "parentUuid": "bd4837ce_5fafe6f6",
+      "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "384ef31d_7fc522ab",
