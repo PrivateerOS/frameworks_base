@@ -168,6 +168,30 @@
       },
       "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "27f3b87c_3ee1234f",
+        "filename": "core/java/android/os/SharedMemory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1010465
+      },
+      "writtenOn": "2021-08-19T16:34:31Z",
+      "side": 1,
+      "message": "On second thought, detach will be better as client does not need to use the file any more after creating SharedMemory.",
+      "parentUuid": "1911b4fc_2b00ac94",
+      "range": {
+        "startLine": 106,
+        "startChar": 32,
+        "endLine": 106,
+        "endChar": 54
+      },
+      "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
