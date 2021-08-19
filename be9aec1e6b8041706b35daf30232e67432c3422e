@@ -79,6 +79,30 @@
       },
       "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "938254a2_e87a9b13",
+        "filename": "core/java/android/os/SharedMemory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1133258
+      },
+      "writtenOn": "2021-08-19T04:55:23Z",
+      "side": 1,
+      "message": "Thanks John and Jeff.  As I am not the original author of this CL (I just cherry-picked it from master to aosp to allow my CL to change the module current.txt, otherwise my CL can\u0027t pass the presubmit).\nI\u0027ve created a revert on master ag/15620163, Keun-young as the original author will  address the comments here and resubmit the CL.\n\nThanks!",
+      "parentUuid": "59c2b567_b8effe41",
+      "range": {
+        "startLine": 106,
+        "startChar": 32,
+        "endLine": 106,
+        "endChar": 54
+      },
+      "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
