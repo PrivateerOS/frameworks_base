@@ -35,6 +35,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd4837ce_5fafe6f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010465
+      },
+      "writtenOn": "2021-08-19T16:19:22Z",
+      "side": 1,
+      "message": "Merging with internal makes things little bit more complex. How about creating a separate CL to address the comments and merging this as it is? Reverting in internal is more complex as there are already multiple depending CLs.",
+      "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "384ef31d_7fc522ab",
@@ -100,6 +117,54 @@
         "startChar": 32,
         "endLine": 106,
         "endChar": 54
+      },
+      "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1911b4fc_2b00ac94",
+        "filename": "core/java/android/os/SharedMemory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1010465
+      },
+      "writtenOn": "2021-08-19T16:19:22Z",
+      "side": 1,
+      "message": "I will dupe it.",
+      "parentUuid": "938254a2_e87a9b13",
+      "range": {
+        "startLine": 106,
+        "startChar": 32,
+        "endLine": 106,
+        "endChar": 54
+      },
+      "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3d9ee6b_b376f4e0",
+        "filename": "core/java/android/os/SharedMemory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1010465
+      },
+      "writtenOn": "2021-08-19T16:19:22Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "384ef31d_7fc522ab",
+      "range": {
+        "startLine": 104,
+        "startChar": 0,
+        "endLine": 106,
+        "endChar": 0
       },
       "revId": "be9aec1e6b8041706b35daf30232e67432c3422e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
