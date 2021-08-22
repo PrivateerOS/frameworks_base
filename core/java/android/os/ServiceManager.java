@@ -97,7 +97,7 @@ public final class ServiceManager {
 
         int COUNT = GET_SERVICE + 1;
     }
-
+    /** @hide */
     public static final StatLogger sStatLogger = new StatLogger(new String[] {
             "getService()",
     });
