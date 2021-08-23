@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "91abc0b0_1c977136",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 505,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-08-23T21:36:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c5761029_43c3b741",
+      "revId": "0115cf47729893de15fd170ddd774aba89311b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "19254909_bc8c37b1",
@@ -70,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8157a0ce_1b935ad7",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-08-23T21:36:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "19254909_bc8c37b1",
+      "revId": "0115cf47729893de15fd170ddd774aba89311b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8c1d3041_6cf5acc3",
@@ -83,6 +119,24 @@
       "writtenOn": "2021-08-23T16:28:53Z",
       "side": 1,
       "message": "We should update this to be for the specific profile specified because we will no longer support groupings",
+      "revId": "0115cf47729893de15fd170ddd774aba89311b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "031f1e55_28092605",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1927,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-08-23T21:36:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c1d3041_6cf5acc3",
       "revId": "0115cf47729893de15fd170ddd774aba89311b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
