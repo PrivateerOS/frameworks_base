@@ -38,6 +38,57 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c5761029_43c3b741",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 505,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-08-23T16:28:53Z",
+      "side": 1,
+      "message": "For all of these, I think you might have accidentally left in the \"hearing aid profile\" text. 😜",
+      "revId": "0115cf47729893de15fd170ddd774aba89311b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19254909_bc8c37b1",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-08-23T16:28:53Z",
+      "side": 1,
+      "message": "I think it might be good to remove this for now because callers will struggle to distinguish which devices correspond to which profiles. We can encourage callers to split it up into multiple calls if they need information across multiple profiles. In line with that, we can change the bit mask to be ascending integer constants.",
+      "revId": "0115cf47729893de15fd170ddd774aba89311b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c1d3041_6cf5acc3",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1927,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-08-23T16:28:53Z",
+      "side": 1,
+      "message": "We should update this to be for the specific profile specified because we will no longer support groupings",
+      "revId": "0115cf47729893de15fd170ddd774aba89311b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "94bf485a_2fd48b4e",
         "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
         "patchSetId": 2
