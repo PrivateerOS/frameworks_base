@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84c4ac16_59d5509d",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-08-26T21:35:54Z",
+      "side": 1,
+      "message": "We could just rename this to ActiveDeviceProfile (the \"use\u0027 is not as relevant because it was meant to indicate use cases - audio \u0026 phone call).",
+      "revId": "f1c308fa7ea934681bbe1281fd330a75ac411ad3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ba2f9b2_f281f94e",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1892,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-08-26T21:35:54Z",
+      "side": 1,
+      "message": "nit: looks like this line and the ones below start below the \u0027s\u0027 instead of below the \u0027i\u0027 in \"is\".",
+      "revId": "f1c308fa7ea934681bbe1281fd330a75ac411ad3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
