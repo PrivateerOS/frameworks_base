@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a27c9f9_b73f3235",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-08-27T14:28:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "84c4ac16_59d5509d",
+      "revId": "f1c308fa7ea934681bbe1281fd330a75ac411ad3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1ba2f9b2_f281f94e",
@@ -31,6 +49,24 @@
       "writtenOn": "2021-08-26T21:35:54Z",
       "side": 1,
       "message": "nit: looks like this line and the ones below start below the \u0027s\u0027 instead of below the \u0027i\u0027 in \"is\".",
+      "revId": "f1c308fa7ea934681bbe1281fd330a75ac411ad3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ed6f5f7_e33b5944",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1892,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-08-27T14:28:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1ba2f9b2_f281f94e",
       "revId": "f1c308fa7ea934681bbe1281fd330a75ac411ad3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
