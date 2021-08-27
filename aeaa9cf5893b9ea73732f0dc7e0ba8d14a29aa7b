@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a764197c_a572cb65",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsCollection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-08-27T06:00:33Z",
+      "side": 1,
+      "message": "maybe not for this CL, but IIUC this should be covered by unit test.",
+      "range": {
+        "startLine": 288,
+        "startChar": 34,
+        "endLine": 289,
+        "endChar": 52
+      },
+      "revId": "aeaa9cf5893b9ea73732f0dc7e0ba8d14a29aa7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
