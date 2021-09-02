@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "359abe0c_4cb87617",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-09-02T16:36:48Z",
+      "side": 1,
+      "message": "Lucas, is this still useful ?\n\nIf so I\u0027m not sure I understand the point of doing this. It might be minimally simpler locally, but I don\u0027t think this complexity will ever trip anyone.\n\nI also don\u0027t think we want to expose the constant in test API. This leaks to tests the implementation detail of how multi-user UIDs are computed. Maybe this is baked in and relied on by so many apps that we can never change it, but still I wouldn\u0027t want to expose it like this, even to tests, if we can avoid it.",
+      "revId": "6e8026394494e6748da83050d36ff036179b616a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
