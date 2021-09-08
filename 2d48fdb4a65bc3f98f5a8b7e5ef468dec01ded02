@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5b3e664_e56e1f36",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-08T10:49:43Z",
+      "side": 1,
+      "message": "It would get the api lint error back as using \"android.bluetooth.device.extra.IS_SET_MEMBER.\" The expected value is \"packageName.extra.,\" and the package name is android.bluetooth\n\nhttps://source.corp.google.com/android/tools/metalava/src/main/java/com/android/tools/metalava/ApiLint.kt;rcl\u003d3e9535abc3c8a554838ec8f7294fadee881da82d;l\u003d776",
+      "parentUuid": "a6c37b0f_1671c273",
+      "range": {
+        "startLine": 264,
+        "startChar": 13,
+        "endLine": 264,
+        "endChar": 50
+      },
+      "revId": "2d48fdb4a65bc3f98f5a8b7e5ef468dec01ded02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "281c8e84_ad7f3bd5",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-09-08T02:08:14Z",
       "side": 1,
       "message": "isSetMember",
+      "range": {
+        "startLine": 296,
+        "startChar": 26,
+        "endLine": 296,
+        "endChar": 39
+      },
+      "revId": "2d48fdb4a65bc3f98f5a8b7e5ef468dec01ded02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74bbeb75_bccf8fed",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/BluetoothEventManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-08T10:49:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "281c8e84_ad7f3bd5",
       "range": {
         "startLine": 296,
         "startChar": 26,
@@ -93,6 +141,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b41cb6aa_545f6f5d",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDevice.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-08T10:49:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4a9ef464_b1557275",
+      "range": {
+        "startLine": 303,
+        "startChar": 18,
+        "endLine": 303,
+        "endChar": 30
+      },
+      "revId": "2d48fdb4a65bc3f98f5a8b7e5ef468dec01ded02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "26814fdb_b82bc7ad",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDevice.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-08T10:49:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b03714a7_857b7c4a",
+      "range": {
+        "startLine": 303,
+        "startChar": 86,
+        "endLine": 303,
+        "endChar": 90
+      },
+      "revId": "2d48fdb4a65bc3f98f5a8b7e5ef468dec01ded02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "382345a4_3fe378da",
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "428c661d_9345fdd7",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDevice.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-08T10:49:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "382345a4_3fe378da",
+      "range": {
+        "startLine": 306,
+        "startChar": 26,
+        "endLine": 306,
+        "endChar": 30
+      },
+      "revId": "2d48fdb4a65bc3f98f5a8b7e5ef468dec01ded02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fc830ba1_f3e5a567",
@@ -129,6 +249,30 @@
       "writtenOn": "2021-09-08T02:08:14Z",
       "side": 1,
       "message": "nits: {@code true} if this device supports CSIP, otherwise returns {@code false}.",
+      "range": {
+        "startLine": 317,
+        "startChar": 15,
+        "endLine": 317,
+        "endChar": 50
+      },
+      "revId": "2d48fdb4a65bc3f98f5a8b7e5ef468dec01ded02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2008159c_923c83d7",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDevice.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-08T10:49:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc830ba1_f3e5a567",
       "range": {
         "startLine": 317,
         "startChar": 15,
