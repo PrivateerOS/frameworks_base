@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6afda2ff_3f5beae1",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementChannel.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2021-09-15T20:22:40Z",
+      "side": 1,
+      "message": "I think it is standard byte format.\nStructure of the APDU command is defined in  ISO/IEC 7816-4.",
+      "parentUuid": "ecc00658_da461664",
+      "range": {
+        "startLine": 63,
+        "startChar": 0,
+        "endLine": 63,
+        "endChar": 39
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "37aa42fb_334c967a",
         "filename": "omapi/aidl/android/se/omapi/ISecureElementListener.aidl",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2021-09-15T02:20:27Z",
       "side": 1,
       "message": "since this interface has no methods, can it be deleted? What do we need it for?",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 1
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "edabd3d5_4117a5a8",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementListener.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2021-09-15T20:22:40Z",
+      "side": 1,
+      "message": "This is used in android Framework SEService APIs to bind its listener object with its backend service.\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/1826552/2/omapi/java/android/se/omapi/SEService.java#b102",
+      "parentUuid": "37aa42fb_334c967a",
       "range": {
         "startLine": 21,
         "startChar": 0,
@@ -60,6 +108,30 @@
       "writtenOn": "2021-09-15T02:20:27Z",
       "side": 1,
       "message": "these are also used to select in getReader, right? is there any way to understand which reader can do what?",
+      "range": {
+        "startLine": 35,
+        "startChar": 19,
+        "endLine": 35,
+        "endChar": 33
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a28d289_14e4e369",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2021-09-15T20:22:40Z",
+      "side": 1,
+      "message": "Yes, these names are used while getting Reader object.\nAdded details to understand better about list of readers.",
+      "parentUuid": "ac472534_4e874416",
       "range": {
         "startLine": 35,
         "startChar": 19,
@@ -95,6 +167,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "15de52a7_acc27a6c",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2021-09-15T20:22:40Z",
+      "side": 1,
+      "message": "I feel this change need to be taken care in separate CL as it requires change in other dependent modules like nfc-service also (packages/apps/Nfc/src/com/android/nfc/NfcService.java). Let me know your views on this.",
+      "parentUuid": "4b33f4c1_3954232e",
+      "range": {
+        "startLine": 48,
+        "startChar": 17,
+        "endLine": 48,
+        "endChar": 19
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e3ab9554_82208b34",
         "filename": "omapi/aidl/android/se/omapi/ISecureElementSession.aidl",
         "patchSetId": 1
@@ -106,6 +202,24 @@
       "writtenOn": "2021-09-15T02:20:27Z",
       "side": 1,
       "message": "nit: extra newline (you can also consider aidl_format \u003d true in PREUPLOAD.cfg or run the script yourself, though it might not actually fix this case)",
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "046cc8f2_6ca32691",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementSession.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2021-09-15T20:22:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e3ab9554_82208b34",
       "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -123,6 +237,30 @@
       "writtenOn": "2021-09-15T02:20:27Z",
       "side": 1,
       "message": "where is this used? (if it is meant to be used as a EX_SPECIFIC_EXCEPTION, can you document that here and also document which methods might return what?) if these are only used in one interface, you can also consider final constants in interfaces themselves.",
+      "range": {
+        "startLine": 30,
+        "startChar": 5,
+        "endLine": 30,
+        "endChar": 27
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7e067c3_89a16f1f",
+        "filename": "omapi/aidl/android/se/omapi/SecureElementErrorCode.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2021-09-15T20:22:40Z",
+      "side": 1,
+      "message": "Removing this aidl as it is not required.",
+      "parentUuid": "42cf5786_446fd508",
       "range": {
         "startLine": 30,
         "startChar": 5,
