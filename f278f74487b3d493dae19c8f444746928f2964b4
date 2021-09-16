@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a08c50c6_dbc09299",
+        "filename": "core/res/res/values/attrs.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1946,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2021-09-16T00:19:49Z",
+      "side": 1,
+      "message": "nit: stray tab?",
+      "range": {
+        "startLine": 1946,
+        "startChar": 0,
+        "endLine": 1946,
+        "endChar": 1
+      },
+      "revId": "f278f74487b3d493dae19c8f444746928f2964b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96090c5e_29a05169",
+        "filename": "services/core/java/com/android/server/policy/PhoneWindowManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3707,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2021-09-16T00:19:49Z",
+      "side": 1,
+      "message": "per Michael\u0027s suggestion, please handle these somewhere here (drop them?) so that they don\u0027t reach the \"before dispatching\" stage and cause log.wtf when they are generated",
+      "range": {
+        "startLine": 3707,
+        "startChar": 8,
+        "endLine": 3707,
+        "endChar": 26
+      },
+      "revId": "f278f74487b3d493dae19c8f444746928f2964b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
