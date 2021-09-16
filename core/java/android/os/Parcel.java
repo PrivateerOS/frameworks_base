@@ -3407,12 +3407,14 @@ public final class Parcel {
         }
     }
 
+    // TODO: Think about hasFileDescriptors(), it can crash if we have deserialized already and are
+    //  not holding on to mValueParcel
     private static final class LazyValue implements Supplier<Object> {
         private final int mPosition;
         private final int mLength;
         private final int mType;
         @Nullable private final ClassLoader mLoader;
-        @Nullable private Parcel mSource;
+        @Nullable private volatile Parcel mSource;
         @Nullable private Object mObject;
         @Nullable private Parcel mValueParcel;
 
@@ -3426,26 +3428,30 @@ public final class Parcel {
 
         @Override
         public Object get() {
-            if (mObject == null) {
-                int restore = mSource.dataPosition();
-                try {
-                    mSource.setDataPosition(mPosition);
-                    mObject = mSource.readValue(mLoader);
-                } finally {
-                    mSource.setDataPosition(restore);
-                }
-                mSource = null;
-                if (mValueParcel != null) {
-                    mValueParcel.recycle();
-                    mValueParcel = null;
+            Parcel source = mSource;
+            if (source != null) {
+                synchronized (source) {
+                    int restore = source.dataPosition();
+                    try {
+                        source.setDataPosition(mPosition);
+                        mObject = source.readValue(mLoader);
+                    } finally {
+                        source.setDataPosition(restore);
+                    }
+                    mSource = null;
+                    if (mValueParcel != null) {
+                        mValueParcel.recycle();
+                        mValueParcel = null;
+                    }
                 }
             }
             return mObject;
         }
 
         public void writeToParcel(Parcel out) {
-            if (mObject == null) {
-                out.appendFrom(mSource, mPosition, mLength + 8);
+            Parcel source = mSource;
+            if (source != null) {
+                out.appendFrom(source, mPosition, mLength + 8);
             } else {
                 out.writeValue(mObject);
             }
@@ -3457,7 +3463,7 @@ public final class Parcel {
 
         @Override
         public String toString() {
-            return mObject == null
+            return mSource != null
                     ? "Supplier{" + valueTypeToString(mType) + "@" + mPosition + "+" + mLength + '}'
                     : "Supplier{" + mObject + "}";
         }
@@ -3477,11 +3483,12 @@ public final class Parcel {
             }
             LazyValue value = (LazyValue) other;
             // Check if they are either both serialized or both deserialized
-            if ((mObject == null) != (value.mObject == null)) {
+            Parcel source = mSource;
+            if ((source == null) != (value.mSource == null)) {
                 return false;
             }
             // If both are deserialized, compare the live objects
-            if (mObject != null) {
+            if (source == null) {
                 return mObject.equals(value.mObject);
             }
             // Better safely fail here since this could mean we get different objects
