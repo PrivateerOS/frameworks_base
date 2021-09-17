@@ -826,8 +826,8 @@ public final class BluetoothHeadset implements BluetoothProfile {
      *
      * @hide
      */
-    @UnsupportedAppUsage(maxTargetSdk = Build.VERSION_CODES.R, trackingBug = 170729553)
-    public int getAudioState(BluetoothDevice device) {
+    @SystemApi
+    public int getAudioState(@NonNull BluetoothDevice device) {
         if (VDBG) log("getAudioState");
         final IBluetoothHeadset service = mService;
         if (service != null && !isDisabled()) {
@@ -921,6 +921,7 @@ public final class BluetoothHeadset implements BluetoothProfile {
      * or on error
      * @hide
      */
+    @SystemApi
     public boolean isAudioOn() {
         if (VDBG) log("isAudioOn()");
         final IBluetoothHeadset service = mService;
@@ -954,7 +955,7 @@ public final class BluetoothHeadset implements BluetoothProfile {
      * @return false if there was some error such as there is no active headset
      * @hide
      */
-    @UnsupportedAppUsage
+    @SystemApi
     public boolean connectAudio() {
         final IBluetoothHeadset service = mService;
         if (service != null && isEnabled()) {
@@ -981,7 +982,7 @@ public final class BluetoothHeadset implements BluetoothProfile {
      * @return false if audio is not connected, or on error, true otherwise
      * @hide
      */
-    @UnsupportedAppUsage
+    @SystemApi
     public boolean disconnectAudio() {
         final IBluetoothHeadset service = mService;
         if (service != null && isEnabled()) {
