@@ -47,6 +47,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6032d53a_3edab093",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-17T16:49:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c04ad524_86a3c3f9",
+      "range": {
+        "startLine": 261,
+        "startChar": 87,
+        "endLine": 261,
+        "endChar": 88
+      },
+      "revId": "9749a19f4bf3948a415842a55101b6e1b3d045d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1cf95be7_199015c2",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-17T16:49:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b536dae7_49f9af6b",
+      "range": {
+        "startLine": 261,
+        "startChar": 43,
+        "endLine": 261,
+        "endChar": 59
+      },
+      "revId": "9749a19f4bf3948a415842a55101b6e1b3d045d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4f90759c_7c4c64be",
@@ -64,6 +112,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a9c88b0_28cabbcf",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-17T16:49:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f90759c_7c4c64be",
+      "revId": "9749a19f4bf3948a415842a55101b6e1b3d045d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "07ca3b59_21737b12",
@@ -77,6 +143,30 @@
       "writtenOn": "2021-09-17T13:24:01Z",
       "side": 1,
       "message": "Mark the discovered device as member of coordinated set.",
+      "range": {
+        "startLine": 303,
+        "startChar": 7,
+        "endLine": 304,
+        "endChar": 51
+      },
+      "revId": "9749a19f4bf3948a415842a55101b6e1b3d045d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e40449c_4aaedb6d",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDevice.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-17T16:49:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "07ca3b59_21737b12",
       "range": {
         "startLine": 303,
         "startChar": 7,
@@ -110,6 +200,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa67cc91_c3bbd2f2",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDevice.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-17T16:49:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af3dd997_d1411c35",
+      "range": {
+        "startLine": 306,
+        "startChar": 58,
+        "endLine": 306,
+        "endChar": 61
+      },
+      "revId": "9749a19f4bf3948a415842a55101b6e1b3d045d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "96cb19cf_820519f3",
@@ -123,6 +237,30 @@
       "writtenOn": "2021-09-17T13:24:01Z",
       "side": 1,
       "message": "Is this check really needed ?\nThere is already logic for that in system/bt in btm_ble_process_adv_pkt_cont_for_inquiry - once the flag is set, it\u0027s never cleared for device.",
+      "range": {
+        "startLine": 309,
+        "startChar": 8,
+        "endLine": 309,
+        "endChar": 28
+      },
+      "revId": "9749a19f4bf3948a415842a55101b6e1b3d045d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "568966e8_b9a545bf",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDevice.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-09-17T16:49:19Z",
+      "side": 1,
+      "message": "You\u0027re right. Removed.",
+      "parentUuid": "96cb19cf_820519f3",
       "range": {
         "startLine": 309,
         "startChar": 8,
