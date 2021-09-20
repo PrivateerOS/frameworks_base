@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ed06c142_cf9c90ea",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementChannel.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-20T19:02:47Z",
+      "side": 1,
+      "message": "Great! Could you document this here?",
+      "parentUuid": "78b7f8a2_9f837013",
+      "range": {
+        "startLine": 63,
+        "startChar": 0,
+        "endLine": 63,
+        "endChar": 39
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "37aa42fb_334c967a",
         "filename": "omapi/aidl/android/se/omapi/ISecureElementListener.aidl",
         "patchSetId": 1
@@ -109,6 +133,30 @@
       "side": 1,
       "message": "This is used in android Framework SEService APIs to bind its listener object with its backend service.\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/1826552/2/omapi/java/android/se/omapi/SEService.java#b102",
       "parentUuid": "37aa42fb_334c967a",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 1
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b0310da_77dc29e1",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementListener.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-20T19:02:47Z",
+      "side": 1,
+      "message": "Does this class need to be in AIDL? From what I understand reading that code, it could be a normal Java class.",
+      "parentUuid": "edabd3d5_4117a5a8",
       "range": {
         "startLine": 21,
         "startChar": 0,
@@ -227,6 +275,30 @@
       "side": 1,
       "message": "Discussed with OMAPI team, as of now they like to keep the API as it is without modifying it.",
       "parentUuid": "15de52a7_acc27a6c",
+      "range": {
+        "startLine": 48,
+        "startChar": 17,
+        "endLine": 48,
+        "endChar": 19
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40b02339_f224d1ff",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-20T19:02:47Z",
+      "side": 1,
+      "message": "Since we\u0027re freezing this in an API, could we have an internally consistent naming convention? Note, here it is \"NFC\", but in ISecureElementSession, it is \"Atr\" (not ATR).",
+      "parentUuid": "e0f44a49_6489e391",
       "range": {
         "startLine": 48,
         "startChar": 17,
