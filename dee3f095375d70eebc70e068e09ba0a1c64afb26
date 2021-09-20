@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "306ffaa5_ee3b482a",
+        "filename": "core/java/android/bluetooth/BluetoothClass.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-09-20T20:56:07Z",
+      "side": 1,
+      "message": "We don\u0027t need to make this @SystemApi. The callers should use the CREATOR as this is a Parcelable object. Normally, we have a private constructor for Parcelable objects. We should talk to app compat about the impact of making this constructor private, but regardless, we should migrate usages (including those in BT code and outside BT) to the CREATOR instead of making this @SystemApi.",
+      "revId": "dee3f095375d70eebc70e068e09ba0a1c64afb26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d59feb1e_5c7f1519",
+        "filename": "core/java/android/bluetooth/BluetoothClass.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-09-20T20:56:07Z",
+      "side": 1,
+      "message": "If we make doesClassMatch public, these should match the visibility of their respective classes.",
+      "revId": "dee3f095375d70eebc70e068e09ba0a1c64afb26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b972fe8_fab38cec",
+        "filename": "core/java/android/bluetooth/BluetoothClass.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 357,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-09-20T20:56:07Z",
+      "side": 1,
+      "message": "I would go as far as to say we can make this a public API. It leverages public APIs to provide insight to developers.",
+      "revId": "dee3f095375d70eebc70e068e09ba0a1c64afb26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
