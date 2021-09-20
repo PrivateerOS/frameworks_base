@@ -96,6 +96,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b377101_363d8570",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementChannel.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2021-09-20T19:42:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ed06c142_cf9c90ea",
+      "range": {
+        "startLine": 63,
+        "startChar": 0,
+        "endLine": 63,
+        "endChar": 39
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "37aa42fb_334c967a",
@@ -157,6 +181,30 @@
       "side": 1,
       "message": "Does this class need to be in AIDL? From what I understand reading that code, it could be a normal Java class.",
       "parentUuid": "edabd3d5_4117a5a8",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 1
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ff8307f_e13225c8",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementListener.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2021-09-20T19:42:51Z",
+      "side": 1,
+      "message": "I think we need to ask OMAPI team (owners of this module) to know exactly why they created AIDL for this. Once they clarify on this we can make changes with normal java class if they agree with it.\n\n@jackcwyu could you please provide your feedback on this.",
+      "parentUuid": "7b0310da_77dc29e1",
       "range": {
         "startLine": 21,
         "startChar": 0,
@@ -299,6 +347,30 @@
       "side": 1,
       "message": "Since we\u0027re freezing this in an API, could we have an internally consistent naming convention? Note, here it is \"NFC\", but in ISecureElementSession, it is \"Atr\" (not ATR).",
       "parentUuid": "e0f44a49_6489e391",
+      "range": {
+        "startLine": 48,
+        "startChar": 17,
+        "endLine": 48,
+        "endChar": 19
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a64b8259_a1821ac4",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2021-09-20T19:42:51Z",
+      "side": 1,
+      "message": "I think better to clarify from OMAPI team as they own this code.\n@jackcwyu could you please provide your feedback on this.",
+      "parentUuid": "40b02339_f224d1ff",
       "range": {
         "startLine": 48,
         "startChar": 17,
