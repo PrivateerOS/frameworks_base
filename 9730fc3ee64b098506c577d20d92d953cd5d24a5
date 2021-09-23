@@ -431,6 +431,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6da394eb_5bd3778f",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2021-09-23T18:01:35Z",
+      "side": 1,
+      "message": "@Jack, Yes, in case if you are fine with modifying the API name from isNFCEventAllowed to isNfcEventAllowed then we can address this in separate CL after this get merged.",
+      "parentUuid": "f1f0bfc7_20bf901e",
+      "range": {
+        "startLine": 48,
+        "startChar": 17,
+        "endLine": 48,
+        "endChar": 19
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e3ab9554_82208b34",
         "filename": "omapi/aidl/android/se/omapi/ISecureElementSession.aidl",
         "patchSetId": 1
