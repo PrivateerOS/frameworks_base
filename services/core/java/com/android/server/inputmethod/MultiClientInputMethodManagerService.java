@@ -1478,7 +1478,7 @@ public final class MultiClientInputMethodManagerService {
 
         @BinderThread
         @Override
-        public void removeImeSurfaceFromWindow(IBinder windowToken) {
+        public void removeImeSurfaceFromWindow(IBinder windowToken, boolean MultiWindowMode) {
             reportNotSupported();
         }
 

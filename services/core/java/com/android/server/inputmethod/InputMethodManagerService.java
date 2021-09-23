@@ -4021,10 +4021,11 @@ public class InputMethodManagerService extends IInputMethodManager.Stub
     }
 
     @Override
-    public void removeImeSurfaceFromWindow(IBinder windowToken) {
+    public void removeImeSurfaceFromWindow(IBinder windowToken, boolean multiWindowMode) {
         // No permission check, because we'll only execute the request if the calling window is
         // also the current IME client.
-        mHandler.obtainMessage(MSG_REMOVE_IME_SURFACE_FROM_WINDOW, windowToken).sendToTarget();
+        mHandler.obtainMessage(MSG_REMOVE_IME_SURFACE_FROM_WINDOW, multiWindowMode ? 1 : 0 , 0,
+            windowToken).sendToTarget();
     }
 
     @BinderThread
@@ -4313,9 +4314,13 @@ public class InputMethodManagerService extends IInputMethodManager.Stub
             }
             case MSG_REMOVE_IME_SURFACE_FROM_WINDOW: {
                 IBinder windowToken = (IBinder) msg.obj;
+                boolean isMultiWinodwMode = (msg.arg1 == 1) ;
+                boolean isLandscapeMode = (
+                    mRes.getConfiguration().orientation == Configuration.ORIENTATION_LANDSCAPE);
                 synchronized (mMethodMap) {
                     try {
-                        if (windowToken == mCurFocusedWindow
+                        if (((windowToken == mCurFocusedWindow)
+                                || (isMultiWinodwMode && isLandscapeMode))
                                 && mEnabledSession != null && mEnabledSession.session != null) {
                             mEnabledSession.session.removeImeSurface();
                         }

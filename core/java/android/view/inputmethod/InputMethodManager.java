@@ -31,6 +31,7 @@ import android.annotation.SystemService;
 import android.annotation.TestApi;
 import android.annotation.UserIdInt;
 import android.app.ActivityThread;
+import android.app.WindowConfiguration;
 import android.compat.annotation.UnsupportedAppUsage;
 import android.content.ComponentName;
 import android.content.ContentResolver;
@@ -2166,7 +2167,13 @@ public final class InputMethodManager {
     public void removeImeSurface(IBinder windowToken) {
         synchronized (mH) {
             try {
-                mService.removeImeSurfaceFromWindow(windowToken);
+                boolean isMultiWindowMode = false ;
+                if(getServedViewLocked() != null) {
+                  isMultiWindowMode = WindowConfiguration.inMultiWindowMode(
+                    getServedViewLocked().getContext().getResources().getConfiguration()
+                      .windowConfiguration.getWindowingMode());
+                }
+                mService.removeImeSurfaceFromWindow(windowToken, isMultiWindowMode);
             } catch (RemoteException e) {
                 throw e.rethrowFromSystemServer();
             }
