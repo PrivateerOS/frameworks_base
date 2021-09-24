@@ -241,6 +241,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "91638608_599cb92d",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementListener.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-24T02:46:40Z",
+      "side": 1,
+      "message": "Ah, I see, it is passed into ISecureElementSession.\n\nMaybe we can update the doc?\n\nIf we don\u0027t expect to ever have callbacks, an IBinder could be used instead (this would make the interface slightly lighter). Otherwise, sg.",
+      "parentUuid": "cca431d9_11298cba",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 1
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ac472534_4e874416",
         "filename": "omapi/aidl/android/se/omapi/ISecureElementService.aidl",
         "patchSetId": 1
@@ -443,6 +467,30 @@
       "side": 1,
       "message": "@Jack, Yes, in case if you are fine with modifying the API name from isNFCEventAllowed to isNfcEventAllowed then we can address this in separate CL after this get merged.",
       "parentUuid": "f1f0bfc7_20bf901e",
+      "range": {
+        "startLine": 48,
+        "startChar": 17,
+        "endLine": 48,
+        "endChar": 19
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "489f4e5f_011d64b6",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-24T02:46:40Z",
+      "side": 1,
+      "message": "Could you tag a bug on this? I would prefer to get this done before, because we only have API review to check the API, but if it causes a problem, or since this is a big change already, after is also good.",
+      "parentUuid": "6da394eb_5bd3778f",
       "range": {
         "startLine": 48,
         "startChar": 17,
