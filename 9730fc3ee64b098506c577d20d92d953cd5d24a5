@@ -503,6 +503,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "199dcf9f_cf137ba7",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1328430
+      },
+      "writtenOn": "2021-09-24T13:02:15Z",
+      "side": 1,
+      "message": "Sure, we can work on API name with separate CLs.",
+      "parentUuid": "489f4e5f_011d64b6",
+      "range": {
+        "startLine": 48,
+        "startChar": 17,
+        "endLine": 48,
+        "endChar": 19
+      },
+      "revId": "9730fc3ee64b098506c577d20d92d953cd5d24a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e3ab9554_82208b34",
         "filename": "omapi/aidl/android/se/omapi/ISecureElementSession.aidl",
         "patchSetId": 1
