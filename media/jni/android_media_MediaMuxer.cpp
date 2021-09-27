@@ -162,6 +162,21 @@ static jlong android_media_MediaMuxer_native_setup(
                 "File descriptor is not in read-write mode or write-only mode");
         return 0;
     }
+    // fd must be in read-write for webm writer
+    if ((format == MediaMuxer::OUTPUT_FORMAT_WEBM) && (flags & O_RDWR) == 0) {
+        ALOGE("File descriptor must be in read-write mode for webm writer");
+        jniThrowException(env, "java/io/IOException",
+                "File descriptor must be in read-write mode for webm writer");
+        return 0;
+    }
+    // Verify fd is seekable
+    off64_t off = lseek64(fd, 0, SEEK_SET);
+    if (off < 0) {
+        ALOGE("File descriptor is not seekable");
+        jniThrowException(env, "java/io/IOException",
+                "File descriptor is not seekable");
+        return 0;
+    }
 
     MediaMuxer::OutputFormat fileFormat =
         static_cast<MediaMuxer::OutputFormat>(format);
