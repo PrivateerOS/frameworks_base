@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "03f761a8_5535cb0b",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-29T23:18:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a8db45e5_ed30b52f",
+      "range": {
+        "startLine": 451,
+        "startChar": 74,
+        "endLine": 451,
+        "endChar": 79
+      },
+      "revId": "2f8a63578e499ff84684a2906ffc349880ec9732",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "81fb9322_9539f05a",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-09-29T23:06:55Z",
       "side": 1,
       "message": "\"to use this for all parcels\" or something, since it\u0027s not being called on a Parcel object like markForBinder is.",
+      "range": {
+        "startLine": 455,
+        "startChar": 72,
+        "endLine": 455,
+        "endChar": 99
+      },
+      "revId": "2f8a63578e499ff84684a2906ffc349880ec9732",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7befaac_a8ea7cc4",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 455,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-29T23:18:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "81fb9322_9539f05a",
       "range": {
         "startLine": 455,
         "startChar": 72,
