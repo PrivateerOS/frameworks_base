@@ -4962,6 +4962,24 @@ public class Intent implements Parcelable, Cloneable {
     @SdkConstant(SdkConstantType.INTENT_CATEGORY)
     public static final String CATEGORY_ACCESSIBILITY_SHORTCUT_TARGET =
             "android.intent.category.ACCESSIBILITY_SHORTCUT_TARGET";
+
+    /**
+     * Activities that support this category must support operating on a specific network.
+     *
+     * <p>For example, if the user is logging in to a captive portal and clicks on a link in the
+     * portal page, the Intent generated will require the NETWORK_SPECIFIC category, so that only
+     * activities that can operate on the captive portal network (which is often not the default
+     * network presented to apps) will be considered as possible actions. By supporting this
+     * category, you are promising that the specified network will be used when processing the
+     * Intent, for example by using APIs such as {@link android.net.Network#openConnection} or
+     * {@link android.net.ConnectivityManager#bindProcessToNetwork}.
+     *
+     * <p>The {@link android.net.Network} is generally specified as an extra with key
+     * {@link android.net.ConnectivityManager#EXTRA_NETWORK}.
+     */
+    @SdkConstant(SdkConstantType.INTENT_CATEGORY)
+    public static final String CATEGORY_NETWORK_SPECIFIC =
+            "android.intent.category.NETWORK_SPECIFIC";
     // ---------------------------------------------------------------------
     // ---------------------------------------------------------------------
     // Application launch intent categories (see addCategory()).
