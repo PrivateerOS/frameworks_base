@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5d7c984_28e41af0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2021-09-30T14:37:52Z",
+      "side": 1,
+      "message": "Merged-In: I918e7d2180eb47f078ef57732ae0e2dcd5e1f2c3",
+      "revId": "baf42f231f324baf635b63b39162c0f30e8a3f75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
