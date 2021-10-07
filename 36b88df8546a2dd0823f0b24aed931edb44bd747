@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c40f146_7e5662ca",
+        "filename": "keystore/tests/src/android/security/keystore2/AndroidKeyStoreSpiTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2021-10-07T23:42:09Z",
+      "side": 1,
+      "message": "It adds the mKeystoreSecurityLevel which is the same for all instances and would require a line break at the call site.",
+      "parentUuid": "708f8ec6_ecca70df",
+      "range": {
+        "startLine": 99,
+        "startChar": 0,
+        "endLine": 101,
+        "endChar": 5
+      },
+      "revId": "36b88df8546a2dd0823f0b24aed931edb44bd747",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c99d846f_0c067b8b",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-10-07T22:32:02Z",
       "side": 1,
       "message": "JUnit Assert.assertEquals is generally better, as it prints out the mismatched values",
+      "range": {
+        "startLine": 113,
+        "startChar": 8,
+        "endLine": 113,
+        "endChar": 18
+      },
+      "revId": "36b88df8546a2dd0823f0b24aed931edb44bd747",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eece2e36_e7c9b8d2",
+        "filename": "keystore/tests/src/android/security/keystore2/AndroidKeyStoreSpiTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2021-10-07T23:42:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c99d846f_0c067b8b",
       "range": {
         "startLine": 113,
         "startChar": 8,
