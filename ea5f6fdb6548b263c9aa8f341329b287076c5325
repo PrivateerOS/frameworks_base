@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "537db0da_26de98aa",
+        "filename": "omapi/aidl/android/se/omapi/ISecureElementChannel.aidl",
+        "patchSetId": 8
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1043663
+      },
+      "writtenOn": "2021-10-11T08:00:33Z",
+      "side": 1,
+      "message": "Nit: Put a blank line before this.",
+      "range": {
+        "startLine": 62,
+        "startChar": 8,
+        "endLine": 62,
+        "endChar": 13
+      },
+      "revId": "ea5f6fdb6548b263c9aa8f341329b287076c5325",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
