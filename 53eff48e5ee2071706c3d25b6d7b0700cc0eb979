@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b6db5b0_aa178c31",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1880948
+      },
+      "writtenOn": "2021-10-12T13:46:31Z",
+      "side": 1,
+      "message": "As the branch merging as been done there is no conflict anymore, so I updated the AOSP CL",
+      "revId": "53eff48e5ee2071706c3d25b6d7b0700cc0eb979",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
