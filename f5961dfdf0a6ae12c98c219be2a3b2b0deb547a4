@@ -1,0 +1,95 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad5a5c49_19cd5e3f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2021-10-12T10:02:58Z",
+      "side": 1,
+      "message": "nit: spelling",
+      "range": {
+        "startLine": 9,
+        "startChar": 49,
+        "endLine": 9,
+        "endChar": 59
+      },
+      "revId": "f5961dfdf0a6ae12c98c219be2a3b2b0deb547a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74e677a2_f3dd53c6",
+        "filename": "api/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2021-10-12T10:02:58Z",
+      "side": 1,
+      "message": "It would be beneficial to add some tests for this stuff.",
+      "revId": "f5961dfdf0a6ae12c98c219be2a3b2b0deb547a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "503e30d6_c5e12f41",
+        "filename": "api/api.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2021-10-12T10:02:58Z",
+      "side": 1,
+      "message": "Could you add documentation for the types and functions. The convention for function documentation comments is to start with the name of the function, e.g.\n\n// createMergedTxt does something really cool.\nfunc createMergedTxt(ctx android.LoadHookContext, txt TxtDefinition) ...",
+      "revId": "f5961dfdf0a6ae12c98c219be2a3b2b0deb547a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0265b002_b98eb0bc",
+        "filename": "api/api.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2021-10-12T10:02:58Z",
+      "side": 1,
+      "message": "Having separate properties for public, system, module_lib seems like it will still result in lots of duplication as most modules will need to be listed in each property.\n\nCould you not just have a single list of modules and choose the highest available API surface? e.g. a module that only has a public API would contribute that to all the public, system and module_lib surfaces. But a module that has public and system would contribute public to public, and system to system and module_lib.",
+      "revId": "f5961dfdf0a6ae12c98c219be2a3b2b0deb547a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1d331aa5_330c4afe",
+        "filename": "api/api.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2021-10-12T10:02:58Z",
+      "side": 1,
+      "message": "Why is it not removed?",
+      "revId": "f5961dfdf0a6ae12c98c219be2a3b2b0deb547a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
