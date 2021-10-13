@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "536d9b81_dc9a9513",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-10-13T13:14:40Z",
+      "side": 1,
+      "message": "Why not keep this logic inside Bluetooth.apk ?\nWe had similar issues with connecting to Profiles. It was managed by Settings, and in the end we moved it to Bluetooth.apk",
+      "revId": "66b37e8cef8a9b679874f0fdf1654f5450f7dfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
