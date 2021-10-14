@@ -16,6 +16,75 @@
       "message": "Why not keep this logic inside Bluetooth.apk ?\nWe had similar issues with connecting to Profiles. It was managed by Settings, and in the end we moved it to Bluetooth.apk",
       "revId": "66b37e8cef8a9b679874f0fdf1654f5450f7dfef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff09ebbc_147805a0",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDeviceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1320071
+      },
+      "writtenOn": "2021-10-14T01:58:28Z",
+      "side": 1,
+      "message": "Does it print the device mac address? If yes it\u0027s better to use device name because print mac address have PII issue.",
+      "range": {
+        "startLine": 358,
+        "startChar": 29,
+        "endLine": 358,
+        "endChar": 35
+      },
+      "revId": "66b37e8cef8a9b679874f0fdf1654f5450f7dfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b58e4b9_00f9d2ae",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CsipDeviceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1320071
+      },
+      "writtenOn": "2021-10-14T01:58:28Z",
+      "side": 1,
+      "message": "find?",
+      "range": {
+        "startLine": 247,
+        "startChar": 41,
+        "endLine": 247,
+        "endChar": 45
+      },
+      "revId": "66b37e8cef8a9b679874f0fdf1654f5450f7dfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7598a90_d68f4d63",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CsipDeviceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1320071
+      },
+      "writtenOn": "2021-10-14T01:58:28Z",
+      "side": 1,
+      "message": "Otherwise",
+      "range": {
+        "startLine": 247,
+        "startChar": 82,
+        "endLine": 247,
+        "endChar": 93
+      },
+      "revId": "66b37e8cef8a9b679874f0fdf1654f5450f7dfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
