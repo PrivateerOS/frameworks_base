@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec0290db_403552b5",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2879,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2021-10-14T15:24:55Z",
+      "side": 1,
+      "message": "\"if the item to be deserialized is not an instance of that class or any of its children classes or there was an error trying to instantiate an element.\"\n\n(I borrowed the other part from readParcelable())\n\nI\u0027d put a line-break before the @throws but I see that we don\u0027t do this everywhere in this file, so up to you.",
+      "range": {
+        "startLine": 2878,
+        "startChar": 68,
+        "endLine": 2879,
+        "endChar": 68
+      },
+      "revId": "4a4598caecc03fc48b0055999e62a728ba663a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59e5fd49_27de8337",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3875,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2021-10-14T15:24:55Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 3874,
+        "startChar": 7,
+        "endLine": 3875,
+        "endChar": 68
+      },
+      "revId": "4a4598caecc03fc48b0055999e62a728ba663a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
