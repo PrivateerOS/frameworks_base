@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "353d36ba_805b73e1",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2879,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2021-10-14T15:33:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ec0290db_403552b5",
+      "range": {
+        "startLine": 2878,
+        "startChar": 68,
+        "endLine": 2879,
+        "endChar": 68
+      },
+      "revId": "4a4598caecc03fc48b0055999e62a728ba663a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "59e5fd49_27de8337",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-10-14T15:24:55Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 3874,
+        "startChar": 7,
+        "endLine": 3875,
+        "endChar": 68
+      },
+      "revId": "4a4598caecc03fc48b0055999e62a728ba663a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3283c0ea_3a34278a",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3875,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2021-10-14T15:33:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59e5fd49_27de8337",
       "range": {
         "startLine": 3874,
         "startChar": 7,
