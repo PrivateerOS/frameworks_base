@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "09568243_28c4045a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-10-15T05:18:38Z",
+      "side": 1,
+      "message": "Hmm, it would be doable, b/203155145. I would check on it with the lower priority.",
+      "parentUuid": "536d9b81_dc9a9513",
+      "revId": "66b37e8cef8a9b679874f0fdf1654f5450f7dfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ff09ebbc_147805a0",
@@ -31,6 +49,30 @@
       "writtenOn": "2021-10-14T01:58:28Z",
       "side": 1,
       "message": "Does it print the device mac address? If yes it\u0027s better to use device name because print mac address have PII issue.",
+      "range": {
+        "startLine": 358,
+        "startChar": 29,
+        "endLine": 358,
+        "endChar": 35
+      },
+      "revId": "66b37e8cef8a9b679874f0fdf1654f5450f7dfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6fb1c62e_2394f987",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CachedBluetoothDeviceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-10-15T05:18:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ff09ebbc_147805a0",
       "range": {
         "startLine": 358,
         "startChar": 29,
@@ -82,6 +124,54 @@
         "startChar": 82,
         "endLine": 247,
         "endChar": 93
+      },
+      "revId": "66b37e8cef8a9b679874f0fdf1654f5450f7dfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff545fcf_888d223a",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CsipDeviceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-10-15T05:18:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e7598a90_d68f4d63",
+      "range": {
+        "startLine": 247,
+        "startChar": 82,
+        "endLine": 247,
+        "endChar": 93
+      },
+      "revId": "66b37e8cef8a9b679874f0fdf1654f5450f7dfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a104d59d_17538f34",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/CsipDeviceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1730162
+      },
+      "writtenOn": "2021-10-15T05:18:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b58e4b9_00f9d2ae",
+      "range": {
+        "startLine": 247,
+        "startChar": 41,
+        "endLine": 247,
+        "endChar": 45
       },
       "revId": "66b37e8cef8a9b679874f0fdf1654f5450f7dfef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
