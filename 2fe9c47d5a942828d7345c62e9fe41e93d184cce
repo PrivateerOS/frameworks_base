@@ -70,6 +70,30 @@
       },
       "revId": "2fe9c47d5a942828d7345c62e9fe41e93d184cce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "416f5f76_c6fd2a7d",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/media/LocalMediaManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1085519
+      },
+      "writtenOn": "2021-10-15T13:19:55Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "a0eb932d_5ac810b8",
+      "range": {
+        "startLine": 563,
+        "startChar": 24,
+        "endLine": 563,
+        "endChar": 48
+      },
+      "revId": "2fe9c47d5a942828d7345c62e9fe41e93d184cce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
