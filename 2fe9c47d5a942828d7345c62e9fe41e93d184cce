@@ -46,6 +46,30 @@
       },
       "revId": "2fe9c47d5a942828d7345c62e9fe41e93d184cce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0eb932d_5ac810b8",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/media/LocalMediaManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2021-10-15T13:02:51Z",
+      "side": 1,
+      "message": "given where this method is used:\nhttps://cs.android.com/android/platform/superproject/+/master:frameworks/base/packages/SettingsLib/src/com/android/settingslib/media/LocalMediaManager.java;l\u003d529?q\u003dbuildDisconnectedBluetoothDevice\n\nIt seems the goal is to identify devices used for media: isMediaDevice() ?",
+      "parentUuid": "377da08a_d3ccc4ba",
+      "range": {
+        "startLine": 563,
+        "startChar": 24,
+        "endLine": 563,
+        "endChar": 48
+      },
+      "revId": "2fe9c47d5a942828d7345c62e9fe41e93d184cce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
