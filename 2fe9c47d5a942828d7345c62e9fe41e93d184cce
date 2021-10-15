@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05917dc4_535b6897",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/media/LocalMediaManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2021-10-15T12:28:35Z",
+      "side": 1,
+      "message": "should we change the name of this method if it now include LE?",
+      "range": {
+        "startLine": 563,
+        "startChar": 24,
+        "endLine": 563,
+        "endChar": 48
+      },
+      "revId": "2fe9c47d5a942828d7345c62e9fe41e93d184cce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
