@@ -22,6 +22,30 @@
       },
       "revId": "2fe9c47d5a942828d7345c62e9fe41e93d184cce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "377da08a_d3ccc4ba",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/media/LocalMediaManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1085519
+      },
+      "writtenOn": "2021-10-15T12:55:59Z",
+      "side": 1,
+      "message": "isBluetoothAudioDevice() or isA2dpOrHearingAidOrLeAudioDevice() ?",
+      "parentUuid": "05917dc4_535b6897",
+      "range": {
+        "startLine": 563,
+        "startChar": 24,
+        "endLine": 563,
+        "endChar": 48
+      },
+      "revId": "2fe9c47d5a942828d7345c62e9fe41e93d184cce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
