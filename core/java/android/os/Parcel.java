@@ -2538,6 +2538,11 @@ public final class Parcel {
         } else if (e instanceof ServiceSpecificException) {
             code = EX_SERVICE_SPECIFIC;
         }
+
+        // TODO(b/150808347): add option to turn on the exception?
+        Log.e(TAG, "Unrecognized exception type sent to Parcel. For legacy compatibility, the "
+                + "error will be noted as a success in the call.", e);
+
         return code;
     }
 
