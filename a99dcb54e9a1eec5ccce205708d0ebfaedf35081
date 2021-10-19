@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d25dec8b_228249c3",
+        "filename": "media/java/android/media/AudioManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3285,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2021-10-19T08:10:31Z",
+      "side": 1,
+      "message": "maybe setBluetoothHeadsetProperties",
+      "range": {
+        "startLine": 3285,
+        "startChar": 16,
+        "endLine": 3285,
+        "endChar": 36
+      },
+      "revId": "a99dcb54e9a1eec5ccce205708d0ebfaedf35081",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
