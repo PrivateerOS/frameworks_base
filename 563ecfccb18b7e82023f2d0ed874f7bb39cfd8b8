@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f956f11_3727c449",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2021-10-19T16:02:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "44be2ba0_4585b36f",
+      "revId": "563ecfccb18b7e82023f2d0ed874f7bb39cfd8b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9993698a_59f4a5a1",
@@ -31,6 +49,30 @@
       "writtenOn": "2021-10-19T15:19:40Z",
       "side": 1,
       "message": "Switched to \"postsubmit\" temporarily at lorenzo@\u0027s request (via chat).\n\nComments from http://ag/16004865:\n\n\u003e This means that for any change anywhere in f/b/core/android/net, all of \n\u003e FrameworksCoreTests will be run. If there are any flaky tests in that suite, then \n\u003e that will block presubmit.\n\n... but only if they are annotated with @Presubmit...? That\u0027s the intention, as expressed by the filters defined. Am I missing something?\n\n\u003e I think our team would rather not have this. None (or almost none) of our tests \n\u003e are elsewhere, so running FrameworksCoreTests on changes in our code will \n\u003e increase presubmit flake rate without any significant improvement in test \n\u003e coverage.\n\nAs above.\n\n\u003e Perhaps you could define a new FrameworksSntpTests, and/or put the TEST_MAPPING \n\u003e file only in the sntp subdirectory?\n\nThat seems like a lot of overhead for 3 test classes.\n\nIf it was in the sntp subdir, then that wouldn\u0027t include SntpClientTest. The others are basic unit tests and should be solid. SntpClientTest is the most likely to show real issues (but also most likely to flake, IMO).\n\nBecause of previous changes OWNERS should make it clear where to direct those flakes to. i.e. me.",
+      "range": {
+        "startLine": 20,
+        "startChar": 3,
+        "endLine": 20,
+        "endChar": 13
+      },
+      "revId": "563ecfccb18b7e82023f2d0ed874f7bb39cfd8b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d3f5b1a_94eb46a1",
+        "filename": "core/java/android/net/TEST_MAPPING",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2021-10-19T16:02:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9993698a_59f4a5a1",
       "range": {
         "startLine": 20,
         "startChar": 3,
