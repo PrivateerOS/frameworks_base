@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1817e8ac_ac990ce2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2021-10-20T09:29:49Z",
+      "side": 1,
+      "message": "The build break is caused by NetworkManagementService.java, is the change in NetworkManagementService.java relevant to this commit?\nMaybe it\u0027s a mistake?",
+      "revId": "f4ba7d9ea526a106bc8c78f0010e65a07332e2fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
