@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "41942654_70f8ccb2",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-10-22T05:46:51Z",
+      "side": 1,
+      "message": "why not just save scan info before the call? you can remove it if it fails below",
+      "range": {
+        "startLine": 254,
+        "startChar": 29,
+        "endLine": 254,
+        "endChar": 38
+      },
+      "revId": "1fe18a79d5c8e7e7138465fb086df4417e84f69f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
