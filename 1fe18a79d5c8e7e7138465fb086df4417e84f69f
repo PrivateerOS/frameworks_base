@@ -22,6 +22,30 @@
       },
       "revId": "1fe18a79d5c8e7e7138465fb086df4417e84f69f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3abba523_ff1d56ea",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-10-25T17:47:40Z",
+      "side": 1,
+      "message": "? The ID is the map key. We can\u0027t store the data in a map without it, so this has to return with that key before it can be saved. Moreover, no callbacks can \"find\" this without the id, so it wouldn\u0027t really help us to save it without the id. At best, it would avoid the crash and introduce a leak.",
+      "parentUuid": "41942654_70f8ccb2",
+      "range": {
+        "startLine": 254,
+        "startChar": 29,
+        "endLine": 254,
+        "endChar": 38
+      },
+      "revId": "1fe18a79d5c8e7e7138465fb086df4417e84f69f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
