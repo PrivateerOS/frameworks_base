@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ac0231e_c34fca17",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1292828
+      },
+      "writtenOn": "2021-10-26T08:34:00Z",
+      "side": 1,
+      "message": "Add James to be Code Owners review",
+      "revId": "33628209fa05374de67c418f6b9dd444acd1131d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "483056ff_a290e65b",
