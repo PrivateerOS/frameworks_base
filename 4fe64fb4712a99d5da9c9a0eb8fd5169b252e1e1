@@ -16,6 +16,40 @@
       "message": "Please provide your feedback",
       "revId": "4fe64fb4712a99d5da9c9a0eb8fd5169b252e1e1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6628de1_1aaa5c04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-10-26T12:20:53Z",
+      "side": 1,
+      "message": "Android.bp lgtm",
+      "revId": "4fe64fb4712a99d5da9c9a0eb8fd5169b252e1e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14a2611c_c54675a9",
+        "filename": "omapi/aidl/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-10-26T12:20:53Z",
+      "side": 1,
+      "message": "OOI - why are you using module_current here? OTA-updated platform components usually have no reason to compile against the SDK (but there\u0027s no problem with doing that if you want to use stable interfaces for future updatability plans or something like that).",
+      "revId": "4fe64fb4712a99d5da9c9a0eb8fd5169b252e1e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
