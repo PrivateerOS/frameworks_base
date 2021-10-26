@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "483056ff_a290e65b",
+        "filename": "services/usb/java/com/android/server/usb/UsbDeviceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 776,
+      "author": {
+        "id": 1085403
+      },
+      "writtenOn": "2021-10-26T04:25:39Z",
+      "side": 1,
+      "message": "\u003cnit\u003e can inline like the above putExtra calls",
+      "range": {
+        "startLine": 776,
+        "startChar": 19,
+        "endLine": 776,
+        "endChar": 27
+      },
+      "revId": "33628209fa05374de67c418f6b9dd444acd1131d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
