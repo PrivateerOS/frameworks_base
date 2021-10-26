@@ -39,6 +39,30 @@
       },
       "revId": "3cb1c8727882f793e3ad4f7b4c92c4fc540c1cd0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "087fb1c1_663f1fd6",
+        "filename": "media/java/android/media/AudioManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3260,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-10-26T12:49:31Z",
+      "side": 1,
+      "message": "I didn\u0027t knew it was mandatory now !\n\nI think @SystemApi(client\u003dClient.MODULE_LIBRARIES) should be ok. This is what we did in other locations.\n\nAre you ok with that ?",
+      "parentUuid": "884091c0_df98e74c",
+      "range": {
+        "startLine": 3260,
+        "startChar": 4,
+        "endLine": 3260,
+        "endChar": 14
+      },
+      "revId": "3cb1c8727882f793e3ad4f7b4c92c4fc540c1cd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
