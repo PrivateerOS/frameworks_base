@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9072c622_2721a641",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1330244
+      },
+      "writtenOn": "2021-10-27T01:23:55Z",
+      "side": 1,
+      "message": "Looks like it will meet conflicts while auto-merging from AOSP to internal git.\nYou may need to submit to internal git first. (And maybe just internal git is enough, as this is intended for Android T)\nIf you do want to submit to AOSP, then you should cherry pick to AOSP after internal git merged, and add \"Merged-In\" tag on your AOSP patch.\nYou can refer to below instruction for details.\ngo/automerger-presubmit-faq#manually-merge-your-change",
+      "revId": "f3ddab4b0697257047e6c43da752f367fc823a21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
