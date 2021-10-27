@@ -155,9 +155,8 @@ public final class AvailableNetworkInfo implements Parcelable {
      * AccessNetworkConstants.AccessNetworkType.NGRAN} with bands 48 and 71 on each will be assumed
      * by Opportunistic network service.
      * @return the access network type associated with the available network.
-     * @hide
      */
-    public List<RadioAccessSpecifier>  getRadioAccessSpecifiers() {
+    public List<RadioAccessSpecifier> @NonNull getRadioAccessSpecifiers() {
         return (List<RadioAccessSpecifier>) mRadioAccessSpecifiers.clone();
     }
 
@@ -192,8 +191,7 @@ public final class AvailableNetworkInfo implements Parcelable {
                 new ArrayList<RadioAccessSpecifier>());
     }
 
-    /** @hide */
-    private AvailableNetworkInfo(int subId, int priority, @NonNull List<String> mccMncs,
+    public AvailableNetworkInfo(int subId, int priority, @NonNull List<String> mccMncs,
             @NonNull List<Integer> bands, @NonNull List<RadioAccessSpecifier>
             radioAccessSpecifiers) {
         mSubId = subId;
@@ -266,8 +264,6 @@ public final class AvailableNetworkInfo implements Parcelable {
      *     .setPriority(AvailableNetworkInfo.PRIORITY_MED)
      *     .build();
      * </code></pre>
-     *
-     * @hide
      */
     public static final class Builder {
         private int mSubId = Integer.MIN_VALUE;
