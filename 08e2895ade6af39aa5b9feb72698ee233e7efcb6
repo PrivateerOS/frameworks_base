@@ -51,6 +51,23 @@
       "message": "Hm, I\u0027m probably not the best person to help review this.",
       "revId": "08e2895ade6af39aa5b9feb72698ee233e7efcb6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "801304a7_32880e85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-10-27T20:33:09Z",
+      "side": 1,
+      "message": "Do we really need this? This can\u0027t be used in recovery. So, adding it for code simplicity only, right?",
+      "revId": "08e2895ade6af39aa5b9feb72698ee233e7efcb6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
