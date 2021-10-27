@@ -50,6 +50,24 @@
       "message": "OOI - why are you using module_current here? OTA-updated platform components usually have no reason to compile against the SDK (but there\u0027s no problem with doing that if you want to use stable interfaces for future updatability plans or something like that).",
       "revId": "4fe64fb4712a99d5da9c9a0eb8fd5169b252e1e1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6fe1ebb2_f861a8d4",
+        "filename": "omapi/aidl/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2021-10-27T15:58:42Z",
+      "side": 1,
+      "message": "Yes, stable interfaces will be used for future updatability.",
+      "parentUuid": "14a2611c_c54675a9",
+      "revId": "4fe64fb4712a99d5da9c9a0eb8fd5169b252e1e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
