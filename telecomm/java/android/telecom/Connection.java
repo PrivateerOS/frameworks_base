@@ -428,8 +428,13 @@ public abstract class Connection extends Conferenceable {
 
     public static final int CAPABILITY_REMOTE_PARTY_SUPPORTS_RTT = 0x20000000;
 
+    /**
+     * Indicates whether the connection is able to push to one of the available {@link CallEndpoint}
+     */
+    public static final int CAPABILITY_CAN_PUSH_CALL = 0x40000000;
+
     //**********************************************************************************************
-    // Next CAPABILITY value: 0x40000000
+    // Next CAPABILITY value: 0x80000000
     //**********************************************************************************************
 
     /**
@@ -571,7 +576,7 @@ public abstract class Connection extends Conferenceable {
     public static final int PROPERTY_TETHERED_CALL = 1 << 14;
 
     //**********************************************************************************************
-    // Next PROPERTY value: 1<<14
+    // Next PROPERTY value: 1<<15
     //**********************************************************************************************
 
     /**
@@ -3339,6 +3344,28 @@ public abstract class Connection extends Conferenceable {
      * For more information on external calls, see {@link Connection#PROPERTY_IS_EXTERNAL_CALL}.
      */
     public void onPullExternalCall() {}
+
+    /**
+     * Notifies this Connection of a request to push this call to the {@link CallEndpoint}.
+     * <p>
+     * For a {@link Connection} to be pushed, {@link Connection#CAPABILITY_CAN_PUSH_CALL} bits must
+     * be set.
+     *
+     * @param endpoint The call endpoint to which the call will be pushed.
+     */
+    public void onPushCall(@NonNull CallEndpoint endpoint) {}
+
+    /**
+     * Notifies this Connection of a request to answer this call on {@link CallEndpoint}.
+     * <p>
+     * For a {@link Connection} to answered, {@link Connection#CAPABILITY_CAN_PUSH_CALL} bits must
+     * be set.
+     *
+     * @param endpoint The call endpoint on which to answer the call.
+     * @param videoState The video state in which to answer the call.
+     */
+    public void onAnswerCall(@NonNull CallEndpoint endpoint,
+            @VideoProfile.VideoState int videoState) {}
 
     /**
      * Notifies this Connection of a {@link Call} event initiated from an {@link InCallService}.

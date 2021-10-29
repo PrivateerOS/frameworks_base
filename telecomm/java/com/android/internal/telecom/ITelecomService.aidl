@@ -18,6 +18,7 @@ package com.android.internal.telecom;
 
 import android.content.ComponentName;
 import android.content.Intent;
+import android.telecom.CallEndpoint;
 import android.telecom.TelecomAnalytics;
 import android.telecom.PhoneAccountHandle;
 import android.net.Uri;
@@ -364,4 +365,19 @@ interface ITelecomService {
      * @see TelecomServiceImpl#setTestCallDiagnosticService
      */
     void setTestCallDiagnosticService(in String packageName);
+
+    /**
+     * @see TelecomServiceImpl#registerCallEndpoints(in List<CallEndpoint>);
+     */
+    void registerCallEndpoints(in List<CallEndpoint> endpoints);
+
+    /**
+     * @see TelecomServiceImpl#unregisterCallEndpoints(in List<CallEndpoint>);
+     */
+    void unregisterCallEndpoints(in List<CallEndpoint> endpoints);
+
+    /**
+     * @see TelecomServiceImpl#getCallEndpoints();
+     */
+    List<CallEndpoint> getCallEndpoints();
 }
