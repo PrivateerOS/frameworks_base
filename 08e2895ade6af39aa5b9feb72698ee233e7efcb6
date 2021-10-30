@@ -68,6 +68,24 @@
       "message": "Do we really need this? This can\u0027t be used in recovery. So, adding it for code simplicity only, right?",
       "revId": "08e2895ade6af39aa5b9feb72698ee233e7efcb6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9864d2ab_eba75077",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-10-30T05:42:48Z",
+      "side": 1,
+      "message": "Ah you are right, these are for RpcSession stuff.\n\nI\u0027ll revert and also drop the RPC stuff from recovery binder, maybe?",
+      "parentUuid": "801304a7_32880e85",
+      "revId": "08e2895ade6af39aa5b9feb72698ee233e7efcb6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
