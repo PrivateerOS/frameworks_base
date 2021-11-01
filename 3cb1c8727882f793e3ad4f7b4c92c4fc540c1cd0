@@ -63,6 +63,30 @@
       },
       "revId": "3cb1c8727882f793e3ad4f7b4c92c4fc540c1cd0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9258f8d8_acf267e0",
+        "filename": "media/java/android/media/AudioManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3260,
+      "author": {
+        "id": 1002682
+      },
+      "writtenOn": "2021-11-01T16:42:22Z",
+      "side": 1,
+      "message": "After checking with API council, two things to do:\n1/ use @SystemApi(client\u003dClient.MODULE_LIBRARIES)\n2/ create a new permission that only the BT module will hold, and we\u0027ll declare it on the new APIs defined here, and enforce them in AudioService and AudioFlinger.",
+      "parentUuid": "087fb1c1_663f1fd6",
+      "range": {
+        "startLine": 3260,
+        "startChar": 4,
+        "endLine": 3260,
+        "endChar": 14
+      },
+      "revId": "3cb1c8727882f793e3ad4f7b4c92c4fc540c1cd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
