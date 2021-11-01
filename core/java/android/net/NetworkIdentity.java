@@ -17,6 +17,7 @@
 package android.net;
 
 import static android.net.ConnectivityManager.TYPE_WIFI;
+import static android.telephony.SubscriptionManager.INVALID_SUBSCRIPTION_ID;
 
 import android.annotation.Nullable;
 import android.content.Context;
@@ -24,12 +25,16 @@ import android.net.wifi.WifiInfo;
 import android.net.wifi.WifiManager;
 import android.service.NetworkIdentityProto;
 import android.telephony.Annotation.NetworkType;
+import android.telephony.SubscriptionInfo;
+import android.telephony.SubscriptionManager;
+import android.telephony.TelephonyManager;
 import android.util.proto.ProtoOutputStream;
 
 import com.android.net.module.util.NetworkCapabilitiesUtils;
 import com.android.net.module.util.NetworkIdentityUtils;
 
 import java.util.ArrayList;
+import java.util.List;
 import java.util.Objects;
 
 /**
@@ -61,6 +66,7 @@ public class NetworkIdentity implements Comparable<NetworkIdentity> {
 
     final int mType;
     final int mSubType;
+    final int mSubId;
     final String mSubscriberId;
     final String mNetworkId;
     final boolean mRoaming;
@@ -70,7 +76,7 @@ public class NetworkIdentity implements Comparable<NetworkIdentity> {
 
     public NetworkIdentity(
             int type, int subType, String subscriberId, String networkId, boolean roaming,
-            boolean metered, boolean defaultNetwork, int oemManaged) {
+            boolean metered, boolean defaultNetwork, int oemManaged, int subId) {
         mType = type;
         mSubType = subType;
         mSubscriberId = subscriberId;
@@ -79,12 +85,13 @@ public class NetworkIdentity implements Comparable<NetworkIdentity> {
         mMetered = metered;
         mDefaultNetwork = defaultNetwork;
         mOemManaged = oemManaged;
+        mSubId = subId;
     }
 
     @Override
     public int hashCode() {
         return Objects.hash(mType, mSubType, mSubscriberId, mNetworkId, mRoaming, mMetered,
-                mDefaultNetwork, mOemManaged);
+                mDefaultNetwork, mOemManaged, mSubId);
     }
 
     @Override
@@ -96,7 +103,8 @@ public class NetworkIdentity implements Comparable<NetworkIdentity> {
                     && Objects.equals(mNetworkId, ident.mNetworkId)
                     && mMetered == ident.mMetered
                     && mDefaultNetwork == ident.mDefaultNetwork
-                    && mOemManaged == ident.mOemManaged;
+                    && mOemManaged == ident.mOemManaged
+                    && mSubId == ident.mSubId;
         }
         return false;
     }
@@ -170,6 +178,7 @@ public class NetworkIdentity implements Comparable<NetworkIdentity> {
         proto.write(NetworkIdentityProto.METERED, mMetered);
         proto.write(NetworkIdentityProto.DEFAULT_NETWORK, mDefaultNetwork);
         proto.write(NetworkIdentityProto.OEM_MANAGED_NETWORK, mOemManaged);
+        proto.write(NetworkIdentityProto.SUB_ID, mSubId);
 
         proto.end(start);
     }
@@ -206,17 +215,40 @@ public class NetworkIdentity implements Comparable<NetworkIdentity> {
         return mOemManaged;
     }
 
+    public int getSubId() {
+        return mSubId;
+    }
+
+    /**
+     * Return the subId from given IMSI.
+     */
+    public static int getSubId(Context context, String subscriberId) {
+        SubscriptionManager sm = context.getSystemService(SubscriptionManager.class);
+        List<SubscriptionInfo> subInfos = sm.getAllSubscriptionInfoList();
+        TelephonyManager tm =
+                (TelephonyManager) context.getSystemService(context.TELEPHONY_SERVICE);
+        if (subInfos != null) {
+            for (SubscriptionInfo subInfo : subInfos) {
+                int subId = subInfo.getSubscriptionId();
+                String imsi = tm.createForSubscriptionId(subId).getSubscriberId();
+                if (imsi.compareTo(subscriberId) == 0) return subId;
+            }
+        }
+        return INVALID_SUBSCRIPTION_ID;
+    }
+
     /**
      * Build a {@link NetworkIdentity} from the given {@link NetworkStateSnapshot} and
      * {@code subType}, assuming that any mobile networks are using the current IMSI.
      * The subType if applicable, should be set as one of the TelephonyManager.NETWORK_TYPE_*
-     * constants, or {@link android.telephony.TelephonyManager#NETWORK_TYPE_UNKNOWN} if not.
+     * constants, or {@link android.telephony.TelephonyManagerNETWORK_TYPE_UNKNOWN} if not.
      */
     public static NetworkIdentity buildNetworkIdentity(Context context,
             NetworkStateSnapshot snapshot, boolean defaultNetwork, @NetworkType int subType) {
         final int legacyType = snapshot.getLegacyType();
 
         final String subscriberId = snapshot.getSubscriberId();
+        final int subId = getSubId(context, subscriberId);
         String networkId = null;
         boolean roaming = !snapshot.getNetworkCapabilities().hasCapability(
                 NetworkCapabilities.NET_CAPABILITY_NOT_ROAMING);
@@ -235,7 +267,7 @@ public class NetworkIdentity implements Comparable<NetworkIdentity> {
         }
 
         return new NetworkIdentity(legacyType, subType, subscriberId, networkId, roaming, metered,
-                defaultNetwork, oemManaged);
+                defaultNetwork, oemManaged, subId);
     }
 
     /**
@@ -278,6 +310,10 @@ public class NetworkIdentity implements Comparable<NetworkIdentity> {
         }
         if (res == 0) {
             res = Integer.compare(mOemManaged, another.mOemManaged);
+        }
+
+        if (res == 0) {
+            res = Integer.compare(mSubId, another.mSubId);
         }
         return res;
     }
