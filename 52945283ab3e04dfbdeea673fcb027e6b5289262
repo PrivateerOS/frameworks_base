@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000016774278",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1873973?revision\u003d4",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "bede4aa3_3daf4418",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-11-01T18:53:27Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 153,
+        "startChar": 84,
+        "endLine": 153,
+        "endChar": 85
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
