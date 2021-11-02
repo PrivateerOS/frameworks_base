@@ -87,6 +87,30 @@
       },
       "revId": "3cb1c8727882f793e3ad4f7b4c92c4fc540c1cd0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fda444c9_b2918e2d",
+        "filename": "media/java/android/media/AudioManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3260,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-11-02T16:03:34Z",
+      "side": 1,
+      "message": "Done for this file.\nI added `BLUETOOTH_STACK` as required permission.\n\nI let you enforce them in the service",
+      "parentUuid": "9258f8d8_acf267e0",
+      "range": {
+        "startLine": 3260,
+        "startChar": 4,
+        "endLine": 3260,
+        "endChar": 14
+      },
+      "revId": "3cb1c8727882f793e3ad4f7b4c92c4fc540c1cd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
