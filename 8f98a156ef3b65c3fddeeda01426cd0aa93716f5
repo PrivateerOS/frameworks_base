@@ -16,6 +16,24 @@
       "message": "Looks like the problem was that https://android-review.googlesource.com/c/platform/frameworks/native/+/1878016 is not merged in the broken build.",
       "revId": "8f98a156ef3b65c3fddeeda01426cd0aa93716f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f50149f5_4a717f0d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-11-02T20:27:03Z",
+      "side": 1,
+      "message": "Unresolving for better visibility",
+      "parentUuid": "a8d4a25a_d2959283",
+      "revId": "8f98a156ef3b65c3fddeeda01426cd0aa93716f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
