@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5b5ba64_954b6ee8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2021-11-03T14:52:41Z",
+      "side": 1,
+      "message": "I see this already landed internally as ag/Ib69577745c26595ed3964a4341086138dd5d34b0. Looks like this is exactly the same. LGTM",
+      "revId": "ab73aec1e484af56867268315d06db9c9052b40f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
