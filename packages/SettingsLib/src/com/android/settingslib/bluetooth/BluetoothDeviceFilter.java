@@ -16,6 +16,7 @@
 
 package com.android.settingslib.bluetooth;
 
+import android.annotation.SuppressLint;
 import android.bluetooth.BluetoothClass;
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothUuid;
@@ -109,6 +110,7 @@ public final class BluetoothDeviceFilter {
     /** Filter that matches devices that support AUDIO profiles. */
     private static final class AudioFilter extends ClassUuidFilter {
         @Override
+        @SuppressLint("NewApi")
         boolean matches(ParcelUuid[] uuids, BluetoothClass btClass) {
             if (uuids != null) {
                 if (BluetoothUuid.containsAnyUuid(uuids, A2dpProfile.SINK_UUIDS)) {
@@ -130,6 +132,7 @@ public final class BluetoothDeviceFilter {
     /** Filter that matches devices that support Object Transfer. */
     private static final class TransferFilter extends ClassUuidFilter {
         @Override
+        @SuppressLint("NewApi")
         boolean matches(ParcelUuid[] uuids, BluetoothClass btClass) {
             if (uuids != null) {
                 if (ArrayUtils.contains(uuids, BluetoothUuid.OBEX_OBJECT_PUSH)) {
@@ -144,6 +147,7 @@ public final class BluetoothDeviceFilter {
     /** Filter that matches devices that support PAN User (PANU) profile. */
     private static final class PanuFilter extends ClassUuidFilter {
         @Override
+        @SuppressLint("NewApi")
         boolean matches(ParcelUuid[] uuids, BluetoothClass btClass) {
             if (uuids != null) {
                 if (ArrayUtils.contains(uuids, BluetoothUuid.PANU)) {
@@ -158,6 +162,7 @@ public final class BluetoothDeviceFilter {
     /** Filter that matches devices that support NAP profile. */
     private static final class NapFilter extends ClassUuidFilter {
         @Override
+        @SuppressLint("NewApi")
         boolean matches(ParcelUuid[] uuids, BluetoothClass btClass) {
             if (uuids != null) {
                 if (ArrayUtils.contains(uuids, BluetoothUuid.NAP)) {

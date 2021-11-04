@@ -2,6 +2,7 @@ package com.android.settingslib.bluetooth;
 
 import static com.android.settingslib.widget.AdaptiveOutlineDrawable.ICON_TYPE_ADVANCED;
 
+import android.annotation.SuppressLint;
 import android.bluetooth.BluetoothClass;
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothProfile;
@@ -70,6 +71,10 @@ public class BluetoothUtils {
         void onShowError(Context context, String name, int messageResId);
     }
 
+    /**
+     * Get Bluetooth class-of-device Drawable with description
+     */
+    @SuppressLint("NewApi")
     public static Pair<Drawable, String> getBtClassDrawableWithDescription(Context context,
             CachedBluetoothDevice cachedDevice) {
         BluetoothClass btClass = cachedDevice.getBtClass();
