@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef8ecf96_7e9dcbf6",
+        "filename": "core/java/android/nfc/cardemulation/NfcFCardEmulation.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2021-11-04T06:37:44Z",
+      "side": 1,
+      "message": "I can\u0027t find any useage in codesearch.",
+      "range": {
+        "startLine": 403,
+        "startChar": 33,
+        "endLine": 403,
+        "endChar": 48
+      },
+      "revId": "0ab03c2275259ceb98b5e7d06119daea0e5f8292",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
