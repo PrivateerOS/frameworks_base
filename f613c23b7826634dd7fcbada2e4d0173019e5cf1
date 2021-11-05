@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "24581aa7_b2eaf087",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-11-05T06:22:10Z",
+      "side": 1,
+      "message": "Yes but in later CLs.\nFor now they are still accessible.",
+      "parentUuid": "8ce4374b_8c59de62",
+      "revId": "f613c23b7826634dd7fcbada2e4d0173019e5cf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "db0393cb_74e13deb",
@@ -31,6 +49,30 @@
       "writtenOn": "2021-11-03T13:11:18Z",
       "side": 1,
       "message": "These classes will be moved to module so I think these are not visible to NetworkPolicy. Do you have plan about how to address this? The same question for those methods in NetworkTemplate which are used in this class.",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 73
+      },
+      "revId": "f613c23b7826634dd7fcbada2e4d0173019e5cf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5c58646_eecae314",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-11-05T06:22:10Z",
+      "side": 1,
+      "message": "NetworkStats constants are already exposed I think.\nhttps://osscs.corp.google.com/android/platform/superproject/+/master:frameworks/base/core/java/android/net/NetworkStats.java;l\u003d142?q\u003dNetworkStats\u0026ss\u003dandroid\nFor NetworkTemplate part, yes expose the interfaces that used by NPMS.",
+      "parentUuid": "db0393cb_74e13deb",
       "range": {
         "startLine": 19,
         "startChar": 0,
