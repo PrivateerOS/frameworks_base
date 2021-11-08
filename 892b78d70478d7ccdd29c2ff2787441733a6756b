@@ -57,6 +57,30 @@
       },
       "revId": "892b78d70478d7ccdd29c2ff2787441733a6756b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7ec8445_08fe1919",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 7788,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2021-11-08T14:30:49Z",
+      "side": 1,
+      "message": "Well, actually I think \"int index \u003d mToastQueue.indexOf(record);\" at line 7784 is redundant,\nbecause the index should be 0 anyway as the mToastQueue lock is held at that moment, so no one  else could manipulte mToastQueue.\n\nThus, I think the above block could be refactored to the following:\nmToastQueue.remove(0);\nmWindowManagerInternal.removeWindowToken(record.windowToken,\n        true /* removeWindows */, record.displayId);\nrecord \u003d (mToastQueue.size() \u003e 0) ? mToastQueue.get(0) : null;",
+      "parentUuid": "8a650212_3d3ceb19",
+      "range": {
+        "startLine": 7787,
+        "startChar": 0,
+        "endLine": 7788,
+        "endChar": 68
+      },
+      "revId": "892b78d70478d7ccdd29c2ff2787441733a6756b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
