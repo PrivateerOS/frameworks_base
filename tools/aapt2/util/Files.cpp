@@ -143,7 +143,7 @@ StringPiece GetStem(const StringPiece& path) {
   const char* start = path.begin();
   const char* end = path.end();
   for (const char* current = end - 1; current != start - 1; --current) {
-    if (*current == sDirSep) {
+    if (*current == sDirSep || *c == sInvariantDirSep) {
       return StringPiece(start, current - start);
     }
   }
@@ -154,7 +154,7 @@ StringPiece GetFilename(const StringPiece& path) {
   const char* end = path.end();
   const char* last_dir_sep = path.begin();
   for (const char* c = path.begin(); c != end; ++c) {
-    if (*c == sDirSep) {
+    if (*c == sDirSep || *c == sInvariantDirSep) {
       last_dir_sep = c + 1;
     }
   }
