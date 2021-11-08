@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "26be9a39_261c0f35",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5374,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-11-08T23:55:51Z",
+      "side": 1,
+      "message": "nits: Why a new line? I feel it can fit in one line :-)",
+      "revId": "3f74c5913279b2d08e2d49408b6d3532ea3e3ee6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "da47e30a_630904eb",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1080,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-11-08T23:55:51Z",
+      "side": 1,
+      "message": "Not introduce by your change, but it seems we should remove this two line?",
+      "range": {
+        "startLine": 1079,
+        "startChar": 0,
+        "endLine": 1080,
+        "endChar": 6
+      },
+      "revId": "3f74c5913279b2d08e2d49408b6d3532ea3e3ee6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a94ca8f_422563ab",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1091,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-11-08T23:55:51Z",
+      "side": 1,
+      "message": "Again, it feels it can fit into one line. Did you set line length limit to 80 only? :-)",
+      "revId": "3f74c5913279b2d08e2d49408b6d3532ea3e3ee6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
