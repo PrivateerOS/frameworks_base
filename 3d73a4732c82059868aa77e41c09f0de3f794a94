@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8900f28_deb67b74",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2972,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2021-11-08T21:45:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3c5617e_c292a65e",
+      "range": {
+        "startLine": 2972,
+        "startChar": 18,
+        "endLine": 2972,
+        "endChar": 47
+      },
+      "revId": "3d73a4732c82059868aa77e41c09f0de3f794a94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9c238317_c38f23f7",
@@ -54,6 +78,30 @@
       "writtenOn": "2021-11-08T16:58:08Z",
       "side": 1,
       "message": "Use /** . */ so the link works",
+      "range": {
+        "startLine": 4369,
+        "startChar": 7,
+        "endLine": 4370,
+        "endChar": 32
+      },
+      "revId": "3d73a4732c82059868aa77e41c09f0de3f794a94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "83e8e15e_851bc5eb",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4370,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2021-11-08T21:45:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c238317_c38f23f7",
       "range": {
         "startLine": 4369,
         "startChar": 7,
