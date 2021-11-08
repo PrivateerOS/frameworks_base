@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2bbf35cf_5678183f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2021-11-08T10:50:05Z",
+      "side": 1,
+      "message": "Thanks. Can you add tests for this too?\n\n(I wonder if we could only add the token when showing instead of doing it when enqueuing and then having to take care of it here, but meh)",
+      "revId": "892b78d70478d7ccdd29c2ff2787441733a6756b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
