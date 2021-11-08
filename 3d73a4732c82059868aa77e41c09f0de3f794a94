@@ -16,6 +16,52 @@
       "message": "Resolved the comments.",
       "revId": "3d73a4732c82059868aa77e41c09f0de3f794a94",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3c5617e_c292a65e",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2972,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2021-11-08T16:58:08Z",
+      "side": 1,
+      "message": "I don\u0027t think this does what you want, eg:\n\n  HashMap\u003cParentK, ParentV\u003e a \u003d ...\n  HashMap\u003c? super K, ? super V\u003e b \u003d ...\n  b \u003d a; // allowed\n  a \u003d b; // doesn\u0027t compile\n\nThis is because a is a subtype of b, but not the opposite. So, the caller wouldn\u0027t be able to do things like:\n\n  HashMap\u003cCharSequence, Intent\u003e map \u003d p.readHashMap(null, String.class, SubIntent.class);\n\nBecause HashMap\u003c? super String, ? super SubIntent\u003e is *not* a subtype of HashMap\u003cCharSequence, Intent\u003e, rather, the opposite.\n\nI think you want this:\n\n  public \u003cK, V\u003e HashMap\u003cK, V\u003e readHashMap(.., Class\u003c? extends K\u003e, Class\u003c? extends V\u003e)",
+      "range": {
+        "startLine": 2972,
+        "startChar": 18,
+        "endLine": 2972,
+        "endChar": 47
+      },
+      "revId": "3d73a4732c82059868aa77e41c09f0de3f794a94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c238317_c38f23f7",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4370,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2021-11-08T16:58:08Z",
+      "side": 1,
+      "message": "Use /** . */ so the link works",
+      "range": {
+        "startLine": 4369,
+        "startChar": 7,
+        "endLine": 4370,
+        "endChar": 32
+      },
+      "revId": "3d73a4732c82059868aa77e41c09f0de3f794a94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
