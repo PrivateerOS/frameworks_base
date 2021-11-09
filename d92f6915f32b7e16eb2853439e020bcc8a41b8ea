@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70acb65a_5acba95b",
+        "filename": "tools/aapt2/util/Files.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2021-11-09T18:14:45Z",
+      "side": 1,
+      "message": "this is used in many other functions here, are you sure this is the only one that matters?",
+      "range": {
+        "startLine": 157,
+        "startChar": 14,
+        "endLine": 157,
+        "endChar": 21
+      },
+      "revId": "d92f6915f32b7e16eb2853439e020bcc8a41b8ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
