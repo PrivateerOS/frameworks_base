@@ -46,6 +46,30 @@
       },
       "revId": "d92f6915f32b7e16eb2853439e020bcc8a41b8ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97fdd4fa_3027a64c",
+        "filename": "tools/aapt2/util/Files.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1582647
+      },
+      "writtenOn": "2021-11-10T12:00:56Z",
+      "side": 1,
+      "message": "Note: I reverted the GetStem change, as it caused some tests to break and isn\u0027t necessary to support relative resource paths in AAPT.",
+      "parentUuid": "326c8483_6c0e1e7a",
+      "range": {
+        "startLine": 157,
+        "startChar": 14,
+        "endLine": 157,
+        "endChar": 21
+      },
+      "revId": "d92f6915f32b7e16eb2853439e020bcc8a41b8ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
