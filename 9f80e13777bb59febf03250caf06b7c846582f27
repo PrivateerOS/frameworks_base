@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2a63b25_4b874a66",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2021-11-10T01:37:22Z",
+      "side": 1,
+      "message": "Thanks, I will resolve these together after other folks reviewed it 😊",
+      "revId": "9f80e13777bb59febf03250caf06b7c846582f27",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "457ba102_47265782",
@@ -14,6 +31,30 @@
       "writtenOn": "2021-11-09T16:53:11Z",
       "side": 1,
       "message": "Nit: Space between comment and null",
+      "range": {
+        "startLine": 2900,
+        "startChar": 43,
+        "endLine": 2900,
+        "endChar": 83
+      },
+      "revId": "9f80e13777bb59febf03250caf06b7c846582f27",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7b281dc_1138a25c",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2900,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2021-11-10T01:37:22Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "457ba102_47265782",
       "range": {
         "startLine": 2900,
         "startChar": 43,
@@ -47,6 +88,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "127ff270_8b8ae73a",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2959,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2021-11-10T01:37:22Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8277d43d_ccf7c652",
+      "range": {
+        "startLine": 2959,
+        "startChar": 38,
+        "endLine": 2959,
+        "endChar": 78
+      },
+      "revId": "9f80e13777bb59febf03250caf06b7c846582f27",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aef0352e_27d87dfd",
@@ -60,6 +125,30 @@
       "writtenOn": "2021-11-09T16:53:11Z",
       "side": 1,
       "message": "Nit: map",
+      "range": {
+        "startLine": 2980,
+        "startChar": 22,
+        "endLine": 2980,
+        "endChar": 23
+      },
+      "revId": "9f80e13777bb59febf03250caf06b7c846582f27",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e18c448_e3f2944e",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2980,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2021-11-10T01:37:22Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "aef0352e_27d87dfd",
       "range": {
         "startLine": 2980,
         "startChar": 22,
