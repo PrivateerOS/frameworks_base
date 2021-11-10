@@ -33,6 +33,24 @@
       "message": "I am not sure what is happening here ... I submitted this exact CL on Oct 1st, and AFAICT, it has merged in master. The CL was http://ag/15951444",
       "revId": "95b780175804257a4f0cb9f2574490c02d3b3011",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44bd3c2e_748e3b7a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1092759
+      },
+      "writtenOn": "2021-11-10T09:38:53Z",
+      "side": 1,
+      "message": "Maybe I have no permission to visit your CL.\n\nAnd I still cann\u0027t see any changes of AppWidgetHostView in master branch.\nhttps://cs.android.com/android/platform/superproject/+/master:frameworks/base/core/java/android/appwidget/AppWidgetHostView.java;l\u003d554?q\u003dAppWidgetHostView.java\u0026ss\u003dandroid%2Fplatform%2Fsuperproject\n\nBut in android r release, it\u0027s exist and works well. \nhttps://cs.android.com/android/platform/superproject/+/android-11.0.0_r48:frameworks/base/core/java/android/appwidget/AppWidgetHostView.java;l\u003d424\n\nSo can you explain why to delete this code?",
+      "parentUuid": "b988e463_24f8a500",
+      "revId": "95b780175804257a4f0cb9f2574490c02d3b3011",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
