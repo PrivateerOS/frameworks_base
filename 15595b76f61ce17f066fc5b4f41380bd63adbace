@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e64af14_68d50aa0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-11-10T08:03:54Z",
+      "side": 1,
+      "message": "Refer to ag/13896650 for the API usage change.",
+      "revId": "15595b76f61ce17f066fc5b4f41380bd63adbace",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
