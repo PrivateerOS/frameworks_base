@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7e076e5_8bc1d856",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5374,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-11-10T00:04:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "26be9a39_261c0f35",
+      "revId": "3f74c5913279b2d08e2d49408b6d3532ea3e3ee6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "da47e30a_630904eb",
@@ -83,6 +101,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fa97662_2907065b",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1080,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-11-10T00:04:15Z",
+      "side": 1,
+      "message": "Done\n\nActually was introduced by a rebase where CLs were switched in order. :-)",
+      "parentUuid": "da47e30a_630904eb",
+      "range": {
+        "startLine": 1079,
+        "startChar": 0,
+        "endLine": 1080,
+        "endChar": 6
+      },
+      "revId": "3f74c5913279b2d08e2d49408b6d3532ea3e3ee6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0a94ca8f_422563ab",
@@ -111,6 +153,24 @@
         "id": 1609802
       },
       "writtenOn": "2021-11-09T20:25:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0a94ca8f_422563ab",
+      "revId": "3f74c5913279b2d08e2d49408b6d3532ea3e3ee6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c1773ff_f0e3826a",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1091,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-11-10T00:04:15Z",
       "side": 1,
       "message": "Done",
       "parentUuid": "0a94ca8f_422563ab",
