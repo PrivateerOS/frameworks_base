@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d92567c8_7327ef2d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1092759
+      },
+      "writtenOn": "2021-11-10T02:04:54Z",
+      "side": 1,
+      "message": "Hi Pierre, the bug seems like caused from your CL.\n\ncommit 3e443e6b242f18d19875f3c7449a4759d2c1a4fc\nAuthor: Pierre Barbier de Reuille \u003cpbdr@google.com\u003e\nDate:   Tue Mar 2 10:21:59 2021 +0000\n\n    Correct API for new sizes in App Widgets.\n    \n    This follow recommendations from the API council review.\n    \n    Based on those recommendations: I updated the API and updated the\n    comments to make the function behavior clearer.\n    \n    Bug: 181611658\n    Test: atest android.widget.cts.RemoteViewsSizeMapTest\n    Test: Local widget to check rendering\n    Change-Id: Ie9fcedbc7b18b83f6d1220f99240f264e53e3649\n    ",
+      "revId": "95b780175804257a4f0cb9f2574490c02d3b3011",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
