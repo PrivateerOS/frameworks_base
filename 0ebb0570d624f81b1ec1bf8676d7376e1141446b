@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "489b9dbc_e92e5e1f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-11-10T09:01:17Z",
+      "side": 1,
+      "message": "Do these two tests cover this change? getBytesForBackup and getNetworkPolicyFromBackup are used in SettingsBackupAgent. Maybe you can run SettingsBackupAgentTest but I\u0027m not sure if the test covers the backup methods or not.",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 4
+      },
+      "revId": "0ebb0570d624f81b1ec1bf8676d7376e1141446b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a641759c_a2649d21",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-11-10T09:01:17Z",
+      "side": 1,
+      "message": "Basically LGTM only question for test coverage.",
+      "revId": "0ebb0570d624f81b1ec1bf8676d7376e1141446b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
