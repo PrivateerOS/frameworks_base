@@ -16,6 +16,24 @@
       "message": "I think we have to add Merged-In to prevent the merge conflicts.",
       "revId": "7b2ca907bf2f154a62b33691c10530f2dd473ec5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "902c7085_58af2038",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2021-11-11T03:14:41Z",
+      "side": 1,
+      "message": "thanks! done.",
+      "parentUuid": "b1a4e0ad_2e944e6b",
+      "revId": "7b2ca907bf2f154a62b33691c10530f2dd473ec5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
