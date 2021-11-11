@@ -16,6 +16,24 @@
       "message": "Hi Kyeongkab,\nThis change now has a merge conflict, could you please rebase?",
       "revId": "fd6212c2deb1b713e00fc4dff02c268b0c9109c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f546615_fdac3d05",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1238642
+      },
+      "writtenOn": "2021-11-11T02:56:09Z",
+      "side": 1,
+      "message": "Sorry to late response. Done to rebase and add Merged-in tag at commit message.",
+      "parentUuid": "1eac4c8a_bc8b3970",
+      "revId": "fd6212c2deb1b713e00fc4dff02c268b0c9109c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
