@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25942073_aee67679",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1082,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-11-14T20:44:56Z",
+      "side": 1,
+      "message": "what does this statement mean. Not clear to me.",
+      "range": {
+        "startLine": 1082,
+        "startChar": 21,
+        "endLine": 1082,
+        "endChar": 61
+      },
+      "revId": "051a13c814e698bebef2ab3daa23aa059840cc66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
