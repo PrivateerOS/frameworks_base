@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e661034d_132c564c",
+        "filename": "services/core/java/com/android/server/am/SettingsToPropertiesMapper.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-11-15T01:18:59Z",
+      "side": 1,
+      "message": "I\u0027m not sure about this - does it mean that NAMESPACE_TETHERING is only usable in native code starting from T ?\n\nThat seems very error-prone, because we\u0027d think that we are experimenting on R+, but the code would only be run on T+. If the feature is rolled out after that, it won\u0027t have been tested on R and S.\n\nIf we need to do such experiments on native on T+ only, could this be another namespace ? Like \"NAMESPACE_TETHERING_NATIVE_TPLUS_ONLY\" ?",
+      "range": {
+        "startLine": 97,
+        "startChar": 21,
+        "endLine": 97,
+        "endChar": 40
+      },
+      "revId": "32bd9d6d0563482d98624f046a979622b1618f50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
