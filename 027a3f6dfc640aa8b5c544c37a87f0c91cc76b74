@@ -16,6 +16,24 @@
       "message": "Without this preparing, AppWidgetHost.generateLayoutParams could use mContext to inflate remote layout, cause UnsupportedOperationException.\n\ncallstack \n   AppWidgetHostView.generateLayoutParams()\n   LauncherWidgetHostView.generateLayoutParams()\n   LayoutInflater.inflate()                                                                                                   \n   LayoutInflater.inflate()\n   RemoteViews.inflateView()\n   RemoteViews.apply()\n   AppWidgetHostView.applyRemoteViews()",
       "revId": "027a3f6dfc640aa8b5c544c37a87f0c91cc76b74",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a53d12ac_71e6942e",
+        "filename": "core/java/android/appwidget/AppWidgetHostView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1647116
+      },
+      "writtenOn": "2021-11-15T22:43:32Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8255242f_8190e7fb",
+      "revId": "027a3f6dfc640aa8b5c544c37a87f0c91cc76b74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
