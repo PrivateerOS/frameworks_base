@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5eb07e2a_c46ec165",
+        "filename": "services/core/java/com/android/server/pm/dex/IsolatedCompilationService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2021-11-15T16:32:07Z",
+      "side": 1,
+      "message": "Just curious if there is any meaning behind this :)",
+      "range": {
+        "startLine": 46,
+        "startChar": 38,
+        "endLine": 46,
+        "endChar": 45
+      },
+      "revId": "a1c20781a9b4469d40ba9ef520e8a826252643a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77162033_af1ae52e",
+        "filename": "services/core/java/com/android/server/pm/dex/IsolatedCompilationService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2021-11-15T16:32:07Z",
+      "side": 1,
+      "message": "In the onStopJob job, it says \"retry criteria provided at job creation-time\", which I\u0027m guessing means \"JobInfo.Builder#setBackoffCriteria\".  Do we need to configure it explicitly?",
+      "range": {
+        "startLine": 157,
+        "startChar": 54,
+        "endLine": 157,
+        "endChar": 72
+      },
+      "revId": "a1c20781a9b4469d40ba9ef520e8a826252643a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
