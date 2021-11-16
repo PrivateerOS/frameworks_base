@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b7069b48_d5b204d5",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1048,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-11-16T07:52:26Z",
+      "side": 1,
+      "message": "this is described as a way to tell whether querying is not supported. But at the same time we use this as default value for carrier config. This will lead to confusion.",
+      "range": {
+        "startLine": 1048,
+        "startChar": 28,
+        "endLine": 1048,
+        "endChar": 49
+      },
+      "revId": "051a13c814e698bebef2ab3daa23aa059840cc66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "25942073_aee67679",
         "filename": "telephony/java/android/telephony/SubscriptionManager.java",
         "patchSetId": 4
@@ -19,6 +42,53 @@
         "startChar": 21,
         "endLine": 1082,
         "endChar": 61
+      },
+      "revId": "051a13c814e698bebef2ab3daa23aa059840cc66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a51b2aa_2ee8875b",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1082,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-11-16T07:52:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "25942073_aee67679",
+      "range": {
+        "startLine": 1082,
+        "startChar": 21,
+        "endLine": 1082,
+        "endChar": 61
+      },
+      "revId": "051a13c814e698bebef2ab3daa23aa059840cc66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3421313f_f64e063d",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1084,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-11-16T07:52:26Z",
+      "side": 1,
+      "message": "missing unknown?",
+      "range": {
+        "startLine": 1083,
+        "startChar": 9,
+        "endLine": 1084,
+        "endChar": 23
       },
       "revId": "051a13c814e698bebef2ab3daa23aa059840cc66",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
