@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e9f51aa_6824fc35",
+        "filename": "api/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 435,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-11-16T18:37:04Z",
+      "side": 1,
+      "message": "please separate these .bp changes (and the addition of the service-compos jar) from the other changes, e.g. in case one needs to be reverted",
+      "range": {
+        "startLine": 434,
+        "startChar": 11,
+        "endLine": 435,
+        "endChar": 50
+      },
+      "revId": "a1c20781a9b4469d40ba9ef520e8a826252643a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "5eb07e2a_c46ec165",
