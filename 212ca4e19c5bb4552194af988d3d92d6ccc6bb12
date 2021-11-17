@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bd31758_728b3e74",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060831
+      },
+      "writtenOn": "2021-11-17T17:04:47Z",
+      "side": 1,
+      "message": "PTAL - removed all the implementation code, no build changes needed now since all the code lives in the APEX. This just has the minimal changes needed to wire up that code.",
+      "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
