@@ -206,6 +206,30 @@
       },
       "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c97463e2_fe080fcc",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2656,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2021-11-18T15:30:28Z",
+      "side": 1,
+      "message": "If you don\u0027t mind, once we have go/updatable-system-services available, I\u0027d like to move the definitions to use that. I\u0027ll send a patch your way at that time. :-)",
+      "parentUuid": "2bb5d917_9da3b1d0",
+      "range": {
+        "startLine": 2656,
+        "startChar": 0,
+        "endLine": 2656,
+        "endChar": 91
+      },
+      "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
