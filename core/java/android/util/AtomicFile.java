@@ -177,13 +177,9 @@ public class AtomicFile {
         // FileOutputStream doesn't have any guarantees that it isn't buffered.
         str.flush();
         if (!FileUtils.sync(str)) {
-            Log.e(LOG_TAG, "Failed to sync file output stream");
+            throw new IOException("Failed to sync file output stream");
         }
-        try {
-            str.close();
-        } catch (IOException e) {
-            Log.e(LOG_TAG, "Failed to close file output stream", e);
-        }
+        str.close();
         rename(mNewName, mBaseName);
         if (mCommitEventLogger != null) {
             mCommitEventLogger.onFinishWrite();
@@ -342,11 +338,11 @@ public class AtomicFile {
         // regardless, so this deletion became some kind of API.
         if (target.isDirectory()) {
             if (!target.delete()) {
-                Log.e(LOG_TAG, "Failed to delete file which is a directory " + target);
+                throw new IOException("Failed to delete directory " + target);
             }
         }
         if (!source.renameTo(target)) {
-            Log.e(LOG_TAG, "Failed to rename " + source + " to " + target);
+            throw new IOException("Failed to rename " + source + " to " + target);
         }
     }
 }
