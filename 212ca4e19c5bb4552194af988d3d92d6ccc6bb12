@@ -16,6 +16,29 @@
       "message": "PTAL - removed all the implementation code, no build changes needed now since all the code lives in the APEX. This just has the minimal changes needed to wire up that code.",
       "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3194de95_d1b4f5da",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 6257,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-11-18T13:49:27Z",
+      "side": 1,
+      "message": "Artur, do we have the capability to put this in the module yet?",
+      "range": {
+        "startLine": 6254,
+        "startChar": 0,
+        "endLine": 6257,
+        "endChar": 18
+      },
+      "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
