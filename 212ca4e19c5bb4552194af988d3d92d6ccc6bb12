@@ -89,6 +89,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ea434391_b9a70e63",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 6257,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2021-11-18T15:18:13Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "dbff6071_8f903b92",
+      "range": {
+        "startLine": 6254,
+        "startChar": 0,
+        "endLine": 6257,
+        "endChar": 18
+      },
+      "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9606f322_cda13912",
@@ -126,6 +150,30 @@
       "side": 1,
       "message": "This is only here because the APEX hosting the service is optional; the property is supposed to be set iff the APEX is present - otherwise looking up the class name will fail.\nIf we can move the SystemService into the APEX that wouldn\u0027t be needed.\nThere may still be other conditional logic inside the service, which is fine either way.\n\n(It\u0027s not currently an updatable APEX, but one day we will want it to be.)",
       "parentUuid": "9606f322_cda13912",
+      "range": {
+        "startLine": 2656,
+        "startChar": 0,
+        "endLine": 2656,
+        "endChar": 91
+      },
+      "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b25cd24_46453c9d",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2656,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2021-11-18T15:18:13Z",
+      "side": 1,
+      "message": "Oh, nice. Then it addresses my concern.\n\nWhen you say an optional apex, you mean it may or may not be present on a device? Not that it may or may not be updatable, but would always be present on a device, right?",
+      "parentUuid": "4518c84e_0ea97772",
       "range": {
         "startLine": 2656,
         "startChar": 0,
