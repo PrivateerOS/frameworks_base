@@ -63,6 +63,29 @@
       },
       "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9606f322_cda13912",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2656,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2021-11-18T15:08:31Z",
+      "side": 1,
+      "message": "if we move the service into an apex following http://go/updatable-system-services, we lose this conditional inclusion...\n\nCan the conditional go into the service itself, in theory? I.e. the service gets started unconditionally, but is no-op based on this condition.",
+      "range": {
+        "startLine": 2656,
+        "startChar": 0,
+        "endLine": 2656,
+        "endChar": 91
+      },
+      "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
