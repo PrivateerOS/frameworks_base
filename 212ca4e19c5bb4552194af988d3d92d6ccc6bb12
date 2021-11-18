@@ -39,6 +39,30 @@
       },
       "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7f63fa0_0b5e04b8",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 6257,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2021-11-18T15:06:27Z",
+      "side": 1,
+      "message": "Not just yet (pending code reviews on some comments).\n\nMy understanding is that this is apex specific service, and should thus live in the apex manifest, is that correct?",
+      "parentUuid": "3194de95_d1b4f5da",
+      "range": {
+        "startLine": 6254,
+        "startChar": 0,
+        "endLine": 6257,
+        "endChar": 18
+      },
+      "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
