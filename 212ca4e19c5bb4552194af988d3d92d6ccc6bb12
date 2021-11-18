@@ -67,6 +67,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dbff6071_8f903b92",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 6257,
+      "author": {
+        "id": 1060831
+      },
+      "writtenOn": "2021-11-18T15:13:16Z",
+      "side": 1,
+      "message": "That\u0027s right.",
+      "parentUuid": "b7f63fa0_0b5e04b8",
+      "range": {
+        "startLine": 6254,
+        "startChar": 0,
+        "endLine": 6257,
+        "endChar": 18
+      },
+      "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9606f322_cda13912",
         "filename": "services/java/com/android/server/SystemServer.java",
         "patchSetId": 2
@@ -78,6 +102,30 @@
       "writtenOn": "2021-11-18T15:08:31Z",
       "side": 1,
       "message": "if we move the service into an apex following http://go/updatable-system-services, we lose this conditional inclusion...\n\nCan the conditional go into the service itself, in theory? I.e. the service gets started unconditionally, but is no-op based on this condition.",
+      "range": {
+        "startLine": 2656,
+        "startChar": 0,
+        "endLine": 2656,
+        "endChar": 91
+      },
+      "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4518c84e_0ea97772",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2656,
+      "author": {
+        "id": 1060831
+      },
+      "writtenOn": "2021-11-18T15:13:16Z",
+      "side": 1,
+      "message": "This is only here because the APEX hosting the service is optional; the property is supposed to be set iff the APEX is present - otherwise looking up the class name will fail.\nIf we can move the SystemService into the APEX that wouldn\u0027t be needed.\nThere may still be other conditional logic inside the service, which is fine either way.\n\n(It\u0027s not currently an updatable APEX, but one day we will want it to be.)",
+      "parentUuid": "9606f322_cda13912",
       "range": {
         "startLine": 2656,
         "startChar": 0,
