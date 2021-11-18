@@ -182,6 +182,30 @@
       },
       "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2bb5d917_9da3b1d0",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2656,
+      "author": {
+        "id": 1060831
+      },
+      "writtenOn": "2021-11-18T15:26:50Z",
+      "side": 1,
+      "message": "Exactly so. Only some devices have the capabilities to run protected VMs, which is what we rely on, so we only want the APEX to be present on those that can make use of it.\n(Our compos APEX is actually quite small, but it requires the virt APEX which is rather large.)\nAnd for now even when present neither would be updatable.",
+      "parentUuid": "4b25cd24_46453c9d",
+      "range": {
+        "startLine": 2656,
+        "startChar": 0,
+        "endLine": 2656,
+        "endChar": 91
+      },
+      "revId": "212ca4e19c5bb4552194af988d3d92d6ccc6bb12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
