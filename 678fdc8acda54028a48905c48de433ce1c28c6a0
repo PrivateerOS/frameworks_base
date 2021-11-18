@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "94d00363_bf5fbcaf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2021-11-18T13:43:49Z",
+      "side": 1,
+      "message": "I have also verified output locally with and without this patch during normal operation.\n\nadb shell dumpsys activity service SystemUIService WMShell|grep -i AppPair -a3\n\n",
+      "revId": "678fdc8acda54028a48905c48de433ce1c28c6a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
