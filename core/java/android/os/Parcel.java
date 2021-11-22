@@ -3671,6 +3671,37 @@ public final class Parcel {
     }
 
     /**
+     * Same as {@link #readParcelableList(List, ClassLoader)} but accepts {@code clazz} parameter as
+     * the type required for each item.
+     *
+     * @throws BadParcelableException Throws BadParcelableException if the item to be deserialized
+     * is not an instance of that class or any of its children classes or there was an error
+     * trying to instantiate an element.
+     */
+    @NonNull
+    public <T> List<T> readParcelableList(@NonNull List<T> list,
+            @Nullable ClassLoader cl, @NonNull Class<T> clazz) {
+        final int n = readInt();
+        if (n == -1) {
+            list.clear();
+            return list;
+        }
+
+        final int m = list.size();
+        int i = 0;
+        for (; i < m && i < n; i++) {
+            list.set(i, (T) readParcelableInternal(cl, clazz));
+        }
+        for (; i < n; i++) {
+            list.add((T) readParcelableInternal(cl, clazz));
+        }
+        for (; i < m; i++) {
+            list.remove(n);
+        }
+        return list;
+    }
+
+    /**
      * Read and return a new array containing a particular object type from
      * the parcel at the current dataPosition().  Returns null if the
      * previously written array was null.  The array <em>must</em> have
