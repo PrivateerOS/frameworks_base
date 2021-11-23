@@ -16,6 +16,23 @@
       "message": "I have also verified output locally with and without this patch during normal operation.\n\nadb shell dumpsys activity service SystemUIService WMShell|grep -i AppPair -a3\n\n",
       "revId": "678fdc8acda54028a48905c48de433ce1c28c6a0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ed61f47_4bd700bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2021-11-23T16:58:15Z",
+      "side": 1,
+      "message": "Ah, you just need to mark it as Presubmit-Ready +1 again to trigger TreeHugger to verify it again if needed",
+      "revId": "678fdc8acda54028a48905c48de433ce1c28c6a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
