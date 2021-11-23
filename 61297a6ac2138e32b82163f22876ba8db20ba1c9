@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "56d08bea_e6b991df",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-11-23T07:48:12Z",
+      "side": 1,
+      "message": "nit: this can be one line.",
+      "range": {
+        "startLine": 311,
+        "startChar": 12,
+        "endLine": 311,
+        "endChar": 32
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf83d6d2_255b311e",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-11-23T07:48:12Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 341,
+        "startChar": 8,
+        "endLine": 341,
+        "endChar": 27
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cbbb156f_e3ff1e2f",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-11-23T07:48:12Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 342,
+        "startChar": 8,
+        "endLine": 342,
+        "endChar": 24
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c36411b_d589ab5f",
+        "filename": "core/tests/coretests/src/android/net/NetworkPolicyTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-11-23T07:48:12Z",
+      "side": 1,
+      "message": "Can you add comments for the parameters, that would be easier to understand what they are.\n /*cycleDay*/ 5\n /*warningBytes*/ 1024L\n /*limitBytes*/ 1024L\n\nBTW, this constructor is deprecated. There\u0027s only a constructor is not deprecated, don\u0027t you want to use that one?",
+      "range": {
+        "startLine": 48,
+        "startChar": 15,
+        "endLine": 48,
+        "endChar": 88
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
