@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d7e4c431_8f02270b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-11-23T23:06:15Z",
+      "side": 1,
+      "message": "Suggest NetworkPriorityClassifier; it\u0027s pretty specific in terms of what kinds of classifications it\u0027s able to handle",
+      "range": {
+        "startLine": 7,
+        "startChar": 10,
+        "endLine": 7,
+        "endChar": 17
+      },
+      "revId": "02355f6b9c5dd64daa0ddf9c29f2d82cf00f689c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab8082b0_d41de651",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkRecord.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-11-23T23:06:15Z",
+      "side": 1,
+      "message": "Nit, this is no longer particularly useful; suggest just calling NetworkPriorityClassifier.calculatePriorityClass(left...) in getComparator()",
+      "range": {
+        "startLine": 86,
+        "startChar": 0,
+        "endLine": 93,
+        "endChar": 5
+      },
+      "revId": "02355f6b9c5dd64daa0ddf9c29f2d82cf00f689c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
