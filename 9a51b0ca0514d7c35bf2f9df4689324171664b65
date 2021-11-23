@@ -16,6 +16,23 @@
       "message": "+1 for lint which complain CTS case is not added. It was updated before this CL (aosp/1895719).",
       "revId": "9a51b0ca0514d7c35bf2f9df4689324171664b65",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd5cfd3c_427677e3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-11-23T11:35:05Z",
+      "side": 1,
+      "message": "If the only caller is Bluetooth, you may want to limit access by using the more restrictive `@SystemApi(client \u003d SystemApi.Client.MODULE_LIBRARIES)`\n(even if we are not yet module, we are going to be for T release)\n",
+      "revId": "9a51b0ca0514d7c35bf2f9df4689324171664b65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
