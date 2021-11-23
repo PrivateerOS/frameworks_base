@@ -33,6 +33,24 @@
       "message": "If the only caller is Bluetooth, you may want to limit access by using the more restrictive `@SystemApi(client \u003d SystemApi.Client.MODULE_LIBRARIES)`\n(even if we are not yet module, we are going to be for T release)\n",
       "revId": "9a51b0ca0514d7c35bf2f9df4689324171664b65",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3701b01d_25ffcbff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-11-23T15:59:41Z",
+      "side": 1,
+      "message": "William, thanks for the review and suggestion.\n\nThe API currently is only used by Bluetooth. But it is not intended to only for bluetooth nor mainline modules. That means the both SystemApi.Client.MODULE_LIBRARIES and SystemApi.Client.PRIVILEGED_APPS are possible clients (and this makes Bluetooth work before and after mainline module migration). Let\u0027s keep the @SystemApi for now to accept the wider clients.\nThanks",
+      "parentUuid": "fd5cfd3c_427677e3",
+      "revId": "9a51b0ca0514d7c35bf2f9df4689324171664b65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
