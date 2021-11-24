@@ -85,6 +85,23 @@
       "parentUuid": "8aaf85fd_919e1701",
       "revId": "678fdc8acda54028a48905c48de433ce1c28c6a0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa4a736e_d1507f87",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2021-11-24T05:31:39Z",
+      "side": 1,
+      "message": "I\u0027m not allowed to submit, probably needs to be done by Googler",
+      "revId": "678fdc8acda54028a48905c48de433ce1c28c6a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
