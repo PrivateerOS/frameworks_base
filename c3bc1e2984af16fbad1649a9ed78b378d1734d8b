@@ -16,6 +16,23 @@
       "message": "Hi Victor or Eric, would you add someone who can approve this CL?",
       "revId": "c3bc1e2984af16fbad1649a9ed78b378d1734d8b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ccd51b3e_19f628bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-11-24T19:06:09Z",
+      "side": 1,
+      "message": "This CL seems reasonable, but I\u0027d also be supportive if you wanted to define your OWNERS file in a single consistent location (system/extras/verity/OWNERS), and then use an include directive here at this location.  (That will make it easier for you to maintain over time.)\n\nMore details here:\n\n* https://cs.android.com/android/platform/superproject/+/master:frameworks/base/OWNERS.md",
+      "revId": "c3bc1e2984af16fbad1649a9ed78b378d1734d8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
