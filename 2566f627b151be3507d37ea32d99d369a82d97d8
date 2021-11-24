@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d846377_c0fe7ccb",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4400,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2021-11-24T10:08:26Z",
+      "side": 1,
+      "message": "I\u0027m not sure how to convey this in the best way. The (non-deprecated) API surface now behaves consistently with null class loaders, as in, serializables and parcelables will get loaded with the same default class loader in case of null - the BCP. But this is not explicitly stated in the docs of other APIs (eg. in readParcelable() we say \"[...] or null for the default class loader\").\n\nI think we should call out explicitly that this behavior is different from the deprecated readSerializable() for developers migrating away from the deprecated methods, but not sure how to state the difference since the other methods don\u0027t do this. Also not sure most developers would understand boot class loader (maybe this is the reason we don\u0027t say it explicitly elsewhere?).\n\nMaybe we could explain the difference like \"Unlike the deprecated readSerializable(), this method will, in case of null class loader, use a class loader that doesn\u0027t load custom app classes, only the ones present in the SDK, which is consistent with readParcelable().\" and then, point this out in the deprecation message of the other APIs that can be composed of serializable (eg. for readList(): \"If you\u0027re using serializable objects, check {@link #readSerializable} for differences in class loading in case of null class loaders\").\n\nJeff, any ideas here?",
+      "range": {
+        "startLine": 4400,
+        "startChar": 29,
+        "endLine": 4400,
+        "endChar": 91
+      },
+      "revId": "2566f627b151be3507d37ea32d99d369a82d97d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
