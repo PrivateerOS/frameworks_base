@@ -74,6 +74,30 @@
       },
       "revId": "9a51b0ca0514d7c35bf2f9df4689324171664b65",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f6d6dd0_136c0c7e",
+        "filename": "telephony/java/android/telephony/SignalStrengthUpdateRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-11-24T17:10:23Z",
+      "side": 1,
+      "message": "Right. The permission enforcement can only perform in phone side. This means we can only do it in TelephonyManager#setSignalStrengthUpdateRequest. And it indeed only required when set to true:\nhttps://cs.android.com/android/platform/superproject/+/master:packages/services/Telephony/src/com/android/phone/PhoneInterfaceManager.java;l\u003d10808\n\nThe javadoc is updated to be more precise. Thanks for catching this, Jack.",
+      "parentUuid": "f262ad17_800bc18b",
+      "range": {
+        "startLine": 134,
+        "startChar": 0,
+        "endLine": 135,
+        "endChar": 85
+      },
+      "revId": "9a51b0ca0514d7c35bf2f9df4689324171664b65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
