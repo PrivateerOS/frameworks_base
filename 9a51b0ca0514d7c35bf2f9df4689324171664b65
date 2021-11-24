@@ -51,6 +51,29 @@
       "parentUuid": "fd5cfd3c_427677e3",
       "revId": "9a51b0ca0514d7c35bf2f9df4689324171664b65",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f262ad17_800bc18b",
+        "filename": "telephony/java/android/telephony/SignalStrengthUpdateRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2021-11-24T03:43:56Z",
+      "side": 1,
+      "message": "Calling this API does not require permission (and there is no way to enforce permission.)\n\nIn fact, setSystemThresholdReportingRequestedWhileIdle(false) does not require the permission.\n\nSo maybe saying if set this to true, will require the xxx permission when setting the system threshold reporting through TelephonyManager.setSignalStrengthUpdateRequest\n\n@RequiresPermission is fine to keep I think.",
+      "range": {
+        "startLine": 134,
+        "startChar": 0,
+        "endLine": 135,
+        "endChar": 85
+      },
+      "revId": "9a51b0ca0514d7c35bf2f9df4689324171664b65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
