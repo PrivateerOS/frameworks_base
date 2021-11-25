@@ -621,6 +621,13 @@ public class VibratorManagerService extends IVibratorManagerService.Stub {
                 }
                 return Vibration.Status.IGNORED_FOR_ALARM;
             }
+	    if (mCurrentVibration.getVibration().attrs.getUsage()
+                    == VibrationAttributes.USAGE_RINGTONE) {
+                if (DEBUG) {
+                    Slog.d(TAG, "Ignoring incoming vibration in favor of ringtone vibration");
+                }
+                return Vibration.Status.IGNORED_FOR_RINGTONE;
+            }
             if (mCurrentVibration.getVibration().isRepeating()) {
                 if (DEBUG) {
                     Slog.d(TAG, "Ignoring incoming vibration in favor of repeating vibration");
