@@ -24,6 +24,78 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf13c364_ea5d337a",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-11-26T07:23:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "56d08bea_e6b991df",
+      "range": {
+        "startLine": 311,
+        "startChar": 12,
+        "endLine": 311,
+        "endChar": 32
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc6cea0b_5d0dd152",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-11-26T07:23:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "56d08bea_e6b991df",
+      "range": {
+        "startLine": 311,
+        "startChar": 12,
+        "endLine": 311,
+        "endChar": 32
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c02e4a80_656302bc",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-11-26T07:23:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "56d08bea_e6b991df",
+      "range": {
+        "startLine": 311,
+        "startChar": 12,
+        "endLine": 311,
+        "endChar": 32
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bf83d6d2_255b311e",
@@ -37,6 +109,54 @@
       "writtenOn": "2021-11-23T07:48:12Z",
       "side": 1,
       "message": "final",
+      "range": {
+        "startLine": 341,
+        "startChar": 8,
+        "endLine": 341,
+        "endChar": 27
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc56eb5d_149236ba",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-11-26T07:23:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bf83d6d2_255b311e",
+      "range": {
+        "startLine": 341,
+        "startChar": 8,
+        "endLine": 341,
+        "endChar": 27
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f35e698d_67998cae",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-11-26T07:23:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bf83d6d2_255b311e",
       "range": {
         "startLine": 341,
         "startChar": 8,
@@ -70,6 +190,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "23c83134_5c46c832",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-11-26T07:23:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cbbb156f_e3ff1e2f",
+      "range": {
+        "startLine": 342,
+        "startChar": 8,
+        "endLine": 342,
+        "endChar": 24
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72728988_375c5b85",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-11-26T07:23:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cbbb156f_e3ff1e2f",
+      "range": {
+        "startLine": 342,
+        "startChar": 8,
+        "endLine": 342,
+        "endChar": 24
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5c36411b_d589ab5f",
@@ -83,6 +251,54 @@
       "writtenOn": "2021-11-23T07:48:12Z",
       "side": 1,
       "message": "Can you add comments for the parameters, that would be easier to understand what they are.\n /*cycleDay*/ 5\n /*warningBytes*/ 1024L\n /*limitBytes*/ 1024L\n\nBTW, this constructor is deprecated. There\u0027s only a constructor is not deprecated, don\u0027t you want to use that one?",
+      "range": {
+        "startLine": 48,
+        "startChar": 15,
+        "endLine": 48,
+        "endChar": 88
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ae4f812_5cf52abb",
+        "filename": "core/tests/coretests/src/android/net/NetworkPolicyTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-11-26T07:23:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c36411b_d589ab5f",
+      "range": {
+        "startLine": 48,
+        "startChar": 15,
+        "endLine": 48,
+        "endChar": 88
+      },
+      "revId": "61297a6ac2138e32b82163f22876ba8db20ba1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a846a18_33b1aa5e",
+        "filename": "core/tests/coretests/src/android/net/NetworkPolicyTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-11-26T07:23:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c36411b_d589ab5f",
       "range": {
         "startLine": 48,
         "startChar": 15,
