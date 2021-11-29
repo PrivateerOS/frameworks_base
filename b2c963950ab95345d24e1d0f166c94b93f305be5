@@ -22,6 +22,30 @@
       },
       "revId": "b2c963950ab95345d24e1d0f166c94b93f305be5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3cefe989_b45b78cc",
+        "filename": "telephony/java/android/telephony/SignalStrengthUpdateRequest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-11-29T20:08:02Z",
+      "side": 1,
+      "message": "Hi Tyler,\n\nThe client logic that calls method setSystemThresholdReportingRequestedWhileIdle  has just been integrated this morning in aosp/1901910 ( It is delayed a bit due to Bluetooth pkg repo migration).\n\nThe two APIs has similarity but support two different cases.\n- setSystemThresholdReportingRequestedWhileIdle is used to set **system** signal strength threshold which was used e.g. by signal bar before. By default, it will not reported when e.g. screen is off.  Bluetooth (e.g. connected with car dock) has use cases to continue reporting system signal strength when device screen is off.\n\n- setReportingRequestedWhileIdle can only specifies to continue reporting thresholds from client\u0027s request (not system) while idle.\n\n\nPlease let me know if you still have concern on the APIs.\nThanks",
+      "parentUuid": "7b98f272_098534be",
+      "range": {
+        "startLine": 147,
+        "startChar": 32,
+        "endLine": 147,
+        "endChar": 77
+      },
+      "revId": "b2c963950ab95345d24e1d0f166c94b93f305be5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
