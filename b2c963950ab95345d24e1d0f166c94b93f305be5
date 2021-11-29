@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b98f272_098534be",
+        "filename": "telephony/java/android/telephony/SignalStrengthUpdateRequest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-29T19:29:18Z",
+      "side": 1,
+      "message": "This method isn\u0027t called at all right now; the isSystemThresholdReportingRequestedWhileIdle method is used though.\n\nI\u0027m not sure I see the reason why we have this flag at all versus just using setReportingRequestedWhileIdle?  That one is documented to do the same thing.",
+      "range": {
+        "startLine": 147,
+        "startChar": 32,
+        "endLine": 147,
+        "endChar": 77
+      },
+      "revId": "b2c963950ab95345d24e1d0f166c94b93f305be5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
