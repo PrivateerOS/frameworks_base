@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d594c6d_4aa93b33",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-11-29T10:12:26Z",
+      "side": 1,
+      "message": "I originally wrote a fix and test for aosp/1879657 but that change beat me to it\n\nUploading just the test",
+      "revId": "8b2f9de4c4ec70e170dfb0ea286803b3ff29d04b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
