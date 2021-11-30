@@ -16,6 +16,24 @@
       "message": "Thanks for uploading this patch; I know we had chatted about making this an API surface, but as I reflected more after our discussion, I think the ideal home for this class would be inside modules-utils here:\n\n* https://cs.android.com/android/platform/superproject/+/master:frameworks/libs/modules-utils/\n\nSimilar to what we did with BytesMatcher, also for the Bluetooth work.\n\nThe reason behind this is that it looks like this \"synchronous\" variant can be built using entirely existing API, and so putting it inside modules-utils gives us the freedom to continue evolving and improving its API design over time instead of freezing it in stone right now.",
       "revId": "e64998e8d92eb54a19e7fa2bc6a60d17bcae6343",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0bdd3912_7a41cd53",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-11-30T23:25:23Z",
+      "side": 1,
+      "message": "Done.\n\nThis change will be abandoned in favor of aosp/1906517",
+      "parentUuid": "53a01e4e_d65cd213",
+      "revId": "e64998e8d92eb54a19e7fa2bc6a60d17bcae6343",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
