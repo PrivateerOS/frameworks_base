@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "da2da6ae_84185a25",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-12-03T21:52:45Z",
+      "side": 1,
+      "message": "Code looks reasonable, so CR+2, but see inline note with some general thoughts on where/how to document the behavior differences.  😊",
+      "revId": "2566f627b151be3507d37ea32d99d369a82d97d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4d846377_c0fe7ccb",
@@ -38,6 +55,30 @@
       "side": 1,
       "message": "Jeff, any comments here?",
       "parentUuid": "4d846377_c0fe7ccb",
+      "range": {
+        "startLine": 4400,
+        "startChar": 29,
+        "endLine": 4400,
+        "endChar": 91
+      },
+      "revId": "2566f627b151be3507d37ea32d99d369a82d97d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b0206e7_1a90a780",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4400,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-12-03T21:52:45Z",
+      "side": 1,
+      "message": "I like the goal of converging all the various new methods towards a generally-consistent treatment of \"null\" classloader args, so I\u0027d recommend that the docs on this specific new method don\u0027t make a big deal out of the difference.  So something like these docs, which mirrors the existing docs on readParcelable():\n\n     * @param loader A ClassLoader from which to instantiate the Parcelable\n     * object, or null for the default class loader.\n\nThen on the deprecated zero-argument readSerializable() method I\u0027d make a reference that it\u0027s internally willing to load classes from the \"the nearest valid class loader up the execution stack\", which matches the docs on OIS.latestUserDefinedLoader(), and you could make a reference about how that strategy is discouraged due to potential security issues.",
+      "parentUuid": "0720a1c2_34344e1a",
       "range": {
         "startLine": 4400,
         "startChar": 29,
