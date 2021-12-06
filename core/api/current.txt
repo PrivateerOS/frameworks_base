@@ -9593,6 +9593,7 @@ package android.bluetooth {
   }
 
   public final class BluetoothStatusCodes {
+    field public static final int ALLOWED = 0; // 0x0
     field public static final int ERROR_BLUETOOTH_NOT_ALLOWED = 2; // 0x2
     field public static final int ERROR_BLUETOOTH_NOT_ENABLED = 1; // 0x1
     field public static final int ERROR_DEVICE_NOT_BONDED = 3; // 0x3
@@ -9602,7 +9603,9 @@ package android.bluetooth {
     field public static final int ERROR_MISSING_BLUETOOTH_CONNECT_PERMISSION = 6; // 0x6
     field public static final int ERROR_MISSING_BLUETOOTH_PRIVILEGED_PERMISSION = 8; // 0x8
     field public static final int ERROR_PROFILE_SERVICE_NOT_BOUND = 9; // 0x9
+    field public static final int ERROR_REMOTE_EXCEPTION = 200; // 0xc8
     field public static final int ERROR_UNKNOWN = 2147483647; // 0x7fffffff
+    field public static final int NOT_ALLOWED = 1; // 0x1
     field public static final int SUCCESS = 0; // 0x0
   }
 
