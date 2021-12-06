@@ -22,6 +22,30 @@
       },
       "revId": "8222ea76239e4bb41d25fa467503fe9cb64f499e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98daceef_7e38477d",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4401,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2021-12-06T14:35:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6d60f0c7_fc0a5ffc",
+      "range": {
+        "startLine": 4401,
+        "startChar": 47,
+        "endLine": 4401,
+        "endChar": 55
+      },
+      "revId": "8222ea76239e4bb41d25fa467503fe9cb64f499e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
