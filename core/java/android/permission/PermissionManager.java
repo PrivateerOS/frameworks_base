@@ -160,7 +160,7 @@ public final class PermissionManager {
                 "permissionmgr"));
         mLegacyPermissionManager = context.getSystemService(LegacyPermissionManager.class);
         //TODO ntmyren: there should be a way to only enable the watcher when requested
-        mUsageHelper = new PermissionUsageHelper(context);
+        mUsageHelper = new PermissionUsageHelper(context.getApplicationContext());
     }
 
     /**
