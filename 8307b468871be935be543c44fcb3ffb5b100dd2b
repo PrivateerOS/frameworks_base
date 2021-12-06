@@ -1,0 +1,82 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018059093",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1909974?revision\u003d3",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b364e942_661dfcb7",
+        "filename": "services/core/java/com/android/server/am/OomAdjuster.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1979,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-06T10:25:46Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 1979,
+        "startChar": 46,
+        "endLine": 1979,
+        "endChar": 47
+      },
+      "revId": "8307b468871be935be543c44fcb3ffb5b100dd2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018059093",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1909974?revision\u003d3",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "280aff4a_9a6ac5d3",
+        "filename": "services/core/java/com/android/server/am/OomAdjuster.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1980,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-06T10:25:46Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 1980,
+        "startChar": 87,
+        "endLine": 1980,
+        "endChar": 88
+      },
+      "revId": "8307b468871be935be543c44fcb3ffb5b100dd2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018059093",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1909974?revision\u003d3",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b8724023_a1eb2548",
+        "filename": "services/core/java/com/android/server/am/OomAdjuster.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2296,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-06T10:25:46Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 2296,
+        "startChar": 79,
+        "endLine": 2296,
+        "endChar": 80
+      },
+      "revId": "8307b468871be935be543c44fcb3ffb5b100dd2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
