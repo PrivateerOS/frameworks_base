@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018128642",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1909974?revision\u003d5",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "de38fc45_5991b34c",
+        "filename": "services/core/java/com/android/server/am/OomAdjuster.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1979,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-07T13:24:54Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 1979,
+        "startChar": 0,
+        "endLine": 1979,
+        "endChar": 102
+      },
+      "revId": "28d2f38a45a56e66b9fe15d453165da31d4bf0e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
