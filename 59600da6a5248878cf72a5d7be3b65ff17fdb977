@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d83f78e_6a7de641",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-07T10:25:28Z",
+      "side": 1,
+      "message": "Drive-by comment : DataInputStream is generally not a great class to take as an argument to a public function, because there is essentially nothing the caller can do with it (it can only create one to pass it and throw it away, unless it\u0027s part of a nested hierarchy of functions doing serialization). Normally this just takes an InputStream and creates the DIS if it needs to.\n\nIt\u0027s unrelated to this patch though, so let\u0027s not address now",
+      "range": {
+        "startLine": 279,
+        "startChar": 59,
+        "endLine": 279,
+        "endChar": 74
+      },
+      "revId": "59600da6a5248878cf72a5d7be3b65ff17fdb977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d65cfcfe_6fca8a76",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-07T10:25:28Z",
+      "side": 1,
+      "message": "If you ever get to, move this check before creating the two locals above and make them final.\n\nNot essential for this patch since you\u0027re only moving this code.",
+      "range": {
+        "startLine": 316,
+        "startChar": 22,
+        "endLine": 316,
+        "endChar": 35
+      },
+      "revId": "59600da6a5248878cf72a5d7be3b65ff17fdb977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6b21d4f_80ca04f4",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-07T10:25:28Z",
+      "side": 1,
+      "message": "Question : should this return an empty byte array ?\n\nIn fact I don\u0027t think we should make such a change at this juncture because we don\u0027t want to change the behavior of this code, but I\u0027m still wondering",
+      "range": {
+        "startLine": 317,
+        "startChar": 78,
+        "endLine": 317,
+        "endChar": 79
+      },
+      "revId": "59600da6a5248878cf72a5d7be3b65ff17fdb977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3bb24f0c_8e272ab1",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-07T10:25:28Z",
+      "side": 1,
+      "message": "So this will become system API eventually right ? Does that mean we are going to have framework code backup the policy under a version that comes from the mainline module ?\n\nIf so I think that\u0027s wrong ; the format is defined by this code, so this code should be defining the version code, lest old code writes the old format with the new version next time you update the module.",
+      "range": {
+        "startLine": 320,
+        "startChar": 37,
+        "endLine": 320,
+        "endChar": 53
+      },
+      "revId": "59600da6a5248878cf72a5d7be3b65ff17fdb977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c218002_dceaa74c",
+        "filename": "core/tests/coretests/src/android/net/NetworkPolicyTest.kt",
+        "patchSetId": 6
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-07T10:25:28Z",
+      "side": 1,
+      "message": "What you have is fine, but you could also write this :\n\n  private fun NetworkTemplate.asTestPolicy(): NetworkPolicy {\n    ...\n  }\n\nThen the call site would be\n\n  NetworkTemplate.buildTemplateWifi(TEST_SSID1).asTestPolicy()",
+      "range": {
+        "startLine": 43,
+        "startChar": 16,
+        "endLine": 43,
+        "endChar": 43
+      },
+      "revId": "59600da6a5248878cf72a5d7be3b65ff17fdb977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "297ae1d1_f8ea88ee",
+        "filename": "core/tests/coretests/src/android/net/NetworkPolicyTest.kt",
+        "patchSetId": 6
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-07T10:25:28Z",
+      "side": 1,
+      "message": "This can also be written bytes.inputStream, but it doesn\u0027t matter",
+      "range": {
+        "startLine": 52,
+        "startChar": 37,
+        "endLine": 52,
+        "endChar": 64
+      },
+      "revId": "59600da6a5248878cf72a5d7be3b65ff17fdb977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
