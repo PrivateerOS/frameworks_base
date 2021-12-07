@@ -270,6 +270,7 @@ final class InputMonitor {
     void populateInputWindowHandle(final InputWindowHandleWrapper inputWindowHandle,
             final WindowState w) {
         // Add a window to our list of input windows.
+        inputWindowHandle.setName(w.getName());
         inputWindowHandle.setInputApplicationHandle(w.mActivityRecord != null
                 ? w.mActivityRecord.getInputApplicationHandle(false /* update */) : null);
         inputWindowHandle.setToken(w.mInputChannelToken);
