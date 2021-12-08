@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22c5237e_c351614a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-12-08T04:20:55Z",
+      "side": 1,
+      "message": "need to update the api",
+      "revId": "76bdd523f2228448f77ce94c1c04267948ef6758",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cfeab99a_6bb846fd",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3723,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-12-08T04:20:55Z",
+      "side": 1,
+      "message": "need more detailed information on how it is used in download procedure",
+      "range": {
+        "startLine": 3721,
+        "startChar": 7,
+        "endLine": 3723,
+        "endChar": 55
+      },
+      "revId": "76bdd523f2228448f77ce94c1c04267948ef6758",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0cd8e11_7e12d82e",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3725,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-12-08T04:20:55Z",
+      "side": 1,
+      "message": "no need of ESIM in the name",
+      "range": {
+        "startLine": 3725,
+        "startChar": 35,
+        "endLine": 3725,
+        "endChar": 40
+      },
+      "revId": "76bdd523f2228448f77ce94c1c04267948ef6758",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
