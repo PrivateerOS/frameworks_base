@@ -16,6 +16,23 @@
       "message": "I\u0027ve comment on the bug - we worked around this, so I don\u0027t have a preference on this CL.",
       "revId": "bca2647769726d1f37dcf62a4d60b16755e00b38",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9c979c8_9dc832b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337251
+      },
+      "writtenOn": "2021-12-08T18:01:01Z",
+      "side": 1,
+      "message": "CC\u0027ing Jerome for visibility",
+      "revId": "bca2647769726d1f37dcf62a4d60b16755e00b38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
