@@ -142,6 +142,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "737a425a_fd7a63c3",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-08T07:03:29Z",
+      "side": 1,
+      "message": "I agree wtf is best. I was just wondering what is happening after that ; here we still persist something that was supposedly not persistable. But you\u0027re right, in practice this will restore something that\u0027s not persistable.\n\nLet\u0027s not touch it.",
+      "parentUuid": "ed1d2e5f_9611e193",
+      "range": {
+        "startLine": 317,
+        "startChar": 78,
+        "endLine": 317,
+        "endChar": 79
+      },
+      "revId": "59600da6a5248878cf72a5d7be3b65ff17fdb977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3bb24f0c_8e272ab1",

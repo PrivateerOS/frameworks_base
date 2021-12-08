@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1fcf2e4_ebdb38eb",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-08T07:03:29Z",
+      "side": 1,
+      "message": "...and make them final :)",
+      "revId": "395e052c2b97c61a1e685e9005e31c9330f6df91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
