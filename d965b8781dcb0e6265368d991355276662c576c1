@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7460b75_9a988abd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1669779
+      },
+      "writtenOn": "2021-12-08T08:51:12Z",
+      "side": 1,
+      "message": "I\u0027m sorry that we missed this one in our upstreaming plan doc, but we\u0027d like to have this in AOSP-master to reduce divergence in our branch (I just added this one to the doc). Please take a look when you have time. Thanks!",
+      "revId": "d965b8781dcb0e6265368d991355276662c576c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
