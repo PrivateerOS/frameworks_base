@@ -50,6 +50,23 @@
       "message": "libhostgraphics is part of layoutlib-native. Although layoutlib-native is primarily developed on the -layoutlib-native custom branches, some subset of it has been upstreamed to master.\n\nThe windows:enabled here may be by design to ensure that some parts of the graphics stack continue to build for Windows. I\u0027ll defer to Jerome as the reviewer.",
       "revId": "bca2647769726d1f37dcf62a4d60b16755e00b38",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db4b5669_298a0c50",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064724
+      },
+      "writtenOn": "2021-12-08T19:55:59Z",
+      "side": 1,
+      "message": "libhostgraphics is used to build libandroid_runtime for host, which is used by Android Studio as part of layoutlib. We need a Windows version of it, which unfortunately we couldn\u0027t enable in master because of problems with other dependencies. But we build it in a downstream branch (master-layoutlib-native).\nWe try to limit the divergence between master and master-layoutlib-native, which is why libhostgraphics is enabled for windows in master. That also makes it less likely that changes in master will break our windows build.\nSo if there are no strong reason to remove this, I would prefer to keep it. But obviously I don\u0027t want to block anyone, so go ahead if you need to and I will revert/adapt this in master-layoutlib-native to keep our builds working",
+      "revId": "bca2647769726d1f37dcf62a4d60b16755e00b38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
