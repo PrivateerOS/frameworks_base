@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c7e87cb_baf20f3b",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-08T06:15:22Z",
+      "side": 1,
+      "message": "Ack, let\u0027s leave it open and address in follow-up patches.",
+      "parentUuid": "3d83f78e_6a7de641",
+      "range": {
+        "startLine": 279,
+        "startChar": 59,
+        "endLine": 279,
+        "endChar": 74
+      },
+      "revId": "59600da6a5248878cf72a5d7be3b65ff17fdb977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "d65cfcfe_6fca8a76",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-12-07T10:25:28Z",
       "side": 1,
       "message": "If you ever get to, move this check before creating the two locals above and make them final.\n\nNot essential for this patch since you\u0027re only moving this code.",
+      "range": {
+        "startLine": 316,
+        "startChar": 22,
+        "endLine": 316,
+        "endChar": 35
+      },
+      "revId": "59600da6a5248878cf72a5d7be3b65ff17fdb977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e78c5449_6d62a693",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-08T06:15:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d65cfcfe_6fca8a76",
       "range": {
         "startLine": 316,
         "startChar": 22,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed1d2e5f_9611e193",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-08T06:15:22Z",
+      "side": 1,
+      "message": "I think no.\nReturn an empty byte array does not help when we are trying to reconstruct the object.\nSuppose this should not happen at all, log.wtf would be the best course of action here I think.\nAlso in production devices, if this happens, the device would not store these kind of policy because below logic, and the issue is recovered automatically in next boot up.\nhttps://osscs.corp.google.com/android/platform/superproject/+/master:frameworks/base/services/core/java/com/android/server/net/NetworkPolicyManagerService.java;l\u003d2666?q\u003disPersistable\u0026ss\u003dandroid\u0026start\u003d11",
+      "parentUuid": "e6b21d4f_80ca04f4",
+      "range": {
+        "startLine": 317,
+        "startChar": 78,
+        "endLine": 317,
+        "endChar": 79
+      },
+      "revId": "59600da6a5248878cf72a5d7be3b65ff17fdb977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3bb24f0c_8e272ab1",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-12-07T10:25:28Z",
       "side": 1,
       "message": "So this will become system API eventually right ? Does that mean we are going to have framework code backup the policy under a version that comes from the mainline module ?\n\nIf so I think that\u0027s wrong ; the format is defined by this code, so this code should be defining the version code, lest old code writes the old format with the new version next time you update the module.",
+      "range": {
+        "startLine": 320,
+        "startChar": 37,
+        "endLine": 320,
+        "endChar": 53
+      },
+      "revId": "59600da6a5248878cf72a5d7be3b65ff17fdb977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1ece164_51671bc2",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-08T06:15:22Z",
+      "side": 1,
+      "message": "Ah you are right.\nMove the versions to the same file.",
+      "parentUuid": "3bb24f0c_8e272ab1",
       "range": {
         "startLine": 320,
         "startChar": 37,
