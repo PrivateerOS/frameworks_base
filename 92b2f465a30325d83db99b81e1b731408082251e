@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d1d58e55_da356fac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1414465
+      },
+      "writtenOn": "2021-12-08T19:08:50Z",
+      "side": 1,
+      "message": "Thanks for the fix. Please address the comment and then feel free to merge.",
+      "revId": "92b2f465a30325d83db99b81e1b731408082251e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6b4c4e5_d612b2c6",
+        "filename": "packages/StatementService/src/com/android/statementservice/retriever/URLFetcher.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1414465
+      },
+      "writtenOn": "2021-12-08T19:08:50Z",
+      "side": 1,
+      "message": "Can you do `new IOException(e)` to include the cause?",
+      "revId": "92b2f465a30325d83db99b81e1b731408082251e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
