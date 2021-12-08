@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a32fb00_7d35c34c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2021-12-08T17:28:56Z",
+      "side": 1,
+      "message": "I\u0027ve comment on the bug - we worked around this, so I don\u0027t have a preference on this CL.",
+      "revId": "bca2647769726d1f37dcf62a4d60b16755e00b38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
