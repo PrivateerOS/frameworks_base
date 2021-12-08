@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f15a7067_29f22a20",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-12-08T14:41:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "22c5237e_c351614a",
+      "revId": "76bdd523f2228448f77ce94c1c04267948ef6758",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cfeab99a_6bb846fd",
@@ -31,6 +49,30 @@
       "writtenOn": "2021-12-08T04:20:55Z",
       "side": 1,
       "message": "need more detailed information on how it is used in download procedure",
+      "range": {
+        "startLine": 3721,
+        "startChar": 7,
+        "endLine": 3723,
+        "endChar": 55
+      },
+      "revId": "76bdd523f2228448f77ce94c1c04267948ef6758",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2927431b_f4aa649f",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3723,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-12-08T14:41:36Z",
+      "side": 1,
+      "message": "Done. Added detailed description.",
+      "parentUuid": "cfeab99a_6bb846fd",
       "range": {
         "startLine": 3721,
         "startChar": 7,
