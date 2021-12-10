@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4761d5db_30f0f654",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-10T09:30:24Z",
+      "side": 1,
+      "message": "Carry-over +2 from Jean since this is pure rebase.",
+      "revId": "4ac1a90e3d1b6660855df1251934aa1b19bb2713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
