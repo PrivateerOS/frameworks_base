@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad5f9b38_67eb6e8a",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecNetwork.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2021-12-12T06:11:10Z",
+      "side": 1,
+      "message": "We tested with a device that sends an invalid physical address at first, and corrects its address later on.\nIt will make TvInput framework fail to update the TvInputInfo.\nWe need to consider such case since the behavior of CEC devices on the market might send unexpected parameters\n\nCan we also use \"remove than add\" instead of DEVICE_EVENT_UPDATE_DEVICE when there\u0027s no TvInputInfo with current info.getId()?\nE.g. check with mHdmiInputIdMap.get(info.getId()); of TvInput framework",
+      "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
