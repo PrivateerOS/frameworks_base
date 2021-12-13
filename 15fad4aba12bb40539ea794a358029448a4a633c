@@ -22,6 +22,30 @@
       },
       "revId": "15fad4aba12bb40539ea794a358029448a4a633c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77e68d74_b2a3a314",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1029,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-12-13T12:51:02Z",
+      "side": 0,
+      "message": "Well, if we want to keep the same behavior, an alternative is that check netd was up in system server but this may need to block system in bootup stage for a while.\nAnd then you\u0027ll need to provide a SystemApi(if so, probably systemReady will be marked @SystemApi, l.1065) to be called by system server and it\u0027s just used to check whether INetd instance is there or not.\n\nI think it is safe to remove this check because:\n1. Native layer should be ready before framework\n2. Currently IpSecService was created after NetworkManagementService and NMS also checks if netd was up or not. And NMS calls NetdService.get() which is a method will block until netd comes up. WDYT?",
+      "parentUuid": "824acf36_a78f7bad",
+      "range": {
+        "startLine": 1029,
+        "startChar": 16,
+        "endLine": 1029,
+        "endChar": 40
+      },
+      "revId": "15fad4aba12bb40539ea794a358029448a4a633c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
