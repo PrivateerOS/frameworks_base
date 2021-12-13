@@ -1,0 +1,472 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "d547a279_4a351723",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 175,
+        "startChar": 40,
+        "endLine": 175,
+        "endChar": 49
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8e15dd88_a7cc3ccc",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 176,
+        "startChar": 40,
+        "endLine": 176,
+        "endChar": 49
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "7cffa896_c39e84aa",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 178,
+        "startChar": 40,
+        "endLine": 178,
+        "endChar": 49
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "853b7445_ec78f73b",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 179,
+        "startChar": 13,
+        "endLine": 179,
+        "endChar": 22
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "904875ac_1549c4ca",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 180,
+        "startChar": 13,
+        "endLine": 180,
+        "endChar": 22
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "edbe2f44_a813720e",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 185,
+        "startChar": 18,
+        "endLine": 185,
+        "endChar": 27
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f8e06614_d010675b",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 186,
+        "startChar": 21,
+        "endLine": 186,
+        "endChar": 30
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "6311ce20_9e0b00e9",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 189,
+        "startChar": 26,
+        "endLine": 189,
+        "endChar": 35
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "19907981_dd9d747c",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 190,
+        "startChar": 20,
+        "endLine": 190,
+        "endChar": 29
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "140a8d48_ef35dea5",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 193,
+        "startChar": 26,
+        "endLine": 193,
+        "endChar": 35
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "cce05f14_2aedc1c4",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 194,
+        "startChar": 20,
+        "endLine": 194,
+        "endChar": 29
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b328bcf8_9e8de861",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 199,
+        "startChar": 18,
+        "endLine": 199,
+        "endChar": 27
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "0588acb5_898ba958",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 200,
+        "startChar": 18,
+        "endLine": 200,
+        "endChar": 27
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "058af695_09e2a0d6",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 224,
+        "startChar": 29,
+        "endLine": 224,
+        "endChar": 38
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1817f822_17a36a9c",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 225,
+        "startChar": 29,
+        "endLine": 225,
+        "endChar": 38
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "74697ae6_54afc8a4",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 230,
+        "startChar": 20,
+        "endLine": 230,
+        "endChar": 29
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "71153c11_3639c17e",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 232,
+        "startChar": 20,
+        "endLine": 232,
+        "endChar": 29
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018347405",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1920126?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "4a2feed8_80632d98",
+        "filename": "packages/CarSystemUI/src/com/android/systemui/wm/BarControlPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-13T19:00:14Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details. In the case of a false positive add BYPASS_INCLUSIVE_LANGUAGE_REASON\u003dmy_reason_here to your commit message to disable this check.",
+      "range": {
+        "startLine": 235,
+        "startChar": 30,
+        "endLine": 235,
+        "endChar": 39
+      },
+      "revId": "269f49d9b852fd4ed6762dec16bdf8af9f751b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
