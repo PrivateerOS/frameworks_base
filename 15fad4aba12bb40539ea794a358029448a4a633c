@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "824acf36_a78f7bad",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1029,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-13T08:18:46Z",
+      "side": 0,
+      "message": "Question: It seems to me previous code implies the netd might not be ready when IpSecService#create() is invoked.\nIs it not needed anymore?",
+      "range": {
+        "startLine": 1029,
+        "startChar": 16,
+        "endLine": 1029,
+        "endChar": 40
+      },
+      "revId": "15fad4aba12bb40539ea794a358029448a4a633c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
