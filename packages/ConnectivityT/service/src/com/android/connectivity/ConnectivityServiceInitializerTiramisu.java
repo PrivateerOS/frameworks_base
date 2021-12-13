@@ -17,9 +17,7 @@
 package com.android.connectivity;
 
 import android.content.Context;
-import android.util.Log;
 
-import com.android.server.NsdService;
 import com.android.server.SystemService;
 
 /**
@@ -33,16 +31,12 @@ import com.android.server.SystemService;
  */
 public final class ConnectivityServiceInitializerTiramisu extends SystemService {
     private static final String TAG = ConnectivityServiceInitializerTiramisu.class.getSimpleName();
-    private final NsdService mNsdService;
 
     public ConnectivityServiceInitializerTiramisu(Context context) throws InterruptedException {
         super(context);
-        mNsdService = NsdService.create(context);
     }
 
     @Override
     public void onStart() {
-        Log.i(TAG, "Registering " + Context.NSD_SERVICE);
-        publishBinderService(Context.NSD_SERVICE, mNsdService, /* allowIsolated= */ false);
     }
 }

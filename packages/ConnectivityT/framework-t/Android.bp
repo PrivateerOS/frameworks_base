@@ -131,26 +131,6 @@ filegroup {
     ],
     visibility: [
         "//frameworks/base",
-    ],
-}
-
-java_sdk_library {
-    name: "framework-connectivity-tiramisu",
-    sdk_version: "module_current",
-    min_sdk_version: "current",
-    defaults: ["framework-module-defaults"],
-    srcs: [
-        ":framework-connectivity-tiramisu-updatable-sources",
-    ],
-    libs: [
-        "unsupportedappusage",
-        "app-compat-annotations",
-    ],
-    permitted_packages: [
-        "android.net",
-        "android.net.nsd",
-    ],
-    apex_available: [
-        "com.android.tethering",
+        "//packages/modules/Connectivity:__subpackages__",
     ],
 }

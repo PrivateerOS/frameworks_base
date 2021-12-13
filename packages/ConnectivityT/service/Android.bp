@@ -44,7 +44,7 @@ filegroup {
     ],
     path: "src",
     visibility: [
-        "//visibility:private",
+        "//packages/modules/Connectivity:__subpackages__",
     ],
 }
 
@@ -54,7 +54,6 @@ filegroup {
     name: "services.connectivity-tiramisu-sources",
     srcs: [
         ":services.connectivity-netstats-sources",
-        ":services.connectivity-nsd-sources",
         "src/com/android/connectivity/ConnectivityServiceInitializerTiramisu.java",
     ],
     path: "src",
