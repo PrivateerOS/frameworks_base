@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7f93df7_da5130a8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-14T09:22:40Z",
+      "side": 1,
+      "message": "See go/nonsdk-dash to view runtime and static analysis data.\nDirect link:\nhttps://data.corp.google.com/sites/ezo8cfiu8snw/combined_api_checker/?f\u003dsignature:in:Landroid%2Fapp%2Fusage%2FNetworkStatsManager;-%3E%3Cinit%3E(Landroid%2Fcontent%2FContext;)V\nYou can see there is no usage at runtime xyz data section.",
+      "parentUuid": "a3e1f377_4cfcbfe3",
+      "range": {
+        "startLine": 12,
+        "startChar": 4,
+        "endLine": 12,
+        "endChar": 45
+      },
+      "revId": "9d08a3ff2a07452ead5bbb7e97cfefda8e281c64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "9e17c857_200d0cdc",
