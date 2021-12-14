@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c45be9c_3249f600",
+        "filename": "packages/ConnectivityT/service/src/com/android/connectivity/ConnectivityServiceInitializerTiramisu.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-12-14T09:36:02Z",
+      "side": 1,
+      "message": "Can you delete the file too if it\u0027s unused now ?",
+      "revId": "b1c473c4ba252bb4fb1ceb2cd85b199beb50b1e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

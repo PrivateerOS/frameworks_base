@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8159391_c05fc3cb",
+        "filename": "packages/ConnectivityT/framework-t/api/current.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-12-14T09:36:02Z",
+      "side": 1,
+      "message": "Can you squash this commit with the previous one ? It\u0027s confusing / prone to merge conflicts to add the api files and remove them immediately after",
+      "revId": "429430a23710615c00315f56f7d4aa98ef1215ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
