@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0ed53e3_9227a4e0",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 680,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-14T11:13:32Z",
+      "side": 1,
+      "message": "You no longer need the context.\n\n(also note that since this class is an inner class it could have accessed mContext from the parent to begin with ^^;)",
+      "range": {
+        "startLine": 680,
+        "startChar": 22,
+        "endLine": 680,
+        "endChar": 29
+      },
+      "revId": "9dc356daae377b3d7ec7ea3c102d60c62b65e4a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dfc93dce_5623f999",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 819,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-14T11:13:32Z",
+      "side": 1,
+      "message": "No longer needed",
+      "range": {
+        "startLine": 819,
+        "startChar": 0,
+        "endLine": 819,
+        "endChar": 39
+      },
+      "revId": "9dc356daae377b3d7ec7ea3c102d60c62b65e4a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b86b868d_ecf4063d",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1071,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-14T11:13:32Z",
+      "side": 1,
+      "message": "Is this still needed ? I don\u0027t think it is.",
+      "revId": "9dc356daae377b3d7ec7ea3c102d60c62b65e4a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

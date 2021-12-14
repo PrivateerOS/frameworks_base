@@ -94,6 +94,30 @@
       },
       "revId": "15fad4aba12bb40539ea794a358029448a4a633c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0189b072_6bc61df0",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1029,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-14T11:13:32Z",
+      "side": 0,
+      "message": "I\u0027ve looked into this with Aaron the other day. It\u0027s a little bit uncomfortable at face value, but there is plenty of precedent for requiring netd to be up and accessible at the time this code runs. It\u0027s required by services starting immediately before and after IpSecService. This proves that it\u0027s not possible that netd is not up by this time.\n\nLater, the system will be killed if netd dies anyway.\n\nSo I think this is safe and in fact simpler, even if the assumption that netd has to be up || crash does not really look nice. Also note that writing the code in such a way that it\u0027s tolerant to netd not being up is *much* harder, and it wasn\u0027t really supported before (see how it starts a thread, logs in systemReady(), and then proceeds to just use it later as if that can\u0027t fail).",
+      "parentUuid": "3d5a69bd_1c98def5",
+      "range": {
+        "startLine": 1029,
+        "startChar": 16,
+        "endLine": 1029,
+        "endChar": 40
+      },
+      "revId": "15fad4aba12bb40539ea794a358029448a4a633c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
