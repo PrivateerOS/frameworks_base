@@ -70,6 +70,30 @@
       },
       "revId": "15fad4aba12bb40539ea794a358029448a4a633c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d5a69bd_1c98def5",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1029,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-12-14T08:56:42Z",
+      "side": 0,
+      "message": "In CS, it jsut gets the INetd instace when calling the constructor,\n    public ConnectivityService(Context context) {\n        this(context, getDnsResolver(context), new IpConnectivityLog(),\n                INetd.Stub.asInterface((IBinder) context.getSystemService(Context.NETD_SERVICE)), new Dependencies());\n    }",
+      "parentUuid": "db58297f_b57822b9",
+      "range": {
+        "startLine": 1029,
+        "startChar": 16,
+        "endLine": 1029,
+        "endChar": 40
+      },
+      "revId": "15fad4aba12bb40539ea794a358029448a4a633c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
