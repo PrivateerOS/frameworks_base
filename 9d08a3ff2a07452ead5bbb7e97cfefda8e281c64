@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3e1f377_4cfcbfe3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-14T09:04:58Z",
+      "side": 1,
+      "message": "What is this dashboard you speak of ?",
+      "range": {
+        "startLine": 12,
+        "startChar": 4,
+        "endLine": 12,
+        "endChar": 45
+      },
+      "revId": "9d08a3ff2a07452ead5bbb7e97cfefda8e281c64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e17c857_200d0cdc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-14T09:04:58Z",
+      "side": 1,
+      "message": "I don\u0027t think this is actually safe because I think apps with target SDK \u003c R can still be calling this. What is the dashboard you mean ?",
+      "revId": "9d08a3ff2a07452ead5bbb7e97cfefda8e281c64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
