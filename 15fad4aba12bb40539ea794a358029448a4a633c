@@ -46,6 +46,30 @@
       },
       "revId": "15fad4aba12bb40539ea794a358029448a4a633c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db58297f_b57822b9",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1029,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-14T08:29:18Z",
+      "side": 0,
+      "message": "Not sure if we can rely on it since NMS will be deprecated in future.\nHow does other service do (e.g. ConnectivityService) to ensure netd is ready?\nIf CS is ready before this and it ensure netd is ready IIUC this is fine.",
+      "parentUuid": "77e68d74_b2a3a314",
+      "range": {
+        "startLine": 1029,
+        "startChar": 16,
+        "endLine": 1029,
+        "endChar": 40
+      },
+      "revId": "15fad4aba12bb40539ea794a358029448a4a633c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
