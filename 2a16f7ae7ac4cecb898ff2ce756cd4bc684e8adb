@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f1047c2_655333f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2021-12-14T19:30:21Z",
+      "side": 1,
+      "message": "Hey Jeff,\n\nI\u0027ll probably be making a number of tweaks to this file over the next few weeks. Would you have any objections to my adding a per-file OWNER entry for proguard.flags? That would avoid some of the noise as we iterate until we\u0027re closer to flipping this on. Let me know either way, I can prepare a separate CL for that. Thanks!\n",
+      "revId": "2a16f7ae7ac4cecb898ff2ce756cd4bc684e8adb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
