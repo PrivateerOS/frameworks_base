@@ -16,6 +16,24 @@
       "message": "I\u0027m wondering if this would result in UKNOWN_ADJ for some of the processes at the end, as we\u0027re not calling assignCachedAdjIfNecessary anymore after that.",
       "revId": "37566ce7b439e4c50044ef918998685ce4e3ee1d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "90734a95_f8bb89e4",
+        "filename": "services/core/java/com/android/server/am/OomAdjuster.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 958,
+      "author": {
+        "id": 1929016
+      },
+      "writtenOn": "2021-12-15T08:50:58Z",
+      "side": 1,
+      "message": "Hi, Mr Jing Ji, i saw commit 853d50, this line is change from pass ProcessList.UNKNOWN_ADJ to getCurRawAdj(), becasue of that app can end with UNKNOWN_ADJ. I don\u0027t know how to reproduce the UNKNOWN_ADJ issue now. so i just fix incorrectly promoted issue firstly. If sequence of computation is A-\u003eB-\u003eC-\u003eD, A is cached process, B, C, D with UNKNOWN_ADJ can be updated, so current change is better than pass ProcessList.UNKNOWN_ADJ.\nFor result in UNKNOWN_ADJ issue, do you have any suggestion, calling assignCachedAdjIfNecessary again?",
+      "parentUuid": "dc772ab7_c6ffd930",
+      "revId": "37566ce7b439e4c50044ef918998685ce4e3ee1d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
