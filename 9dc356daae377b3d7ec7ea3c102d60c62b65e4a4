@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a04153fa_612a34ef",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 680,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-12-15T12:17:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a0ed53e3_9227a4e0",
+      "range": {
+        "startLine": 680,
+        "startChar": 22,
+        "endLine": 680,
+        "endChar": 29
+      },
+      "revId": "9dc356daae377b3d7ec7ea3c102d60c62b65e4a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dfc93dce_5623f999",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "93d5312f_868bff63",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 819,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-12-15T12:17:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dfc93dce_5623f999",
+      "range": {
+        "startLine": 819,
+        "startChar": 0,
+        "endLine": 819,
+        "endChar": 39
+      },
+      "revId": "9dc356daae377b3d7ec7ea3c102d60c62b65e4a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b86b868d_ecf4063d",
@@ -60,6 +108,24 @@
       "writtenOn": "2021-12-14T11:13:32Z",
       "side": 1,
       "message": "Is this still needed ? I don\u0027t think it is.",
+      "revId": "9dc356daae377b3d7ec7ea3c102d60c62b65e4a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3fe989c6_f72109a5",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1071,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-12-15T12:17:39Z",
+      "side": 1,
+      "message": "It\u0027s still called by systemReady() and systemReady() is called by SystemServer.\nI plan to have another patch to remove dependencies in SystemServer and also remove systemReady().",
+      "parentUuid": "b86b868d_ecf4063d",
       "revId": "9dc356daae377b3d7ec7ea3c102d60c62b65e4a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
