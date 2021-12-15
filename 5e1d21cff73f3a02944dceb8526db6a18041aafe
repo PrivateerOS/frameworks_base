@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9efd317f_c96e4cd0",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3727,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-12-15T16:15:07Z",
+      "side": 1,
+      "message": "nit: keys should be named consistently.\nEither name KEY_ESIM_...\nor change constant to \"oppor...\"",
+      "range": {
+        "startLine": 3727,
+        "startChar": 13,
+        "endLine": 3727,
+        "endChar": 53
+      },
+      "revId": "5e1d21cff73f3a02944dceb8526db6a18041aafe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
