@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc772ab7_c6ffd930",
+        "filename": "services/core/java/com/android/server/am/OomAdjuster.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 958,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2021-12-15T08:06:13Z",
+      "side": 1,
+      "message": "I\u0027m wondering if this would result in UKNOWN_ADJ for some of the processes at the end, as we\u0027re not calling assignCachedAdjIfNecessary anymore after that.",
+      "revId": "37566ce7b439e4c50044ef918998685ce4e3ee1d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
