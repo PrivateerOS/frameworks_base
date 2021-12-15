@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfc78749_b4846790",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-12-15T17:33:12Z",
+      "side": 1,
+      "message": "+2 for Lint to depress the complain that CTS does not provided for the new API.\nCTS cases has been updated with aosp/1895719 in advance.\nThanks",
+      "revId": "fe6b68f0ef65e864e78dcb323447aa911997f631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
