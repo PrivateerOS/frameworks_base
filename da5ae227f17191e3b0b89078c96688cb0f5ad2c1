@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6276fe83_7744dbb7",
+        "filename": "core/java/com/android/server/SystemConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1755,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2021-12-16T19:32:03Z",
+      "side": 1,
+      "message": "oh, it can\u0027t... Why is SystemConfigTest in a different package?..",
+      "parentUuid": "6340548f_012349f8",
+      "range": {
+        "startLine": 1755,
+        "startChar": 4,
+        "endLine": 1755,
+        "endChar": 10
+      },
+      "revId": "da5ae227f17191e3b0b89078c96688cb0f5ad2c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4f11fd7d_fb2aeaad",
