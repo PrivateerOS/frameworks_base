@@ -52,6 +52,24 @@
       "parentUuid": "90734a95_f8bb89e4",
       "revId": "37566ce7b439e4c50044ef918998685ce4e3ee1d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2aaf576a_27cbfd91",
+        "filename": "services/core/java/com/android/server/am/OomAdjuster.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 958,
+      "author": {
+        "id": 1929016
+      },
+      "writtenOn": "2021-12-16T06:36:27Z",
+      "side": 1,
+      "message": "thanks!",
+      "parentUuid": "2036bd2b_67fe6a1f",
+      "revId": "37566ce7b439e4c50044ef918998685ce4e3ee1d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
