@@ -1,0 +1,56 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018524669",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/169248?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e8cdd85a_0811b235",
+        "filename": "services/core/java/com/android/server/location/GpsLocationProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1962,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-17T21:48:21Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 1962,
+        "startChar": 0,
+        "endLine": 1962,
+        "endChar": 112
+      },
+      "revId": "699f76262961ef75a770c9fa6e635a4ed9834fb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018524669",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/169248?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "9a30b061_a786dde5",
+        "filename": "services/core/jni/com_android_server_location_GpsLocationProvider.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 635,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-17T21:48:21Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 635,
+        "startChar": 0,
+        "endLine": 635,
+        "endChar": 111
+      },
+      "revId": "699f76262961ef75a770c9fa6e635a4ed9834fb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
