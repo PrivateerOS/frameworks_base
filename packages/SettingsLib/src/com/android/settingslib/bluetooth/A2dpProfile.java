@@ -311,21 +311,24 @@ public class A2dpProfile implements LocalBluetoothProfile {
 
         int index = -1;
         switch (codecType) {
-           case BluetoothCodecConfig.SOURCE_CODEC_TYPE_SBC:
-               index = 1;
-               break;
-           case BluetoothCodecConfig.SOURCE_CODEC_TYPE_AAC:
-               index = 2;
-               break;
-           case BluetoothCodecConfig.SOURCE_CODEC_TYPE_APTX:
-               index = 3;
-               break;
-           case BluetoothCodecConfig.SOURCE_CODEC_TYPE_APTX_HD:
-               index = 4;
-               break;
-           case BluetoothCodecConfig.SOURCE_CODEC_TYPE_LDAC:
-               index = 5;
-               break;
+            case BluetoothCodecConfig.SOURCE_CODEC_TYPE_SBC:
+                index = 1;
+                break;
+            case BluetoothCodecConfig.SOURCE_CODEC_TYPE_AAC:
+                index = 2;
+                break;
+            case BluetoothCodecConfig.SOURCE_CODEC_TYPE_APTX:
+                index = 3;
+                break;
+            case BluetoothCodecConfig.SOURCE_CODEC_TYPE_APTX_HD:
+                index = 4;
+                break;
+            case BluetoothCodecConfig.SOURCE_CODEC_TYPE_LDAC:
+                index = 5;
+                break;
+            case BluetoothCodecConfig.SOURCE_CODEC_TYPE_LC3:
+                index = 6;
+                break;
            }
 
         if (index < 0) {
