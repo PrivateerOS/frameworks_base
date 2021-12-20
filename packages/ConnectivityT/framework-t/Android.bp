@@ -44,6 +44,7 @@ filegroup {
 filegroup {
     name: "framework-connectivity-netstats-aidl-export-sources",
     srcs: [
+        "aidl-export/android/net/NetworkStateSnapshot.aidl",
         "aidl-export/android/net/NetworkStats.aidl",
         "aidl-export/android/net/NetworkTemplate.aidl",
     ],
