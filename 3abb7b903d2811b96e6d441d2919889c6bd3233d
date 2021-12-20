@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb1b495d_ecc65f6f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396139
+      },
+      "writtenOn": "2021-12-20T13:40:32Z",
+      "side": 1,
+      "message": "Hi team,\nWe found some apps that can backgroud start by adding invisible window on virtual display self-created, so please help check whether the change is rational.",
+      "revId": "3abb7b903d2811b96e6d441d2919889c6bd3233d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
