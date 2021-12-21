@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a488b6e_88c630ff",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkTemplate.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1155,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-12-21T16:21:17Z",
+      "side": 1,
+      "message": "Should NETWORK_TYPE_5G_NSA be also considered?",
+      "range": {
+        "startLine": 1155,
+        "startChar": 24,
+        "endLine": 1155,
+        "endChar": 41
+      },
+      "revId": "63b03c8f380cb9a8d11c41135be9ab2776f5a4cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
