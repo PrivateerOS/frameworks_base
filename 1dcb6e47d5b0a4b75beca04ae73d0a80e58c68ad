@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "523063ef_28ba175c",
+        "filename": "services/tests/servicestests/src/com/android/server/systemconfig/SystemConfigTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2021-12-21T16:22:18Z",
+      "side": 1,
+      "message": "nit: I\u0027d still use apexDir here just to make sure \"apex\" corresponds to the same directory, instead of potentially being in different root folders.",
+      "range": {
+        "startLine": 349,
+        "startChar": 16,
+        "endLine": 349,
+        "endChar": 41
+      },
+      "revId": "1dcb6e47d5b0a4b75beca04ae73d0a80e58c68ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52527e3b_cc0197cc",
+        "filename": "services/tests/servicestests/src/com/android/server/systemconfig/SystemConfigTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2021-12-21T16:22:18Z",
+      "side": 1,
+      "message": "nit: combine this\n\nFileReader permReader \u003d new FileReader(permissionFile);",
+      "range": {
+        "startLine": 527,
+        "startChar": 31,
+        "endLine": 528,
+        "endChar": 52
+      },
+      "revId": "1dcb6e47d5b0a4b75beca04ae73d0a80e58c68ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
