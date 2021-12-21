@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8fbb210b_0717dd33",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/IpSecService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1249,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-21T14:57:21Z",
+      "side": 1,
+      "message": "this function dup the fd to prevent caller from unexpectedly close the socket.\nIt seems to me you might need to close either the pfd or the socket before leaving the function.",
+      "range": {
+        "startLine": 1249,
+        "startChar": 66,
+        "endLine": 1249,
+        "endChar": 84
+      },
+      "revId": "bbea7647d5927969cc3ab7901d16aec4d349e3ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
