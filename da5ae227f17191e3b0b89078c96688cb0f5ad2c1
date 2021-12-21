@@ -71,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b715c8ec_f99cc408",
+        "filename": "services/tests/servicestests/src/com/android/server/systemconfig/SystemConfigTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-12-21T15:11:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f11fd7d_fb2aeaad",
+      "range": {
+        "startLine": 341,
+        "startChar": 19,
+        "endLine": 341,
+        "endChar": 54
+      },
+      "revId": "da5ae227f17191e3b0b89078c96688cb0f5ad2c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1caab5af_e36905de",
@@ -84,6 +108,30 @@
       "writtenOn": "2021-12-16T19:31:08Z",
       "side": 1,
       "message": "File permFile \u003d createTempFile(apexDir, \"com.android.my_module/etc/permissions/permissions.xml\", contents);\n\nthis is more concise?",
+      "range": {
+        "startLine": 348,
+        "startChar": 0,
+        "endLine": 350,
+        "endChar": 61
+      },
+      "revId": "da5ae227f17191e3b0b89078c96688cb0f5ad2c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f20843e2_8ad62c6e",
+        "filename": "services/tests/servicestests/src/com/android/server/systemconfig/SystemConfigTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-12-21T15:11:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1caab5af_e36905de",
       "range": {
         "startLine": 348,
         "startChar": 0,
@@ -140,6 +188,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d92e13d_43850f05",
+        "filename": "services/tests/servicestests/src/com/android/server/systemconfig/SystemConfigTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-12-21T15:11:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f9d2aa4_96f1f898",
+      "range": {
+        "startLine": 362,
+        "startChar": 52,
+        "endLine": 362,
+        "endChar": 60
+      },
+      "revId": "da5ae227f17191e3b0b89078c96688cb0f5ad2c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5d59e96_39771f72",
+        "filename": "services/tests/servicestests/src/com/android/server/systemconfig/SystemConfigTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-12-21T15:11:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a9f853ea_d23c3aeb",
+      "range": {
+        "startLine": 362,
+        "startChar": 0,
+        "endLine": 362,
+        "endChar": 61
+      },
+      "revId": "da5ae227f17191e3b0b89078c96688cb0f5ad2c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "764be33c_9704cc32",
@@ -163,6 +259,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e0fd134_af819c80",
+        "filename": "services/tests/servicestests/src/com/android/server/systemconfig/SystemConfigTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-12-21T15:11:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "764be33c_9704cc32",
+      "range": {
+        "startLine": 367,
+        "startChar": 0,
+        "endLine": 369,
+        "endChar": 9
+      },
+      "revId": "da5ae227f17191e3b0b89078c96688cb0f5ad2c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "875ad889_85d83726",
@@ -176,6 +296,30 @@
       "writtenOn": "2021-12-16T19:31:08Z",
       "side": 1,
       "message": "you can keep the old method, and just replace mkdir with mkdirs(). Then you should be able to call this with createTempSubfolder(\"/apex/foo/etc/\") for example.",
+      "range": {
+        "startLine": 549,
+        "startChar": 0,
+        "endLine": 554,
+        "endChar": 9
+      },
+      "revId": "da5ae227f17191e3b0b89078c96688cb0f5ad2c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1d45e66_73be7d78",
+        "filename": "services/tests/servicestests/src/com/android/server/systemconfig/SystemConfigTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 554,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2021-12-21T15:11:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "875ad889_85d83726",
       "range": {
         "startLine": 549,
         "startChar": 0,
