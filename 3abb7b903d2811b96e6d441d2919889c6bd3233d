@@ -33,6 +33,24 @@
       "message": "This was fixed in internal by adding \"\u0026\u0026 mAttrs.type !\u003d TYPE_PRIVATE_PRESENTATION\".",
       "revId": "3abb7b903d2811b96e6d441d2919889c6bd3233d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6533be26_6bd76eb4",
+        "filename": "services/core/java/com/android/server/wm/WindowState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3536,
+      "author": {
+        "id": 1396139
+      },
+      "writtenOn": "2021-12-21T03:49:53Z",
+      "side": 1,
+      "message": "OK, so when we will get new patch from google? I\u0027m a developer from Xiaomi in China.",
+      "parentUuid": "f93912d3_82353ce3",
+      "revId": "3abb7b903d2811b96e6d441d2919889c6bd3233d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
