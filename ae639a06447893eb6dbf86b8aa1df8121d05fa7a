@@ -16,6 +16,23 @@
       "message": "sharkey@ to cc",
       "revId": "ae639a06447893eb6dbf86b8aa1df8121d05fa7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d25d95a_18d133ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2021-12-21T18:40:52Z",
+      "side": 1,
+      "message": "@ricow I have a more detailed/optimal Proguard config in a separate change, but I want to start with this more conservative one when we first flip on R8, and then we can relax. ",
+      "revId": "ae639a06447893eb6dbf86b8aa1df8121d05fa7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
