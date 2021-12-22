@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e517430c_5082d64b",
+        "filename": "services/proguard.flags",
+        "patchSetId": 4
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1127078
+      },
+      "writtenOn": "2021-12-22T05:27:57Z",
+      "side": 1,
+      "message": "should this be allowshrinking to actually allow tree shaking to remove entries?",
+      "revId": "edb1339a3293c7cacaf824d9e13a9b08f96d355d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
