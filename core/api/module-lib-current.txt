@@ -202,6 +202,10 @@ package android.net {
     field @NonNull public static final android.os.Parcelable.Creator<android.net.EthernetNetworkSpecifier> CREATOR;
   }
 
+  public final class IpSecConfiguration {
+    method @NonNull public static java.util.Set<java.lang.String> loadIpSecAlorithms(@NonNull android.content.res.Resources);
+  }
+
   public static final class IpSecManager.UdpEncapsulationSocket implements java.lang.AutoCloseable {
     method public int getResourceId();
   }
