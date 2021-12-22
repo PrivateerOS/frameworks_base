@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0fe4b1e9_bcbe801e",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkTemplate.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1119,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-22T07:50:06Z",
+      "side": 1,
+      "message": "Sure, but you could fail fast and throw IAE if !isRatTypeSupported",
+      "range": {
+        "startLine": 1119,
+        "startChar": 21,
+        "endLine": 1119,
+        "endChar": 38
+      },
+      "revId": "63b03c8f380cb9a8d11c41135be9ab2776f5a4cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0a488b6e_88c630ff",
         "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkTemplate.java",
         "patchSetId": 6
@@ -19,6 +42,99 @@
         "startChar": 24,
         "endLine": 1155,
         "endChar": 41
+      },
+      "revId": "63b03c8f380cb9a8d11c41135be9ab2776f5a4cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b70d6d8a_e669cd46",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkTemplate.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1155,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-22T07:50:06Z",
+      "side": 1,
+      "message": "+1",
+      "parentUuid": "0a488b6e_88c630ff",
+      "range": {
+        "startLine": 1155,
+        "startChar": 24,
+        "endLine": 1155,
+        "endChar": 41
+      },
+      "revId": "63b03c8f380cb9a8d11c41135be9ab2776f5a4cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d06b5d54_0a13488d",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkTemplate.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1162,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-22T07:50:06Z",
+      "side": 1,
+      "message": "validate ?",
+      "range": {
+        "startLine": 1162,
+        "startChar": 21,
+        "endLine": 1162,
+        "endChar": 27
+      },
+      "revId": "63b03c8f380cb9a8d11c41135be9ab2776f5a4cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4e838a6_5d43dbda",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkTemplate.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1164,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-22T07:50:06Z",
+      "side": 1,
+      "message": "I had a little bit of trouble figuring out what this is doing for non-mobile types. Can we clarify the code and the error message at the same time with something like\n\n  if (mMatchRule...) {\n    if (!isRatTypeSupported) {\n      throw ISE(\"Invalid ratType(\"...);\n    }\n  } else {\n    throw new ISE(\"Rule \" + mMatchRule + \" does not support RAT types\");\n  }",
+      "range": {
+        "startLine": 1164,
+        "startChar": 31,
+        "endLine": 1164,
+        "endChar": 43
+      },
+      "revId": "63b03c8f380cb9a8d11c41135be9ab2776f5a4cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4fa56cae_133b9177",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkTemplate.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1169,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-22T07:50:06Z",
+      "side": 1,
+      "message": "State (the caller isn\u0027t passing an illegal argument here, it was earlier)",
+      "range": {
+        "startLine": 1169,
+        "startChar": 29,
+        "endLine": 1169,
+        "endChar": 37
       },
       "revId": "63b03c8f380cb9a8d11c41135be9ab2776f5a4cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
