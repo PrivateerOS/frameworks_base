@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8650495d_273f3412",
+        "filename": "core/api/current.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 26482,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-12-22T02:01:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "14beae59_0052fd51",
+      "range": {
+        "startLine": 26482,
+        "startChar": 63,
+        "endLine": 26482,
+        "endChar": 83
+      },
+      "revId": "5cf6e2c1774b1f0593392402aae29f377d72d06d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "58f8739f_206a5331",
@@ -54,6 +78,30 @@
       "writtenOn": "2021-12-21T06:39:42Z",
       "side": 1,
       "message": "Routes",
+      "range": {
+        "startLine": 26630,
+        "startChar": 46,
+        "endLine": 26630,
+        "endChar": 51
+      },
+      "revId": "5cf6e2c1774b1f0593392402aae29f377d72d06d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5473cd35_21629bde",
+        "filename": "core/api/current.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 26630,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-12-22T02:01:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "58f8739f_206a5331",
       "range": {
         "startLine": 26630,
         "startChar": 46,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "16528bf3_9e7cefb3",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-12-22T02:01:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d3d0d0da_545e51a5",
+      "range": {
+        "startLine": 146,
+        "startChar": 32,
+        "endLine": 146,
+        "endChar": 37
+      },
+      "revId": "5cf6e2c1774b1f0593392402aae29f377d72d06d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fa783447_55a9dbdd",
@@ -100,6 +172,30 @@
       "writtenOn": "2021-12-21T06:39:42Z",
       "side": 1,
       "message": "I think this is no longer called because the only caller is in the constructor of IkeV2VpnProfile and you fixed it",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 75,
+        "endChar": 0
+      },
+      "revId": "5cf6e2c1774b1f0593392402aae29f377d72d06d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce0faaa4_cd94791e",
+        "filename": "core/java/android/net/PlatformVpnProfile.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-12-22T02:01:47Z",
+      "side": 1,
+      "message": "removed",
+      "parentUuid": "fa783447_55a9dbdd",
       "range": {
         "startLine": 71,
         "startChar": 0,
