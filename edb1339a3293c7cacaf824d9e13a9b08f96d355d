@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b78b07e2_7b1abe4f",
+        "filename": "services/proguard.flags",
+        "patchSetId": 4
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2021-12-22T16:03:17Z",
+      "side": 1,
+      "message": "This is intentionally an extremely conservative config that doesn\u0027t do extensive (root) tree shaking. I have a follow-up config that is far more granular, but I\u0027m thinking we can land in stages to de-risk. Thoughts?",
+      "parentUuid": "e517430c_5082d64b",
+      "revId": "edb1339a3293c7cacaf824d9e13a9b08f96d355d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "aeefbc96_64eabe9c",
         "filename": "services/proguard.flags",
         "patchSetId": 4
@@ -48,6 +66,24 @@
       "writtenOn": "2021-12-22T07:43:55Z",
       "side": 1,
       "message": "Change this to a @Keep annotation in the source - or add a TODO and open a bug to do so.",
+      "revId": "edb1339a3293c7cacaf824d9e13a9b08f96d355d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02bf78a3_b5b2348c",
+        "filename": "services/proguard.flags",
+        "patchSetId": 4
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2021-12-22T16:03:17Z",
+      "side": 1,
+      "message": "Thanks for flagging. I have aosp/1923478 out for review so we can use @Keep in system_server. This whole file will be changing quite a bit, and I\u0027d like to start using @Keep over these declarative rules.",
+      "parentUuid": "aeefbc96_64eabe9c",
       "revId": "edb1339a3293c7cacaf824d9e13a9b08f96d355d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
