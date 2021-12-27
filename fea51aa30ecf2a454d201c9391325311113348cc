@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebe2670e_68f1d6b1",
+        "filename": "core/java/android/net/PlatformVpnProfile.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-27T11:26:48Z",
+      "side": 1,
+      "message": "Sorry I realize only now, but \"isExclude\" is really broken grammar. Let\u0027s have \"getExcludeLocalRoutes\", which is not as bad, and the member can be mExcludeLocalRoutes.",
+      "range": {
+        "startLine": 89,
+        "startChar": 25,
+        "endLine": 89,
+        "endChar": 27
+      },
+      "revId": "fea51aa30ecf2a454d201c9391325311113348cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
