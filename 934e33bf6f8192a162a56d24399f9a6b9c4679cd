@@ -1,0 +1,56 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018762001",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1934463?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "19dd9ef2_f391d82a",
+        "filename": "core/java/android/hardware/biometrics/BiometricPrompt.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1079,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-28T07:56:02Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 1079,
+        "startChar": 0,
+        "endLine": 1079,
+        "endChar": 108
+      },
+      "revId": "934e33bf6f8192a162a56d24399f9a6b9c4679cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018762001",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1934463?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "6569d6ad_b8454f64",
+        "filename": "services/core/java/com/android/server/biometrics/sensors/fingerprint/FingerprintService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-28T07:56:02Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 336,
+        "startChar": 0,
+        "endLine": 336,
+        "endChar": 101
+      },
+      "revId": "934e33bf6f8192a162a56d24399f9a6b9c4679cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
