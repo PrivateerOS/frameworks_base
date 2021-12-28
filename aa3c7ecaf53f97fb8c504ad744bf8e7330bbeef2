@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018775501",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1934459?revision\u003d3",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "779fc5a2_70667a05",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 581,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-28T17:06:29Z",
+      "side": 1,
+      "message": "Prefer to use mContext.getSystemService(NetworkPolicyManager.class) instead to avoid the cast.",
+      "range": {
+        "startLine": 581,
+        "startChar": 49,
+        "endLine": 581,
+        "endChar": 98
+      },
+      "revId": "aa3c7ecaf53f97fb8c504ad744bf8e7330bbeef2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
