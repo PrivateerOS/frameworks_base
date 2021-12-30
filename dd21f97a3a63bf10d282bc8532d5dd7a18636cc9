@@ -1,0 +1,56 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018803250",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1934459?revision\u003d4",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e990e9d8_52212657",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 830,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-30T03:51:45Z",
+      "side": 1,
+      "message": "Prefer to use mContext.getSystemService(NetworkPolicyManager.class) instead to avoid the cast.",
+      "range": {
+        "startLine": 830,
+        "startChar": 24,
+        "endLine": 830,
+        "endChar": 73
+      },
+      "revId": "dd21f97a3a63bf10d282bc8532d5dd7a18636cc9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018803250",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1934459?revision\u003d4",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "452f9c80_7aac3964",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2118,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-30T03:51:45Z",
+      "side": 1,
+      "message": "Prefer to use mContext.getSystemService(NetworkPolicyManager.class) instead to avoid the cast.",
+      "range": {
+        "startLine": 2118,
+        "startChar": 21,
+        "endLine": 2118,
+        "endChar": 70
+      },
+      "revId": "dd21f97a3a63bf10d282bc8532d5dd7a18636cc9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
