@@ -60,6 +60,7 @@ package android.media.audio.common;
  * {@hide}
  */
 @Backing(type="int")
+@VintfStability
 enum AudioChannelMask {
     /**
      * must be 0 for compatibility
