@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14998420_c6a093c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1831528
+      },
+      "writtenOn": "2022-01-04T19:01:25Z",
+      "side": 1,
+      "message": "approach LGTM to mitigate possibility of blocking method. If this is already tested and is still useful in fixing the original issue, patch LGTM.",
+      "revId": "ff0f688ca4d57d3f8a88d1cf2247f34dcb9cb6d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
