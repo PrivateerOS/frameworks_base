@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce1ed98c_8a8aadb0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2022-01-04T19:22:04Z",
+      "side": 1,
+      "message": "is this a cherrypick? if so please add MERGED-IN TAG to avoid double merging to master which will cause merge conflict",
+      "revId": "a9ea8c2b261a529cb1a867e0c7a873c3143d3097",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
