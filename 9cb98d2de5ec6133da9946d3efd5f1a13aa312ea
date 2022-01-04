@@ -33,6 +33,23 @@
       "message": "This will cause errors in TvInputHardwareManager and TIS, since invalid physical address or port id is ignored in several places in TIF.\nIf a DEVICE_EVENT_ADD_DEVICE event is ignored, the follwing DEVICE_EVENT_UPDATE_DEVICE would not work as expected.",
       "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae334841_9e7c1239",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1363,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2022-01-04T03:09:26Z",
+      "side": 1,
+      "message": "Adding/updating a CEC deviceInfo with invalid port id(E.g. -1) causes issues here.\nIn such case, mHdmiDeviceList has correct CEC deviceInfo, but mHdmiInputIdMap doesn\u0027t have correct HDMI input id mapping.",
+      "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
