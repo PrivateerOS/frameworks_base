@@ -16,6 +16,24 @@
       "message": "approach LGTM to mitigate possibility of blocking method. If this is already tested and is still useful in fixing the original issue, patch LGTM.",
       "revId": "ff0f688ca4d57d3f8a88d1cf2247f34dcb9cb6d7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "883429d3_afe108fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1853071
+      },
+      "writtenOn": "2022-01-04T20:01:51Z",
+      "side": 1,
+      "message": "Yes, it was tested and is still useful in fixing the original issue.\n\nThanks, Sonny!",
+      "parentUuid": "14998420_c6a093c3",
+      "revId": "ff0f688ca4d57d3f8a88d1cf2247f34dcb9cb6d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
