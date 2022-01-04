@@ -16,6 +16,23 @@
       "message": "We tested with a device that sends an invalid physical address at first, and corrects its address later on.\nIt will make TvInput framework fail to update the TvInputInfo.\nWe need to consider such case since the behavior of CEC devices on the market might send unexpected parameters\n\nCan we also use \"remove than add\" instead of DEVICE_EVENT_UPDATE_DEVICE when there\u0027s no TvInputInfo with current info.getId()?\nE.g. check with mHdmiInputIdMap.get(info.getId()); of TvInput framework",
       "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4133990e_a0e55fdf",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecNetwork.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 378,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2022-01-04T03:03:13Z",
+      "side": 1,
+      "message": "This will cause errors in TvInputHardwareManager and TIS, since invalid physical address or port id is ignored in several places in TIF.\nIf a DEVICE_EVENT_ADD_DEVICE event is ignored, the follwing DEVICE_EVENT_UPDATE_DEVICE would not work as expected.",
+      "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
