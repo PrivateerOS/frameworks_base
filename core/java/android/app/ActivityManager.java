@@ -2893,8 +2893,7 @@ public class ActivityManager {
         public static final int FLAG_PERSISTENT = 1<<1;
 
         /**
-         * Constant for {@link #flags}: this process is associated with a
-         * persistent system app.
+         * Constant for {@link #flags}: this process has activities running
          * @hide
          */
         @UnsupportedAppUsage(maxTargetSdk = Build.VERSION_CODES.R, trackingBug = 170729553)
