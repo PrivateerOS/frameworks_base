@@ -9520,6 +9520,9 @@ package android.bluetooth {
     field @RequiresPermission(android.Manifest.permission.BLUETOOTH_CONNECT) public static final String ACTION_LE_AUDIO_CONNECTION_STATE_CHANGED = "android.bluetooth.action.LE_AUDIO_CONNECTION_STATE_CHANGED";
   }
 
+  @java.lang.annotation.Retention(java.lang.annotation.RetentionPolicy.CLASS) public static @interface BluetoothLeAudio.AudioLocation {
+  }
+
   public final class BluetoothLeAudioCodecConfig {
     method @NonNull public String getCodecName();
     method public int getCodecType();
