@@ -45,6 +45,30 @@
       },
       "revId": "3986e1b76c25ac328b5c7dce24ce91239fb93ebb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6fe23bca_e8357e66",
+        "filename": "core/jni/android_server_NetworkManagementSocketTagger.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-01-07T04:07:19Z",
+      "side": 1,
+      "message": "Attempted in aosp/1940498 , PTAL.",
+      "parentUuid": "684ea6a6_b60368ce",
+      "range": {
+        "startLine": 69,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 47
+      },
+      "revId": "3986e1b76c25ac328b5c7dce24ce91239fb93ebb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
