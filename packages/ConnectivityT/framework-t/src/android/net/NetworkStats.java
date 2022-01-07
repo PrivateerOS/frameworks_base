@@ -16,6 +16,8 @@
 
 package android.net;
 
+import static android.annotation.SystemApi.Client.MODULE_LIBRARIES;
+
 import static com.android.net.module.util.NetworkStatsUtils.multiplySafeByRational;
 
 import android.annotation.IntDef;
@@ -383,6 +385,78 @@ public final class NetworkStats implements Parcelable {
             this.operations += another.operations;
         }
 
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        @Nullable public String getIface() {
+            return iface;
+        }
+
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        public int getUid() {
+            return uid;
+        }
+
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        public int getSet() {
+            return set;
+        }
+
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        public int getTag() {
+            return tag;
+        }
+
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        public int getMetered() {
+            return metered;
+        }
+
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        public int getRoaming() {
+            return roaming;
+        }
+
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        public int getDefaultNetwork() {
+            return defaultNetwork;
+        }
+
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        public long getRxBytes() {
+            return rxBytes;
+        }
+
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        public long getRxPackets() {
+            return rxPackets;
+        }
+
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        public long getTxBytes() {
+            return txBytes;
+        }
+
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        public long getTxPackets() {
+            return txPackets;
+        }
+
+        /** @hide */
+        @SystemApi(client = MODULE_LIBRARIES)
+        public long getOperations() {
+            return operations;
+        }
+
         @Override
         public String toString() {
             final StringBuilder builder = new StringBuilder();
@@ -593,7 +667,7 @@ public final class NetworkStats implements Parcelable {
      * @hide
      */
     @UnsupportedAppUsage
-    public Entry getValues(int i, Entry recycle) {
+    public Entry getValues(int i, @NonNull Entry recycle) {
         final Entry entry = recycle != null ? recycle : new Entry();
         entry.iface = iface[i];
         entry.uid = uid[i];
