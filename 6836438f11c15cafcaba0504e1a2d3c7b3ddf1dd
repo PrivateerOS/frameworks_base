@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "955bc971_4bb9b035",
+        "filename": "packages/ConnectivityT/framework-t/src/android/app/usage/NetworkStatsManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-07T14:15:02Z",
+      "side": 1,
+      "message": "Hmmm, on second thought.\nExpose this boolean might not be a good idea.\nIt might make this API more confusing.\nSorry for misleading.\n\nTagged data will be duplicated to other recorders as if they are not tagged.\nThis is used to return overall statistics.\nIf we include tagged data here.\nThe returned data will be more than what user expected. e.g.\nUID_A, TAG_NONE, 100MB\nUID_B, TAG_NONE, 50MB\nUID_B, 0xFF, 50MB\n\nAs you can see if UID_B actually transferred 50MB, it will show 50MB in 2 different entries. I think this might not be good from API point of view.\n\nUpload aosp/1940814 as an alternative solution.\nAnd +jchalard@ to input.",
+      "range": {
+        "startLine": 374,
+        "startChar": 80,
+        "endLine": 374,
+        "endChar": 91
+      },
+      "revId": "6836438f11c15cafcaba0504e1a2d3c7b3ddf1dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
