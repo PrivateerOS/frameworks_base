@@ -22,6 +22,29 @@
       },
       "revId": "3986e1b76c25ac328b5c7dce24ce91239fb93ebb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "684ea6a6_b60368ce",
+        "filename": "core/jni/android_server_NetworkManagementSocketTagger.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2022-01-07T02:23:44Z",
+      "side": 1,
+      "message": "this implementation needs to be replaced with direct write into the appropriate bpf maps.\n\nthe implementation in fwmarkclient/server of these 2 functions needs to be deleted\n\n\nDEFINE_BPF_MAP_GRO(uid_counterset_map, HASH, uint32_t, uint8_t, UID_COUNTERSET_MAP_SIZE, AID_NET_BW_ACCT)\n                  \nshould be changed either to be GRW - assuming we understand who is in the group.\n\nor change the owner to AID_SYSTEM, and grant netd (via netd.rc) membership in the group(s).",
+      "range": {
+        "startLine": 69,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 47
+      },
+      "revId": "3986e1b76c25ac328b5c7dce24ce91239fb93ebb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
