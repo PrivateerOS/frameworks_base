@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3daa02b9_48cab9fe",
+        "filename": "core/jni/android_server_NetworkManagementSocketTagger.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1349877
+      },
+      "writtenOn": "2022-01-07T09:46:35Z",
+      "side": 1,
+      "message": "Let\u0027s do it in follow-up commits.",
+      "parentUuid": "7d10d702_917c9bc6",
+      "range": {
+        "startLine": 33,
+        "startChar": 12,
+        "endLine": 33,
+        "endChar": 31
+      },
+      "revId": "3986e1b76c25ac328b5c7dce24ce91239fb93ebb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "684ea6a6_b60368ce",
         "filename": "core/jni/android_server_NetworkManagementSocketTagger.cpp",
         "patchSetId": 1
