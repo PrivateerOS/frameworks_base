@@ -266,7 +266,7 @@ public class BatchingAlarmStore implements AlarmStore {
         final int n = mAlarmBatches.size();
         for (int i = 0; i < n; i++) {
             Batch b = mAlarmBatches.get(i);
-            if ((b.mFlags & AlarmManager.FLAG_STANDALONE) == 0 && b.canHold(whenElapsed, maxWhen)) {
+            if (b.canHold(whenElapsed, maxWhen)) {
                 return i;
             }
         }
