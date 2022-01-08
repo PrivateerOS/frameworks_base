@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e2fe47a_f5fd22b1",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 5386,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-01-08T10:32:58Z",
+      "side": 0,
+      "message": "IIUC, the caller uid here is SYSTEM_UID while calling getNetworkUidBytes through NSS but in your patch, it will depend on who opens the session.\n uidComplete.getSummary(template, start, end, NetworkStatsAccess.Level.DEVICE,\n                android.os.Process.SYSTEM_UID);\n                \nto\n\n private INetworkStatsSession openSessionInternal(final int flags, final String callingPackage) {\n        final int callingUid \u003d Binder.getCallingUid();\n ...\n return new INetworkStatsSession.Stub() {\n            private final int mCallingUid \u003d callingUid;\n ...\n final NetworkStats stats \u003d getUidComplete()\n                            .getSummary(template, start, end, mAccessLevel, mCallingUid);\n                            \nSo, does this still SYSTEM_UID if NPMS opens the session?",
+      "range": {
+        "startLine": 5386,
+        "startChar": 33,
+        "endLine": 5386,
+        "endChar": 51
+      },
+      "revId": "bff9cf403a8da39d078c2046b779eaac597875cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

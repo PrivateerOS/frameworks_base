@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7391e25f_a9955d03",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-01-08T10:32:58Z",
+      "side": 1,
+      "message": "LGTM as long as the question is clarified.",
+      "revId": "d3e6c1103c23a4fb9a995488a9a598cd0a4c77f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cdc0a65d_ce454224",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 766,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-01-08T10:32:58Z",
+      "side": 1,
+      "message": "@VisibleForTesting",
+      "range": {
+        "startLine": 766,
+        "startChar": 4,
+        "endLine": 766,
+        "endChar": 10
+      },
+      "revId": "d3e6c1103c23a4fb9a995488a9a598cd0a4c77f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
