@@ -100,6 +100,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a64ce480_6bf890ef",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-01-10T16:59:03Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "037311ed_b3f069e8",
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "59873706_c3d065de",
@@ -113,6 +131,24 @@
       "writtenOn": "2022-01-10T16:57:45Z",
       "side": 1,
       "message": "I am having a hard time following this change, either more docs with examples, or an actual example would help..",
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d36b2eb7_78e1fb4b",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-01-10T16:59:03Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "59873706_c3d065de",
       "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
