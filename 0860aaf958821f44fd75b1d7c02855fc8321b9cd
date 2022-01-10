@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2599049e_c842e19a",
+        "filename": "api/api.go",
+        "patchSetId": 5
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2022-01-10T17:27:51Z",
+      "side": 1,
+      "message": "Could you rename the \"api-versions-xml-public-filtered\" module to \"frameworks-base-api-versions-xml-public-filtered\" so this can depend on the module name like the other submodules, e.g. ctx.ModuleName() + \"-versions-xml-public-filtered\".\n\nYou also need to rename:\nservices-system-server-current.txt\nservices-system-server-removed.txt\n\nto:\nframeworks-base-api-system-server-current.txt\nframeworks-base-api-system-server-removed.txt",
+      "range": {
+        "startLine": 140,
+        "startChar": 35,
+        "endLine": 140,
+        "endChar": 67
+      },
+      "revId": "0860aaf958821f44fd75b1d7c02855fc8321b9cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
