@@ -1,0 +1,107 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f80f9d6_b844fd62",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2022-01-10T16:39:21Z",
+      "side": 1,
+      "message": "It would be helpful if you could provide an example of how this would be used and what it will replace. That way I can do a better job of reviewing it as I can check that it will do what you want.\n\nRather than adding them here as plain text it would be better to upload the follow up changes that will use this module to replace lots of boiler plate. That way presubmit will do a lot of the checking for us.",
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb06f163_ea977217",
+        "filename": "api/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2022-01-10T16:39:21Z",
+      "side": 1,
+      "message": "The robo leaf team have been trying to reduce the number of Soong plugins, i.e. Soong code outside build/soong. Have you discussed this with them?",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 20
+      },
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38eb52a1_d05deecc",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2022-01-10T16:39:21Z",
+      "side": 1,
+      "message": "Is this module a good place to temporarily disable the linting of ART as you discussed in http://b/208656169?",
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7db1f883_3f767dd7",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2022-01-10T16:39:21Z",
+      "side": 1,
+      "message": "What about system-current.txt files and similar?",
+      "range": {
+        "startLine": 82,
+        "startChar": 1,
+        "endLine": 82,
+        "endChar": 34
+      },
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "780ed87b_b349a392",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2022-01-10T16:39:21Z",
+      "side": 1,
+      "message": "I know that you\u0027ve removed this elsewhere as it is an alias for \"sdk\" so makes sense to remove it here.",
+      "range": {
+        "startLine": 118,
+        "startChar": 29,
+        "endLine": 118,
+        "endChar": 36
+      },
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
