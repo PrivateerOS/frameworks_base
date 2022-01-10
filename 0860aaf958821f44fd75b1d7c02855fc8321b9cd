@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bfccc064_c59152f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-01-10T18:13:54Z",
+      "side": 1,
+      "message": "I should probably have kept the initial version simpler (just replacing a single module rather than 10 or so modules) to make understanding it more  straightforward. Apologies for that",
+      "revId": "0860aaf958821f44fd75b1d7c02855fc8321b9cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2599049e_c842e19a",
