@@ -200,6 +200,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c77226df_1280bbc9",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-01-10T18:18:59Z",
+      "side": 1,
+      "message": "Yeah, fair enough. Also, seeing the usage change as a follow up helped clarify most of these quetsions.",
+      "parentUuid": "d867e8a0_be8d5310",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 33,
+        "endChar": 42
+      },
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "38eb52a1_d05deecc",
