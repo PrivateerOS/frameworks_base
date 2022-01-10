@@ -46,6 +46,30 @@
       },
       "revId": "0860aaf958821f44fd75b1d7c02855fc8321b9cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45143459_8d27cfde",
+        "filename": "api/api.go",
+        "patchSetId": 5
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2022-01-10T17:55:04Z",
+      "side": 1,
+      "message": "Having hard coded module names in module types seems like a bad idea. If you had multiple instances of the module type the build would fail with a nasty duplicate module name error.\n\nI don\u0027t have any reason other than it just feels wrong.",
+      "parentUuid": "4a3ae306_c2419bd4",
+      "range": {
+        "startLine": 140,
+        "startChar": 35,
+        "endLine": 140,
+        "endChar": 67
+      },
+      "revId": "0860aaf958821f44fd75b1d7c02855fc8321b9cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
