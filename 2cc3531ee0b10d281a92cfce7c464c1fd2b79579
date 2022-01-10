@@ -85,6 +85,63 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "037311ed_b3f069e8",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-01-10T16:57:45Z",
+      "side": 1,
+      "message": "I thought all .go files should be under build/soong/ now?",
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59873706_c3d065de",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-01-10T16:57:45Z",
+      "side": 1,
+      "message": "I am having a hard time following this change, either more docs with examples, or an actual example would help..",
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e067b6b6_d2a5a2c6",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-01-10T16:57:45Z",
+      "side": 1,
+      "message": "Modules have both public and system APIs for example, is the expectation here that the module should be listed in each property below? Either way worth clarifying in the docs here or in the Android.bp usage.",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 33,
+        "endChar": 42
+      },
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "38eb52a1_d05deecc",
         "filename": "api/api.go",
         "patchSetId": 4
@@ -167,6 +224,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e163ecb0_8737e1d1",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-01-10T16:57:45Z",
+      "side": 1,
+      "message": "SdkKind or some other type?",
+      "range": {
+        "startLine": 91,
+        "startChar": 7,
+        "endLine": 91,
+        "endChar": 13
+      },
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "780ed87b_b349a392",
         "filename": "api/api.go",
         "patchSetId": 4
@@ -207,6 +287,29 @@
         "startChar": 29,
         "endLine": 118,
         "endChar": 36
+      },
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f7e9fe1_d8e53f88",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-01-10T16:57:45Z",
+      "side": 1,
+      "message": "android.RemoveFromList?",
+      "range": {
+        "startLine": 161,
+        "startChar": 5,
+        "endLine": 161,
+        "endChar": 11
       },
       "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
