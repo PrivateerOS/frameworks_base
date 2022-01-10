@@ -22,6 +22,30 @@
       },
       "revId": "0860aaf958821f44fd75b1d7c02855fc8321b9cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a3ae306_c2419bd4",
+        "filename": "api/api.go",
+        "patchSetId": 5
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-01-10T17:36:47Z",
+      "side": 1,
+      "message": "The latter has been done already: https://android-review.googlesource.com/c/platform/frameworks/base/+/1850198\n\nFor api-versions-xml-public-filtered, is there a reason to rename it? We don\u0027t have any other lint databases. Note that I\u0027m planning on replacing more boilerplaty-modules with unique names (similar to this one) in follow-ups.\n\nI also kind of dislike the long frameworks-base-api prefix, I may change it to something shorter in a followup (like \"android\" or something.).",
+      "parentUuid": "2599049e_c842e19a",
+      "range": {
+        "startLine": 140,
+        "startChar": 35,
+        "endLine": 140,
+        "endChar": 67
+      },
+      "revId": "0860aaf958821f44fd75b1d7c02855fc8321b9cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
