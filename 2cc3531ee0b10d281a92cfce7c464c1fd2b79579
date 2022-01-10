@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "55274275_ed95f736",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-01-10T16:51:54Z",
+      "side": 1,
+      "message": "There is a follow-up change uploaded already. It doesn\u0027t remove the old stuff yet, but it\u0027s ~all the other modules in the Android.bp files that defines the new combined_apis module.",
+      "parentUuid": "7f80f9d6_b844fd62",
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "eb06f163_ea977217",
@@ -31,6 +49,30 @@
       "writtenOn": "2022-01-10T16:39:21Z",
       "side": 1,
       "message": "The robo leaf team have been trying to reduce the number of Soong plugins, i.e. Soong code outside build/soong. Have you discussed this with them?",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 20
+      },
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9307d393_9125752a",
+        "filename": "api/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-01-10T16:51:54Z",
+      "side": 1,
+      "message": "I\u0027ve mentioned it to them. I can migrate it to build/soong when it\u0027s done if necessary (I want to remove additional duplication from StubLibraries.bp and ApiDocs.bp before that happens).",
+      "parentUuid": "eb06f163_ea977217",
       "range": {
         "startLine": 27,
         "startChar": 0,
@@ -58,6 +100,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "00f1586a_640fecac",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-01-10T16:51:54Z",
+      "side": 1,
+      "message": "I don\u0027t think we want to do that from here. If we trim ART\u0027s APIs from the DB, we lose linting of other modules using ART\u0027s APIs. My suggestion was to not run lint at all for ART.",
+      "parentUuid": "38eb52a1_d05deecc",
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7db1f883_3f767dd7",
@@ -81,6 +141,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3593d497_fb0af14c",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-01-10T16:51:54Z",
+      "side": 1,
+      "message": "TxtFileName \u003d current.txt\nScope \u003d system\n\ncovers that (see usage below)",
+      "parentUuid": "7db1f883_3f767dd7",
+      "range": {
+        "startLine": 82,
+        "startChar": 1,
+        "endLine": 82,
+        "endChar": 34
+      },
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "780ed87b_b349a392",
@@ -94,6 +178,30 @@
       "writtenOn": "2022-01-10T16:39:21Z",
       "side": 1,
       "message": "I know that you\u0027ve removed this elsewhere as it is an alias for \"sdk\" so makes sense to remove it here.",
+      "range": {
+        "startLine": 118,
+        "startChar": 29,
+        "endLine": 118,
+        "endChar": 36
+      },
+      "revId": "2cc3531ee0b10d281a92cfce7c464c1fd2b79579",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ece00b9_bd12832d",
+        "filename": "api/api.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-01-10T16:51:54Z",
+      "side": 1,
+      "message": "yes, removed",
+      "parentUuid": "780ed87b_b349a392",
       "range": {
         "startLine": 118,
         "startChar": 29,
