@@ -1452,8 +1452,10 @@ public class UriGrantsManagerService extends IUriGrantsManager.Stub {
             if (owner == null) {
                 throw new IllegalArgumentException("Unknown owner: " + token);
             }
-            GrantUri grantUri = uri == null ? null : new GrantUri(userId, uri, mode);
-            owner.removeUriPermission(grantUri, mode, targetPkg, targetUserId);
+            synchronized (mLock) {
+                GrantUri grantUri = uri == null ? null : new GrantUri(userId, uri, mode);
+                owner.removeUriPermission(grantUri, mode, targetPkg, targetUserId);
+            }
         }
 
         @Override
