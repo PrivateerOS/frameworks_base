@@ -46,6 +46,30 @@
       },
       "revId": "6836438f11c15cafcaba0504e1a2d3c7b3ddf1dd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d795a2df_4330990a",
+        "filename": "packages/ConnectivityT/framework-t/src/android/app/usage/NetworkStatsManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-01-11T07:26:10Z",
+      "side": 1,
+      "message": "(it looks like it may not be difficult at all, in which case I would support taking aosp/1940814)",
+      "parentUuid": "07fcfac8_31fffd34",
+      "range": {
+        "startLine": 374,
+        "startChar": 80,
+        "endLine": 374,
+        "endChar": 91
+      },
+      "revId": "6836438f11c15cafcaba0504e1a2d3c7b3ddf1dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
