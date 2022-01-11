@@ -22,6 +22,30 @@
       },
       "revId": "bff9cf403a8da39d078c2046b779eaac597875cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "06e4dedd_c97a90cc",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 5386,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-11T02:46:51Z",
+      "side": 0,
+      "message": "Yes, NPMS is always SYSTEM_UID",
+      "parentUuid": "6e2fe47a_f5fd22b1",
+      "range": {
+        "startLine": 5386,
+        "startChar": 33,
+        "endLine": 5386,
+        "endChar": 51
+      },
+      "revId": "bff9cf403a8da39d078c2046b779eaac597875cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
