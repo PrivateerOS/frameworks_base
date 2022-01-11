@@ -22,6 +22,30 @@
       },
       "revId": "6836438f11c15cafcaba0504e1a2d3c7b3ddf1dd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07fcfac8_31fffd34",
+        "filename": "packages/ConnectivityT/framework-t/src/android/app/usage/NetworkStatsManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-01-11T07:24:44Z",
+      "side": 1,
+      "message": "So IIRC this method is meant to serve the Network traffic analyzer tool in Android Studio. Today they use getSummaryForAllUids(includeTags \u003d true), right ?\n\nIf that\u0027s correct and I\u0027m reading the code right, then today the API they are using is already sending the tagged data in duplicate. Which means, their current code must be de-duplicating it. If we change this, then we or they will have to change their code to adapt to the new behavior.\n\nAPI-wise, I like aosp/1940814 best. But keep in mind how difficult it may be to adjust the existing clients.",
+      "parentUuid": "955bc971_4bb9b035",
+      "range": {
+        "startLine": 374,
+        "startChar": 80,
+        "endLine": 374,
+        "endChar": 91
+      },
+      "revId": "6836438f11c15cafcaba0504e1a2d3c7b3ddf1dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
