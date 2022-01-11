@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f2b8646_cda040c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2022-01-11T15:36:37Z",
+      "side": 1,
+      "message": "Agreed but not a big deal.\n\nI would have preferred a series of pairs of changes. The first pair has one change that adds the new module but it does nothing, and the other adds the usage in frameworks/base/api. Then for each pattern of modules have a pair of changes. One change adds the new set of generated modules and rge other one removes the modules it replaces.\n\nThey would be more difficult for you to manage if there are lots of review comments as you have to deal with conflicts and refactorings between them but easier for reviews.\n\nI\u0027m not sure if the time saving in reviews would have been worth the effort for you to split them up though.",
+      "parentUuid": "bfccc064_c59152f7",
+      "revId": "0860aaf958821f44fd75b1d7c02855fc8321b9cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2599049e_c842e19a",
