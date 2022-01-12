@@ -70,6 +70,30 @@
       },
       "revId": "6836438f11c15cafcaba0504e1a2d3c7b3ddf1dd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3de211f5_92e55b7f",
+        "filename": "packages/ConnectivityT/framework-t/src/android/app/usage/NetworkStatsManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-12T13:17:04Z",
+      "side": 1,
+      "message": "No this is for FrameworkStatsLog.BYTES_TRANSFER_BY_TAG_AND_METERED atom added by westworld team.\nIIRC the user is GMS core, where they only care about the amount of tagged data they\u0027ve created.\n\nThat being said, we\u0027ll change our code to adapt current behavior.\nThat is to say to query non-tagged data and tagged data as before,\nbut use public api.\n\nAnd we can have follow-up meetings with them after IC to see if they really need\nnon-tagged data.",
+      "parentUuid": "d795a2df_4330990a",
+      "range": {
+        "startLine": 374,
+        "startChar": 80,
+        "endLine": 374,
+        "endChar": 91
+      },
+      "revId": "6836438f11c15cafcaba0504e1a2d3c7b3ddf1dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
