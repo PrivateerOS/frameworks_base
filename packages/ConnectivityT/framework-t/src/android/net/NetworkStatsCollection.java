@@ -76,6 +76,10 @@ import java.util.Objects;
  * Collection of {@link NetworkStatsHistory}, stored based on combined key of
  * {@link NetworkIdentitySet}, UID, set, and tag. Knows how to persist itself.
  *
+ * <p>The collection contains either data only with tags, or data only with tag set to
+ * {@link TAG_NONE}, which is the total data across all the tags. See {@link NetworkStatsRecorder}
+ * to learn how it's used.
+ *
  * @hide
  */
 public class NetworkStatsCollection implements FileRotator.Reader, FileRotator.Writer {

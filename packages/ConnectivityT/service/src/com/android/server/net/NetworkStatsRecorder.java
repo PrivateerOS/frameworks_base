@@ -77,7 +77,7 @@ public class NetworkStatsRecorder {
     private final String mCookie;
 
     private final long mBucketDuration;
-    private final boolean mOnlyTags;
+    private final boolean mTagNoneOnly;
 
     private long mPersistThresholdBytes = 2 * MB_IN_BYTES;
     private NetworkStats mLastSnapshot;
@@ -101,7 +101,7 @@ public class NetworkStatsRecorder {
         // set the bucket big enough to have all data in one bucket, but allow some
         // slack to avoid overflow
         mBucketDuration = YEAR_IN_MILLIS;
-        mOnlyTags = false;
+        mTagNoneOnly = false;
 
         mPending = null;
         mSinceBoot = new NetworkStatsCollection(mBucketDuration);
@@ -111,16 +111,24 @@ public class NetworkStatsRecorder {
 
     /**
      * Persisted recorder.
+     *
+     * @param rotator - file rotator instance.
+     * @param observer - NonMonotonicObserver instance for tracking inconsistent data.
+     * @param dropBox - {@link DropboxManager} instance for logging.
+     * @param cookie - a tracking data to pass to the {@link NonMonotonicObserver}.
+     * @param bucketDuration - duration of the NetworkStats bucket.
+     * @param tagNoneOnly - If set true, it stores only data with tags set to {@link TAG_NONE}.
+     *                      if set false, it stores only data with tags other than {@link TAG_NONE}.
      */
     public NetworkStatsRecorder(FileRotator rotator, NonMonotonicObserver<String> observer,
-            DropBoxManager dropBox, String cookie, long bucketDuration, boolean onlyTags) {
+            DropBoxManager dropBox, String cookie, long bucketDuration, boolean tagNoneOnly) {
         mRotator = Objects.requireNonNull(rotator, "missing FileRotator");
         mObserver = Objects.requireNonNull(observer, "missing NonMonotonicObserver");
         mDropBox = Objects.requireNonNull(dropBox, "missing DropBoxManager");
         mCookie = cookie;
 
         mBucketDuration = bucketDuration;
-        mOnlyTags = onlyTags;
+        mTagNoneOnly = tagNoneOnly;
 
         mPending = new NetworkStatsCollection(bucketDuration);
         mSinceBoot = new NetworkStatsCollection(bucketDuration);
@@ -249,7 +257,7 @@ public class NetworkStatsRecorder {
             if (entry.isEmpty()) continue;
 
             // only record tag data when requested
-            if ((entry.tag == TAG_NONE) != mOnlyTags) {
+            if ((entry.tag == TAG_NONE) == mTagNoneOnly) {
                 if (mPending != null) {
                     mPending.recordData(ident, entry.uid, entry.set, entry.tag, start, end, entry);
                 }
@@ -442,7 +450,7 @@ public class NetworkStatsRecorder {
         mRotator.deleteAll();
 
         final NetworkStatsCollection collection = new NetworkStatsCollection(mBucketDuration);
-        collection.readLegacyUid(file, mOnlyTags);
+        collection.readLegacyUid(file, !mTagNoneOnly);
 
         final long startMillis = collection.getStartMillis();
         final long endMillis = collection.getEndMillis();

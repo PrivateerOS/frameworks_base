@@ -142,7 +142,6 @@ public final class NetworkStats implements Parcelable {
     public @interface Meteredness {
     }
 
-
     /** {@link #roaming} value to account for all roaming states. */
     public static final int ROAMING_ALL = -1;
     /** {@link #roaming} value where native, non-roaming data is accounted. */
@@ -327,7 +326,8 @@ public final class NetworkStats implements Parcelable {
          *            counting iface stats.
          * @param set usage state of this {@link Entry}. Should be one of the following
          *            values: {@link #SET_DEFAULT}, {@link #SET_FOREGROUND}.
-         * @param tag tag of this {@link Entry}.
+         * @param tag tag of this {@link Entry}. Or {@link TAG_NONE} for total data across all
+         *            the tags.
          * @param metered metered state of this {@link Entry}. Should be one of the following
          *                values: {link #METERED_YES}, {link #METERED_NO}.
          * @param roaming roaming state of this {@link Entry}. Should be one of the following
