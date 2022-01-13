@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "40ac4017_2c9ad4cb",
+        "filename": "core/jni/android_server_NetworkManagementSocketTagger.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1349877
+      },
+      "writtenOn": "2022-01-13T06:00:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0675c047_80f338d3",
+      "range": {
+        "startLine": 33,
+        "startChar": 12,
+        "endLine": 33,
+        "endChar": 31
+      },
+      "revId": "3986e1b76c25ac328b5c7dce24ce91239fb93ebb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "684ea6a6_b60368ce",
