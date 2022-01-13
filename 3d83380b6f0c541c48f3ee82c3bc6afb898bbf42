@@ -22,6 +22,23 @@
       },
       "revId": "3d83380b6f0c541c48f3ee82c3bc6afb898bbf42",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d9bd6ea_5482ed35",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-01-13T06:18:02Z",
+      "side": 1,
+      "message": "TH is failing in master with:\n\nframeworks/base/core/jni/android_server_NetworkManagementSocketTagger.cpp:42:13: error: use of undeclared identifier \u0027android_tag_socket_with_uid\u0027\n  int res \u003d android_tag_socket_with_uid(userFd, tagNum, uid);\n\nMaybe the NDK CL hasn\u0027t automerged to master yet?",
+      "revId": "3d83380b6f0c541c48f3ee82c3bc6afb898bbf42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
