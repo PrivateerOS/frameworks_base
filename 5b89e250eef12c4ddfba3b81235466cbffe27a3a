@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0826047_e5c5f268",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 734,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-13T12:21:23Z",
+      "side": 1,
+      "message": "From TH, this causes performance regression.\nThis is because the NetworkStatsService will block the function call until it is ready.\nThe old behavior is throw with exception.",
+      "range": {
+        "startLine": 734,
+        "startChar": 25,
+        "endLine": 734,
+        "endChar": 46
+      },
+      "revId": "5b89e250eef12c4ddfba3b81235466cbffe27a3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
