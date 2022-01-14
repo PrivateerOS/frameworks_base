@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b321925_49c2bc3e",
+        "filename": "core/java/android/bluetooth/BluetoothLeBroadcastAssistantCallback.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2022-01-14T01:30:12Z",
+      "side": 1,
+      "message": "nit: We can shorten this to \"ConnectionStateValues\"",
+      "revId": "2a241d445a0fe1b5a437bad2ef8720373548abe0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
