@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9cab1823_3cfd83cd",
+        "filename": "media/java/android/media/Ringtone.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 507,
+      "author": {
+        "id": 1136369
+      },
+      "writtenOn": "2022-01-14T15:39:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a562d83b_640fc0c3",
+      "range": {
+        "startLine": 507,
+        "startChar": 8,
+        "endLine": 507,
+        "endChar": 13
+      },
+      "revId": "a243be6ca87a043731ba5629b7288bca406c848d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0cd89cc7_4062c698",
@@ -64,6 +88,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "805ba4a0_8754db88",
+        "filename": "media/java/android/media/Ringtone.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 1136369
+      },
+      "writtenOn": "2022-01-14T15:39:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0cd89cc7_4062c698",
+      "range": {
+        "startLine": 514,
+        "startChar": 24,
+        "endLine": 514,
+        "endChar": 57
+      },
+      "revId": "a243be6ca87a043731ba5629b7288bca406c848d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a6f07fe4_3b4df030",
@@ -77,6 +125,30 @@
       "writtenOn": "2022-01-14T13:31:51Z",
       "side": 1,
       "message": "Should we put the old \n\nLog.e(TAG, \"Fallback ringtone does not exist\");\n                    \nin here?",
+      "range": {
+        "startLine": 547,
+        "startChar": 5,
+        "endLine": 547,
+        "endChar": 41
+      },
+      "revId": "a243be6ca87a043731ba5629b7288bca406c848d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30e0075a_bc71851a",
+        "filename": "media/java/android/media/Ringtone.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 547,
+      "author": {
+        "id": 1136369
+      },
+      "writtenOn": "2022-01-14T15:39:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a6f07fe4_3b4df030",
       "range": {
         "startLine": 547,
         "startChar": 5,
