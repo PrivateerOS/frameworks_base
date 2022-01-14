@@ -16,6 +16,24 @@
       "message": "Mostly the same feedback here as with the BluetoothMapClient CL. Please refer to that for my thoughts as these APIs look almost identical to those being adding in that class.",
       "revId": "77de9dac89346cac25a253b055da1a06ee80de9e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f070ce33_402f9eac",
+        "filename": "core/java/android/bluetooth/BluetoothPbapClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1466695
+      },
+      "writtenOn": "2022-01-14T05:30:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "277631d2_76f232d0",
+      "revId": "77de9dac89346cac25a253b055da1a06ee80de9e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
