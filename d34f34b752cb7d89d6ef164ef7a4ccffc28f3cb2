@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f46f3922_c6f53259",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 5436,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-01-14T08:33:24Z",
+      "side": 1,
+      "message": "IIUC, at boot time stage, this is the worst case because l.968 updateNotificationsNL() will call this method. However, mStatsReceiver was registered at l.1011 which means you\u0027ll never receive the intent at boot time even NSS was ready before NPMS.",
+      "range": {
+        "startLine": 5436,
+        "startChar": 8,
+        "endLine": 5436,
+        "endChar": 60
+      },
+      "revId": "d34f34b752cb7d89d6ef164ef7a4ccffc28f3cb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
