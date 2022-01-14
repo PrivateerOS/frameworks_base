@@ -1,0 +1,257 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87597f22_bf8004e3",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 10219,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-14T16:38:27Z",
+      "side": 1,
+      "message": "PreferentialNetworkServicePreference sounds weird as it contains two Preference in it. How about PreferentialNetworkServiceConfig",
+      "range": {
+        "startLine": 10219,
+        "startChar": 13,
+        "endLine": 10219,
+        "endChar": 49
+      },
+      "revId": "f7456373c6d8b70d120f51974d298de6294155ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d668b1a_05a89c0b",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 10228,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-14T16:38:27Z",
+      "side": 1,
+      "message": "this looks like copy \u0026 pasted by accident? (because I thought you are trying to add device owner support, but this javadoc is only talking about work profile)",
+      "range": {
+        "startLine": 10224,
+        "startChar": 0,
+        "endLine": 10228,
+        "endChar": 0
+      },
+      "revId": "f7456373c6d8b70d120f51974d298de6294155ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c36faab0_1ceee40c",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServicePreference.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-14T16:38:27Z",
+      "side": 1,
+      "message": "just isEnabled() would be OK IMO. Also need javadoc for public methods.",
+      "range": {
+        "startLine": 96,
+        "startChar": 19,
+        "endLine": 96,
+        "endChar": 54
+      },
+      "revId": "f7456373c6d8b70d120f51974d298de6294155ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3914017_10dcb069",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServicePreference.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-14T16:38:27Z",
+      "side": 1,
+      "message": "setEnabled",
+      "range": {
+        "startLine": 182,
+        "startChar": 60,
+        "endLine": 182,
+        "endChar": 96
+      },
+      "revId": "f7456373c6d8b70d120f51974d298de6294155ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3af6654f_b9d64ba5",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServicePreference.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-14T16:38:27Z",
+      "side": 1,
+      "message": "setAllowFallbackToDefaultConnection()? the getter on the class can be named getAllowFallbackToDefaultConnection() and that will fix the MissingGetterMatchingBuilder lint error.",
+      "range": {
+        "startLine": 197,
+        "startChar": 60,
+        "endLine": 197,
+        "endChar": 86
+      },
+      "revId": "f7456373c6d8b70d120f51974d298de6294155ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bada691e_1a23cced",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServicePreference.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-14T16:38:27Z",
+      "side": 1,
+      "message": "The getter says \"Empty list would mean that this request applies to all uids in the profile\" so I think we should be consistent here (and make the argument @NonNull).",
+      "range": {
+        "startLine": 205,
+        "startChar": 11,
+        "endLine": 205,
+        "endChar": 82
+      },
+      "revId": "f7456373c6d8b70d120f51974d298de6294155ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb24c7fd_84e588ed",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServicePreference.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-14T16:38:27Z",
+      "side": 1,
+      "message": "I think allowlist is one word so setUidAllowlist()",
+      "range": {
+        "startLine": 210,
+        "startChar": 60,
+        "endLine": 210,
+        "endChar": 75
+      },
+      "revId": "f7456373c6d8b70d120f51974d298de6294155ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5cd908cd_cb969b3d",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServicePreference.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-14T16:38:27Z",
+      "side": 1,
+      "message": "I think this can be moved to setPreferentialNetworkSubLevel; we still want the sub level value to be in range regardless whether the service is enabled or not.",
+      "range": {
+        "startLine": 224,
+        "startChar": 0,
+        "endLine": 227,
+        "endChar": 0
+      },
+      "revId": "f7456373c6d8b70d120f51974d298de6294155ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1bd03b6_6874013b",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServicePreference.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-14T16:38:27Z",
+      "side": 1,
+      "message": "Just setSublevel() would be fine since the builder class will already indicate this is for PreferentialNetworkService.",
+      "range": {
+        "startLine": 243,
+        "startChar": 60,
+        "endLine": 243,
+        "endChar": 90
+      },
+      "revId": "f7456373c6d8b70d120f51974d298de6294155ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c349586b_acb50d9f",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/ActiveAdmin.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-14T16:38:27Z",
+      "side": 1,
+      "message": "Not necessary since it\u0027s defaulted to false?",
+      "range": {
+        "startLine": 300,
+        "startChar": 21,
+        "endLine": 300,
+        "endChar": 64
+      },
+      "revId": "f7456373c6d8b70d120f51974d298de6294155ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cce76e7b_34515f6b",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 3287,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-14T16:38:27Z",
+      "side": 1,
+      "message": "nit: you could make updateNetworkPreferenceForUser() accept a null argument to remove the need to construct a default preference object in all these places.",
+      "range": {
+        "startLine": 3286,
+        "startChar": 31,
+        "endLine": 3287,
+        "endChar": 88
+      },
+      "revId": "f7456373c6d8b70d120f51974d298de6294155ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
