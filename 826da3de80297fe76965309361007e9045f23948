@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85590d67_5e120af7",
+        "filename": "core/java/android/bluetooth/BluetoothPbapClient.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2022-01-14T16:38:02Z",
+      "side": 1,
+      "message": "nit: End first sentence in period.",
+      "revId": "826da3de80297fe76965309361007e9045f23948",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
