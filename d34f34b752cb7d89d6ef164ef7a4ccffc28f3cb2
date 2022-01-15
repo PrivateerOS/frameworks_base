@@ -22,6 +22,30 @@
       },
       "revId": "d34f34b752cb7d89d6ef164ef7a4ccffc28f3cb2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7acabd8_30dfbea0",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 5436,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-15T08:36:50Z",
+      "side": 1,
+      "message": "Nice catch.\nHowever IIUC it is fine if we didn\u0027t get any intent in the boot stage.\nIn later stages NSS will get tons of perform poll requests that are fired from different sources, such as StatsPullAtomService, notifyNetworkStatus, etc.\nAs long as the problem is recovered upon first network connected, I think we are good. Because the notification and iptables rull are fixed right after network connected.\nAny idea?",
+      "parentUuid": "f46f3922_c6f53259",
+      "range": {
+        "startLine": 5436,
+        "startChar": 8,
+        "endLine": 5436,
+        "endChar": 60
+      },
+      "revId": "d34f34b752cb7d89d6ef164ef7a4ccffc28f3cb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
