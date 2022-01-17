@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7152f8fb_b545c694",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecNetwork.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1851100
+      },
+      "writtenOn": "2022-01-17T09:26:11Z",
+      "side": 1,
+      "message": "Switched from update to remove+add.",
+      "parentUuid": "ad5f9b38_67eb6e8a",
+      "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4133990e_a0e55fdf",
@@ -35,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "11244490_7df4191b",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecNetwork.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 378,
+      "author": {
+        "id": 1851100
+      },
+      "writtenOn": "2022-01-17T09:26:11Z",
+      "side": 1,
+      "message": "Switched from update to remove+add.",
+      "parentUuid": "4133990e_a0e55fdf",
+      "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ae334841_9e7c1239",
@@ -48,6 +84,24 @@
       "writtenOn": "2022-01-04T03:09:26Z",
       "side": 1,
       "message": "Adding/updating a CEC deviceInfo with invalid port id(E.g. -1) causes issues here.\nIn such case, mHdmiDeviceList has correct CEC deviceInfo, but mHdmiInputIdMap doesn\u0027t have correct HDMI input id mapping.",
+      "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8568c4b5_4b1bce30",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1363,
+      "author": {
+        "id": 1851100
+      },
+      "writtenOn": "2022-01-17T09:26:11Z",
+      "side": 1,
+      "message": "Now that we\u0027re using remove+add instead of update, this shouldn\u0027t prevent TvInputHardwareManager from updating its deviceInfo once HdmiCecNetwork provides a valid port id. Given this, is adding a deviceInfo with invalid port id still a problem?",
+      "parentUuid": "ae334841_9e7c1239",
       "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
