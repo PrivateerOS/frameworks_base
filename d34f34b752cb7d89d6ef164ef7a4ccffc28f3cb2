@@ -46,6 +46,30 @@
       },
       "revId": "d34f34b752cb7d89d6ef164ef7a4ccffc28f3cb2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ccf6a3e7_1c753ccb",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 5436,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-01-17T07:25:02Z",
+      "side": 1,
+      "message": "So IIUC, the following scenario might be problematic :\n• The user has already consumed all their quota\n• Device reboots\n• NPMS receives 0 for usage\n• Cell comes up\n• NPMS programs a high limit\n• Some traffic happens\n• Very soon, the brodcast happens, and traffic is stopped\n\nSo compared to before, it\u0027s possible that some traffic is leaking immediately after boot even if the quota has been completely consumed. Is that correct ?\n\nAlso IIUC, this should be extremely rare, because setting the limit is racy and NPMS is likely to win the race, and there are many things that can happen that will cause a broadcast (e.g. wifi connects first, IMS connects first, etc).\nWe might be able to make the race even rarer if we send the broadcast as soon as NetworkStatsService is ready.",
+      "parentUuid": "f7acabd8_30dfbea0",
+      "range": {
+        "startLine": 5436,
+        "startChar": 8,
+        "endLine": 5436,
+        "endChar": 60
+      },
+      "revId": "d34f34b752cb7d89d6ef164ef7a4ccffc28f3cb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
