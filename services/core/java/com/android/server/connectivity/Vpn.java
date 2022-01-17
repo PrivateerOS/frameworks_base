@@ -130,9 +130,12 @@ import java.io.FileDescriptor;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.net.ConnectException;
 import java.net.Inet4Address;
 import java.net.Inet6Address;
 import java.net.InetAddress;
+import java.net.SocketException;
+import java.net.SocketTimeoutException;
 import java.net.UnknownHostException;
 import java.nio.charset.StandardCharsets;
 import java.security.GeneralSecurityException;
@@ -2847,6 +2850,30 @@ public class Vpn {
                 // Failed to build IKE/ChildSessionParams; fatal profile configuration error
                 markFailedAndDisconnect(exception);
                 return;
+            } else if (exception instanceof UnknownHostException
+                    || (exception != null
+                            && exception.getCause() instanceof UnknownHostException)) {
+                sendEventToVpnManagerApp(VpnManager.CATEGORY_ERROR_NETWORK,
+                        VpnManager.ERROR_RECOVERABLE, VpnManager.ERROR_CODE_NETWORK_UNKNOWN_HOST);
+            } else if (exception instanceof SocketTimeoutException
+                    || (exception != null
+                            && exception.getCause() instanceof SocketTimeoutException)) {
+                sendEventToVpnManagerApp(VpnManager.CATEGORY_ERROR_NETWORK,
+                        VpnManager.ERROR_RECOVERABLE, VpnManager.ERROR_CODE_NETWORK_TIMEOUT);
+            } else if (exception instanceof ConnectException
+                    || (exception != null && exception.getCause() instanceof ConnectException)) {
+                sendEventToVpnManagerApp(VpnManager.CATEGORY_ERROR_NETWORK,
+                        VpnManager.ERROR_RECOVERABLE, VpnManager.ERROR_CODE_NETWORK_CONNECT);
+            } else if (exception instanceof SocketException
+                    || (exception != null && exception.getCause() instanceof SocketException)) {
+                sendEventToVpnManagerApp(VpnManager.CATEGORY_ERROR_NETWORK,
+                        VpnManager.ERROR_RECOVERABLE, VpnManager.ERROR_CODE_NETWORK_RESET);
+            } else if (exception instanceof IOException
+                    || (exception != null && exception.getCause() instanceof IOException)) {
+                sendEventToVpnManagerApp(VpnManager.CATEGORY_ERROR_NETWORK,
+                        VpnManager.ERROR_RECOVERABLE, VpnManager.ERROR_CODE_NETWORK_IO);
+            } else if (exception != null) {
+                Log.d(TAG, "onSessionLost: exception = " + exception);
             }
 
             mActiveNetwork = null;
