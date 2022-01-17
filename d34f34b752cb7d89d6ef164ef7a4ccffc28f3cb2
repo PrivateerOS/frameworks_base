@@ -70,6 +70,30 @@
       },
       "revId": "d34f34b752cb7d89d6ef164ef7a4ccffc28f3cb2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "289b29e9_bd909748",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 5436,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-17T08:15:00Z",
+      "side": 1,
+      "message": "Yes your understanding is kind of correct.\nit\u0027s possible that some traffic is leaking immediately after \"network establishment\" even if the quota has been completely consumed.\n\nThat being said, currently I don\u0027t have a better idea than exposing getNetwork*bytes APIs. Let\u0027s keep monitoring if this is a real issue\nin pratice.",
+      "parentUuid": "ccf6a3e7_1c753ccb",
+      "range": {
+        "startLine": 5436,
+        "startChar": 8,
+        "endLine": 5436,
+        "endChar": 60
+      },
+      "revId": "d34f34b752cb7d89d6ef164ef7a4ccffc28f3cb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
