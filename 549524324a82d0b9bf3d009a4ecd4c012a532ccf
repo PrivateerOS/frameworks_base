@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000019383469",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1949645?revision\u003d6",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8ae35b8e_085d96f6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2022-01-18T20:07:32Z",
+      "side": 1,
+      "message": "\"Manually test signal passing from framework to bluetooth/system\" is not a valid test stanza. Expected one of: gd/cert/run (--device|--rust|--rhost) (\u003cfilter\u003e) OR gd/fuzz/run (--host) \u003ctest\u003e OR atest (--host) \u003ctest\u003e",
+      "range": {
+        "startLine": 10,
+        "startChar": 5,
+        "endLine": 10,
+        "endChar": 69
+      },
+      "revId": "549524324a82d0b9bf3d009a4ecd4c012a532ccf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
