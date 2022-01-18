@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f16f003_8f73c5a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1076123
+      },
+      "writtenOn": "2022-01-18T17:22:40Z",
+      "side": 1,
+      "message": "What about the address type?  Do we want to be able to distinguish between public and random static addresses?",
+      "revId": "27274154ce6edec37778adfc5786829cc82b858c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
