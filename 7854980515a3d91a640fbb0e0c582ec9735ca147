@@ -16,6 +16,24 @@
       "message": "This is probably because filegroups generate Path objects with the rel field set to the path relative to the directory containing the filegroup and that rel path matches the package name.\n\nHowever, metalava should still be able to detect the package name correctly as it is in the .java file. It may be worth raising a bug against metalava as relative paths can be quite fragile in Soong.",
       "revId": "7854980515a3d91a640fbb0e0c582ec9735ca147",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5879da2a_9d6ad61b",
+        "filename": "ApiDocs.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-01-18T14:43:19Z",
+      "side": 1,
+      "message": "Yes, you are right about the filegroups and relative paths. Don\u0027t think anyone would actually work on the metalava bug so I\u0027m not going to bother.",
+      "parentUuid": "95bf8a47_1e6f0d1a",
+      "revId": "7854980515a3d91a640fbb0e0c582ec9735ca147",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
