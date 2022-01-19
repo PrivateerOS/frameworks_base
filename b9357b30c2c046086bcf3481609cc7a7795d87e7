@@ -16,6 +16,23 @@
       "message": "LGTM, but see other CL.",
       "revId": "b9357b30c2c046086bcf3481609cc7a7795d87e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "24fb52d9_f312a588",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2022-01-19T09:08:01Z",
+      "side": 1,
+      "message": "This CL should no longer be needed",
+      "revId": "b9357b30c2c046086bcf3481609cc7a7795d87e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
