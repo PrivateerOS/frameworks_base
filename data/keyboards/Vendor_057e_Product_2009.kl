@@ -73,7 +73,7 @@ key 0x13b    BUTTON_START
 key 0x135    BUTTON_MODE
 
 # Home key
-key 0x13c    HOME
+key 0x13c    BUTTON_MODE
 
 # SENSORs
 sensor 0x00 ACCELEROMETER X
