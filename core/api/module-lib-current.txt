@@ -402,6 +402,15 @@ package android.os {
     field public static final long TRACE_TAG_NETWORK = 2097152L; // 0x200000L
   }
 
+  public class UserManager {
+    method public void registerUserRestrictionsCallback(@NonNull android.os.UserRestrictionsCallback);
+  }
+
+  public abstract class UserRestrictionsCallback {
+    ctor public UserRestrictionsCallback();
+    method public abstract void onUserRestrictionsChanged(@NonNull android.os.UserHandle, @NonNull android.os.Bundle, @NonNull android.os.Bundle);
+  }
+
 }
 
 package android.os.storage {

@@ -2093,9 +2093,10 @@ public class UserManagerService extends IUserManager.Stub {
             throw new SecurityException("Non-system caller");
         }
 
-        // NOTE: unregistering not supported; only client is the settings provider,
-        // which installs a single static permanent listener.  If that listener goes
-        // bad it implies the whole system process is going to crash.
+        // NOTE: unregistering not supported;
+        // Only client are the settings provider and the Bluetooth module,
+        // which installs a single static permanent listener.
+        // If that listener goes bad it implies the whole system process is going to crash.
         mLocalService.addUserRestrictionsListener(
                 (int userId, Bundle newRestrict, Bundle prevRestrict) -> {
                     try {
