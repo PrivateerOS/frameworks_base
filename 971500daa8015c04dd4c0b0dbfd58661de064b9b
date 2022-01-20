@@ -1,0 +1,114 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac724424_75850535",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2022-01-20T22:03:28Z",
+      "side": 1,
+      "message": "\u003e This CL adds new API(s), but it doesn\u0027t include any CTS test to test them. Please add CTS test(s) in a change and include the change in the same topic. After adding that change, you may need to upload a new patchset such as updating commit message to rerun this presubmit test. If you are unable to add CTS test(s) now, please file a tracking bug via go/new-cts-coverage-bug and add \"CTS-Coverage-Bug: \u003cbug id\u003e\" in this CL\u0027s commit message to pass this presubmit. For more information, please refer to go/api-test-coverage.\n\nPlease fix. CTS test coverage is required by new APIs.",
+      "parentUuid": "2d580419_b02ae333",
+      "revId": "971500daa8015c04dd4c0b0dbfd58661de064b9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17301de2_c094a877",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2022-01-20T22:03:28Z",
+      "side": 1,
+      "message": "Per API guidelines, the key value should be:\ncarrier_supports_callforward_per_service_class_bool",
+      "range": {
+        "startLine": 192,
+        "startChar": 13,
+        "endLine": 192,
+        "endChar": 54
+      },
+      "revId": "971500daa8015c04dd4c0b0dbfd58661de064b9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f43cc52_c25aaaf2",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2022-01-20T22:03:28Z",
+      "side": 1,
+      "message": "Please add standard javadoc blocks for each of these indicating what they do.  Would be useful to link to the industry spec where the concepts originate from as well.",
+      "range": {
+        "startLine": 117,
+        "startChar": 4,
+        "endLine": 122,
+        "endChar": 59
+      },
+      "revId": "971500daa8015c04dd4c0b0dbfd58661de064b9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6ac269d_be249fcc",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2022-01-20T22:03:28Z",
+      "side": 1,
+      "message": "Same here; they should be documented individually.\nAlso, SERVICE_CLASS_MAX is not required.",
+      "range": {
+        "startLine": 131,
+        "startChar": 5,
+        "endLine": 142,
+        "endChar": 91
+      },
+      "revId": "971500daa8015c04dd4c0b0dbfd58661de064b9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a012beb5_550e3c08",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2022-01-20T22:03:28Z",
+      "side": 1,
+      "message": "A few things:\n1. condition - please use the intdef from above.\n2. serviceClass - please use the intdef from above.\n3. number - this is always null per the platform code(https://cs.android.com/android/platform/superproject/+/master:frameworks/opt/telephony/src/java/com/android/internal/telephony/imsphone/ImsPhone.java;drc\u003d4fc6031355131d9612e2870f8c05922c3bc320bd;l\u003d1205)  Please remote this parameter.\n4. Please expand java doc.\n5. What are the expected return values? These should be defined somewhere.",
+      "range": {
+        "startLine": 333,
+        "startChar": 0,
+        "endLine": 334,
+        "endChar": 31
+      },
+      "revId": "971500daa8015c04dd4c0b0dbfd58661de064b9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
