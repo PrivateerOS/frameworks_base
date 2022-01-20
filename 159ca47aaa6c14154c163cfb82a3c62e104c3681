@@ -16,6 +16,167 @@
       "message": "Alex, any comments on the CL?",
       "revId": "159ca47aaa6c14154c163cfb82a3c62e104c3681",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "956ef404_309edb0a",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-20T09:43:39Z",
+      "side": 1,
+      "message": "Do you need this? I don\u0027t think mUidAllowList can ever be null since you create an empty list in the Builder and if setUidAllowlist() is called the value is @NonNull",
+      "range": {
+        "startLine": 40,
+        "startChar": 4,
+        "endLine": 40,
+        "endChar": 13
+      },
+      "revId": "159ca47aaa6c14154c163cfb82a3c62e104c3681",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d0100c7_aaba3b84",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-20T09:43:39Z",
+      "side": 1,
+      "message": "Same here",
+      "range": {
+        "startLine": 170,
+        "startChar": 8,
+        "endLine": 170,
+        "endChar": 17
+      },
+      "revId": "159ca47aaa6c14154c163cfb82a3c62e104c3681",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6db2be1f_1b99cfcd",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 3283,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-20T09:43:39Z",
+      "side": 1,
+      "message": "If a Device owner (fully managed) isn\u0027t able to use this feature, then I think you should only get the profile owner active admin (getProfileOwnerAdminLocked)",
+      "range": {
+        "startLine": 3283,
+        "startChar": 32,
+        "endLine": 3283,
+        "endChar": 66
+      },
+      "revId": "159ca47aaa6c14154c163cfb82a3c62e104c3681",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a731b17_5da0170e",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 11895,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-20T09:43:39Z",
+      "side": 1,
+      "message": "typo",
+      "range": {
+        "startLine": 11895,
+        "startChar": 63,
+        "endLine": 11895,
+        "endChar": 74
+      },
+      "revId": "159ca47aaa6c14154c163cfb82a3c62e104c3681",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9c19a9f_d098b2d9",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 11901,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-20T09:43:39Z",
+      "side": 1,
+      "message": "if (requiredAdmin !\u003d null \u0026\u0026 !requiredAdmin.mPreferentialNetworkServiceConfig.equals(preferentialNetworkServiceConfig) {\n    ...\n}",
+      "range": {
+        "startLine": 11899,
+        "startChar": 12,
+        "endLine": 11901,
+        "endChar": 60
+      },
+      "revId": "159ca47aaa6c14154c163cfb82a3c62e104c3681",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e188df8_3fb995e9",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 11924,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-20T09:43:39Z",
+      "side": 1,
+      "message": "Nit: You could create a this default in PreferentialNetworkServiceConfig instead of creating it both here and DevicePolicyManager",
+      "range": {
+        "startLine": 11922,
+        "startChar": 8,
+        "endLine": 11924,
+        "endChar": 51
+      },
+      "revId": "159ca47aaa6c14154c163cfb82a3c62e104c3681",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "de4375d3_0754c1db",
+        "filename": "services/tests/servicestests/src/com/android/server/devicepolicy/DevicePolicyManagerTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 4122,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-20T09:43:39Z",
+      "side": 1,
+      "message": "Nit: it will be clearer if you separate this into multiple tests:\n1. An exception is thrown if the caller is not a managed profile owner\n2. The profile network preference is updated to PROFILE_NETWORK_PREFERENCE_DEFAULT\n3. The profile network preference is updated to PROFILE_NETWORK_PREFERENCE_ENTERPRISE",
+      "range": {
+        "startLine": 4122,
+        "startChar": 16,
+        "endLine": 4122,
+        "endChar": 58
+      },
+      "revId": "159ca47aaa6c14154c163cfb82a3c62e104c3681",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
