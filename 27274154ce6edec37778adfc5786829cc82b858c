@@ -16,6 +16,24 @@
       "message": "What about the address type?  Do we want to be able to distinguish between public and random static addresses?",
       "revId": "27274154ce6edec37778adfc5786829cc82b858c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3072de1f_4aacabe2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1322510
+      },
+      "writtenOn": "2022-01-20T12:32:44Z",
+      "side": 1,
+      "message": "This is for setting app to get identity after address consolidation.\nAbout the address type, we can do it with other patch, thanks!",
+      "parentUuid": "6f16f003_8f73c5a1",
+      "revId": "27274154ce6edec37778adfc5786829cc82b858c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
