@@ -424,6 +424,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "af1c53f7_de307089",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2022-01-21T18:26:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "05c050b3_9582c138",
+      "range": {
+        "startLine": 117,
+        "startChar": 20,
+        "endLine": 117,
+        "endChar": 33
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "06152b7a_9d27b8c7",
