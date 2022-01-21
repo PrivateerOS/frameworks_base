@@ -1810,7 +1810,8 @@ class PackageManagerShellCommand extends ShellCommand {
             } else {
                 result = secondaryDex
                     ? mInterface.performDexOptSecondary(packageName,
-                            targetCompilerFilter, forceCompilation)
+                        PackageManagerService.REASON_CMDLINE,
+                        targetCompilerFilter, forceCompilation)
                     : mInterface.performDexOptMode(packageName,
                             checkProfiles, targetCompilerFilter, forceCompilation,
                             true /* bootComplete */, split);
