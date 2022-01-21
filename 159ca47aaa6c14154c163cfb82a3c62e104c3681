@@ -209,6 +209,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "03d395dc_284f21ca",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 3283,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2022-01-21T18:11:42Z",
+      "side": 1,
+      "message": "it doesn\u0027t but this is an existing behavior, and we need to add support for device owner. I think in original cl it is not handled completely like if device owner, change the permission checks, which we need to add support for.",
+      "parentUuid": "f4194c69_62fd5fc6",
+      "range": {
+        "startLine": 3283,
+        "startChar": 32,
+        "endLine": 3283,
+        "endChar": 66
+      },
+      "revId": "159ca47aaa6c14154c163cfb82a3c62e104c3681",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9a731b17_5da0170e",
         "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
         "patchSetId": 11
