@@ -3,6 +3,650 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d5fa75d7_af920e57",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 10179,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "\u003cp\u003e This method enables preferential network service with a default configuration. To fine-tune the configuration, use {@link #setPreferentialNetworkServiceConfig) instead.",
+      "range": {
+        "startLine": 10179,
+        "startChar": 5,
+        "endLine": 10179,
+        "endChar": 6
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eecdf892_0a54cb4c",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 10218,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "configuration",
+      "range": {
+        "startLine": 10218,
+        "startChar": 33,
+        "endLine": 10218,
+        "endChar": 43
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "446f52d9_a32c6c8c",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 10230,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "configuration",
+      "range": {
+        "startLine": 10230,
+        "startChar": 68,
+        "endLine": 10230,
+        "endChar": 78
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "826357dd_484b2e8b",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 10247,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "configuration",
+      "range": {
+        "startLine": 10247,
+        "startChar": 32,
+        "endLine": 10247,
+        "endChar": 42
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "acd32216_b4f91aae",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 10252,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "configuration",
+      "range": {
+        "startLine": 10252,
+        "startChar": 36,
+        "endLine": 10252,
+        "endChar": 46
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36c9c0f2_1d822bf7",
+        "filename": "core/java/android/app/admin/DevicePolicyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 10259,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "This expression has occurred a couple of times in the code base. Lets replace them with a constant PreferentialNetworkServiceConfig.DEFAULT;\n\n  public final class PreferentialNetworkServiceConfig {\n       /** @hide */\n       public static final PreferentialNetworkServiceConfig DEFAULT \u003d \n               new PreferentialNetworkServiceConfig.Builder())\n                       .setEnabled(false)\n                       .build();\n  }",
+      "range": {
+        "startLine": 10258,
+        "startChar": 20,
+        "endLine": 10259,
+        "endChar": 46
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ba1370b_f3a74482",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "Preferential network service configuration",
+      "range": {
+        "startLine": 32,
+        "startChar": 3,
+        "endLine": 32,
+        "endChar": 22
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64091595_0746945f",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "No need to mention enterprise in case this has use cases beyond it.\n \n This boolean configures whether default connection (default internet or wifi) should be used or not if a preferential network service connection is not available.",
+      "range": {
+        "startLine": 104,
+        "startChar": 47,
+        "endLine": 106,
+        "endChar": 52
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc51bbea_bc2f6fe5",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "int[]",
+      "range": {
+        "startLine": 117,
+        "startChar": 20,
+        "endLine": 117,
+        "endChar": 33
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "06152b7a_9d27b8c7",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "undefined.",
+      "range": {
+        "startLine": 172,
+        "startChar": 44,
+        "endLine": 172,
+        "endChar": 78
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51908f6b_34121265",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "* Set the preferential network service enabled state.\n         * \n         * Default value is false.\n         * @param isEnabled the desired preferential network service state, true to enable else false",
+      "range": {
+        "startLine": 177,
+        "startChar": 0,
+        "endLine": 181,
+        "endChar": 0
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c602863b_667d0403",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "This boolean configures whether the default connection (default internet or wifi) should be used if a preferential network service connection is not available. Default value is true",
+      "range": {
+        "startLine": 191,
+        "startChar": 11,
+        "endLine": 193,
+        "endChar": 38
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ae32d23_4a9b6cb1",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "Remove",
+      "range": {
+        "startLine": 198,
+        "startChar": 8,
+        "endLine": 198,
+        "endChar": 53
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b598f31_22f827ed",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "* Set the list of uids whose network access will go through this preferential network service.\n         * Empty list means that this preferential network applies to all uids in the profile.",
+      "range": {
+        "startLine": 206,
+        "startChar": 11,
+        "endLine": 207,
+        "endChar": 89
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f75785cc_1439f1dd",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "int[]",
+      "range": {
+        "startLine": 213,
+        "startChar": 25,
+        "endLine": 213,
+        "endChar": 38
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0e82f82_9bef776e",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "preferential network",
+      "range": {
+        "startLine": 230,
+        "startChar": 19,
+        "endLine": 230,
+        "endChar": 40
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5fb57459_27af4b0d",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "{@link #PREFERENTIAL_NETWORK_ID_1}",
+      "range": {
+        "startLine": 231,
+        "startChar": 36,
+        "endLine": 231,
+        "endChar": 61
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d93fd8a_b1499ebb",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "@link",
+      "range": {
+        "startLine": 232,
+        "startChar": 11,
+        "endLine": 232,
+        "endChar": 36
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7fd3e437_51d53607",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/ActiveAdmin.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "PreferentialNetworkServiceConfig.DEFAULT",
+      "range": {
+        "startLine": 299,
+        "startChar": 12,
+        "endLine": 299,
+        "endChar": 68
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a032d6e_8e9581a0",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 3286,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "PreferentialNetworkServiceConfig.DEFAULT",
+      "range": {
+        "startLine": 3286,
+        "startChar": 31,
+        "endLine": 3286,
+        "endChar": 87
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66d9d8f6_035e82bd",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 3306,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "PreferentialNetworkServiceConfig.DEFAULT",
+      "range": {
+        "startLine": 3306,
+        "startChar": 16,
+        "endLine": 3306,
+        "endChar": 72
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e4670a2_db8c33a5",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11899,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "No need to check this, it\u0027s guaranteed to be not null.",
+      "range": {
+        "startLine": 11899,
+        "startChar": 17,
+        "endLine": 11899,
+        "endChar": 40
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64ef353d_99e0cc49",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11902,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "Lets remove this hack for now and handle the old \u0026 new API interaction properly in a followup CL (I think Alex might have filed a bug to follow up?)",
+      "range": {
+        "startLine": 11901,
+        "startChar": 16,
+        "endLine": 11902,
+        "endChar": 68
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9d77ed9_dd9e606d",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11911,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "nit: no need to wrap line?",
+      "range": {
+        "startLine": 11910,
+        "startChar": 28,
+        "endLine": 11911,
+        "endChar": 24
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d51d08bd_416c4420",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11917,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "Not need to accept a user handle here (see comment below)",
+      "range": {
+        "startLine": 11917,
+        "startChar": 12,
+        "endLine": 11917,
+        "endChar": 26
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f2424de_68ed0841",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11921,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "PreferentialNetworkServiceConfig.DEFAULT",
+      "range": {
+        "startLine": 11921,
+        "startChar": 19,
+        "endLine": 11921,
+        "endChar": 58
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "723dd5c3_3e345883",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11928,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "caller.getUserId()",
+      "range": {
+        "startLine": 11928,
+        "startChar": 73,
+        "endLine": 11928,
+        "endChar": 83
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37ccf892_6af7a0bd",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11929,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-21T14:18:54Z",
+      "side": 1,
+      "message": "No need to check, there is always an ActiveAdmin if we pass the isProfileOwner() check above.",
+      "range": {
+        "startLine": 11929,
+        "startChar": 12,
+        "endLine": 11929,
+        "endChar": 39
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "195b33ae_a3981b38",
         "filename": "services/tests/servicestests/src/com/android/server/devicepolicy/DevicePolicyManagerTest.java",
         "patchSetId": 12
