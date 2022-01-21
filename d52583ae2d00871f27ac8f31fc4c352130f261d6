@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "195b33ae_a3981b38",
+        "filename": "services/tests/servicestests/src/com/android/server/devicepolicy/DevicePolicyManagerTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 4122,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-21T09:41:17Z",
+      "side": 1,
+      "message": "Nit: Rename to testSetPreferentialNetworkServiceConfig_invalidConfig",
+      "range": {
+        "startLine": 4122,
+        "startChar": 16,
+        "endLine": 4122,
+        "endChar": 65
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "da615cb9_dced9803",
+        "filename": "services/tests/servicestests/src/com/android/server/devicepolicy/DevicePolicyManagerTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 4132,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-21T09:41:17Z",
+      "side": 1,
+      "message": "Nit: I don\u0027t think these are failing because of invalid config. They are failing because the caller isn\u0027t a profile owner. \n\nCan you move this into a separate tests which will look something like this:\n@Test\npublic void testSetPreferentialNetworkServiceConfig_noProfileOwner() throws Exception {\n     PreferentialNetworkServiceConfig preferentialNetworkServiceConfigDefault \u003d ...;\n     assertExpectException(SecurityException.class, null,\n              () -\u003e dpm.setPreferentialNetworkServiceConfig(\n                      preferentialNetworkServiceConfigDefault));\n}\n\n@Test\npublic void testIsPreferentialNetworkServiceEnabled_noProfileOwner() throws Exception {\n     assertExpectException(SecurityException.class, null,\n              () -\u003e dpm.isPreferentialNetworkServiceEnabled());\n}",
+      "range": {
+        "startLine": 4127,
+        "startChar": 8,
+        "endLine": 4132,
+        "endChar": 65
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49a78adb_6a746f90",
+        "filename": "services/tests/servicestests/src/com/android/server/devicepolicy/DevicePolicyManagerTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 4140,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-21T09:41:17Z",
+      "side": 1,
+      "message": "Nit: rename to \"testSetGetPreferentialNetworkServiceConfig_defaultPreference\" or \"testSetPreferentialNetworkServiceConfig_defaultPreference\"",
+      "range": {
+        "startLine": 4140,
+        "startChar": 16,
+        "endLine": 4140,
+        "endChar": 79
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "865bb423_b1a2fa65",
+        "filename": "services/tests/servicestests/src/com/android/server/devicepolicy/DevicePolicyManagerTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 4148,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-21T09:41:17Z",
+      "side": 1,
+      "message": "You can remove this since it will be tested in \"testIsPreferentialNetworkServiceEnabled_noProfileOwner\"",
+      "range": {
+        "startLine": 4147,
+        "startChar": 8,
+        "endLine": 4148,
+        "endChar": 65
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89c137ca_a403fd5e",
+        "filename": "services/tests/servicestests/src/com/android/server/devicepolicy/DevicePolicyManagerTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 4172,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-21T09:41:17Z",
+      "side": 1,
+      "message": "Same here",
+      "range": {
+        "startLine": 4172,
+        "startChar": 16,
+        "endLine": 4172,
+        "endChar": 76
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

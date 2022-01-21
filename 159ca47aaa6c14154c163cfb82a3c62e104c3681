@@ -161,6 +161,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9d049b71_5f76a2e9",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 3283,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-01-21T09:41:17Z",
+      "side": 1,
+      "message": "Won\u0027t mPreferentialNetworkServiceEnabled always be false for the device owner?",
+      "parentUuid": "ff8fa762_0318bbe7",
+      "range": {
+        "startLine": 3283,
+        "startChar": 32,
+        "endLine": 3283,
+        "endChar": 66
+      },
+      "revId": "159ca47aaa6c14154c163cfb82a3c62e104c3681",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9a731b17_5da0170e",
         "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
         "patchSetId": 11
