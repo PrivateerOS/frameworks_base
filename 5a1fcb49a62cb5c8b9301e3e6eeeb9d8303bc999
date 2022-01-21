@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "195f4bd2_4251c169",
+        "filename": "data/keyboards/Vendor_057e_Product_2009.kl",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-01-21T05:25:25Z",
+      "side": 1,
+      "message": "\u0027Circle\u0027 already maps to BUTTON_MODE. Why do we need another button to map to the same value? You should be getting the same behaviour if you just press \u0027circle\u0027 instead of home key.",
+      "range": {
+        "startLine": 76,
+        "startChar": 13,
+        "endLine": 76,
+        "endChar": 24
+      },
+      "revId": "5a1fcb49a62cb5c8b9301e3e6eeeb9d8303bc999",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
