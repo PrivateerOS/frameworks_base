@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c1a8937_dbbe6070",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 812,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-22T15:35:11Z",
+      "side": 1,
+      "message": "period at the end.\nAlso for all other places.",
+      "range": {
+        "startLine": 812,
+        "startChar": 83,
+        "endLine": 812,
+        "endChar": 84
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a435f3d6_e4958e95",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 814,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-22T15:35:11Z",
+      "side": 1,
+      "message": "redundent space.",
+      "range": {
+        "startLine": 814,
+        "startChar": 22,
+        "endLine": 814,
+        "endChar": 23
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b26c3ee_ab0d7a67",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 814,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-22T15:35:11Z",
+      "side": 1,
+      "message": "period at the end.",
+      "range": {
+        "startLine": 814,
+        "startChar": 72,
+        "endLine": 814,
+        "endChar": 73
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d684df2_c7a57d2c",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 819,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-22T15:35:11Z",
+      "side": 1,
+      "message": "Make a copy before return.",
+      "range": {
+        "startLine": 819,
+        "startChar": 15,
+        "endLine": 819,
+        "endChar": 21
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92218efe_8cc33626",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 830,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-22T15:35:11Z",
+      "side": 1,
+      "message": "1. there is no initial capacity\n2. Please make sure title of javadoc doesn\u0027t exceed one line.\nAlso for other places.",
+      "range": {
+        "startLine": 830,
+        "startChar": 60,
+        "endLine": 830,
+        "endChar": 82
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "464ddba4_9ea4fb8d",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 841,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-22T15:35:11Z",
+      "side": 1,
+      "message": "Add association of the history with the specified key in this map.",
+      "range": {
+        "startLine": 840,
+        "startChar": 10,
+        "endLine": 841,
+        "endChar": 51
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c391dfa_54d500c1",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 844,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-22T15:35:11Z",
+      "side": 1,
+      "message": "@param history",
+      "range": {
+        "startLine": 844,
+        "startChar": 9,
+        "endLine": 844,
+        "endChar": 10
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "035bbaec_ed45e6ed",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 849,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-22T15:35:11Z",
+      "side": 1,
+      "message": "1. Objects.requreNonNull\n2. Make a defensive copy. Imagine someone call this with the same history but modify a liitle bit then call another addEntry.",
+      "range": {
+        "startLine": 849,
+        "startChar": 25,
+        "endLine": 849,
+        "endChar": 38
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
