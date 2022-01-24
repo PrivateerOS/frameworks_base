@@ -638,6 +638,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8d990bd8_1a96bf08",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-24T11:42:56Z",
+      "side": 1,
+      "message": "isXX is preferred due to Koltin (go/android-api-guidelines#boolean-methods). Bike sheding on it, maybe  name it setFallbackToDefaultConnectionAllowed and isFallbackToDefaultConnectionAllowed?",
+      "parentUuid": "4c237ea4_3616621d",
+      "range": {
+        "startLine": 198,
+        "startChar": 8,
+        "endLine": 198,
+        "endChar": 53
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8b598f31_22f827ed",
         "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
         "patchSetId": 12
@@ -673,6 +697,30 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "8b598f31_22f827ed",
+      "range": {
+        "startLine": 206,
+        "startChar": 11,
+        "endLine": 207,
+        "endChar": 89
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "963182b3_9862ea61",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-24T11:42:56Z",
+      "side": 1,
+      "message": "Resolving.",
+      "parentUuid": "6814edfc_d09a52f1",
       "range": {
         "startLine": 206,
         "startChar": 11,
@@ -1108,6 +1156,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "570a48aa_478b2ca9",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11902,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-24T11:42:56Z",
+      "side": 1,
+      "message": "Don\u0027t think it\u0027s removed in PS15?",
+      "parentUuid": "b4dca123_000166e9",
+      "range": {
+        "startLine": 11901,
+        "startChar": 16,
+        "endLine": 11902,
+        "endChar": 68
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b9d77ed9_dd9e606d",
         "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
         "patchSetId": 12
@@ -1202,6 +1274,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a9f27ef8_55098544",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11917,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-24T11:42:56Z",
+      "side": 1,
+      "message": "User Handle and user id are the same (user 0, user 10, user 11 etc), while uid is different. uid encodes both the user handle as well as the calling app\u0027s identity (app id).",
+      "parentUuid": "c823e057_cc01c229",
+      "range": {
+        "startLine": 11917,
+        "startChar": 12,
+        "endLine": 11917,
+        "endChar": 26
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3f2424de_68ed0841",
         "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
         "patchSetId": 12
@@ -1284,6 +1380,30 @@
       "side": 1,
       "message": "user handle and user Id, I thought will be different.",
       "parentUuid": "723dd5c3_3e345883",
+      "range": {
+        "startLine": 11928,
+        "startChar": 73,
+        "endLine": 11928,
+        "endChar": 83
+      },
+      "revId": "d52583ae2d00871f27ac8f31fc4c352130f261d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95d7f843_63a4978f",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 11928,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-24T11:42:56Z",
+      "side": 1,
+      "message": "they are the same",
+      "parentUuid": "907e7657_7fb09664",
       "range": {
         "startLine": 11928,
         "startChar": 73,

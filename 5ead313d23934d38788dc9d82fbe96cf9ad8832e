@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66e49fea_929668f2",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-24T11:42:56Z",
+      "side": 1,
+      "message": "spurious",
+      "range": {
+        "startLine": 113,
+        "startChar": 7,
+        "endLine": 113,
+        "endChar": 50
+      },
+      "revId": "5ead313d23934d38788dc9d82fbe96cf9ad8832e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "759c82b0_6896a3a5",
+        "filename": "core/java/android/app/admin/PreferentialNetworkServiceConfig.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-24T11:42:56Z",
+      "side": 1,
+      "message": "@link",
+      "range": {
+        "startLine": 131,
+        "startChar": 7,
+        "endLine": 131,
+        "endChar": 32
+      },
+      "revId": "5ead313d23934d38788dc9d82fbe96cf9ad8832e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc486270_4b343140",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 17603,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-01-24T11:42:56Z",
+      "side": 1,
+      "message": "Just notice: you are disregarding all other fields in the config but isEnabled?",
+      "range": {
+        "startLine": 17603,
+        "startChar": 45,
+        "endLine": 17603,
+        "endChar": 77
+      },
+      "revId": "5ead313d23934d38788dc9d82fbe96cf9ad8832e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
