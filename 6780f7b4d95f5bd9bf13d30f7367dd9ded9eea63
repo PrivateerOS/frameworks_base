@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fb4a597_33beef9d",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-24T18:01:50Z",
+      "side": 1,
+      "message": "Please expose system api in this patch, since other parts are merged: aosp/1951479.",
+      "range": {
+        "startLine": 84,
+        "startChar": 3,
+        "endLine": 84,
+        "endChar": 40
+      },
+      "revId": "6780f7b4d95f5bd9bf13d30f7367dd9ded9eea63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "beaa19fd_21e38d50",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 855,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-24T18:01:50Z",
+      "side": 1,
+      "message": "nit: final",
+      "range": {
+        "startLine": 855,
+        "startChar": 12,
+        "endLine": 855,
+        "endChar": 16
+      },
+      "revId": "6780f7b4d95f5bd9bf13d30f7367dd9ded9eea63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd788c86_5d0b9755",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 857,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-24T18:01:50Z",
+      "side": 1,
+      "message": "nit: final",
+      "range": {
+        "startLine": 857,
+        "startChar": 12,
+        "endLine": 857,
+        "endChar": 31
+      },
+      "revId": "6780f7b4d95f5bd9bf13d30f7367dd9ded9eea63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
