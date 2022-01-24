@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "df99d540_f06cbbfe",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 812,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-24T17:58:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c1a8937_dbbe6070",
+      "range": {
+        "startLine": 812,
+        "startChar": 83,
+        "endLine": 812,
+        "endChar": 84
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a435f3d6_e4958e95",
@@ -70,6 +94,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "af2d37bd_dd984bcf",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 814,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-24T17:58:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b26c3ee_ab0d7a67",
+      "range": {
+        "startLine": 814,
+        "startChar": 72,
+        "endLine": 814,
+        "endChar": 73
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "131fb305_c346973c",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 814,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-24T17:58:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a435f3d6_e4958e95",
+      "range": {
+        "startLine": 814,
+        "startChar": 22,
+        "endLine": 814,
+        "endChar": 23
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8d684df2_c7a57d2c",
@@ -83,6 +155,30 @@
       "writtenOn": "2022-01-22T15:35:11Z",
       "side": 1,
       "message": "Make a copy before return.",
+      "range": {
+        "startLine": 819,
+        "startChar": 15,
+        "endLine": 819,
+        "endChar": 21
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1aae2d45_f2596d90",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 819,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-24T17:58:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d684df2_c7a57d2c",
       "range": {
         "startLine": 819,
         "startChar": 15,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d0556bc_5b2097cd",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 830,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-24T17:58:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "92218efe_8cc33626",
+      "range": {
+        "startLine": 830,
+        "startChar": 60,
+        "endLine": 830,
+        "endChar": 82
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "464ddba4_9ea4fb8d",
@@ -129,6 +249,30 @@
       "writtenOn": "2022-01-22T15:35:11Z",
       "side": 1,
       "message": "Add association of the history with the specified key in this map.",
+      "range": {
+        "startLine": 840,
+        "startChar": 10,
+        "endLine": 841,
+        "endChar": 51
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "61293970_7ee8ceff",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 841,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-24T17:58:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "464ddba4_9ea4fb8d",
       "range": {
         "startLine": 840,
         "startChar": 10,
@@ -162,6 +306,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aaa40ba8_0ca689c5",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 844,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-24T17:58:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1c391dfa_54d500c1",
+      "range": {
+        "startLine": 844,
+        "startChar": 9,
+        "endLine": 844,
+        "endChar": 10
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "035bbaec_ed45e6ed",
@@ -175,6 +343,30 @@
       "writtenOn": "2022-01-22T15:35:11Z",
       "side": 1,
       "message": "1. Objects.requreNonNull\n2. Make a defensive copy. Imagine someone call this with the same history but modify a liitle bit then call another addEntry.",
+      "range": {
+        "startLine": 849,
+        "startChar": 25,
+        "endLine": 849,
+        "endChar": 38
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1e347a3_ca0b187c",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 849,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-24T17:58:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "035bbaec_ed45e6ed",
       "range": {
         "startLine": 849,
         "startChar": 25,
