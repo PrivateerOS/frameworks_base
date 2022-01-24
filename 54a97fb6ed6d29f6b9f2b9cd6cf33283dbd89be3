@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b42a1312_3c8533e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-01-24T10:21:28Z",
+      "side": 1,
+      "message": "Question : why does this not result in a change of some *current.txt ?",
+      "revId": "54a97fb6ed6d29f6b9f2b9cd6cf33283dbd89be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2da8788b_75dba699",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-01-24T10:21:28Z",
+      "side": 1,
+      "message": "Since the class is already @SystemApi I think you don\u0027t need this",
+      "range": {
+        "startLine": 92,
+        "startChar": 8,
+        "endLine": 92,
+        "endChar": 45
+      },
+      "revId": "54a97fb6ed6d29f6b9f2b9cd6cf33283dbd89be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d668088_49b6f1e2",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-01-24T10:21:28Z",
+      "side": 1,
+      "message": "Can you please specify nullability instead ?",
+      "range": {
+        "startLine": 93,
+        "startChar": 35,
+        "endLine": 93,
+        "endChar": 70
+      },
+      "revId": "54a97fb6ed6d29f6b9f2b9cd6cf33283dbd89be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efe4cbf9_f9c6175b",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-01-24T10:21:28Z",
+      "side": 1,
+      "message": "Please add a comment\n\n  // This API predates the lint check",
+      "range": {
+        "startLine": 181,
+        "startChar": 19,
+        "endLine": 181,
+        "endChar": 34
+      },
+      "revId": "54a97fb6ed6d29f6b9f2b9cd6cf33283dbd89be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
