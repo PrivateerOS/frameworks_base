@@ -115,6 +115,11 @@ class UserDataPreparer {
                 // Try one last time; if we fail again we're really in trouble
                 prepareUserDataLI(volumeUuid, userId, userSerial,
                     flags | StorageManager.FLAG_STORAGE_DE, false);
+            } else {
+                // Make sure to re-throw this exception; we must not ignore
+                // failure to prepare the user storage as it could indicate that
+                // encryption wasn't successfully set up.
+                throw new RuntimeException(e);
             }
         }
     }
