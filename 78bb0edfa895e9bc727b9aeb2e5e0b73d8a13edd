@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b1a3bd08_f64f5b2d",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/NsdServiceInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-01-25T06:28:19Z",
+      "side": 1,
+      "message": "Users of the API can pass \"null\" to use legacy behavior that searches for a service on all connected networks, when resolving\nI think it\u0027s also more consistent with the getter",
+      "parentUuid": "60a4b2db_e8641a5a",
+      "range": {
+        "startLine": 330,
+        "startChar": 27,
+        "endLine": 330,
+        "endChar": 36
+      },
+      "revId": "78bb0edfa895e9bc727b9aeb2e5e0b73d8a13edd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8f73f29b_55c3f246",
         "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
         "patchSetId": 1
@@ -54,6 +78,30 @@
       "writtenOn": "2022-01-17T08:46:16Z",
       "side": 1,
       "message": "Network.fromNetworkHandle() would throw IllegalArgumentException but NumberFormatException is the child class of IllegalArgumentException. It won\u0027t be catched here, so you should catch IllegalArgumentException instead.",
+      "range": {
+        "startLine": 445,
+        "startChar": 33,
+        "endLine": 445,
+        "endChar": 54
+      },
+      "revId": "78bb0edfa895e9bc727b9aeb2e5e0b73d8a13edd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c23315c5_eac1f1fc",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-01-25T06:28:19Z",
+      "side": 1,
+      "message": "Good catch, thanks",
+      "parentUuid": "8f73f29b_55c3f246",
       "range": {
         "startLine": 445,
         "startChar": 33,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "484125cb_76354aee",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-01-25T06:28:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ae460413_23eace19",
+      "range": {
+        "startLine": 492,
+        "startChar": 33,
+        "endLine": 492,
+        "endChar": 54
+      },
+      "revId": "78bb0edfa895e9bc727b9aeb2e5e0b73d8a13edd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ae6d14f2_7f8c1c02",
@@ -100,6 +172,30 @@
       "writtenOn": "2022-01-17T08:46:16Z",
       "side": 1,
       "message": "Ditto.",
+      "range": {
+        "startLine": 554,
+        "startChar": 65,
+        "endLine": 554,
+        "endChar": 86
+      },
+      "revId": "78bb0edfa895e9bc727b9aeb2e5e0b73d8a13edd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "703909bd_8038d187",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 554,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-01-25T06:28:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ae6d14f2_7f8c1c02",
       "range": {
         "startLine": 554,
         "startChar": 65,
