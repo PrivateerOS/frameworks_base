@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "98e8f48d_32aeec95",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 816,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-25T01:44:29Z",
+      "side": 1,
+      "message": "Remove, return doesn\u0027t need a name.",
+      "range": {
+        "startLine": 816,
+        "startChar": 15,
+        "endLine": 816,
+        "endChar": 21
+      },
+      "revId": "d742fd92214b34abbaf437ae500fbda67fb0acd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "200dbe70_f3372401",
         "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
         "patchSetId": 4
@@ -19,6 +42,75 @@
         "startChar": 11,
         "endLine": 820,
         "endChar": 19
+      },
+      "revId": "d742fd92214b34abbaf437ae500fbda67fb0acd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd022a8a_678958d0",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 830,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-25T01:44:29Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 830,
+        "startChar": 7,
+        "endLine": 830,
+        "endChar": 86
+      },
+      "revId": "d742fd92214b34abbaf437ae500fbda67fb0acd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "94f79ece_2b51e8f9",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 843,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-25T01:44:29Z",
+      "side": 1,
+      "message": "Javadoc title must be one line.\nMaybe: Add association of the history with the specified key in this map.",
+      "range": {
+        "startLine": 842,
+        "startChar": 9,
+        "endLine": 843,
+        "endChar": 51
+      },
+      "revId": "d742fd92214b34abbaf437ae500fbda67fb0acd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c82d0a9b_3384f817",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 846,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-25T01:44:29Z",
+      "side": 1,
+      "message": "{@link NetworkStatsHistory} instance associated to the given {@link Key}.",
+      "range": {
+        "startLine": 846,
+        "startChar": 26,
+        "endLine": 846,
+        "endChar": 98
       },
       "revId": "d742fd92214b34abbaf437ae500fbda67fb0acd6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
