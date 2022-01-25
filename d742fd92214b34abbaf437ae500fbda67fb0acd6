@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "200dbe70_f3372401",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 820,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-25T01:21:16Z",
+      "side": 1,
+      "message": "Map",
+      "range": {
+        "startLine": 820,
+        "startChar": 11,
+        "endLine": 820,
+        "endChar": 19
+      },
+      "revId": "d742fd92214b34abbaf437ae500fbda67fb0acd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
