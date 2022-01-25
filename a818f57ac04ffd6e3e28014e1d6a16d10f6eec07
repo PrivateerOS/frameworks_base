@@ -214,6 +214,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b34c0d0_a164ed5d",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 814,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-25T00:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4e925410_c62d6616",
+      "range": {
+        "startLine": 814,
+        "startChar": 72,
+        "endLine": 814,
+        "endChar": 73
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8d684df2_c7a57d2c",
@@ -417,6 +441,30 @@
       "side": 1,
       "message": "Not done?\nIIUC the main point is the association. Please mention that in the title.",
       "parentUuid": "464ddba4_9ea4fb8d",
+      "range": {
+        "startLine": 840,
+        "startChar": 10,
+        "endLine": 841,
+        "endChar": 51
+      },
+      "revId": "a818f57ac04ffd6e3e28014e1d6a16d10f6eec07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "89b7260c_4c386af6",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 841,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-25T00:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "92370972_ebb19d37",
       "range": {
         "startLine": 840,
         "startChar": 10,
