@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4c8570e_d49e2e4f",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 846,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-01-25T05:29:40Z",
+      "side": 1,
+      "message": "s/that //\n\n(means something completely different)",
+      "range": {
+        "startLine": 846,
+        "startChar": 33,
+        "endLine": 846,
+        "endChar": 37
+      },
+      "revId": "7d7b158fffa9348e3a8a229ee4ee2a4024bb1956",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
