@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1911cdea_3f475454",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 816,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-25T04:16:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "98e8f48d_32aeec95",
+      "range": {
+        "startLine": 816,
+        "startChar": 15,
+        "endLine": 816,
+        "endChar": 21
+      },
+      "revId": "d742fd92214b34abbaf437ae500fbda67fb0acd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "200dbe70_f3372401",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-01-25T01:21:16Z",
       "side": 1,
       "message": "Map",
+      "range": {
+        "startLine": 820,
+        "startChar": 11,
+        "endLine": 820,
+        "endChar": 19
+      },
+      "revId": "d742fd92214b34abbaf437ae500fbda67fb0acd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "835a0196_07bdab2e",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 820,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-25T04:16:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "200dbe70_f3372401",
       "range": {
         "startLine": 820,
         "startChar": 11,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f6036f7_e8b8a108",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 830,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-25T04:16:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dd022a8a_678958d0",
+      "range": {
+        "startLine": 830,
+        "startChar": 7,
+        "endLine": 830,
+        "endChar": 86
+      },
+      "revId": "d742fd92214b34abbaf437ae500fbda67fb0acd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "94f79ece_2b51e8f9",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "380f6b7c_b9f11fcb",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 843,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-25T04:16:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "94f79ece_2b51e8f9",
+      "range": {
+        "startLine": 842,
+        "startChar": 9,
+        "endLine": 843,
+        "endChar": 51
+      },
+      "revId": "d742fd92214b34abbaf437ae500fbda67fb0acd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c82d0a9b_3384f817",
@@ -106,6 +202,30 @@
       "writtenOn": "2022-01-25T01:44:29Z",
       "side": 1,
       "message": "{@link NetworkStatsHistory} instance associated to the given {@link Key}.",
+      "range": {
+        "startLine": 846,
+        "startChar": 26,
+        "endLine": 846,
+        "endChar": 98
+      },
+      "revId": "d742fd92214b34abbaf437ae500fbda67fb0acd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d8a010a_6a75ab89",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkStatsCollection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 846,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2022-01-25T04:16:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c82d0a9b_3384f817",
       "range": {
         "startLine": 846,
         "startChar": 26,
