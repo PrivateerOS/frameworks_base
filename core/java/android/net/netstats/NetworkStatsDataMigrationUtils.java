@@ -16,6 +16,7 @@
 
 package android.net.netstats;
 
+import static android.annotation.SystemApi.Client.MODULE_LIBRARIES;
 import static android.app.usage.NetworkStatsManager.PREFIX_UID;
 import static android.app.usage.NetworkStatsManager.PREFIX_UID_TAG;
 import static android.app.usage.NetworkStatsManager.PREFIX_XT;
@@ -28,6 +29,7 @@ import static android.net.NetworkStats.SET_DEFAULT;
 import static android.net.NetworkStats.TAG_NONE;
 
 import android.annotation.NonNull;
+import android.annotation.SystemApi;
 import android.net.NetworkIdentity;
 import android.net.NetworkStatsCollection;
 import android.net.NetworkStatsHistory;
@@ -54,11 +56,14 @@ import java.util.HashSet;
 import java.util.Set;
 
 /**
- * Helper class to read old version of persistent network statistics, the implementation is
- * intended to be modified by OEM partners to accommodate their custom changes.
+ * Helper class to read old version of persistent network statistics.
+ *
+ * The implementation is intended to be modified by OEM partners to
+ * accommodate their custom changes.
+ *
  * @hide
  */
-// @SystemApi(client = MODULE_LIBRARIES)
+@SystemApi(client = MODULE_LIBRARIES)
 public class NetworkStatsDataMigrationUtils {
 
     private static final HashMap<String, String> sPrefixLegacyFileNameMap =
