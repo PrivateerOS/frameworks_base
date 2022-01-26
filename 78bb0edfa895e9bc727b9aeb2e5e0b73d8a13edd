@@ -65,6 +65,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7646c7f3_d92587d7",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/NsdServiceInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-01-26T15:47:33Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "b1a3bd08_f64f5b2d",
+      "range": {
+        "startLine": 330,
+        "startChar": 27,
+        "endLine": 330,
+        "endChar": 36
+      },
+      "revId": "78bb0edfa895e9bc727b9aeb2e5e0b73d8a13edd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8f73f29b_55c3f246",
