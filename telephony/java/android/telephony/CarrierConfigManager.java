@@ -5984,6 +5984,28 @@ public class CarrierConfigManager {
     }
 
     /**
+     * Tethering configs used in Tethering Module.
+     */
+    public static final class Tethering {
+        /** Prefix of all Tethering.KEY_* constants. */
+        public static final String KEY_PREFIX = "tethering.";
+
+        /**
+         * Uses to forbidden tethering capability and hide any tethering UI entry.
+         */
+        public static final String KEY_DISALLOW_TETHERING =
+                KEY_PREFIX + "disallow_tethering";
+
+        private Tethering() {}
+
+        private static PersistableBundle getDefaults() {
+            PersistableBundle defaults = new PersistableBundle();
+            defaults.putString(KEY_DISALLOW_TETHERING, getDefaultCarrierServicePackageName);
+            return defaults;
+        }
+    }
+
+    /**
      * Gets the configuration values for a particular subscription, which is associated with a
      * specific SIM card. If an invalid subId is used, the returned config will contain default
      * values. After using this method to get the configuration bundle,
