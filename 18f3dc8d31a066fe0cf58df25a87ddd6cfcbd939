@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e09fae88_3af717a8",
+        "filename": "services/core/java/com/android/server/stats/pull/StatsPullAtomService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1197,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-26T13:04:49Z",
+      "side": 1,
+      "message": "nit: @NonNull private static removeEmptyEntries(@NonNull NetworkStats stats) {",
+      "range": {
+        "startLine": 1197,
+        "startChar": 12,
+        "endLine": 1197,
+        "endChar": 24
+      },
+      "revId": "18f3dc8d31a066fe0cf58df25a87ddd6cfcbd939",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e2713d3_310ca7ac",
+        "filename": "services/core/java/com/android/server/stats/pull/StatsPullAtomService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1461,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-26T13:04:49Z",
+      "side": 1,
+      "message": "nit: IIUC you can inline this.",
+      "range": {
+        "startLine": 1461,
+        "startChar": 31,
+        "endLine": 1461,
+        "endChar": 36
+      },
+      "revId": "18f3dc8d31a066fe0cf58df25a87ddd6cfcbd939",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
