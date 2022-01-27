@@ -20,7 +20,8 @@
 #include <cutils/qtaguid.h>
 #include <errno.h>
 #include <fcntl.h>
-#include <nativehelper/JNIPlatformHelp.h>
+#include <nativehelper/JNIHelp.h>
+#include <netjniutils/netjniutils.h>
 #include <sys/socket.h>
 #include <sys/types.h>
 #include <utils/Log.h>
@@ -32,32 +33,40 @@ namespace android {
 
 static jint tagSocketFd(JNIEnv* env, jclass, jobject fileDescriptor,
                         jint tagNum, jint uid) {
-  int userFd = jniGetFDFromFileDescriptor(env, fileDescriptor);
+  int userFd = netjniutils::GetNativeFileDescriptor(env, fileDescriptor);
 
   if (env->ExceptionCheck()) {
     ALOGE("Can't get FileDescriptor num");
     return (jint)-1;
   }
 
-  int res = android_tag_socket_with_uid(userFd, tagNum, uid);
-  if (res < 0) {
-    return (jint)-errno;
+  int res = -1;
+  if (__builtin_available(android 33, *)) {
+      res = android_tag_socket_with_uid(userFd, tagNum, uid);
+      if (res < 0) return (jint)-errno;
+  } else {
+      ALOGE("android_tag_socket_with_uid is not available before sdk 33");
   }
+
   return (jint)res;
 }
 
 static jint untagSocketFd(JNIEnv* env, jclass, jobject fileDescriptor) {
-  int userFd = jniGetFDFromFileDescriptor(env, fileDescriptor);
+  int userFd = netjniutils::GetNativeFileDescriptor(env, fileDescriptor);
 
   if (env->ExceptionCheck()) {
     ALOGE("Can't get FileDescriptor num");
     return (jint)-1;
   }
 
-  int res = android_untag_socket(userFd);
-  if (res < 0) {
-    return (jint)-errno;
+  int res = -1;
+  if (__builtin_available(android 33, *)) {
+      res = android_untag_socket(userFd);
+      if (res < 0) return (jint)-errno;
+  } else {
+      ALOGE("android_untag_socket is not available before sdk 33");
   }
+
   return (jint)res;
 }
 

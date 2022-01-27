@@ -223,8 +223,6 @@ cc_library_shared {
                 "fd_utils.cpp",
                 "android_hardware_input_InputWindowHandle.cpp",
                 "android_hardware_input_InputApplicationHandle.cpp",
-                // TODO: delete when TrafficStats is moved to the mainline module.
-                ":framework-connectivity-tiramisu-jni-sources",
             ],
 
             static_libs: [
