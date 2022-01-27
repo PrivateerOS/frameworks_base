@@ -144,6 +144,7 @@ public final class VpnProfile implements Cloneable, Parcelable {
     public final boolean isRestrictedToTestNetworks;             // 24
 
     public final boolean excludeLocalRoutes;                     // 25
+    public boolean requiresValidation = false;                   // 26
 
     // Helper fields.
     @UnsupportedAppUsage
@@ -191,6 +192,7 @@ public final class VpnProfile implements Cloneable, Parcelable {
         areAuthParamsInline = in.readBoolean();
         isRestrictedToTestNetworks = in.readBoolean();
         excludeLocalRoutes = in.readBoolean();
+        requiresValidation = in.readBoolean();
     }
 
     /**
@@ -239,6 +241,7 @@ public final class VpnProfile implements Cloneable, Parcelable {
         out.writeBoolean(areAuthParamsInline);
         out.writeBoolean(isRestrictedToTestNetworks);
         out.writeBoolean(excludeLocalRoutes);
+        out.writeBoolean(requiresValidation);
     }
 
     /**
@@ -259,8 +262,9 @@ public final class VpnProfile implements Cloneable, Parcelable {
             // 24: Standard profile with serverCert, proxy and platform-VPN parameters
             // 25: Standard profile with platform-VPN parameters and isRestrictedToTestNetworks
             // 26: Standard profile with platform-VPN parameters and excludeLocalRoutes
+            // 27: Standard profile with platform-VPN parameters and requiresValidation
             if ((values.length < 14 || values.length > 19)
-                    && values.length != 24 && values.length != 25 && values.length != 26) {
+                    && (values.length < 24 || values.length > 27)) {
                 return null;
             }
 
@@ -324,6 +328,9 @@ public final class VpnProfile implements Cloneable, Parcelable {
                 profile.isMetered = Boolean.parseBoolean(values[21]);
                 profile.maxMtu = Integer.parseInt(values[22]);
                 profile.areAuthParamsInline = Boolean.parseBoolean(values[23]);
+            }
+            if (values.length >= 27) {
+                profile.requiresValidation = Boolean.parseBoolean(values[26]);
             }
 
             // isRestrictedToTestNetworks (values[24]) assigned as part of the constructor
@@ -390,6 +397,7 @@ public final class VpnProfile implements Cloneable, Parcelable {
         builder.append(VALUE_DELIMITER).append(isRestrictedToTestNetworks);
 
         builder.append(VALUE_DELIMITER).append(excludeLocalRoutes);
+        builder.append(VALUE_DELIMITER).append(requiresValidation);
 
         return builder.toString().getBytes(StandardCharsets.UTF_8);
     }
@@ -471,7 +479,7 @@ public final class VpnProfile implements Cloneable, Parcelable {
             key, type, server, username, password, dnsServers, searchDomains, routes, mppe,
             l2tpSecret, ipsecIdentifier, ipsecSecret, ipsecUserCert, ipsecCaCert, ipsecServerCert,
             proxy, mAllowedAlgorithms, isBypassable, isMetered, maxMtu, areAuthParamsInline,
-            isRestrictedToTestNetworks, excludeLocalRoutes);
+            isRestrictedToTestNetworks, excludeLocalRoutes, requiresValidation);
     }
 
     /** Checks VPN profiles for interior equality. */
@@ -505,7 +513,8 @@ public final class VpnProfile implements Cloneable, Parcelable {
                 && maxMtu == other.maxMtu
                 && areAuthParamsInline == other.areAuthParamsInline
                 && isRestrictedToTestNetworks == other.isRestrictedToTestNetworks
-                && excludeLocalRoutes == other.excludeLocalRoutes;
+                && excludeLocalRoutes == other.excludeLocalRoutes
+                && requiresValidation == other.requiresValidation;
     }
 
     @NonNull
