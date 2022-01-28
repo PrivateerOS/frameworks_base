@@ -59,7 +59,6 @@ import static android.text.format.DateUtils.SECOND_IN_MILLIS;
 
 import static com.android.net.module.util.NetworkCapabilitiesUtils.getDisplayTransport;
 import static com.android.net.module.util.NetworkStatsUtils.LIMIT_GLOBAL_ALERT;
-import static com.android.server.NetworkManagementSocketTagger.resetKernelUidStats;
 
 import android.annotation.NonNull;
 import android.annotation.Nullable;
@@ -146,6 +145,7 @@ import com.android.net.module.util.LocationPermissionChecker;
 import com.android.net.module.util.NetworkStatsUtils;
 import com.android.net.module.util.PermissionUtils;
 import com.android.net.module.util.Struct.U32;
+import com.android.net.module.util.Struct.S64;
 import com.android.net.module.util.Struct.U8;
 
 import java.io.File;
@@ -214,6 +214,14 @@ public class NetworkStatsService extends INetworkStatsService.Stub {
     // This is current path but may be changed soon.
     private static final String UID_COUNTERSET_MAP_PATH =
             "/sys/fs/bpf/map_netd_uid_counterset_map";
+    private static final String COOKIE_TAG_MAP_PATH =
+            "/sys/fs/bpf/map_netd_cookie_tag_map";
+    private static final String APP_UID_STATS_MAP_PATH =
+            "/sys/fs/bpf/map_netd_app_uid_stats_map";
+    private static final String STATS_MAP_A_PATH =
+            "/sys/fs/bpf/map_netd_stats_map_A";
+    private static final String STATS_MAP_B_PATH =
+            "/sys/fs/bpf/map_netd_stats_map_B";
 
     private final Context mContext;
     private final NetworkStatsFactory mStatsFactory;
@@ -341,6 +349,10 @@ public class NetworkStatsService extends INetworkStatsService.Stub {
      */
     private SparseIntArray mActiveUidCounterSet = new SparseIntArray();
     private final IBpfMap<U32, U8> mUidCounterSetMap;
+    private final IBpfMap<S64, UidTagValue> mCookieTagMap;
+    private final IBpfMap<StatsKey, StatsValue> mStatsMapA;
+    private final IBpfMap<StatsKey, StatsValue> mStatsMapB;
+    private final IBpfMap<U32, StatsValue> mAppUidStatsMap;
 
     /** Data layer operation counters for splicing into other structures. */
     private NetworkStats mUidOperations = new NetworkStats(0L, 10);
@@ -474,6 +486,10 @@ public class NetworkStatsService extends INetworkStatsService.Stub {
         mInterfaceMapUpdater = mDeps.makeBpfInterfaceMapUpdater(mContext, mHandler);
         mInterfaceMapUpdater.start();
         mUidCounterSetMap = mDeps.getUidCounterSetMap();
+        mCookieTagMap = mDeps.getCookieTagMap();
+        mStatsMapA = mDeps.getStatsMapA();
+        mStatsMapB = mDeps.getStatsMapB();
+        mAppUidStatsMap = mDeps.getAppUidStatsMap();
     }
 
     /**
@@ -546,6 +562,47 @@ public class NetworkStatsService extends INetworkStatsService.Stub {
                 return null;
             }
         }
+
+        public IBpfMap<S64, UidTagValue> getCookieTagMap() {
+            try {
+                return new BpfMap<S64, UidTagValue>(COOKIE_TAG_MAP_PATH,
+                        BpfMap.BPF_F_RDWR, S64.class, UidTagValue.class);
+            } catch (ErrnoException e) {
+                Log.wtf(TAG, "Cannot create cookie tag map: " + e);
+                return null;
+            }
+        }
+
+        public IBpfMap<StatsKey, StatsValue> getStatsMapA() {
+            try {
+                return new BpfMap<StatsKey, StatsValue>(STATS_MAP_A_PATH,
+                        BpfMap.BPF_F_RDWR, StatsKey.class, StatsValue.class);
+            } catch (ErrnoException e) {
+                Log.wtf(TAG, "Cannot create stats map A: " + e);
+                return null;
+            }
+        }
+
+        public IBpfMap<StatsKey, StatsValue> getStatsMapB() {
+            try {
+                return new BpfMap<StatsKey, StatsValue>(STATS_MAP_B_PATH,
+                        BpfMap.BPF_F_RDWR, StatsKey.class, StatsValue.class);
+            } catch (ErrnoException e) {
+                Log.wtf(TAG, "Cannot create stats map B: " + e);
+                return null;
+            }
+        }
+
+        public IBpfMap<U32, StatsValue> getAppUidStatsMap() {
+            try {
+                return new BpfMap<U32, StatsValue>(APP_UID_STATS_MAP_PATH,
+                        BpfMap.BPF_F_RDWR, U32.class, StatsValue.class);
+            } catch (ErrnoException e) {
+                Log.wtf(TAG, "Cannot create app uid stats map: " + e);
+                return null;
+            }
+        }
+
     }
 
     /**
@@ -1784,6 +1841,15 @@ public class NetworkStatsService extends INetworkStatsService.Stub {
                 xtTotal.rxBytes, xtTotal.rxPackets, xtTotal.txBytes, xtTotal.txPackets,
                 uidTotal.rxBytes, uidTotal.rxPackets, uidTotal.txBytes, uidTotal.txPackets,
                 currentTime);
+    }
+
+    private void resetKernelUidStats(int uid) {
+        //...not down yet, see TrafficController#deleteTagData.
+        //delete uid entry for mCookieTagMap
+        //delete uid entry for mStatsMapB
+        //delete uid entry for mStatsMapA
+        //delete uid entry for mUidCounterSetMap
+        //delete uid entry for mAppUidStatsMap
     }
 
     /**
