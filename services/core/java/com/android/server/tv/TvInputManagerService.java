@@ -2446,6 +2446,7 @@ public final class TvInputManagerService extends SystemService {
 
         @Override
         public int getClientPriority(int useCase, String sessionId, int userId) {
+            ensureTunerResourceAccessPermission();
             final int callingUid = Binder.getCallingUid();
             final int callingPid = Binder.getCallingPid();
             final int resolvedUserId = resolveCallingUserId(callingPid, callingUid,
