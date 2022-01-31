@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3f88e7c_c97c216e",
+        "filename": "core/res/res/values/vendor_required_attestation_keys.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1858130
+      },
+      "writtenOn": "2022-01-31T18:04:36Z",
+      "side": 1,
+      "message": "More documentation here. I think in the real file you have a PEM-encoded root certificate no just \"trusted anchor key\", right?\nImagine someone cannot see the google overlay version (or doesn\u0027t know where to look). What would they need to know to make an overlay for this? How would they know they need to do it in a vendor overlay?",
+      "range": {
+        "startLine": 20,
+        "startChar": 9,
+        "endLine": 20,
+        "endChar": 36
+      },
+      "revId": "6b650e870fe2d69aa295e509fbcda28fa3b5bbac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
