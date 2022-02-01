@@ -46,6 +46,30 @@
       },
       "revId": "6b650e870fe2d69aa295e509fbcda28fa3b5bbac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "acddc9a9_ee59d5f6",
+        "filename": "core/res/res/values/vendor_required_attestation_keys.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1858130
+      },
+      "writtenOn": "2022-02-01T19:36:53Z",
+      "side": 1,
+      "message": "Include that this is for verifying attestations since we don\u0027t want to give the impression that this affects keystore directly.\n\nAlso adding Vish \u0026 Darren for some feedback here.",
+      "parentUuid": "978fcf4c_4927c1a3",
+      "range": {
+        "startLine": 20,
+        "startChar": 9,
+        "endLine": 20,
+        "endChar": 36
+      },
+      "revId": "6b650e870fe2d69aa295e509fbcda28fa3b5bbac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
