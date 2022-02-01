@@ -22,6 +22,30 @@
       },
       "revId": "6b650e870fe2d69aa295e509fbcda28fa3b5bbac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "978fcf4c_4927c1a3",
+        "filename": "core/res/res/values/vendor_required_attestation_keys.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1809097
+      },
+      "writtenOn": "2022-02-01T18:50:33Z",
+      "side": 1,
+      "message": "Added more description and linked to Google external documentation. PTAL.",
+      "parentUuid": "f3f88e7c_c97c216e",
+      "range": {
+        "startLine": 20,
+        "startChar": 9,
+        "endLine": 20,
+        "endChar": 36
+      },
+      "revId": "6b650e870fe2d69aa295e509fbcda28fa3b5bbac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
