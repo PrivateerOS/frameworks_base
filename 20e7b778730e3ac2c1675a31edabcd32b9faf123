@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a5709b99_f927471c",
+        "filename": "core/java/android/os/Build.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2022-02-01T11:55:58Z",
+      "side": 1,
+      "message": "Did you mean to keep this TODO here?",
+      "revId": "20e7b778730e3ac2c1675a31edabcd32b9faf123",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
