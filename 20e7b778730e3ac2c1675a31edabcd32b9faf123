@@ -20,6 +20,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d2695365_5f332856",
+        "filename": "core/java/android/os/Build.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2022-02-02T12:49:34Z",
+      "side": 1,
+      "message": "nit: I\u0027d just link to Q rather than calling out the number specifically. Android 29 is a bit confusing when we have things like \"Android 12\" as the official name.\n\n {@link VERSION_CODES#Q Android Q}",
+      "range": {
+        "startLine": 402,
+        "startChar": 45,
+        "endLine": 402,
+        "endChar": 59
+      },
+      "revId": "20e7b778730e3ac2c1675a31edabcd32b9faf123",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a5709b99_f927471c",
         "filename": "core/java/android/os/Build.java",
         "patchSetId": 1
