@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a6c8fb0_76d260f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2022-02-02T01:03:29Z",
+      "side": 1,
+      "message": "PTAL, this needs to land first because I can remove the dead interfaces from installd, which is AOSP-first.",
+      "revId": "e97a8700b0adb7cf49a03ea7cdcac47befebfbaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
