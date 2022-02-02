@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc24a415_2ecbcb70",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1605425
+      },
+      "writtenOn": "2022-02-02T07:09:34Z",
+      "side": 1,
+      "message": "String number should be marked as @Nullable observed compilation issue.",
+      "range": {
+        "startLine": 337,
+        "startChar": 12,
+        "endLine": 337,
+        "endChar": 19
+      },
+      "revId": "ac4bc9f1df8c4a9873de427dfea62c91077eac41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
