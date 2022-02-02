@@ -57,6 +57,20 @@ using android::base::unique_fd;
 #define ASYNC_RECEIVED_WHILE_FROZEN (2)
 #define TXNS_PENDING_WHILE_FROZEN (4)
 
+#define MAX_RW_COUNT (INT_MAX & PAGE_MASK)
+
+// Defines the maximum amount of VMAs we can send per process_madvise syscall
+// currently currently set to UIO_MAXIOV which is the maximum allowed by
+// iovec implementation used by process_madvise
+#define MAX_VMAS_PER_COMPACTION UIO_MAXIOV
+
+// Maximum bytes that we can send per process_madvise syscall once
+// this limit is reached we split the remaining VMAs into another
+// syscall. The limit is imposed by iovec implementation.
+#define MAX_BYTES_PER_COMPACTION MAX_RW_COUNT
+
+#define DEBUG_COMPACTION false
+
 namespace android {
 
 static bool cancelRunningCompaction;
@@ -69,13 +83,51 @@ static inline void compactProcessProcfs(int pid, const std::string& compactionTy
     WriteStringToFile(compactionType, reclaim_path);
 }
 
-// Compacts a set of VMAs for pid using an madviseType accepted by process_madvise syscall
-// On success returns the total bytes that where compacted. On failure it returns
-// a negative error code from the standard linux error codes.
+/**
+ * Extracts the next aligned VMA chunk from the provided vma using as starting point
+ * the provided currentVmaChunk as iterator and capped by the maxBytesToSend.
+ *
+ * Returns the total bytes that were extracted.
+ *
+ * Note: It only aligns newly produced vma chunks and assumes that provided baseVma
+ * is aligned as it usually comes from /proc/<pid>/maps which should provide aligned
+ * VMAs.
+ */
+static inline uint64_t extractNextVmaChunk(const Vma& baseVma, uint64_t currentBytesSent,
+                                           uint64_t maxBytesToSend,
+                                           /*inout*/ Vma& currentVmaChunk) {
+    if (CC_UNLIKELY(currentVmaChunk.start == 0)) {
+        currentVmaChunk.start = baseVma.start;
+        currentVmaChunk.end = baseVma.end;
+    } else {
+        // process_madvise requires aligned start addresses and discard
+        // all the bytes up until the next page frame.
+        currentVmaChunk.start =
+                std::min(__BIONIC_ALIGN(currentVmaChunk.end, PAGE_SIZE), baseVma.end);
+        currentVmaChunk.end = baseVma.end;
+    }
+
+    uint64_t chunkBytes = currentVmaChunk.end - currentVmaChunk.start;
+    if (currentBytesSent + chunkBytes > maxBytesToSend) {
+        chunkBytes = maxBytesToSend - currentBytesSent;
+        // end is used to compute amount of bytes per VMA and
+        // madvise does not require it to be page aligned
+        currentVmaChunk.end = currentVmaChunk.start + chunkBytes;
+    }
+
+    return chunkBytes;
+}
+
+/**
+ * Compacts a set of VMAs for pid using an madviseType accepted by process_madvise syscall
+ * Returns the total bytes that where madvised.
+ *
+ * If any VMA fails compaction it will be skipped and continue compaction of the rest.
+ *
+ * Alternatively, if the syscall is unavailable this function returns -ENOSYS
+ */
 static int64_t compactMemory(const std::vector<Vma>& vmas, int pid, int madviseType) {
-    // UIO_MAXIOV is currently a small value and we might have more addresses
-    // we do multiple syscalls if we exceed its maximum
-    static struct iovec vmasToKernel[UIO_MAXIOV];
+    static struct iovec vmasToKernel[MAX_VMAS_PER_COMPACTION];
 
     if (vmas.empty()) {
         return 0;
@@ -89,33 +141,89 @@ static int64_t compactMemory(const std::vector<Vma>& vmas, int pid, int madviseT
     compactionInProgress = true;
     cancelRunningCompaction = false;
 
-    int64_t totalBytesCompacted = 0;
-    for (int iBase = 0; iBase < vmas.size(); iBase += UIO_MAXIOV) {
-        if (CC_UNLIKELY(cancelRunningCompaction)) {
-            // There could be a significant delay betweenwhen a compaction
-            // is requested and when it is handled during this time
-            // our OOM adjust could have improved.
+    int64_t totalBytesProcessed = 0;
+    Vma currentVmaChunk;
+
+    for (int iVma = 0; iVma < vmas.size();) {
+        uint64_t bytesSentToCompact = 0;
+        int iVec = 0;
+        while (iVec < MAX_VMAS_PER_COMPACTION && iVma < vmas.size()) {
+            if (CC_UNLIKELY(cancelRunningCompaction)) {
+                // There could be a significant delay between when a compaction
+                // is requested and when it is handled during this time
+                // our OOM adjust could have improved.
+                break;
+            }
+
+            uint64_t bytesExtracted =
+                    extractNextVmaChunk(vmas[iVma], bytesSentToCompact, MAX_BYTES_PER_COMPACTION,
+                                        currentVmaChunk);
+            if (DEBUG_COMPACTION) {
+                LOG(ERROR) << "Processing VMA: " << iVma << ".Original: " << std::hex
+                           << vmas[iVma].start << " - " << vmas[iVma].end
+                           << ". Extracted: " << currentVmaChunk.start << " - "
+                           << currentVmaChunk.end << ". BytesExtracted: " << std::dec
+                           << bytesExtracted << " PID: " << pid
+                           << " VMA Name: " << vmas[iVma].name.c_str();
+            }
+
+            if (CC_LIKELY(bytesExtracted > 0)) {
+                vmasToKernel[iVec].iov_base = (void*)currentVmaChunk.start;
+                vmasToKernel[iVec].iov_len = currentVmaChunk.end - currentVmaChunk.start;
+                bytesSentToCompact += bytesExtracted;
+                ++iVec;
+            }
+
+            if (CC_UNLIKELY(bytesSentToCompact >= MAX_BYTES_PER_COMPACTION)) {
+                break;
+            }
+
+            if (currentVmaChunk.end == vmas[iVma].end) {
+                // Once we reach the end of the current VMA or there are no more VMAs
+                // to extract, we move to read at the next VMA
+                ++iVma;
+                currentVmaChunk.start = 0;
+                currentVmaChunk.end = 0;
+                continue;
+            }
+        }
+
+        if (cancelRunningCompaction) {
             cancelRunningCompaction = false;
+            LOG(ERROR) << "Compaction was cancelled at VMA " << iVma << "/" << vmas.size();
             break;
         }
-        int totalVmasToKernel = std::min(UIO_MAXIOV, (int)(vmas.size() - iBase));
-        for (int iVec = 0, iVma = iBase; iVec < totalVmasToKernel; ++iVec, ++iVma) {
-            vmasToKernel[iVec].iov_base = (void*)vmas[iVma].start;
-            vmasToKernel[iVec].iov_len = vmas[iVma].end - vmas[iVma].start;
+
+        auto bytesProcessed = process_madvise(pidfd, vmasToKernel, iVec, madviseType, 0);
+
+        if (DEBUG_COMPACTION) {
+            LOG(ERROR) << "Issued Compaction for " << iVec
+                       << " VMAs. bytes sent for compaction: " << bytesSentToCompact << ". VMA ("
+                       << iVma << "/" << vmas.size()
+                       << "). Total Bytes Processed: " << bytesProcessed << " . Pid: " << pid;
         }
 
-        auto bytesCompacted =
-                process_madvise(pidfd, vmasToKernel, totalVmasToKernel, madviseType, 0);
-        if (CC_UNLIKELY(bytesCompacted == -1)) {
-            compactionInProgress = false;
-            return -errno;
+        if (CC_UNLIKELY(bytesProcessed == -1)) {
+            if (DEBUG_COMPACTION) {
+                LOG(ERROR) << "Compaction failed due to " << errno;
+            }
+
+            if (errno == ENOSYS) {
+                // the syscall does not exist, bail out.
+                compactionInProgress = false;
+                return -errno;
+            } else {
+                // Any other error, silently skip the bad VMA and
+                // and continue compacting the rest.
+                continue;
+            }
         }
 
-        totalBytesCompacted += bytesCompacted;
+        totalBytesProcessed += bytesProcessed;
     }
     compactionInProgress = false;
 
-    return totalBytesCompacted;
+    return totalBytesProcessed;
 }
 
 static int getFilePageAdvice(const Vma& vma) {
@@ -137,8 +245,16 @@ static int getAnyPageAdvice(const Vma& vma) {
     return MADV_COLD;
 }
 
-// Perform a full process compaction using process_madvise syscall
-// reading all filtering VMAs and filtering pages as specified by pageFilter
+/**
+ * Perform a full process compaction using process_madvise syscall
+ * using the madvise behavior defined by vmaToAdviseFunc per VMA.
+ *
+ * Currently supported behaviors are MADV_COLD and MADV_PAGEOUT.
+ *
+ * Returns the total number of bytes compacted, this could be a partial amount
+ * depending on whether some VMAs failed. Or, if the syscall does not exist in
+ * the current device, it returns -ENOSYS.
+ */
 static int64_t compactProcess(int pid, VmaToAdviseFunc vmaToAdviseFunc) {
     ProcMemInfo meminfo(pid);
     std::vector<Vma> pageoutVmas, coldVmas;
