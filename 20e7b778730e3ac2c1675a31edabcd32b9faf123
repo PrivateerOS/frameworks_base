@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ccb172a3_f355be9a",
+        "filename": "core/java/android/os/Build.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-02-02T14:00:16Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d2695365_5f332856",
+      "range": {
+        "startLine": 402,
+        "startChar": 45,
+        "endLine": 402,
+        "endChar": 59
+      },
+      "revId": "20e7b778730e3ac2c1675a31edabcd32b9faf123",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a5709b99_f927471c",
@@ -72,6 +96,24 @@
       "side": 1,
       "message": "Will remove before submitting",
       "parentUuid": "a5709b99_f927471c",
+      "revId": "20e7b778730e3ac2c1675a31edabcd32b9faf123",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1bc3adb7_fa53534d",
+        "filename": "core/java/android/os/Build.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-02-02T14:00:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "75082b16_86f86a19",
       "revId": "20e7b778730e3ac2c1675a31edabcd32b9faf123",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
