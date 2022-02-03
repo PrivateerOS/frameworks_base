@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7069216c_cb8b7b7a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1068291
+      },
+      "writtenOn": "2022-02-03T14:06:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b975809_e3660b65",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 36
+      },
+      "revId": "d9327d473f3540ccb91f9567a3c191f65cee98c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "24381b6f_66ff3406",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-02-03T13:21:55Z",
       "side": 1,
       "message": "Is there a reason why we don\u0027t combine this constructor with the generic one?",
+      "range": {
+        "startLine": 97,
+        "startChar": 11,
+        "endLine": 97,
+        "endChar": 89
+      },
+      "revId": "d9327d473f3540ccb91f9567a3c191f65cee98c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c6c3d41_44b323c5",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecStandbyModeHandler.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1068291
+      },
+      "writtenOn": "2022-02-03T14:06:10Z",
+      "side": 1,
+      "message": "TV devices have their own methods, like getAutoWakeup() which do not apply to other devices. Also, the handled messages are different.",
+      "parentUuid": "24381b6f_66ff3406",
       "range": {
         "startLine": 97,
         "startChar": 11,
