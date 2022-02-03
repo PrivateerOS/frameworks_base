@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c64ab38a_e59f4a63",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/NsdServiceInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-02-03T04:05:15Z",
+      "side": 1,
+      "message": "Right - Done",
+      "parentUuid": "4efaab24_ae4337cd",
+      "range": {
+        "startLine": 328,
+        "startChar": 46,
+        "endLine": 328,
+        "endChar": 52
+      },
+      "revId": "387a289cd6121ba24d3c22f60fcea0f78988d40b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7a276936_a0f23452",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-02-02T14:28:57Z",
       "side": 1,
       "message": "I don\u0027t see either of those here. Did you mean parseInt?",
+      "range": {
+        "startLine": 450,
+        "startChar": 31,
+        "endLine": 450,
+        "endChar": 69
+      },
+      "revId": "387a289cd6121ba24d3c22f60fcea0f78988d40b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "26ed5b28_c4959e9b",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-02-03T04:05:15Z",
+      "side": 1,
+      "message": "Right - fixed",
+      "parentUuid": "7a276936_a0f23452",
       "range": {
         "startLine": 450,
         "startChar": 31,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1db0f504_d7edb384",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-02-03T04:05:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "843b0344_ceb87b33",
+      "range": {
+        "startLine": 451,
+        "startChar": 50,
+        "endLine": 451,
+        "endChar": 59
+      },
+      "revId": "387a289cd6121ba24d3c22f60fcea0f78988d40b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c0ff4d50_1bb33d3c",
@@ -83,6 +155,30 @@
       "writtenOn": "2022-02-02T14:28:57Z",
       "side": 1,
       "message": "Should you populate this ServiceInfo with the network as well?",
+      "range": {
+        "startLine": 503,
+        "startChar": 76,
+        "endLine": 503,
+        "endChar": 77
+      },
+      "revId": "387a289cd6121ba24d3c22f60fcea0f78988d40b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ee5f234_7781f649",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-02-03T04:05:15Z",
+      "side": 1,
+      "message": "The netId will be obtained after getAddrInfo, added a comment",
+      "parentUuid": "c0ff4d50_1bb33d3c",
       "range": {
         "startLine": 503,
         "startChar": 76,
@@ -139,6 +235,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "20067a92_c5f6a123",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-02-03T04:05:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a4ddb7a7_d8918de2",
+      "range": {
+        "startLine": 540,
+        "startChar": 63,
+        "endLine": 540,
+        "endChar": 70
+      },
+      "revId": "387a289cd6121ba24d3c22f60fcea0f78988d40b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f04ec0c9_b3456ccd",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-02-03T04:05:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "84b394d2_eaca25e7",
+      "range": {
+        "startLine": 540,
+        "startChar": 50,
+        "endLine": 540,
+        "endChar": 59
+      },
+      "revId": "387a289cd6121ba24d3c22f60fcea0f78988d40b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7bf4acfa_77c2ceb9",
@@ -162,6 +306,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "99a70379_a6316d13",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 545,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-02-03T04:05:15Z",
+      "side": 1,
+      "message": "Yes, actually it\u0027s obtained by calling inet_ntop from netd",
+      "parentUuid": "7bf4acfa_77c2ceb9",
+      "range": {
+        "startLine": 545,
+        "startChar": 42,
+        "endLine": 545,
+        "endChar": 63
+      },
+      "revId": "387a289cd6121ba24d3c22f60fcea0f78988d40b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2eb4cd7f_4f65e495",
@@ -175,6 +343,30 @@
       "writtenOn": "2022-02-02T14:28:57Z",
       "side": 1,
       "message": "Put this in parentheses for readability.",
+      "range": {
+        "startLine": 867,
+        "startChar": 40,
+        "endLine": 867,
+        "endChar": 55
+      },
+      "revId": "387a289cd6121ba24d3c22f60fcea0f78988d40b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f568fdf_6ae17c14",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 867,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-02-03T04:05:15Z",
+      "side": 1,
+      "message": "(removed)",
+      "parentUuid": "2eb4cd7f_4f65e495",
       "range": {
         "startLine": 867,
         "startChar": 40,
