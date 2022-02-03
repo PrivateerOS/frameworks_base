@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc34df6e_6422cdbe",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/NsdManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-02-03T09:59:18Z",
+      "side": 1,
+      "message": "Can you repeat the documentation here?",
+      "range": {
+        "startLine": 640,
+        "startChar": 0,
+        "endLine": 641,
+        "endChar": 23
+      },
+      "revId": "f449c263dfbd9b0b8f14abd543e12a4c7034f066",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2226987d_8e1bc28d",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/NsdServiceInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-02-03T09:59:18Z",
+      "side": 1,
+      "message": "This value",
+      "range": {
+        "startLine": 318,
+        "startChar": 7,
+        "endLine": 318,
+        "endChar": 11
+      },
+      "revId": "f449c263dfbd9b0b8f14abd543e12a4c7034f066",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4109a115_b8e609fd",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/NsdServiceInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-02-03T09:59:18Z",
+      "side": 1,
+      "message": "Optional: might want to add \", unless the network has ceased to exist.\"",
+      "range": {
+        "startLine": 319,
+        "startChar": 79,
+        "endLine": 319,
+        "endChar": 80
+      },
+      "revId": "f449c263dfbd9b0b8f14abd543e12a4c7034f066",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ce3897b_e3fc3bce",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 554,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-02-03T09:59:18Z",
+      "side": 1,
+      "message": "Put this in parentheses for readability.",
+      "range": {
+        "startLine": 554,
+        "startChar": 38,
+        "endLine": 554,
+        "endChar": 49
+      },
+      "revId": "f449c263dfbd9b0b8f14abd543e12a4c7034f066",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e36cec04_1230348e",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 561,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-02-03T09:59:18Z",
+      "side": 1,
+      "message": "This is a literal IP address, right? If so, use InetAddresses.parseNumericAddress.",
+      "range": {
+        "startLine": 561,
+        "startChar": 42,
+        "endLine": 561,
+        "endChar": 75
+      },
+      "revId": "f449c263dfbd9b0b8f14abd543e12a4c7034f066",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "446ecc4f_8f585987",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 910,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-02-03T09:59:18Z",
+      "side": 1,
+      "message": "Could this be fetched once at startup and put into a private final member? NsdService is started after ConnectivityService, so if an app can call an NsdManager API, then ConnectivityManager is guaranteed to be have been published.",
+      "range": {
+        "startLine": 910,
+        "startChar": 8,
+        "endLine": 910,
+        "endChar": 36
+      },
+      "revId": "f449c263dfbd9b0b8f14abd543e12a4c7034f066",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87b43a47_1091b07f",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/NsdService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 921,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-02-03T09:59:18Z",
+      "side": 1,
+      "message": "This is moderately expensive, involving dumping all interfaces. Maybe add a TODO to consider using a centralized mapping from interface name to index? There\u0027s already a BPF map somewhere in the system that keeps this information, see BpfInterfaceUpdater.",
+      "range": {
+        "startLine": 921,
+        "startChar": 20,
+        "endLine": 921,
+        "endChar": 70
+      },
+      "revId": "f449c263dfbd9b0b8f14abd543e12a4c7034f066",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
