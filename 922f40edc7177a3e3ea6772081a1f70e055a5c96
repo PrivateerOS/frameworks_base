@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ecfaaa2_760598e6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-02-03T14:34:06Z",
+      "side": 1,
+      "message": "One small comment, otherwise LGTM.",
+      "revId": "922f40edc7177a3e3ea6772081a1f70e055a5c96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71ba60d2_65bc19b2",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecStandbyModeHandler.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-02-03T14:34:06Z",
+      "side": 1,
+      "message": "This can probably be eliminated in favor of mDevice",
+      "range": {
+        "startLine": 82,
+        "startChar": 39,
+        "endLine": 82,
+        "endChar": 42
+      },
+      "revId": "922f40edc7177a3e3ea6772081a1f70e055a5c96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -93,6 +93,30 @@
       },
       "revId": "d9327d473f3540ccb91f9567a3c191f65cee98c7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ca2784c_9227f8ab",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecStandbyModeHandler.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-02-03T14:34:06Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "7c6c3d41_44b323c5",
+      "range": {
+        "startLine": 97,
+        "startChar": 11,
+        "endLine": 97,
+        "endChar": 89
+      },
+      "revId": "d9327d473f3540ccb91f9567a3c191f65cee98c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
