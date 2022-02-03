@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7ceddcc_63bfd805",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T03:14:34Z",
+      "side": 1,
+      "message": "API LGTM when @RequiresFeature is added",
+      "revId": "6f776d992163311dc09ea82a2534e96b884b732e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40fd13f3_8f43bb82",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T03:14:34Z",
+      "side": 1,
+      "message": "Annotate the method with @RequiresFeature()",
+      "range": {
+        "startLine": 364,
+        "startChar": 7,
+        "endLine": 364,
+        "endChar": 57
+      },
+      "revId": "6f776d992163311dc09ea82a2534e96b884b732e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e665aaf_36d82573",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 381,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T03:14:34Z",
+      "side": 1,
+      "message": "...or on an unsupported interface",
+      "range": {
+        "startLine": 381,
+        "startChar": 81,
+        "endLine": 381,
+        "endChar": 82
+      },
+      "revId": "6f776d992163311dc09ea82a2534e96b884b732e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e139ec4_399ed113",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T03:14:34Z",
+      "side": 1,
+      "message": "Javadoc official style :\n\n /**\n  * One-line summary (must fit on one line)\n  *\n  * Detailed discussion\n  *\n  * @param...\n  */",
+      "range": {
+        "startLine": 402,
+        "startChar": 46,
+        "endLine": 402,
+        "endChar": 48
+      },
+      "revId": "6f776d992163311dc09ea82a2534e96b884b732e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87506f1f_cee19dff",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T03:14:34Z",
+      "side": 1,
+      "message": "When the link is successfully turned up, the listener will be called with\n  the resulting network.\n\n  If any error or unexpected condition happens while the system tries to\n  turn the interface up, the listener will be called with an appropriate\n  exception.\n\n  The listener is guaranteed to be called exactly once for each call to this\n  method, but this may take an unbounded amount of time depending on the\n  actual network conditions.",
+      "range": {
+        "startLine": 402,
+        "startChar": 48,
+        "endLine": 403,
+        "endChar": 12
+      },
+      "revId": "6f776d992163311dc09ea82a2534e96b884b732e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12e94b4f_f77eda94",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T03:14:34Z",
+      "side": 1,
+      "message": "Likewise",
+      "range": {
+        "startLine": 430,
+        "startChar": 48,
+        "endLine": 430,
+        "endChar": 49
+      },
+      "revId": "6f776d992163311dc09ea82a2534e96b884b732e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
