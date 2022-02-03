@@ -16,6 +16,23 @@
       "message": "PTAL, this needs to land first because I can remove the dead interfaces from installd, which is AOSP-first.",
       "revId": "e97a8700b0adb7cf49a03ea7cdcac47befebfbaf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57a7ddd4_7f4bc0d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2022-02-03T22:46:24Z",
+      "side": 1,
+      "message": "Alex, are you able to confirm if the automerger linter warning is legit? b/217562440",
+      "revId": "e97a8700b0adb7cf49a03ea7cdcac47befebfbaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
