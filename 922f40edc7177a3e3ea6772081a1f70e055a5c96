@@ -39,6 +39,30 @@
       },
       "revId": "922f40edc7177a3e3ea6772081a1f70e055a5c96",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe1dfb58_9b471bae",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecStandbyModeHandler.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1068291
+      },
+      "writtenOn": "2022-02-04T04:17:54Z",
+      "side": 1,
+      "message": "Changed the code to use only mDevice and with only one constructor. Please take another look.",
+      "parentUuid": "71ba60d2_65bc19b2",
+      "range": {
+        "startLine": 82,
+        "startChar": 39,
+        "endLine": 82,
+        "endChar": 42
+      },
+      "revId": "922f40edc7177a3e3ea6772081a1f70e055a5c96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
