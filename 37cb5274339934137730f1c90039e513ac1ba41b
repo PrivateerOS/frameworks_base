@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e898735_58c66b5e",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 7027,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-04T02:47:37Z",
+      "side": 1,
+      "message": "We should also allow these functions to NETWORK_STACK and MAINLINE_NETWORK_STACK",
+      "range": {
+        "startLine": 7027,
+        "startChar": 59,
+        "endLine": 7027,
+        "endChar": 83
+      },
+      "revId": "37cb5274339934137730f1c90039e513ac1ba41b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "158c8350_b301d86f",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-04T02:47:37Z",
+      "side": 1,
+      "message": "Let\u0027s also do this for the interface",
+      "range": {
+        "startLine": 395,
+        "startChar": 16,
+        "endLine": 395,
+        "endChar": 30
+      },
+      "revId": "37cb5274339934137730f1c90039e513ac1ba41b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c53c2866_a0bf10df",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-04T02:47:37Z",
+      "side": 1,
+      "message": "the network that was torn down, if any",
+      "range": {
+        "startLine": 442,
+        "startChar": 87,
+        "endLine": 442,
+        "endChar": 96
+      },
+      "revId": "37cb5274339934137730f1c90039e513ac1ba41b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
