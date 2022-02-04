@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/background"
-    android:layout_width="350dp"
+    android:layout_width="390dp"
     android:layout_height="wrap_content"
     android:layout_gravity="center"
     android:padding="15dp"
@@ -29,12 +29,12 @@
             android:textColor="#ffffffff"
             android:text="Background blur"/>
 
-        <Button
-            android:id="@+id/decrease_background_blur"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:text="-"
-            android:onClick="decreaseBackgroundBlur"/>
+        <SeekBar
+            android:id="@+id/set_background_blur"
+            android:min="0"
+            android:max="300"
+            android:layout_width="160dp"
+            android:layout_height="wrap_content"/>
         <TextView
             android:id="@+id/background_blur_radius"
             android:layout_width="wrap_content"
@@ -45,12 +45,6 @@
             android:paddingLeft="10dp"
             android:paddingRight="10dp"
             android:text="TODO"/>
-        <Button
-            android:id="@+id/increase_background_blur"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:text="+"
-            android:onClick="increaseBackgroundBlur"/>
     </LinearLayout>
     <LinearLayout
         android:layout_width="match_parent"
@@ -61,15 +55,16 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:textColor="#ffffffff"
-            android:text="Background color alpha"/>
+            android:text="Background alpha"/>
 
-        <Button
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:text="-"
-            android:onClick="decreaseBackgroundColorAlpha"/>
+        <SeekBar
+            android:id="@+id/set_background_alpha"
+            android:min="0"
+            android:max="100"
+            android:layout_width="160dp"
+            android:layout_height="wrap_content" />
         <TextView
-            android:id="@+id/background_color_alpha"
+            android:id="@+id/background_alpha"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:textColor="#ffffffff"
@@ -78,11 +73,6 @@
             android:paddingLeft="10dp"
             android:paddingRight="10dp"
             android:text="TODO"/>
-        <Button
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:text="+"
-            android:onClick="increaseBackgroundColorAlpha"/>
     </LinearLayout>
     <LinearLayout
         android:layout_width="match_parent"
@@ -95,12 +85,12 @@
             android:textColor="#ffffffff"
             android:text="Blur behind"/>
 
-        <Button
-            android:id="@+id/decrease_blur_behind"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:text="-"
-            android:onClick="decreaseBlurBehind"/>
+        <SeekBar
+            android:id="@+id/set_blur_behind"
+            android:min="0"
+            android:max="300"
+            android:layout_width="160dp"
+            android:layout_height="wrap_content" />
         <TextView
             android:id="@+id/blur_behind_radius"
             android:layout_width="wrap_content"
@@ -111,12 +101,6 @@
             android:paddingRight="10dp"
             android:ems="3"
             android:text="TODO"/>
-        <Button
-            android:id="@+id/increase_blur_behind"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:text="+"
-            android:onClick="increaseBlurBehind"/>
     </LinearLayout>
     <LinearLayout
         android:layout_width="match_parent"
@@ -129,12 +113,12 @@
             android:textColor="#ffffffff"
             android:text="Dim amount"/>
 
-        <Button
-            android:id="@+id/decrease_dim_amount"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:text="-"
-            android:onClick="decreaseDimAmount"/>
+        <SeekBar
+            android:id="@+id/set_dim_amount"
+            android:min="0"
+            android:max="100"
+            android:layout_width="160dp"
+            android:layout_height="wrap_content" />
         <TextView
             android:id="@+id/dim_amount"
             android:layout_width="wrap_content"
@@ -145,12 +129,6 @@
             android:paddingRight="10dp"
             android:ems="3"
             android:text="TODO"/>
-        <Button
-            android:id="@+id/increase_dim_amount"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:text="+"
-            android:onClick="increaseDimAmount"/>
     </LinearLayout>
 
     <LinearLayout

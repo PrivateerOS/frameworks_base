@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2020 The Android Open Source Project
+ * Copyright (C) 2022 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -40,7 +40,7 @@ import android.widget.Button
 
 import android.view.ViewRootImpl
 
-class BackgroundBlurActivity : Activity() {
+class BackgroundBlurActivity : Activity(), SeekBar.OnSeekBarChangeListener  {
     var mBackgroundDrawable = PaintDrawable(Color.WHITE)
     var mBackgroundBlurRadius = 50
     var mAlphaWithBlur = 0.2f
@@ -53,16 +53,30 @@ class BackgroundBlurActivity : Activity() {
     var mBlurForceDisabled = false
     var mBatterySavingModeOn = false
 
+    lateinit var blurBackgroundSeekBar: SeekBar
+    lateinit var backgroundAlphaSeekBar : SeekBar
+    lateinit var blurBehindSeekBar : SeekBar
+    lateinit var dimAmountSeekBar : SeekBar
+
     val blurEnabledListener = { enabled : Boolean ->
+        blurBackgroundSeekBar.setProgress(mBackgroundBlurRadius)
+        blurBehindSeekBar.setProgress(mBlurBehindRadius)
+
         if (enabled) {
             setBackgroundBlur(mBackgroundBlurRadius)
             setBackgroundColorAlpha(mAlphaWithBlur)
 
             setBlurBehind(mBlurBehindRadius)
             setDimAmount(mDimAmountWithBlur)
+
+            backgroundAlphaSeekBar.setProgress((mAlphaWithBlur * 100).toInt())
+            dimAmountSeekBar.setProgress((mDimAmountWithBlur * 100).toInt())
         } else {
             setBackgroundColorAlpha(mAlphaNoBlur)
             setDimAmount(mDimAmountNoBlur)
+
+            backgroundAlphaSeekBar.setProgress((mAlphaNoBlur * 100).toInt())
+            dimAmountSeekBar.setProgress((mDimAmountNoBlur * 100).toInt())
         }
     }
 
@@ -78,11 +92,17 @@ class BackgroundBlurActivity : Activity() {
 
         mBatterySavingModeOn =
             Settings.Global.getInt(getContentResolver(), Settings.Global.LOW_POWER_MODE, 0) == 1
-
-        setBackgroundBlur(mBackgroundBlurRadius)
-        setBlurBehind(mBlurBehindRadius)
-        setBlurDisabled(mBlurForceDisabled)
         setBatterySavingModeOn(mBatterySavingModeOn)
+
+        blurBackgroundSeekBar = requireViewById(R.id.set_background_blur)
+        backgroundAlphaSeekBar = requireViewById(R.id.set_background_alpha)
+        blurBehindSeekBar = requireViewById(R.id.set_blur_behind)
+        dimAmountSeekBar = requireViewById(R.id.set_dim_amount)
+
+        arrayOf(blurBackgroundSeekBar, backgroundAlphaSeekBar, blurBehindSeekBar, dimAmountSeekBar)
+                .forEach {
+                    it.setOnSeekBarChangeListener(this)
+                }
     }
 
     override fun onAttachedToWindow() {
@@ -94,6 +114,19 @@ class BackgroundBlurActivity : Activity() {
         super.onDetachedFromWindow()
         getWindowManager().removeCrossWindowBlurEnabledListener(blurEnabledListener)
     }
+
+    override fun onProgressChanged(seekBar: SeekBar?, progress: Int, fromUser: Boolean) {
+        when (seekBar) {
+            blurBackgroundSeekBar -> setBackgroundBlur(progress)
+            backgroundAlphaSeekBar -> setBackgroundColorAlpha(progress / 100.0f)
+            blurBehindSeekBar -> setBlurBehind(progress)
+            dimAmountSeekBar -> setDimAmount(progress / 100.0f)
+            else -> throw IllegalArgumentException("Unknown seek bar")
+        }
+    }
+
+    override fun onStartTrackingTouch(seekBar: SeekBar?) {}
+    override fun onStopTrackingTouch(seekBar: SeekBar?) {}
 
     fun setBlurDisabled(disabled: Boolean) {
         mBlurForceDisabled = disabled
@@ -113,27 +146,11 @@ class BackgroundBlurActivity : Activity() {
         window.setBackgroundBlurRadius(mBackgroundBlurRadius)
     }
 
-    fun increaseBackgroundBlur(v: View) {
-        setBackgroundBlur(Math.min(mBackgroundBlurRadius + 10, 300))
-    }
-
-    fun decreaseBackgroundBlur(v: View) {
-        setBackgroundBlur(Math.max(mBackgroundBlurRadius - 10, 0))
-    }
-
     fun setBlurBehind(radius: Int) {
         mBlurBehindRadius = radius
         (findViewById(R.id.blur_behind_radius) as TextView).setText(radius.toString())
         window.getAttributes().setBlurBehindRadius(mBlurBehindRadius)
         window.setAttributes(window.getAttributes())
-    }
-
-    fun increaseBlurBehind(v: View) {
-        setBlurBehind(Math.min(mBlurBehindRadius + 10, 300))
-    }
-
-    fun decreaseBlurBehind(v: View) {
-        setBlurBehind(Math.max(mBlurBehindRadius - 10, 0))
     }
 
     fun setDimAmount(amount: Float) {
@@ -145,14 +162,6 @@ class BackgroundBlurActivity : Activity() {
         (findViewById(R.id.dim_amount) as TextView).setText("%.2f".format(amount))
         window.getAttributes().dimAmount = amount
         window.setAttributes(window.getAttributes())
-    }
-
-    fun increaseDimAmount(v: View) {
-        setDimAmount(Math.min(window.getAttributes().dimAmount + 0.05f, 1f))
-    }
-
-    fun decreaseDimAmount(v: View) {
-        setDimAmount(Math.max(window.getAttributes().dimAmount - 0.05f, 0f))
     }
 
     fun setBatterySavingModeOn(on: Boolean) {
@@ -173,7 +182,7 @@ class BackgroundBlurActivity : Activity() {
         } else {
             mAlphaNoBlur = alpha
         }
-        (findViewById(R.id.background_color_alpha) as TextView).setText("%.2f".format(alpha))
+        (findViewById(R.id.background_alpha) as TextView).setText("%.2f".format(alpha))
         mBackgroundDrawable.setAlpha((alpha * 255f).toInt())
         getWindowManager().updateViewLayout(window.getDecorView(), window.getAttributes())
     }
