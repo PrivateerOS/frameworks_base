@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0e3b0e6_a30f41ff",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 7027,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-02-04T02:56:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e898735_58c66b5e",
+      "range": {
+        "startLine": 7027,
+        "startChar": 59,
+        "endLine": 7027,
+        "endChar": 83
+      },
+      "revId": "37cb5274339934137730f1c90039e513ac1ba41b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "158c8350_b301d86f",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "838d58f9_733d3f8d",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-02-04T02:56:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "158c8350_b301d86f",
+      "range": {
+        "startLine": 395,
+        "startChar": 16,
+        "endLine": 395,
+        "endChar": 30
+      },
+      "revId": "37cb5274339934137730f1c90039e513ac1ba41b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c53c2866_a0bf10df",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-02-04T02:47:37Z",
       "side": 1,
       "message": "the network that was torn down, if any",
+      "range": {
+        "startLine": 442,
+        "startChar": 87,
+        "endLine": 442,
+        "endChar": 96
+      },
+      "revId": "37cb5274339934137730f1c90039e513ac1ba41b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33c93e67_6d0bc7a1",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-02-04T02:56:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c53c2866_a0bf10df",
       "range": {
         "startLine": 442,
         "startChar": 87,
