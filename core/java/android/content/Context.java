@@ -3477,12 +3477,12 @@ public abstract class Context {
      * @return {@code true} if the system is in the process of bringing up a
      *         service that your client has permission to bind to; {@code false}
      *         if the system couldn't find the service or if your client doesn't
-     *         have permission to bind to it. If this value is {@code true}, you
-     *         should later call {@link #unbindService} to release the
-     *         connection.
+     *         have permission to bind to it. Regardless of the return value, you should
+     *         later call {@link #unbindService} to release the connection.
      *
      * @throws SecurityException If the caller does not have permission to access the service
-     * or the service can not be found.
+     * or the service can not be found. Call {@link #unbindService} to release the connection
+     * when this exception is thrown.
      *
      * @see #unbindService
      * @see #startService
