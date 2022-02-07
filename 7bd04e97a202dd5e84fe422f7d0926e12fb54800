@@ -33,6 +33,23 @@
       "message": "bump",
       "revId": "7bd04e97a202dd5e84fe422f7d0926e12fb54800",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1412717c_e6ae2c74",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2022-02-07T20:42:33Z",
+      "side": 1,
+      "message": "This looks like it is supposed to be \"unused\" to me, too. +reviewers of ag/I5a0875927785108960985c567d571d5f7033256a, which introduced it.",
+      "revId": "7bd04e97a202dd5e84fe422f7d0926e12fb54800",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
