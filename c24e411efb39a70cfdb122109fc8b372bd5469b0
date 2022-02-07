@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf3d1f7e_4f31cee2",
+        "filename": "services/tests/servicestests/src/com/android/server/hdmi/HdmiControlServiceTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 899,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-02-07T12:56:20Z",
+      "side": 1,
+      "message": "As discussed: all tests assume that the power status has been initialized, therefore please add it to the setUp() method.",
+      "range": {
+        "startLine": 899,
+        "startChar": 8,
+        "endLine": 899,
+        "endChar": 82
+      },
+      "revId": "c24e411efb39a70cfdb122109fc8b372bd5469b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
