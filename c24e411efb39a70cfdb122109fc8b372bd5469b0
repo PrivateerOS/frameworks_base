@@ -22,6 +22,30 @@
       },
       "revId": "c24e411efb39a70cfdb122109fc8b372bd5469b0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b00436d0_292f99d9",
+        "filename": "services/tests/servicestests/src/com/android/server/hdmi/HdmiControlServiceTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 899,
+      "author": {
+        "id": 1068291
+      },
+      "writtenOn": "2022-02-08T07:54:15Z",
+      "side": 1,
+      "message": "Adding it setUp() makes some other tests fail (those which assume the power status is in standby). So leaving it like this for now.",
+      "parentUuid": "bf3d1f7e_4f31cee2",
+      "range": {
+        "startLine": 899,
+        "startChar": 8,
+        "endLine": 899,
+        "endChar": 82
+      },
+      "revId": "c24e411efb39a70cfdb122109fc8b372bd5469b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
