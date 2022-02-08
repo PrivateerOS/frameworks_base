@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c53f546d_e0218e88",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-02-08T02:51:19Z",
+      "side": 1,
+      "message": "IkeTimeoutException?",
+      "range": {
+        "startLine": 207,
+        "startChar": 49,
+        "endLine": 207,
+        "endChar": 71
+      },
+      "revId": "87d4c529e064ecdc53e904633a9d979cb80c1793",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "579d4297_710a4566",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-02-08T02:51:19Z",
+      "side": 1,
+      "message": "due to losing underlying network. (e.g. IkeNetworkLostException)",
+      "range": {
+        "startLine": 214,
+        "startChar": 57,
+        "endLine": 214,
+        "endChar": 81
+      },
+      "revId": "87d4c529e064ecdc53e904633a9d979cb80c1793",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
