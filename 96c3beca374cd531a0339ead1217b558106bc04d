@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b48a7de0_98359853",
+        "filename": "core/res/res/values/vendor_required_attestation_keys.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1858130
+      },
+      "writtenOn": "2022-02-08T16:55:32Z",
+      "side": 1,
+      "message": "Switch order of these sentences.",
+      "range": {
+        "startLine": 20,
+        "startChar": 7,
+        "endLine": 22,
+        "endChar": 39
+      },
+      "revId": "96c3beca374cd531a0339ead1217b558106bc04d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
