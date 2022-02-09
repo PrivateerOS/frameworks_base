@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85128302_b4d989fc",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2082,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2022-02-09T21:39:21Z",
+      "side": 1,
+      "message": "please add a comment explaining \"-1\".",
+      "range": {
+        "startLine": 2082,
+        "startChar": 27,
+        "endLine": 2082,
+        "endChar": 28
+      },
+      "revId": "62687088b833dc2d4d1c257358c99e7725d90582",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
