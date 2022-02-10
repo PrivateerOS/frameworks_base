@@ -22,6 +22,30 @@
       },
       "revId": "c54ef918722943d3fed9b505e7d276e4e29a3a36",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c9a59ba_6ecd38db",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1768,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2022-02-10T00:23:24Z",
+      "side": 1,
+      "message": "Yeh. Although the @RequiresPermission() annotation makes this CL a API change and we have to add it for all the other APIs, it is worthy. (We don\u0027t want to miss any chance to improve API.) Thanks",
+      "parentUuid": "19c08fff_231354b5",
+      "range": {
+        "startLine": 1768,
+        "startChar": 4,
+        "endLine": 1768,
+        "endChar": 10
+      },
+      "revId": "c54ef918722943d3fed9b505e7d276e4e29a3a36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
