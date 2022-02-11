@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "607c979b_67e81632",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-02-11T16:07:03Z",
+      "side": 1,
+      "message": "Daren, can you please have a look at the 2 open comments and let us know if this patch works for you?",
+      "revId": "fe02808a953bf0ad1747633bfe8304c41e169a4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97fba4f9_50049e5f",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecNetwork.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-02-11T16:07:03Z",
+      "side": 1,
+      "message": "Should this be `old`?",
+      "range": {
+        "startLine": 303,
+        "startChar": 38,
+        "endLine": 303,
+        "endChar": 42
+      },
+      "revId": "fe02808a953bf0ad1747633bfe8304c41e169a4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
