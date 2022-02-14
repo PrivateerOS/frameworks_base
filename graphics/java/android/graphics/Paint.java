@@ -56,6 +56,7 @@ public class Paint {
     @UnsupportedAppUsage(maxTargetSdk = Build.VERSION_CODES.R, trackingBug = 170729553)
     private long mNativePaint;
     private long mNativeShader;
+    private long mNativeRenderEffect;
     private long mNativeColorFilter;
 
     // Use a Holder to allow static initialization of Paint in the boot image.
@@ -70,6 +71,7 @@ public class Paint {
     private MaskFilter      mMaskFilter;
     private PathEffect      mPathEffect;
     private Shader          mShader;
+    private RenderEffect    mRenderEffect;
     @UnsupportedAppUsage(maxTargetSdk = Build.VERSION_CODES.P, trackingBug = 115609023)
     private Typeface        mTypeface;
     private Xfermode        mXfermode;
@@ -634,6 +636,8 @@ public class Paint {
         mPathEffect = null;
         mShader = null;
         mNativeShader = 0;
+        mRenderEffect = null;
+        mNativeRenderEffect = 0;
         mTypeface = null;
         mXfermode = null;
 
@@ -677,6 +681,8 @@ public class Paint {
         mPathEffect = paint.mPathEffect;
         mShader = paint.mShader;
         mNativeShader = paint.mNativeShader;
+        mRenderEffect = paint.mRenderEffect;
+        mNativeRenderEffect = paint.mNativeRenderEffect;
         mTypeface = paint.mTypeface;
         mXfermode = paint.mXfermode;
 
@@ -726,6 +732,11 @@ public class Paint {
         if (newNativeShader != mNativeShader) {
             mNativeShader = newNativeShader;
             nSetShader(mNativePaint, mNativeShader);
+        }
+        long newNativeRenderEffect = mRenderEffect == null ? 0 : mRenderEffect.getNativeInstance();
+        if (newNativeRenderEffect != mNativeRenderEffect) {
+            mNativeRenderEffect = newNativeRenderEffect;
+            nSetRenderEffect(mNativePaint, mNativeRenderEffect);
         }
         long newNativeColorFilter = mColorFilter == null ? 0 : mColorFilter.getNativeInstance();
         if (newNativeColorFilter != mNativeColorFilter) {
@@ -1287,6 +1298,39 @@ public class Paint {
         // Defer setting the shader natively until getNativeInstance() is called
         mShader = shader;
         return shader;
+    }
+
+    /**
+     * Get the paint's render effect object.
+     *
+     * @return the paint's render effect (or null)
+     */
+    @Nullable
+    public RenderEffect getRenderEffect() {
+        return mRenderEffect;
+    }
+
+    /**
+     * Set or clear the render effect object.
+     * <p />
+     * Pass null to clear any previous render effect.
+     * As a convenience, the parameter passed is also returned.
+     *
+     * @param renderEffect May be null. the new render effect to be installed in the paint
+     * @return             render effect
+     */
+    @Nullable
+    public RenderEffect setRenderEffect(@Nullable RenderEffect renderEffect) {
+        // If mRenderEffect changes, cached value of native render effect aren't valid, since
+        // old render effect's pointer may be reused by another render effect allocation later
+        if (mRenderEffect != renderEffect) {
+            mNativeRenderEffect = -1;
+            // Release any native references to the old render effect content
+            nSetRenderEffect(mNativePaint, 0);
+        }
+        // Defer setting the render effect natively until getNativeInstance() is called
+        mRenderEffect = renderEffect;
+        return renderEffect;
     }
 
     /**
@@ -3153,6 +3197,8 @@ public class Paint {
     private static native boolean nGetFillPath(long paintPtr, long src, long dst);
     @CriticalNative
     private static native long nSetShader(long paintPtr, long shader);
+    @CriticalNative
+    private static native long nSetRenderEffect(long paintPtr, long renderEffect);
     @CriticalNative
     private static native long nSetColorFilter(long paintPtr, long filter);
     @CriticalNative

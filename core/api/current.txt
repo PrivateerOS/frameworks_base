@@ -13843,8 +13843,10 @@ package android.graphics {
     method public int save();
     method @Deprecated public int saveLayer(@Nullable android.graphics.RectF, @Nullable android.graphics.Paint, int);
     method public int saveLayer(@Nullable android.graphics.RectF, @Nullable android.graphics.Paint);
+    method public int saveLayer(@Nullable android.graphics.RectF, @Nullable android.graphics.Paint, boolean);
     method @Deprecated public int saveLayer(float, float, float, float, @Nullable android.graphics.Paint, int);
     method public int saveLayer(float, float, float, float, @Nullable android.graphics.Paint);
+    method public int saveLayer(float, float, float, float, @Nullable android.graphics.Paint, boolean);
     method @Deprecated public int saveLayerAlpha(@Nullable android.graphics.RectF, int, int);
     method public int saveLayerAlpha(@Nullable android.graphics.RectF, int);
     method @Deprecated public int saveLayerAlpha(float, float, float, float, int, int);
@@ -14440,6 +14442,7 @@ package android.graphics {
     method public int getOffsetForAdvance(char[], int, int, int, int, boolean, float);
     method public int getOffsetForAdvance(CharSequence, int, int, int, int, boolean, float);
     method public android.graphics.PathEffect getPathEffect();
+    method @Nullable public android.graphics.RenderEffect getRenderEffect();
     method public float getRunAdvance(char[], int, int, int, int, boolean, int);
     method public float getRunAdvance(CharSequence, int, int, int, int, boolean, int);
     method public android.graphics.Shader getShader();
@@ -14515,6 +14518,7 @@ package android.graphics {
     method public void setLinearText(boolean);
     method public android.graphics.MaskFilter setMaskFilter(android.graphics.MaskFilter);
     method public android.graphics.PathEffect setPathEffect(android.graphics.PathEffect);
+    method @Nullable public android.graphics.RenderEffect setRenderEffect(@Nullable android.graphics.RenderEffect);
     method public android.graphics.Shader setShader(android.graphics.Shader);
     method public void setShadowLayer(float, float, float, @ColorInt int);
     method public void setShadowLayer(float, float, float, @ColorLong long);

@@ -161,9 +161,11 @@ void SkiaCanvas::restoreToCount(int restoreCount) {
     }
 }
 
-int SkiaCanvas::saveLayer(float left, float top, float right, float bottom, const SkPaint* paint) {
+int SkiaCanvas::saveLayer(float left, float top, float right, float bottom, const SkPaint* paint,
+                          bool initWithPrevious) {
     const SkRect bounds = SkRect::MakeLTRB(left, top, right, bottom);
-    const SkCanvas::SaveLayerRec rec(&bounds, paint);
+    const int saveFlags = initWithPrevious ? SkCanvas::kInitWithPrevious_SaveLayerFlag : 0;
+    const SkCanvas::SaveLayerRec rec(&bounds, paint, nullptr, saveFlags);
 
     return mCanvas->saveLayer(rec);
 }
@@ -172,9 +174,9 @@ int SkiaCanvas::saveLayerAlpha(float left, float top, float right, float bottom,
     if (static_cast<unsigned>(alpha) < 0xFF) {
         SkPaint alphaPaint;
         alphaPaint.setAlpha(alpha);
-        return this->saveLayer(left, top, right, bottom, &alphaPaint);
+        return this->saveLayer(left, top, right, bottom, &alphaPaint, false);
     }
-    return this->saveLayer(left, top, right, bottom, nullptr);
+    return this->saveLayer(left, top, right, bottom, nullptr, false);
 }
 
 int SkiaCanvas::saveUnclippedLayer(int left, int top, int right, int bottom) {

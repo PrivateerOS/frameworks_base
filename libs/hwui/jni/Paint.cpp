@@ -29,6 +29,7 @@
 #include "SkFont.h"
 #include "SkFontMetrics.h"
 #include "SkFontTypes.h"
+#include "SkImageFilter.h"
 #include "SkMaskFilter.h"
 #include "SkPath.h"
 #include "SkPathEffect.h"
@@ -749,6 +750,13 @@ namespace PaintGlue {
         return reinterpret_cast<jlong>(obj->getShader());
     }
 
+    static jlong setRenderEffect(CRITICAL_JNI_PARAMS_COMMA jlong objHandle, jlong imageFilterHandle) {
+        Paint* obj = reinterpret_cast<Paint*>(objHandle);
+        SkImageFilter* imageFilter = reinterpret_cast<SkImageFilter*>(imageFilterHandle);
+        obj->setImageFilter(sk_ref_sp(imageFilter));
+        return reinterpret_cast<jlong>(obj->getImageFilter());
+    }
+
     static jlong setColorFilter(CRITICAL_JNI_PARAMS_COMMA jlong objHandle, jlong filterHandle) {
         Paint* obj = reinterpret_cast<Paint *>(objHandle);
         SkColorFilter* filter  = reinterpret_cast<SkColorFilter *>(filterHandle);
@@ -1058,6 +1066,7 @@ static const JNINativeMethod methods[] = {
     {"nSetStrokeJoin","(JI)V", (void*) PaintGlue::setStrokeJoin},
     {"nGetFillPath","(JJJ)Z", (void*) PaintGlue::getFillPath},
     {"nSetShader","(JJ)J", (void*) PaintGlue::setShader},
+    {"nSetRenderEffect","(JJ)J", (void*) PaintGlue::setRenderEffect},
     {"nSetColorFilter","(JJ)J", (void*) PaintGlue::setColorFilter},
     {"nSetXfermode","(JI)V", (void*) PaintGlue::setXfermode},
     {"nSetPathEffect","(JJ)J", (void*) PaintGlue::setPathEffect},

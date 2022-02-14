@@ -467,6 +467,7 @@ public class Canvas extends BaseCanvas {
      * <p>
      * Attributes of the Paint - {@link Paint#getAlpha() alpha},
      * {@link Paint#getXfermode() Xfermode}, and
+     * {@link Paint#getRenderEffect() RenderEffect}, and
      * {@link Paint#getColorFilter() ColorFilter} are applied when the
      * offscreen bitmap is drawn back when restore() is called.
      *
@@ -483,12 +484,17 @@ public class Canvas extends BaseCanvas {
      * @return       value to pass to restoreToCount() to balance this save()
      */
     public int saveLayer(@Nullable RectF bounds, @Nullable Paint paint, @Saveflags int saveFlags) {
+        return saveLayer(bounds, paint, saveFlags, false);
+    }
+
+    private int saveLayer(@Nullable RectF bounds, @Nullable Paint paint, @Saveflags int saveFlags,
+            boolean initWithPrevious) {
         if (bounds == null) {
             bounds = new RectF(getClipBounds());
         }
         checkValidSaveFlags(saveFlags);
         return saveLayer(bounds.left, bounds.top, bounds.right, bounds.bottom, paint,
-                ALL_SAVE_FLAG);
+                ALL_SAVE_FLAG, initWithPrevious);
     }
 
     /**
@@ -508,6 +514,7 @@ public class Canvas extends BaseCanvas {
      * <p>
      * Attributes of the Paint - {@link Paint#getAlpha() alpha},
      * {@link Paint#getXfermode() Xfermode}, and
+     * {@link Paint#getRenderEffect() RenderEffect}, and
      * {@link Paint#getColorFilter() ColorFilter} are applied when the
      * offscreen rendering target is drawn back when restore() is called.
      *
@@ -518,7 +525,39 @@ public class Canvas extends BaseCanvas {
      * @return       value to pass to restoreToCount() to balance this save()
      */
     public int saveLayer(@Nullable RectF bounds, @Nullable Paint paint) {
-        return saveLayer(bounds, paint, ALL_SAVE_FLAG);
+        return saveLayer(bounds, paint, false);
+    }
+
+    /**
+     * This behaves the same as save(), but in addition it allocates and
+     * redirects drawing to an offscreen rendering target.
+     * <p class="note"><strong>Note:</strong> this method is very expensive,
+     * incurring more than double rendering cost for contained content. Avoid
+     * using this method when possible and instead use a
+     * {@link android.view.View#LAYER_TYPE_HARDWARE hardware layer} on a View
+     * to apply an xfermode, color filter, or alpha, as it will perform much
+     * better than this method.
+     * <p>
+     * All drawing calls are directed to a newly allocated offscreen rendering target.
+     * Only when the balancing call to restore() is made, is that offscreen
+     * buffer drawn back to the current target of the Canvas (which can potentially be a previous
+     * layer if these calls are nested).
+     * <p>
+     * Attributes of the Paint - {@link Paint#getAlpha() alpha},
+     * {@link Paint#getXfermode() Xfermode}, and
+     * {@link Paint#getRenderEffect() RenderEffect}, and
+     * {@link Paint#getColorFilter() ColorFilter} are applied when the
+     * offscreen rendering target is drawn back when restore() is called.
+     *
+     * @param bounds May be null. The maximum size the offscreen render target
+     *               needs to be (in local coordinates)
+     * @param paint  This is copied, and is applied to the offscreen when
+     *               restore() is called.
+     * @param initWithPrevious If true, the allocated layer will be filled with previous content.
+     * @return       value to pass to restoreToCount() to balance this save()
+     */
+    public int saveLayer(@Nullable RectF bounds, @Nullable Paint paint, boolean initWithPrevious) {
+        return saveLayer(bounds, paint, ALL_SAVE_FLAG, initWithPrevious);
     }
 
     /**
@@ -548,9 +587,14 @@ public class Canvas extends BaseCanvas {
      */
     public int saveLayer(float left, float top, float right, float bottom, @Nullable Paint paint,
             @Saveflags int saveFlags) {
+        return saveLayer(left, top, right, bottom, paint, saveFlags, false);
+    }
+
+    private int saveLayer(float left, float top, float right, float bottom, @Nullable Paint paint,
+            @Saveflags int saveFlags, boolean initWithPrevious) {
         checkValidSaveFlags(saveFlags);
         return nSaveLayer(mNativeCanvasWrapper, left, top, right, bottom,
-                paint != null ? paint.getNativeInstance() : 0);
+                paint != null ? paint.getNativeInstance() : 0, initWithPrevious);
     }
 
     /**
@@ -558,7 +602,16 @@ public class Canvas extends BaseCanvas {
      * bounds rectangle.
      */
     public int saveLayer(float left, float top, float right, float bottom, @Nullable Paint paint) {
-        return saveLayer(left, top, right, bottom, paint, ALL_SAVE_FLAG);
+        return saveLayer(left, top, right, bottom, paint, false);
+    }
+
+    /**
+     * Convenience for {@link #saveLayer(RectF, Paint, boolean)} that takes the four float
+     * coordinates of the bounds rectangle.
+     */
+    public int saveLayer(float left, float top, float right, float bottom, @Nullable Paint paint,
+            boolean initWithPrevious) {
+        return saveLayer(left, top, right, bottom, paint, ALL_SAVE_FLAG, initWithPrevious);
     }
 
     /**
@@ -1418,7 +1471,7 @@ public class Canvas extends BaseCanvas {
     private static native int nSave(long canvasHandle, int saveFlags);
     @CriticalNative
     private static native int nSaveLayer(long nativeCanvas, float l, float t, float r, float b,
-            long nativePaint);
+            long nativePaint, boolean initWithPrevious);
     @CriticalNative
     private static native int nSaveLayerAlpha(long nativeCanvas, float l, float t, float r, float b,
             int alpha);
