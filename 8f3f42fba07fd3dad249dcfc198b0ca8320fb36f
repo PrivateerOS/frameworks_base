@@ -85,6 +85,23 @@
       "message": "Can an owner please approve this CL? Thanks.",
       "revId": "8f3f42fba07fd3dad249dcfc198b0ca8320fb36f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec21863e_34d3cc7f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-02-15T15:29:30Z",
+      "side": 1,
+      "message": "Thanks, Dan, for the review.",
+      "revId": "8f3f42fba07fd3dad249dcfc198b0ca8320fb36f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
