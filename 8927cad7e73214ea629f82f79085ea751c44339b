@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a577c40d_4ef966aa",
+        "filename": "services/core/java/com/android/server/wm/ActivityTaskSupervisor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2021,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2022-02-16T08:25:30Z",
+      "side": 1,
+      "message": "When will the lastTask be null?  Why the ActivityRecord#task was null while this was called from Task#dumpActivities?",
+      "range": {
+        "startLine": 2021,
+        "startChar": 20,
+        "endLine": 2021,
+        "endChar": 28
+      },
+      "revId": "8927cad7e73214ea629f82f79085ea751c44339b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
