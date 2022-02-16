@@ -39,6 +39,30 @@
       },
       "revId": "fe02808a953bf0ad1747633bfe8304c41e169a4b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "289216e3_b3e6030a",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecNetwork.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1851100
+      },
+      "writtenOn": "2022-02-16T13:32:16Z",
+      "side": 1,
+      "message": "Yes - I\u0027m actually very confused why it shows \"info\" instead of \"old\". On my local checkout, on codesearch, and on edit mode for this CL on Gerrit, it always shows \"old\" instead of \"info\".",
+      "parentUuid": "97fba4f9_50049e5f",
+      "range": {
+        "startLine": 303,
+        "startChar": 38,
+        "endLine": 303,
+        "endChar": 42
+      },
+      "revId": "fe02808a953bf0ad1747633bfe8304c41e169a4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
