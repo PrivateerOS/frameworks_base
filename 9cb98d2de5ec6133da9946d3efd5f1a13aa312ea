@@ -104,6 +104,24 @@
       "parentUuid": "ae334841_9e7c1239",
       "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1efc3c13_dd9842c8",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1363,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2022-02-16T05:29:38Z",
+      "side": 1,
+      "message": "mHdmiDeviceList might be updated correctly with remove+add.\nCurrently we didn\u0027t find other issue causes by the invalid port ID.\nAs long as the device report correct physical address, it should be okay.",
+      "parentUuid": "8568c4b5_4b1bce30",
+      "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
