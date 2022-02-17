@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ecd523bd_89d3e1e2",
+        "filename": "services/core/java/com/android/server/media/MediaSessionRecord.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1360,
+      "author": {
+        "id": 1136369
+      },
+      "writtenOn": "2022-02-17T17:36:18Z",
+      "side": 1,
+      "message": "unlinkToDeath is not needed as the object is dead.",
+      "revId": "f3a20a306588dd18a68509c73f0533f813fd118b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee5af487_8bfae29f",
+        "filename": "services/core/java/com/android/server/media/MediaSessionRecord.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1396,
+      "author": {
+        "id": 1136369
+      },
+      "writtenOn": "2022-02-17T17:36:18Z",
+      "side": 1,
+      "message": "Consider using a lambda:\n\n cb.asBinder().linkToDeath(()-\u003emController.unregisterCallback(), 0)",
+      "revId": "f3a20a306588dd18a68509c73f0533f813fd118b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ba3fd33_1d4322fd",
+        "filename": "services/core/java/com/android/server/media/MediaSessionRecord.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1399,
+      "author": {
+        "id": 1136369
+      },
+      "writtenOn": "2022-02-17T17:36:18Z",
+      "side": 1,
+      "message": "please log the RemoteException.\nI would suggest the following log:\n\n Log.w(\"registerCallback failed to linkToDeath\", e)",
+      "range": {
+        "startLine": 1399,
+        "startChar": 36,
+        "endLine": 1399,
+        "endChar": 59
+      },
+      "revId": "f3a20a306588dd18a68509c73f0533f813fd118b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
