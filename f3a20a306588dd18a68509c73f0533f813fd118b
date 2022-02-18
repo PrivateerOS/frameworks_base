@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aec6e227_38c14345",
+        "filename": "services/core/java/com/android/server/media/MediaSessionRecord.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1360,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2022-02-18T08:46:28Z",
+      "side": 1,
+      "message": "Thanks for advice!",
+      "parentUuid": "ecd523bd_89d3e1e2",
+      "revId": "f3a20a306588dd18a68509c73f0533f813fd118b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ee5af487_8bfae29f",
@@ -35,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ab1c500_0df8bfc9",
+        "filename": "services/core/java/com/android/server/media/MediaSessionRecord.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1396,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2022-02-18T08:46:28Z",
+      "side": 1,
+      "message": "Thanks for advice!",
+      "parentUuid": "ee5af487_8bfae29f",
+      "revId": "f3a20a306588dd18a68509c73f0533f813fd118b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6ba3fd33_1d4322fd",
@@ -48,6 +84,30 @@
       "writtenOn": "2022-02-17T17:36:18Z",
       "side": 1,
       "message": "please log the RemoteException.\nI would suggest the following log:\n\n Log.w(\"registerCallback failed to linkToDeath\", e)",
+      "range": {
+        "startLine": 1399,
+        "startChar": 36,
+        "endLine": 1399,
+        "endChar": 59
+      },
+      "revId": "f3a20a306588dd18a68509c73f0533f813fd118b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4a4e232_ecaf0aee",
+        "filename": "services/core/java/com/android/server/media/MediaSessionRecord.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1399,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2022-02-18T08:46:28Z",
+      "side": 1,
+      "message": "Thanks for advice!",
+      "parentUuid": "6ba3fd33_1d4322fd",
       "range": {
         "startLine": 1399,
         "startChar": 36,
