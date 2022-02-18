@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "354af1ec_9576bd13",
+        "filename": "services/core/java/com/android/server/media/MediaSessionRecord.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1382,
+      "author": {
+        "id": 1136369
+      },
+      "writtenOn": "2022-02-18T17:34:18Z",
+      "side": 1,
+      "message": "I didn\u0027t catch it first review, but\nmController \u003d\u003d this, so just calling unregisterCallback(cb) is equivalent (and preferred).\n  cb.asBinder().linkToDeath(() -\u003e unregisterCallback(cb), 0);",
+      "range": {
+        "startLine": 1382,
+        "startChar": 54,
+        "endLine": 1382,
+        "endChar": 66
+      },
+      "revId": "36286d88cc4e81ebebaf91fecf9d45b30092e0b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10cb0ced_26858ade",
+        "filename": "services/core/java/com/android/server/media/MediaSessionRecord.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1400,
+      "author": {
+        "id": 1136369
+      },
+      "writtenOn": "2022-02-18T17:34:18Z",
+      "side": 1,
+      "message": "I\u0027ve given a second though on the ownership of objects. Given that cb now has a death handle that has a strong reference to MediaSessionRecord, I\u0027m worried that MediaSessionRecord will not be garbage collected until all reference to cb disappear. This would result in a session leak.\nNevertheless this can\u0027t happen in practice because the callback object should only be reference by one session, it can\u0027t be reused for another session (cf controller.java).\n\nAs a result, this current design is be fine, but it might be worth a comment next to the linkToDeath such as:\n\n // cb is not referenced outside of the MediaSessionRecord, so the death handler \n // won\u0027t prevent MediaSessionRecord to be garbage collected.",
+      "revId": "36286d88cc4e81ebebaf91fecf9d45b30092e0b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
