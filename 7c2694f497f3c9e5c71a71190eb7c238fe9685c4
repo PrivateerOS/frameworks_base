@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9e70614_6136e9e9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-02-21T13:17:44Z",
+      "side": 1,
+      "message": "Fix inaccuracy in biometric timeout\n\nAlarmManager.set() does not trigger on the exact timeout,\nAlarmManager.setExact() should be used instead.\n\nBug: 212210817",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 0
+      },
+      "revId": "7c2694f497f3c9e5c71a71190eb7c238fe9685c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
