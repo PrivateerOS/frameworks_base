@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "de6ba769_07c78844",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1809097
+      },
+      "writtenOn": "2022-02-22T20:06:29Z",
+      "side": 1,
+      "message": "I changed the name from vendor_required_attestation_keys to vendor_required_attestation_certificates. There are no other changes.",
+      "revId": "77f7b60f03892be935d135f325b5ecd7cc5214a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
