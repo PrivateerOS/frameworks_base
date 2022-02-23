@@ -81,7 +81,15 @@ public class NtpTrustedTime implements TrustedTime {
 
         /** Calculates and returns the age of this result. */
         public long getAgeMillis() {
-            return SystemClock.elapsedRealtime() - mElapsedRealtimeMillis;
+            return getAgeMillis(SystemClock.elapsedRealtime());
+        }
+
+        /**
+         * @param currentElapsedRealtimeMillis
+         *        Reference elapsed real time
+         * Calculates and returns the age of this result relative to currentElapsedRealtimeMillis.*/
+        public long getAgeMillis(long currentElapsedRealtimeMillis) {
+            return currentElapsedRealtimeMillis - mElapsedRealtimeMillis;
         }
 
         @Override
