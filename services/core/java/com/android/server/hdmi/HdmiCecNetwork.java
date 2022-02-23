@@ -691,8 +691,11 @@ public class HdmiCecNetwork {
                 toRemove.add(logicalAddress);
             }
         }
-        for (Integer key : toRemove) {
-            removeDeviceInfo(key);
+        for (int i = 0; i < mLocalDevices.size(); ++i) {
+            HdmiCecLocalDevice localDevice = mLocalDevices.valueAt(i);
+            for (Integer key : toRemove) {
+                removeCecDevice(localDevice, key);
+            }
         }
     }
 
