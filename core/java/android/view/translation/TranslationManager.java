@@ -35,7 +35,6 @@ import android.util.ArrayMap;
 import android.util.ArraySet;
 import android.util.Log;
 import android.util.Pair;
-import android.util.SparseArray;
 
 import com.android.internal.annotations.GuardedBy;
 import com.android.internal.util.SyncResultReceiver;
@@ -102,12 +101,7 @@ public final class TranslationManager {
 
     @NonNull
     @GuardedBy("mLock")
-    private final SparseArray<Translator> mTranslators = new SparseArray<>();
-
-    @NonNull
-    @GuardedBy("mLock")
-    private final ArrayMap<TranslationContext, Integer> mTranslatorIds =
-            new ArrayMap<>();
+    private final ArraySet<Integer> mTranslatorIds = new ArraySet<>();
 
     @NonNull
     private final Handler mHandler;
@@ -140,46 +134,31 @@ public final class TranslationManager {
         Objects.requireNonNull(callback, "callback cannot be null");
 
         synchronized (mLock) {
-            // TODO(b/176464808): Disallow multiple Translator now, it will throw
-            //  IllegalStateException. Need to discuss if we can allow multiple Translators.
-            if (mTranslatorIds.containsKey(translationContext)) {
-                executor.execute(() -> callback.accept(
-                        mTranslators.get(mTranslatorIds.get(translationContext))));
-                return;
-            }
-
             int translatorId;
             do {
                 translatorId = Math.abs(ID_GENERATOR.nextInt());
-            } while (translatorId == 0 || mTranslators.indexOfKey(translatorId) >= 0);
-            final int tId = translatorId;
+            } while (translatorId == 0 || mTranslatorIds.contains(translatorId));
 
             new Translator(mContext, translationContext, translatorId, this, mHandler, mService,
-                    new Consumer<Translator>() {
-                        @Override
-                        public void accept(Translator translator) {
-                            if (translator == null) {
-                                final long token = Binder.clearCallingIdentity();
-                                try {
-                                    executor.execute(() -> callback.accept(null));
-                                } finally {
-                                    Binder.restoreCallingIdentity(token);
-                                }
-                                return;
-                            }
-
-                            synchronized (mLock) {
-                                mTranslators.put(tId, translator);
-                                mTranslatorIds.put(translationContext, tId);
-                            }
+                    translator -> {
+                        if (translator == null) {
                             final long token = Binder.clearCallingIdentity();
                             try {
-                                executor.execute(() -> callback.accept(translator));
+                                executor.execute(() -> callback.accept(null));
                             } finally {
                                 Binder.restoreCallingIdentity(token);
                             }
+                            return;
+                        }
+
+                        final long token = Binder.clearCallingIdentity();
+                        try {
+                            executor.execute(() -> callback.accept(translator));
+                        } finally {
+                            Binder.restoreCallingIdentity(token);
                         }
                     });
+            mTranslatorIds.add(translatorId);
         }
     }
 
@@ -201,16 +180,10 @@ public final class TranslationManager {
         Objects.requireNonNull(translationContext, "translationContext cannot be null");
 
         synchronized (mLock) {
-            // TODO(b/176464808): Disallow multiple Translator now, it will throw
-            //  IllegalStateException. Need to discuss if we can allow multiple Translators.
-            if (mTranslatorIds.containsKey(translationContext)) {
-                return mTranslators.get(mTranslatorIds.get(translationContext));
-            }
-
             int translatorId;
             do {
                 translatorId = Math.abs(ID_GENERATOR.nextInt());
-            } while (translatorId == 0 || mTranslators.indexOfKey(translatorId) >= 0);
+            } while (translatorId == 0 || mTranslatorIds.contains(translatorId));
 
             final Translator newTranslator = new Translator(mContext, translationContext,
                     translatorId, this, mHandler, mService);
@@ -220,8 +193,7 @@ public final class TranslationManager {
                 if (!newTranslator.isSessionCreated()) {
                     return null;
                 }
-                mTranslators.put(translatorId, newTranslator);
-                mTranslatorIds.put(translationContext, translatorId);
+                mTranslatorIds.add(translatorId);
                 return newTranslator;
             } catch (Translator.ServiceBinderReceiver.TimeoutException e) {
                 // TODO(b/176464808): maybe make SyncResultReceiver.TimeoutException constructor
@@ -463,13 +435,7 @@ public final class TranslationManager {
 
     void removeTranslator(int id) {
         synchronized (mLock) {
-            mTranslators.remove(id);
-            for (int i = 0; i < mTranslatorIds.size(); i++) {
-                if (mTranslatorIds.valueAt(i) == id) {
-                    mTranslatorIds.removeAt(i);
-                    break;
-                }
-            }
+            mTranslatorIds.remove(id);
         }
     }
 
