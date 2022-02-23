@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c2f39bc_5f52827b",
+        "filename": "services/core/java/com/android/server/media/MediaSessionRecord.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 796,
+      "author": {
+        "id": 1136369
+      },
+      "writtenOn": "2022-02-23T10:14:48Z",
+      "side": 1,
+      "message": "could you also unlinkToDeath here? unregisterCallback is not called on session destruction. Thanks.",
+      "revId": "099a568d45c9f76d934aca38d31d95f381818ceb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
