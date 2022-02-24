@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1aca45e0_aadece0d",
+        "filename": "services/core/java/com/android/server/NetworkTimeUpdateService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2022-02-24T12:49:45Z",
+      "side": 1,
+      "message": "Nit: s/ntp/NTP/\n\nThe logs are for us. They don\u0027t have to be _that_ friendly. We\u0027ll have access to the code. So, how about: \"forceRefresh() returned false\"\n\nProbably also worth logging cachedNtpResult, since it led us down this branch.\n\n\"forceRefresh() returned false: cachedNtpResult\u003d\" + cachedNtpResult + \", elapsedRealtime\u003d\" + SytemClock.elapsedRealtime()",
+      "range": {
+        "startLine": 173,
+        "startChar": 53,
+        "endLine": 173,
+        "endChar": 56
+      },
+      "revId": "95476786a71cbe8643351cdbab07f30c2f8831ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d93e56e_606eb1c5",
+        "filename": "services/core/java/com/android/server/NetworkTimeUpdateService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2022-02-24T12:49:45Z",
+      "side": 1,
+      "message": "Maybe let\u0027s save some code/memory bytes / total log size here:\n\ne.g.\n\"mTryAgainTimesMax exceeded: mTryAgainCounter\u003d\" + mTryAgainCounter + \", cachedNtpResultAgeMillis\u003d\" + cachedNtpResultAgeMillis\n\nDo we need to log anything more? I think the rest is implicit or logged as part of the dump() anyway. We could even probably drop mTryAgainCounter because it\u0027s implicit that it has to be mTryAgainTimesMax + 1 (or mTryAgainTimesMax \u003c 0, which we\u0027ll also be able to see).\n\nIMO, please report the cachedNtpResult itself as well as / rather than just cachedNtpResultAgeMillis (if you don\u0027t report cachedNtpResultAgeMillis, report SystemClock.elapsedRealtime(), since age is derived). The zero is potentially misleading - if you change it to a string, it would help convey the null case with \"null\" or \"\". Logging cachedNtpResult is bigger but provides more useful info per byte than the prose I\u0027m suggesting is removed above.\n\n---------\n\nFWIW, personally I would overload getAgeMillis() to have a version that takes a \"currentElapsedRealtimeMillis\", and have onPollNetworkTimeUnderWakeLock() obtain the SystemClock.elapsedRealtime() once at the start and use it consistently. Using a consistent idea of \"now\" throughout the method is easier to reason about when the age is close to the threshold.",
+      "range": {
+        "startLine": 202,
+        "startChar": 33,
+        "endLine": 202,
+        "endChar": 85
+      },
+      "revId": "95476786a71cbe8643351cdbab07f30c2f8831ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73302791_bc6bd983",
+        "filename": "services/core/java/com/android/server/NetworkTimeUpdateService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2022-02-24T12:49:45Z",
+      "side": 1,
+      "message": "Nit: \"Local log:\"\n\nOr, \"Failure log:\".",
+      "range": {
+        "startLine": 317,
+        "startChar": 20,
+        "endLine": 317,
+        "endChar": 25
+      },
+      "revId": "95476786a71cbe8643351cdbab07f30c2f8831ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
