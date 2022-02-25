@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16c1449d_2c5c7a69",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2022-02-25T13:10:50Z",
+      "side": 1,
+      "message": "Minor comments, please fix before submit. I\u0027ll +2, but I\u0027ll happy to look again if you want.",
+      "revId": "364720388016355aca1e6dbe3abe36855c27767c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec828946_27f16542",
+        "filename": "core/java/android/util/NtpTrustedTime.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2022-02-25T13:10:50Z",
+      "side": 1,
+      "message": "@param goes below the summary",
+      "range": {
+        "startLine": 88,
+        "startChar": 1,
+        "endLine": 90,
+        "endChar": 1
+      },
+      "revId": "364720388016355aca1e6dbe3abe36855c27767c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8c19dba_b4856b50",
+        "filename": "services/core/java/com/android/server/NetworkTimeUpdateService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2022-02-25T13:10:50Z",
+      "side": 1,
+      "message": "now -\u003e currentElapsedRealtimeMillis\n\n(or some variation, though you should include Millis as it prevents bugs due to unit issues, and \"now\" is confusing because we\u0027re dealing with multiple clocks / time keeping systems in this code).\n\n(SystemClock.elapsedRealtime() is not clearly named, but that\u0027s a \"known\" historical issue)",
+      "range": {
+        "startLine": 167,
+        "startChar": 13,
+        "endLine": 167,
+        "endChar": 16
+      },
+      "revId": "364720388016355aca1e6dbe3abe36855c27767c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99ddb39e_0926ca3f",
+        "filename": "services/core/java/com/android/server/NetworkTimeUpdateService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2022-02-25T13:10:50Z",
+      "side": 1,
+      "message": "For clarity, the text \"elapsedRealtime\" would ideally match the variable name. When you rename the variable, please rename the text.",
+      "range": {
+        "startLine": 175,
+        "startChar": 47,
+        "endLine": 175,
+        "endChar": 62
+      },
+      "revId": "364720388016355aca1e6dbe3abe36855c27767c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
