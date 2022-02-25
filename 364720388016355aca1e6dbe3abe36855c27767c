@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "29f593ec_eb35a190",
+        "filename": "core/java/android/util/NtpTrustedTime.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1940460
+      },
+      "writtenOn": "2022-02-25T14:04:05Z",
+      "side": 1,
+      "message": "Thank for flagging. Fixed.",
+      "parentUuid": "ec828946_27f16542",
+      "range": {
+        "startLine": 88,
+        "startChar": 1,
+        "endLine": 90,
+        "endChar": 1
+      },
+      "revId": "364720388016355aca1e6dbe3abe36855c27767c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a8c19dba_b4856b50",
@@ -64,6 +88,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "617bfcf7_004402aa",
+        "filename": "services/core/java/com/android/server/NetworkTimeUpdateService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1940460
+      },
+      "writtenOn": "2022-02-25T14:04:05Z",
+      "side": 1,
+      "message": "Noted. Thank you.",
+      "parentUuid": "a8c19dba_b4856b50",
+      "range": {
+        "startLine": 167,
+        "startChar": 13,
+        "endLine": 167,
+        "endChar": 16
+      },
+      "revId": "364720388016355aca1e6dbe3abe36855c27767c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "99ddb39e_0926ca3f",
@@ -77,6 +125,30 @@
       "writtenOn": "2022-02-25T13:10:50Z",
       "side": 1,
       "message": "For clarity, the text \"elapsedRealtime\" would ideally match the variable name. When you rename the variable, please rename the text.",
+      "range": {
+        "startLine": 175,
+        "startChar": 47,
+        "endLine": 175,
+        "endChar": 62
+      },
+      "revId": "364720388016355aca1e6dbe3abe36855c27767c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "259248ea_801dd265",
+        "filename": "services/core/java/com/android/server/NetworkTimeUpdateService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1940460
+      },
+      "writtenOn": "2022-02-25T14:04:05Z",
+      "side": 1,
+      "message": "Noted! Updated.",
+      "parentUuid": "99ddb39e_0926ca3f",
       "range": {
         "startLine": 175,
         "startChar": 47,
