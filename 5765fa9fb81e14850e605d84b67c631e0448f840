@@ -16,6 +16,23 @@
       "message": "Apologies for keeping this whole topic for so long! (Hopefully) final ping, so I can submit :) ",
       "revId": "5765fa9fb81e14850e605d84b67c631e0448f840",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c978b4e5_53b5e71b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-02-25T15:07:15Z",
+      "side": 1,
+      "message": "PM team, since Pat is OOO.",
+      "revId": "5765fa9fb81e14850e605d84b67c631e0448f840",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
