@@ -33,6 +33,23 @@
       "message": "PM team, since Pat is OOO.",
       "revId": "5765fa9fb81e14850e605d84b67c631e0448f840",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9f0a6f9_b4325a5d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2022-02-28T14:34:04Z",
+      "side": 1,
+      "message": "Friendly ping for SystemConfigTest owners :) ",
+      "revId": "5765fa9fb81e14850e605d84b67c631e0448f840",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
