@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87644c05_950b15bb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-02-28T17:14:35Z",
+      "side": 1,
+      "message": "This is ready for review.\n\nI opted for keeping \u0027update\u0027 where possible, and not replacing it by \u0027add\u0027+\u0027remove\u0027, in case this had some effect on the hardware level and resulted in a flicker.\n\nIn patchset 1 there was a change to hideBehindLegacySwitch which I have removed because I didn\u0027t see why it was needed. Please let me know if this is still necessary, and why.",
+      "revId": "4ca01e7c31f79ed0bb835f1b9a6d52bf8a037068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
