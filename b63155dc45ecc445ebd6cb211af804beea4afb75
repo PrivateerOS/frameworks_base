@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d46e6c91_5b2bf830",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2022-02-28T07:57:40Z",
+      "side": 1,
+      "message": "An \"invisible\" requests to be \"invisible\" should be a no-op. Sounds like you are trying to fix for the other activity, so please don\u0027t change the correct behavior.",
+      "range": {
+        "startLine": 9,
+        "startChar": 8,
+        "endLine": 9,
+        "endChar": 58
+      },
+      "revId": "b63155dc45ecc445ebd6cb211af804beea4afb75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "79605dcb_e9d0ebda",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2022-02-28T07:57:40Z",
+      "side": 1,
+      "message": "I don\u0027t think this is a correct fix.\n\nFrom the description, you have two activities:\n\nFor the first one, it is always invisible, so I don\u0027t think it needs any animation.\n\nFor the second one, looks like you want to play an open animation for it, but the description is not clear for what is going on. \nIs it changed from invisible to visible? \nWhy isn\u0027t it added to the mOpeningApps?",
+      "range": {
+        "startLine": 14,
+        "startChar": 45,
+        "endLine": 16,
+        "endChar": 10
+      },
+      "revId": "b63155dc45ecc445ebd6cb211af804beea4afb75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7feca105_9de38e80",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2022-02-28T07:57:40Z",
+      "side": 1,
+      "message": "I don\u0027t really understand what the issue is.\nCan you please file a bug with more details and link it in the description for tracking? Thanks",
+      "revId": "b63155dc45ecc445ebd6cb211af804beea4afb75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
