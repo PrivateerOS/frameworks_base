@@ -16,6 +16,23 @@
       "message": "This is ready for review.\n\nI opted for keeping \u0027update\u0027 where possible, and not replacing it by \u0027add\u0027+\u0027remove\u0027, in case this had some effect on the hardware level and resulted in a flicker.\n\nIn patchset 1 there was a change to hideBehindLegacySwitch which I have removed because I didn\u0027t see why it was needed. Please let me know if this is still necessary, and why.",
       "revId": "4ca01e7c31f79ed0bb835f1b9a6d52bf8a037068",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "beb24797_30d8061b",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecNetwork.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2022-03-01T12:07:11Z",
+      "side": 1,
+      "message": "The change for hideDevicesBehindLegacySwitch should be needed, otherwise the dummy deviceInfo would not trigger device event listener. Let me verify this patch along with aosp/2002570.",
+      "revId": "4ca01e7c31f79ed0bb835f1b9a6d52bf8a037068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
