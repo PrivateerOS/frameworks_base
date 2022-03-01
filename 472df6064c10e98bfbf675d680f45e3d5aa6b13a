@@ -1,0 +1,170 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "937216bc_c84888a0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-03-01T15:29:41Z",
+      "side": 1,
+      "message": "Bug: 209360825",
+      "revId": "472df6064c10e98bfbf675d680f45e3d5aa6b13a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64db8cff_64b7fdd7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-03-01T15:29:41Z",
+      "side": 1,
+      "message": "Please update your source tree and fix the conflict.",
+      "revId": "472df6064c10e98bfbf675d680f45e3d5aa6b13a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9540d4d_20796324",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 471,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-03-01T15:29:41Z",
+      "side": 1,
+      "message": "Can you add a javadoc for this method?",
+      "revId": "472df6064c10e98bfbf675d680f45e3d5aa6b13a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7da9ed30_9eb091fc",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 473,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-03-01T15:29:41Z",
+      "side": 1,
+      "message": "style: please add a whitespace.",
+      "range": {
+        "startLine": 473,
+        "startChar": 8,
+        "endLine": 473,
+        "endChar": 20
+      },
+      "revId": "472df6064c10e98bfbf675d680f45e3d5aa6b13a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bba827b0_b1cb49fc",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 473,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-03-01T15:29:41Z",
+      "side": 1,
+      "message": "sytle: please add a whitespace.",
+      "range": {
+        "startLine": 473,
+        "startChar": 41,
+        "endLine": 473,
+        "endChar": 42
+      },
+      "revId": "472df6064c10e98bfbf675d680f45e3d5aa6b13a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "771d2ced_5a288220",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1631,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-03-01T15:29:41Z",
+      "side": 1,
+      "message": "style: please add a whitespace.",
+      "range": {
+        "startLine": 1631,
+        "startChar": 8,
+        "endLine": 1631,
+        "endChar": 10
+      },
+      "revId": "472df6064c10e98bfbf675d680f45e3d5aa6b13a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a10d66c_c8c33e40",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1631,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-03-01T15:29:41Z",
+      "side": 1,
+      "message": "checkBpfStatsEnable() was removed. Can you please update your source tree?",
+      "range": {
+        "startLine": 1631,
+        "startChar": 11,
+        "endLine": 1631,
+        "endChar": 30
+      },
+      "revId": "472df6064c10e98bfbf675d680f45e3d5aa6b13a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8c43af7_e217ab52",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1631,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2022-03-01T15:29:41Z",
+      "side": 1,
+      "message": "style: please preceded with whitespace.",
+      "range": {
+        "startLine": 1631,
+        "startChar": 33,
+        "endLine": 1631,
+        "endChar": 34
+      },
+      "revId": "472df6064c10e98bfbf675d680f45e3d5aa6b13a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
