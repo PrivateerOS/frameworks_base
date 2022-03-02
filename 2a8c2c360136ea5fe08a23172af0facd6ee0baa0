@@ -16,6 +16,23 @@
       "message": "Clean cherry-pick from ag/16883546",
       "revId": "2a8c2c360136ea5fe08a23172af0facd6ee0baa0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "43e930a7_937b3344",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-02T06:56:44Z",
+      "side": 1,
+      "message": "the same as the cp commit",
+      "revId": "2a8c2c360136ea5fe08a23172af0facd6ee0baa0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
