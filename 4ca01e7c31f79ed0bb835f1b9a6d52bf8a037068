@@ -33,6 +33,24 @@
       "message": "The change for hideDevicesBehindLegacySwitch should be needed, otherwise the dummy deviceInfo would not trigger device event listener. Let me verify this patch along with aosp/2002570.",
       "revId": "4ca01e7c31f79ed0bb835f1b9a6d52bf8a037068",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7fc7a4b5_5fd00c66",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecNetwork.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-03-02T17:30:20Z",
+      "side": 1,
+      "message": "In that case, TIF would ignore the stub deviceInfo anyway, so I don\u0027t think that it would make a difference. But I did add it again, because it fits with the idea of the listener to broadcast that a device was added, even if the physical address isn\u0027t available yet.",
+      "parentUuid": "beb24797_30d8061b",
+      "revId": "4ca01e7c31f79ed0bb835f1b9a6d52bf8a037068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
