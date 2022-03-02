@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "725d0f58_87468ac8",
+        "filename": "tools/aapt/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-03-02T20:36:07Z",
+      "side": 1,
+      "message": "You can remove all of this, PDK is obsolete and the comment is no longer accurate",
+      "range": {
+        "startLine": 65,
+        "startChar": 4,
+        "endLine": 73,
+        "endChar": 6
+      },
+      "revId": "875959b64c52ba260a7f1598c31efd54f859cdcf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
