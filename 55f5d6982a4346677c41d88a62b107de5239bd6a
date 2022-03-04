@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee12f097_45dd1e75",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 329,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-03-04T08:51:43Z",
+      "side": 1,
+      "message": "There is no longer a binder call here, you should update the comment",
+      "range": {
+        "startLine": 329,
+        "startChar": 55,
+        "endLine": 329,
+        "endChar": 75
+      },
+      "revId": "55f5d6982a4346677c41d88a62b107de5239bd6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f13739c3_5f3b2e95",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-03-04T08:51:43Z",
+      "side": 1,
+      "message": "I think you need some more explanation here of why, either in the exception description or in comments, e.g.\n\n // In S and below, BpfNetMaps#swapActiveStatsMap uses netd to perform the\n // operation. Since this is a cross-process call, it can throw.\n // Starting in T, BpfNetMaps#swapActiveStatsMap is a jni call that does not\n // call into another process and can\u0027t throw RemoteException.\n\nI think it would be better if we made sure the jni works in S and remove the RemoteException altogether, but for now a comment will do.",
+      "range": {
+        "startLine": 336,
+        "startChar": 38,
+        "endLine": 336,
+        "endChar": 87
+      },
+      "revId": "55f5d6982a4346677c41d88a62b107de5239bd6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
