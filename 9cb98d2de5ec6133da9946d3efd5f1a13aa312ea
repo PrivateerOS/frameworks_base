@@ -122,6 +122,24 @@
       "parentUuid": "8568c4b5_4b1bce30",
       "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d9d6754_d2ae7eb9",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1363,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2022-03-06T08:42:28Z",
+      "side": 1,
+      "message": "Now that we\u0027re back using DEVICE_EVENT_UPDATE_DEVICE, the portId PORT_INVALID of the dummy CEC deviceInfo causes the issue here again.\n\nExpected flow of DEVICE_EVENT_UPDATE_DEVICE after \"adding the dummy deviceInfo by DEVICE_EVENT_ADD_DEVICE\"\n\n1. messageType \u003d ListenerHandler.HDMI_DEVICE_UPDATED\nsince the dummy deviceInfo is in mHdmiDeviceList.\n2. Triggers onHdmiDeviceUpdated\nsince the correct device id of the dummy deviceInfo is in mHdmiInputIdMap.\n\nActual flow:\n1. The dummy deviceInfo is in mHdmiDeviceList, but is not in mHdmiInputIdMap.\n\nHere\u0027s the reason:\nWhen \"adding the dummy deviceInfo by DEVICE_EVENT_ADD_DEVICE\", the default portId is invalid, and the flow to update mHdmiInputIdMap is skipped.",
+      "parentUuid": "1efc3c13_dd9842c8",
+      "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

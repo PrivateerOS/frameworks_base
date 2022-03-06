@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fee647b4_85c92488",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1360,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2022-03-06T08:42:28Z",
+      "side": 1,
+      "message": "On line 1355 the originalDeviceInfo is removed anyway, so the HDMI_DEVICE_UPDATED doesn\u0027t work as expected.\nShould we changed to iterate and find originalDeviceInfo in mHdmiDeviceList first instead?",
+      "revId": "16054ed903964457c621ac378636faf44c04e61e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
