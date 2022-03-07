@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "59db75e3_dceb0279",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 329,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-03-07T04:37:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee12f097_45dd1e75",
+      "range": {
+        "startLine": 329,
+        "startChar": 55,
+        "endLine": 329,
+        "endChar": 75
+      },
+      "revId": "55f5d6982a4346677c41d88a62b107de5239bd6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f13739c3_5f3b2e95",
@@ -61,6 +85,30 @@
       "side": 1,
       "message": "FWIW I don\u0027t think this WTF is useful. The T netd doesn\u0027t have any code that can swap the stats maps, so we can\u0027t be calling it by mistake. Would just remove it.\n\nAlso, given that this code is already nested, could you keep it in requestSwapActiveStatsMapLocked? Even better if you add \"throws IOException\" to requestSwapActiveStatsMapLocked so this code doesn\u0027t need to do any try-catching.\n\nSomething like:\n\n    @GuardedBy(\"mPersistentDataLock\")\n    private void requestSwapActiveStatsMapLocked() throws IOException {\n        try {\n            // Do a active map stats swap. Once the swap completes, this code\n            // can read and clean the inactive map without races.\n            mBpfNetMaps.swapActiveStatsMap();\n        } catch (ServiceSpecificException | RemoteException e) {\n            throw new IOException(e);\n        }\n    }",
       "parentUuid": "f13739c3_5f3b2e95",
+      "range": {
+        "startLine": 336,
+        "startChar": 38,
+        "endLine": 336,
+        "endChar": 87
+      },
+      "revId": "55f5d6982a4346677c41d88a62b107de5239bd6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d66580bc_cfd66294",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-03-07T04:37:29Z",
+      "side": 1,
+      "message": "Done, I also remove Netd#swapActiveStatsMap usage because NetworkStatsFactory is the only user of swapActiveStatsMap and the code here never be used before T.",
+      "parentUuid": "438d41f7_94acd158",
       "range": {
         "startLine": 336,
         "startChar": 38,
