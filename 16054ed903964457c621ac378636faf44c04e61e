@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b4e0c26c_bef15b3e",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1259,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-03-07T09:59:52Z",
+      "side": 1,
+      "message": "Regarding your other comment:\n``` \nThe dummy deviceInfo is in mHdmiDeviceList, but is not in mHdmiInputIdMap.\n``` \n\nThis code should actually be handling this:\n1. if deviceInfo is in mHdmiDeviceList, we\u0027re in the `HDMI_DEVICE_UPDATED` case.\n2. if then deviceInfo isn\u0027t yet in mHdmiInputIdMap, we will continue with `mListener.onHdmiDeviceAdded(info)`.\n\nWith the latest patchset, does the stub deviceInfo end up being added to mHdmiInputIdMap?",
+      "revId": "16054ed903964457c621ac378636faf44c04e61e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fee647b4_85c92488",
         "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
         "patchSetId": 8
@@ -14,6 +31,24 @@
       "writtenOn": "2022-03-06T08:42:28Z",
       "side": 1,
       "message": "On line 1355 the originalDeviceInfo is removed anyway, so the HDMI_DEVICE_UPDATED doesn\u0027t work as expected.\nShould we changed to iterate and find originalDeviceInfo in mHdmiDeviceList first instead?",
+      "revId": "16054ed903964457c621ac378636faf44c04e61e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "09b58830_f4dd7a2d",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1360,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-03-07T09:59:52Z",
+      "side": 1,
+      "message": "Done, added the deviceInfo after removing it in the update case.",
+      "parentUuid": "fee647b4_85c92488",
       "revId": "16054ed903964457c621ac378636faf44c04e61e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
