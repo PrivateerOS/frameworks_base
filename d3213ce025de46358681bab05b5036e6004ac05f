@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c39b8cf7_4420ad10",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-07T04:27:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "40505cef_2d5945d3",
+      "range": {
+        "startLine": 7,
+        "startChar": 27,
+        "endLine": 7,
+        "endChar": 50
+      },
+      "revId": "d3213ce025de46358681bab05b5036e6004ac05f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9f993df8_efb51e9f",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6c4160b_4d073445",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-07T04:27:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9f993df8_efb51e9f",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 61
+      },
+      "revId": "d3213ce025de46358681bab05b5036e6004ac05f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a498adbb_b3bfdf15",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-03-07T04:00:25Z",
       "side": 1,
       "message": "Maybe just \"VPN NetworkAgent\"?",
+      "range": {
+        "startLine": 10,
+        "startChar": 44,
+        "endLine": 11,
+        "endChar": 19
+      },
+      "revId": "d3213ce025de46358681bab05b5036e6004ac05f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3acd8432_81e5b2a6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-07T04:27:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a498adbb_b3bfdf15",
       "range": {
         "startLine": 10,
         "startChar": 44,
