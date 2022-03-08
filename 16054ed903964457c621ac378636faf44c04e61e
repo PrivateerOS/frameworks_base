@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e80ced92_810f5859",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1259,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2022-03-08T10:14:26Z",
+      "side": 1,
+      "message": "We verify this CL with plug/unplug CEC source device, the creation and removal of TvInputInfo looks okay!",
+      "parentUuid": "b4e0c26c_bef15b3e",
+      "revId": "16054ed903964457c621ac378636faf44c04e61e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fee647b4_85c92488",
         "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
         "patchSetId": 8
