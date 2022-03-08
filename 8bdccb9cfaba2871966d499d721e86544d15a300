@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c6fbc7cc_937ee2fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-03-08T19:20:31Z",
+      "side": 1,
+      "message": "You will also need to update this CTS tests regarding the Automotive check:\nhttp://cs/android/cts/tests/tests/permission/src/android/permission/cts/EthernetManagerPermissionTest.java",
+      "revId": "8bdccb9cfaba2871966d499d721e86544d15a300",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
