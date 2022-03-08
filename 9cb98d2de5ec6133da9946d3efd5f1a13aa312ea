@@ -140,6 +140,24 @@
       "parentUuid": "1efc3c13_dd9842c8",
       "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d739178_7d9fb2f4",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1363,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-03-08T13:33:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5d9d6754_d2ae7eb9",
+      "revId": "9cb98d2de5ec6133da9946d3efd5f1a13aa312ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
