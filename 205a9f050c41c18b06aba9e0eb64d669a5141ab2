@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42938e90_9b7def64",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-09T11:06:23Z",
+      "side": 1,
+      "message": "Nit: Register",
+      "range": {
+        "startLine": 11,
+        "startChar": 2,
+        "endLine": 11,
+        "endChar": 10
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30ae7915_53d350e8",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-09T11:06:23Z",
+      "side": 1,
+      "message": "Nit: , e",
+      "range": {
+        "startLine": 52,
+        "startChar": 46,
+        "endLine": 52,
+        "endChar": 50
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9b7d0b55_04e5ba74",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-09T11:06:23Z",
+      "side": 1,
+      "message": "Nit: maybe only for me. I am not quite understand what should be taken here reading the documentation.",
+      "range": {
+        "startLine": 74,
+        "startChar": 24,
+        "endLine": 74,
+        "endChar": 46
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c71df5eb_26ca392f",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-09T11:06:23Z",
+      "side": 1,
+      "message": "Nit: interface index?",
+      "range": {
+        "startLine": 75,
+        "startChar": 31,
+        "endLine": 75,
+        "endChar": 41
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed635ea4_1b0f98a6",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-09T11:06:23Z",
+      "side": 1,
+      "message": "Nit: could you give this a readable constant definition?",
+      "range": {
+        "startLine": 81,
+        "startChar": 63,
+        "endLine": 81,
+        "endChar": 65
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b4aaa14_f03d4743",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-09T11:06:23Z",
+      "side": 1,
+      "message": "Nit: an",
+      "range": {
+        "startLine": 158,
+        "startChar": 12,
+        "endLine": 158,
+        "endChar": 13
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6534170b_35d7bb64",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-09T11:06:23Z",
+      "side": 1,
+      "message": "Nit: it\u0027s duplicate documentation since the listener is annotated as @NonNull.",
+      "range": {
+        "startLine": 175,
+        "startChar": 13,
+        "endLine": 175,
+        "endChar": 39
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "976dd1bd_b5c3fd2a",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-03-09T11:06:23Z",
+      "side": 1,
+      "message": "Nit: Referring to unregisterEventListener, does it mean there will be error? If yes, maybe specify it? or are these notes needed in the documentation?",
+      "range": {
+        "startLine": 175,
+        "startChar": 44,
+        "endLine": 175,
+        "endChar": 86
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
