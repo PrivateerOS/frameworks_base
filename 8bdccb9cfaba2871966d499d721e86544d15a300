@@ -16,6 +16,23 @@
       "message": "You will also need to update this CTS tests regarding the Automotive check:\nhttp://cs/android/cts/tests/tests/permission/src/android/permission/cts/EthernetManagerPermissionTest.java",
       "revId": "8bdccb9cfaba2871966d499d721e86544d15a300",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0848a997_9ca62fb8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2022-03-10T03:39:02Z",
+      "side": 1,
+      "message": "also bypass this CL with the same topic: remove-auto-restriction.",
+      "revId": "8bdccb9cfaba2871966d499d721e86544d15a300",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
