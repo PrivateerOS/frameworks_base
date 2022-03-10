@@ -26,6 +26,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d2cf1b13_3ed408f1",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-03-10T09:51:30Z",
+      "side": 1,
+      "message": "Nit: it\u0027s actually more common to name such classes like MdnsManager (as there would be an MdnsService, although here it\u0027s native code)",
+      "range": {
+        "startLine": 34,
+        "startChar": 13,
+        "endLine": 34,
+        "endChar": 31
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "30ae7915_53d350e8",
         "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
         "patchSetId": 7
@@ -42,6 +65,29 @@
         "startChar": 46,
         "endLine": 52,
         "endChar": 50
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "642b7eef_0047e011",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-03-10T09:51:30Z",
+      "side": 1,
+      "message": "Also here",
+      "range": {
+        "startLine": 63,
+        "startChar": 45,
+        "endLine": 63,
+        "endChar": 48
       },
       "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
@@ -118,6 +164,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3480e197_f0f2cff1",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-03-10T09:51:30Z",
+      "side": 1,
+      "message": "Nit: fits on one line ?",
+      "range": {
+        "startLine": 101,
+        "startChar": 5,
+        "endLine": 101,
+        "endChar": 9
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6641f5ca_312f0ab2",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-03-10T09:51:30Z",
+      "side": 1,
+      "message": "Would null work ?\n\nYou\u0027d probably have to mark the aidl field as @nullable. Same for serviceFullName, hostname (and similar situations with other parcelables)",
+      "range": {
+        "startLine": 127,
+        "startChar": 16,
+        "endLine": 127,
+        "endChar": 43
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8b4aaa14_f03d4743",
         "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
         "patchSetId": 7
@@ -134,6 +226,29 @@
         "startChar": 12,
         "endLine": 158,
         "endChar": 13
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "15393bad_0107069e",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2022-03-10T09:51:30Z",
+      "side": 1,
+      "message": "Nit: which was ?",
+      "range": {
+        "startLine": 158,
+        "startChar": 24,
+        "endLine": 158,
+        "endChar": 31
       },
       "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
