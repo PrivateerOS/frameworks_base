@@ -78,7 +78,8 @@ public class Installer extends SystemService {
     public static final int DEXOPT_GENERATE_APP_IMAGE = 1 << 12;
     /** Indicates that dexopt may be run with different performance / priority tuned for restore */
     public static final int DEXOPT_FOR_RESTORE = 1 << 13; // TODO(b/135202722): remove
-
+    /** Indicates that dexopt should not do dexlayout */
+    public static final int DEXOPT_DISABLE_DEXLAYOUT = 1 << 14; //
     /** The result of the profile analysis indicating that the app should be optimized. */
     public static final int PROFILE_ANALYSIS_OPTIMIZE = 1;
     /** The result of the profile analysis indicating that the app should not be optimized. */
