@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c4063a7_86f801f8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-03-14T11:24:50Z",
+      "side": 1,
+      "message": "BTW unit tests seems to be genuinely failing (com.android.server.devicepolicy.DevicePolicyManagerTest#testGetSetPreferentialNetworkService etc)",
+      "revId": "e9c9dda003d93d1147f19e5a2fd1cada2e0a49ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
