@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ec886a5_a09667f3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2022-03-14T17:38:27Z",
+      "side": 1,
+      "message": "Eric, you remenber the story of AudioAttributes in native that has a source set to default (0) and from java built with invalid (-1). \nwhen JNI builds java attributes, as the native source is default, it sets it.\nI used the builder(AudioAttributes aa) to get rid of this misalignement.\n\nIt allows to use again the equality matcher for strategies, avoid ambiguity with default attributes with default or invalid source.",
+      "revId": "beb79d15b76991e1243248a26c929c67d46cd283",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
