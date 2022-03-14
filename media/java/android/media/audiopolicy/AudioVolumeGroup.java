@@ -102,8 +102,14 @@ public final class AudioVolumeGroup implements Parcelable {
         Preconditions.checkNotNull(legacyStreamTypes, "legacyStreamTypes must not be null");
         mName = name;
         mId = id;
-        mAudioAttributes = audioAttributes;
         mLegacyStreamTypes = legacyStreamTypes;
+        mAudioAttributes = new AudioAttributes[audioAttributes.length];
+        for (int i = 0; i < audioAttributes.length; i++) {
+            // Builder is used to clean up the AudioAttributes Source field.
+            // This API is called e.g. for JNI. Native Audio Attributes do not have invalid
+            // source, thus leading to setting the source to default.
+            mAudioAttributes[i] = new AudioAttributes.Builder(audioAttributes[i]).build();
+        }
     }
 
     @Override

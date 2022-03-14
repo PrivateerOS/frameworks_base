@@ -128,9 +128,7 @@ public final class AudioProductStrategy implements Parcelable {
                 return aa;
             }
         }
-        return new AudioAttributes.Builder()
-            .setContentType(AudioAttributes.CONTENT_TYPE_UNKNOWN)
-            .setUsage(AudioAttributes.USAGE_UNKNOWN).build();
+        return sDefaultAttributes;
     }
 
     /**
@@ -215,7 +213,7 @@ public final class AudioProductStrategy implements Parcelable {
     @SystemApi
     public @NonNull AudioAttributes getAudioAttributes() {
         // We need a choice, so take the first one
-        return mAudioAttributesGroups.length == 0 ? (new AudioAttributes.Builder().build())
+        return mAudioAttributesGroups.length == 0 ? sDefaultAttributes
                 : mAudioAttributesGroups[0].getAudioAttributes();
     }
 
@@ -352,9 +350,7 @@ public final class AudioProductStrategy implements Parcelable {
      * @hide
      * Default attributes, with default source to be aligned with native.
      */
-    public static final @NonNull AudioAttributes sDefaultAttributes =
-            new AudioAttributes.Builder().setCapturePreset(MediaRecorder.AudioSource.DEFAULT)
-                                         .build();
+    public static final AudioAttributes sDefaultAttributes = new AudioAttributes.Builder().build();
 
     /**
      * To avoid duplicating the logic in java and native, we shall make use of
@@ -391,7 +387,13 @@ public final class AudioProductStrategy implements Parcelable {
                 @NonNull AudioAttributes[] audioAttributes) {
             mVolumeGroupId = volumeGroupId;
             mLegacyStreamType = streamType;
-            mAudioAttributes = audioAttributes;
+            mAudioAttributes = new AudioAttributes[audioAttributes.length];
+            for (int i = 0; i < audioAttributes.length; i++) {
+                // Builder is used to clean up the AudioAttributes Source field.
+                // This API is called e.g. for JNI. Native Audio Attributes do not have invalid
+                // source, thus leading to setting the source to default.
+                mAudioAttributes[i] = new AudioAttributes.Builder(audioAttributes[i]).build();
+            }
         }
 
         @Override
@@ -416,8 +418,7 @@ public final class AudioProductStrategy implements Parcelable {
 
         public @NonNull AudioAttributes getAudioAttributes() {
             // We need a choice, so take the first one
-            return mAudioAttributes.length == 0 ? (new AudioAttributes.Builder().build())
-                    : mAudioAttributes[0];
+            return mAudioAttributes.length == 0 ? sDefaultAttributes : mAudioAttributes[0];
         }
 
         /**
