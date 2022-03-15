@@ -16,6 +16,23 @@
       "message": "This is a clean cherry pick.",
       "revId": "1c764996ea9be39024804e54a0c850dc57807b5a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f7e3d29_de646dd8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059880
+      },
+      "writtenOn": "2022-03-15T16:50:33Z",
+      "side": 1,
+      "message": "LGTM for cherry-pick",
+      "revId": "1c764996ea9be39024804e54a0c850dc57807b5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
