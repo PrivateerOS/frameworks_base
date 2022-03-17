@@ -103,6 +103,9 @@ public class RecentsAnimationController implements DeathRecipient {
     public static final int REORDER_KEEP_IN_PLACE = 0;
     public static final int REORDER_MOVE_TO_TOP = 1;
     public static final int REORDER_MOVE_TO_ORIGINAL_POSITION = 2;
+    public static final int normalInitCount = 2;
+
+    public static int initVisibleTaskCount = 0;
 
     @IntDef(prefix = { "REORDER_MODE_" }, value = {
             REORDER_KEEP_IN_PLACE,
@@ -437,6 +440,9 @@ public class RecentsAnimationController implements DeathRecipient {
                 .getVisibleTasks();
         final Task targetRootTask = mDisplayContent.getDefaultTaskDisplayArea()
                 .getRootTask(WINDOWING_MODE_UNDEFINED, targetActivityType);
+
+	initVisibleTaskCount = 0;
+
         if (targetRootTask != null) {
             final PooledConsumer c = PooledLambda.obtainConsumer((t, outList) ->
 	            { if (!outList.contains(t)) outList.add(t); }, PooledLambda.__(Task.class),
@@ -451,6 +457,7 @@ public class RecentsAnimationController implements DeathRecipient {
             if (skipAnimation(task)) {
                 continue;
             }
+            initVisibleTaskCount++;
             addAnimation(task, !recentTaskIds.get(task.mTaskId), false /* hidden */,
                     (type, anim) -> task.forAllWindows(win -> {
                         win.onAnimationFinished(type, anim);
@@ -541,6 +548,13 @@ public class RecentsAnimationController implements DeathRecipient {
         wallpaperAdapter.getLeashFinishedCallback().onAnimationFinished(
                 wallpaperAdapter.getLastAnimationType(), wallpaperAdapter);
         mPendingWallpaperAnimations.remove(wallpaperAdapter);
+    }
+
+    boolean shouldCancelAnimation() {
+        boolean should = (mPendingAnimations.size() == initVisibleTaskCount
+                    && initVisibleTaskCount > normalInitCount)
+                    && !mPendingStart && !mCanceled && mInputConsumerEnabled;
+        return should;
     }
 
     void startAnimation() {

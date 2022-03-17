@@ -19,6 +19,7 @@ package com.android.server.wm;
 import static android.app.ActivityManager.START_TASK_TO_FRONT;
 import static android.app.WindowConfiguration.ACTIVITY_TYPE_HOME;
 import static android.app.WindowConfiguration.ACTIVITY_TYPE_RECENTS;
+import static android.app.WindowConfiguration.WINDOWING_MODE_FULLSCREEN;
 import static android.app.WindowConfiguration.WINDOWING_MODE_UNDEFINED;
 import static android.content.Intent.FLAG_ACTIVITY_NEW_TASK;
 import static android.content.Intent.FLAG_ACTIVITY_NO_ANIMATION;
@@ -32,6 +33,7 @@ import static com.android.server.wm.RecentsAnimationController.REORDER_KEEP_IN_P
 import static com.android.server.wm.RecentsAnimationController.REORDER_MOVE_TO_ORIGINAL_POSITION;
 import static com.android.server.wm.RecentsAnimationController.REORDER_MOVE_TO_TOP;
 import static com.android.server.wm.TaskDisplayArea.getRootTaskAbove;
+import static com.android.server.wm.Task.ActivityState.PAUSED;
 
 import android.annotation.Nullable;
 import android.app.ActivityOptions;
@@ -449,6 +451,24 @@ class RecentsAnimation implements RecentsAnimationCallbacks, OnRootTaskOrderChan
             // Always prepare an app transition since we rely on the transition callbacks to cleanup
             mWindowManager.prepareAppTransitionNone();
             controller.setCancelOnNextTransitionStart();
+        }
+
+        final ActivityRecord activity = rootTask.getTopNonFinishingActivity();
+        if (activity != null && activity.getDisplayContent() != null) {
+            boolean isInAnimating = controller.isAnimatingTask(rootTask.getTopMostTask());
+            boolean isPaused = activity.isState(PAUSED);
+            boolean shouldCancel = controller.shouldCancelAnimation();
+            if (isInAnimating && isPaused && shouldCancel) {
+                boolean fullWinMode = rootTask.getWindowingMode() == WINDOWING_MODE_FULLSCREEN;
+                boolean standardType = rootTask.isActivityTypeStandard();
+                boolean isVisibleTask = activity.nowVisible && activity.isVisible()
+                            && activity.isClientVisible() && !activity.mIsExiting;
+                boolean inRecent = rootTask.inRecents && !rootTask.autoRemoveRecents;
+                if (fullWinMode && standardType && isVisibleTask && inRecent) {
+                    controller.forceCancelAnimation(REORDER_MOVE_TO_ORIGINAL_POSITION,
+                        "onRootTaskOrderChanged");
+                }
+            }
         }
     }
 
