@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9b8894b_f830b6ef",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "42938e90_9b7def64",
+      "range": {
+        "startLine": 11,
+        "startChar": 2,
+        "endLine": 11,
+        "endChar": 10
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d2cf1b13_3ed408f1",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-03-10T09:51:30Z",
       "side": 1,
       "message": "Nit: it\u0027s actually more common to name such classes like MdnsManager (as there would be an MdnsService, although here it\u0027s native code)",
+      "range": {
+        "startLine": 34,
+        "startChar": 13,
+        "endLine": 34,
+        "endChar": 31
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f37a150_1fad0c29",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d2cf1b13_3ed408f1",
       "range": {
         "startLine": 34,
         "startChar": 13,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "87868448_80eb2bdf",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "30ae7915_53d350e8",
+      "range": {
+        "startLine": 52,
+        "startChar": 46,
+        "endLine": 52,
+        "endChar": 50
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "642b7eef_0047e011",
@@ -83,6 +155,30 @@
       "writtenOn": "2022-03-10T09:51:30Z",
       "side": 1,
       "message": "Also here",
+      "range": {
+        "startLine": 63,
+        "startChar": 45,
+        "endLine": 63,
+        "endChar": 48
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "143e88f5_d241bee1",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "642b7eef_0047e011",
       "range": {
         "startLine": 63,
         "startChar": 45,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c506e318_a5c6dded",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "Add more context here.",
+      "parentUuid": "9b7d0b55_04e5ba74",
+      "range": {
+        "startLine": 74,
+        "startChar": 24,
+        "endLine": 74,
+        "endChar": 46
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c71df5eb_26ca392f",
@@ -129,6 +249,30 @@
       "writtenOn": "2022-03-09T11:06:23Z",
       "side": 1,
       "message": "Nit: interface index?",
+      "range": {
+        "startLine": 75,
+        "startChar": 31,
+        "endLine": 75,
+        "endChar": 41
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91ee9d8c_8dcfcf43",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c71df5eb_26ca392f",
       "range": {
         "startLine": 75,
         "startChar": 31,
@@ -162,6 +306,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "207c81ae_11cf5e6c",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ed635ea4_1b0f98a6",
+      "range": {
+        "startLine": 81,
+        "startChar": 63,
+        "endLine": 81,
+        "endChar": 65
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3480e197_f0f2cff1",
@@ -185,6 +353,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "39d32add_796bc2e9",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3480e197_f0f2cff1",
+      "range": {
+        "startLine": 101,
+        "startChar": 5,
+        "endLine": 101,
+        "endChar": 9
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6641f5ca_312f0ab2",
@@ -198,6 +390,30 @@
       "writtenOn": "2022-03-10T09:51:30Z",
       "side": 1,
       "message": "Would null work ?\n\nYou\u0027d probably have to mark the aidl field as @nullable. Same for serviceFullName, hostname (and similar situations with other parcelables)",
+      "range": {
+        "startLine": 127,
+        "startChar": 16,
+        "endLine": 127,
+        "endChar": 43
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3abde35b_5df83421",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "Null would work after adding @nullable to aidl field. But I\u0027m not quite sure we should add @nullable to this argument because it\u0027s used on callback and we don\u0027t expect to get a null value.",
+      "parentUuid": "6641f5ca_312f0ab2",
       "range": {
         "startLine": 127,
         "startChar": 16,
@@ -254,6 +470,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "002255ef_9c3dcd29",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "15393bad_0107069e",
+      "range": {
+        "startLine": 158,
+        "startChar": 24,
+        "endLine": 158,
+        "endChar": 31
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15263ae3_23b8c270",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8b4aaa14_f03d4743",
+      "range": {
+        "startLine": 158,
+        "startChar": 12,
+        "endLine": 158,
+        "endChar": 13
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6534170b_35d7bb64",
@@ -290,6 +554,54 @@
       "writtenOn": "2022-03-09T11:06:23Z",
       "side": 1,
       "message": "Nit: Referring to unregisterEventListener, does it mean there will be error? If yes, maybe specify it? or are these notes needed in the documentation?",
+      "range": {
+        "startLine": 175,
+        "startChar": 44,
+        "endLine": 175,
+        "endChar": 86
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e552dfa_c220dc79",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "ACK. Removed.",
+      "parentUuid": "6534170b_35d7bb64",
+      "range": {
+        "startLine": 175,
+        "startChar": 13,
+        "endLine": 175,
+        "endChar": 39
+      },
+      "revId": "205a9f050c41c18b06aba9e0eb64d669a5141ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc41b944_68730e3d",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/nsd/MdnsServiceManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2022-03-18T08:37:42Z",
+      "side": 1,
+      "message": "No need to doucment the errors because they have been catched. Thus, remove these comments.",
+      "parentUuid": "976dd1bd_b5c3fd2a",
       "range": {
         "startLine": 175,
         "startChar": 44,
