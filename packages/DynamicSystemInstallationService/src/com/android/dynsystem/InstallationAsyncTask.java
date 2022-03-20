@@ -16,16 +16,17 @@
 
 package com.android.dynsystem;
 
+import android.annotation.NonNull;
 import android.content.Context;
 import android.gsi.AvbPublicKey;
 import android.net.Uri;
 import android.os.AsyncTask;
 import android.os.Build;
-import android.os.MemoryFile;
-import android.os.ParcelFileDescriptor;
+import android.os.SharedMemory;
 import android.os.SystemProperties;
 import android.os.image.DynamicSystemManager;
 import android.service.persistentdata.PersistentDataBlockManager;
+import android.system.ErrnoException;
 import android.util.Log;
 import android.util.Range;
 import android.webkit.URLUtil;
@@ -37,6 +38,7 @@ import java.io.File;
 import java.io.IOException;
 import java.io.InputStream;
 import java.net.URL;
+import java.nio.ByteBuffer;
 import java.util.Arrays;
 import java.util.Enumeration;
 import java.util.List;
@@ -508,6 +510,30 @@ class InstallationAsyncTask extends AsyncTask<String, Long, Throwable> {
         installImage(partitionName, uncompressedSize, is);
     }
 
+    private static class MappedMemoryBuffer implements AutoCloseable {
+        private ByteBuffer mBuffer;
+
+        MappedMemoryBuffer(@NonNull ByteBuffer buffer) {
+            mBuffer = buffer;
+        }
+
+        void position(int pos) {
+            mBuffer.position(pos);
+        }
+
+        void put(byte[] src, int off, int len) {
+            mBuffer.put(src, off, len);
+        }
+
+        @Override
+        public void close() {
+            if (mBuffer != null) {
+                SharedMemory.unmap(mBuffer);
+                mBuffer = null;
+            }
+        }
+    }
+
     private void installImage(String partitionName, long uncompressedSize, InputStream is)
             throws IOException, ImageValidationException {
 
@@ -552,40 +578,44 @@ class InstallationAsyncTask extends AsyncTask<String, Long, Throwable> {
                     "Failed to start installation with requested size: " + partitionSize);
         }
 
-        Log.d(TAG, "Start installing: " + partitionName);
+        try (SharedMemory sharedMemory =
+                        SharedMemory.create("dsu_buffer_" + partitionName, mSharedMemorySize);
+                MappedMemoryBuffer buffer = new MappedMemoryBuffer(sharedMemory.mapReadWrite())) {
+            mInstallationSession.setAshmem(sharedMemory.getFdDup(), sharedMemory.getSize());
 
-        MemoryFile memoryFile = new MemoryFile("dsu_" + partitionName, mSharedMemorySize);
-        ParcelFileDescriptor pfd = new ParcelFileDescriptor(memoryFile.getFileDescriptor());
+            Log.d(TAG, "Start installing: " + partitionName);
+            mPartitionName = partitionName;
+            mPartitionSize = partitionSize;
+            ++mPartitionNumber;
+            publishProgress(/* installedSize = */ 0L);
 
-        mInstallationSession.setAshmem(pfd, memoryFile.length());
+            byte[] readBuffer = new byte[sharedMemory.getSize()];
+            long prevInstalledSize = 0;
+            long installedSize = 0;
+            while (true) {
+                if (isCancelled()) {
+                    return;
+                }
 
-        mPartitionName = partitionName;
-        mPartitionSize = partitionSize;
-        ++mPartitionNumber;
-        publishProgress(/* installedSize = */ 0L);
+                int numBytesRead = sis.read(readBuffer);
+                if (numBytesRead < 0) {
+                    break;
+                }
 
-        long prevInstalledSize = 0;
-        long installedSize = 0;
-        byte[] bytes = new byte[memoryFile.length()];
-        int numBytesRead;
+                buffer.position(0);
+                buffer.put(readBuffer, 0, numBytesRead);
+                if (!mInstallationSession.submitFromAshmem(numBytesRead)) {
+                    throw new IOException("Failed submitFromAshmem() to DynamicSystem");
+                }
 
-        while ((numBytesRead = sis.read(bytes, 0, bytes.length)) != -1) {
-            if (isCancelled()) {
-                return;
+                installedSize += numBytesRead;
+                if (installedSize > prevInstalledSize + MIN_PROGRESS_TO_PUBLISH) {
+                    publishProgress(installedSize);
+                    prevInstalledSize = installedSize;
+                }
             }
-
-            memoryFile.writeBytes(bytes, 0, 0, numBytesRead);
-
-            if (!mInstallationSession.submitFromAshmem(numBytesRead)) {
-                throw new IOException("Failed write() to DynamicSystem");
-            }
-
-            installedSize += numBytesRead;
-
-            if (installedSize > prevInstalledSize + MIN_PROGRESS_TO_PUBLISH) {
-                publishProgress(installedSize);
-                prevInstalledSize = installedSize;
-            }
+        } catch (ErrnoException e) {
+            e.rethrowAsIOException();
         }
 
         AvbPublicKey avbPublicKey = new AvbPublicKey();
