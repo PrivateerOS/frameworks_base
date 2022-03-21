@@ -654,6 +654,7 @@ public class TrustManagerService extends SystemService {
      * being prematurely reset for that user while keyguard is still in the process of going away.
      */
     private void refreshDeviceLockedForUser(int userId, int unlockedUser) {
+        Log.e(TAG, "refreshDeviceLockedForUser: " + userId + " unlockedUser: " + unlockedUser);
         if (userId != UserHandle.USER_ALL && userId < UserHandle.USER_SYSTEM) {
             Log.e(TAG, "refreshDeviceLockedForUser(userId=" + userId + "): Invalid user handle,"
                     + " must be USER_ALL or a specific user.", new Throwable("here"));
@@ -704,6 +705,9 @@ public class TrustManagerService extends SystemService {
             }
             final boolean deviceLocked = secure && showingKeyguard && !trusted
                     && !biometricAuthenticated;
+            Log.e(TAG, "refreshDeviceLockedForUser secure: " + secure + " showingKeyguard: "
+                    + showingKeyguard +" trusted: " + trusted
+                    + " biometricAuthenticated: " + biometricAuthenticated);
             if (deviceLocked && currentUserIsUnlocked) {
                 // keyguard is finishing but may not have completed going away yet
                 continue;
@@ -1316,6 +1320,8 @@ public class TrustManagerService extends SystemService {
 
         @Override
         public void unlockedByBiometricForUser(int userId, BiometricSourceType biometricSource) {
+            Log.e(TAG, "unlockedByBiometricForUser: " + biometricSource
+                    + " userId: " + userId);
             enforceReportPermission();
             synchronized(mUsersUnlockedByBiometric) {
                 mUsersUnlockedByBiometric.put(userId, true);
@@ -1330,6 +1336,8 @@ public class TrustManagerService extends SystemService {
         @Override
         public void clearAllBiometricRecognized(
                 BiometricSourceType biometricSource, int unlockedUser) {
+            Log.e(TAG, "clearAllBiometricRecognized: " + biometricSource
+                    + " unlockedUser: " + unlockedUser);
             enforceReportPermission();
             synchronized(mUsersUnlockedByBiometric) {
                 mUsersUnlockedByBiometric.clear();

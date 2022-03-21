@@ -3200,14 +3200,17 @@ public class KeyguardUpdateMonitor implements TrustManager.TrustListener, Dumpab
     }
 
     public void clearBiometricRecognized() {
+        Log.e(TAG, "clearBiometricRecognized");
         clearBiometricRecognized(UserHandle.USER_NULL);
     }
 
     public void clearBiometricRecognizedWhenKeyguardDone(int unlockedUser) {
+        Log.e(TAG, "clearBiometricRecognizedWhenKeyguardDone: " + unlockedUser);
         clearBiometricRecognized(unlockedUser);
     }
 
     private void clearBiometricRecognized(int unlockedUser) {
+        Log.e(TAG, "clearBiometricRecognized: unlockedUser");
         Assert.isMainThread();
         mUserFingerprintAuthenticated.clear();
         mUserFaceAuthenticated.clear();
