@@ -673,8 +673,10 @@ public class HdmiCecLocalDeviceAudioSystem extends HdmiCecLocalDeviceSource {
     private byte getSecondByteOfSAD(AudioDeviceInfo deviceInfo) {
         ArrayList<Integer> samplingRates =
                 new ArrayList<Integer>(Arrays.asList(32, 44, 48, 88, 96, 176, 192));
+
+        // samplingRatesdevicesupports is guaranteed to be not null
         int[] samplingRatesDeviceSupports = deviceInfo.getSampleRates();
-        if (samplingRatesDeviceSupports == null || samplingRatesDeviceSupports.length == 0) {
+        if (samplingRatesDeviceSupports.length == 0) {
             Slog.e(TAG, "Device supports arbitrary rates");
             // Since device supports arbitrary rates, we will return 0x7f since bit 7 is reserved.
             return (byte) 0x7f;

@@ -57,6 +57,7 @@ import org.junit.runners.JUnit4;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 
+import java.lang.reflect.Field;
 import java.util.ArrayList;
 import java.util.Arrays;
 
@@ -288,18 +289,30 @@ public class HdmiCecLocalDeviceAudioSystemTest {
                 .isEqualTo(Constants.ABORT_NOT_IN_CORRECT_MODE);
     }
 
-    // Testing device has sadConfig.xml
-    @Ignore("b/120845532")
     @Test
     public void handleRequestShortAudioDescriptor_noAudioDeviceInfo() throws Exception {
+
+        AudioDeviceInfo deviceInfo = mock(AudioDeviceInfo.class);
+        when(deviceInfo.getEncodings()).thenReturn(new int[] {AudioFormat.ENCODING_PCM_16BIT});
+        when(deviceInfo.getChannelCounts()).thenReturn(new int[] {4});
+        when(deviceInfo.getSampleRates()).thenReturn(new int[] {44, 176, 192});
+
+        int audioCodec = Constants.AUDIO_CODEC_LPCM;
+
+        byte[] expectedSadArray = new byte[] {0x53, 0x62, 0x01};
+
         HdmiCecMessage expectedMessage =
-                HdmiCecMessageBuilder.buildFeatureAbortCommand(
-                        ADDR_AUDIO_SYSTEM,
-                        ADDR_TV,
-                        Constants.MESSAGE_REQUEST_SHORT_AUDIO_DESCRIPTOR,
-                        Constants.ABORT_UNABLE_TO_DETERMINE);
+                HdmiCecMessageBuilder.buildReportShortAudioDescriptor(
+                        ADDR_AUDIO_SYSTEM, ADDR_TV, expectedSadArray);
 
         mHdmiCecLocalDeviceAudioSystem.checkSupportAndSetSystemAudioMode(true);
+
+        // Make sure the config file is not found.
+        Field configPath =
+                HdmiCecLocalDeviceAudioSystem.class.getDeclaredField(
+                        "SHORT_AUDIO_DESCRIPTOR_CONFIG_PATH");
+        configPath.set(null, "");
+
         assertThat(mHdmiCecLocalDeviceAudioSystem.handleRequestShortAudioDescriptor(
                 MESSAGE_REQUEST_SAD_LCPM))
                 .isEqualTo(Constants.HANDLED);
