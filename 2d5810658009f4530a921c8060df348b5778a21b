@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "e681066f_38ce2c42",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1840972
+      },
+      "writtenOn": "2022-03-22T17:43:35Z",
+      "side": 1,
+      "message": "nit: move down by line 9, for this and other changes\n\nBug: XX",
+      "range": {
+        "startLine": 7,
+        "startChar": 63,
+        "endLine": 7,
+        "endChar": 79
+      },
+      "revId": "2d5810658009f4530a921c8060df348b5778a21b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "978a94ae_5d0be3d6",
