@@ -22,6 +22,98 @@
       },
       "revId": "18b4d8bbe2b5a2ae478e9e3a0c1082f5e99477bf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c264517c_765067a7",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2270,
+      "author": {
+        "id": 1840972
+      },
+      "writtenOn": "2022-03-22T18:20:30Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 2269,
+        "startChar": 66,
+        "endLine": 2270,
+        "endChar": 31
+      },
+      "revId": "18b4d8bbe2b5a2ae478e9e3a0c1082f5e99477bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7be4ba5_2c0853d5",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2272,
+      "author": {
+        "id": 1840972
+      },
+      "writtenOn": "2022-03-22T18:20:30Z",
+      "side": 1,
+      "message": "nit: replace with getX(int), since that API points to getRawX",
+      "range": {
+        "startLine": 2272,
+        "startChar": 13,
+        "endLine": 2272,
+        "endChar": 20
+      },
+      "revId": "18b4d8bbe2b5a2ae478e9e3a0c1082f5e99477bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7bcc4de3_a8b4b2aa",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2284,
+      "author": {
+        "id": 1840972
+      },
+      "writtenOn": "2022-03-22T18:20:30Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 2283,
+        "startChar": 66,
+        "endLine": 2284,
+        "endChar": 31
+      },
+      "revId": "18b4d8bbe2b5a2ae478e9e3a0c1082f5e99477bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db1b81ee_479a1db3",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2286,
+      "author": {
+        "id": 1840972
+      },
+      "writtenOn": "2022-03-22T18:20:30Z",
+      "side": 1,
+      "message": "same as above",
+      "range": {
+        "startLine": 2286,
+        "startChar": 14,
+        "endLine": 2286,
+        "endChar": 22
+      },
+      "revId": "18b4d8bbe2b5a2ae478e9e3a0c1082f5e99477bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
