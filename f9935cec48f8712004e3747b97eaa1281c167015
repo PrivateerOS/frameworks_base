@@ -16,6 +16,23 @@
       "message": "Add tgunn@ for the API-review. This is pure cherry-pick CLs from internal to aosp.",
       "revId": "f9935cec48f8712004e3747b97eaa1281c167015",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "661f0e86_7ab7d6f4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2022-03-23T19:56:37Z",
+      "side": 1,
+      "message": "Lint +2 since CTS cases are in follow-up CLs, to unblock the CP.\n\nStill need Tyler\u0027s help to API-Review +1.",
+      "revId": "f9935cec48f8712004e3747b97eaa1281c167015",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
