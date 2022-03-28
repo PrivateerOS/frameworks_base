@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95b37209_fccefabf",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2429,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-03-28T16:29:53Z",
+      "side": 1,
+      "message": "We are trying to deprecate getRawX/Y, since we\u0027ve been having trouble providing a stable behaviour of this API. Many developers incorrectly use this API, and this has been problematic during many of our refactors. I would suggest to avoid mentioning getRaw API\u0027s in the \u0027getX/Y\u0027 documentation, to make sure we aren\u0027t encouraging people to use raw.",
+      "range": {
+        "startLine": 2427,
+        "startChar": 74,
+        "endLine": 2429,
+        "endChar": 25
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "001efdfb_f3075a01",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2436,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-03-28T16:29:53Z",
+      "side": 1,
+      "message": "nit: im actually not sure if this is guaranteed by our api\u0027s, but we can keep this since that\u0027s what the existing docs are saying",
+      "range": {
+        "startLine": 2435,
+        "startChar": 55,
+        "endLine": 2436,
+        "endChar": 20
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ca45af7_6d9b728d",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2442,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-03-28T16:29:53Z",
+      "side": 1,
+      "message": "same as above, i would recommend deleting",
+      "range": {
+        "startLine": 2442,
+        "startChar": 7,
+        "endLine": 2442,
+        "endChar": 25
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b2c2625_5b67a905",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2730,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-03-28T16:29:53Z",
+      "side": 1,
+      "message": "also add\n\n  @see #getRaw(int)\n  \nsince that\u0027s where the definition of \u0027global\u0027 is written?",
+      "range": {
+        "startLine": 2730,
+        "startChar": 7,
+        "endLine": 2730,
+        "endChar": 19
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f80cc014_0374f67f",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2752,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-03-28T16:29:53Z",
+      "side": 1,
+      "message": "what happens if we do decide to combine multiple screens in the future into one \"logical\" display? do we actually want to commit to this behaviour? the concept of \"screen\" is vague - in a side-by-side foldable device example (microsoft surface duo), how many \"screens\" do we have?",
+      "range": {
+        "startLine": 2750,
+        "startChar": 19,
+        "endLine": 2752,
+        "endChar": 55
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
