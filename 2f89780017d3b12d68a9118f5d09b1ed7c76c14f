@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "973aa2a1_edb37170",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2429,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-03-28T18:23:35Z",
+      "side": 1,
+      "message": "Removed from getX(int) and getY(int).",
+      "parentUuid": "95b37209_fccefabf",
+      "range": {
+        "startLine": 2427,
+        "startChar": 74,
+        "endLine": 2429,
+        "endChar": 25
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "001efdfb_f3075a01",
@@ -72,6 +96,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9cde9170_1a94c617",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2442,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-03-28T18:23:35Z",
+      "side": 1,
+      "message": "Removed from getX(int) and getY(int). Also, removed @see references to getRawX() and getRawY() from getX() and getY(), respectively.",
+      "parentUuid": "0ca45af7_6d9b728d",
+      "range": {
+        "startLine": 2442,
+        "startChar": 7,
+        "endLine": 2442,
+        "endChar": 25
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7b2c2625_5b67a905",
         "filename": "core/java/android/view/MotionEvent.java",
         "patchSetId": 7
@@ -95,6 +143,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bbcfda3f_77045e48",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2730,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-03-28T18:23:35Z",
+      "side": 1,
+      "message": "This seems like a duplication since we refer to getRawY(int) in the description, but can add it if you think it\u0027s useful.",
+      "parentUuid": "7b2c2625_5b67a905",
+      "range": {
+        "startLine": 2730,
+        "startChar": 7,
+        "endLine": 2730,
+        "endChar": 19
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f80cc014_0374f67f",
         "filename": "core/java/android/view/MotionEvent.java",
         "patchSetId": 7
@@ -106,6 +178,30 @@
       "writtenOn": "2022-03-28T16:29:53Z",
       "side": 1,
       "message": "what happens if we do decide to combine multiple screens in the future into one \"logical\" display? do we actually want to commit to this behaviour? the concept of \"screen\" is vague - in a side-by-side foldable device example (microsoft surface duo), how many \"screens\" do we have?",
+      "range": {
+        "startLine": 2750,
+        "startChar": 19,
+        "endLine": 2752,
+        "endChar": 55
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b744f791_c2b685be",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2752,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-03-28T18:23:35Z",
+      "side": 1,
+      "message": "This is actually meant to address the Surface Duo, which has two, separate hardware screens. I think screen is the best choice we\u0027ve got to talk about hardware screens/displays, but I know the term is used loosely. However, \"display\" is ambiguous too. Also, changed \"devices\" to \"scenarios\" to address external, attached screens/displays.",
+      "parentUuid": "f80cc014_0374f67f",
       "range": {
         "startLine": 2750,
         "startChar": 19,
