@@ -142,6 +142,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4da836bb_92ff01b3",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2272,
+      "author": {
+        "id": 1840972
+      },
+      "writtenOn": "2022-03-28T11:16:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "695a93ab_eb8cf823",
+      "range": {
+        "startLine": 2272,
+        "startChar": 13,
+        "endLine": 2272,
+        "endChar": 20
+      },
+      "revId": "18b4d8bbe2b5a2ae478e9e3a0c1082f5e99477bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7bcc4de3_a8b4b2aa",
