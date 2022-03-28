@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "91d280b6_a953fa76",
+        "filename": "core/java/android/content/res/Configuration.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 767,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-03-28T20:52:53Z",
+      "side": 1,
+      "message": "Changed to {@code screenWidthDp}. But I don\u0027t want to link to the field we\u0027re describing.",
+      "parentUuid": "6dec54a4_05769eed",
+      "range": {
+        "startLine": 767,
+        "startChar": 45,
+        "endLine": 767,
+        "endChar": 71
+      },
+      "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4854df51_198efe04",
@@ -65,6 +89,54 @@
         "startChar": 64,
         "endLine": 769,
         "endChar": 43
+      },
+      "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3da4200_f5550b3a",
+        "filename": "core/java/android/content/res/Configuration.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 769,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-03-28T20:52:53Z",
+      "side": 1,
+      "message": "But this is a key point about screenHeightDp. The measurement is limited by the screen decorations. And doesn\u0027t that include the status bar? But what about screenWidthDp? Are there any screen decorations that affect the width? I tested a navigation rail, but screenWidthDp ignores it and gives the full display width. Should we remove the mention of screen decorations from screenWidthDp?",
+      "parentUuid": "ee7d28a3_71929a55",
+      "range": {
+        "startLine": 768,
+        "startChar": 64,
+        "endLine": 769,
+        "endChar": 43
+      },
+      "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b1d52d2_628b9d2e",
+        "filename": "core/java/android/content/res/Configuration.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 769,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-03-28T20:52:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4854df51_198efe04",
+      "range": {
+        "startLine": 769,
+        "startChar": 48,
+        "endLine": 769,
+        "endChar": 75
       },
       "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
