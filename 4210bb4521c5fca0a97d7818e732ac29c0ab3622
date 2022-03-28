@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6dec54a4_05769eed",
+        "filename": "core/java/android/content/res/Configuration.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 767,
+      "author": {
+        "id": 1381453
+      },
+      "writtenOn": "2022-03-28T15:14:43Z",
+      "side": 1,
+      "message": "Why not just {@code screenWidthDp} or even {@link #screenWidthDp}?",
+      "range": {
+        "startLine": 767,
+        "startChar": 45,
+        "endLine": 767,
+        "endChar": 71
+      },
+      "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4854df51_198efe04",
+        "filename": "core/java/android/content/res/Configuration.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 769,
+      "author": {
+        "id": 1381453
+      },
+      "writtenOn": "2022-03-28T15:14:43Z",
+      "side": 1,
+      "message": "Maybe use {@link WindowMetrics#getBounds} here?",
+      "range": {
+        "startLine": 769,
+        "startChar": 48,
+        "endLine": 769,
+        "endChar": 75
+      },
+      "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee7d28a3_71929a55",
+        "filename": "core/java/android/content/res/Configuration.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 769,
+      "author": {
+        "id": 1381453
+      },
+      "writtenOn": "2022-03-28T15:14:43Z",
+      "side": 1,
+      "message": "Not sure if we should provide such detailed implementation to developers.\nIn fact, we don\u0027t exclude all system decorations. Just navigation bar and cutout areas.",
+      "range": {
+        "startLine": 768,
+        "startChar": 64,
+        "endLine": 769,
+        "endChar": 43
+      },
+      "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
