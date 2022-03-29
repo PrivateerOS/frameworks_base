@@ -270,12 +270,12 @@ Dvr::~Dvr() {
     mDvrObj = NULL;
 }
 
-jint Dvr::close() {
+Result Dvr::close() {
     Result r = mDvrSp->close();
     if (r == Result::SUCCESS) {
         EventFlag::deleteEventFlag(&mDvrMQEventFlag);
     }
-    return (jint) r;
+    return r;
 }
 
 sp<IDvr> Dvr::getIDvr() {
@@ -698,12 +698,12 @@ Filter::~Filter() {
     EventFlag::deleteEventFlag(&mFilterMQEventFlag);
 }
 
-int Filter::close() {
+Result Filter::close() {
     Result r = mFilterSp->close();
     if (r == Result::SUCCESS) {
         EventFlag::deleteEventFlag(&mFilterMQEventFlag);
     }
-    return (int)r;
+    return r;
 }
 
 sp<IFilter> Filter::getIFilter() {
@@ -3109,12 +3109,16 @@ static jint android_media_tv_Tuner_read_filter_fmq(
 }
 
 static jint android_media_tv_Tuner_close_filter(JNIEnv *env, jobject filter) {
-    sp<IFilter> iFilterSp = getFilter(env, filter)->getIFilter();
-    if (iFilterSp == NULL) {
+    sp<Filter> filterSp = getFilter(env, filter);
+    if (filterSp == NULL) {
         ALOGD("Failed to close filter: filter not found");
         return (jint) Result::NOT_INITIALIZED;
     }
-    Result r = iFilterSp->close();
+    Result r = filterSp->close();
+    if (r == Result::SUCCESS) {
+        filterSp->decStrong(filter);
+        ALOGD("filterSp sp:%d", filterSp.get()->getStrongCount());
+    }
     return (jint) r;
 }
 
@@ -3399,7 +3403,11 @@ static jint android_media_tv_Tuner_close_dvr(JNIEnv* env, jobject dvr) {
         ALOGD("Failed to close dvr: dvr not found");
         return (jint) Result::NOT_INITIALIZED;
     }
-    return dvrSp->close();
+    Result r = dvrSp->close();
+    if (r == Result::SUCCESS) {
+        dvrSp->decStrong(dvr);
+    }
+    return (jint) r;
 }
 
 static sp<Lnb> getLnb(JNIEnv *env, jobject lnb) {
