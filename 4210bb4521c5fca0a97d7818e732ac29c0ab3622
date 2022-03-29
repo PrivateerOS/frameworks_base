@@ -164,6 +164,30 @@
       },
       "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37316efa_be34f705",
+        "filename": "core/java/android/content/res/Configuration.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 769,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-03-29T14:01:16Z",
+      "side": 1,
+      "message": "I test by checking the following in different configurations:\n\nConfiguration config \u003d getResources().getConfiguration();\nLog.i(\"tag\", \"screenWidthDp: \" + config.screenWidthDp + \" screenHeightDp: \" + config.screenHeightDp);\n\nWindowMetrics wm \u003d windowManager.getCurrentWindowMetrics();\nLog.i(\"tag\", \"WindowMetrics: \" + wm.getBounds());\n\nAlso, see the mention of screen decorations here: https://developer.android.com/guide/topics/resources/providing-resources#ScreenWidthQualifier.",
+      "parentUuid": "6a18dd0a_c1c957b4",
+      "range": {
+        "startLine": 768,
+        "startChar": 64,
+        "endLine": 769,
+        "endChar": 43
+      },
+      "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
