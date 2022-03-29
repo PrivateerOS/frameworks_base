@@ -136,7 +136,7 @@ struct MediaEvent : public RefBase {
 struct Filter : public RefBase {
     Filter(sp<IFilter> sp, jobject obj);
     ~Filter();
-    int close();
+    jint close();
     sp<IFilter> getIFilter();
     sp<IFilter> mFilterSp;
     std::unique_ptr<MQ> mFilterMQ;
