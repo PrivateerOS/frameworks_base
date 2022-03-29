@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3981263a_7a8735e8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1938050
+      },
+      "writtenOn": "2022-03-29T19:56:57Z",
+      "side": 1,
+      "message": "Nit: Is this vocabulary correct for what I modified/added?",
+      "range": {
+        "startLine": 7,
+        "startChar": 6,
+        "endLine": 7,
+        "endChar": 19
+      },
+      "revId": "420bd3c28aa1ca8e9a2d4652c76ca8f04c8e881c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
