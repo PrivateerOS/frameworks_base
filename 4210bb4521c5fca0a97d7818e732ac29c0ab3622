@@ -188,6 +188,30 @@
       },
       "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9599f455_48d9f5d4",
+        "filename": "core/java/android/content/res/Configuration.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 769,
+      "author": {
+        "id": 1381453
+      },
+      "writtenOn": "2022-03-30T03:16:13Z",
+      "side": 1,
+      "message": "Thanks for your explanation!\nIIRC, nav bar height could affect width if it is in 3-button mode.\nMy concern is that I am not sure if the term \"screen decorations\" is a new concept for developers.\nI think it\u0027s OK to mention screen decorations here.\nDo we have other materials about screen decorations for references?",
+      "parentUuid": "37316efa_be34f705",
+      "range": {
+        "startLine": 768,
+        "startChar": 64,
+        "endLine": 769,
+        "endChar": 43
+      },
+      "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
