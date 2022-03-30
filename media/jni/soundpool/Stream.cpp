@@ -246,6 +246,7 @@ Stream* Stream::playPairStream(std::vector<std::any>& garbage) {
             std::lock_guard lock(mLock);
             LOG_ALWAYS_FATAL_IF(mState != IDLE, "State: %d must be IDLE", mState);
             // TODO: do we want a specific set() here?
+            garbage.emplace_back(std::move(pairStream->mAudioTrack));  // delete outside lock.
             pairStream->mAudioTrack = mAudioTrack;
             pairStream->mSoundID = mSoundID; // optimization to reuse AudioTrack.
             pairStream->mToggle = mToggle;
