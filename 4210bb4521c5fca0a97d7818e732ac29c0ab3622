@@ -212,6 +212,30 @@
       },
       "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ea63ede_a416bfc5",
+        "filename": "core/java/android/content/res/Configuration.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 769,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-03-30T14:50:13Z",
+      "side": 1,
+      "message": "A search on DAC turned up numerous mentions of screen decorations, including:\n- [View](https://developer.android.com/reference/android/view/View)\n- [Window](https://developer.android.com/reference/android/view/Window#FEATURE_ACTION_BAR_OVERLAY)\n- [Display](https://developer.android.com/reference/android/view/Display)\n- [WindowManager.LayoutParams](https://developer.android.com/reference/android/view/WindowManager.LayoutParams)\n- [\u003csupports-screens\u003e](https://developer.android.com/guide/topics/manifest/supports-screens-element)\n\nI didn\u0027t find an explicit definition, but `smallestWidth` and available width and height in [App resources overview](https://developer.android.com/guide/topics/resources/providing-resources) describe it pretty well. Most mentions include a parenthetic phrase like \"(such as the status bar)\".",
+      "parentUuid": "9599f455_48d9f5d4",
+      "range": {
+        "startLine": 768,
+        "startChar": 64,
+        "endLine": 769,
+        "endChar": 43
+      },
+      "revId": "4210bb4521c5fca0a97d7818e732ac29c0ab3622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
