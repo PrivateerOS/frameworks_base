@@ -22,6 +22,30 @@
       },
       "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d73988b3_b4943cf4",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2739,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-03-31T15:49:14Z",
+      "side": 1,
+      "message": "In my testing, the second app in the split is always on the right in RTL or LTR. We could go back to \"secondary\" instead of \"right-hand\", but I think we need to stay with the landscape split, since we\u0027re talking about the x-coordinate.",
+      "parentUuid": "469a0071_e5ef8bbc",
+      "range": {
+        "startLine": 2737,
+        "startChar": 49,
+        "endLine": 2739,
+        "endChar": 32
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
