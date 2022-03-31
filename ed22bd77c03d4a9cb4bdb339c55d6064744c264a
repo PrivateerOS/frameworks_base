@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "59d8fbe5_1d1a901e",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2733,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-03-31T17:00:54Z",
+      "side": 1,
+      "message": "I\u0027ve introduced \"global\" and \"local\" to differentiate between the coordinate spaces of getRawX/getRawY and getX/getY. We could eliminate both terms and just rely on the explanations of what the coordinate spaces encompass. I use \"device screen\" to try to be clear that we\u0027re talking about the hardware screen, not a window or app presentation. But we could remove this also. Would like to hear opinions on the above.",
+      "parentUuid": "d4105093_af3fe32c",
+      "range": {
+        "startLine": 2730,
+        "startChar": 0,
+        "endLine": 2733,
+        "endChar": 61
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "469a0071_e5ef8bbc",
         "filename": "core/java/android/view/MotionEvent.java",
         "patchSetId": 9
