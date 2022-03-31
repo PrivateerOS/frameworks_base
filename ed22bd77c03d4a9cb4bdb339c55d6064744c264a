@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d4105093_af3fe32c",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2733,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2022-03-31T16:18:15Z",
+      "side": 1,
+      "message": "I\u0027m not sure if we should introduce another term \"global\" here, since we\u0027re also using \"screen\". This could make it harder to precisely define a \"global\" coordinate space in the future if we need to (i.e. one that spans across screens).\n\nWhat about something like:\n  Returns the X coordinate of the pointer identified by {@code pointerIndex} for this motion event in the coordinate space of the screen. The screen\u0027s coordinate space is not affected by system decorations or the windowing mode of the system.\n  \n(I would also avoid using \"device screen\", which is also vague.)\n\nSimilarly, we could remove the term \"global\" from the rest of the descriptions.",
+      "range": {
+        "startLine": 2730,
+        "startChar": 0,
+        "endLine": 2733,
+        "endChar": 61
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "469a0071_e5ef8bbc",
         "filename": "core/java/android/view/MotionEvent.java",
         "patchSetId": 9
@@ -37,6 +60,30 @@
       "writtenOn": "2022-03-31T15:49:14Z",
       "side": 1,
       "message": "In my testing, the second app in the split is always on the right in RTL or LTR. We could go back to \"secondary\" instead of \"right-hand\", but I think we need to stay with the landscape split, since we\u0027re talking about the x-coordinate.",
+      "parentUuid": "469a0071_e5ef8bbc",
+      "range": {
+        "startLine": 2737,
+        "startChar": 49,
+        "endLine": 2739,
+        "endChar": 32
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e7ecf6c_1fa42cb3",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2739,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2022-03-31T16:18:15Z",
+      "side": 1,
+      "message": "The screen\u0027s coordinate space is not dependent on RTL, so this would be correct. Maybe keeping this left/right split example would clarify that?",
       "parentUuid": "469a0071_e5ef8bbc",
       "range": {
         "startLine": 2737,
