@@ -515,6 +515,9 @@ public final class StrictMode {
                 if (targetSdk >= Build.VERSION_CODES.O) {
                     detectUnbufferedIo();
                 }
+                if (targetSdk >= Build.VERSION_CODES.TIRAMISU) {
+                    detectExplicitGc();
+                }
                 return this;
             }
 
@@ -596,25 +599,15 @@ public final class StrictMode {
 
             /**
              * Detect explicit GC requests, i.e. calls to Runtime.gc().
-             *
-             * @hide
              */
-            @TestApi
             public @NonNull Builder detectExplicitGc() {
-                // TODO(b/3400644): Un-hide this for next API update
-                // TODO(b/3400644): Un-hide ExplicitGcViolation for next API update
-                // TODO(b/3400644): Make DETECT_EXPLICIT_GC a @TestApi for next API update
-                // TODO(b/3400644): Call this from detectAll in next API update
                 return enable(DETECT_THREAD_EXPLICIT_GC);
             }
 
             /**
              * Disable detection of explicit GC requests, i.e. calls to Runtime.gc().
-             *
-             * @hide
              */
             public @NonNull Builder permitExplicitGc() {
-                // TODO(b/3400644): Un-hide this for next API update
                 return disable(DETECT_THREAD_EXPLICIT_GC);
             }
 
