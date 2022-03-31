@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "469a0071_e5ef8bbc",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2739,
+      "author": {
+        "id": 1840972
+      },
+      "writtenOn": "2022-03-31T15:41:07Z",
+      "side": 1,
+      "message": "Is this right for RTL? Maybe more flexible to use the top and bottom split, like in the other change?",
+      "range": {
+        "startLine": 2737,
+        "startChar": 49,
+        "endLine": 2739,
+        "endChar": 32
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
