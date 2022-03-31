@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8853cc1c_825c295f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2022-03-31T13:03:37Z",
+      "side": 1,
+      "message": "Does not work on T, builder constructor using other AudioAttributes is now also copying other attributes source member.",
+      "revId": "40de1c892f7da4e50dc9240a61592eacc04092b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
