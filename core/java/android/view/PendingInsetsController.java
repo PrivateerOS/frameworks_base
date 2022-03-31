@@ -19,6 +19,7 @@ package android.view;
 import android.annotation.NonNull;
 import android.annotation.Nullable;
 import android.os.CancellationSignal;
+import android.util.Log;
 import android.view.WindowInsets.Type.InsetsType;
 import android.view.animation.Interpolator;
 
@@ -47,6 +48,9 @@ public class PendingInsetsController implements WindowInsetsController {
 
     @Override
     public void show(int types) {
+        if (InsetsController.DEBUG_IME && (types & WindowInsets.Type.ime()) != 0) {
+            Log.d(InsetsController.TAG, "pending show(" + types + ")");
+        }
         if (mReplayedInsetsController != null) {
             mReplayedInsetsController.show(types);
         } else {

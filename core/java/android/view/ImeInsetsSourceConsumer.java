@@ -26,6 +26,7 @@ import android.annotation.Nullable;
 import android.inputmethodservice.InputMethodService;
 import android.os.IBinder;
 import android.os.Trace;
+import android.util.Log;
 import android.util.proto.ProtoOutputStream;
 import android.view.SurfaceControl.Transaction;
 import android.view.inputmethod.InputMethodManager;
@@ -96,6 +97,9 @@ public final class ImeInsetsSourceConsumer extends InsetsSourceConsumer {
         // this code here means that we now got control, so we can start the animation immediately.
         // If client window is trying to control IME and IME is already visible, it is immediate.
         if (fromIme || mState.getSource(getType()).isVisible() && getControl() != null) {
+            if (InsetsController.DEBUG_IME && !fromIme) {
+                Log.d(InsetsController.TAG, "IME already visible, skipping requestImeShow");
+            }
             return ShowResult.SHOW_IMMEDIATELY;
         }
 

@@ -199,7 +199,7 @@ public class InsetsController implements WindowInsetsController, InsetsAnimation
         }
     }
 
-    private static final String TAG = "InsetsController";
+    static final String TAG = "InsetsController";
     private static final int ANIMATION_DURATION_MOVE_IN_MS = 275;
     private static final int ANIMATION_DURATION_MOVE_OUT_MS = 340;
     private static final int ANIMATION_DURATION_FADE_IN_MS = 500;
@@ -245,6 +245,7 @@ public class InsetsController implements WindowInsetsController, InsetsAnimation
     private static final int FLOATING_IME_BOTTOM_INSET_DP = -80;
 
     static final boolean DEBUG = false;
+    static final boolean DEBUG_IME = true;
     static final boolean WARN = false;
 
     /**
@@ -911,7 +912,8 @@ public class InsetsController implements WindowInsetsController, InsetsAnimation
 
     @VisibleForTesting
     public void show(@InsetsType int types, boolean fromIme) {
-        if ((types & ime()) != 0) {
+        final boolean logForIme = DEBUG_IME && (types & ime()) != 0;
+        if (logForIme) {
             Log.d(TAG, "show(ime(), fromIme=" + fromIme + ")");
         }
         if (fromIme) {
@@ -953,13 +955,15 @@ public class InsetsController implements WindowInsetsController, InsetsAnimation
                     || animationType == ANIMATION_TYPE_SHOW) {
                 // no-op: already shown or animating in (because window visibility is
                 // applied before starting animation).
-                if (DEBUG) Log.d(TAG, String.format(
+                if (DEBUG || logForIme) Log.d(TAG, String.format(
                         "show ignored for type: %d animType: %d requestedVisible: %s",
                         consumer.getType(), animationType, consumer.isRequestedVisible()));
                 continue;
             }
             if (fromIme && animationType == ANIMATION_TYPE_USER) {
-                // App is already controlling the IME, don't cancel it.
+                if (DEBUG || logForIme) Log.d(TAG, String.format(
+                        "show ignored for type: %d; app is already controlling the IME",
+                        consumer.getType()));
                 continue;
             }
             typesReady |= InsetsState.toPublicType(consumer.getType());
@@ -975,6 +979,9 @@ public class InsetsController implements WindowInsetsController, InsetsAnimation
 
     @VisibleForTesting
     public void hide(@InsetsType int types, boolean fromIme) {
+        if ((types & ime()) != 0) {
+            Log.d(TAG, "hide(ime(), fromIme=" + fromIme + ")");
+        }
         if (fromIme) {
             ImeTracing.getInstance().triggerClientDump("InsetsController#hide",
                     mHost.getInputMethodManager(), null /* icProto */);
@@ -1034,6 +1041,7 @@ public class InsetsController implements WindowInsetsController, InsetsAnimation
             @AnimationType int animationType,
             @LayoutInsetsDuringAnimation int layoutInsetsDuringAnimation,
             boolean useInsetsAnimationThread) {
+        final boolean logForIme = DEBUG_IME && (types & ime()) != 0;
         if ((types & mTypesBeingCancelled) != 0) {
             throw new IllegalStateException("Cannot start a new insets animation of "
                     + Type.toString(types)
@@ -1056,7 +1064,7 @@ public class InsetsController implements WindowInsetsController, InsetsAnimation
             // nothing to animate.
             listener.onCancelled(null);
             updateRequestedVisibilities();
-            if (DEBUG) Log.d(TAG, "no types to animate in controlAnimationUnchecked");
+            if (DEBUG || logForIme) Log.d(TAG, "no types to animate in controlAnimationUnchecked");
             return;
         }
         cancelExistingControllers(types);
@@ -1081,7 +1089,7 @@ public class InsetsController implements WindowInsetsController, InsetsAnimation
                     useInsetsAnimationThread);
             mPendingImeControlRequest = request;
             mHandler.postDelayed(mPendingControlTimeout, PENDING_CONTROL_TIMEOUT_MS);
-            if (DEBUG) Log.d(TAG, "Ime not ready. Create pending request");
+            if (logForIme) Log.d(TAG, "IME not ready. Create pending request");
             if (cancellationSignal != null) {
                 cancellationSignal.setOnCancelListener(() -> {
                     if (mPendingImeControlRequest == request) {
@@ -1097,12 +1105,13 @@ public class InsetsController implements WindowInsetsController, InsetsAnimation
         }
 
         if (typesReady == 0) {
-            if (DEBUG) Log.d(TAG, "No types ready. onCancelled()");
+            if (DEBUG || logForIme) Log.d(TAG, "No types ready. onCancelled()");
             listener.onCancelled(null);
             updateRequestedVisibilities();
             return;
         }
 
+        if (logForIme) Log.d(TAG, "Starting animation for types " + typesReady);
 
         final InsetsAnimationControlRunner runner = useInsetsAnimationThread
                 ? new InsetsAnimationThreadControlRunner(controls,
@@ -1160,10 +1169,10 @@ public class InsetsController implements WindowInsetsController, InsetsAnimation
                         break;
                     case ShowResult.IME_SHOW_DELAYED:
                         imeReady = false;
-                        if (DEBUG) Log.d(TAG, "requestShow IME_SHOW_DELAYED");
+                        if (DEBUG_IME) Log.d(TAG, "requestShow IME_SHOW_DELAYED");
                         break;
                     case ShowResult.IME_SHOW_FAILED:
-                        if (WARN) Log.w(TAG, "requestShow IME_SHOW_FAILED. fromIme: "
+                        if (DEBUG_IME) Log.w(TAG, "requestShow IME_SHOW_FAILED. fromIme: "
                                 + fromIme);
                         // IME cannot be shown (since it didn't have focus), proceed
                         // with animation of other types.
@@ -1257,7 +1266,7 @@ public class InsetsController implements WindowInsetsController, InsetsAnimation
             mPendingImeControlRequest.listener.onCancelled(null);
             mPendingImeControlRequest = null;
             mHandler.removeCallbacks(mPendingControlTimeout);
-            if (DEBUG) Log.d(TAG, "abortPendingImeControlRequest");
+            if (DEBUG_IME) Log.d(TAG, "abortPendingImeControlRequest");
         }
     }
 

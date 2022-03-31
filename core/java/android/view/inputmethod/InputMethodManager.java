@@ -2158,6 +2158,8 @@ public final class InputMethodManager {
         synchronized (mH) {
             final View servedView = getServedViewLocked();
             if (servedView == null || servedView.getWindowToken() != windowToken) {
+                Log.w(TAG, "requestImeShow: requested window=" + windowToken
+                        + " isn't matching servedView=" + servedView);
                 return false;
             }
             showSoftInput(servedView, 0 /* flags */, null /* resultReceiver */,
