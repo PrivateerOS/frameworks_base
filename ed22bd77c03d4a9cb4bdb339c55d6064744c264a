@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "56ea49c4_c429cd63",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2733,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2022-04-01T19:15:33Z",
+      "side": 1,
+      "message": "\"local\" seems appropriate to me, since it would be context-dependent, depending on where the event was obtained from.\n\nI\u0027m still leaning towards not introducing \"global\" to differentiate it from \"local\", since we have already chosen to use \"screen\" to refer to the hardware display. When I was internally formalizing these coordinate spaces recently (go/input-rotation), it was quite tricky to communicate with others precisely since there was no standard and precise terminology. I guess I\u0027m just concerned about throwing another term into the mix (especially into the API) when we already chose to refer to the hardware \"screen\".\n\nMy concern with \"the device screen\" was that it implied a singular screen, but since we have the \"multiple-screen scenarios\" paragraph, I think this makes sense.\n\nWDYT?",
+      "parentUuid": "59d8fbe5_1d1a901e",
+      "range": {
+        "startLine": 2730,
+        "startChar": 0,
+        "endLine": 2733,
+        "endChar": 61
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "469a0071_e5ef8bbc",
         "filename": "core/java/android/view/MotionEvent.java",
         "patchSetId": 9
