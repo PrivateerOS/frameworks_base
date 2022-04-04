@@ -122,6 +122,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c8d2aa19_1335fe74",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2733,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-04-04T13:52:05Z",
+      "side": 1,
+      "message": "I think global and local provide useful distinctions that are relative and can change. For example, in getGlobalVisibleRect the local coordinate space is the view, but the global coordinate space is the window in multi-window mode and the screen in full screen mode. I also think that names like getGlobalVisibleRect force us to make the distinction in the docs.",
+      "parentUuid": "1078b471_7c5949be",
+      "range": {
+        "startLine": 2730,
+        "startChar": 0,
+        "endLine": 2733,
+        "endChar": 61
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "469a0071_e5ef8bbc",
         "filename": "core/java/android/view/MotionEvent.java",
         "patchSetId": 9
