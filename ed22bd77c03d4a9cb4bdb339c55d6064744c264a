@@ -146,6 +146,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "60a44bd2_199897ea",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2733,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2022-04-04T16:18:14Z",
+      "side": 1,
+      "message": "So I guess that mean the global/local is context-dependent. But \"local\" here is the same as view\u0027s local, and \"global\" is not the same as view\u0027s global?\n\nIt looks like in `getGlobalVisibleRect()`, \"global\" means window space, whereas here, it always means screen space. Doesn\u0027t that make things more confusing and inconsistent?",
+      "parentUuid": "c8d2aa19_1335fe74",
+      "range": {
+        "startLine": 2730,
+        "startChar": 0,
+        "endLine": 2733,
+        "endChar": 61
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "469a0071_e5ef8bbc",
         "filename": "core/java/android/view/MotionEvent.java",
         "patchSetId": 9
