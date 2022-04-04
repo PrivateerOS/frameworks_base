@@ -98,6 +98,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1078b471_7c5949be",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2733,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2022-04-04T12:57:54Z",
+      "side": 1,
+      "message": "I see, yeah I guess it\u0027s unfortunate that the terminology in the APIs are not consistent (e.g. we also have `View#getLocationOnScreen`).\n\nAre we going to be using screen space and global space interchangeably now in the docs and APIs?",
+      "parentUuid": "98c902cc_dd9d4c8b",
+      "range": {
+        "startLine": 2730,
+        "startChar": 0,
+        "endLine": 2733,
+        "endChar": 61
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "469a0071_e5ef8bbc",
         "filename": "core/java/android/view/MotionEvent.java",
         "patchSetId": 9
