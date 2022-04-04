@@ -170,6 +170,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "631f3ede_66d8cd9e",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2733,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-04-04T18:41:17Z",
+      "side": 1,
+      "message": "I believe we have a history of two coordinate spaces: one for the view, and one for the environment in which the view exists. I think an abstraction like \"global\" can be useful in cases like getGlobalVisibleRect (especially considering the name) where the environment changes depending on display mode. But if you think \"global\" and \"local\" cause confusion, we could eliminate them where they aren\u0027t needed, such as in MotionEvent, where we can just describe the coordinate space. Opinions?",
+      "parentUuid": "60a44bd2_199897ea",
+      "range": {
+        "startLine": 2730,
+        "startChar": 0,
+        "endLine": 2733,
+        "endChar": 61
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "469a0071_e5ef8bbc",
         "filename": "core/java/android/view/MotionEvent.java",
         "patchSetId": 9
