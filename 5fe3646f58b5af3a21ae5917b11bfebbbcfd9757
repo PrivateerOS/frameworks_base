@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e88e5455_a3cf9402",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-04-05T03:41:23Z",
+      "side": 1,
+      "message": "I did some testing with a dual-screen emulator (just figured out how to span screens), and it appears that when apps span both screens, the \"global\" coordinate space is the entire display area, including both screens. So, I\u0027ve revised getRawX and getRawY accordingly. Please also take a look at getGlobalVisibleRect in [CL 2024783](https://android-review.googlesource.com/c/platform/frameworks/base/+/2024783). If you think these changes are appropriate, we will also have to revisit CLs [2030783](https://android-review.googlesource.com/c/platform/frameworks/base/+/2030783) and [17524196](https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/17524196). Thanks, Prabir, for prompting this research.",
+      "revId": "5fe3646f58b5af3a21ae5917b11bfebbbcfd9757",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
