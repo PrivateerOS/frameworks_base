@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "411382c2_505d05b5",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2425,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-04-06T16:40:29Z",
+      "side": 1,
+      "message": "Good point. Changed to \"referenced by\" as in the return statements.",
+      "parentUuid": "2b1f036b_b642baff",
+      "range": {
+        "startLine": 2425,
+        "startChar": 47,
+        "endLine": 2425,
+        "endChar": 60
+      },
+      "revId": "5fe3646f58b5af3a21ae5917b11bfebbbcfd9757",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "cb393cbc_5b327243",
