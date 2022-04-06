@@ -50,6 +50,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "dfc4b08f_bc7cdb3a",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2429,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-04-06T01:06:49Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "973aa2a1_edb37170",
+      "range": {
+        "startLine": 2427,
+        "startChar": 74,
+        "endLine": 2429,
+        "endChar": 25
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "001efdfb_f3075a01",
         "filename": "core/java/android/view/MotionEvent.java",
         "patchSetId": 7
@@ -118,6 +142,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5911b05e_b61c9332",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2442,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-04-06T01:06:49Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "9cde9170_1a94c617",
+      "range": {
+        "startLine": 2442,
+        "startChar": 7,
+        "endLine": 2442,
+        "endChar": 25
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7b2c2625_5b67a905",
@@ -165,6 +213,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "edd0f54e_0447015c",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2730,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-04-06T01:06:49Z",
+      "side": 1,
+      "message": "It is duplicative, but i thought that was the current practice. Will leave it up to your discretion.",
+      "parentUuid": "bbcfda3f_77045e48",
+      "range": {
+        "startLine": 2730,
+        "startChar": 7,
+        "endLine": 2730,
+        "endChar": 19
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f80cc014_0374f67f",
@@ -202,6 +274,30 @@
       "side": 1,
       "message": "This is actually meant to address the Surface Duo, which has two, separate hardware screens. I think screen is the best choice we\u0027ve got to talk about hardware screens/displays, but I know the term is used loosely. However, \"display\" is ambiguous too. Also, changed \"devices\" to \"scenarios\" to address external, attached screens/displays.",
       "parentUuid": "f80cc014_0374f67f",
+      "range": {
+        "startLine": 2750,
+        "startChar": 19,
+        "endLine": 2752,
+        "endChar": 55
+      },
+      "revId": "2f89780017d3b12d68a9118f5d09b1ed7c76c14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d76ccb0e_5d28cb50",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2752,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-04-06T01:06:49Z",
+      "side": 1,
+      "message": "I\u0027m not convinced that \u0027screen\u0027 is the right word, but it does seem that we use both \u0027display\u0027 and \u0027screen\u0027 in MotionEvent.java docs currently, so I don\u0027t have a strong preference here.",
+      "parentUuid": "b744f791_c2b685be",
       "range": {
         "startLine": 2750,
         "startChar": 19,

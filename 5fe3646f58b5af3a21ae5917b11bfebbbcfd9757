@@ -16,6 +16,52 @@
       "message": "I did some testing with a dual-screen emulator (just figured out how to span screens), and it appears that when apps span both screens, the \"global\" coordinate space is the entire display area, including both screens. So, I\u0027ve revised getRawX and getRawY accordingly. Please also take a look at getGlobalVisibleRect in [CL 2024783](https://android-review.googlesource.com/c/platform/frameworks/base/+/2024783). If you think these changes are appropriate, we will also have to revisit CLs [2030783](https://android-review.googlesource.com/c/platform/frameworks/base/+/2030783) and [17524196](https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/17524196). Thanks, Prabir, for prompting this research.",
       "revId": "5fe3646f58b5af3a21ae5917b11bfebbbcfd9757",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b1f036b_b642baff",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2425,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-04-06T01:06:49Z",
+      "side": 1,
+      "message": "\"at the index\"?\n\nim concerned that \u0027identified by\u0027 could be confused with the pointer id. Here we are providing pointer index, which may refer to different pointers as the gesture is progressing (you will keep the same pointer ids, though).",
+      "range": {
+        "startLine": 2425,
+        "startChar": 47,
+        "endLine": 2425,
+        "endChar": 60
+      },
+      "revId": "5fe3646f58b5af3a21ae5917b11bfebbbcfd9757",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb393cbc_5b327243",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2430,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-04-06T01:06:49Z",
+      "side": 1,
+      "message": "Why is this important here?\n\nMaybe you can explicitly say \"this is not the same as the pointer id\" if you are trying to prevent confusion? Marking resolved since this is already present in our docs today.",
+      "range": {
+        "startLine": 2429,
+        "startChar": 11,
+        "endLine": 2430,
+        "endChar": 50
+      },
+      "revId": "5fe3646f58b5af3a21ae5917b11bfebbbcfd9757",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
