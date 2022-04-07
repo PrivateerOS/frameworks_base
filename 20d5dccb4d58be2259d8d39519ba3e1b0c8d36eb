@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e64ef4c_22e8c4dc",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3118,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2022-04-07T22:19:59Z",
+      "side": 1,
+      "message": "This should be remove, and \"env-\u003eSetLongField(filter, gFields.filterContext, 0);\" should be added too to clean up \"gFields.filterContext\".",
+      "range": {
+        "startLine": 3118,
+        "startChar": 4,
+        "endLine": 3118,
+        "endChar": 31
+      },
+      "revId": "20d5dccb4d58be2259d8d39519ba3e1b0c8d36eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09e1b439_fa5409de",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3212,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2022-04-07T22:19:59Z",
+      "side": 1,
+      "message": "Please remove this together",
+      "range": {
+        "startLine": 3212,
+        "startChar": 0,
+        "endLine": 3212,
+        "endChar": 31
+      },
+      "revId": "20d5dccb4d58be2259d8d39519ba3e1b0c8d36eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81ce09a8_72e71ddb",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3267,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2022-04-07T22:19:59Z",
+      "side": 1,
+      "message": "Please also refine this code",
+      "range": {
+        "startLine": 3265,
+        "startChar": 4,
+        "endLine": 3267,
+        "endChar": 5
+      },
+      "revId": "20d5dccb4d58be2259d8d39519ba3e1b0c8d36eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a15834e9_b035e7d6",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3409,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2022-04-07T22:19:59Z",
+      "side": 1,
+      "message": "Please refer my above comments, this should be refined.",
+      "range": {
+        "startLine": 3407,
+        "startChar": 0,
+        "endLine": 3409,
+        "endChar": 5
+      },
+      "revId": "20d5dccb4d58be2259d8d39519ba3e1b0c8d36eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dcf5a86f_b4dc8c56",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3450,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2022-04-07T22:19:59Z",
+      "side": 1,
+      "message": "Please refine this code together",
+      "range": {
+        "startLine": 3447,
+        "startChar": 0,
+        "endLine": 3450,
+        "endChar": 5
+      },
+      "revId": "20d5dccb4d58be2259d8d39519ba3e1b0c8d36eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
