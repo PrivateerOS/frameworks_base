@@ -120,6 +120,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "68a38fbb_28d4cba4",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3118,
+      "author": {
+        "id": 1889050
+      },
+      "writtenOn": "2022-04-08T05:41:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "84742d49_481b03cd",
+      "range": {
+        "startLine": 3118,
+        "startChar": 4,
+        "endLine": 3118,
+        "endChar": 31
+      },
+      "revId": "20d5dccb4d58be2259d8d39519ba3e1b0c8d36eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "09e1b439_fa5409de",
@@ -133,6 +157,30 @@
       "writtenOn": "2022-04-07T22:19:59Z",
       "side": 1,
       "message": "Please remove this together",
+      "range": {
+        "startLine": 3212,
+        "startChar": 0,
+        "endLine": 3212,
+        "endChar": 31
+      },
+      "revId": "20d5dccb4d58be2259d8d39519ba3e1b0c8d36eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d35eb5b4_1dd55911",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3212,
+      "author": {
+        "id": 1889050
+      },
+      "writtenOn": "2022-04-08T05:41:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09e1b439_fa5409de",
       "range": {
         "startLine": 3212,
         "startChar": 0,
@@ -166,6 +214,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9277242_2431ba3c",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3267,
+      "author": {
+        "id": 1889050
+      },
+      "writtenOn": "2022-04-08T05:41:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "81ce09a8_72e71ddb",
+      "range": {
+        "startLine": 3265,
+        "startChar": 4,
+        "endLine": 3267,
+        "endChar": 5
+      },
+      "revId": "20d5dccb4d58be2259d8d39519ba3e1b0c8d36eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a15834e9_b035e7d6",
@@ -189,6 +261,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b8a891b_b4ed109c",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3409,
+      "author": {
+        "id": 1889050
+      },
+      "writtenOn": "2022-04-08T05:41:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a15834e9_b035e7d6",
+      "range": {
+        "startLine": 3407,
+        "startChar": 0,
+        "endLine": 3409,
+        "endChar": 5
+      },
+      "revId": "20d5dccb4d58be2259d8d39519ba3e1b0c8d36eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dcf5a86f_b4dc8c56",
@@ -202,6 +298,30 @@
       "writtenOn": "2022-04-07T22:19:59Z",
       "side": 1,
       "message": "Please refine this code together",
+      "range": {
+        "startLine": 3447,
+        "startChar": 0,
+        "endLine": 3450,
+        "endChar": 5
+      },
+      "revId": "20d5dccb4d58be2259d8d39519ba3e1b0c8d36eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bc26303_11a147b3",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3450,
+      "author": {
+        "id": 1889050
+      },
+      "writtenOn": "2022-04-08T05:41:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dcf5a86f_b4dc8c56",
       "range": {
         "startLine": 3447,
         "startChar": 0,
