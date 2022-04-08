@@ -98,6 +98,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "84742d49_481b03cd",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3118,
+      "author": {
+        "id": 1608690
+      },
+      "writtenOn": "2022-04-08T04:46:48Z",
+      "side": 1,
+      "message": "Yes, like it. But please remove that ALOGD log.",
+      "parentUuid": "82feb4c9_f492fb5f",
+      "range": {
+        "startLine": 3118,
+        "startChar": 4,
+        "endLine": 3118,
+        "endChar": 31
+      },
+      "revId": "20d5dccb4d58be2259d8d39519ba3e1b0c8d36eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "09e1b439_fa5409de",
         "filename": "media/jni/android_media_tv_Tuner.cpp",
         "patchSetId": 1
