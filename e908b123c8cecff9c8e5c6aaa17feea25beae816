@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2f656be_0045ef20",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1675538
+      },
+      "writtenOn": "2022-04-18T10:44:05Z",
+      "side": 1,
+      "message": "Hi Ciba, \n\nCould you elaborate more details of this patch?\nWhat is the additional payment feature?\nWhat is the user impact if no this patch?",
+      "revId": "e908b123c8cecff9c8e5c6aaa17feea25beae816",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
