@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c92d077_e2682e80",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1330244
+      },
+      "writtenOn": "2022-04-19T09:40:33Z",
+      "side": 1,
+      "message": "nit: OWNERS file syntax check shall already be covered by TH presubmit test, thus \"NA\" or \"TH\" might be fine enough.\nIf you do want to verify that manually, the test shall be \"build/make/tools/checkowners.py -c -v OWNERS\"",
+      "revId": "cc27a75af6b0278cd70f7e2c4d6d815a6710a1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
