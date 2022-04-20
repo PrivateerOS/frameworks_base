@@ -56,6 +56,30 @@
       },
       "revId": "f8ee4049b6f5145c6aa488049869746886ae3126",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23cf80db_d1feb305",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 2752,
+      "author": {
+        "id": 1903265
+      },
+      "writtenOn": "2022-04-20T15:35:07Z",
+      "side": 1,
+      "message": "Prabir, I verified this on a dual-screen emulator but not on a real device.",
+      "parentUuid": "cf08c978_b691e54d",
+      "range": {
+        "startLine": 2748,
+        "startChar": 40,
+        "endLine": 2752,
+        "endChar": 45
+      },
+      "revId": "f8ee4049b6f5145c6aa488049869746886ae3126",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
