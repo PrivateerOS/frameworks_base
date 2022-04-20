@@ -80,6 +80,30 @@
       },
       "revId": "f8ee4049b6f5145c6aa488049869746886ae3126",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "373a68c8_742242cc",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 2752,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2022-04-20T17:38:11Z",
+      "side": 1,
+      "message": "It seems like for the Surface Duo case, they might be fusing the two touchscreens from the two halves into one input device, which this text aligns with.",
+      "parentUuid": "23cf80db_d1feb305",
+      "range": {
+        "startLine": 2748,
+        "startChar": 40,
+        "endLine": 2752,
+        "endChar": 45
+      },
+      "revId": "f8ee4049b6f5145c6aa488049869746886ae3126",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
