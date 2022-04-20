@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5f6c8a1_f33db41b",
+        "filename": "core/java/com/android/internal/usb/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2022-04-20T15:16:23Z",
+      "side": 1,
+      "message": "Instead of referencing individual people here, can you write this file in terms of an \"include\" of another relevant USB area?\n\nFor example, frameworks/base/services/usb/OWNERS looks like it contains these people and a general group of folks responsible for maintaining USB.\n\nThere are examples here on how you can write the \"include\" rules:\n\nhttps://cs.android.com/android/platform/superproject/+/master:frameworks/base/OWNERS.md?q\u003downers.md\n\nI think this would be the ideal rule:\n\n  include /services/usb/OWNERS",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 6
+      },
+      "revId": "9bfee5369a1902366f80c5c600dc9c6c9a98ab6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
