@@ -33,6 +33,29 @@
       "message": "Hello, reviewers. Any chance of getting this CL completed before Thursday, 4/21, when Stage 4 of TM branching begins?",
       "revId": "f8ee4049b6f5145c6aa488049869746886ae3126",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf08c978_b691e54d",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 2752,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2022-04-20T14:47:44Z",
+      "side": 1,
+      "message": "Hey Jon, I just wanted to check that you\u0027ve verified this on a real device, since I\u0027m not sure how this is handled in the code.\n\nIs this the behavior we see on a device like Surface Duo when it an app spans across both hardware displays?",
+      "range": {
+        "startLine": 2748,
+        "startChar": 40,
+        "endLine": 2752,
+        "endChar": 45
+      },
+      "revId": "f8ee4049b6f5145c6aa488049869746886ae3126",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

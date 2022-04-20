@@ -216,6 +216,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa79817b_4f9eb1a7",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2733,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2022-04-20T14:47:44Z",
+      "side": 1,
+      "message": "Yeah the current wording seems good to me. Thanks for the changes!",
+      "parentUuid": "90f278f0_d5fb4fa2",
+      "range": {
+        "startLine": 2730,
+        "startChar": 0,
+        "endLine": 2733,
+        "endChar": 61
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "469a0071_e5ef8bbc",
@@ -277,6 +301,30 @@
       "side": 1,
       "message": "The screen\u0027s coordinate space is not dependent on RTL, so this would be correct. Maybe keeping this left/right split example would clarify that?",
       "parentUuid": "469a0071_e5ef8bbc",
+      "range": {
+        "startLine": 2737,
+        "startChar": 49,
+        "endLine": 2739,
+        "endChar": 32
+      },
+      "revId": "ed22bd77c03d4a9cb4bdb339c55d6064744c264a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7886e4e2_1c564cba",
+        "filename": "core/java/android/view/MotionEvent.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2739,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2022-04-20T14:47:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "9e7ecf6c_1fa42cb3",
       "range": {
         "startLine": 2737,
         "startChar": 49,
