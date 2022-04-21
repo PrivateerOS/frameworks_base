@@ -22,6 +22,30 @@
       },
       "revId": "9bfee5369a1902366f80c5c600dc9c6c9a98ab6a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf4241fa_5ec3cdd4",
+        "filename": "core/java/com/android/internal/usb/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1373349
+      },
+      "writtenOn": "2022-04-21T00:34:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b5f6c8a1_f33db41b",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 6
+      },
+      "revId": "9bfee5369a1902366f80c5c600dc9c6c9a98ab6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
