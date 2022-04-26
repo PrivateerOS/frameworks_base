@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1080139_abf213cc",
+        "filename": "libs/hwui/apex/RobolectricNativeRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2022-04-26T18:21:02Z",
+      "side": 1,
+      "message": "nit: can this be added to frameworks/base/core/jni/RobolectricNativeRuntime.cpp since it is not strictly graphics related.",
+      "revId": "3dd43e63b6d6c157de2266b564de10d59e50eaef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
