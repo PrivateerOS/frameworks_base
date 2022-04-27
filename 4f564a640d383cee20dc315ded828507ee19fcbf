@@ -66,6 +66,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "af9dc885_0b399b49",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3479,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-27T21:35:16Z",
+      "side": 1,
+      "message": "This is likely only correct for a VpnManager application; we\u0027ll have to consider the VpnService use case too, and not overwrite the application\u0027s preferences.",
+      "range": {
+        "startLine": 3479,
+        "startChar": 20,
+        "endLine": 3479,
+        "endChar": 42
+      },
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "73e01c64_6cfed426",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 1
