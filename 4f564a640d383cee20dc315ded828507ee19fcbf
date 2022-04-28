@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "84b8bb57_381aa8b5",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 585,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-28T08:02:49Z",
+      "side": 1,
+      "message": "We do not do so currently. Remove the comment.",
+      "parentUuid": "9bba822d_d03e556e",
+      "range": {
+        "startLine": 585,
+        "startChar": 37,
+        "endLine": 585,
+        "endChar": 53
+      },
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "21595f11_e99813bb",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-04-27T21:32:23Z",
       "side": 1,
       "message": "Can we use the full 100char width?",
+      "range": {
+        "startLine": 586,
+        "startChar": 7,
+        "endLine": 586,
+        "endChar": 76
+      },
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cdb332b2_58905b3a",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-28T08:02:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "21595f11_e99813bb",
       "range": {
         "startLine": 586,
         "startChar": 7,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "eedbca42_4c3bba4b",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 590,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-28T08:02:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd009f7d_5b92e022",
+      "range": {
+        "startLine": 590,
+        "startChar": 0,
+        "endLine": 590,
+        "endChar": 6
+      },
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5780fc89_15e8d6b6",
@@ -87,6 +159,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8a116a2_68c2e11c",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-28T08:02:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5780fc89_15e8d6b6",
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fc66182e_cd798c5d",
@@ -100,6 +190,30 @@
       "writtenOn": "2022-04-28T04:05:26Z",
       "side": 1,
       "message": "AIUI this means that this method will silently fail if called for a user that is not yet started. Is that a good idea? It seems unfriendly to callers of this method. Could/should we return an error or throw an exception like IllegalStateException?",
+      "range": {
+        "startLine": 893,
+        "startChar": 16,
+        "endLine": 893,
+        "endChar": 20
+      },
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "960a42bf_cdd33363",
+        "filename": "services/core/java/com/android/server/VpnManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 893,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-28T08:02:49Z",
+      "side": 1,
+      "message": "Updated to throw an exception.",
+      "parentUuid": "fc66182e_cd798c5d",
       "range": {
         "startLine": 893,
         "startChar": 16,
@@ -135,6 +249,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a4627f04_65bd5fd3",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3477,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-28T08:02:49Z",
+      "side": 1,
+      "message": "I miss this one. I think that is different mechanism. I tend to think this check is still needed even caller has NETWORK_SETTING permission.",
+      "parentUuid": "d8297fe0_4e7e24d3",
+      "range": {
+        "startLine": 3477,
+        "startChar": 0,
+        "endLine": 3477,
+        "endChar": 68
+      },
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "af9dc885_0b399b49",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 1
@@ -146,6 +284,30 @@
       "writtenOn": "2022-04-27T21:35:16Z",
       "side": 1,
       "message": "This is likely only correct for a VpnManager application; we\u0027ll have to consider the VpnService use case too, and not overwrite the application\u0027s preferences.",
+      "range": {
+        "startLine": 3479,
+        "startChar": 20,
+        "endLine": 3479,
+        "endChar": 42
+      },
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a760cb4e_f5a7ef67",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3479,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-28T08:02:49Z",
+      "side": 1,
+      "message": "updated.\n\nI did not touch allowed list since the current logic will prioritize allowed list. It looks to me we do not need to remove it from allowed list since only one of the lists should be set from the API in VpnService.",
+      "parentUuid": "af9dc885_0b399b49",
       "range": {
         "startLine": 3479,
         "startChar": 20,
@@ -179,6 +341,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4f61e47_f5164c8a",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3481,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-28T08:02:49Z",
+      "side": 1,
+      "message": "It\u0027s tested in NetworkCapabilitiesTest and ConnectivityServiceTest.",
+      "parentUuid": "05cac52a_52819fe2",
+      "range": {
+        "startLine": 3481,
+        "startChar": 21,
+        "endLine": 3481,
+        "endChar": 28
+      },
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "73e01c64_6cfed426",
@@ -192,6 +378,54 @@
       "writtenOn": "2022-04-27T21:32:23Z",
       "side": 1,
       "message": "Is this ever correct? They\u0027ll probably be added to the disallowed applications, but if set by some other entity, this may be a combination of the two.",
+      "range": {
+        "startLine": 3499,
+        "startChar": 19,
+        "endLine": 3499,
+        "endChar": 50
+      },
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66feb565_d1eb5ace",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3499,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-28T08:02:49Z",
+      "side": 1,
+      "message": "update it to get from keystore.",
+      "parentUuid": "73e01c64_6cfed426",
+      "range": {
+        "startLine": 3499,
+        "startChar": 19,
+        "endLine": 3499,
+        "endChar": 50
+      },
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "534252f0_e2553994",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3499,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-28T08:02:49Z",
+      "side": 1,
+      "message": "updated",
+      "parentUuid": "73e01c64_6cfed426",
       "range": {
         "startLine": 3499,
         "startChar": 19,
