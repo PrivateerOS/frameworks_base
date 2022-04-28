@@ -66,6 +66,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d8297fe0_4e7e24d3",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3477,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-28T02:06:40Z",
+      "side": 1,
+      "message": "Can we add a comment that this requires NETWORK_SETTINGS permission, and thus not checking enforceNotRestrictedUser() is acceptable?",
+      "range": {
+        "startLine": 3477,
+        "startChar": 0,
+        "endLine": 3477,
+        "endChar": 68
+      },
+      "revId": "4f564a640d383cee20dc315ded828507ee19fcbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "af9dc885_0b399b49",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 1
