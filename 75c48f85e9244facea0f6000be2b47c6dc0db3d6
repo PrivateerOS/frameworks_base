@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b91cd32_007f45c4",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1337,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-29T09:03:02Z",
+      "side": 1,
+      "message": "updated",
+      "parentUuid": "455db7ef_5d203689",
+      "range": {
+        "startLine": 1336,
+        "startChar": 0,
+        "endLine": 1337,
+        "endChar": 84
+      },
+      "revId": "75c48f85e9244facea0f6000be2b47c6dc0db3d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f2098a1f_efa35e40",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-04-29T05:26:07Z",
       "side": 1,
       "message": "I wonder if we can do this without rolling our own data storage format:\n\n```\nPersistableBundle bundle \u003d PersistableBundleUtils.fromList(excludedApps, PersistableBundleUtils.STRING_SERIALIZER);\nbyte[] data \u003d PersistableBundleUtils.toByteArray(bundle);\n```",
+      "range": {
+        "startLine": 3487,
+        "startChar": 0,
+        "endLine": 3498,
+        "endChar": 9
+      },
+      "revId": "75c48f85e9244facea0f6000be2b47c6dc0db3d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99712454_89c82e1a",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3498,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-29T09:03:02Z",
+      "side": 1,
+      "message": "Current PersistableBundleUtils cannot support such usage.\nfromList should and only be used pair-wisely with toList\n\nSimilar to toByteArray/fromByteArray. The format for the key is different. It cannot parse like this.\n\nIf we would like to use it, the design is needed to be refactored, so I keep current implementation.",
+      "parentUuid": "f2098a1f_efa35e40",
       "range": {
         "startLine": 3487,
         "startChar": 0,
@@ -107,6 +155,30 @@
       "writtenOn": "2022-04-29T05:26:07Z",
       "side": 1,
       "message": "Then here it\u0027d be:\n\n```\nPersistableBundle bundle \u003d PersistableBundleUtils.fromByteArray(bytes);\nList\u003cString\u003e list \u003d PersistableBundleUtils.toList(excludedApps, PersistableBundleUtils.STRING_DESERIALIZER);\n```",
+      "range": {
+        "startLine": 3565,
+        "startChar": 0,
+        "endLine": 3576,
+        "endChar": 9
+      },
+      "revId": "75c48f85e9244facea0f6000be2b47c6dc0db3d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b90fc035_e4a57a55",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3576,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-29T09:03:02Z",
+      "side": 1,
+      "message": "ditto as above",
+      "parentUuid": "25dafb7b_c5abf285",
       "range": {
         "startLine": 3565,
         "startChar": 0,

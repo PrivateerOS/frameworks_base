@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4f124c6_0f05e6a2",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 601,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-29T09:03:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bcd8a277_2359ca30",
+      "range": {
+        "startLine": 601,
+        "startChar": 44,
+        "endLine": 601,
+        "endChar": 46
+      },
+      "revId": "16375446cc2f2dfda100f84907f00e28370ea548",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0fa514da_43150209",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "400c61b4_45cae4d9",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-29T09:03:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0fa514da_43150209",
+      "range": {
+        "startLine": 604,
+        "startChar": 7,
+        "endLine": 606,
+        "endChar": 28
+      },
+      "revId": "16375446cc2f2dfda100f84907f00e28370ea548",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "696ae37d_152f96a6",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-04-29T05:26:07Z",
       "side": 1,
       "message": "no provisioned VPN profile?",
+      "range": {
+        "startLine": 3546,
+        "startChar": 18,
+        "endLine": 3546,
+        "endChar": 37
+      },
+      "revId": "16375446cc2f2dfda100f84907f00e28370ea548",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "90a96afc_92cd2a07",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3546,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-04-29T09:03:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "696ae37d_152f96a6",
       "range": {
         "startLine": 3546,
         "startChar": 18,
