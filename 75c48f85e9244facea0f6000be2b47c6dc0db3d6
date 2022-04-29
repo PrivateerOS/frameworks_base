@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "455db7ef_5d203689",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1337,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-29T05:26:07Z",
+      "side": 1,
+      "message": "Ok, got a chance to think through this, and added to [the design](https://docs.google.com/document/d/1oNhpjGazy33RtGY5fTzSPfnEWj4kf2b1kDxc0RofmDk/edit?resourcekey\u003d0-mQXNT2TGQrs-axnj_YuAqQ#bookmark\u003did.k9c93ac9iy49). \n\nOverall, I think it\u0027s probably better to scope this as narrowly as possible to make sure we don\u0027t break apps that are already in the field.\n\nSo let\u0027s only use this for VpnManager VPNs (basically IKEv2/IPsec ones)",
+      "range": {
+        "startLine": 1336,
+        "startChar": 0,
+        "endLine": 1337,
+        "endChar": 84
+      },
+      "revId": "75c48f85e9244facea0f6000be2b47c6dc0db3d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2098a1f_efa35e40",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3498,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-29T05:26:07Z",
+      "side": 1,
+      "message": "I wonder if we can do this without rolling our own data storage format:\n\n```\nPersistableBundle bundle \u003d PersistableBundleUtils.fromList(excludedApps, PersistableBundleUtils.STRING_SERIALIZER);\nbyte[] data \u003d PersistableBundleUtils.toByteArray(bundle);\n```",
+      "range": {
+        "startLine": 3487,
+        "startChar": 0,
+        "endLine": 3498,
+        "endChar": 9
+      },
+      "revId": "75c48f85e9244facea0f6000be2b47c6dc0db3d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44f7f493_8de9aa96",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3503,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-29T05:26:07Z",
+      "side": 1,
+      "message": "Let\u0027s use an internal credential in Vpn.java; this doesn\u0027t need to be exposed past this file, since Settings won\u0027t be reading it.",
+      "range": {
+        "startLine": 3503,
+        "startChar": 37,
+        "endLine": 3503,
+        "endChar": 65
+      },
+      "revId": "75c48f85e9244facea0f6000be2b47c6dc0db3d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25dafb7b_c5abf285",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3576,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-29T05:26:07Z",
+      "side": 1,
+      "message": "Then here it\u0027d be:\n\n```\nPersistableBundle bundle \u003d PersistableBundleUtils.fromByteArray(bytes);\nList\u003cString\u003e list \u003d PersistableBundleUtils.toList(excludedApps, PersistableBundleUtils.STRING_DESERIALIZER);\n```",
+      "range": {
+        "startLine": 3565,
+        "startChar": 0,
+        "endLine": 3576,
+        "endChar": 9
+      },
+      "revId": "75c48f85e9244facea0f6000be2b47c6dc0db3d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
