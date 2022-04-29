@@ -70,6 +70,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a210e5cb_c92c80ec",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3503,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-29T05:32:52Z",
+      "side": 1,
+      "message": "Oh, already done. old patchset.",
+      "parentUuid": "44f7f493_8de9aa96",
+      "range": {
+        "startLine": 3503,
+        "startChar": 37,
+        "endLine": 3503,
+        "endChar": 65
+      },
+      "revId": "75c48f85e9244facea0f6000be2b47c6dc0db3d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "25dafb7b_c5abf285",
