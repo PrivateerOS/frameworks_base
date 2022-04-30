@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3be334c0_b199870c",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-30T01:02:16Z",
+      "side": 1,
+      "message": "Do we need some form of hook here? perhaps listening to ACTION_PACKAGE_ADDED and ACTION_PACKAGE_REMOVED?",
+      "range": {
+        "startLine": 601,
+        "startChar": 80,
+        "endLine": 602,
+        "endChar": 45
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37c65e9c_408f2d36",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3505,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-30T01:02:16Z",
+      "side": 1,
+      "message": "Doesn\u0027t actually need to be profile-guarded; they don\u0027t particularly have a dependency on each other.",
+      "range": {
+        "startLine": 3505,
+        "startChar": 12,
+        "endLine": 3505,
+        "endChar": 34
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16fa62c1_d3599de4",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3506,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-30T01:02:16Z",
+      "side": 1,
+      "message": "This should be parallel to the key in getProfileNameForPackage() on l.3243; we should key on package name, and user id as well, to make sure applications can\u0027t both set an identical \"profile.key\" and then overwrite a different app\u0027s list.\n\nApologies for any confusion; the design doc was somewhat ambiguous, meaning the key that is inserted into keystore, as opposed to the profile\u0027s key field (which isn\u0027t really used).",
+      "range": {
+        "startLine": 3506,
+        "startChar": 41,
+        "endLine": 3506,
+        "endChar": 71
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee7fe2df_908fb570",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3550,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-30T01:02:16Z",
+      "side": 1,
+      "message": "Ditto doesn\u0027t actually have to be profile guarded",
+      "range": {
+        "startLine": 3546,
+        "startChar": 0,
+        "endLine": 3550,
+        "endChar": 13
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

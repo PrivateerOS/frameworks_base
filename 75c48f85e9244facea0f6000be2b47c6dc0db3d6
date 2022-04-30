@@ -97,6 +97,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "776a6b8a_0815f426",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3498,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-30T01:02:16Z",
+      "side": 1,
+      "message": "As in, we can use the PersistableBundleUtils class to get from a `List\u003cString\u003e` to a `byte[]`, without having to have yet another custom data format.\n\nWe don\u0027t need to use PersistableBundleUtils for the actual storage, it\u0027d continue being the `VpnProfileStore.put(...)` call you have below:\n\n```\n        final PersistableBundle bundle \u003d PersistableBundleUtils.fromList(\n                excludedApps, PersistableBundleUtils.STRING_SERIALIZER);\n        final byte[] data \u003d PersistableBundleUtils.toByteArray(bundle);\n\n        final long oldId \u003d Binder.clearCallingIdentity();\n        try {\n            final VpnProfile profile \u003d getVpnProfilePrivileged(packageName);\n            if (profile !\u003d null) {\n                getVpnProfileStore().put(getAppExclusionListKeyForPackage(packageName), data);\n            }\n        } finally {\n            Binder.restoreCallingIdentity(oldId);\n        }\n```",
+      "parentUuid": "99712454_89c82e1a",
+      "range": {
+        "startLine": 3487,
+        "startChar": 0,
+        "endLine": 3498,
+        "endChar": 9
+      },
+      "revId": "75c48f85e9244facea0f6000be2b47c6dc0db3d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "44f7f493_8de9aa96",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 5
