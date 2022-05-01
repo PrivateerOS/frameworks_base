@@ -16,6 +16,24 @@
       "message": "Hi Ciba, \n\nCould you elaborate more details of this patch?\nWhat is the additional payment feature?\nWhat is the user impact if no this patch?",
       "revId": "e908b123c8cecff9c8e5c6aaa17feea25beae816",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30308c1c_10d0c618",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1896969
+      },
+      "writtenOn": "2022-05-01T09:22:00Z",
+      "side": 1,
+      "message": "This gerrit is used to extend ApduServiceInfo , which is required in this class in NXP NFC code\n59 public class NfcApduServiceInfo extends ApduServiceInfo implements Parcelable {\n\nThis class is required for card emulation feature, where watch acts as NFC card. Its used to make payments at NFC Readers.\n\nIf we don’t have this change, then cardemulation will not work.",
+      "parentUuid": "c2f656be_0045ef20",
+      "revId": "e908b123c8cecff9c8e5c6aaa17feea25beae816",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
