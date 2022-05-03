@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b150b444_a5d0e998",
+        "filename": "core/java/android/net/VpnManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-05-03T06:26:00Z",
+      "side": 1,
+      "message": "will add it in another patch",
+      "parentUuid": "3be334c0_b199870c",
+      "range": {
+        "startLine": 601,
+        "startChar": 80,
+        "endLine": 602,
+        "endChar": 45
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "37c65e9c_408f2d36",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 9
@@ -37,6 +61,30 @@
       "writtenOn": "2022-04-30T01:02:16Z",
       "side": 1,
       "message": "Doesn\u0027t actually need to be profile-guarded; they don\u0027t particularly have a dependency on each other.",
+      "range": {
+        "startLine": 3505,
+        "startChar": 12,
+        "endLine": 3505,
+        "endChar": 34
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df601e9f_a10380fc",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3505,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-05-03T06:26:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37c65e9c_408f2d36",
       "range": {
         "startLine": 3505,
         "startChar": 12,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "15826f33_774dcbcf",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3506,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-05-03T06:26:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16fa62c1_d3599de4",
+      "range": {
+        "startLine": 3506,
+        "startChar": 41,
+        "endLine": 3506,
+        "endChar": 71
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "50a87a47_fdc85e99",
@@ -93,6 +165,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d507b5b_9bfc6285",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3523,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-05-03T06:26:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "50a87a47_fdc85e99",
+      "range": {
+        "startLine": 3523,
+        "startChar": 8,
+        "endLine": 3523,
+        "endChar": 68
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ad9d102_7eb63049",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3523,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-05-03T06:26:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "50a87a47_fdc85e99",
+      "range": {
+        "startLine": 3523,
+        "startChar": 8,
+        "endLine": 3523,
+        "endChar": 68
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ee7fe2df_908fb570",
@@ -106,6 +226,54 @@
       "writtenOn": "2022-04-30T01:02:16Z",
       "side": 1,
       "message": "Ditto doesn\u0027t actually have to be profile guarded",
+      "range": {
+        "startLine": 3546,
+        "startChar": 0,
+        "endLine": 3550,
+        "endChar": 13
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e526b86d_0f537b7e",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3550,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-05-03T06:26:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee7fe2df_908fb570",
+      "range": {
+        "startLine": 3546,
+        "startChar": 0,
+        "endLine": 3550,
+        "endChar": 13
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "851519c6_f5eb5c6e",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3550,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-05-03T06:26:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee7fe2df_908fb570",
       "range": {
         "startLine": 3546,
         "startChar": 0,
