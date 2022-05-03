@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "632e4d9b_9cbc445b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1098333
+      },
+      "writtenOn": "2022-05-03T22:28:54Z",
+      "side": 1,
+      "message": "The Android Graphics GPU team has no OWNERS of this file that\u0027s been authored/modified by the team.  This makes it difficult to land CLs in a timely manner.  This will help with that.",
+      "revId": "cf9df36902cd4240875f93d78325af0550aa3444",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
