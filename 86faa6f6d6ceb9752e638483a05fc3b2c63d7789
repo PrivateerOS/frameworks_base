@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e83b2083_ccbbef0e",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 3529,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-03T23:46:36Z",
+      "side": 1,
+      "message": "Since we already grab the lock, can we \"just\" check the mVpnRunner?\n\nThe issue with checking profiles is that an app could technically use both VPN Profiles, and VpnService, and this would apply that to VpnService, overwriting any allowedApplications or excludedApplications, which would then break the VpnService APIs.",
+      "range": {
+        "startLine": 3529,
+        "startChar": 15,
+        "endLine": 3529,
+        "endChar": 32
+      },
+      "revId": "86faa6f6d6ceb9752e638483a05fc3b2c63d7789",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
