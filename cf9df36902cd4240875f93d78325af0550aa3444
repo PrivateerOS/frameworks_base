@@ -16,6 +16,23 @@
       "message": "The Android Graphics GPU team has no OWNERS of this file that\u0027s been authored/modified by the team.  This makes it difficult to land CLs in a timely manner.  This will help with that.",
       "revId": "cf9df36902cd4240875f93d78325af0550aa3444",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95537340_64e190bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1098333
+      },
+      "writtenOn": "2022-05-03T22:37:45Z",
+      "side": 1,
+      "message": "Jeff, I see that no graphics team members are OWNERS of the \"core/jni/android_os_GraphicsEnvironment.cpp\" file that we author/modify.  Cody, Peiyong, and I understand it as well as anyone, and are the only authors who still work in the Android graphics team.  Is this change okay with you?",
+      "revId": "cf9df36902cd4240875f93d78325af0550aa3444",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
