@@ -72,6 +72,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "50a87a47_fdc85e99",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3523,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-03T01:15:43Z",
+      "side": 1,
+      "message": "This probably needs to check that this is a platform VPN before updating network capabilities.",
+      "range": {
+        "startLine": 3523,
+        "startChar": 8,
+        "endLine": 3523,
+        "endChar": 68
+      },
+      "revId": "4a7788ff5cd185a44b15168bb7d5f61b4aef5613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ee7fe2df_908fb570",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 9
