@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e1e7c6f_6afad551",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 3525,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-04T02:00:42Z",
+      "side": 1,
+      "message": "This probably shouldn\u0027t apply to LegacyVpnRunner, right? so maybe mVpnRunner instanceof Ikev2VpnRunner?",
+      "range": {
+        "startLine": 3525,
+        "startChar": 27,
+        "endLine": 3525,
+        "endChar": 34
+      },
+      "revId": "4b64eddc28748bf8b163747b19b7d3cab54c2852",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88cf66a8_a2722b74",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 3531,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-04T02:00:42Z",
+      "side": 1,
+      "message": "Do we need to also update mConfig? Just so if anyone calls agentConnect() again, it\u0027ll be correct?",
+      "range": {
+        "startLine": 3531,
+        "startChar": 0,
+        "endLine": 3531,
+        "endChar": 13
+      },
+      "revId": "4b64eddc28748bf8b163747b19b7d3cab54c2852",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
