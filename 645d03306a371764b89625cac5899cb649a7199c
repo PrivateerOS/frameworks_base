@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30a904b9_7229417c",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 3493,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-04T01:19:58Z",
+      "side": 1,
+      "message": "Could we return a boolean as to the success of the overall call here? Just to make sure the appropriate upper-layer teams have the right information to show the user that something failed?",
+      "range": {
+        "startLine": 3493,
+        "startChar": 12,
+        "endLine": 3493,
+        "endChar": 18
+      },
+      "revId": "645d03306a371764b89625cac5899cb649a7199c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
