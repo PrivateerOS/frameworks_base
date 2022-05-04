@@ -57,6 +57,30 @@
       },
       "revId": "e908b123c8cecff9c8e5c6aaa17feea25beae816",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8d45765_58df8969",
+        "filename": "core/java/android/nfc/cardemulation/ApduServiceInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1896969
+      },
+      "writtenOn": "2022-05-04T08:31:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "55cb1b8b_13d19931",
+      "range": {
+        "startLine": 2,
+        "startChar": 1,
+        "endLine": 6,
+        "endChar": 2
+      },
+      "revId": "e908b123c8cecff9c8e5c6aaa17feea25beae816",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
