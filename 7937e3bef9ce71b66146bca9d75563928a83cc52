@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1d7df5e_d1db61c6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-06T05:37:07Z",
+      "side": 1,
+      "message": "Suggest adding a bit more detail about the behavior.\n\nEg, what kind of retry timer is it? Constant? Roughly exponential? Increasing infinitely?",
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75d289a9_265edcde",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-06T05:37:07Z",
+      "side": 1,
+      "message": "As a rule of thumb, this should always have a suffix of what units this is in.\n\nAlso, this isn\u0027t retry timers per-se, it\u0027s more of retry delay or retry timeout. Timer is the thing that will use this, but this just sets how long the timer is.",
+      "range": {
+        "startLine": 192,
+        "startChar": 32,
+        "endLine": 192,
+        "endChar": 56
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61d653ce_a5fa8c8d",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2728,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-06T05:37:07Z",
+      "side": 1,
+      "message": "We should also probably reset the counter if we\u0027ve made a successful connection",
+      "range": {
+        "startLine": 2728,
+        "startChar": 0,
+        "endLine": 2728,
+        "endChar": 9
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23deee8c_faf54479",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2892,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-06T05:37:07Z",
+      "side": 1,
+      "message": "Suggest adding a javadoc; we should probably document at least that this must be called on the mExecutor thread.\n\nAlso, when is network expected to be null? vs mActiveNetwork?",
+      "range": {
+        "startLine": 2892,
+        "startChar": 8,
+        "endLine": 2892,
+        "endChar": 15
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17127f64_f6912e3c",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2899,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-06T05:37:07Z",
+      "side": 1,
+      "message": "Suggest moving this to after the mobike handing block",
+      "range": {
+        "startLine": 2899,
+        "startChar": 0,
+        "endLine": 2899,
+        "endChar": 80
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7ae032f_86486385",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3085,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-06T05:37:07Z",
+      "side": 1,
+      "message": "Nullability?",
+      "range": {
+        "startLine": 3085,
+        "startChar": 70,
+        "endLine": 3085,
+        "endChar": 77
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "814e0e63_86f34f90",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3198,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-06T05:37:07Z",
+      "side": 1,
+      "message": "Oh, this kills the system server if it hits this line. Let\u0027s make this a Slog, or a Log.e",
+      "range": {
+        "startLine": 3198,
+        "startChar": 20,
+        "endLine": 3198,
+        "endChar": 23
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
