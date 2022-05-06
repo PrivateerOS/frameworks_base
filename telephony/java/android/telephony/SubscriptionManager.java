@@ -3948,6 +3948,11 @@ public class SubscriptionManager {
         }
         try {
             ISub iSub = TelephonyManager.getSubscriptionService();
+            boolean isSlotIdValid = isValidSlotIndex(getSlotIndex(subscriptionId));
+            logd("getPhoneNumber - isSlotIdValid: " + isSlotIdValid);
+            if (!iisSlotIdValid) {
+                return "";
+            }
             if (iSub != null) {
                 return iSub.getPhoneNumberFromFirstAvailableSource(subscriptionId,
                         mContext.getOpPackageName(), mContext.getAttributionTag());
