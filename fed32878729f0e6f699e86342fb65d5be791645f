@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "badcc887_27e94669",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2022-05-09T16:47:52Z",
+      "side": 1,
+      "message": "Looks to me like this sets the opacity of a layer outside of the boot animation.\nI feel like we shouldn\u0027t touch anything above `control`.\n\nAlec, would you mind taking a look?",
+      "range": {
+        "startLine": 564,
+        "startChar": 24,
+        "endLine": 564,
+        "endChar": 43
+      },
+      "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
