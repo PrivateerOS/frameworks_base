@@ -131,6 +131,8 @@ public class DisplayHashController {
      */
     private boolean mDisplayHashThrottlingEnabled = true;
 
+    private boolean mBound = false;
+
     private interface Command {
         void run(IDisplayHashingService service) throws RemoteException;
     }
@@ -379,7 +381,8 @@ public class DisplayHashController {
                     intent.setComponent(component);
                     final long token = Binder.clearCallingIdentity();
                     try {
-                        mContext.bindService(intent, mServiceConnection, Context.BIND_AUTO_CREATE);
+                        mBound = mContext.bindService(intent, 
+                                                      mServiceConnection, Context.BIND_AUTO_CREATE);
                         if (DEBUG) Slog.v(TAG, "bound");
                     } finally {
                         Binder.restoreCallingIdentity(token);
@@ -551,7 +554,10 @@ public class DisplayHashController {
                 }
                 synchronized (mServiceConnectionLock) {
                     if (mServiceConnection != null) {
-                        mContext.unbindService(mServiceConnection);
+                        if (mBound) {
+                            mBound = false;
+                            mContext.unbindService(mServiceConnection);
+                        }
                         mServiceConnection = null;
                     }
                 }
