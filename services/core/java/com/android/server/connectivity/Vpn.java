@@ -3501,8 +3501,11 @@ public class Vpn {
             Binder.restoreCallingIdentity(token);
         }
 
-        // TODO: if package has CONTROL_VPN, grant the ACTIVATE_PLATFORM_VPN appop.
-        // This mirrors the prepareAndAuthorize that is used by VpnService.
+        // If package has CONTROL_VPN, grant the ACTIVATE_PLATFORM_VPN appop, and return. This
+        // mirrors the prepareAndAuthorize that is used by VpnService.
+        if (mContext.checkCallingOrSelfPermission(CONTROL_VPN) == PERMISSION_GRANTED) {
+            return setPackageAuthorization(packageName, VpnManager.TYPE_VPN_PLATFORM);
+        }
 
         // Return whether the app is already pre-consented
         return isVpnProfilePreConsented(mContext, packageName);
