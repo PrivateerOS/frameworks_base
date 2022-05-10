@@ -22,6 +22,30 @@
       },
       "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b888f210_fafd338c",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2022-05-10T02:13:50Z",
+      "side": 1,
+      "message": "Hello, we find that the in HWC layer of dumpsys SurfaceFlinger when the BootAnimation is running, the actual layer is bbq-wrapper, not BootAnimation. The layer BootAnimation is the parent of the layer bbq-wrapper. In order to change the flag of layer bbq-wrapper, wo need to use control-\u003egetParentingLayer().",
+      "parentUuid": "badcc887_27e94669",
+      "range": {
+        "startLine": 564,
+        "startChar": 24,
+        "endLine": 564,
+        "endChar": 43
+      },
+      "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
