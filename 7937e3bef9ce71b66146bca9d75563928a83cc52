@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c0d6fa7_90c19217",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-05-10T00:50:50Z",
+      "side": 1,
+      "message": "Updated.\nPlease see if the new name is better or not.",
+      "parentUuid": "75d289a9_265edcde",
+      "range": {
+        "startLine": 192,
+        "startChar": 32,
+        "endLine": 192,
+        "endChar": 56
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "61d653ce_a5fa8c8d",
@@ -54,6 +78,30 @@
       "writtenOn": "2022-05-06T05:37:07Z",
       "side": 1,
       "message": "We should also probably reset the counter if we\u0027ve made a successful connection",
+      "range": {
+        "startLine": 2728,
+        "startChar": 0,
+        "endLine": 2728,
+        "endChar": 9
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b9d91aa_1501d4f8",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2728,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-05-10T00:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "61d653ce_a5fa8c8d",
       "range": {
         "startLine": 2728,
         "startChar": 0,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f76ebdf0_2f084a54",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2892,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-05-10T00:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "23deee8c_faf54479",
+      "range": {
+        "startLine": 2892,
+        "startChar": 8,
+        "endLine": 2892,
+        "endChar": 15
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "17127f64_f6912e3c",
@@ -100,6 +172,30 @@
       "writtenOn": "2022-05-06T05:37:07Z",
       "side": 1,
       "message": "Suggest moving this to after the mobike handing block",
+      "range": {
+        "startLine": 2899,
+        "startChar": 0,
+        "endLine": 2899,
+        "endChar": 80
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55040e26_5676af18",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2899,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-05-10T00:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "17127f64_f6912e3c",
       "range": {
         "startLine": 2899,
         "startChar": 0,
@@ -133,6 +229,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0af1d99_f6f9194e",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3085,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-05-10T00:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7ae032f_86486385",
+      "range": {
+        "startLine": 3085,
+        "startChar": 70,
+        "endLine": 3085,
+        "endChar": 77
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "814e0e63_86f34f90",
@@ -146,6 +266,30 @@
       "writtenOn": "2022-05-06T05:37:07Z",
       "side": 1,
       "message": "Oh, this kills the system server if it hits this line. Let\u0027s make this a Slog, or a Log.e",
+      "range": {
+        "startLine": 3198,
+        "startChar": 20,
+        "endLine": 3198,
+        "endChar": 23
+      },
+      "revId": "7937e3bef9ce71b66146bca9d75563928a83cc52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ea02633_0bbf14ee",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3198,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-05-10T00:50:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "814e0e63_86f34f90",
       "range": {
         "startLine": 3198,
         "startChar": 20,
