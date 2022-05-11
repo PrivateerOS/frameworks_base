@@ -46,6 +46,30 @@
       },
       "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d165f5d1_3576f7f9",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2022-05-11T16:52:56Z",
+      "side": 1,
+      "message": "Yeah, I guess that\u0027s kind of my point.\nThe wrapper is not something the boot animation is aware of, and I\u0027m not sure if it should be, because the wrappers are created by SurfaceFlinger.\n\nAccessing the wrapper from here makes the boot animation entangled to implementation details of the layer tree in flinger.",
+      "parentUuid": "b888f210_fafd338c",
+      "range": {
+        "startLine": 564,
+        "startChar": 24,
+        "endLine": 564,
+        "endChar": 43
+      },
+      "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
