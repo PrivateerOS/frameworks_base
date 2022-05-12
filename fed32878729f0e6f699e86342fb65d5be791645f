@@ -129,6 +129,30 @@
       },
       "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3306697e_2a584cd6",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1470474
+      },
+      "writtenOn": "2022-05-12T19:05:24Z",
+      "side": 1,
+      "message": "In createSurface() above can you pass the opaque flag there instead? I think that would propagate the opaque flag correctly.\n\nIs there also a reason why the boot animation would be configured to have transparent pixels?",
+      "parentUuid": "6f7235da_b94ea0eb",
+      "range": {
+        "startLine": 564,
+        "startChar": 24,
+        "endLine": 564,
+        "endChar": 43
+      },
+      "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
