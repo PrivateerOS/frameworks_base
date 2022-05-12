@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7321d899_b17c8d5f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2022-05-12T13:19:43Z",
+      "side": 1,
+      "message": "OBSERVED RESULTS: The bootanimation shows transparent background if bootanimtion image has transparent background.\n\nEXPECTED RESULTS: The bootanimation should not show the transparent background, even the actual boot animation image has transparent backgound.\n\nThe bootanimation.zip and problem video has been uploaded in issue https://partnerissuetracker.corp.google.com/u/1/issues/232378888",
+      "parentUuid": "ff36465b_ec19d2b2",
+      "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "badcc887_27e94669",
@@ -79,6 +97,30 @@
       "side": 1,
       "message": "Yeah, I guess that\u0027s kind of my point.\nThe wrapper is not something the boot animation is aware of, and I\u0027m not sure if it should be, because the wrappers are created by SurfaceFlinger.\n\nAccessing the wrapper from here makes the boot animation entangled to implementation details of the layer tree in flinger.",
       "parentUuid": "b888f210_fafd338c",
+      "range": {
+        "startLine": 564,
+        "startChar": 24,
+        "endLine": 564,
+        "endChar": 43
+      },
+      "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f7235da_b94ea0eb",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2022-05-12T13:19:43Z",
+      "side": 1,
+      "message": "Thanks for review. It\u0027s hard to set the background of bbq-wrapper unless using control-\u003egetParentingLayer().\n\nThe bootanimation.zip and problem video has been uploaded in issue https://partnerissuetracker.corp.google.com/u/1/issues/232378888",
+      "parentUuid": "d165f5d1_3576f7f9",
       "range": {
         "startLine": 564,
         "startChar": 24,
