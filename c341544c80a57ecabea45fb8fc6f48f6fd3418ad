@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "015b4c12_392359a3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470474
+      },
+      "writtenOn": "2022-05-13T19:28:28Z",
+      "side": 1,
+      "message": "Approval on graphics side.\n\nLucas, Shan: any other boot animation concerns?",
+      "revId": "c341544c80a57ecabea45fb8fc6f48f6fd3418ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
