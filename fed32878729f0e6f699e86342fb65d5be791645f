@@ -177,6 +177,30 @@
       },
       "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f9b503b_7660a04e",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2022-05-13T11:35:43Z",
+      "side": 1,
+      "message": "has transparent image -\u003e has transparent background",
+      "parentUuid": "4f6377c0_51b796a5",
+      "range": {
+        "startLine": 564,
+        "startChar": 24,
+        "endLine": 564,
+        "endChar": 43
+      },
+      "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
