@@ -153,6 +153,30 @@
       },
       "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f6377c0_51b796a5",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2022-05-13T09:08:20Z",
+      "side": 1,
+      "message": "Thanks for review, I have added opaque flag in createSurface.\n\nMIUI ROM has a feature which allows user to change the BootAnimtion. In some third-party bootanimatin.zip, the bootanimtion image has transparent image, e.g. the bootanimation.zip in issue https://partnerissuetracker.corp.google.com/u/1/issues/232378888.",
+      "parentUuid": "3306697e_2a584cd6",
+      "range": {
+        "startLine": 564,
+        "startChar": 24,
+        "endLine": 564,
+        "endChar": 43
+      },
+      "revId": "fed32878729f0e6f699e86342fb65d5be791645f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
