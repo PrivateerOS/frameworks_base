@@ -9,11 +9,22 @@ package {
     default_applicable_licenses: ["frameworks_base_license"],
 }
 
+aidl_interface_headers {
+    name: "framework-core-aidl-headers",
+    srcs: [":framework-core-aidl-sources"],
+}
+
+filegroup {
+    name: "framework-core-aidl-sources",
+    srcs: ["**/*.aidl"],
+    visibility: ["//frameworks/base"],
+}
+
 filegroup {
     name: "framework-core-sources",
     srcs: [
         "**/*.java",
-        "**/*.aidl",
+        ":framework-core-aidl-sources",
     ],
     visibility: ["//frameworks/base"],
 }
