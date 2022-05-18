@@ -45,6 +45,29 @@
       },
       "revId": "da82415ccb74308f42097637b2c96a5151c55f9c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a4caf60_c74457a5",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 3286,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-18T06:22:48Z",
+      "side": 1,
+      "message": "Oof, I didn\u0027t realize how many of these we had. Can we have a series of fields that we set, and then call sendEventToVpnManagerApp once? (but please as a separate CL)\n\n```\nString category;\nString errorClass;\nString errorCode;\n\nif (exception.getCause() instanceof ...) {\n    category \u003d CATEGORY_EVENT_NETWORK_ERROR;\n    errorClass \u003d ERROR_CLASS_RECOVERABLE;\n    errorCode \u003d ERROR_CODE_NETWORK_PROTOCOL_TIMEOUT;\n} else if (...) {\n    ...\n}\n\nsendEventToVpnManagerApp(\n    category,\n    errorClass,\n    errorCode,\n    getPackage(), mSessionKey, makeVpnProfileStateLocked(),\n    network,\n    getRedactedNetworkCapabilitiesOfUnderlyingNetwork(\n            mUnderlyingNetworkCapabilities),\n    getRedactedLinkPropertiesOfUnderlyingNetwork(\n            mUnderlyingLinkProperties));\n```",
+      "range": {
+        "startLine": 3286,
+        "startChar": 28,
+        "endLine": 3286,
+        "endChar": 52
+      },
+      "revId": "da82415ccb74308f42097637b2c96a5151c55f9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
