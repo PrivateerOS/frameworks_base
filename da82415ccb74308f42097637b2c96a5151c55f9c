@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a27919e3_38136167",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2957,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-18T06:17:24Z",
+      "side": 1,
+      "message": "Why this logic instead of just passing mActiveNetwork at the time we call startNewIkeSession?",
+      "range": {
+        "startLine": 2957,
+        "startChar": 46,
+        "endLine": 2957,
+        "endChar": 91
+      },
+      "revId": "da82415ccb74308f42097637b2c96a5151c55f9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76a6860d_7530273f",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 3076,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-18T06:17:24Z",
+      "side": 1,
+      "message": "Suggest putting this just above `startNewIkeSession()`; the git diff will be nicer.",
+      "range": {
+        "startLine": 3050,
+        "startChar": 0,
+        "endLine": 3076,
+        "endChar": 9
+      },
+      "revId": "da82415ccb74308f42097637b2c96a5151c55f9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
