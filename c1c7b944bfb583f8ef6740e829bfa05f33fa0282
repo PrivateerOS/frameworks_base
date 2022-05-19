@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68823779_e0e142b3",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-19T01:50:03Z",
+      "side": 1,
+      "message": "Ahh, missed a character: DELAY should be plural:\n\nIKEV2_VPN_RETRY_DELAYS_SEC or IKE_SESSION_RETRY_DELAYS_SEC. I prefer the first, because IKE sessions is less relevant in this file than IKEv2 VPN",
+      "range": {
+        "startLine": 199,
+        "startChar": 24,
+        "endLine": 199,
+        "endChar": 51
+      },
+      "revId": "c1c7b944bfb583f8ef6740e829bfa05f33fa0282",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "255b0cf0_f8efdff7",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2684,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-19T01:50:03Z",
+      "side": 1,
+      "message": "Suggest mRetryCount",
+      "range": {
+        "startLine": 2684,
+        "startChar": 20,
+        "endLine": 2684,
+        "endChar": 31
+      },
+      "revId": "c1c7b944bfb583f8ef6740e829bfa05f33fa0282",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2358e78e_2217cc28",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3062,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-05-19T01:50:03Z",
+      "side": 1,
+      "message": "A javadoc here would be nice:\n\n```\n/**\n * Retrieves the next retry delay\n *\n * \u003cp\u003eIf retries have exceeded the IKEV2_VPN_RETRY_DELAYS_SEC, the last entry in\n * the array will be used as a repeating interval.\n */\n```",
+      "range": {
+        "startLine": 3062,
+        "startChar": 13,
+        "endLine": 3062,
+        "endChar": 30
+      },
+      "revId": "c1c7b944bfb583f8ef6740e829bfa05f33fa0282",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
