@@ -194,6 +194,9 @@ public class Vpn {
 
     private static final String LOCKDOWN_ALLOWLIST_SETTING_NAME =
             Settings.Secure.ALWAYS_ON_VPN_LOCKDOWN_WHITELIST;
+
+    @VisibleForTesting
+    static final long[] IKEV2_VPN_RETRY_DELAYS_SEC = {1L, 2L, 5L, 30L, 60L, 300L, 900L};
     /**
      * Largest profile size allowable for Platform VPNs.
      *
@@ -2678,6 +2681,8 @@ public class Vpn {
         // mMobikeEnabled can only be updated after IKE AUTH is finished.
         private boolean mMobikeEnabled = false;
 
+        private int mRetryCount = 0;
+
         IkeV2VpnRunner(@NonNull Ikev2VpnProfile profile) {
             super(TAG);
             mProfile = profile;
@@ -2754,6 +2759,7 @@ public class Vpn {
                     ikeConfiguration.isIkeExtensionEnabled(
                             IkeSessionConfiguration.EXTENSION_TYPE_MOBIKE);
             onIkeConnectionInfoChanged(token, ikeConfiguration.getIkeSessionConnectionInfo());
+            mRetryCount = 0;
         }
 
         /**
@@ -2952,14 +2958,33 @@ public class Vpn {
 
             cancelHandleNetworkLostTimeout();
 
+            if (!mIsRunning) {
+                Log.d(TAG, "onDefaultNetworkChanged after exit");
+                return; // VPN has been shut down.
+            }
+
+            mActiveNetwork = network;
+            mRetryCount = 0;
+
+            startNewIkeSession(network);
+        }
+
+        /**
+         * Start a new IKE session.
+         *
+         * <p>This method MUST always be called on the mExecutor thread in order to ensure
+         * consistency of the Ikev2VpnRunner fields.
+         *
+         * @param underlyingNetwork {@code null} to use mActiveNetwork to start a new IKE session.
+         *                Otherwise, use the given network to start a new IKE session.
+         */
+        private void startNewIkeSession(@Nullable Network underlyingNetwork) {
+            if (underlyingNetwork == null) {
+                Log.d(TAG, "There is no active network for starting an IKE session");
+                return;
+            }
+
             try {
-                if (!mIsRunning) {
-                    Log.d(TAG, "onDefaultNetworkChanged after exit");
-                    return; // VPN has been shut down.
-                }
-
-                mActiveNetwork = network;
-
                 if (mSession != null && mMobikeEnabled) {
                     // IKE session can schedule a migration event only when IKE AUTH is finished
                     // and mMobikeEnabled is true.
@@ -2968,10 +2993,12 @@ public class Vpn {
                             "Migrate IKE Session with token "
                                     + mCurrentToken
                                     + " to network "
-                                    + network);
-                    mSession.setNetwork(network);
+                                    + underlyingNetwork);
+                    mSession.setNetwork(underlyingNetwork);
                     return;
                 }
+
+                Log.d(TAG, "Start new IKE session on network " + underlyingNetwork);
 
                 // Clear mInterface to prevent Ikev2VpnRunner being cleared when
                 // interfaceRemoved() is called.
@@ -2988,12 +3015,12 @@ public class Vpn {
                 final ChildSessionParams childSessionParams;
                 if (ikeTunConnParams != null) {
                     final IkeSessionParams.Builder builder = new IkeSessionParams.Builder(
-                            ikeTunConnParams.getIkeSessionParams()).setNetwork(network);
+                            ikeTunConnParams.getIkeSessionParams()).setNetwork(underlyingNetwork);
                     ikeSessionParams = builder.build();
                     childSessionParams = ikeTunConnParams.getTunnelModeChildSessionParams();
                 } else {
                     ikeSessionParams = VpnIkev2Utils.buildIkeSessionParams(
-                            mContext, mProfile, network);
+                            mContext, mProfile, underlyingNetwork);
                     childSessionParams = VpnIkev2Utils.buildChildSessionParams(
                             mProfile.getAllowedAlgorithms());
                 }
@@ -3008,7 +3035,7 @@ public class Vpn {
                 // called. Thus it is safe to build a mTunnelIface before IKE setup.
                 mTunnelIface =
                         mIpSecManager.createIpSecTunnelInterface(
-                                address /* unused */, address /* unused */, network);
+                                address /* unused */, address /* unused */, underlyingNetwork);
                 NetdUtils.setInterfaceUp(mNetd, mTunnelIface.getInterfaceName());
 
                 final int token = ++mCurrentToken;
@@ -3027,6 +3054,28 @@ public class Vpn {
                 Log.i(TAG, "Setup failed for token " + mCurrentToken + ". Aborting", e);
                 onSessionLost(mCurrentToken, e);
             }
+        }
+
+        /**
+         * Retrieves the next retry delay
+         *
+         * <p>If retries have exceeded the IKEV2_VPN_RETRY_DELAYS_SEC, the last entry in
+         * the array will be used as a repeating interval.
+         */
+        @VisibleForTesting
+        long getNextRetryDelay(int retryCount) {
+            if (retryCount >= IKEV2_VPN_RETRY_DELAYS_SEC.length) {
+                return IKEV2_VPN_RETRY_DELAYS_SEC[IKEV2_VPN_RETRY_DELAYS_SEC.length - 1];
+            } else {
+                return IKEV2_VPN_RETRY_DELAYS_SEC[retryCount];
+            }
+        }
+
+        private void retryNewIkeSession() {
+            final long retryDelay = getNextRetryDelay(mRetryCount++);
+            Log.d(TAG, "Retry new IKE session after " + retryDelay + " seconds.");
+            mExecutor.schedule(() -> startNewIkeSession(mActiveNetwork), retryDelay,
+                    TimeUnit.SECONDS);
         }
 
         /** Called when the NetworkCapabilities of underlying network is changed */
@@ -3059,6 +3108,8 @@ public class Vpn {
                 // or an error was encountered somewhere else). In both cases, all resources and
                 // sessions are torn down via resetIkeState().
                 return;
+            } else {
+                mActiveNetwork = null;
             }
 
             if (mScheduledHandleNetworkLostTimeout != null
@@ -3071,7 +3122,7 @@ public class Vpn {
                         TAG,
                         "Unexpected error in onDefaultNetworkLost. Tear down session",
                         exception);
-                handleSessionLost(exception);
+                handleSessionLost(exception, network);
                 return;
             }
 
@@ -3080,7 +3131,7 @@ public class Vpn {
                         TAG,
                         "IKE Session has mobility. Delay handleSessionLost for losing network "
                                 + network
-                                + "on session with token "
+                                + " on session with token "
                                 + mCurrentToken);
 
                 // Delay the teardown in case a new network will be available soon. For example,
@@ -3089,13 +3140,13 @@ public class Vpn {
                 mScheduledHandleNetworkLostTimeout =
                         mExecutor.schedule(
                                 () -> {
-                                    handleSessionLost(null);
+                                    handleSessionLost(null, network);
                                 },
                                 NETWORK_LOST_TIMEOUT_MS,
                                 TimeUnit.MILLISECONDS);
             } else {
                 Log.d(TAG, "Call handleSessionLost for losing network " + network);
-                handleSessionLost(null);
+                handleSessionLost(null, network);
             }
         }
 
@@ -3143,10 +3194,10 @@ public class Vpn {
                 return;
             }
 
-            handleSessionLost(exception);
+            handleSessionLost(exception, mActiveNetwork);
         }
 
-        private void handleSessionLost(@Nullable Exception exception) {
+        private void handleSessionLost(@Nullable Exception exception, @Nullable Network network) {
             // Cancel mScheduledHandleNetworkLostTimeout if the session it is going to terminate is
             // already terminated due to other failures.
             cancelHandleNetworkLostTimeout();
@@ -3194,14 +3245,14 @@ public class Vpn {
                         errorCode = VpnManager.ERROR_CODE_NETWORK_IO;
                     }
                 } else if (exception != null) {
-                    Log.wtf(TAG, "onSessionLost: exception = " + exception);
+                    Log.e(TAG, "onSessionLost: exception = " + exception);
                 }
                 // TODO(b/230548427): Remove SDK check once VPN related stuff are
                 //  decoupled from ConnectivityServiceTest.
                 if (SdkLevel.isAtLeastT()) {
                     sendEventToVpnManagerApp(category, errorClass, errorCode,
                             getPackage(), mSessionKey, makeVpnProfileStateLocked(),
-                            mActiveNetwork,
+                            network,
                             getRedactedNetworkCapabilitiesOfUnderlyingNetwork(
                                     mUnderlyingNetworkCapabilities),
                             getRedactedLinkPropertiesOfUnderlyingNetwork(
@@ -3211,11 +3262,10 @@ public class Vpn {
                     markFailedAndDisconnect(exception);
                     return;
                 } else if (errorClass == VpnManager.ERROR_CLASS_RECOVERABLE) {
-                    // Retry a new IKE session.
+                    retryNewIkeSession();
                 }
             }
 
-            mActiveNetwork = null;
             mUnderlyingNetworkCapabilities = null;
             mUnderlyingLinkProperties = null;
 
