@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f0d3579_6ebbfd30",
+        "filename": "core/tests/utiltests/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-05-19T02:21:58Z",
+      "side": 1,
+      "message": "Since the test is shared with mainline module, it would be good if we could move the code into other place which open for mainline development. E.g. frameworks/libs/modules-utils/javatests/com/android/internal/ or other similar place.",
+      "range": {
+        "startLine": 55,
+        "startChar": 9,
+        "endLine": 55,
+        "endChar": 60
+      },
+      "revId": "5c0c00f360ae9a45ea53a8f412c3a38e39879e23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
