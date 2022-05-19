@@ -22,6 +22,30 @@
       },
       "revId": "5c0c00f360ae9a45ea53a8f412c3a38e39879e23",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87606afa_403e703d",
+        "filename": "core/tests/utiltests/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2022-05-19T12:35:11Z",
+      "side": 1,
+      "message": "per talked offline, keep the test in the same folder f/b/c as its verified target StateMachine.java. They should be in the same folder.\n\nframeworks/base/core/java/com/android/internal/util/StateMachine.java\nframeworks/base/core/tests/utiltests/src/com/android/internal/util/StateMachineTest.java",
+      "parentUuid": "0f0d3579_6ebbfd30",
+      "range": {
+        "startLine": 55,
+        "startChar": 9,
+        "endLine": 55,
+        "endChar": 60
+      },
+      "revId": "5c0c00f360ae9a45ea53a8f412c3a38e39879e23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
