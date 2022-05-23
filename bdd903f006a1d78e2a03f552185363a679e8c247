@@ -70,6 +70,24 @@
       "parentUuid": "eba702ea_4d19cfe8",
       "revId": "bdd903f006a1d78e2a03f552185363a679e8c247",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "41ce9ac8_03a19771",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-05-23T18:26:55Z",
+      "side": 1,
+      "message": "why couldn\u0027t Telecomm use the copy in framework.jar ?\n\nAnyway, I think we should resurrect that topic and submit it. I can help you debug the build problems.",
+      "parentUuid": "8e304d76_fa628035",
+      "revId": "bdd903f006a1d78e2a03f552185363a679e8c247",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
