@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "935a20ab_e3c0803e",
+        "filename": "core/tests/utiltests/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-05-23T09:35:31Z",
+      "side": 1,
+      "message": "Add a TODO says this is used to share with mainline module test and could be removed after FrameworksUtilTests moved into frameworks/libs/modules-utils/ which is open for module development.",
+      "revId": "03be73fbc7be6b49e70967cdf2bbeb5cc1efd18d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
