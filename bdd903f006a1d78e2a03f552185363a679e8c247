@@ -52,6 +52,24 @@
       "parentUuid": "e450e29c_26c93d7d",
       "revId": "bdd903f006a1d78e2a03f552185363a679e8c247",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e304d76_fa628035",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-05-23T18:01:22Z",
+      "side": 1,
+      "message": "Hi! \nThe mentioned CL cannot be merge due to a duplicate java class raised by `CtsStrictJavaPackagesTestCases`. I have searched/asked and never found why there was a duplicate.\n\nThe only fix I could think of was to remove the `stateMachine` from the framework.jar and then to manually link with services/telecom (the abandoned aosp/1893995).\nBut I was told not to do so as it would change too many things. So I don\u0027t have a solution for it.\n\nI am not sure the T-based will change anything related to this. Maybe the internal CL will have less to cherry-pick ? Or maybe there will be more... (The cherry-pick were onto sc-mainline-prod)",
+      "parentUuid": "eba702ea_4d19cfe8",
+      "revId": "bdd903f006a1d78e2a03f552185363a679e8c247",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
