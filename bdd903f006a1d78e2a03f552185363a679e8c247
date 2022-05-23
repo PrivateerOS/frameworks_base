@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "533b9a59_3b63b037",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-05-23T10:55:11Z",
+      "side": 1,
+      "message": "The correct solution is here: https://android-review.googlesource.com/q/topic:statemachine_migration\n\nPlease work with William to get that topic submitted instead.",
+      "revId": "bdd903f006a1d78e2a03f552185363a679e8c247",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
