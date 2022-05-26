@@ -47,6 +47,8 @@ public class PanProfile implements LocalBluetoothProfile {
 
     static final String NAME = "PAN";
 
+    private final LocalBluetoothProfileManager mProfileManager;
+
     // Order of this profile in device profiles list
     private static final int ORDINAL = 4;
 
@@ -57,10 +59,12 @@ public class PanProfile implements LocalBluetoothProfile {
         public void onServiceConnected(int profile, BluetoothProfile proxy) {
             mService = (BluetoothPan) proxy;
             mIsProfileReady=true;
+            mProfileManager.callServiceConnectedListeners();
         }
 
         public void onServiceDisconnected(int profile) {
             mIsProfileReady=false;
+            mProfileManager.callServiceDisconnectedListeners();
         }
     }
 
@@ -73,7 +77,8 @@ public class PanProfile implements LocalBluetoothProfile {
         return BluetoothProfile.PAN;
     }
 
-    PanProfile(Context context) {
+    PanProfile(Context context, LocalBluetoothProfileManager profileManager) {
+        mProfileManager = profileManager;
         BluetoothAdapter.getDefaultAdapter().getProfileProxy(context, new PanServiceListener(),
             BluetoothProfile.PAN);
     }
@@ -161,6 +166,10 @@ public class PanProfile implements LocalBluetoothProfile {
 
     public int getDrawableResource(BluetoothClass btClass) {
         return com.android.internal.R.drawable.ic_bt_network_pan;
+    }
+
+    public boolean isTetheringOn() {
+        return mService != null ? mService.isTetheringOn() : false;
     }
 
     // Tethering direction determines UI strings.

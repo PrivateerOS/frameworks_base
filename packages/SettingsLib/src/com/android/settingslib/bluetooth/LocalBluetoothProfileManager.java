@@ -202,7 +202,7 @@ public class LocalBluetoothProfileManager {
         }
         if (mPanProfile == null && supportedList.contains(BluetoothProfile.PAN)) {
             if (DEBUG) Log.d(TAG, "Adding local PAN profile");
-            mPanProfile = new PanProfile(mContext);
+            mPanProfile = new PanProfile(mContext, this);
             addPanProfile(mPanProfile, PanProfile.NAME,
                     BluetoothPan.ACTION_CONNECTION_STATE_CHANGED);
         }
@@ -513,6 +513,10 @@ public class LocalBluetoothProfileManager {
     @VisibleForTesting
     HidDeviceProfile getHidDeviceProfile() {
         return mHidDeviceProfile;
+    }
+
+    public PanProfile getPanProfile() {
+        return mPanProfile;
     }
 
     public CsipSetCoordinatorProfile getCsipSetCoordinatorProfile() {
