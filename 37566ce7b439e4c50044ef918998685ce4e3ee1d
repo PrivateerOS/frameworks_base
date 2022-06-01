@@ -70,6 +70,24 @@
       "parentUuid": "2036bd2b_67fe6a1f",
       "revId": "37566ce7b439e4c50044ef918998685ce4e3ee1d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d62f0644_8b57f24f",
+        "filename": "services/core/java/com/android/server/am/OomAdjuster.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 958,
+      "author": {
+        "id": 1953885
+      },
+      "writtenOn": "2022-06-01T05:27:38Z",
+      "side": 1,
+      "message": "Dear jing,\n\ncan we use another resolution to fixed this question? :\ndiff --git a/services/core/java/com/android/server/am/OomAdjuster.java b/services/core/java/com/android/server/am/OomAdjuster.java\n--- a/services/core/java/com/android/server/am/OomAdjuster.java\n+++ b/services/core/java/com/android/server/am/OomAdjuster.java\n@@ -2002,7 +2002,7 @@\n                     ProcessRecord client \u003d cr.binding.client;\n                     final ProcessStateRecord cstate \u003d client.mState;\n                     if (computeClients) {\n-                        computeOomAdjLSP(client, cachedAdj, topApp, doingAll, now,\n+                        computeOomAdjLSP(client, cycleReEval ? cstate.getCurRawAdj() : cachedAdj, topApp, doingAll, now,\n                                 cycleReEval, true);\n                     } else {\n                         cstate.setCurRawAdj(cstate.getCurAdj());\n@@ -2310,7 +2310,7 @@\n                     continue;\n                 }\n                 if (computeClients) {\n-                    computeOomAdjLSP(client, cachedAdj, topApp, doingAll, now, cycleReEval, true);\n+                    computeOomAdjLSP(client, cycleReEval ? cstate.getCurRawAdj() : cachedAdj, topApp, doingAll, now, cycleReEval, true);\n                 } else {\n                     cstate.setCurRawAdj(cstate.getCurAdj());\n                     cstate.setCurRawProcState(cstate.getCurProcState());",
+      "parentUuid": "2aaf576a_27cbfd91",
+      "revId": "37566ce7b439e4c50044ef918998685ce4e3ee1d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
