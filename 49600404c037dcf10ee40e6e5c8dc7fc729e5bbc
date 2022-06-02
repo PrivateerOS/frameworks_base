@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a661221_996415f8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1041495
+      },
+      "writtenOn": "2022-06-02T13:53:05Z",
+      "side": 1,
+      "message": "Hi Badhri,\n\nAdding you to this review since you are the author of the base code, please have a look.\n\nAlso, I don\u0027t know who is the correct Code-Owner for this file; could you help us out by adding a suitable reviewer? Thanks.",
+      "revId": "49600404c037dcf10ee40e6e5c8dc7fc729e5bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
