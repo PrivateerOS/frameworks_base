@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9420fd8b_37db3e27",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1366584
+      },
+      "writtenOn": "2022-06-02T10:14:39Z",
+      "side": 1,
+      "message": "I think the real root cause is the keyguard window didn\u0027t draw ready before the unoccluding animation playing, so feels like we should fix it from AppTransitionController.\n\nThe wallpaper window in WallpaperController is the homescreen wallpaper, which should be show if there didn\u0027t set lock screen wallpaper.\n\nBTW, I don\u0027t see this issue on T device, maybe it was fixed at some point",
+      "revId": "e6e90a81a74477b49d6dbf04225118daee24190b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
