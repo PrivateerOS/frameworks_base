@@ -34,6 +34,23 @@
       "parentUuid": "601dba16_359ad079",
       "revId": "b46fd0fbdbd732c743e62e0d034e02991c18e26d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d17694bb_a9aa06f2",
+        "filename": "core/java/android/hardware/camera2/impl/CameraOfflineSessionImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2022-06-02T22:44:18Z",
+      "side": 1,
+      "message": "So this is going to run the onDeviceIdle function on the callback executor, which will then invoke the onIdle callback using the mOfflineExecutor?  \n\nWill that have a risk of deadlocks for existing code, since previously there was no relation between the callback executor and the offline executor, unless the app used the same one for both?  For example, if the offline executor is a direct executor, and is going to wait on something the callback executor needs to do. But now it\u0027s _on_ the callback executor\u0027s thread, and deadlock ensues.",
+      "revId": "b46fd0fbdbd732c743e62e0d034e02991c18e26d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
