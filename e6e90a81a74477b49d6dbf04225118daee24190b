@@ -34,6 +34,24 @@
       "parentUuid": "9420fd8b_37db3e27",
       "revId": "e6e90a81a74477b49d6dbf04225118daee24190b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aeb66cbc_0eb5259a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1953962
+      },
+      "writtenOn": "2022-06-02T10:28:02Z",
+      "side": 1,
+      "message": "I tried everything possible inside AppTransitionController, but nothing seems to be working.",
+      "parentUuid": "295da995_beac6af1",
+      "revId": "e6e90a81a74477b49d6dbf04225118daee24190b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
