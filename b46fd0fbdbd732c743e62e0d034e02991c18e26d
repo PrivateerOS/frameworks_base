@@ -16,6 +16,24 @@
       "message": "I feel this is still a good change even though the developer isn\u0027t 100% clear about the ordering. Thoughts?",
       "revId": "b46fd0fbdbd732c743e62e0d034e02991c18e26d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8216deb4_2e72ac84",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1141048
+      },
+      "writtenOn": "2022-06-02T22:31:31Z",
+      "side": 1,
+      "message": "The tricky part here is that both callbacks could in theory be registered with different executors so the ordering is not entirely for the camera framework to decide. Of course, If the camera client registers the same executor/handler this will be reasonable but it is not mandatory.",
+      "parentUuid": "601dba16_359ad079",
+      "revId": "b46fd0fbdbd732c743e62e0d034e02991c18e26d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
