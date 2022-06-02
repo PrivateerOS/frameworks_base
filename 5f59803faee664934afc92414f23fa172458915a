@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4804f4c5_469d01b5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1953962
+      },
+      "writtenOn": "2022-06-02T07:05:33Z",
+      "side": 1,
+      "message": "Hi @Riddle Hsu,\n\ndo I need to add this snippet at line number 293 ?",
+      "revId": "5f59803faee664934afc92414f23fa172458915a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f4fec7e0_5cd32fa0",
@@ -14,6 +31,24 @@
       "writtenOn": "2022-06-02T06:39:47Z",
       "side": 1,
       "message": "Does it also work by adding\n if (mFindResults.useTopWallpaperAsTarget) return;\n?\nIf so, it was fixed in internal branch and will be available on next release.",
+      "revId": "5f59803faee664934afc92414f23fa172458915a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bef48249_4327340d",
+        "filename": "services/core/java/com/android/server/wm/WallpaperController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1953962
+      },
+      "writtenOn": "2022-06-02T07:05:33Z",
+      "side": 1,
+      "message": "Hi @Riddle Hsu,\nLet me get back to you by trying this. If it gets resolved or not.\ndo I need to add this snippet at line number 293 ?",
+      "parentUuid": "f4fec7e0_5cd32fa0",
       "revId": "5f59803faee664934afc92414f23fa172458915a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
