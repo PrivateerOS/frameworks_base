@@ -87,6 +87,24 @@
       "parentUuid": "1ba4d66e_64e8624d",
       "revId": "5f59803faee664934afc92414f23fa172458915a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "28099e08_c96ecd95",
+        "filename": "services/core/java/com/android/server/wm/WallpaperController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1953962
+      },
+      "writtenOn": "2022-06-02T10:26:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f4dae98_8f3a5907",
+      "revId": "5f59803faee664934afc92414f23fa172458915a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
