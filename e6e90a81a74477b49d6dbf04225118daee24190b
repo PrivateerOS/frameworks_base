@@ -52,6 +52,24 @@
       "parentUuid": "295da995_beac6af1",
       "revId": "e6e90a81a74477b49d6dbf04225118daee24190b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40d35f12_a91d8937",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1366584
+      },
+      "writtenOn": "2022-06-02T11:08:34Z",
+      "side": 1,
+      "message": "right, reproducible on S emulator.\n\nFor this CL, there will be a temporary black screen, so better to fix it from animation/transition system.\n\nissei@ like my previous guess, from the winscope the notification shade wasn\u0027t draw ready before playing the unoccluding animation, should that be fix from SystemUI side?",
+      "parentUuid": "aeb66cbc_0eb5259a",
+      "revId": "e6e90a81a74477b49d6dbf04225118daee24190b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
