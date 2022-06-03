@@ -63,6 +63,30 @@
       },
       "revId": "49600404c037dcf10ee40e6e5c8dc7fc729e5bbc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff8bb503_069822a8",
+        "filename": "packages/SystemUI/src/com/android/systemui/usb/UsbContaminantActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1041495
+      },
+      "writtenOn": "2022-06-03T06:09:04Z",
+      "side": 1,
+      "message": "I think it\u0027s fine either way; if it\u0027s set to GONE, having the listener set doesn\u0027t hurt, right?",
+      "parentUuid": "87eee81d_42e57a9d",
+      "range": {
+        "startLine": 78,
+        "startChar": 8,
+        "endLine": 78,
+        "endChar": 44
+      },
+      "revId": "49600404c037dcf10ee40e6e5c8dc7fc729e5bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
