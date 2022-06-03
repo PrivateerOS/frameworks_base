@@ -16,6 +16,29 @@
       "message": "Hi Badhri,\n\nAdding you to this review since you are the author of the base code, please have a look.\n\nAlso, I don\u0027t know who is the correct Code-Owner for this file; could you help us out by adding a suitable reviewer? Thanks.",
       "revId": "49600404c037dcf10ee40e6e5c8dc7fc729e5bbc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "779918ba_948c859d",
+        "filename": "packages/SystemUI/src/com/android/systemui/usb/UsbContaminantActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1042384
+      },
+      "writtenOn": "2022-06-03T00:40:10Z",
+      "side": 1,
+      "message": "Shouldn\u0027t this be in else path ?",
+      "range": {
+        "startLine": 78,
+        "startChar": 8,
+        "endLine": 78,
+        "endChar": 44
+      },
+      "revId": "49600404c037dcf10ee40e6e5c8dc7fc729e5bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
