@@ -70,6 +70,24 @@
       "parentUuid": "aeb66cbc_0eb5259a",
       "revId": "e6e90a81a74477b49d6dbf04225118daee24190b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54f95e50_5d97ded0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1953962
+      },
+      "writtenOn": "2022-06-03T07:04:06Z",
+      "side": 1,
+      "message": "Hi @Wei Sheng Shih, @Issei\nwhen we close an activity that occludes the keyguard -\u003e activity manager dispatch the actions -\u003e window manager receive the actions and starts to update the surfaces \u0026 call it calls setOccluded(false) -\u003e then SystemUI receives this by KeyguardViewMediator and start the process to show the lock screen.\n\nCan we improve this ?",
+      "parentUuid": "40d35f12_a91d8937",
+      "revId": "e6e90a81a74477b49d6dbf04225118daee24190b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
