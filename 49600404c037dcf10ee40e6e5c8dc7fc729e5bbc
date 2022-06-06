@@ -87,6 +87,30 @@
       },
       "revId": "49600404c037dcf10ee40e6e5c8dc7fc729e5bbc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1cf83935_c41aa30e",
+        "filename": "packages/SystemUI/src/com/android/systemui/usb/UsbContaminantActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1953626
+      },
+      "writtenOn": "2022-06-06T01:42:52Z",
+      "side": 1,
+      "message": "Yes, it\u0027s fine either way. I have verified both the code with \"else\" and without \"else\".\n\nDear badhri@google.com,\nShould we upload patch with \"else\"?\n+       if (!mUsbPort.supportsEnableContaminantPresenceDetection()) {\n+           mEnableUsb.setVisibility(View.GONE);\n+       }\n+       else {\n+           mEnableUsb.setOnClickListener(this);\n+       }\n\n-        mEnableUsb.setOnClickListener(this);",
+      "parentUuid": "ff8bb503_069822a8",
+      "range": {
+        "startLine": 78,
+        "startChar": 8,
+        "endLine": 78,
+        "endChar": 44
+      },
+      "revId": "49600404c037dcf10ee40e6e5c8dc7fc729e5bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
