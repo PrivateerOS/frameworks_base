@@ -322,6 +322,8 @@ public class PersistentDataBlockService extends SystemService {
             } catch (IOException e) {
                 Slog.e(TAG, "failed to write block checksum", e);
                 return false;
+            } finally {
+                channel.close();
             }
             return true;
         } else {
@@ -412,6 +414,8 @@ public class PersistentDataBlockService extends SystemService {
         } catch (IOException e) {
             Slog.e(TAG, "failed to format block", e);
             return;
+        } finally {
+            channel.close();
         }
 
         doSetOemUnlockEnabledLocked(setOemUnlockEnabled);
@@ -434,6 +438,7 @@ public class PersistentDataBlockService extends SystemService {
             Slog.e(TAG, "unable to access persistent partition", e);
             return;
         } finally {
+            channel.close();
             SystemProperties.set(OEM_UNLOCK_PROP, enabled ? "1" : "0");
         }
     }
@@ -514,6 +519,8 @@ public class PersistentDataBlockService extends SystemService {
                 } catch (IOException e) {
                     Slog.e(TAG, "failed writing to the persistent data block", e);
                     return -1;
+                } finally {
+                    channel.close();
                 }
 
                 if (computeAndWriteDigestLocked()) {
@@ -742,6 +749,8 @@ public class PersistentDataBlockService extends SystemService {
                 } catch (IOException e) {
                     Slog.e(TAG, "unable to access persistent partition", e);
                     return;
+                } finally {
+                    channel.close();
                 }
 
                 computeAndWriteDigestLocked();
