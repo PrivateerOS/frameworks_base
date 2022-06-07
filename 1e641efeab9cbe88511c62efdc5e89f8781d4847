@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "98863e07_196a87c7",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-07T07:07:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "6b9decc6_2e378903",
+      "range": {
+        "startLine": 196,
+        "startChar": 46,
+        "endLine": 196,
+        "endChar": 47
+      },
+      "revId": "1e641efeab9cbe88511c62efdc5e89f8781d4847",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "022f70ce_f967e298",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-06-07T01:18:09Z",
       "side": 1,
       "message": "Suggest just \"and is reset\" since we\u0027re talking about the same thing as in the first half.",
+      "range": {
+        "startLine": 2712,
+        "startChar": 58,
+        "endLine": 2712,
+        "endChar": 62
+      },
+      "revId": "1e641efeab9cbe88511c62efdc5e89f8781d4847",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "67d37463_1eaeb899",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 2712,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-07T07:07:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "022f70ce_f967e298",
       "range": {
         "startLine": 2712,
         "startChar": 58,

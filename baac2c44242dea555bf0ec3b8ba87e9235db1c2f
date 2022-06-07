@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "459ebc2f_0bc2930a",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-07T07:07:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7d1b86a7_2d211666",
+      "range": {
+        "startLine": 488,
+        "startChar": 20,
+        "endLine": 488,
+        "endChar": 37
+      },
+      "revId": "baac2c44242dea555bf0ec3b8ba87e9235db1c2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5b21d472_779abbd2",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-06-07T06:24:51Z",
       "side": 1,
       "message": "Given that the others call markFailedAndDisconnect, should this just be outside the if/elseif blocks?\n\nIs there any reason why we shouldn\u0027t retry for some error we haven\u0027t explicitly marked as non-retriable?",
+      "range": {
+        "startLine": 3329,
+        "startChar": 25,
+        "endLine": 3331,
+        "endChar": 0
+      },
+      "revId": "baac2c44242dea555bf0ec3b8ba87e9235db1c2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad3eba6a_74cd5d4c",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 3331,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-07T07:07:05Z",
+      "side": 1,
+      "message": "ok, so maybe we should retry all of the cases which are not ERROR_CLASS_NOT_RECOVERABLE.\n\nAddressed this in aosp/2114433.",
+      "parentUuid": "5b21d472_779abbd2",
       "range": {
         "startLine": 3329,
         "startChar": 25,
