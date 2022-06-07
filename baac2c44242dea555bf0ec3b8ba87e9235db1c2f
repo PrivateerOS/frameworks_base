@@ -22,6 +22,29 @@
       },
       "revId": "baac2c44242dea555bf0ec3b8ba87e9235db1c2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b21d472_779abbd2",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 3331,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-07T06:24:51Z",
+      "side": 1,
+      "message": "Given that the others call markFailedAndDisconnect, should this just be outside the if/elseif blocks?\n\nIs there any reason why we shouldn\u0027t retry for some error we haven\u0027t explicitly marked as non-retriable?",
+      "range": {
+        "startLine": 3329,
+        "startChar": 25,
+        "endLine": 3331,
+        "endChar": 0
+      },
+      "revId": "baac2c44242dea555bf0ec3b8ba87e9235db1c2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
