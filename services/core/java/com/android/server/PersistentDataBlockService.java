@@ -322,6 +322,8 @@ public class PersistentDataBlockService extends SystemService {
             } catch (IOException e) {
                 Slog.e(TAG, "failed to write block checksum", e);
                 return false;
+            } finally {
+                channel.close();
             }
             return true;
         } else {
@@ -373,8 +375,15 @@ public class PersistentDataBlockService extends SystemService {
 
     private void formatPartitionLocked(boolean setOemUnlockEnabled) {
 
+        FileChannel channel;
+      
         try {
-            FileChannel channel = getBlockOutputChannel();
+              channel = getBlockOutputChannel();
+        } catch (IOException e) {
+              Slog.e(TAG, "partition not available?", e);
+              return;
+        }
+        try {
             // Format the data selectively.
             //
             // 1. write header, set length = 0
@@ -412,6 +421,8 @@ public class PersistentDataBlockService extends SystemService {
         } catch (IOException e) {
             Slog.e(TAG, "failed to format block", e);
             return;
+        } finally {
+            channel.close();
         }
 
         doSetOemUnlockEnabledLocked(setOemUnlockEnabled);
@@ -430,6 +441,7 @@ public class PersistentDataBlockService extends SystemService {
             data.flip();
             channel.write(data);
             channel.force(true);
+            channel.close();
         } catch (IOException e) {
             Slog.e(TAG, "unable to access persistent partition", e);
             return;
@@ -514,6 +526,8 @@ public class PersistentDataBlockService extends SystemService {
                 } catch (IOException e) {
                     Slog.e(TAG, "failed writing to the persistent data block", e);
                     return -1;
+                } finally {
+                    channel.close();
                 }
 
                 if (computeAndWriteDigestLocked()) {
@@ -739,6 +753,7 @@ public class PersistentDataBlockService extends SystemService {
                     channel.position(offset);
                     channel.write(dataBuffer);
                     channel.force(true);
+                    channel.close();
                 } catch (IOException e) {
                     Slog.e(TAG, "unable to access persistent partition", e);
                     return;
