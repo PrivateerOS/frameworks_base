@@ -45,6 +45,30 @@
       },
       "revId": "5bf4ebe1d8b9d7cb8b78fb89018f118cdc180d95",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "171ae3cb_c4526441",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 3093,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-06-07T20:47:03Z",
+      "side": 1,
+      "message": "In this case, Ikev2VpnRunner will either do a back-to-back \"re-establish\" or a back-to-back \"migrate\". And the later \"startOrMigrateIkeSession\" might be fired before the first \"startOrMigrateIkeSession\" procedure is finished. In these two cases:\n\n1) if the second \"re-establish\" happens before the first \"re-establish\" is done, even if the second \"re-establish\" will always call kill on the old IKE Session, the IKE library will not send a Delete signal before fully setup. So from the server perspective there are two IKE Session setup requests from the same IP. I seems to recall sometimes the VPN server will reject the second setup.\n\n2) if the second \"migrate\" happens before the first \"migrate\" is done, IKE Session is able to handle it. So theoretically it should be fine.\n\nHowever, I do think it will be cleaner and much more maintainable if we can cancel the scheduled the \"startOrMigrateIkeSession\" event.",
+      "parentUuid": "4ad73418_27e6f479",
+      "range": {
+        "startLine": 3093,
+        "startChar": 79,
+        "endLine": 3093,
+        "endChar": 89
+      },
+      "revId": "5bf4ebe1d8b9d7cb8b78fb89018f118cdc180d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
