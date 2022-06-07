@@ -93,6 +93,30 @@
       },
       "revId": "baac2c44242dea555bf0ec3b8ba87e9235db1c2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00ad0744_20dadbea",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 3331,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-07T19:43:21Z",
+      "side": 1,
+      "message": "Let\u0027s do this here; should be relatively simple, since everything else already returns if it is NOT_RECOVERABLE.:\n\n```\n                    ...\n                } else if (exception !\u003d null) {\n                    Log.wtf(TAG, \"onSessionLost: exception \u003d \" + exception);\n                }\n            scheduleRetryNewIkeSession();\n```",
+      "parentUuid": "ad3eba6a_74cd5d4c",
+      "range": {
+        "startLine": 3329,
+        "startChar": 25,
+        "endLine": 3331,
+        "endChar": 0
+      },
+      "revId": "baac2c44242dea555bf0ec3b8ba87e9235db1c2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

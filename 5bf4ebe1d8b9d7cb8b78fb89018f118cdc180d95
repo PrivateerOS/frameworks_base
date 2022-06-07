@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07333c72_1ade27b7",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 3093,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-07T19:43:21Z",
+      "side": 1,
+      "message": "Can we add a note that if the default network was lost during our retry delay, the active network will be null here, and retries will stop until a new network is found?",
+      "range": {
+        "startLine": 3093,
+        "startChar": 62,
+        "endLine": 3093,
+        "endChar": 76
+      },
+      "revId": "5bf4ebe1d8b9d7cb8b78fb89018f118cdc180d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ad73418_27e6f479",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 3093,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-07T19:43:21Z",
+      "side": 1,
+      "message": "What happens if we trigger a retry after a new network starts up?\n\n- IKE encounters error at T1, schedules retry for T2\n- Between T1 and T2 (during the delay), a new network connects, IKE immediately triggers a new session establishment\n- At time T2, retry fires\n\nWhat happens? Or does this not matter, and why? :)",
+      "range": {
+        "startLine": 3093,
+        "startChar": 79,
+        "endLine": 3093,
+        "endChar": 89
+      },
+      "revId": "5bf4ebe1d8b9d7cb8b78fb89018f118cdc180d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
