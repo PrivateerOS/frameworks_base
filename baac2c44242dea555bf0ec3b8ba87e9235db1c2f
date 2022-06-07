@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7d1b86a7_2d211666",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-07T01:18:09Z",
+      "side": 1,
+      "message": "Let\u0027s annotate this method with what unit the retry delay is in:\n\ngetNextRetryDelaySeconds",
+      "range": {
+        "startLine": 488,
+        "startChar": 20,
+        "endLine": 488,
+        "endChar": 37
+      },
+      "revId": "baac2c44242dea555bf0ec3b8ba87e9235db1c2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
