@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1bb50c1d_ae220027",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1381966
+      },
+      "writtenOn": "2022-06-08T03:43:49Z",
+      "side": 1,
+      "message": "Because we fixed the crash internally for Android 13. Please help to add `Merged-in` as below to avoid the auto merge issue when merging to our internal. Thanks.\n\nMerged-In: If56d690882e8d4ad0dba1534f127478089c4d04f",
+      "revId": "b3a8d94c5e48f3eab64cef78690edb1f4ddd816d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
