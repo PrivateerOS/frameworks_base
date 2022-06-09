@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d89cbba_f67625f5",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 2992,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-09T05:27:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0d16a7fd_e0be0022",
+      "range": {
+        "startLine": 2992,
+        "startChar": 12,
+        "endLine": 2992,
+        "endChar": 14
+      },
+      "revId": "b0d7dcd0a0883bd0bcfc9b510426010984a1f2f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "76a86066_dd9a958d",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-06-09T01:39:33Z",
       "side": 1,
       "message": "Maybe move it before cancelHandleNetworkLostTimeout and then say something like cancel the obsolete reset and retry tasks?",
+      "range": {
+        "startLine": 2992,
+        "startChar": 0,
+        "endLine": 2993,
+        "endChar": 55
+      },
+      "revId": "b0d7dcd0a0883bd0bcfc9b510426010984a1f2f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85efaf9e_e37d28d7",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 2993,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-09T05:27:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "76a86066_dd9a958d",
       "range": {
         "startLine": 2992,
         "startChar": 0,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0fd9fe8_7256de60",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 3130,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-09T05:27:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59d22898_e460024f",
+      "range": {
+        "startLine": 3130,
+        "startChar": 0,
+        "endLine": 3130,
+        "endChar": 44
+      },
+      "revId": "b0d7dcd0a0883bd0bcfc9b510426010984a1f2f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "db857ecf_71e1e913",
@@ -83,6 +155,30 @@
       "writtenOn": "2022-06-09T01:37:06Z",
       "side": 1,
       "message": "This seems like it might be fixing a different bug.\n\nLet\u0027s split it out into a separate commit. We probably also need to think about how to make sure the mUnderlyingnetworkCapabilities and mUnderlyingLinkProperties are also for the same network.",
+      "range": {
+        "startLine": 3266,
+        "startChar": 40,
+        "endLine": 3266,
+        "endChar": 47
+      },
+      "revId": "b0d7dcd0a0883bd0bcfc9b510426010984a1f2f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0b60552_3f3f1cfc",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 3266,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-09T05:27:29Z",
+      "side": 1,
+      "message": "I think this should be done in this commit since we\u0027ll reset mActiveNetwork in onDefaultNetworkLost().",
+      "parentUuid": "db857ecf_71e1e913",
       "range": {
         "startLine": 3266,
         "startChar": 40,
