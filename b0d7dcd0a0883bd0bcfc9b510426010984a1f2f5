@@ -26,6 +26,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "76a86066_dd9a958d",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 2993,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-06-09T01:39:33Z",
+      "side": 1,
+      "message": "Maybe move it before cancelHandleNetworkLostTimeout and then say something like cancel the obsolete reset and retry tasks?",
+      "range": {
+        "startLine": 2992,
+        "startChar": 0,
+        "endLine": 2993,
+        "endChar": 55
+      },
+      "revId": "b0d7dcd0a0883bd0bcfc9b510426010984a1f2f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "59d22898_e460024f",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 18
