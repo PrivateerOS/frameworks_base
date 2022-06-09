@@ -26,6 +26,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b51a869c_8f1a4374",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 3103,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T01:21:33Z",
+      "side": 1,
+      "message": "Could you make the mScheduledHandleNewIkeSessionTimeout null after at the completion of the startOrMigrateIkeSession?\n\nThat way we always know that it\u0027s null when it\u0027s done, or non-null otherwise.\n\nThat\u0027ll simplify our check in the cancel.* method below.",
+      "range": {
+        "startLine": 3103,
+        "startChar": 20,
+        "endLine": 3103,
+        "endChar": 38
+      },
+      "revId": "46b636f7070b90cf8fdf8564f44368cb30ecf417",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "78961193_df18c54b",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 17
