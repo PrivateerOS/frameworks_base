@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "15364adf_3c9c55ea",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-09T10:25:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a7a3356b_c44a83bd",
+      "range": {
+        "startLine": 202,
+        "startChar": 4,
+        "endLine": 202,
+        "endChar": 11
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b25457a0_3cd8af22",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-06-09T06:10:10Z",
       "side": 1,
       "message": "RetryIkeSessionTimeout?",
+      "range": {
+        "startLine": 2686,
+        "startChar": 61,
+        "endLine": 2686,
+        "endChar": 64
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2372d25e_1a09c7d9",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 2686,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-09T10:25:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b25457a0_3cd8af22",
       "range": {
         "startLine": 2686,
         "startChar": 61,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "73011455_43d83c56",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 2991,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-09T10:25:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "377a17bc_abfa5f2a",
+      "range": {
+        "startLine": 2991,
+        "startChar": 49,
+        "endLine": 2991,
+        "endChar": 57
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4d86314c_dc8d3827",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "96570f26_05b3c19b",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 2995,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-09T10:25:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4d86314c_dc8d3827",
+      "range": {
+        "startLine": 2995,
+        "startChar": 49,
+        "endLine": 2995,
+        "endChar": 57
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "61516dd6_ee3d1783",
@@ -106,6 +202,30 @@
       "writtenOn": "2022-06-09T06:10:10Z",
       "side": 1,
       "message": "Update?",
+      "range": {
+        "startLine": 3016,
+        "startChar": 36,
+        "endLine": 3017,
+        "endChar": 36
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3af17b5_16525aa9",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 3017,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-09T10:25:08Z",
+      "side": 1,
+      "message": "Thanks for finding this!\nUpdated.",
+      "parentUuid": "61516dd6_ee3d1783",
       "range": {
         "startLine": 3016,
         "startChar": 36,
@@ -162,6 +282,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "97635ab1_f93d557f",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 3095,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-09T10:25:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4e316fbd_698d3fbe",
+      "range": {
+        "startLine": 3095,
+        "startChar": 0,
+        "endLine": 3095,
+        "endChar": 56
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "88a8d4d0_c2235e9c",
@@ -175,6 +319,30 @@
       "writtenOn": "2022-06-09T06:10:10Z",
       "side": 1,
       "message": "Nit: this should be cancelRetryNewIkeSessionFuture().\n\nAnd if you could rename all the mScheduledHandleNewIkeSessionTimeout to mCancelRetryNewIkeSessionFuture, that\u0027d be clearer\n\nFor context: \"HandleNetworkLost\" was the operation in Yan\u0027s, it\u0027s \"RetryNewIkeSession\" here. Yan\u0027s probably should have had a \"Future\" suffix, I missed that, but that can be a cleanup CL.",
+      "range": {
+        "startLine": 3199,
+        "startChar": 46,
+        "endLine": 3199,
+        "endChar": 53
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9be6d031_c6fde603",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 3199,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-06-09T10:25:08Z",
+      "side": 1,
+      "message": "The purpose of mScheduledHandleNewIkeSessionTimeout is to do the retry but not to cancel the retry, so I think maybe rename it to \"mScheduledHandleRetryIkeSessionTimeout\" just like what you suggested in above comment?",
+      "parentUuid": "88a8d4d0_c2235e9c",
       "range": {
         "startLine": 3199,
         "startChar": 46,
