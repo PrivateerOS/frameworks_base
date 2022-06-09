@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd76c615_9b4c4446",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 3016,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-06-09T01:12:28Z",
+      "side": 1,
+      "message": "As chatted, we should do this cancellation when network changes, that is when it changes to null and changes to a different Network.",
+      "range": {
+        "startLine": 3016,
+        "startChar": 11,
+        "endLine": 3016,
+        "endChar": 47
+      },
+      "revId": "46b636f7070b90cf8fdf8564f44368cb30ecf417",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78961193_df18c54b",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 3202,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-06-09T01:12:28Z",
+      "side": 1,
+      "message": "Can we merge these two methods?",
+      "range": {
+        "startLine": 3178,
+        "startChar": 0,
+        "endLine": 3202,
+        "endChar": 9
+      },
+      "revId": "46b636f7070b90cf8fdf8564f44368cb30ecf417",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
