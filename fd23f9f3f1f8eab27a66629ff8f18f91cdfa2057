@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a7a3356b_c44a83bd",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T06:10:10Z",
+      "side": 1,
+      "message": "We should probably have a javadoc on this, with a comment about the repeating interval. Don\u0027t know how I missed this -.-\n\n```\n        /**\n         * The retries for consecutive failures\n         *\n         * \u003cp\u003eIf retries have exceeded the length of this array, the last entry in\n         * the array will be used as a repeating interval.\n         */\n```\n\n(please format appropriately)",
+      "range": {
+        "startLine": 202,
+        "startChar": 4,
+        "endLine": 202,
+        "endChar": 11
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b25457a0_3cd8af22",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 2686,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T06:10:10Z",
+      "side": 1,
+      "message": "RetryIkeSessionTimeout?",
+      "range": {
+        "startLine": 2686,
+        "startChar": 61,
+        "endLine": 2686,
+        "endChar": 64
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "377a17bc_abfa5f2a",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 2991,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T06:10:10Z",
+      "side": 1,
+      "message": "Nit \"brought up\"",
+      "range": {
+        "startLine": 2991,
+        "startChar": 49,
+        "endLine": 2991,
+        "endChar": 57
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d86314c_dc8d3827",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 2995,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T06:10:10Z",
+      "side": 1,
+      "message": "ditoo",
+      "range": {
+        "startLine": 2995,
+        "startChar": 49,
+        "endLine": 2995,
+        "endChar": 57
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61516dd6_ee3d1783",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 3017,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T06:10:10Z",
+      "side": 1,
+      "message": "Update?",
+      "range": {
+        "startLine": 3016,
+        "startChar": 36,
+        "endLine": 3017,
+        "endChar": 36
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b18fc01_2ea034c3",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 3019,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T06:10:10Z",
+      "side": 1,
+      "message": "jfyi: if you wanted to minimize code change, just leave this as \"network\" to match all the rest of the rest of the code below.",
+      "range": {
+        "startLine": 3019,
+        "startChar": 64,
+        "endLine": 3019,
+        "endChar": 81
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e316fbd_698d3fbe",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 3095,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T06:10:10Z",
+      "side": 1,
+      "message": "Let\u0027s put this in the actual runnable that is scheduled instead; we shouldn\u0027t be clearing it unless we absolutely know it\u0027s already completed or was cancelled.\n\nThis helps us make sure this codebase is a bit safer for the next person changing it; otherwise if we introduce a new caller to startOrMigrateIkeSession(), we could accidentally leave a dangling scheduled newIkeSession call that we can never cancel afterwards.\n\nSo in the scheduleRetryNewIkeSession, it\u0027d look as follows:\n```\n            mScheduledHandleNewIkeSessionTimeout \u003d\n                    mExecutor.schedule(() -\u003e {\n                            startOrMigrateIkeSession(mActiveNetwork);\n                            \n                            // Already run on executor thread; just clean up.\n                            mScheduledHandleNewIkeSessionTimeout \u003d null;\n                    }, retryDelay, TimeUnit.SECONDS);\n```",
+      "range": {
+        "startLine": 3095,
+        "startChar": 0,
+        "endLine": 3095,
+        "endChar": 56
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88a8d4d0_c2235e9c",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 3199,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T06:10:10Z",
+      "side": 1,
+      "message": "Nit: this should be cancelRetryNewIkeSessionFuture().\n\nAnd if you could rename all the mScheduledHandleNewIkeSessionTimeout to mCancelRetryNewIkeSessionFuture, that\u0027d be clearer\n\nFor context: \"HandleNetworkLost\" was the operation in Yan\u0027s, it\u0027s \"RetryNewIkeSession\" here. Yan\u0027s probably should have had a \"Future\" suffix, I missed that, but that can be a cleanup CL.",
+      "range": {
+        "startLine": 3199,
+        "startChar": 46,
+        "endLine": 3199,
+        "endChar": 53
+      },
+      "revId": "fd23f9f3f1f8eab27a66629ff8f18f91cdfa2057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
