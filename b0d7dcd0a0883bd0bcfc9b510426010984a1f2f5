@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d16a7fd_e0be0022",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 2992,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T01:37:06Z",
+      "side": 1,
+      "message": "Space before new logical block",
+      "range": {
+        "startLine": 2992,
+        "startChar": 12,
+        "endLine": 2992,
+        "endChar": 14
+      },
+      "revId": "b0d7dcd0a0883bd0bcfc9b510426010984a1f2f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59d22898_e460024f",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 3130,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T01:37:06Z",
+      "side": 1,
+      "message": "Space before new logical block pls :)",
+      "range": {
+        "startLine": 3130,
+        "startChar": 0,
+        "endLine": 3130,
+        "endChar": 44
+      },
+      "revId": "b0d7dcd0a0883bd0bcfc9b510426010984a1f2f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db857ecf_71e1e913",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 3266,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-09T01:37:06Z",
+      "side": 1,
+      "message": "This seems like it might be fixing a different bug.\n\nLet\u0027s split it out into a separate commit. We probably also need to think about how to make sure the mUnderlyingnetworkCapabilities and mUnderlyingLinkProperties are also for the same network.",
+      "range": {
+        "startLine": 3266,
+        "startChar": 40,
+        "endLine": 3266,
+        "endChar": 47
+      },
+      "revId": "b0d7dcd0a0883bd0bcfc9b510426010984a1f2f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
