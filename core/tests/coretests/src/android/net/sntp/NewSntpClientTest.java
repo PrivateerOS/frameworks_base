@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package android.net;
+package android.net.sntp;
 
 import static junit.framework.Assert.assertEquals;
 import static junit.framework.Assert.assertFalse;
@@ -24,11 +24,14 @@ import static org.mockito.Mockito.CALLS_REAL_METHODS;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
-import android.net.sntp.Duration64;
-import android.net.sntp.Timestamp64;
-import android.util.Log;
-
 import androidx.test.runner.AndroidJUnit4;
+
+import com.android.time.client.base.Duration;
+import com.android.time.client.base.Instant;
+import com.android.time.client.base.InstantSource;
+import com.android.time.client.sntp.impl.Duration64;
+import com.android.time.client.sntp.impl.SntpClientEngine;
+import com.android.time.client.sntp.impl.Timestamp64;
 
 import libcore.util.HexEncoding;
 
@@ -36,26 +39,13 @@ import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 
-import java.io.IOException;
-import java.net.DatagramPacket;
-import java.net.DatagramSocket;
-import java.net.InetAddress;
-import java.net.SocketException;
-import java.time.Duration;
-import java.time.Instant;
 import java.time.LocalDateTime;
 import java.time.ZoneOffset;
 import java.util.Arrays;
 import java.util.Random;
-import java.util.function.Supplier;
 
 @RunWith(AndroidJUnit4.class)
-public class SntpClientTest {
-    private static final String TAG = "SntpClientTest";
-
-    private static final int ORIGINATE_TIME_OFFSET = 24;
-    private static final int TRANSMIT_TIME_OFFSET = 40;
-
+public class NewSntpClientTest {
     private static final int NTP_MODE_SERVER = 4;
     private static final int NTP_MODE_BROADCAST = 5;
 
@@ -132,9 +122,9 @@ public class SntpClientTest {
             Timestamp64.fromString("1db2d251.938a3771").toInstant(1);
 
     private SntpTestServer mServer;
-    private SntpClient mClient;
+    private NewSntpClient mClient;
     private Network mNetwork;
-    private Supplier<Instant> mSystemTimeSupplier;
+    private InstantSource mInstantSource;
     private Random mRandom;
 
     @SuppressWarnings("unchecked")
@@ -147,20 +137,20 @@ public class SntpClientTest {
         mNetwork = mock(Network.class, CALLS_REAL_METHODS);
         mRandom = mock(Random.class);
 
-        mSystemTimeSupplier = mock(Supplier.class);
+        mInstantSource = mock(InstantSource.class);
         // Returning zero means the "randomized" bottom bits of the clients transmit timestamp /
         // server's originate timestamp will be zeros.
         when(mRandom.nextInt()).thenReturn(0);
-        mClient = new SntpClient(mSystemTimeSupplier, mRandom);
+        mClient = new NewSntpClient(mInstantSource, mRandom);
     }
 
     /** Tests when the client and server are in ERA0. b/199481251. */
     @Test
     public void testRequestTime_era0ClientEra0RServer() throws Exception {
-        when(mSystemTimeSupplier.get()).thenReturn(LATE_ERA0_REQUEST_TIME);
+        when(mInstantSource.instant()).thenReturn(LATE_ERA0_REQUEST_TIME);
 
         mServer.setServerReply(HexEncoding.decode(LATE_ERA_RESPONSE.toCharArray(), false));
-        assertTrue(mClient.requestTime(mServer.getAddress(), mServer.getPort(), 500, mNetwork));
+        assertTrue(mClient.requestTime(mServer.getAddress().getHostAddress(), mServer.getPort(), 500, mNetwork));
         assertEquals(1, mServer.numRequestsReceived());
         assertEquals(1, mServer.numRepliesSent());
 
@@ -170,10 +160,10 @@ public class SntpClientTest {
     /** Tests when the client is behind the server and in the previous ERA. b/199481251. */
     @Test
     public void testRequestTime_era0ClientEra1Server() throws Exception {
-        when(mSystemTimeSupplier.get()).thenReturn(LATE_ERA0_REQUEST_TIME);
+        when(mInstantSource.instant()).thenReturn(LATE_ERA0_REQUEST_TIME);
 
         mServer.setServerReply(HexEncoding.decode(EARLY_ERA_RESPONSE.toCharArray(), false));
-        assertTrue(mClient.requestTime(mServer.getAddress(), mServer.getPort(), 500, mNetwork));
+        assertTrue(mClient.requestTime(mServer.getAddress().getHostAddress(), mServer.getPort(), 500, mNetwork));
         assertEquals(1, mServer.numRequestsReceived());
         assertEquals(1, mServer.numRepliesSent());
 
@@ -184,10 +174,10 @@ public class SntpClientTest {
     /** Tests when the client is ahead of the server and in the next ERA. b/199481251. */
     @Test
     public void testRequestTime_era1ClientEra0Server() throws Exception {
-        when(mSystemTimeSupplier.get()).thenReturn(EARLY_ERA1_REQUEST_TIME);
+        when(mInstantSource.instant()).thenReturn(EARLY_ERA1_REQUEST_TIME);
 
         mServer.setServerReply(HexEncoding.decode(LATE_ERA_RESPONSE.toCharArray(), false));
-        assertTrue(mClient.requestTime(mServer.getAddress(), mServer.getPort(), 500, mNetwork));
+        assertTrue(mClient.requestTime(mServer.getAddress().getHostAddress(), mServer.getPort(), 500, mNetwork));
         assertEquals(1, mServer.numRequestsReceived());
         assertEquals(1, mServer.numRepliesSent());
 
@@ -197,10 +187,10 @@ public class SntpClientTest {
     /** Tests when the client and server are in ERA1. b/199481251. */
     @Test
     public void testRequestTime_era1ClientEra1Server() throws Exception {
-        when(mSystemTimeSupplier.get()).thenReturn(EARLY_ERA1_REQUEST_TIME);
+        when(mInstantSource.instant()).thenReturn(EARLY_ERA1_REQUEST_TIME);
 
         mServer.setServerReply(HexEncoding.decode(EARLY_ERA_RESPONSE.toCharArray(), false));
-        assertTrue(mClient.requestTime(mServer.getAddress(), mServer.getPort(), 500, mNetwork));
+        assertTrue(mClient.requestTime(mServer.getAddress().getHostAddress(), mServer.getPort(), 500, mNetwork));
         assertEquals(1, mServer.numRequestsReceived());
         assertEquals(1, mServer.numRepliesSent());
 
@@ -208,7 +198,7 @@ public class SntpClientTest {
     }
 
     private static void checkRequestTimeCalcs(
-            Instant clientTime, Instant serverTime, SntpClient client) {
+            Instant clientTime, Instant serverTime, NewSntpClient client) {
         // The tests don't attempt to control the elapsed time tracking, which influences the
         // round trip time (i.e. time spent in due to the network), but they control everything
         // else, so assertions are allowed some slop and round trip time just has to be >= 0.
@@ -265,15 +255,15 @@ public class SntpClientTest {
 
             // Create some symmetrical timestamps.
             Timestamp64 clientRequestTimestamp = Timestamp64.fromInstant(
-                    clientTime.minusMillis(simulatedClientElapsedTimeMillis / 2));
+                    Instant.ofJavaTimeInstant(clientTime.toJavaTimeInstant().minusMillis(simulatedClientElapsedTimeMillis / 2)));
             Timestamp64 clientResponseTimestamp = Timestamp64.fromInstant(
-                    clientTime.plusMillis(simulatedClientElapsedTimeMillis / 2));
+                    Instant.ofJavaTimeInstant(clientTime.toJavaTimeInstant().plusMillis(simulatedClientElapsedTimeMillis / 2)));
             Timestamp64 serverReceiveTimestamp = Timestamp64.fromInstant(
-                    serverTime.minusMillis(simulatedServerElapsedTimeMillis / 2));
+                    Instant.ofJavaTimeInstant(serverTime.toJavaTimeInstant().minusMillis(simulatedServerElapsedTimeMillis / 2)));
             Timestamp64 serverTransmitTimestamp = Timestamp64.fromInstant(
-                    serverTime.plusMillis(simulatedServerElapsedTimeMillis / 2));
+                    Instant.ofJavaTimeInstant(serverTime.toJavaTimeInstant().plusMillis(simulatedServerElapsedTimeMillis / 2)));
 
-            Duration actualOffset = SntpClient.calculateClockOffset(
+            Duration actualOffset = SntpClientEngine.calculateClientOffset(
                     clientRequestTimestamp, serverReceiveTimestamp,
                     serverTransmitTimestamp, clientResponseTimestamp);
 
@@ -287,41 +277,42 @@ public class SntpClientTest {
 
     private static Instant utcInstant(
             int year, int monthOfYear, int day, int hour, int minute, int second, int nanos) {
-        return LocalDateTime.of(year, monthOfYear, day, hour, minute, second, nanos)
-                .toInstant(ZoneOffset.UTC);
+        return Instant.ofJavaTimeInstant(
+                LocalDateTime.of(year, monthOfYear, day, hour, minute, second, nanos)
+                .toInstant(ZoneOffset.UTC));
     }
 
     @Test
     public void testDnsResolutionFailure() throws Exception {
         assertFalse(mClient.requestTime("ntp.server.doesnotexist.example",
-                SntpClient.STANDARD_NTP_PORT, 5000, mNetwork));
+                OldSntpClient.STANDARD_NTP_PORT, 5000, mNetwork));
     }
 
     @Test
     public void testTimeoutFailure() throws Exception {
-        when(mSystemTimeSupplier.get()).thenReturn(LATE_ERA0_REQUEST_TIME);
+        when(mInstantSource.instant()).thenReturn(LATE_ERA0_REQUEST_TIME);
 
         mServer.clearServerReply();
-        assertFalse(mClient.requestTime(mServer.getAddress(), mServer.getPort(), 500, mNetwork));
+        assertFalse(mClient.requestTime(mServer.getAddress().getHostAddress(), mServer.getPort(), 500, mNetwork));
         assertEquals(1, mServer.numRequestsReceived());
         assertEquals(0, mServer.numRepliesSent());
     }
 
     @Test
     public void testIgnoreLeapNoSync() throws Exception {
-        when(mSystemTimeSupplier.get()).thenReturn(LATE_ERA0_REQUEST_TIME);
+        when(mInstantSource.instant()).thenReturn(LATE_ERA0_REQUEST_TIME);
 
         final byte[] reply = HexEncoding.decode(LATE_ERA_RESPONSE.toCharArray(), false);
         reply[0] |= (byte) 0xc0;
         mServer.setServerReply(reply);
-        assertFalse(mClient.requestTime(mServer.getAddress(), mServer.getPort(), 500, mNetwork));
+        assertFalse(mClient.requestTime(mServer.getAddress().getHostAddress(), mServer.getPort(), 500, mNetwork));
         assertEquals(1, mServer.numRequestsReceived());
         assertEquals(1, mServer.numRepliesSent());
     }
 
     @Test
     public void testAcceptOnlyServerAndBroadcastModes() throws Exception {
-        when(mSystemTimeSupplier.get()).thenReturn(LATE_ERA0_REQUEST_TIME);
+        when(mInstantSource.instant()).thenReturn(LATE_ERA0_REQUEST_TIME);
 
         final byte[] reply = HexEncoding.decode(LATE_ERA_RESPONSE.toCharArray(), false);
         for (int i = 0; i <= 7; i++) {
@@ -329,7 +320,7 @@ public class SntpClientTest {
             reply[0] &= (byte) 0xf8;
             reply[0] |= (byte) i;
             mServer.setServerReply(reply);
-            final boolean rval = mClient.requestTime(mServer.getAddress(), mServer.getPort(), 500,
+            final boolean rval = mClient.requestTime(mServer.getAddress().getHostAddress(), mServer.getPort(), 500,
                     mNetwork);
             switch (i) {
                 case NTP_MODE_SERVER:
@@ -347,7 +338,7 @@ public class SntpClientTest {
 
     @Test
     public void testAcceptableStrataOnly() throws Exception {
-        when(mSystemTimeSupplier.get()).thenReturn(LATE_ERA0_REQUEST_TIME);
+        when(mInstantSource.instant()).thenReturn(LATE_ERA0_REQUEST_TIME);
 
         final int STRATUM_MIN = 1;
         final int STRATUM_MAX = 15;
@@ -357,7 +348,7 @@ public class SntpClientTest {
             final String logMsg = "stratum: " + i;
             reply[1] = (byte) i;
             mServer.setServerReply(reply);
-            final boolean rval = mClient.requestTime(mServer.getAddress(), mServer.getPort(), 500,
+            final boolean rval = mClient.requestTime(mServer.getAddress().getHostAddress(), mServer.getPort(), 500,
                     mNetwork);
             if (STRATUM_MIN <= i && i <= STRATUM_MAX) {
                 assertTrue(logMsg, rval);
@@ -371,126 +362,30 @@ public class SntpClientTest {
 
     @Test
     public void testZeroTransmitTime() throws Exception {
-        when(mSystemTimeSupplier.get()).thenReturn(LATE_ERA0_REQUEST_TIME);
+        when(mInstantSource.instant()).thenReturn(LATE_ERA0_REQUEST_TIME);
 
         final byte[] reply = HexEncoding.decode(LATE_ERA_RESPONSE.toCharArray(), false);
-        Arrays.fill(reply, TRANSMIT_TIME_OFFSET, TRANSMIT_TIME_OFFSET + 8, (byte) 0x00);
+        Arrays.fill(reply, SntpTestServer.TRANSMIT_TIME_OFFSET,
+                SntpTestServer.TRANSMIT_TIME_OFFSET + 8, (byte) 0x00);
         mServer.setServerReply(reply);
-        assertFalse(mClient.requestTime(mServer.getAddress(), mServer.getPort(), 500, mNetwork));
+        assertFalse(mClient.requestTime(mServer.getAddress().getHostAddress(), mServer.getPort(), 500, mNetwork));
         assertEquals(1, mServer.numRequestsReceived());
         assertEquals(1, mServer.numRepliesSent());
     }
 
     @Test
     public void testNonMatchingOriginateTime() throws Exception {
-        when(mSystemTimeSupplier.get()).thenReturn(LATE_ERA0_REQUEST_TIME);
+        when(mInstantSource.instant()).thenReturn(LATE_ERA0_REQUEST_TIME);
 
         final byte[] reply = HexEncoding.decode(LATE_ERA_RESPONSE.toCharArray(), false);
         mServer.setServerReply(reply);
         mServer.setGenerateValidOriginateTimestamp(false);
 
-        assertFalse(mClient.requestTime(mServer.getAddress(), mServer.getPort(), 500, mNetwork));
+        assertFalse(mClient.requestTime(mServer.getAddress().getHostAddress(), mServer.getPort(), 500, mNetwork));
         assertEquals(1, mServer.numRequestsReceived());
         assertEquals(1, mServer.numRepliesSent());
     }
 
-
-    private static class SntpTestServer {
-        private final Object mLock = new Object();
-        private final DatagramSocket mSocket;
-        private final InetAddress mAddress;
-        private final int mPort;
-        private byte[] mReply;
-        private boolean mGenerateValidOriginateTimestamp = true;
-        private int mRcvd;
-        private int mSent;
-        private Thread mListeningThread;
-
-        public SntpTestServer() {
-            mSocket = makeSocket();
-            mAddress = mSocket.getLocalAddress();
-            mPort = mSocket.getLocalPort();
-            Log.d(TAG, "testing server listening on (" + mAddress + ", " + mPort + ")");
-
-            mListeningThread = new Thread() {
-                public void run() {
-                    while (true) {
-                        byte[] buffer = new byte[512];
-                        DatagramPacket ntpMsg = new DatagramPacket(buffer, buffer.length);
-                        try {
-                            mSocket.receive(ntpMsg);
-                        } catch (IOException e) {
-                            Log.e(TAG, "datagram receive error: " + e);
-                            break;
-                        }
-                        synchronized (mLock) {
-                            mRcvd++;
-                            if (mReply == null) { continue; }
-                            if (mGenerateValidOriginateTimestamp) {
-                                // Copy the transmit timestamp into originate timestamp: This is
-                                // validated by well-behaved clients.
-                                System.arraycopy(ntpMsg.getData(), TRANSMIT_TIME_OFFSET,
-                                        mReply, ORIGINATE_TIME_OFFSET, 8);
-                            } else {
-                                // Fill it with junk instead.
-                                Arrays.fill(mReply, ORIGINATE_TIME_OFFSET,
-                                        ORIGINATE_TIME_OFFSET + 8, (byte) 0xFF);
-                            }
-                            ntpMsg.setData(mReply);
-                            ntpMsg.setLength(mReply.length);
-                            try {
-                                mSocket.send(ntpMsg);
-                            } catch (IOException e) {
-                                Log.e(TAG, "datagram send error: " + e);
-                                break;
-                            }
-                            mSent++;
-                        }
-                    }
-                    mSocket.close();
-                }
-            };
-            mListeningThread.start();
-        }
-
-        private DatagramSocket makeSocket() {
-            DatagramSocket socket;
-            try {
-                socket = new DatagramSocket(0, InetAddress.getLoopbackAddress());
-            } catch (SocketException e) {
-                Log.e(TAG, "Failed to create test server socket: " + e);
-                return null;
-            }
-            return socket;
-        }
-
-        public void clearServerReply() {
-            setServerReply(null);
-        }
-
-        public void setServerReply(byte[] reply) {
-            synchronized (mLock) {
-                mReply = reply;
-                mRcvd = 0;
-                mSent = 0;
-            }
-        }
-
-        /**
-         * Controls the test server's behavior of copying the client's transmit timestamp into the
-         * response's originate timestamp (which is required of a real server).
-         */
-        public void setGenerateValidOriginateTimestamp(boolean enabled) {
-            synchronized (mLock) {
-                mGenerateValidOriginateTimestamp = enabled;
-            }
-        }
-
-        public InetAddress getAddress() { return mAddress; }
-        public int getPort() { return mPort; }
-        public int numRequestsReceived() { synchronized (mLock) { return mRcvd; } }
-        public int numRepliesSent() { synchronized (mLock) { return mSent; } }
-    }
 
     /**
      * Generates the "real" server time assuming it is exactly between the receive and transmit
@@ -502,8 +397,8 @@ public class SntpClientTest {
         Timestamp64 transmitTimestamp = Timestamp64.fromString(transmitTimestampString);
         Duration serverProcessingTime =
                 Duration64.between(receiveTimestamp, transmitTimestamp).toDuration();
-        return receiveTimestamp.toInstant(era)
-                .plusMillis(serverProcessingTime.dividedBy(2).toMillis());
+        return Instant.ofJavaTimeInstant(receiveTimestamp.toInstant(era).toJavaTimeInstant()
+                .plusMillis(serverProcessingTime.dividedBy(2).toMillis()));
     }
 
     private static void assertNearlyEquals(long expected, long actual, long allowedSlop) {

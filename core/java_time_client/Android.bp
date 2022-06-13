@@ -1,0 +1,36 @@
+// TODO Repackage with currysrc instead? That will get us all the upstream tests. We can also drop
+//   java.time / Objects swap-ins.
+
+filegroup {
+    name: "java_time_client-android-sources",
+    srcs: [
+        "repackaged/android/java/com/android/time/client/base/*.java",
+        "repackaged/android/java/com/android/time/client/base/annotations/*.java",
+        "repackaged/android/java/com/android/time/client/base/impl/*.java",
+        "repackaged/android/java/com/android/time/client/sntp/*.java",
+        "repackaged/android/java/com/android/time/client/sntp/impl/*.java",
+    ],
+    exclude_srcs: [
+        // Not used in the Android platform.
+        "repackaged/android/java/com/android/time/client/base/LinearAdjustmentTick.java",
+    ],
+    visibility: ["//frameworks/base"],
+}
+
+filegroup {
+    name: "java_time_client-android-test-sources",
+    srcs: [
+        "repackaged/android/java/com/android/time/client/base/testing/*.java",
+        "repackaged/android/java/com/android/time/client/sntp/testing/*.java",
+        "repackaged/android/javatests/com/android/time/client/base/*.java",
+        "repackaged/android/javatests/com/android/time/client/base/annotations/*.java",
+        "repackaged/android/javatests/com/android/time/client/base/impl/*.java",
+        "repackaged/android/javatests/com/android/time/client/sntp/*.java",
+        "repackaged/android/javatests/com/android/time/client/sntp/impl/*.java",
+    ],
+    exclude_srcs: [
+        // Not used in the Android platform.
+        "repackaged/android/javatests/com/android/time/client/base/LinearAdjustmentTickTest.java",
+    ],
+    visibility: ["//frameworks/base/core/tests/coretests"],
+}
