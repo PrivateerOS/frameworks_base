@@ -14349,11 +14349,15 @@ public class ActivityManagerService extends IActivityManager.Stub
                             app.processName, app.toShortString(), cpuLimit, app)) {
                     mHandler.post(() -> {
                         synchronized (ActivityManagerService.this) {
+                            if (app.getThread() == null
+                               || app.mState.getSetProcState() < ActivityManager.PROCESS_STATE_HOME) {
+                                   return;
+                            }
                             app.killLocked("excessive cpu " + cpuTimeUsed + " during "
-                                    + uptimeSince + " dur=" + checkDur + " limit=" + cpuLimit,
-                                    ApplicationExitInfo.REASON_EXCESSIVE_RESOURCE_USAGE,
-                                    ApplicationExitInfo.SUBREASON_EXCESSIVE_CPU,
-                                    true);
+                                + uptimeSince + " dur=" + checkDur + " limit=" + cpuLimit,
+                                ApplicationExitInfo.REASON_EXCESSIVE_RESOURCE_USAGE,
+                                ApplicationExitInfo.SUBREASON_EXCESSIVE_CPU,
+                                true);
                         }
                     });
                     profile.reportExcessiveCpu();
@@ -14373,12 +14377,16 @@ public class ActivityManagerService extends IActivityManager.Stub
                 if (checkExcessivePowerUsageLPr(uptimeSince, doCpuKills, cpuTimeUsed,
                             app.processName, r.toString(), cpuLimit, app)) {
                     mHandler.post(() -> {
-                        synchronized (ActivityManagerService.this) {
+                        synchronized (ActivityManagerService.this) {                       
+                            if (app.getThread() == null
+                               || app.mState.getSetProcState() < ActivityManager.PROCESS_STATE_HOME) {
+                                   return;
+                            }
                             mPhantomProcessList.killPhantomProcessGroupLocked(app, r,
-                                    ApplicationExitInfo.REASON_EXCESSIVE_RESOURCE_USAGE,
-                                    ApplicationExitInfo.SUBREASON_EXCESSIVE_CPU,
-                                    "excessive cpu " + cpuTimeUsed + " during "
-                                    + uptimeSince + " dur=" + checkDur + " limit=" + cpuLimit);
+                                ApplicationExitInfo.REASON_EXCESSIVE_RESOURCE_USAGE,
+                                ApplicationExitInfo.SUBREASON_EXCESSIVE_CPU,
+                                "excessive cpu " + cpuTimeUsed + " during "
+                                + uptimeSince + " dur=" + checkDur + " limit=" + cpuLimit);
                         }
                     });
                     return false;
