@@ -52,7 +52,6 @@ cc_binary {
     ],
 
     local_include_dirs: ["src"],
-    generated_headers: ["framework-cppstream-protos"],
 
     proto: {
         type: "lite",
@@ -74,6 +73,7 @@ cc_binary {
     static_libs: [
         "libincidentcompanion",
         "libplatformprotos",
+        "framework-cppstream-protos",
     ],
 
     product_variables: {
@@ -81,7 +81,6 @@ cc_binary {
             cflags: ["-DALLOW_RESTRICTED_SECTIONS=1"],
         },
     },
-
 
     init_rc: ["incidentd.rc"],
 }
@@ -107,7 +106,6 @@ cc_test {
     ],
 
     local_include_dirs: ["src"],
-    generated_headers: ["framework-cppstream-protos"],
 
     srcs: [
         "tests/**/*.cpp",
@@ -131,6 +129,7 @@ cc_test {
         "libgmock",
         "libincidentcompanion",
         "libplatformprotos-test",
+        "framework-cppstream-protos",
     ],
     shared_libs: [
         "libbase",

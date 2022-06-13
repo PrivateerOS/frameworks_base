@@ -45,23 +45,16 @@ gensrcs {
     output_extension: "srcjar",
 }
 
-gensrcs {
+cc_library {
     name: "framework-cppstream-protos",
-    depfile: true,
 
-    tools: [
-        "aprotoc",
-        "protoc-gen-cppstream",
-    ],
-
-    cmd: "mkdir -p $(genDir) " +
-        "&& $(location aprotoc) " +
-        "  --plugin=$(location protoc-gen-cppstream) " +
-        "  --dependency_out=$(depfile) " +
-        "  --cppstream_out=$(genDir) " +
-        "  -Iexternal/protobuf/src " +
-        "  -I . " +
-        "  $(in)",
+    proto: {
+        export_proto_headers: true,
+        type: "stream",
+        include_dirs: [
+            "external/protobuf/src",
+        ],
+    },
 
     srcs: [
         ":framework-connectivity-protos",
@@ -73,7 +66,11 @@ gensrcs {
         ":service-permission-protos",
     ],
 
-    output_extension: "proto.h",
+    cflags: [
+        "-Wall",
+        "-Werror",
+        "-Wno-unused-parameter",
+    ],
 }
 
 // ====  java proto host library  ==============================
