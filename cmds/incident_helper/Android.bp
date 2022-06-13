@@ -39,7 +39,7 @@ cc_defaults {
         "-Wall",
         "-Werror",
         "-g",
-        "-O0"
+        "-O0",
     ],
 
     local_include_dirs: [
@@ -53,8 +53,6 @@ cc_defaults {
         "src/ih_util.cpp",
     ],
 
-    generated_headers: ["framework-cppstream-protos"],
-
     shared_libs: [
         "libbase",
         "liblog",
@@ -67,8 +65,8 @@ cc_binary {
     name: "incident_helper",
     defaults: ["incident_helper_defaults"],
     srcs: ["src/main.cpp"],
+    static_libs: ["framework-cppstream-protos"],
 }
-
 
 cc_test {
     name: "incident_helper_test",
@@ -86,11 +84,12 @@ cc_test {
 
     static_libs: [
         "libgmock",
-        "libplatformprotos"
+        "libplatformprotos",
+        "framework-cppstream-protos",
     ],
 
     shared_libs: [
-        "libprotobuf-cpp-full"
+        "libprotobuf-cpp-full",
     ],
     proto: {
         type: "full",
