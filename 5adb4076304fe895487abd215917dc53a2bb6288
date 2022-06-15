@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "91087507_c8761cb4",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2109,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2022-06-15T12:15:12Z",
+      "side": 1,
+      "message": "If you remove this, do you still get the test failure?",
+      "range": {
+        "startLine": 2109,
+        "startChar": 0,
+        "endLine": 2109,
+        "endChar": 33
+      },
+      "revId": "5adb4076304fe895487abd215917dc53a2bb6288",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
