@@ -184,11 +184,20 @@ public class TestHarnessModeService extends SystemService {
         AdbManagerInternal adbManager = LocalServices.getService(AdbManagerInternal.class);
 
         if (adbManager.getAdbKeysFile() != null) {
+            Slog.d(TAG, "Writing ADB Keys file");
             writeBytesToFile(persistentData.mAdbKeys, adbManager.getAdbKeysFile().toPath());
+            Slog.d(TAG, "Wrote ADB Keys file");
+        } else {
+            Slog.d(TAG, "Not restoring adb keys file");
         }
         if (adbManager.getAdbTempKeysFile() != null) {
+            Slog.d(TAG, "Writing ADB Temp Keys file");
             writeBytesToFile(persistentData.mAdbTempKeys, adbManager.getAdbTempKeysFile().toPath());
+            Slog.d(TAG, "Wrote ADB Temp Keys file");
+        } else {
+            Slog.d(TAG, "Not restoring adb temp keys file");
         }
+        adbManager.notifyKeyFilesUpdated();
     }
 
     private void configureUser() {
