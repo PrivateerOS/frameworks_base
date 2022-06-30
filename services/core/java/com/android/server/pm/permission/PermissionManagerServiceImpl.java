@@ -3276,11 +3276,11 @@ public class PermissionManagerServiceImpl implements PermissionManagerServiceInt
         final String containingApexPackageName =
                 apexManager.getActiveApexPackageNameContainingPackage(packageName);
         if (isInSystemConfigPrivAppPermissions(pkg, permissionName,
-                containingApexPackageName)) {
+                containingApexPackageName, packageSetting)) {
             return true;
         }
         if (isInSystemConfigPrivAppDenyPermissions(pkg, permissionName,
-                containingApexPackageName)) {
+                containingApexPackageName, packageSetting)) {
             return false;
         }
         // Updated system apps do not need to be allowlisted
@@ -3320,7 +3320,8 @@ public class PermissionManagerServiceImpl implements PermissionManagerServiceInt
     }
 
     private boolean isInSystemConfigPrivAppPermissions(@NonNull AndroidPackage pkg,
-            @NonNull String permission, String containingApexPackageName) {
+            @NonNull String permission, String containingApexPackageName,
+            @NonNull PackageStateInternal pkgSetting) {
         final SystemConfig systemConfig = SystemConfig.getInstance();
         final Set<String> permissions;
         if (pkg.isVendor()) {
@@ -3350,7 +3351,15 @@ public class PermissionManagerServiceImpl implements PermissionManagerServiceInt
                     permissions = privAppPermissions;
                 }
             } else {
-                permissions = apexPermissions;
+                if (apexPermissions == null) {
+                    Slog.d(TAG, "Package " + pkg.getPackageName() + " is an APK in APEX,"
+                            + " and package might have been renamed, checking permissions"
+                            + " for original name " + pkgSetting.getRealName());
+                    permissions = systemConfig.getApexPrivAppPermissions(
+                            apexName, pkgSetting.getRealName());
+                } else {
+                    permissions = apexPermissions;
+                }
             }
         } else {
             permissions = systemConfig.getPrivAppPermissions(pkg.getPackageName());
@@ -3359,9 +3368,10 @@ public class PermissionManagerServiceImpl implements PermissionManagerServiceInt
     }
 
     private boolean isInSystemConfigPrivAppDenyPermissions(@NonNull AndroidPackage pkg,
-            @NonNull String permission, String containingApexPackageName) {
+            @NonNull String permission, String containingApexPackageName,
+            @NonNull PackageStateInternal pkgSetting) {
         final SystemConfig systemConfig = SystemConfig.getInstance();
-        final Set<String> permissions;
+        Set<String> permissions;
         if (pkg.isVendor()) {
             permissions = systemConfig.getVendorPrivAppDenyPermissions(pkg.getPackageName());
         } else if (pkg.isProduct()) {
@@ -3371,6 +3381,13 @@ public class PermissionManagerServiceImpl implements PermissionManagerServiceInt
         } else if (containingApexPackageName != null) {
             permissions = systemConfig.getApexPrivAppDenyPermissions(containingApexPackageName,
                     pkg.getPackageName());
+            if (permissions == null) {
+                Slog.d(TAG, "Package " + pkg.getPackageName() + " is an APK in APEX,"
+                        + " and package might have been renamed, checking denied"
+                        + " permissions for original name " + pkgSetting.getRealName());
+                permissions = systemConfig.getApexPrivAppDenyPermissions(containingApexPackageName,
+                        pkgSetting.getRealName());
+            }
         } else {
             permissions = systemConfig.getPrivAppDenyPermissions(pkg.getPackageName());
         }
