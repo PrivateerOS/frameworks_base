@@ -3,6 +3,46 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "31745023_99f7c09d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1072623
+      },
+      "writtenOn": "2022-06-30T15:46:41Z",
+      "side": 1,
+      "message": "Can you add more details as to what exactly you tested \"manually\"?\n\nAlso, please look at adding tests to `frameworks/base/services/tests/wmtests/src/com/android/server/wm/ActivityRecordTests.java` or any relevant classes.",
+      "range": {
+        "startLine": 11,
+        "startChar": 6,
+        "endLine": 11,
+        "endChar": 14
+      },
+      "revId": "1eeeb84078f0abcf7f3a7edebb0b5ad038b62237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8fe0d4bd_1ed7a046",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1072623
+      },
+      "writtenOn": "2022-06-30T15:46:41Z",
+      "side": 1,
+      "message": "Please add the `Bug: \u003cBUG_NUMBER\u003e` line.",
+      "revId": "1eeeb84078f0abcf7f3a7edebb0b5ad038b62237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "22c641a3_0472426f",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 5
