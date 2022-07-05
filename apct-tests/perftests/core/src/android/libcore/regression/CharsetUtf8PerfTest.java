@@ -59,12 +59,12 @@ public class CharsetUtf8PerfTest {
 
     @Test
     public void time_ascii() {
-        makeUnicodeRange(0, 0x7f, mNoOfBytes / 0x80);
+        makeUnicodeRange(0, 0x0f, mNoOfBytes / 0x10);
     }
 
     @Test
     public void time_bmp2() {
-        makeUnicodeRange(0x0080, 0x07ff, mNoOfBytes / 2 / 0x780);
+        makeUnicodeRange(0x0010, 0x07ff, mNoOfBytes / 2 / 0x7f0);
     }
 
     @Test
