@@ -128,6 +128,30 @@
       },
       "revId": "49600404c037dcf10ee40e6e5c8dc7fc729e5bbc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a30dab26_fa1f6072",
+        "filename": "packages/SystemUI/src/com/android/systemui/usb/UsbContaminantActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1953626
+      },
+      "writtenOn": "2022-07-07T00:49:00Z",
+      "side": 1,
+      "message": "Dear badhri@google.com san,\nCould you answer whether we should change the code with \"else\" or not?  We think it is no problem without \"else\".",
+      "parentUuid": "1cf83935_c41aa30e",
+      "range": {
+        "startLine": 78,
+        "startChar": 8,
+        "endLine": 78,
+        "endChar": 44
+      },
+      "revId": "49600404c037dcf10ee40e6e5c8dc7fc729e5bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
