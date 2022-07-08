@@ -16,6 +16,23 @@
       "message": "Hello Google team,\n\nI am submitting a few changes in the AudioFormat class to enable support for two additional DTS compressed audio formats.\nRequesting you to review the proposed changes and mark your feedback.",
       "revId": "8ff51f8c78d55ecb7b033cc732ef4e579107645b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d73724c0_5180df1d",
+        "filename": "core/api/current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 19232,
+      "author": {
+        "id": 1659435
+      },
+      "writtenOn": "2022-07-08T12:18:39Z",
+      "side": 1,
+      "message": "Do we also need a separate encoding like ENCODING_DTS_HD_LBR for MEDIA_MIMETYPE_AUDIO_VND_DTSHD_PROFILE_LBR, or that just uses one of the existing ENCODING_DTS_HD/UHD?",
+      "revId": "8ff51f8c78d55ecb7b033cc732ef4e579107645b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
