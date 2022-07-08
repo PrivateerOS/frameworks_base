@@ -33,6 +33,29 @@
       "message": "Do we also need a separate encoding like ENCODING_DTS_HD_LBR for MEDIA_MIMETYPE_AUDIO_VND_DTSHD_PROFILE_LBR, or that just uses one of the existing ENCODING_DTS_HD/UHD?",
       "revId": "8ff51f8c78d55ecb7b033cc732ef4e579107645b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee397f54_38d2b0ee",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1108919
+      },
+      "writtenOn": "2022-07-08T20:34:00Z",
+      "side": 1,
+      "message": "we\u0027re skipping 0x2C000000 through 0x2F000000?  \nif we\u0027ve got a reason, then we should document the gap.",
+      "range": {
+        "startLine": 423,
+        "startChar": 53,
+        "endLine": 423,
+        "endChar": 59
+      },
+      "revId": "8ff51f8c78d55ecb7b033cc732ef4e579107645b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
