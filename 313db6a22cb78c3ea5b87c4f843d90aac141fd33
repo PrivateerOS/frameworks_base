@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b492ac9_bd774a00",
+        "filename": "apct-tests/perftests/core/src/android/libcore/regression/CharsetUtf8PerfTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1071150
+      },
+      "writtenOn": "2022-07-12T12:18:59Z",
+      "side": 1,
+      "message": "`repeated` looks like it is zero for all the tests here except for `time_ascii`, it might be better to ensure repeated \u003e\u003d 1.",
+      "range": {
+        "startLine": 54,
+        "startChar": 32,
+        "endLine": 54,
+        "endChar": 40
+      },
+      "revId": "313db6a22cb78c3ea5b87c4f843d90aac141fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
