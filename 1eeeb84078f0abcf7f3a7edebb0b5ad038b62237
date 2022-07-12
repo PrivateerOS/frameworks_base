@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d7abaa06_c0c68df9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1948576
+      },
+      "writtenOn": "2022-07-12T23:28:44Z",
+      "side": 1,
+      "message": "Hi Louis, thanks for the review, added the bug ID info in commit message, you can refer to the details in the ticket.",
+      "parentUuid": "6422e2e5_65200d8d",
+      "range": {
+        "startLine": 9,
+        "startChar": 278,
+        "endLine": 9,
+        "endChar": 358
+      },
+      "revId": "1eeeb84078f0abcf7f3a7edebb0b5ad038b62237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "31745023_99f7c09d",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
