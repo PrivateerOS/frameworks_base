@@ -45,6 +45,30 @@
       },
       "revId": "1d468bc197fdb3ae189ed34d96070beee73ef430",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ef5747e_a43ce759",
+        "filename": "services/core/java/com/android/server/pm/permission/PermissionManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5700,
+      "author": {
+        "id": 1572720
+      },
+      "writtenOn": "2022-07-12T18:06:50Z",
+      "side": 1,
+      "message": "Closing. Duplicate comment",
+      "parentUuid": "cf595f30_f0b6aa56",
+      "range": {
+        "startLine": 5699,
+        "startChar": 20,
+        "endLine": 5700,
+        "endChar": 80
+      },
+      "revId": "1d468bc197fdb3ae189ed34d96070beee73ef430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
