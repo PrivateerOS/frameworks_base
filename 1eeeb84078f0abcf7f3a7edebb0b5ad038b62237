@@ -49,6 +49,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ae166cd1_b19a5488",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1948576
+      },
+      "writtenOn": "2022-07-12T23:27:41Z",
+      "side": 1,
+      "message": "Added bug id, and more info about manually verification. Also added the test steps in Google ticket 201568631",
+      "parentUuid": "31745023_99f7c09d",
+      "range": {
+        "startLine": 11,
+        "startChar": 6,
+        "endLine": 11,
+        "endChar": 14
+      },
+      "revId": "1eeeb84078f0abcf7f3a7edebb0b5ad038b62237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8fe0d4bd_1ed7a046",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -60,6 +84,24 @@
       "writtenOn": "2022-06-30T15:46:41Z",
       "side": 1,
       "message": "Please add the `Bug: \u003cBUG_NUMBER\u003e` line.",
+      "revId": "1eeeb84078f0abcf7f3a7edebb0b5ad038b62237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f50e4618_a376beb2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1948576
+      },
+      "writtenOn": "2022-07-12T23:27:41Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "8fe0d4bd_1ed7a046",
       "revId": "1eeeb84078f0abcf7f3a7edebb0b5ad038b62237",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
