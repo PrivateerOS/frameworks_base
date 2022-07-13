@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5513d7bc_16f991b1",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2607,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-07-13T01:12:52Z",
+      "side": 1,
+      "message": "Question - why protected? Is this overridden?",
+      "range": {
+        "startLine": 2607,
+        "startChar": 4,
+        "endLine": 2607,
+        "endChar": 13
+      },
+      "revId": "836083e2647202ca15c10ebe892cdf316bedec2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
