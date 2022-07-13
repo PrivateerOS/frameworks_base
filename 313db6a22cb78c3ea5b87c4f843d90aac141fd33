@@ -22,6 +22,30 @@
       },
       "revId": "313db6a22cb78c3ea5b87c4f843d90aac141fd33",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f191c977_18d8e0f3",
+        "filename": "apct-tests/perftests/core/src/android/libcore/regression/CharsetUtf8PerfTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1893966
+      },
+      "writtenOn": "2022-07-13T10:26:01Z",
+      "side": 1,
+      "message": "Right, just got rid of the repetitions altogether and decided to use a new builder for each of the benchmarked calls.",
+      "parentUuid": "7b492ac9_bd774a00",
+      "range": {
+        "startLine": 54,
+        "startChar": 32,
+        "endLine": 54,
+        "endChar": 40
+      },
+      "revId": "313db6a22cb78c3ea5b87c4f843d90aac141fd33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
