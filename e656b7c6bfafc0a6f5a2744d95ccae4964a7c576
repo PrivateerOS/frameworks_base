@@ -94,6 +94,30 @@
       },
       "revId": "e656b7c6bfafc0a6f5a2744d95ccae4964a7c576",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4fe704e5_1bb87f03",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3043,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2022-07-20T19:40:08Z",
+      "side": 1,
+      "message": "Yes. Can add security exception.",
+      "parentUuid": "fe0ef22a_4f6217d7",
+      "range": {
+        "startLine": 3043,
+        "startChar": 0,
+        "endLine": 3043,
+        "endChar": 88
+      },
+      "revId": "e656b7c6bfafc0a6f5a2744d95ccae4964a7c576",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
