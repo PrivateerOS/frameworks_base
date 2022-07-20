@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "394feee7_4ac042ea",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3043,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2022-07-20T19:28:19Z",
+      "side": 1,
+      "message": "as we started to rethrow the exception, add details of what all exception can be expected",
+      "range": {
+        "startLine": 3043,
+        "startChar": 0,
+        "endLine": 3043,
+        "endChar": 88
+      },
+      "revId": "e656b7c6bfafc0a6f5a2744d95ccae4964a7c576",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
