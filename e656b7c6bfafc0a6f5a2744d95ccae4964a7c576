@@ -70,6 +70,30 @@
       },
       "revId": "e656b7c6bfafc0a6f5a2744d95ccae4964a7c576",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe0ef22a_4f6217d7",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3043,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2022-07-20T19:39:21Z",
+      "side": 1,
+      "message": "Apparently IllegalStateException is an unchecked exception as well. Since we are refactoring all the subscription manager API surfaces. I\u0027ll review all the APIs and determine if we want to add RuntimeException to the doc or not. Will discuss in the API meeting.",
+      "parentUuid": "3f67b66d_823007d5",
+      "range": {
+        "startLine": 3043,
+        "startChar": 0,
+        "endLine": 3043,
+        "endChar": 88
+      },
+      "revId": "e656b7c6bfafc0a6f5a2744d95ccae4964a7c576",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
