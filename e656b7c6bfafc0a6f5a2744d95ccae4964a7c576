@@ -46,6 +46,30 @@
       },
       "revId": "e656b7c6bfafc0a6f5a2744d95ccae4964a7c576",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af73be2b_ce8139e1",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3043,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2022-07-20T19:37:21Z",
+      "side": 1,
+      "message": "ok, but can we add securityException that will be thrown as part of permission check",
+      "parentUuid": "3f67b66d_823007d5",
+      "range": {
+        "startLine": 3043,
+        "startChar": 0,
+        "endLine": 3043,
+        "endChar": 88
+      },
+      "revId": "e656b7c6bfafc0a6f5a2744d95ccae4964a7c576",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
