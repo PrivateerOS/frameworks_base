@@ -75,6 +75,24 @@
       "parentUuid": "21a97aca_bc491633",
       "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eba431c0_558229cb",
+        "filename": "services/tests/PackageManagerServiceTests/appenumeration/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2022-07-21T17:54:10Z",
+      "side": 1,
+      "message": "When we say \u0027suite\u0027, it\u0027s less about how the test is being run (atest, CI, etc) and more about the TF elements that it uses. This work is actually for Atest Bazel mode which creates Bazel test targets to run the tests. The targets we generate have \u0027compatibility-tradefed` if the test is part of \u0027CTS\u0027, etc.\n\n`FilePusher` is not present in \u0027core\u0027 TF but in the dependency that was added.\n\nWe can\u0027t add `compatibility-tradefed` to all tests because it\u0027s got much more than is usually required.\n\nLet me know if I still haven\u0027t addressed your concern.",
+      "parentUuid": "4c24a9dc_f7edc580",
+      "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
