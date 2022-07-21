@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dc0b64d5_06553839",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2022-07-21T16:30:32Z",
+      "side": 1,
+      "message": "Add missing test dependencies for AppEnumerationInternalTests\n\nAll of a test\u0027s should be explicitly declared in the Soong build module to enable infrastructure features that ensure correctness and optimize runtime.\n\nThe `FilePusher` class which is defined in `compatibility-tradefed` is required because the corresponding TF test config has a target preparer that uses the class.\n\nNote that we would not normally need to add `compatibility-tradefed` to a test that\u0027s part of a test suite (e.g. CTS, etc) since the dependency is implicit. It is required in this case, however, because the test is not part of any suite.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 251
+      },
+      "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "07d5770d_87675803",
         "filename": "services/tests/PackageManagerServiceTests/appenumeration/Android.bp",
         "patchSetId": 1
@@ -14,6 +37,24 @@
       "writtenOn": "2022-07-21T14:21:11Z",
       "side": 1,
       "message": "I don\u0027t think it is necessary for every test to declare this dependency, isn\u0027t it already part of tradefed?",
+      "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21a97aca_bc491633",
+        "filename": "services/tests/PackageManagerServiceTests/appenumeration/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2022-07-21T16:30:32Z",
+      "side": 1,
+      "message": "The `compatibility-tradefed` dependency is only required for test suites (CTS, etc) and we normally deduce that. In this case however, we need an explicit dependency because the test is not part of a \u0027compatibility\u0027 suite but has a dependency.\n\nI proposed a comment that clarifies that.",
+      "parentUuid": "07d5770d_87675803",
       "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
