@@ -93,6 +93,24 @@
       "parentUuid": "4c24a9dc_f7edc580",
       "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a061172_04a093ba",
+        "filename": "services/tests/PackageManagerServiceTests/appenumeration/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-07-21T18:17:59Z",
+      "side": 1,
+      "message": "But why is that based on suite?  I view the suite as \"package this test up so it can be distributed\", and not something that significantly changes how a test is designed or which dependencies it has to declare.  It seems really confusing to test developers if they have to declare compatibility-tradefed in some cases, but not in others, and the decision is based on implementation details of the suite.\n\nWhy is it reasonable for Atest Bazel to assume FilePusher is needed for all CTS tests, but not for non-CTS tests?\n\nOr maybe a different way to look at this is that if compatibility-tradefed is part of CTS, why is it necessary for a test outside of CTS?  In this case I think its actually not necessary, FilePusher seems to be a wrapper around PushFilePreparer that adds an \"append-bitness\" flag, which isn\u0027t used by this test.  I think if this test used PushFilePreparer you could drop the extra dependency.   But that still seems confusing for test developers, they probably just copied FilePusher from a CTS test here and now their test can\u0027t run with Bazel, when the original test could.",
+      "parentUuid": "eba431c0_558229cb",
+      "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
