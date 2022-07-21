@@ -22,6 +22,30 @@
       },
       "revId": "44667af1b0d0d15d67fee8c057dcfa5f28844a58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "266a28fd_4351049d",
+        "filename": "services/core/java/com/android/server/wm/ActivityRecord.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 9026,
+      "author": {
+        "id": 1948576
+      },
+      "writtenOn": "2022-07-21T21:41:40Z",
+      "side": 1,
+      "message": "Hi Felipe,\nThanks for the comments. I think it\u0027s in the critical path when resume top activity. For your suggestions, I don\u0027t think it works. It doesn\u0027t check the user state. For the case what I mentioned, the current user id has been set to the new foreground user, so mWmService.isCurrentProfile return true;",
+      "parentUuid": "ee2c94f5_89fb6dc0",
+      "range": {
+        "startLine": 9022,
+        "startChar": 8,
+        "endLine": 9026,
+        "endChar": 9
+      },
+      "revId": "44667af1b0d0d15d67fee8c057dcfa5f28844a58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
