@@ -57,6 +57,24 @@
       "parentUuid": "07d5770d_87675803",
       "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c24a9dc_f7edc580",
+        "filename": "services/tests/PackageManagerServiceTests/appenumeration/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-07-21T16:43:55Z",
+      "side": 1,
+      "message": "I\u0027m not sure how it\u0027s relevant that a test is part of a test suite, since it could also be run with atest outside of that test suite.  We assume the existence of tradefed, wouldn\u0027t it be reasonable to assume that all tests being run with tradefed will use `FilePusher`?",
+      "parentUuid": "21a97aca_bc491633",
+      "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
