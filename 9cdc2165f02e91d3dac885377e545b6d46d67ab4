@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07d5770d_87675803",
+        "filename": "services/tests/PackageManagerServiceTests/appenumeration/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-07-21T14:21:11Z",
+      "side": 1,
+      "message": "I don\u0027t think it is necessary for every test to declare this dependency, isn\u0027t it already part of tradefed?",
+      "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
