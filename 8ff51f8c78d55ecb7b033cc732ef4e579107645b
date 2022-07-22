@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ef296644_47ff5def",
+        "filename": "core/api/current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 19232,
+      "author": {
+        "id": 1938941
+      },
+      "writtenOn": "2022-07-22T15:18:14Z",
+      "side": 1,
+      "message": "Even-though we are adding a separate mime type(audio/vnd.dts.hd;profile\u003dlbr) for DTS-LBR stream type(as there is a unique ‘4CC tag’ for LBR), it is acceptable to use the ENCODING_DTS_HD as the audio-format type.\n\nThe LBR stream decoding capability of any sink device connected over HDMI will be reported as \u0027ENCODING_DTS_HD\u0027(through the EDID SAD bytes). This is because the DTS-HD decoders can decode the LBR bit-stream type. So the AudioTrack can name this stream type as ENCODING_DTS_HD.",
+      "parentUuid": "d73724c0_5180df1d",
+      "revId": "8ff51f8c78d55ecb7b033cc732ef4e579107645b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ee397f54_38d2b0ee",
         "filename": "media/java/android/media/AudioSystem.java",
         "patchSetId": 1
