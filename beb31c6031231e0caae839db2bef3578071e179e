@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "870bfa72_e80ad41e",
+        "filename": "identity/java/android/security/identity/Util.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2022-07-22T13:49:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1ef9c3fc_22948858",
+      "range": {
+        "startLine": 77,
+        "startChar": 61,
+        "endLine": 77,
+        "endChar": 65
+      },
+      "revId": "beb31c6031231e0caae839db2bef3578071e179e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "055f371b_37e04f53",
@@ -54,6 +78,30 @@
       "writtenOn": "2022-07-21T22:40:34Z",
       "side": 1,
       "message": "No need for the else if. You can always execute this branch. Same goes for the branch below on line 92.",
+      "range": {
+        "startLine": 82,
+        "startChar": 11,
+        "endLine": 82,
+        "endChar": 44
+      },
+      "revId": "beb31c6031231e0caae839db2bef3578071e179e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9b1848d_f7773896",
+        "filename": "identity/java/android/security/identity/Util.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2022-07-22T13:49:46Z",
+      "side": 1,
+      "message": "I actually prefer this form b/c it makes it explicit when it\u0027s hit and also easier to insert a logging statement when that path happens (quite rarely as expected if you do the math). Anyway, removed as requested.",
+      "parentUuid": "055f371b_37e04f53",
       "range": {
         "startLine": 82,
         "startChar": 11,
