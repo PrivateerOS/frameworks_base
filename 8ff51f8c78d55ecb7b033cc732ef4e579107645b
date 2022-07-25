@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "55de4852_5729a9bf",
+        "filename": "core/api/current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 19232,
+      "author": {
+        "id": 1659435
+      },
+      "writtenOn": "2022-07-25T10:09:28Z",
+      "side": 1,
+      "message": "Got it, thanks!",
+      "parentUuid": "ef296644_47ff5def",
+      "revId": "8ff51f8c78d55ecb7b033cc732ef4e579107645b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ee397f54_38d2b0ee",
