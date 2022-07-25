@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1f2cd6e_602be91d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1890551
+      },
+      "writtenOn": "2022-07-25T03:57:41Z",
+      "side": 1,
+      "message": "Close this since we changed approach.",
+      "parentUuid": "dc0b64d5_06553839",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 251
+      },
+      "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "07d5770d_87675803",
@@ -127,6 +151,24 @@
       "side": 1,
       "message": "You make very valid points and I agree about it being hard for developers to know when to do what.\n\nIn an ideal world, every symbol like `FilePusher` that appears in the XML config needs to have an explicit artifact that supplies it. This would allow users to create their own TF elements and not worry about packaging. It just happens that TF packages some of these in its core jars. In an even more ideal world, we would have a static checker. For now the Atest would fail the invocations thanks to Bazel\u0027s sandboxing.\n\nWe figured that it\u0027s reasonable to implicitly add `compatibility-tradefed` for xTS because, well, they\u0027re compatibility suites. Note that this is really an exceptional case as most tests are fine.\n\nThat being said, I do like your suggestion of simplifying the test to use what it needs.\n\n@yikezh Is that something that\u0027s doable? We\u0027d just need to make sure the TF optional alias is not referenced in GCL files or change them.\n\n@jdesprez FYI.",
       "parentUuid": "8a061172_04a093ba",
+      "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "065cdc03_8b34aaab",
+        "filename": "services/tests/PackageManagerServiceTests/appenumeration/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1890551
+      },
+      "writtenOn": "2022-07-25T03:57:41Z",
+      "side": 1,
+      "message": "I changed the config file to use `PushFilePreparer` instead of `FilePusher`. PTAL.",
+      "parentUuid": "65d1e7b4_39b88685",
       "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
