@@ -171,6 +171,24 @@
       "parentUuid": "65d1e7b4_39b88685",
       "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18954fb6_5e14bd4d",
+        "filename": "services/tests/PackageManagerServiceTests/appenumeration/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1890551
+      },
+      "writtenOn": "2022-07-26T01:48:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "065cdc03_8b34aaab",
+      "revId": "9cdc2165f02e91d3dac885377e545b6d46d67ab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
