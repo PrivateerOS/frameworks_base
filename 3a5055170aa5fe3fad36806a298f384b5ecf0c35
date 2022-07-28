@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "269f95df_95cc0955",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-07-28T07:52:00Z",
+      "side": 1,
+      "message": "Could you also add a unit test to HdmiCecLocalDeviceTvTest to validate that the OSD name is queried only once?\n\nThen we can confidently merge this change and avoid this getting reintroduced in the future.",
+      "revId": "3a5055170aa5fe3fad36806a298f384b5ecf0c35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9b1dafc2_36267202",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecLocalDevice.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 530,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-07-28T07:52:00Z",
+      "side": 1,
+      "message": "Please add a comment:\n\nOn TV devices, the OSD name is queried in NewDeviceAction instead.",
+      "range": {
+        "startLine": 530,
+        "startChar": 8,
+        "endLine": 530,
+        "endChar": 100
+      },
+      "revId": "3a5055170aa5fe3fad36806a298f384b5ecf0c35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
