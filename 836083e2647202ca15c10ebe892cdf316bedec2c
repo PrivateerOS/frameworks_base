@@ -22,6 +22,30 @@
       },
       "revId": "836083e2647202ca15c10ebe892cdf316bedec2c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87cadf2c_97b34ab8",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2607,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-07-28T01:32:32Z",
+      "side": 1,
+      "message": "Hmmm...I forgot the reason, but it seems like it can be private.\n\nUpdated in aosp/2157796.",
+      "parentUuid": "5513d7bc_16f991b1",
+      "range": {
+        "startLine": 2607,
+        "startChar": 4,
+        "endLine": 2607,
+        "endChar": 13
+      },
+      "revId": "836083e2647202ca15c10ebe892cdf316bedec2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
