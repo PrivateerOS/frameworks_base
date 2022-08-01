@@ -22,6 +22,30 @@
       },
       "revId": "0548bce46aa6cc7083112ba3c43efe4f1b17407f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b01181c4_9fee9098",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1961300
+      },
+      "writtenOn": "2022-08-01T23:48:16Z",
+      "side": 1,
+      "message": "To me, the original description read more like `data` getting written with bytes of the parcel, rather than parcel being written with bytes of `data`.",
+      "parentUuid": "f3f15c63_0621f832",
+      "range": {
+        "startLine": 7,
+        "startChar": 7,
+        "endLine": 7,
+        "endChar": 16
+      },
+      "revId": "0548bce46aa6cc7083112ba3c43efe4f1b17407f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
