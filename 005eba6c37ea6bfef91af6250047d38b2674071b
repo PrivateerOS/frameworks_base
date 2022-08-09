@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bbfe362d_74ed3775",
+        "filename": "INPUT_OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2022-08-09T15:00:44Z",
+      "side": 1,
+      "message": "nit: lets keep them alphabetically sorted",
+      "revId": "005eba6c37ea6bfef91af6250047d38b2674071b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
