@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "190bc098_e8bb3810",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1950315
+      },
+      "writtenOn": "2022-08-09T15:07:53Z",
+      "side": 1,
+      "message": "\u003e Patch Set 1: Code-Review+2\n\u003e \n\u003e (1 comment)\n\u003e \n\u003e By voting Code-Review+2 the following files are now code-owner approved by \u003cGERRIT_ACCOUNT_1006497\u003e:\n\u003e * INPUT_OWNERS\n\u003e \n\nSorry, didn\u0027t notice that was the case; will update it.",
+      "revId": "0c0dd15907c90c1f45461dcabad0617cd4843d31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
