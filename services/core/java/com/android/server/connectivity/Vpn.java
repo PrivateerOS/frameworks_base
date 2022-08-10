@@ -173,6 +173,7 @@ import java.util.concurrent.Executor;
 import java.util.concurrent.RejectedExecutionException;
 import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.ScheduledThreadPoolExecutor;
+import java.util.concurrent.ThreadFactory;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicInteger;
 
@@ -316,6 +317,26 @@ public class Vpn {
 
     interface RetryScheduler {
         void checkInterruptAndDelay(boolean sleepLonger) throws InterruptedException;
+    }
+
+    /**
+     * A ThreadFactory to customize IKEv2 executor its own thread and provide a method to check if
+     * the given thread is the same thread as IKEv2 executor thread.
+     */
+    @VisibleForTesting
+    public static class Ikev2ExecutorThreadFactory implements ThreadFactory {
+        private Thread mThread;
+
+        @Override
+        public Thread newThread(Runnable r) {
+            mThread = new Thread(r);
+            return mThread;
+        }
+
+        /** Check if the given thread is the same thread as IKEv2 executor thread. */
+        public boolean isIkev2ExecutorThread(Thread t) {
+            return Objects.equals(mThread, t);
+        }
     }
 
     @VisibleForTesting
@@ -506,7 +527,7 @@ public class Vpn {
 
         /** Get single threaded executor for IKEv2 VPN */
         public ScheduledThreadPoolExecutor newScheduledThreadPoolExecutor() {
-            return new ScheduledThreadPoolExecutor(1);
+            return new ScheduledThreadPoolExecutor(1, new Ikev2ExecutorThreadFactory());
         }
 
         /** Get a NetworkAgent instance */
@@ -2805,6 +2826,14 @@ public class Vpn {
             return (mCurrentToken == token) && mIsRunning;
         }
 
+        private void ensureRunningOnIkev2ExecutorThread() {
+            if (!((Ikev2ExecutorThreadFactory) mExecutor.getThreadFactory()).isIkev2ExecutorThread(
+                    Thread.currentThread())) {
+                throw new SecurityException("Not running on IKEv2 executor thread: "
+                        + Thread.currentThread().getName());
+            }
+        }
+
         /**
          * Called when an IKE session has been opened
          *
@@ -2812,6 +2841,7 @@ public class Vpn {
          * thread in order to ensure consistency of the Ikev2VpnRunner fields.
          */
         public void onIkeOpened(int token, @NonNull IkeSessionConfiguration ikeConfiguration) {
+            ensureRunningOnIkev2ExecutorThread();
             if (!isActiveToken(token)) {
                 Log.d(TAG, "onIkeOpened called for obsolete token " + token);
                 return;
@@ -2834,6 +2864,7 @@ public class Vpn {
          */
         public void onIkeConnectionInfoChanged(
                 int token, @NonNull IkeSessionConnectionInfo ikeConnectionInfo) {
+            ensureRunningOnIkev2ExecutorThread();
             if (!isActiveToken(token)) {
                 Log.d(TAG, "onIkeConnectionInfoChanged called for obsolete token " + token);
                 return;
@@ -2851,6 +2882,7 @@ public class Vpn {
          * thread in order to ensure consistency of the Ikev2VpnRunner fields.
          */
         public void onChildOpened(int token, @NonNull ChildSessionConfiguration childConfig) {
+            ensureRunningOnIkev2ExecutorThread();
             if (!isActiveToken(token)) {
                 Log.d(TAG, "onChildOpened called for obsolete token " + token);
 
@@ -2941,6 +2973,7 @@ public class Vpn {
          */
         public void onChildTransformCreated(
                 int token, @NonNull IpSecTransform transform, int direction) {
+            ensureRunningOnIkev2ExecutorThread();
             if (!isActiveToken(token)) {
                 Log.d(TAG, "ChildTransformCreated for obsolete token " + token);
 
@@ -2975,6 +3008,7 @@ public class Vpn {
                 int token,
                 @NonNull IpSecTransform inTransform,
                 @NonNull IpSecTransform outTransform) {
+            ensureRunningOnIkev2ExecutorThread();
             if (!isActiveToken(token)) {
                 Log.d(TAG, "onChildMigrated for obsolete token " + token);
                 return;
@@ -3021,6 +3055,7 @@ public class Vpn {
          * consistency of the Ikev2VpnRunner fields.
          */
         public void onDefaultNetworkChanged(@NonNull Network network) {
+            ensureRunningOnIkev2ExecutorThread();
             Log.d(TAG, "onDefaultNetworkChanged: " + network);
 
             // If there is a new default network brought up, cancel the retry task to prevent
@@ -3053,6 +3088,7 @@ public class Vpn {
          *              given network to start a new IKE session.
          */
         private void startOrMigrateIkeSession(@Nullable Network underlyingNetwork) {
+            ensureRunningOnIkev2ExecutorThread();
             if (underlyingNetwork == null) {
                 Log.d(TAG, "There is no active network for starting an IKE session");
                 return;
@@ -3148,11 +3184,13 @@ public class Vpn {
 
         /** Called when the NetworkCapabilities of underlying network is changed */
         public void onDefaultNetworkCapabilitiesChanged(@NonNull NetworkCapabilities nc) {
+            ensureRunningOnIkev2ExecutorThread();
             mUnderlyingNetworkCapabilities = nc;
         }
 
         /** Called when the LinkProperties of underlying network is changed */
         public void onDefaultNetworkLinkPropertiesChanged(@NonNull LinkProperties lp) {
+            ensureRunningOnIkev2ExecutorThread();
             mUnderlyingLinkProperties = lp;
         }
 
@@ -3167,6 +3205,7 @@ public class Vpn {
          * consistency of the Ikev2VpnRunner fields.
          */
         public void onDefaultNetworkLost(@NonNull Network network) {
+            ensureRunningOnIkev2ExecutorThread();
             // If the default network is torn down, there is no need to call
             // startOrMigrateIkeSession() since it will always check if there is an active network
             // can be used or not.
@@ -3277,6 +3316,7 @@ public class Vpn {
          * consistency of the Ikev2VpnRunner fields.
          */
         public void onSessionLost(int token, @Nullable Exception exception) {
+            ensureRunningOnIkev2ExecutorThread();
             Log.d(TAG, "onSessionLost() called for token " + token);
 
             if (!isActiveToken(token)) {
@@ -3404,6 +3444,7 @@ public class Vpn {
          * consistency of the Ikev2VpnRunner fields.
          */
         private void resetIkeState() {
+            ensureRunningOnIkev2ExecutorThread();
             if (mTunnelIface != null) {
                 // No need to call setInterfaceDown(); the IpSecInterface is being fully torn down.
                 mTunnelIface.close();
@@ -3430,6 +3471,7 @@ public class Vpn {
          * consistency of the Ikev2VpnRunner fields.
          */
         private void disconnectVpnRunner() {
+            ensureRunningOnIkev2ExecutorThread();
             mActiveNetwork = null;
             mUnderlyingNetworkCapabilities = null;
             mUnderlyingLinkProperties = null;
