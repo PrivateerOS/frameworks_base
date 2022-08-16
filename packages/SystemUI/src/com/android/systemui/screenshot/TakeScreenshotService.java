@@ -218,6 +218,11 @@ public class TakeScreenshotService extends Service {
         mUiEventLogger.log(ScreenshotEvent.getScreenshotSource(screenshotRequest.getSource()), 0,
                 topComponent == null ? "" : topComponent.getPackageName());
 
+        if (mScreenshot == null) {
+            Log.e(TAG, "Failed to handle screenshot option: " + msg.what
+                    + ". mScreenshot is destroyed");
+            return false;
+        }
         switch (msg.what) {
             case WindowManager.TAKE_SCREENSHOT_FULLSCREEN:
                 if (DEBUG_SERVICE) {
