@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb34df79_993409bb",
+        "filename": "core/java/android/net/vcn/persistablebundleutils/IkeSessionParamsUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-08-19T21:35:54Z",
+      "side": 1,
+      "message": "IllegalArgumentException? We shouldn\u0027t be overly broad. I presume that\u0027s what we throw?",
+      "range": {
+        "startLine": 114,
+        "startChar": 17,
+        "endLine": 114,
+        "endChar": 26
+      },
+      "revId": "6d72d382e0cdb1d5cecc96d591a1ed39e3f7e36c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f94f0549_230c36e9",
+        "filename": "core/java/android/net/vcn/persistablebundleutils/IkeSessionParamsUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-08-19T21:35:54Z",
+      "side": 1,
+      "message": "Suggest \"Option not supported; discarding:\"",
+      "range": {
+        "startLine": 115,
+        "startChar": 24,
+        "endLine": 115,
+        "endChar": 60
+      },
+      "revId": "6d72d382e0cdb1d5cecc96d591a1ed39e3f7e36c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
