@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "563ccf2a_6dd23d81",
+        "filename": "core/java/android/net/vcn/persistablebundleutils/IkeSessionParamsUtils.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-08-19T23:43:19Z",
+      "side": 1,
+      "message": "I think we need to check this too, otherwise it\u0027ll throw an exception on downgrade.\n\nThat, or we need to verify that the option is in the IKE_OPTIONS set.",
+      "range": {
+        "startLine": 249,
+        "startChar": 20,
+        "endLine": 249,
+        "endChar": 32
+      },
+      "revId": "8bd14de28b547a337ac8796b6742edc860cff17b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
