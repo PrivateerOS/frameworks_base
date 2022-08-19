@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b3c3f35_3979cc9e",
+        "filename": "core/java/android/net/vcn/persistablebundleutils/IkeSessionParamsUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-08-19T21:44:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a98d5e65_ea00d6a6",
+      "revId": "6d72d382e0cdb1d5cecc96d591a1ed39e3f7e36c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bb34df79_993409bb",
@@ -41,6 +59,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1516cb19_6a3e574d",
+        "filename": "core/java/android/net/vcn/persistablebundleutils/IkeSessionParamsUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-08-19T21:44:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bb34df79_993409bb",
+      "range": {
+        "startLine": 114,
+        "startChar": 17,
+        "endLine": 114,
+        "endChar": 26
+      },
+      "revId": "6d72d382e0cdb1d5cecc96d591a1ed39e3f7e36c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f94f0549_230c36e9",
@@ -54,6 +96,30 @@
       "writtenOn": "2022-08-19T21:35:54Z",
       "side": 1,
       "message": "Suggest \"Option not supported; discarding:\"",
+      "range": {
+        "startLine": 115,
+        "startChar": 24,
+        "endLine": 115,
+        "endChar": 60
+      },
+      "revId": "6d72d382e0cdb1d5cecc96d591a1ed39e3f7e36c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "677c831f_c12dc47f",
+        "filename": "core/java/android/net/vcn/persistablebundleutils/IkeSessionParamsUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-08-19T21:44:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f94f0549_230c36e9",
       "range": {
         "startLine": 115,
         "startChar": 24,
