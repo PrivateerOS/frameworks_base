@@ -88,6 +88,24 @@
       "parentUuid": "8e304d76_fa628035",
       "revId": "bdd903f006a1d78e2a03f552185363a679e8c247",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e94dc16_38fb35ab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-08-25T21:47:07Z",
+      "side": 1,
+      "message": "StateMachine migration is complete.\n@nuccachen This CL can be abandoned",
+      "parentUuid": "41ce9ac8_03a19771",
+      "revId": "bdd903f006a1d78e2a03f552185363a679e8c247",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
