@@ -57,7 +57,8 @@ public:
     virtual void getPosition(float* outX, float* outY) const;
     virtual int32_t getDisplayId() const;
     virtual void fade(Transition transition);
-    virtual void unfade(Transition transition);
+    virtual void unfade(Transition transition, int32_t deviceId);
+    virtual void deviceRemoved(int32_t deviceId);
     virtual void setDisplayViewport(const DisplayViewport& viewport);
 
     virtual void setPresentation(Presentation presentation);
@@ -108,6 +109,7 @@ private:
 
         std::vector<gui::DisplayInfo> mDisplayInfos;
         std::unordered_map<int32_t /* displayId */, TouchSpotController> spotControllers;
+        int32_t mUnfadeCursorByDeviceId = -1;
     } mLocked GUARDED_BY(getLock());
 
     class DisplayInfoListener : public gui::WindowInfosListener {

@@ -169,9 +169,20 @@ void PointerController::fade(Transition transition) {
     mCursorController.fade(transition);
 }
 
-void PointerController::unfade(Transition transition) {
+void PointerController::unfade(Transition transition, int32_t deviceId) {
     std::scoped_lock lock(getLock());
     mCursorController.unfade(transition);
+    if (mLocked.mUnfadeCursorByDeviceId != deviceId) {
+        mLocked.mUnfadeCursorByDeviceId = deviceId;
+    }
+}
+
+void PointerController::deviceRemoved(int32_t deviceId) {
+    std::scoped_lock lock(getLock());
+    if (mLocked.mUnfadeCursorByDeviceId == deviceId) {
+        // Last request unfade device removed, hide the cursor.
+        mCursorController.fade(Transition::IMMEDIATE);
+    }
 }
 
 void PointerController::setPresentation(Presentation presentation) {
