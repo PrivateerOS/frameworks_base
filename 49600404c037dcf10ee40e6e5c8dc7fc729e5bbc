@@ -176,6 +176,30 @@
       },
       "revId": "49600404c037dcf10ee40e6e5c8dc7fc729e5bbc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "06c11c37_eed69132",
+        "filename": "packages/SystemUI/src/com/android/systemui/usb/UsbContaminantActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1041495
+      },
+      "writtenOn": "2022-08-30T10:54:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4e5d134a_df3b5835",
+      "range": {
+        "startLine": 78,
+        "startChar": 8,
+        "endLine": 78,
+        "endChar": 44
+      },
+      "revId": "49600404c037dcf10ee40e6e5c8dc7fc729e5bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "545941e5_321276e1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1041495
+      },
+      "writtenOn": "2022-08-30T10:54:34Z",
+      "side": 1,
+      "message": "Built successfully for redfin-userdebug on top of aosp master.",
+      "revId": "fa8c01786a8542506908b2dba3b8e110e965d0e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
