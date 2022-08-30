@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "055071c0_386e222c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1872107
+      },
+      "writtenOn": "2022-08-30T10:07:44Z",
+      "side": 1,
+      "message": "The feature is working as intended, it is the test that needs fixing not the feature",
+      "revId": "905e241fa8e2049fcb19b7e924a731e594bf5fa1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
