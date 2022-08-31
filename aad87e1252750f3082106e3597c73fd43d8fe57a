@@ -16,6 +16,24 @@
       "message": "Could you add an appropriate OWNERS for this directory?",
       "revId": "aad87e1252750f3082106e3597c73fd43d8fe57a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9976df9_12cbe087",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2022-08-31T12:10:27Z",
+      "side": 1,
+      "message": "`include /ZYGOTE_OWNERS` seems appropriate",
+      "parentUuid": "b084e951_e7f4d0cd",
+      "revId": "aad87e1252750f3082106e3597c73fd43d8fe57a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
