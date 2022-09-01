@@ -18732,7 +18732,14 @@ public class DevicePolicyManagerService extends BaseIDevicePolicyManager {
         }
         AccountManager am = AccountManager.get(mContext);
         Account[] accounts = am.getAccounts();
-        return accounts.length == 0;
+        List<Account> simAccounts = Lists.newArrayListy();
+        for (Account account : accounts) {
+            if(!(isContactsAccount(account.type))) {
+                simAccounts.add(account);
+            }
+        }
+        Log.d(LOG_TAG, "simAccounts size:" + simAccounts.size());
+        return simAccounts.size() == 0;
     }
 
     private void setBypassDevicePolicyManagementRoleQualificationStateInternal(
