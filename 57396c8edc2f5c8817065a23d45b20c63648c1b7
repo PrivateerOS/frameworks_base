@@ -125,6 +125,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5b03a9d7_fa58190b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-09-01T22:39:43Z",
+      "side": 1,
+      "message": "\u003e Though of course, Jintao is suggesting a leak, which wouldn\u0027t have a tombstone?\n\nthe one line in the bug says \"Tombstone: system_server \u003e\u003e\u003e system_server \u003c\u003c\u003c found in dropbox (b/140703823: aborting due to fd leak: check logs for fd backtraces\".\n\nif you leak fds in system_server (which is both the most likely and the most damaging place to leak fds), when you hit 1024 we\u0027ll track every stack trace after that, and when you hit 2048 we\u0027ll abort so you can look at the tombstone and see who\u0027s leaking.\n\ni\u0027d like to see the stacks to be convinced that a low-level change like this is appropriate, and not attempting to cover up a real bug in the calling code. (there\u0027s just not enough context otherwise.)",
+      "parentUuid": "afa6279f_f4938c14",
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "12ee6d8d_7eae6ad9",
         "filename": "core/jni/android_os_MessageQueue.cpp",
         "patchSetId": 2
