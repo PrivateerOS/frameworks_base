@@ -16,6 +16,24 @@
       "message": "Hmm, I\u0027m not seeing details in the linked bug about where or how this crash is being observed.  (The bug is a single sentence.)\n\nenh@ since this is tangentially referring to the fd leak work that jmgao@ worked on, perhaps you can help us decide if this change is needed?",
       "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a39c31b8_0ad38dfd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-09-01T20:58:16Z",
+      "side": 1,
+      "message": "i don\u0027t really know what a Looper is. seems like this `clear()` is like a smart pointer `reset()`? +smoreland might know whether that\u0027s legit, or if there\u0027s a better way?\n\n(and, yeah, a tombstone from an actual instance would be interesting.)",
+      "parentUuid": "d152e2b4_add99dfe",
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
