@@ -3,6 +3,75 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fdbb63d4_8c2fac8d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-09-01T21:37:33Z",
+      "side": 1,
+      "message": "frameworks/base is big, say \"MessageQueue: Ensure nativeDestroy success\"",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 6
+      },
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "810abbcf_a642fe76",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-09-01T21:37:33Z",
+      "side": 1,
+      "message": "suggest (I suspect enh@ saw \u0027fail\u0027 and is asking for a tombstone related to this):\n\n\"android_os_MessageQueue_nativeDestroy leaves a cyclic reference between its Looper instance and its NativeMessageQueue instance, resulting in a memory and fd leak\"",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 231
+      },
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "193376f9_97475507",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-09-01T21:37:33Z",
+      "side": 1,
+      "message": "Please avoid words like this. They claim to deny other possibilities, but we should always consider that there are other possibilities.",
+      "range": {
+        "startLine": 11,
+        "startChar": 16,
+        "endLine": 11,
+        "endChar": 27
+      },
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d152e2b4_add99dfe",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 2
@@ -32,6 +101,47 @@
       "side": 1,
       "message": "i don\u0027t really know what a Looper is. seems like this `clear()` is like a smart pointer `reset()`? +smoreland might know whether that\u0027s legit, or if there\u0027s a better way?\n\n(and, yeah, a tombstone from an actual instance would be interesting.)",
       "parentUuid": "d152e2b4_add99dfe",
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "afa6279f_f4938c14",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-09-01T21:37:33Z",
+      "side": 1,
+      "message": "Hey! That\u0027s funny. I saw another serious issue related to this same function yesterday. See (internal) analysis at b/243768096#comment7. If this is the same issue, it points towards bad code elsewhere.\n\nThough of course, Jintao is suggesting a leak, which wouldn\u0027t have a tombstone?\n\nAnyway - since I\u0027m currently adding some logging/profiling related to this, might find out more soon.",
+      "parentUuid": "a39c31b8_0ad38dfd",
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12ee6d8d_7eae6ad9",
+        "filename": "core/jni/android_os_MessageQueue.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-09-01T21:37:33Z",
+      "side": 1,
+      "message": "\u0027nativeDestroy\u0027 might be misleading. It sounds like \"delete\", but it might mean \"remove Java ownership of the native message queue which is RefBase - shared - refcounted\"\n\nIn this case, we see L196 uses decStrong. Another native piece of code besides the looper might be expecting the native code to work. I\u0027m not super familiar with the class and guarantees here, but if \"definitely\" is really definitely - we should be able to put \"CHECK_EQ(nativeMessageQueue-\u003egetStrongCount(), 2)\"\n\nIt\u0027s \"definitely\" not obvious locally we can do that. We should not use the word \"definitely\". Instead, we should provide the reasoning for it. (btw - Stephen King\u0027s book On Writing has a great explanation on the problems with adverbs - I won\u0027t try to do better than him)",
+      "range": {
+        "startLine": 192,
+        "startChar": 7,
+        "endLine": 192,
+        "endChar": 17
+      },
       "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
