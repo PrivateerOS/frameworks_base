@@ -330,6 +330,30 @@
       },
       "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "909715de_ee6f4972",
+        "filename": "core/jni/android_os_MessageQueue.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2022-09-02T18:38:21Z",
+      "side": 1,
+      "message": "I believe \"nativeDestroy\" truly means \"to destroy native\", which is exactly the  symmetrically opposite of \"nativeInit\" \"to creat native\".\n\nYes, I understand your concern in the saying: \"Another native piece of code besides the looper might be expecting the native code to work\".\n\nBut that is impossible indeed. \n\nAs you can see that, all these native objects, including NativeMessageQueue and others it owning or using/linking, like Looper etc, are purely \"passive objects\", they can ONLY be callees.  And, the only caller they were once connected (via JNI) is the \"java counterpart object\".  Now that the nativeDestroy \"remove java ownership\", they are disconnected, therefore, there will NO more calling to them.  So, we can do any clean up afterwards.\n\nIt should be pointed out, that, the native object NativeMessageQueue may sometimes look like a \"caller\", for example: when \"java layer\" calls jni \"nativePollOnce\" to native layer, the native layer may call back to java layer method \"dispatchEvents\", but, this is in the same call-chain/stack as the former \"nativePollOnce\" calling.",
+      "parentUuid": "edb6b7b7_24a1bda0",
+      "range": {
+        "startLine": 192,
+        "startChar": 7,
+        "endLine": 192,
+        "endChar": 17
+      },
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
