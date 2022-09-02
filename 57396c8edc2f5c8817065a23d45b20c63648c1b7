@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "81c8f19d_d3cb82b3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2022-09-02T17:16:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fdbb63d4_8c2fac8d",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 6
+      },
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "810abbcf_a642fe76",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b93cc56_e014f0a5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2022-09-02T17:16:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "810abbcf_a642fe76",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 231
+      },
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "193376f9_97475507",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-09-01T21:37:33Z",
       "side": 1,
       "message": "Please avoid words like this. They claim to deny other possibilities, but we should always consider that there are other possibilities.",
+      "range": {
+        "startLine": 11,
+        "startChar": 16,
+        "endLine": 11,
+        "endChar": 27
+      },
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2afd862a_65ebcaae",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2022-09-02T17:16:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "193376f9_97475507",
       "range": {
         "startLine": 11,
         "startChar": 16,
@@ -208,6 +280,30 @@
       "writtenOn": "2022-09-01T21:37:33Z",
       "side": 1,
       "message": "\u0027nativeDestroy\u0027 might be misleading. It sounds like \"delete\", but it might mean \"remove Java ownership of the native message queue which is RefBase - shared - refcounted\"\n\nIn this case, we see L196 uses decStrong. Another native piece of code besides the looper might be expecting the native code to work. I\u0027m not super familiar with the class and guarantees here, but if \"definitely\" is really definitely - we should be able to put \"CHECK_EQ(nativeMessageQueue-\u003egetStrongCount(), 2)\"\n\nIt\u0027s \"definitely\" not obvious locally we can do that. We should not use the word \"definitely\". Instead, we should provide the reasoning for it. (btw - Stephen King\u0027s book On Writing has a great explanation on the problems with adverbs - I won\u0027t try to do better than him)",
+      "range": {
+        "startLine": 192,
+        "startChar": 7,
+        "endLine": 192,
+        "endChar": 17
+      },
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "edb6b7b7_24a1bda0",
+        "filename": "core/jni/android_os_MessageQueue.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2022-09-02T17:16:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12ee6d8d_7eae6ad9",
       "range": {
         "startLine": 192,
         "startChar": 7,
