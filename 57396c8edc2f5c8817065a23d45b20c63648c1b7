@@ -179,6 +179,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bd34454b_69e5bcbc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2022-09-02T16:44:10Z",
+      "side": 1,
+      "message": "Sorry for not writing details in the linked bug.  I have just uploaded detail logs to it.\n\nAnd, here is the summary of the analysis:\n\n//----\nNative objects can not be destroyed due to a cyclic reference, resulting in a memory leak and fd leak.  And the fd leak finally causes system_server tombstone.\n\nHere is the cyclic reference flow:\n\n-\u003e NativeMessageQueue(inherits LooperCallback)\n-\u003e NativeMessageQueue.mLooper(sp\u003cLooper\u003e)\n-\u003e Looper \n-\u003e Looper.mRequests \n-\u003e Request\n-\u003e Request.callback(sp\u003cLooperCallback\u003e) \n-\u003e NativeMessageQueue(inherits LooperCallback)\n\n\n//----\nThe key code is here:\n\nint Looper::addFd(..., const sp\u003cLooperCallback\u003e\u0026 callback, ...);\n\nvoid NativeMessageQueue::setFileDescriptorEvents(int fd, int events) {\n    ....\n        mLooper-\u003eaddFd(..., this,\n    ....\n}\n\n//----\nApparently, the root cause of the cyclic reference is that, \"mRequests\" has not been clear-ed before \"nativeDestroy\" invocation due to some reason.\n\nA common reason may be forgetting to removeFd from Looper before \"nativeDestroy\" invocation.\n\nThough it is a careless mistake of application developer, yet, he should not be punished more than he deserves, he would not expect a tombstone for such a small mistake.\n\nSo, we should improve framework to perfect enough, to be able to handle this situation.\n\n//----",
+      "parentUuid": "e27b22fc_b971d229",
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "12ee6d8d_7eae6ad9",
         "filename": "core/jni/android_os_MessageQueue.cpp",
         "patchSetId": 2
