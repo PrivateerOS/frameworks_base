@@ -16,6 +16,23 @@
       "message": "Built successfully for redfin-userdebug on top of aosp master.",
       "revId": "fa8c01786a8542506908b2dba3b8e110e965d0e5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "44e69202_bb7735ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1041495
+      },
+      "writtenOn": "2022-09-05T07:08:46Z",
+      "side": 1,
+      "message": "Did the bot give up? Is the tip of the tree still broken?\n\nWe don\u0027t have access to the googleplex links, so we can\u0027t check.",
+      "revId": "fa8c01786a8542506908b2dba3b8e110e965d0e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
