@@ -378,6 +378,30 @@
       },
       "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54e9bde0_21552824",
+        "filename": "core/jni/android_os_MessageQueue.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-09-07T22:52:10Z",
+      "side": 1,
+      "message": "Hey - the delay was due to the weekend. No need to read the book :) but it\u0027s good!\n\nHmmm. I do see the exclusive ownership now. Though I\u0027d have to look closer here since it\u0027s not in the type.\n\nLet me ask another way. Can you switch one of the objects in this change from sp\u003c\u003e to wp\u003c\u003e to break the weak cycle? That way, the could still support multiple ownership?",
+      "parentUuid": "ea487fbf_fa451596",
+      "range": {
+        "startLine": 192,
+        "startChar": 7,
+        "endLine": 192,
+        "endChar": 17
+      },
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
