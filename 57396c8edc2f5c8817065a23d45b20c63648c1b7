@@ -402,6 +402,30 @@
       },
       "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0c9b317_60ebbd32",
+        "filename": "core/jni/android_os_MessageQueue.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2022-09-08T16:43:33Z",
+      "side": 1,
+      "message": "As per your suggestion, I turn to wp\u003c\u003e and here is the new patch.  Yes, the new design seems to be more decent/elegant.  The old design just simply reset a pointer, which seemed to be too brutal, too aggressive.\n\nAs you can see, the new class \"WeakLooperCallback\" is an inspiration from another class \"WeakMessageHandler\" inside \"Looper.h\".\n\nDo you think we should move the new class to \"Looper.h\" file as well? \n\nI will test the new patch tomorrow.",
+      "parentUuid": "54e9bde0_21552824",
+      "range": {
+        "startLine": 192,
+        "startChar": 7,
+        "endLine": 192,
+        "endChar": 17
+      },
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
