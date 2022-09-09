@@ -450,6 +450,30 @@
       },
       "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4fe0e4d1_49310e1f",
+        "filename": "core/jni/android_os_MessageQueue.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-09-09T22:47:57Z",
+      "side": 1,
+      "message": "Thank you. Let\u0027s leave it like this for now. I think in general, people should be able to use an wp\u003c\u003e directly, but in this case, two generic objects are using sp\u003c\u003e, so it\u0027s tricky to refactor either of them.",
+      "parentUuid": "e80652d3_8caefa49",
+      "range": {
+        "startLine": 192,
+        "startChar": 7,
+        "endLine": 192,
+        "endChar": 17
+      },
+      "revId": "57396c8edc2f5c8817065a23d45b20c63648c1b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
