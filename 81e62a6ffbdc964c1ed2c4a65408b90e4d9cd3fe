@@ -33,6 +33,24 @@
       "message": "Do we need a test for this new property? I verified locally that this property is preserved across reboots and when set we do create a jdwp thread on userdebug builds and we don\u0027t when this isn\u0027t set or set to 0.",
       "revId": "81e62a6ffbdc964c1ed2c4a65408b90e4d9cd3fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf90e0d1_8dee6111",
+        "filename": "core/java/com/android/internal/os/Zygote.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2022-09-12T17:39:16Z",
+      "side": 1,
+      "message": "No, I\u0027d expect sysprops to have a general test. Could we cache this though? Not sure how expensive is the check but this runs on every app startup.",
+      "parentUuid": "dedd53f5_981490c5",
+      "revId": "81e62a6ffbdc964c1ed2c4a65408b90e4d9cd3fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
