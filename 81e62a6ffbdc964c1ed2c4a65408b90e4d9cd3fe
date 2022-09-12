@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "955430f3_20cfea94",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1894735
+      },
+      "writtenOn": "2022-09-12T17:20:12Z",
+      "side": 1,
+      "message": "PTAL. Thanks!",
+      "revId": "81e62a6ffbdc964c1ed2c4a65408b90e4d9cd3fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dedd53f5_981490c5",
+        "filename": "core/java/com/android/internal/os/Zygote.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1894735
+      },
+      "writtenOn": "2022-09-12T17:20:12Z",
+      "side": 1,
+      "message": "Do we need a test for this new property? I verified locally that this property is preserved across reboots and when set we do create a jdwp thread on userdebug builds and we don\u0027t when this isn\u0027t set or set to 0.",
+      "revId": "81e62a6ffbdc964c1ed2c4a65408b90e4d9cd3fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
