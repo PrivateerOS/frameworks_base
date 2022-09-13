@@ -1152,7 +1152,7 @@ public final class AppRestrictionController {
         static final long DEFAULT_BG_ABUSIVE_NOTIFICATION_MINIMAL_INTERVAL_MS = 30 * ONE_DAY;
 
         /**
-         * Default value to {@link #mBgAbusiveNotificationMinIntervalMs}.
+         * Default value to {@link #mBgLongFgsNotificationMinIntervalMs}.
          */
         static final long DEFAULT_BG_LONG_FGS_NOTIFICATION_MINIMAL_INTERVAL_MS = 30 * ONE_DAY;
 
