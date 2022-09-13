@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a605e25c_828dd989",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1348425
+      },
+      "writtenOn": "2022-09-13T08:56:24Z",
+      "side": 1,
+      "message": "This is cherry-picked from ag/19354712.",
+      "revId": "7901db7d20ff2ccff5db8093fd1c3c460de04bd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
