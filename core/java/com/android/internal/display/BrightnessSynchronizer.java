@@ -62,7 +62,7 @@ public class BrightnessSynchronizer {
     private final Context mContext;
     private final BrightnessSyncObserver mBrightnessSyncObserver;
     private final Clock mClock;
-    private final Handler mHandler;
+    private final Handler mHandler = new BrightnessSynchronizerHandler(Looper.getMainLooper());
 
     private DisplayManager mDisplayManager;
     private int mLatestIntBrightness;
@@ -71,15 +71,14 @@ public class BrightnessSynchronizer {
     private BrightnessUpdate mPendingUpdate;
 
     public BrightnessSynchronizer(Context context) {
-        this(context, Looper.getMainLooper(), SystemClock::uptimeMillis);
+        this(context, SystemClock::uptimeMillis);
     }
 
     @VisibleForTesting
-    public BrightnessSynchronizer(Context context, Looper looper, Clock clock) {
+    public BrightnessSynchronizer(Context context, Clock clock) {
         mContext = context;
         mClock = clock;
         mBrightnessSyncObserver = new BrightnessSyncObserver();
-        mHandler = new BrightnessSynchronizerHandler(looper);
     }
 
     /**
