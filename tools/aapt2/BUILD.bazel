@@ -1,0 +1,5 @@
+alias(
+    name = "aapt2",
+    # TODO(b/225291837): convert and build aapt2 from source.
+    actual = "//prebuilts/sdk/tools:linux/bin/aapt2",
+)
