@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4f4e8cf_1a762782",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1491,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2022-09-21T12:21:35Z",
+      "side": 1,
+      "message": "In the bug we mentioned this restriction should only be supported for the device owner and the profile owner on an org-owned managed profile. I think we should omit this for now and revisit later whether we should also be supported for the profile owner on the profile user.",
+      "range": {
+        "startLine": 1490,
+        "startChar": 62,
+        "endLine": 1491,
+        "endChar": 11
+      },
+      "revId": "ea3669229846a4cc2a9aaa9206b895739fd52c63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
