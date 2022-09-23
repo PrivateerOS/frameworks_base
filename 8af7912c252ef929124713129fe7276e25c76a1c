@@ -16,6 +16,24 @@
       "message": "For things like this, where the result is obviously false, It might just be easier to avoid shadowing the \u0027nSupportsOpenGL\u0027 method altogether, since that would return false by default.",
       "revId": "8af7912c252ef929124713129fe7276e25c76a1c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "67efb607_fd76213b",
+        "filename": "libs/hwui/jni/android_graphics_HardwareRenderer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1938931
+      },
+      "writtenOn": "2022-09-23T18:35:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9ea99356_be4de9ab",
+      "revId": "8af7912c252ef929124713129fe7276e25c76a1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
