@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "652f6dc4_5d4cd45d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951225
+      },
+      "writtenOn": "2022-09-29T15:17:56Z",
+      "side": 1,
+      "message": "@bookatz@google.com would appreciate if you could take a look at this! I used \"suggested owners\" and you were the only name that appeared for both `UserManager` and `UserRestrictionsUtils`.",
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
