@@ -39,6 +39,30 @@
       },
       "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88182830_205120c3",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1501,
+      "author": {
+        "id": 1951225
+      },
+      "writtenOn": "2022-09-30T13:56:48Z",
+      "side": 1,
+      "message": "Is the question if we should consider splitting this out by the underlying 2g RATs, for example GSM, GPRS, EDGE, etc? In that case, we\u0027re broadly classifying those as 2g for simplicity since we want to allow enterprise admins to disable them all for similar security reasons.\n\nOr is the question that if we were to want to allow enterprise admins to disable other network generations in the future if we would follow this same naming convention? I\u0027d say yes, as long as the requirements don\u0027t get too complex so as to require a complex admin control (anything other than a boolean).\n\nOr if it\u0027s something else, please let me know and I\u0027ll try and answer!",
+      "parentUuid": "43e0f7f0_7306b218",
+      "range": {
+        "startLine": 1501,
+        "startChar": 31,
+        "endLine": 1501,
+        "endChar": 42
+      },
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
