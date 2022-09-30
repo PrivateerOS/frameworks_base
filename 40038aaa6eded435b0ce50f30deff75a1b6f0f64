@@ -16,6 +16,29 @@
       "message": "@bookatz@google.com would appreciate if you could take a look at this! I used \"suggested owners\" and you were the only name that appeared for both `UserManager` and `UserRestrictionsUtils`.",
       "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43e0f7f0_7306b218",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1501,
+      "author": {
+        "id": 1387063
+      },
+      "writtenOn": "2022-09-30T01:13:18Z",
+      "side": 1,
+      "message": "[This is simply a question, not a suggestion.]\nSince not only 2G get deperecated, some other radio technologies are facing similar situation.\nWould you suggest those situations follows the naming patterns here within this submit ?",
+      "range": {
+        "startLine": 1501,
+        "startChar": 31,
+        "endLine": 1501,
+        "endChar": 42
+      },
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
