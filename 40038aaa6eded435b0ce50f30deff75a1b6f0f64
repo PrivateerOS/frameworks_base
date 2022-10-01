@@ -63,6 +63,30 @@
       },
       "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8761907d_14051b94",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1501,
+      "author": {
+        "id": 1387063
+      },
+      "writtenOn": "2022-10-01T13:12:20Z",
+      "side": 1,
+      "message": "There\u0027s an additional request regarding 3g RAT, and following this rule might lead to more concern regarding the explicit RATs contained.",
+      "parentUuid": "88182830_205120c3",
+      "range": {
+        "startLine": 1501,
+        "startChar": 31,
+        "endLine": 1501,
+        "endChar": 42
+      },
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
