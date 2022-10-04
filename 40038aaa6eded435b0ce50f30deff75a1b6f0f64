@@ -20,6 +20,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e6f2c2e5_a0d09568",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1488,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2022-10-04T20:21:15Z",
+      "side": 1,
+      "message": "Are we going to wind up having a new such restriction for each network type? I\u0027m not sure that scales well. How many might we end up with as the years progress? If it\u0027s more than just a couple, might there be an alternative way of accomplishing this?",
+      "range": {
+        "startLine": 1488,
+        "startChar": 49,
+        "endLine": 1488,
+        "endChar": 51
+      },
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "43e0f7f0_7306b218",
         "filename": "core/java/android/os/UserManager.java",
         "patchSetId": 2
@@ -82,6 +105,29 @@
       "range": {
         "startLine": 1501,
         "startChar": 31,
+        "endLine": 1501,
+        "endChar": 42
+      },
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ffdf4868_010b9267",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1501,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2022-10-04T20:21:15Z",
+      "side": 1,
+      "message": "Can the name be a bit more elaborated? Currently, it just says \"2G\", without saying what that is related to. I agree right now you and I both know that 2G refers to network connections, but that might not be obvious to readers in 10 years. It might be good for the name to somehow reference that it is related to networking.",
+      "range": {
+        "startLine": 1501,
+        "startChar": 39,
         "endLine": 1501,
         "endChar": 42
       },
