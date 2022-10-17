@@ -65,6 +65,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8edf8ec7_35b1f69a",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1488,
+      "author": {
+        "id": 1951225
+      },
+      "writtenOn": "2022-10-17T20:37:10Z",
+      "side": 1,
+      "message": "This was discussed internally and it was decided that this should remain a user restriction and not a more complex API.",
+      "parentUuid": "e36e744a_b6007467",
+      "range": {
+        "startLine": 1488,
+        "startChar": 49,
+        "endLine": 1488,
+        "endChar": 51
+      },
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "43e0f7f0_7306b218",
