@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12393a3c_14d095e3",
+        "filename": "core/java/android/view/ViewRootImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5204,
+      "author": {
+        "id": 1468761
+      },
+      "writtenOn": "2022-10-17T13:37:23Z",
+      "side": 1,
+      "message": "Then we should also remove `MSG_KEEP_CLEAR_RECTS_CHANGED` messages: \nThe `setAccessibilityFocus` call above will post a `MSG_KEEP_CLEAR_RECTS_CHANGED` message (in addition to any such messages that may have already been posted), which may post a new `MSG_REPORT_KEEP_CLEAR_RECTS` message when handled.\n\nHowever, this still might not fully prevent `reportKeepClearAreasChanged()` from being called again:\nA queued `MSG_CLEAR_ACCESSIBILITY_FOCUS_HOST` may also call `setAccessibilityFocus`, triggering `MSG_KEEP_CLEAR_RECTS_CHANGED` to be enqueued and ultimately a call to `reportKeepClearAreasChanged()`.\n\nIt may be good to (maybe in addition to removing messages) check in `reportKeepClearAreasChanged()` whether we\u0027re still attached, eg.\n```\nvoid reportKeepClearAreasChanged() {\n    if (mView \u003d\u003d null || !mHasPendingKeepClearAreaChange) {\n        return;\n    }\n    // ...\n```",
+      "range": {
+        "startLine": 5204,
+        "startChar": 0,
+        "endLine": 5204,
+        "endChar": 61
+      },
+      "revId": "c89421b25f0905b8d87268b17f26e69ffda4dbdd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
