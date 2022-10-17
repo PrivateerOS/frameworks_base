@@ -181,6 +181,30 @@
       },
       "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9cd429ce_cf90c41c",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1501,
+      "author": {
+        "id": 1951225
+      },
+      "writtenOn": "2022-10-17T20:36:07Z",
+      "side": 1,
+      "message": "The name of the restriction has been changed to specify that this is a cellular network.",
+      "parentUuid": "db61040b_422bda1c",
+      "range": {
+        "startLine": 1501,
+        "startChar": 39,
+        "endLine": 1501,
+        "endChar": 42
+      },
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
