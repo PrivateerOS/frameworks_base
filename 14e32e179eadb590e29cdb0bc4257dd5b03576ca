@@ -22,6 +22,30 @@
       },
       "revId": "14e32e179eadb590e29cdb0bc4257dd5b03576ca",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fdf41eb3_5111065b",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 413,
+      "author": {
+        "id": 1594463
+      },
+      "writtenOn": "2022-10-18T17:58:26Z",
+      "side": 0,
+      "message": "Ah, sorry, didn\u0027t look into it. In that case, I guess it\u0027s just a bug that we should fix once someone complains",
+      "parentUuid": "8741483e_cecedf97",
+      "range": {
+        "startLine": 413,
+        "startChar": 25,
+        "endLine": 413,
+        "endChar": 36
+      },
+      "revId": "14e32e179eadb590e29cdb0bc4257dd5b03576ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
