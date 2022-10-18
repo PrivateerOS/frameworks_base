@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "545f2817_5b221550",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1395785
+      },
+      "writtenOn": "2022-10-18T16:26:56Z",
+      "side": 1,
+      "message": "Sorry this is not appropriate to merge into upstream.\n\n1. We should not be checking for specific device builds in AOSP\n2. The platform should never special case cts packages since that defeats the purpose of validating platform behavior",
+      "revId": "e4e38b25a4a821551b780416a18f0fee6bd2c71f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
