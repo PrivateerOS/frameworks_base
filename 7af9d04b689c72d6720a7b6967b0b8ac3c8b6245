@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f51f5bb_a92c5f35",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1594463
+      },
+      "writtenOn": "2022-10-18T17:46:43Z",
+      "side": 1,
+      "message": "Just saw the bug you cc\u0027ed me on. Let\u0027s at least fix the documentation to not set any wrong expectations.",
+      "revId": "7af9d04b689c72d6720a7b6967b0b8ac3c8b6245",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
