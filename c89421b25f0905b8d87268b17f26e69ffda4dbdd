@@ -22,6 +22,30 @@
       },
       "revId": "c89421b25f0905b8d87268b17f26e69ffda4dbdd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64bd094d_479a18b8",
+        "filename": "core/java/android/view/ViewRootImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5204,
+      "author": {
+        "id": 1468761
+      },
+      "writtenOn": "2022-10-20T11:10:05Z",
+      "side": 1,
+      "message": "The suggested change to `reportKeepClearAreasChanged` is included in\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/2262742\nThis will fix the issue.",
+      "parentUuid": "12393a3c_14d095e3",
+      "range": {
+        "startLine": 5204,
+        "startChar": 0,
+        "endLine": 5204,
+        "endChar": 61
+      },
+      "revId": "c89421b25f0905b8d87268b17f26e69ffda4dbdd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
