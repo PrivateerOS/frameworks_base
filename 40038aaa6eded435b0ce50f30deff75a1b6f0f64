@@ -91,6 +91,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0422530b_0c5df990",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1488,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2022-10-22T00:53:25Z",
+      "side": 1,
+      "message": "Not sure what \"decided\" means. Can you elaborate a bit on the situation? Are we going to wind up with more and more of these? Are they going to be increasingly complex (e.g., \"allow 4G and 6G, but not 5G\")? I\u0027m still hesitant. (We can chat offline if you\u0027d prefer.)",
+      "parentUuid": "8edf8ec7_35b1f69a",
+      "range": {
+        "startLine": 1488,
+        "startChar": 49,
+        "endLine": 1488,
+        "endChar": 51
+      },
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "43e0f7f0_7306b218",
         "filename": "core/java/android/os/UserManager.java",
         "patchSetId": 2
@@ -221,6 +245,30 @@
       "side": 1,
       "message": "The name of the restriction has been changed to specify that this is a cellular network.",
       "parentUuid": "db61040b_422bda1c",
+      "range": {
+        "startLine": 1501,
+        "startChar": 39,
+        "endLine": 1501,
+        "endChar": 42
+      },
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8402bc7a_1900ff0a",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1501,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2022-10-22T00:53:25Z",
+      "side": 1,
+      "message": "Thanks. The new name does look better.",
+      "parentUuid": "9cd429ce_cf90c41c",
       "range": {
         "startLine": 1501,
         "startChar": 39,
