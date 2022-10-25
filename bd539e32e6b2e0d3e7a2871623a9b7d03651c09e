@@ -63,6 +63,30 @@
       },
       "revId": "bd539e32e6b2e0d3e7a2871623a9b7d03651c09e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40e8930c_31337947",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2022-10-25T06:45:38Z",
+      "side": 1,
+      "message": "question: any \"abort()\" API in Java?",
+      "parentUuid": "ac54e1b9_a945d7ff",
+      "range": {
+        "startLine": 567,
+        "startChar": 0,
+        "endLine": 567,
+        "endChar": 19
+      },
+      "revId": "bd539e32e6b2e0d3e7a2871623a9b7d03651c09e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
