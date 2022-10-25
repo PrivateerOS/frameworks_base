@@ -39,6 +39,30 @@
       },
       "revId": "bd539e32e6b2e0d3e7a2871623a9b7d03651c09e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac54e1b9_a945d7ff",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2022-10-25T06:40:01Z",
+      "side": 1,
+      "message": "//Or this alternative:\n\nif (DEBUG_VERSION) {\n    throw new IllegalStateException(\"recycle twice?\");\n} else {\n    return;\n}",
+      "parentUuid": "5eb66926_ad7c4eae",
+      "range": {
+        "startLine": 567,
+        "startChar": 0,
+        "endLine": 567,
+        "endChar": 19
+      },
+      "revId": "bd539e32e6b2e0d3e7a2871623a9b7d03651c09e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
