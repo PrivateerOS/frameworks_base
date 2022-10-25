@@ -16,6 +16,29 @@
       "message": "This makes certain errors less damaging, which means they might not get fixed, but it\u0027s a good change.",
       "revId": "bd539e32e6b2e0d3e7a2871623a9b7d03651c09e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5eb66926_ad7c4eae",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-10-25T01:05:16Z",
+      "side": 1,
+      "message": "maybe we try aborting here tbh",
+      "range": {
+        "startLine": 567,
+        "startChar": 0,
+        "endLine": 567,
+        "endChar": 19
+      },
+      "revId": "bd539e32e6b2e0d3e7a2871623a9b7d03651c09e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
