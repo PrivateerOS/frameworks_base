@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ddf917f9_f4be774f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-10-25T01:05:04Z",
+      "side": 1,
+      "message": "This makes certain errors less damaging, which means they might not get fixed, but it\u0027s a good change.",
+      "revId": "bd539e32e6b2e0d3e7a2871623a9b7d03651c09e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
