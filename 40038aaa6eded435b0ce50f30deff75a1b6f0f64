@@ -139,6 +139,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "36da92cb_6f480c6c",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1488,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2022-10-27T21:16:55Z",
+      "side": 1,
+      "message": "For the record, we had an offline conversation earlier this week. I\u0027m okay with the cl.",
+      "parentUuid": "aed6289c_516fe954",
+      "range": {
+        "startLine": 1488,
+        "startChar": 49,
+        "endLine": 1488,
+        "endChar": 51
+      },
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "43e0f7f0_7306b218",
         "filename": "core/java/android/os/UserManager.java",
         "patchSetId": 2
