@@ -111,6 +111,30 @@
       },
       "revId": "bd539e32e6b2e0d3e7a2871623a9b7d03651c09e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4344de6_14c34f77",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2022-10-27T14:05:59Z",
+      "side": 1,
+      "message": "(1) Thanks for the enlightenment. I have updated the patch as per your suggestion.\n(2) I have ever searched the code base for those whoever invoking \"recycle()\", but, I have not found any code who might do \"double recycle\".  It is weird.",
+      "parentUuid": "78960c85_097629c0",
+      "range": {
+        "startLine": 567,
+        "startChar": 0,
+        "endLine": 567,
+        "endChar": 19
+      },
+      "revId": "bd539e32e6b2e0d3e7a2871623a9b7d03651c09e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
