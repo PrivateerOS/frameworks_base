@@ -31,6 +31,7 @@ import android.util.TimeUtils;
 import android.util.proto.ProtoOutputStream;
 
 import com.android.internal.annotations.VisibleForTesting;
+import com.android.internal.expresslog.Counter;
 import com.android.server.job.JobSchedulerService;
 import com.android.server.job.StateControllerProto;
 
@@ -228,6 +229,8 @@ public final class TimeController extends StateController {
                         // If the job still isn't ready, there's no point trying to rush the
                         // Scheduler.
                         mStateChangedListener.onRunJobNow(job);
+                        Counter.logIncrement(
+                            "job_scheduler.value_job_scheduler_job_deadline_expired_counter");                      
                     }
                     it.remove();
                 } else {  // Sorted by expiry time, so take the next one and stop.
