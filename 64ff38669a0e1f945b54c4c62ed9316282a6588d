@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d40915ae_269bb4d7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-10-31T23:31:06Z",
+      "side": 1,
+      "message": "According to b/250666222, this is a safe change, and we aren\u0027t hitting it. If it\u0027s causing an issue, feel free to revert.",
+      "revId": "64ff38669a0e1f945b54c4c62ed9316282a6588d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
