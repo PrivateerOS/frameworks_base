@@ -161,6 +161,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a623ab18_2ec03aa9",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1488,
+      "author": {
+        "id": 1951225
+      },
+      "writtenOn": "2022-10-31T13:29:25Z",
+      "side": 1,
+      "message": "Thanks all, given the offline convo with Adam and the feedback above, I\u0027d prefer to stay with DISALLOW_CELLULAR_2G. Resolving this thread, but please do let me know if I\u0027ve misunderstood any intent!",
+      "parentUuid": "36da92cb_6f480c6c",
+      "range": {
+        "startLine": 1488,
+        "startChar": 49,
+        "endLine": 1488,
+        "endChar": 51
+      },
+      "revId": "40038aaa6eded435b0ce50f30deff75a1b6f0f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "43e0f7f0_7306b218",
