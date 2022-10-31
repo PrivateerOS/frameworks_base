@@ -16,6 +16,29 @@
       "message": "According to b/250666222, this is a safe change, and we aren\u0027t hitting it. If it\u0027s causing an issue, feel free to revert.",
       "revId": "64ff38669a0e1f945b54c4c62ed9316282a6588d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07968e64_abc0570e",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-10-31T23:32:48Z",
+      "side": 1,
+      "message": "you might remove this line as well - since it\u0027s not needed with the \u0027wtf\u0027",
+      "range": {
+        "startLine": 567,
+        "startChar": 0,
+        "endLine": 567,
+        "endChar": 19
+      },
+      "revId": "64ff38669a0e1f945b54c4c62ed9316282a6588d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
