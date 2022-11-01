@@ -81,6 +81,30 @@
       },
       "revId": "64ff38669a0e1f945b54c4c62ed9316282a6588d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7b084ed_966bf999",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2022-11-01T02:50:51Z",
+      "side": 1,
+      "message": "As \u0027wtf\u0027 does NOT necessarily abort the process, we\u0027d better keep the \"return\"-code-line, both for correctness and for easy bug shooting.",
+      "parentUuid": "1a04a63f_2630178a",
+      "range": {
+        "startLine": 567,
+        "startChar": 0,
+        "endLine": 567,
+        "endChar": 19
+      },
+      "revId": "64ff38669a0e1f945b54c4c62ed9316282a6588d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
