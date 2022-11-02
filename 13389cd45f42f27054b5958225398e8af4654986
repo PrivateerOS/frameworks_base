@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7552fcf_fd459d93",
+        "filename": "services/core/java/com/android/server/accounts/AccountManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4976,
+      "author": {
+        "id": 1362778
+      },
+      "writtenOn": "2022-11-02T22:40:59Z",
+      "side": 1,
+      "message": "Thanks for the fix, a bit simpler version:\n\nprivate synchronized void unbind\npublic synchronized void onServiceConnected",
+      "range": {
+        "startLine": 4976,
+        "startChar": 0,
+        "endLine": 4976,
+        "endChar": 77
+      },
+      "revId": "13389cd45f42f27054b5958225398e8af4654986",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
