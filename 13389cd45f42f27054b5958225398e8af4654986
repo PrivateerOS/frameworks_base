@@ -22,6 +22,30 @@
       },
       "revId": "13389cd45f42f27054b5958225398e8af4654986",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9593d90a_66fc282d",
+        "filename": "services/core/java/com/android/server/accounts/AccountManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4976,
+      "author": {
+        "id": 1700909
+      },
+      "writtenOn": "2022-11-04T07:33:22Z",
+      "side": 1,
+      "message": "Yes, this is simpler. I am more inclined to the \"synchronized (mSessionLock)\" method, maybe there is a place for \"mSessionLock\" to be used later.\nIf you think it needs to be changed, I can change it. Thanks!",
+      "parentUuid": "e7552fcf_fd459d93",
+      "range": {
+        "startLine": 4976,
+        "startChar": 0,
+        "endLine": 4976,
+        "endChar": 77
+      },
+      "revId": "13389cd45f42f27054b5958225398e8af4654986",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
