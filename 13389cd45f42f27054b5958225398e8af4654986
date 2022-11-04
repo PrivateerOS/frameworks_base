@@ -46,6 +46,30 @@
       },
       "revId": "13389cd45f42f27054b5958225398e8af4654986",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8cc709ab_07594435",
+        "filename": "services/core/java/com/android/server/accounts/AccountManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4976,
+      "author": {
+        "id": 1362778
+      },
+      "writtenOn": "2022-11-04T19:41:07Z",
+      "side": 1,
+      "message": "synchronized (mSessionLock) looks fine to me.",
+      "parentUuid": "9593d90a_66fc282d",
+      "range": {
+        "startLine": 4976,
+        "startChar": 0,
+        "endLine": 4976,
+        "endChar": 77
+      },
+      "revId": "13389cd45f42f27054b5958225398e8af4654986",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
