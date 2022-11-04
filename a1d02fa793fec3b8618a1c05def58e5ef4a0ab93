@@ -39,6 +39,24 @@
       "message": "Why do you need @SystemApi",
       "revId": "a1d02fa793fec3b8618a1c05def58e5ef4a0ab93",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42d094a6_6c4bde9a",
+        "filename": "core/java/android/app/AppOpsManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1797,
+      "author": {
+        "id": 1351609
+      },
+      "writtenOn": "2022-11-04T00:58:37Z",
+      "side": 1,
+      "message": "nvm I think this question was answered in aosp/2028323 and we reached agreement.",
+      "parentUuid": "c34f1368_fd9b81cd",
+      "revId": "a1d02fa793fec3b8618a1c05def58e5ef4a0ab93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
