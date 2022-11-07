@@ -481,6 +481,7 @@ package android.app {
 
   public static interface Activity.TranslucentConversionListener {
     method public void onTranslucentConversionComplete(boolean);
+    method public void foo(int);
   }
 
   public class ActivityManager {
