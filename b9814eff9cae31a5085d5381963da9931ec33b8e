@@ -22,6 +22,30 @@
       },
       "revId": "b9814eff9cae31a5085d5381963da9931ec33b8e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0d29b66_fa2ab0cd",
+        "filename": "core/tests/GameManagerTests/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1933945
+      },
+      "writtenOn": "2022-11-08T19:25:34Z",
+      "side": 1,
+      "message": "I have previously verified that `per-file res/xml/game_manager* \u003d file:/GAME_MANAGER_OWNERS` works. As for include there is a file with this format: https://source.corp.google.com/android/frameworks/base/core/java/android/service/games/OWNERS. And I verified that the suggested OWNERs for the file in same repo has Peiyong and Tim\u0027s names showing up: https://screenshot.googleplex.com/7Uexg6TXBGNUoRf.",
+      "parentUuid": "845a1885_7cf589bb",
+      "range": {
+        "startLine": 1,
+        "startChar": 8,
+        "endLine": 1,
+        "endChar": 28
+      },
+      "revId": "b9814eff9cae31a5085d5381963da9931ec33b8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
