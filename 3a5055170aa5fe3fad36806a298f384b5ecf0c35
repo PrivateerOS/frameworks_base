@@ -57,6 +57,30 @@
       },
       "revId": "3a5055170aa5fe3fad36806a298f384b5ecf0c35",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8bc69b9a_cd642018",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecLocalDevice.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 530,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2022-11-08T08:38:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9b1dafc2_36267202",
+      "range": {
+        "startLine": 530,
+        "startChar": 8,
+        "endLine": 530,
+        "endChar": 100
+      },
+      "revId": "3a5055170aa5fe3fad36806a298f384b5ecf0c35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
