@@ -188,6 +188,30 @@
       },
       "revId": "8ff51f8c78d55ecb7b033cc732ef4e579107645b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea9ad46d_515a7e72",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2022-11-08T20:55:38Z",
+      "side": 1,
+      "message": "These values must be the same as in \u0027system/audio-hal-enums.h\u0027. The comment for this function says \"Convert a native audio format integer constant to a string.\" Please also see mine https://r.android.com/2277188 (also part of the APTX topic).",
+      "parentUuid": "6f353957_a8a2b1eb",
+      "range": {
+        "startLine": 423,
+        "startChar": 53,
+        "endLine": 423,
+        "endChar": 59
+      },
+      "revId": "8ff51f8c78d55ecb7b033cc732ef4e579107645b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
