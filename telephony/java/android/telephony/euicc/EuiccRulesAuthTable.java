@@ -147,7 +147,7 @@ public final class EuiccRulesAuthTable implements Parcelable {
      */
     public int findIndex(@EuiccProfileInfo.PolicyRule int policy, CarrierIdentifier carrierId) {
         for (int i = 0; i < mPolicyRules.length; i++) {
-            if ((mPolicyRules[i] & policy) == 0) {
+            if (((mPolicyRules[i] >> 1) & policy) == 0) {
                 continue;
             }
             CarrierIdentifier[] carrierIds = mCarrierIds[i];
