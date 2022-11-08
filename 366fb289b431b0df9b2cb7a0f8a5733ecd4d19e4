@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5e3fda1_116c683e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1004304
+      },
+      "writtenOn": "2022-11-08T16:37:15Z",
+      "side": 1,
+      "message": "Looks good to me! You don\u0027t have to do it, but I suggested a further improvement in a comment.",
+      "revId": "366fb289b431b0df9b2cb7a0f8a5733ecd4d19e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a652ffa_66d0e28d",
+        "filename": "packages/SystemUI/src/com/android/systemui/keyguard/KeyguardViewMediator.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1644,
+      "author": {
+        "id": 1004304
+      },
+      "writtenOn": "2022-11-08T16:37:15Z",
+      "side": 1,
+      "message": "An optional suggestion to make this less error-prone and more clear: Save the result in a variable and replace the four almost-identical try-catch blocks with a single try-catch block below the cascading if statement.",
+      "revId": "366fb289b431b0df9b2cb7a0f8a5733ecd4d19e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
