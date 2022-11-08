@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "845a1885_7cf589bb",
+        "filename": "core/tests/GameManagerTests/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1097438
+      },
+      "writtenOn": "2022-11-08T18:12:37Z",
+      "side": 1,
+      "message": "I\u0027m not sure about the syntax, but other examples use format like this\n`include platform/packages/base:/GAME_MANAGER_OWNERS`",
+      "range": {
+        "startLine": 1,
+        "startChar": 8,
+        "endLine": 1,
+        "endChar": 28
+      },
+      "revId": "b9814eff9cae31a5085d5381963da9931ec33b8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
