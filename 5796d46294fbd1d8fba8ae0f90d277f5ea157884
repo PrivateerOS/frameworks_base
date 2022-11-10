@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ccd3288_87792615",
+        "filename": "media/java/android/media/AudioFormat.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1108919
+      },
+      "writtenOn": "2022-11-10T20:33:45Z",
+      "side": 1,
+      "message": "other than at some interface points where we\u0027re taking things in, that says\nto me that we should be using 1 of these exclusively.\n\nso.... we should decide which one we\u0027re going to use (and i\u0027d suggest the _p1\nthat incorporates the profile name in the name)  and making sure that any other references are changed that way.",
+      "range": {
+        "startLine": 354,
+        "startChar": 6,
+        "endLine": 354,
+        "endChar": 61
+      },
+      "revId": "5796d46294fbd1d8fba8ae0f90d277f5ea157884",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ffac37a2_1fd021fb",
+        "filename": "media/java/android/media/AudioFormat.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 431,
+      "author": {
+        "id": 1108919
+      },
+      "writtenOn": "2022-11-10T20:33:45Z",
+      "side": 1,
+      "message": "should we be saying \"P1\" as part of this string.\n\nwe made a similar change down around line 1500.",
+      "range": {
+        "startLine": 431,
+        "startChar": 35,
+        "endLine": 431,
+        "endChar": 42
+      },
+      "revId": "5796d46294fbd1d8fba8ae0f90d277f5ea157884",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54f3c908_7c072c48",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1108919
+      },
+      "writtenOn": "2022-11-10T20:33:45Z",
+      "side": 1,
+      "message": "UHD_P1 seems more appropriate, with the direction that we\u0027re heading.",
+      "range": {
+        "startLine": 439,
+        "startChar": 33,
+        "endLine": 439,
+        "endChar": 46
+      },
+      "revId": "5796d46294fbd1d8fba8ae0f90d277f5ea157884",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
