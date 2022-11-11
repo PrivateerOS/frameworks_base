@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "9fab97d6_7635208c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2022-11-11T09:08:01Z",
+      "side": 1,
+      "message": "Good idea! Thanks for review!",
+      "parentUuid": "a0182168_8f4ccf45",
+      "revId": "ff3a4282cf46c30d0c3bac330f1606f81d54b184",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "b0918016_ad243037",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
