@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6feff45d_586c66b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2022-11-11T13:21:44Z",
+      "side": 1,
+      "message": "416 is `KEY_VIDEOPHONE`, which has nothing to do with focus. Please find an appropriate linux keycode to map or otherwise one will have to be upstreamed before we can add it to Generic.kl.",
+      "revId": "289bfc467a12b87152ffbe3af48dae2ab0c62934",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
