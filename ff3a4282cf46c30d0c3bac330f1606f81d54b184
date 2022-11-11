@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0182168_8f4ccf45",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2022-11-11T07:57:44Z",
+      "side": 1,
+      "message": "How about\n```\n    public void onKeyguardExitResult(boolean success) {\n        if (success) {\n+           final long origId \u003d Binder.clearCallingIdentity();\n            startDockOrHome(displayId, true /*fromHomeKey*/, awakenFromDreams);\n+           Binder.restoreCallingIdentity(origId);\n        }\n    }\n```\nin PhoneWindowManager.\nBecause the callback is provided from system itself, it should run with system identity.",
+      "revId": "ff3a4282cf46c30d0c3bac330f1606f81d54b184",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "b0918016_ad243037",
