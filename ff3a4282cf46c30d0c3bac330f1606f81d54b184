@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b0918016_ad243037",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2022-11-11T03:22:26Z",
+      "side": 1,
+      "message": "10-18 11:44:00.200  1000  1920  4165 W Binder  : Caught a RuntimeException from the binder stub implementation.\n10-18 11:44:00.200  1000  1920  4165 W Binder  : java.lang.NullPointerException: Attempt to invoke virtual method \u0027boolean com.android.server.wm.WindowProcessController.isPerceptible()\u0027 on a null object reference\n10-18 11:44:00.200  1000  1920  4165 W Binder  : \tat com.android.server.wm.ActivityTaskManagerService$LocalService.closeSystemDialogs(ActivityTaskManagerService.java:6352)\n10-18 11:44:00.200  1000  1920  4165 W Binder  : \tat com.android.server.am.ActivityManagerService.closeSystemDialogs(ActivityManagerService.java:4272)\n10-18 11:44:00.200  1000  1920  4165 W Binder  : \tat com.android.internal.policy.PhoneWindow.sendCloseSystemWindows(PhoneWindow.java:3812)\n10-18 11:44:00.200  1000  1920  4165 W Binder  : \tat com.android.server.policy.PhoneWindowManager.sendCloseSystemWindows(PhoneWindowManager.java:5170)\n10-18 11:44:00.200  1000  1920  4165 W Binder  : \tat com.android.server.policy.PhoneWindowManager.startDockOrHome(PhoneWindowManager.java:5574)\n10-18 11:44:00.200  1000  1920  4165 W Binder  : \tat com.android.server.policy.PhoneWindowManager.startDockOrHome(PhoneWindowManager.java:5608)\n10-18 11:44:00.200  1000  1920  4165 W Binder  : \tat com.android.server.policy.PhoneWindowManager$14.onKeyguardExitResult(PhoneWindowManager.java:3637)\n10-18 11:44:00.200  1000  1920  4165 W Binder  : \tat com.android.server.policy.keyguard.KeyguardServiceDelegate$KeyguardExitDelegate.onKeyguardExitResult(KeyguardServiceDelegate.java:152)\n10-18 11:44:00.200  1000  1920  4165 W Binder  : \tat com.android.internal.policy.IKeyguardExitCallback$Stub.onTransact(IKeyguardExitCallback.java:86)\n10-18 11:44:00.200  1000  1920  4165 W Binder  : \tat android.os.Binder.execTransactInternal(Binder.java:1290)\n10-18 11:44:00.200  1000  1920  4165 W Binder  : \tat android.os.Binder.execTransact(Binder.java:1249)",
+      "revId": "ff3a4282cf46c30d0c3bac330f1606f81d54b184",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
