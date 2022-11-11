@@ -33,6 +33,24 @@
       "message": "Sorry, to fit code convention, could you update with\n```\nfinal long origId \u003d Binder.clearCallingIdentity();\ntry {\n    startDockOrHome(displayId, true /*fromHomeKey*/, awakenFromDreams);\n} finally {\n    Binder.restoreCallingIdentity(origId);\n}\n```",
       "revId": "a082831924fdf92b7a07c4bb0c4146c59b727f1b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33ef253b_3ab9c1b0",
+        "filename": "services/core/java/com/android/server/policy/PhoneWindowManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3477,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2022-11-11T12:48:40Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "3473a948_15a82653",
+      "revId": "a082831924fdf92b7a07c4bb0c4146c59b727f1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
