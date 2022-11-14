@@ -16,6 +16,24 @@
       "message": "416 is `KEY_VIDEOPHONE`, which has nothing to do with focus. Please find an appropriate linux keycode to map or otherwise one will have to be upstreamed before we can add it to Generic.kl.",
       "revId": "289bfc467a12b87152ffbe3af48dae2ab0c62934",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "77cb50c0_2ddd6ed4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1962170
+      },
+      "writtenOn": "2022-11-14T02:25:28Z",
+      "side": 1,
+      "message": "So, what numbers do you suggest to map? I see \u0027416\u0027 is not used in the library below. Follow-up code review needs your help.\nhttps://cs.android.com/android/platform/superproject/+/master:frameworks/base/data/keyboards/Generic.kl;l\u003d365?q\u003dGeneric.kl",
+      "parentUuid": "6feff45d_586c66b8",
+      "revId": "289bfc467a12b87152ffbe3af48dae2ab0c62934",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
