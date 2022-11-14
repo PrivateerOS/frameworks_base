@@ -71,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb6bf366_599752cb",
+        "filename": "media/java/android/media/AudioFormat.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 431,
+      "author": {
+        "id": 1659435
+      },
+      "writtenOn": "2022-11-14T14:15:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ffac37a2_1fd021fb",
+      "range": {
+        "startLine": 431,
+        "startChar": 35,
+        "endLine": 431,
+        "endChar": 42
+      },
+      "revId": "5796d46294fbd1d8fba8ae0f90d277f5ea157884",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "54f3c908_7c072c48",
@@ -84,6 +108,30 @@
       "writtenOn": "2022-11-10T20:33:45Z",
       "side": 1,
       "message": "UHD_P1 seems more appropriate, with the direction that we\u0027re heading.",
+      "range": {
+        "startLine": 439,
+        "startChar": 33,
+        "endLine": 439,
+        "endChar": 46
+      },
+      "revId": "5796d46294fbd1d8fba8ae0f90d277f5ea157884",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a50e872_15792a1c",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1659435
+      },
+      "writtenOn": "2022-11-14T14:15:52Z",
+      "side": 1,
+      "message": "This will require a full refactor/rename of AUDIO_FORMAT_DTS_UHD to AUDIO_FORMAT_DTS_UHD_P1. I propose to do this as a separate refactor task (similar with above).",
+      "parentUuid": "54f3c908_7c072c48",
       "range": {
         "startLine": 439,
         "startChar": 33,
