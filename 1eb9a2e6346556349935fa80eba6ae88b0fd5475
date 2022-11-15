@@ -33,6 +33,24 @@
       "message": "hey - actually - this could go in, but maybe we should make it available for priv-apps? I\u0027ve had to do some things like this recently:\nhttps://android-review.git.corp.google.com/c/platform/prebuilts/sdk/+/2269054\n\nPriv-apps/vendor apps are missing out on this love if we only support modules",
       "revId": "1eb9a2e6346556349935fa80eba6ae88b0fd5475",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d9d55ae_91512aa0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1975865
+      },
+      "writtenOn": "2022-11-15T13:03:06Z",
+      "side": 1,
+      "message": "Okay! I think that can go in the next CL.",
+      "parentUuid": "be900fe1_29d2343c",
+      "revId": "1eb9a2e6346556349935fa80eba6ae88b0fd5475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
