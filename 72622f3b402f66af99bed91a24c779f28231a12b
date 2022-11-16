@@ -22,6 +22,30 @@
       },
       "revId": "72622f3b402f66af99bed91a24c779f28231a12b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7734d74c_f2646a3c",
+        "filename": "identity/java/android/security/identity/CredstoreIdentityCredential.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2022-11-16T23:03:51Z",
+      "side": 1,
+      "message": "I thought about this but a) this CL is copied from internal master (the fact it wasn\u0027t in AOSP already is a process bug); and b) we\u0027ll end up using `List` in a subsequent CL in this topic. So I decided to not change anything here.",
+      "parentUuid": "69e82341_6d02c214",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 22
+      },
+      "revId": "72622f3b402f66af99bed91a24c779f28231a12b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
