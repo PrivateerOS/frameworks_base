@@ -299,6 +299,13 @@ public class AppUtils {
         return (appEntry.info.flags & ApplicationInfo.FLAG_INSTALLED) != 0;
     }
 
+    /**
+    * Returns a boolean indicating whether this app is a bookmark or not.
+    */
+    public static boolean isBookmarkApp(String packageName) {
+        return packageName.contains("org.chromium.webapk");
+    }
+
     private static void setAppEntryMounted(ApplicationsState.AppEntry appEntry, boolean mounted) {
         if (appEntry.mounted != mounted) {
             synchronized (appEntry) {
