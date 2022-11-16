@@ -34,6 +34,24 @@
       "parentUuid": "6feff45d_586c66b8",
       "revId": "289bfc467a12b87152ffbe3af48dae2ab0c62934",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e75215e_67a767b1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1962170
+      },
+      "writtenOn": "2022-11-16T12:48:33Z",
+      "side": 1,
+      "message": "Can \u0027528\u0027 be used?",
+      "parentUuid": "77cb50c0_2ddd6ed4",
+      "revId": "289bfc467a12b87152ffbe3af48dae2ab0c62934",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
