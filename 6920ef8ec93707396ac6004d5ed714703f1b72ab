@@ -16,6 +16,24 @@
       "message": "Add import for new API used, this was missing while we pushed the test",
       "revId": "6920ef8ec93707396ac6004d5ed714703f1b72ab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95695aa7_3ab987da",
+        "filename": "services/tests/servicestests/src/com/android/server/hdmi/HdmiCecLocalDeviceTvTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2022-11-17T08:59:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "181ca8a4_5c11f117",
+      "revId": "6920ef8ec93707396ac6004d5ed714703f1b72ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
