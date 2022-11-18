@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9528a84_ebdfbd37",
+        "filename": "media/java/android/media/AudioFormat.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1659435
+      },
+      "writtenOn": "2022-11-18T14:09:59Z",
+      "side": 1,
+      "message": "Done, now using ENCODING_DTS_UHD_P1 instead of ENCODING_DTS_UHD.",
+      "parentUuid": "c044f59d_0708e5b1",
+      "range": {
+        "startLine": 354,
+        "startChar": 6,
+        "endLine": 354,
+        "endChar": 61
+      },
+      "revId": "5796d46294fbd1d8fba8ae0f90d277f5ea157884",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ffac37a2_1fd021fb",
