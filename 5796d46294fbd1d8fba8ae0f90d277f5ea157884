@@ -164,6 +164,30 @@
       },
       "revId": "5796d46294fbd1d8fba8ae0f90d277f5ea157884",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e821835e_df68b5ea",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2022-11-18T18:23:14Z",
+      "side": 1,
+      "message": "I doubt that renaming of an existing constant is possible. Think of all the config files that could use the corresponding literal. If we want to be so strict in constant naming, we can add an aliasing constant with a more correct name, but we will never be able to get rid of the original one, I think.",
+      "parentUuid": "5a50e872_15792a1c",
+      "range": {
+        "startLine": 439,
+        "startChar": 33,
+        "endLine": 439,
+        "endChar": 46
+      },
+      "revId": "5796d46294fbd1d8fba8ae0f90d277f5ea157884",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
