@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e22cae3a_3014463b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2022-11-18T21:41:08Z",
+      "side": 1,
+      "message": "528 seems correct to me:\n\nhttps://github.com/torvalds/linux/blob/ab290eaddc4c41b237b9a366fa6a5527be890b84/include/uapi/linux/input-event-codes.h#L579\n\n```\n#define KEY_CAMERA_FOCUS\t0x210\n```\nand 0x210 \u003d 528 (dec)\n\nThen, in our docs:\n\n```\n /** Key code constant: Camera Focus key.\n     * Used to focus the camera. */\n    public static final int KEYCODE_FOCUS           \u003d 80;   // *Camera* focus\n```",
+      "revId": "e95a4454a366ba62dafee0d4a4084af352b5fd91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
