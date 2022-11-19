@@ -187,6 +187,11 @@ public class UnderlyingNetworkRecord {
         pw.decreaseIndent();
     }
 
+    @Override
+    public String toString() {
+        return "priorityClass " + priorityClass + " isSelected " + isSelected;
+    }
+
     /** Builder to incrementally construct an UnderlyingNetworkRecord. */
     static class Builder {
         @NonNull private final Network mNetwork;
