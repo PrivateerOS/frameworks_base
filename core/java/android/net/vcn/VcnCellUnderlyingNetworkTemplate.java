@@ -353,6 +353,41 @@ public final class VcnCellUnderlyingNetworkTemplate extends VcnUnderlyingNetwork
         return mCapabilitiesMatchCriteria.get(NET_CAPABILITY_RCS);
     }
 
+    // private static Set<Integer> getCapabilities(
+    //         Map<Integer, Integer> capabilitiesMatchCriteria, int matchCriteria) {
+    //     final Set<Integer> capabilities = new ArraySet<>();
+    //     for (Map.Entry<Integer, Integer> entry : capabilitiesMatchCriteria.entry()) {
+    //         if (entry.getValue() == matchCriteria) {
+    //             capabilities.add(entry.getKey());
+    //         }
+    //     }
+
+    //     return capabilities;
+    // }
+
+    /** @hide */
+    public Map<Integer, Integer> getCapabilitiesMatchCriteria() {
+        return Collections.unmodifiableMap(new HashMap<>(mCapabilitiesMatchCriteria));
+    }
+
+    // /**
+    //  * Return the required capabilities
+    //  *
+    //  * @hide
+    //  */
+    // public Set<Integer> getRequiredCapabilities() {
+    //     return getCapabilities(MATCH_REQUIRED);
+    // }
+
+    // /**
+    //  * Return the forbidden capabilities
+    //  *
+    //  * @hide
+    //  */
+    // public Set<Integer> getForbiddenCapabilities() {
+    //     return getCapabilities(MATCH_FORBIDDEN);
+    // }
+
     @Override
     public int hashCode() {
         return Objects.hash(
