@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4bbd1a6_b40f5ebf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2022-11-23T13:48:31Z",
+      "side": 1,
+      "message": "Hey all, these are the changes associated with the go/surface-rkp-status changes. Please review and let me know so I can forward these to Jean",
+      "revId": "cb1f38508293e64e62be1cdf0aeec6f5e76bc927",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
