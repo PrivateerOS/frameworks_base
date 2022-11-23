@@ -41,6 +41,7 @@ typedef APerformanceHintSession* (*APH_createSession)(APerformanceHintManager*, 
 typedef void (*APH_updateTargetWorkDuration)(APerformanceHintSession*, int64_t);
 typedef void (*APH_reportActualWorkDuration)(APerformanceHintSession*, int64_t);
 typedef void (*APH_closeSession)(APerformanceHintSession* session);
+typedef int64_t (*APH_getPreferredRateNanos)(APerformanceHintManager*);
 
 bool gAPerformanceHintBindingInitialized = false;
 APH_getManager gAPH_getManagerFn = nullptr;
@@ -48,6 +49,7 @@ APH_createSession gAPH_createSessionFn = nullptr;
 APH_updateTargetWorkDuration gAPH_updateTargetWorkDurationFn = nullptr;
 APH_reportActualWorkDuration gAPH_reportActualWorkDurationFn = nullptr;
 APH_closeSession gAPH_closeSessionFn = nullptr;
+APH_getPreferredRateNanos gAPH_getPreferredRateNanos = nullptr;
 
 void ensureAPerformanceHintBindingInitialized() {
     if (gAPerformanceHintBindingInitialized) return;
@@ -78,6 +80,12 @@ void ensureAPerformanceHintBindingInitialized() {
     gAPH_closeSessionFn = (APH_closeSession)dlsym(handle_, "APerformanceHint_closeSession");
     LOG_ALWAYS_FATAL_IF(gAPH_closeSessionFn == nullptr,
                         "Failed to find required symbol APerformanceHint_closeSession!");
+
+    gAPH_getPreferredRateNanos = (APH_getPreferredRateNanos)dlsym(
+            handle_, "APerformanceHint_getPreferredUpdateRateNanos");
+    LOG_ALWAYS_FATAL_IF(
+            gAPH_getPreferredRateNanos == nullptr,
+            "Failed to find required symbol APerformanceHint_getPreferredUpdateRateNanos!");
 
     gAPerformanceHintBindingInitialized = true;
 }
@@ -294,7 +302,14 @@ DrawFrameTask::HintSessionWrapper::HintSessionWrapper(int32_t uiThreadId, int32_
     // DrawFrameTask code will always set a target duration before reporting actual durations.
     // So this is just a placeholder value that's never used.
     int64_t dummyTargetDurationNanos = 16666667;
-    mHintSession =
+    // Judge the |mPreferredRateNanos| value in advance,
+    // which may reduce the binder once, because the isHalSupported function
+    // is also used in HintManagerService.BinderService#createHintSession to
+    // judge whether |mHintSessionPreferredRate| is equal to -1.
+    //
+    // see: frameworks/base/services/core/java/com/android/server/power/hint/
+    // HintManagerService.java -> BinderService#createHintSession
+    mHintSession = gAPH_getPreferredRateNanos(manager) == -1? nullptr:
             gAPH_createSessionFn(manager, tids.data(), tids.size(), dummyTargetDurationNanos);
 }
 
