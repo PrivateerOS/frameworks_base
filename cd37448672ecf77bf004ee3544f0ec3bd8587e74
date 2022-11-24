@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "637a047a_a7c024df",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2022-11-24T16:18:03Z",
+      "side": 1,
+      "message": "I\"m missing the change in https://source.corp.google.com/android/system/hardware/interfaces/keystore2/aidl/android/system/keystore2/ResponseCode.aidl to add the new error codes, is it missing from the topic?",
+      "revId": "cd37448672ecf77bf004ee3544f0ec3bd8587e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b0c10039_48016777",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2022-11-24T16:18:03Z",
+      "side": 1,
+      "message": "The previous error handles this - see the comment in lines 137-138. So I\u0027m not sure we need this.",
+      "range": {
+        "startLine": 141,
+        "startChar": 0,
+        "endLine": 151,
+        "endChar": 59
+      },
+      "revId": "cd37448672ecf77bf004ee3544f0ec3bd8587e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ace5a7c_d718ee6b",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2022-11-24T16:18:03Z",
+      "side": 1,
+      "message": "The comment needs to be changed in line with the name of the constant.",
+      "range": {
+        "startLine": 153,
+        "startChar": 7,
+        "endLine": 153,
+        "endChar": 87
+      },
+      "revId": "cd37448672ecf77bf004ee3544f0ec3bd8587e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ca5a51b_a180109d",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2022-11-24T16:18:03Z",
+      "side": 1,
+      "message": "That name is a bit scary and given it can only be outputted in the RKP context, maybe the name should reflect this. maybe DEVICE_REQUIRES_UPGRADE",
+      "range": {
+        "startLine": 160,
+        "startChar": 28,
+        "endLine": 160,
+        "endChar": 63
+      },
+      "revId": "cd37448672ecf77bf004ee3544f0ec3bd8587e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "466a7231_6f6000fb",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2022-11-24T16:18:03Z",
+      "side": 1,
+      "message": "We now have three call sites that check if the errorCode is one of the RKP-related one, so it may make sense to have a static method that returns true if it is.",
+      "range": {
+        "startLine": 277,
+        "startChar": 12,
+        "endLine": 279,
+        "endChar": 79
+      },
+      "revId": "cd37448672ecf77bf004ee3544f0ec3bd8587e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eba4165d_78e3ae65",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2022-11-24T16:18:03Z",
+      "side": 1,
+      "message": "Both a system and a transient error, so IS_SYSTEM_ERROR | IS_TRANSIENT_ERROR",
+      "range": {
+        "startLine": 673,
+        "startChar": 43,
+        "endLine": 673,
+        "endChar": 61
+      },
+      "revId": "cd37448672ecf77bf004ee3544f0ec3bd8587e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
