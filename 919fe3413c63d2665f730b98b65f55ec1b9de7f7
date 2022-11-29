@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c773470d_ef6ac5cd",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2022-11-29T15:19:08Z",
+      "side": 1,
+      "message": "Nit: add _FOR_ATTESTATION, so it\u0027s clear the error relates only to key generation requests that include attestation.",
+      "range": {
+        "startLine": 150,
+        "startChar": 28,
+        "endLine": 150,
+        "endChar": 57
+      },
+      "revId": "919fe3413c63d2665f730b98b65f55ec1b9de7f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c15e5de5_94907bd0",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2022-11-29T15:19:08Z",
+      "side": 1,
+      "message": "Replace with \"refuses issuance of attestation keys. Re-trying after the device has upgraded and rebooted may alleviate the problem\".",
+      "range": {
+        "startLine": 200,
+        "startChar": 54,
+        "endLine": 201,
+        "endChar": 48
+      },
+      "revId": "919fe3413c63d2665f730b98b65f55ec1b9de7f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0634febf_e61f0970",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2022-11-29T15:19:08Z",
+      "side": 1,
+      "message": "!isRkpRelatedError",
+      "range": {
+        "startLine": 302,
+        "startChar": 12,
+        "endLine": 302,
+        "endChar": 29
+      },
+      "revId": "919fe3413c63d2665f730b98b65f55ec1b9de7f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5354e438_b55e6e64",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 378,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2022-11-29T15:19:08Z",
+      "side": 1,
+      "message": "Seems like this (and the next check) should be \u0027\u003d\u003d\u0027:\nreturn errorCode \u003d\u003d ResponseCode.OUT_OF_KEYS || errorCode \u003d\u003d ResponseCode.OUT_OF_KEYS_REQUIRES_UPGRADE",
+      "range": {
+        "startLine": 378,
+        "startChar": 25,
+        "endLine": 378,
+        "endChar": 27
+      },
+      "revId": "919fe3413c63d2665f730b98b65f55ec1b9de7f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
