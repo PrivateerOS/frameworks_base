@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9b0d13d_01667e9d",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2022-11-29T14:10:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0c10039_48016777",
+      "range": {
+        "startLine": 141,
+        "startChar": 0,
+        "endLine": 151,
+        "endChar": 59
+      },
+      "revId": "cd37448672ecf77bf004ee3544f0ec3bd8587e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1ace5a7c_d718ee6b",
@@ -54,6 +78,30 @@
       "writtenOn": "2022-11-24T16:18:03Z",
       "side": 1,
       "message": "The comment needs to be changed in line with the name of the constant.",
+      "range": {
+        "startLine": 153,
+        "startChar": 7,
+        "endLine": 153,
+        "endChar": 87
+      },
+      "revId": "cd37448672ecf77bf004ee3544f0ec3bd8587e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2af5b5f3_0c37adfb",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2022-11-29T14:10:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1ace5a7c_d718ee6b",
       "range": {
         "startLine": 153,
         "startChar": 7,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "05229ca9_8ee0e21d",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2022-11-29T14:10:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4ca5a51b_a180109d",
+      "range": {
+        "startLine": 160,
+        "startChar": 28,
+        "endLine": 160,
+        "endChar": 63
+      },
+      "revId": "cd37448672ecf77bf004ee3544f0ec3bd8587e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "466a7231_6f6000fb",
@@ -110,6 +182,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e230d172_acf59c9f",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2022-11-29T14:10:00Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "466a7231_6f6000fb",
+      "range": {
+        "startLine": 277,
+        "startChar": 12,
+        "endLine": 279,
+        "endChar": 79
+      },
+      "revId": "cd37448672ecf77bf004ee3544f0ec3bd8587e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "eba4165d_78e3ae65",
@@ -123,6 +219,30 @@
       "writtenOn": "2022-11-24T16:18:03Z",
       "side": 1,
       "message": "Both a system and a transient error, so IS_SYSTEM_ERROR | IS_TRANSIENT_ERROR",
+      "range": {
+        "startLine": 673,
+        "startChar": 43,
+        "endLine": 673,
+        "endChar": 61
+      },
+      "revId": "cd37448672ecf77bf004ee3544f0ec3bd8587e74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8d691b0_25e7d7d0",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2022-11-29T14:10:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eba4165d_78e3ae65",
       "range": {
         "startLine": 673,
         "startChar": 43,
