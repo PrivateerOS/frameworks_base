@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e72f0f3c_9183812a",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-29T23:42:50Z",
+      "side": 1,
+      "message": "any",
+      "range": {
+        "startLine": 77,
+        "startChar": 17,
+        "endLine": 77,
+        "endChar": 19
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "692b8afa_564c72ef",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-29T23:42:50Z",
+      "side": 1,
+      "message": "Is this always PRIORITY_INVALID?",
+      "range": {
+        "startLine": 104,
+        "startChar": 19,
+        "endLine": 104,
+        "endChar": 58
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f612701a_fdd20b0b",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-29T23:42:50Z",
+      "side": 1,
+      "message": "Ditto, this seems like it could be priority_invalid",
+      "range": {
+        "startLine": 109,
+        "startChar": 19,
+        "endLine": 109,
+        "endChar": 58
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bbc331d6_379ede36",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-29T23:42:50Z",
+      "side": 1,
+      "message": "suggest tmpl or template; temp usually means \"temporary\"",
+      "range": {
+        "startLine": 136,
+        "startChar": 42,
+        "endLine": 136,
+        "endChar": 46
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52447618_8b593ae5",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-29T23:42:50Z",
+      "side": 1,
+      "message": "Note, this /will/ overwrite if there are multiple fallback candidates. Is that acceptable? if so, let\u0027s document that it will do that, and why it\u0027s ok.",
+      "range": {
+        "startLine": 438,
+        "startChar": 50,
+        "endLine": 438,
+        "endChar": 53
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "649838d8_fde75ac5",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-29T23:42:50Z",
+      "side": 1,
+      "message": "Treemaps are inherently sorted based on the ordering of the keys; can we \"just\" return a treeMap, and then iterate through that? That way when we add it above, we can let it sort by the keys that we insert against. And that way we do the insertion and sorting in one big pass.",
+      "range": {
+        "startLine": 443,
+        "startChar": 0,
+        "endLine": 450,
+        "endChar": 13
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
