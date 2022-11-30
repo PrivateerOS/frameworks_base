@@ -16,6 +16,24 @@
       "message": "I believe physical_power_button_center_screen_location_y is *intentionally* not scaled by screen resolution, since it is supposed to match the same physical position on the device regardless of display size changes.\n\nThat said, if you did want it to scale, I would suggest changing it to be expressed in dp instead of px.\n\n*That* said, let me find someone who knows this code better than I do to take a look :)",
       "revId": "30351b05d78cf18d440f4b1fee28ba74ece66ba7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "53ced2d4_7ad0324c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1978585
+      },
+      "writtenOn": "2022-11-30T00:17:24Z",
+      "side": 1,
+      "message": "I\u0027ve tested this on a Google Pixel 7 Pro running the latest update as well as a OnePlus 8 Pro running AOSP - The power menu and AOD animation are not in the same location for both 1080p and 1440p. As far as I know, if this resource was to be switched to dp, then it would also have a similar effect.",
+      "parentUuid": "c0255b75_dbd9fae8",
+      "revId": "30351b05d78cf18d440f4b1fee28ba74ece66ba7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
