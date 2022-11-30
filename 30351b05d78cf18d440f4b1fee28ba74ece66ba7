@@ -52,6 +52,23 @@
       "parentUuid": "53ced2d4_7ad0324c",
       "revId": "30351b05d78cf18d440f4b1fee28ba74ece66ba7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82c1488b_09f4a8ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060413
+      },
+      "writtenOn": "2022-11-30T14:50:32Z",
+      "side": 1,
+      "message": "Please immediately remove the remaining 75 reviewers from this CL, this is very noisy.",
+      "revId": "30351b05d78cf18d440f4b1fee28ba74ece66ba7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
