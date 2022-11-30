@@ -34,6 +34,24 @@
       "parentUuid": "c0255b75_dbd9fae8",
       "revId": "30351b05d78cf18d440f4b1fee28ba74ece66ba7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2399941f_b4b78504",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1978585
+      },
+      "writtenOn": "2022-11-30T00:24:40Z",
+      "side": 1,
+      "message": "after testing the change I\u0027m proposing this resource gets scaled properly in 1080p, assuming the device side overlay px value is set to that of the highest supported resolution.",
+      "parentUuid": "53ced2d4_7ad0324c",
+      "revId": "30351b05d78cf18d440f4b1fee28ba74ece66ba7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
