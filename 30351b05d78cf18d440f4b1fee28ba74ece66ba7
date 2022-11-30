@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0255b75_dbd9fae8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1004304
+      },
+      "writtenOn": "2022-11-30T00:06:46Z",
+      "side": 1,
+      "message": "I believe physical_power_button_center_screen_location_y is *intentionally* not scaled by screen resolution, since it is supposed to match the same physical position on the device regardless of display size changes.\n\nThat said, if you did want it to scale, I would suggest changing it to be expressed in dp instead of px.\n\n*That* said, let me find someone who knows this code better than I do to take a look :)",
+      "revId": "30351b05d78cf18d440f4b1fee28ba74ece66ba7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
