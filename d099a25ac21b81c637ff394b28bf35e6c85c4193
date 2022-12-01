@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40c5ba66_4fd65e8c",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkRecord.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-01T03:28:53Z",
+      "side": 1,
+      "message": "PRIORITY_CLASS_INVALID equals to PRIORITY_FALLBACK which means we still need to repeat the calculation. Thus I defined a different value for it",
+      "range": {
+        "startLine": 76,
+        "startChar": 12,
+        "endLine": 76,
+        "endChar": 26
+      },
+      "revId": "d099a25ac21b81c637ff394b28bf35e6c85c4193",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

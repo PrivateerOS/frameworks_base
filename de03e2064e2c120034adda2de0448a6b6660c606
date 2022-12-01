@@ -22,6 +22,30 @@
       },
       "revId": "de03e2064e2c120034adda2de0448a6b6660c606",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57ed9a07_65bc7598",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-01T03:28:53Z",
+      "side": 1,
+      "message": "As chatted, update to use the cached priorityClass in the UnderlyingNetworkRecord",
+      "parentUuid": "61f212f9_b20983d1",
+      "range": {
+        "startLine": 447,
+        "startChar": 36,
+        "endLine": 447,
+        "endChar": 61
+      },
+      "revId": "de03e2064e2c120034adda2de0448a6b6660c606",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

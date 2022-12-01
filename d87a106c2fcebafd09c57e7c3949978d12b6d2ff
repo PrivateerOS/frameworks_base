@@ -305,6 +305,30 @@
       },
       "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5cedede2_3588e187",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-01T03:28:53Z",
+      "side": 1,
+      "message": "As chatted, I updated it do comparison based on the mPriorityClass cached in the UnderlyingNeworkRecord. However, it will be hard to initialize the mPriorityClass in UnderlyingNeworkRecord\u0027s constructor because the calculation requires an UnderlyingNeworkRecord object as an input.",
+      "parentUuid": "dd7a3138_ccf07d65",
+      "range": {
+        "startLine": 443,
+        "startChar": 0,
+        "endLine": 450,
+        "endChar": 13
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
