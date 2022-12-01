@@ -49,8 +49,8 @@ final class RequestArcTerminationAction extends RequestArcAction {
                     // If failed to send <Request ARC Termination>, start "Disabled" ARC
                     // transmission action.
                     disableArcTransmission();
-                    finish();
                 }
+                finish();
             }
         });
         return true;
