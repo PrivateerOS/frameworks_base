@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61f212f9_b20983d1",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-01T01:25:56Z",
+      "side": 1,
+      "message": "Generally i\u0027d say passing a map in with the priority classes is a bit of a smell; if it\u0027s already pre-processed, suggest a wrapper class to contain these and have the comparator be a simple integer comparator.",
+      "range": {
+        "startLine": 447,
+        "startChar": 36,
+        "endLine": 447,
+        "endChar": 61
+      },
+      "revId": "de03e2064e2c120034adda2de0448a6b6660c606",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

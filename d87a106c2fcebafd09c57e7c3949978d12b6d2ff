@@ -281,6 +281,30 @@
       },
       "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd7a3138_ccf07d65",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-01T01:25:56Z",
+      "side": 1,
+      "message": "Ultimately we\u0027re trying to sort records, so if we flip the key/value pairs, it\u0027ll allow us to do this in one fell swoop.\n\nTreeMap\u003cInteger, UnderlyingNetworkRecord\u003e sortedUnderlyingNetworks \u003d new TreeMap\u003c\u003e();\n\nThat way once we calculate the priorityClass and filter invalid networks, we can then just pass the treeset out?",
+      "parentUuid": "8d7702d9_1bd3c0d3",
+      "range": {
+        "startLine": 443,
+        "startChar": 0,
+        "endLine": 450,
+        "endChar": 13
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
