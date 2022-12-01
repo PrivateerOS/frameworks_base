@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6cee66f2_9d1032c9",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-01T01:01:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e72f0f3c_9183812a",
+      "range": {
+        "startLine": 77,
+        "startChar": 17,
+        "endLine": 77,
+        "endChar": 19
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "692b8afa_564c72ef",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-11-29T23:42:50Z",
       "side": 1,
       "message": "Is this always PRIORITY_INVALID?",
+      "range": {
+        "startLine": 104,
+        "startChar": 19,
+        "endLine": 104,
+        "endChar": 58
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "be759498_49b96ff5",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-01T01:01:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "692b8afa_564c72ef",
       "range": {
         "startLine": 104,
         "startChar": 19,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5a633bf_e6e25ee6",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-01T01:01:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f612701a_fdd20b0b",
+      "range": {
+        "startLine": 109,
+        "startChar": 19,
+        "endLine": 109,
+        "endChar": 58
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bbc331d6_379ede36",
@@ -83,6 +155,30 @@
       "writtenOn": "2022-11-29T23:42:50Z",
       "side": 1,
       "message": "suggest tmpl or template; temp usually means \"temporary\"",
+      "range": {
+        "startLine": 136,
+        "startChar": 42,
+        "endLine": 136,
+        "endChar": 46
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d39e81bc_4734e13f",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-01T01:01:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bbc331d6_379ede36",
       "range": {
         "startLine": 136,
         "startChar": 42,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0607c94f_c0ee2f15",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-01T01:01:53Z",
+      "side": 1,
+      "message": "The record is the key and the priorityClass is the value. Thus we won\u0027t overwrite candidate with another candidate",
+      "parentUuid": "52447618_8b593ae5",
+      "range": {
+        "startLine": 438,
+        "startChar": 50,
+        "endLine": 438,
+        "endChar": 53
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "649838d8_fde75ac5",
@@ -129,6 +249,30 @@
       "writtenOn": "2022-11-29T23:42:50Z",
       "side": 1,
       "message": "Treemaps are inherently sorted based on the ordering of the keys; can we \"just\" return a treeMap, and then iterate through that? That way when we add it above, we can let it sort by the keys that we insert against. And that way we do the insertion and sorting in one big pass.",
+      "range": {
+        "startLine": 443,
+        "startChar": 0,
+        "endLine": 450,
+        "endChar": 13
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d7702d9_1bd3c0d3",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-01T01:01:53Z",
+      "side": 1,
+      "message": "priorityClass is the value and thus we can not use Treemap",
+      "parentUuid": "649838d8_fde75ac5",
       "range": {
         "startLine": 443,
         "startChar": 0,
