@@ -50,6 +50,8 @@ final class RequestArcTerminationAction extends RequestArcAction {
                     // transmission action.
                     disableArcTransmission();
                     finish();
+                } else {
+                    finish();
                 }
             }
         });
