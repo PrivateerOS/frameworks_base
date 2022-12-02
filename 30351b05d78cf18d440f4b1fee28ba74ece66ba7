@@ -104,6 +104,24 @@
       "message": "Thanks for the CL, we were coincidentally just investigating this bug yesterday! The power button location is definitely not correct when the resolution is changed (and this CL fixes that), but I think we have a more resilient solution than assuming the px value is for the highest resolution:\n\n`TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_MM...` allows us to convert from pixels to physical millimeters and vice versa. We\u0027ll re-measure the sensor locations in mm instead of px.",
       "revId": "30351b05d78cf18d440f4b1fee28ba74ece66ba7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcc4cb1b_420efa88",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1978585
+      },
+      "writtenOn": "2022-12-02T21:00:07Z",
+      "side": 1,
+      "message": "Sounds good. Although I believe that the underlying issue with px will still be bugged. Since any resource that uses px will be applied to the current resolution and may have originally been measured with the maximum resolution in mind since the assumption is that px should use the physical px count and not be affected by resolution.",
+      "parentUuid": "aaa39f09_3aec3850",
+      "revId": "30351b05d78cf18d440f4b1fee28ba74ece66ba7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
