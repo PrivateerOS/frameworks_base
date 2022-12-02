@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "32fbfbbd_aceacec7",
+        "filename": "core/api/current.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 37604,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-12-02T02:44:22Z",
+      "side": 1,
+      "message": "Bikeshedding : suggest RETRY_AFTER_NEXT_REBOOT",
+      "range": {
+        "startLine": 37604,
+        "startChar": 40,
+        "endLine": 37604,
+        "endChar": 42
+      },
+      "revId": "15bfe491f7ae1afdac78cec81b675571f97da6d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc3c030b_f44e3943",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-12-02T02:44:22Z",
+      "side": 1,
+      "message": "needs ? Or, \"has a software update downloaded waiting to be applied\" or equivalent ?",
+      "range": {
+        "startLine": 199,
+        "startChar": 67,
+        "endLine": 199,
+        "endChar": 70
+      },
+      "revId": "15bfe491f7ae1afdac78cec81b675571f97da6d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "905bba34_3ec05beb",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-12-02T02:44:22Z",
+      "side": 1,
+      "message": "Ideally you\u0027d give even more detail about why – e.g. because the keys are outdated or something like that.",
+      "range": {
+        "startLine": 200,
+        "startChar": 97,
+        "endLine": 200,
+        "endChar": 98
+      },
+      "revId": "15bfe491f7ae1afdac78cec81b675571f97da6d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
