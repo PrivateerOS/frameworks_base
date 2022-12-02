@@ -87,6 +87,23 @@
       "parentUuid": "82c1488b_09f4a8ea",
       "revId": "30351b05d78cf18d440f4b1fee28ba74ece66ba7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aaa39f09_3aec3850",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1387516
+      },
+      "writtenOn": "2022-12-02T19:15:22Z",
+      "side": 1,
+      "message": "Thanks for the CL, we were coincidentally just investigating this bug yesterday! The power button location is definitely not correct when the resolution is changed (and this CL fixes that), but I think we have a more resilient solution than assuming the px value is for the highest resolution:\n\n`TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_MM...` allows us to convert from pixels to physical millimeters and vice versa. We\u0027ll re-measure the sensor locations in mm instead of px.",
+      "revId": "30351b05d78cf18d440f4b1fee28ba74ece66ba7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
