@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfe3e343_887820a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2022-12-05T22:36:01Z",
+      "side": 1,
+      "message": "Hey Dan, trying to get this API version bumped. Can you review the Android.bp file?",
+      "revId": "84229d60b6a6d8b09061318cf40b0cae19b044f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a86698ba_5b13a3d0",
