@@ -56,6 +56,30 @@
       },
       "revId": "84229d60b6a6d8b09061318cf40b0cae19b044f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4729a60c_bf573b76",
+        "filename": "keystore/java/android/security/KeyStoreException.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2022-12-06T01:47:53Z",
+      "side": 1,
+      "message": "Fixed",
+      "parentUuid": "a86698ba_5b13a3d0",
+      "range": {
+        "startLine": 243,
+        "startChar": 60,
+        "endLine": 243,
+        "endChar": 62
+      },
+      "revId": "84229d60b6a6d8b09061318cf40b0cae19b044f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
