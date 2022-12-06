@@ -47,6 +47,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c91edef_67b27654",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-06T22:20:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "996e0f6e_015cfe51",
+      "range": {
+        "startLine": 135,
+        "startChar": 33,
+        "endLine": 135,
+        "endChar": 43
+      },
+      "revId": "4592c2141a7e39c976aa30a5de295b448ae48861",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "680174a3_4a345e8d",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-06T22:20:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9950e933_b02cf651",
+      "range": {
+        "startLine": 135,
+        "startChar": 64,
+        "endLine": 135,
+        "endChar": 69
+      },
+      "revId": "4592c2141a7e39c976aa30a5de295b448ae48861",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "90f28880_4bdf6239",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-12-06T20:06:09Z",
       "side": 1,
       "message": "If you have \"Sets ... as enabled\" you can almost universally say \"Enables the specified...\"",
+      "range": {
+        "startLine": 706,
+        "startChar": 11,
+        "endLine": 706,
+        "endChar": 19
+      },
+      "revId": "4592c2141a7e39c976aa30a5de295b448ae48861",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c92265f_efd3de8e",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 706,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-06T22:20:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "90f28880_4bdf6239",
       "range": {
         "startLine": 706,
         "startChar": 11,
