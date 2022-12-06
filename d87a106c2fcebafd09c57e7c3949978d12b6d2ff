@@ -329,6 +329,30 @@
       },
       "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65abec95_119c1b78",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-06T01:54:36Z",
+      "side": 1,
+      "message": "If it\u0027s cleaner, you can actually split it up into:\n\n- static int calculatePriorityClass(), which would take an instance, and then calculate using that, and\n- Call the calculatePriorityClass() with \"this\" and then write the final mPriorityClass variable.",
+      "parentUuid": "5cedede2_3588e187",
+      "range": {
+        "startLine": 443,
+        "startChar": 0,
+        "endLine": 450,
+        "endChar": 13
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

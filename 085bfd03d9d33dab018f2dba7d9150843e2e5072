@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1a44af8_3817667e",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-06T01:54:36Z",
+      "side": 1,
+      "message": "Just a note - this will mean that in the case of special networks that may take a few moments to start up (eg DUN), the VCN may attempt to start on an INTERNET network first.\n\nIs that ever a problem?\n\nie:\n- VcnGwConn starts, registers request for DUN, registers tracking callback\n- Connectivity returns existing INTERNET network, VCN attempts to start over INTERNET\n- DUN network is created, registered, and VcnGwConn notified\n- VcnGwConn migrates, or restarts on DUN.\n\nBasically, is there a case where the above is worse than than not having a fallback?\n\nCould you run though the edge cases and let me know what you think?",
+      "range": {
+        "startLine": 74,
+        "startChar": 42,
+        "endLine": 74,
+        "endChar": 51
+      },
+      "revId": "085bfd03d9d33dab018f2dba7d9150843e2e5072",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d558b842_a37e558f",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-06T01:54:36Z",
+      "side": 1,
+      "message": "will",
+      "range": {
+        "startLine": 76,
+        "startChar": 85,
+        "endLine": 76,
+        "endChar": 88
+      },
+      "revId": "085bfd03d9d33dab018f2dba7d9150843e2e5072",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "363bb436_1a923ae8",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-06T01:54:36Z",
+      "side": 1,
+      "message": "just \"to any INTERNET network...\" is probably good enough",
+      "range": {
+        "startLine": 77,
+        "startChar": 10,
+        "endLine": 77,
+        "endChar": 16
+      },
+      "revId": "085bfd03d9d33dab018f2dba7d9150843e2e5072",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
