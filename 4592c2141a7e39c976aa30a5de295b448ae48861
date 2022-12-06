@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "996e0f6e_015cfe51",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-06T20:06:09Z",
+      "side": 1,
+      "message": "recovery",
+      "range": {
+        "startLine": 135,
+        "startChar": 33,
+        "endLine": 135,
+        "endChar": 43
+      },
+      "revId": "4592c2141a7e39c976aa30a5de295b448ae48861",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9950e933_b02cf651",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-06T20:06:09Z",
+      "side": 1,
+      "message": "stalls",
+      "range": {
+        "startLine": 135,
+        "startChar": 64,
+        "endLine": 135,
+        "endChar": 69
+      },
+      "revId": "4592c2141a7e39c976aa30a5de295b448ae48861",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "90f28880_4bdf6239",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 706,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-06T20:06:09Z",
+      "side": 1,
+      "message": "If you have \"Sets ... as enabled\" you can almost universally say \"Enables the specified...\"",
+      "range": {
+        "startLine": 706,
+        "startChar": 11,
+        "endLine": 706,
+        "endChar": 19
+      },
+      "revId": "4592c2141a7e39c976aa30a5de295b448ae48861",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
