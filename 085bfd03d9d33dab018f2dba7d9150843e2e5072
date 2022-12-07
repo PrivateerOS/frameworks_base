@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d430f126_39ed8f3f",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-07T01:23:01Z",
+      "side": 1,
+      "message": "If DUN comes up later than INTERNET network, there might be two cases:\n 1) DUN comes up before VCN network is set up, and then VCN network needs to restart\n 2) DUN comes up after VCN network is set up, and then VCN network needs to migrate.\n \nFor both of these two cases above, the extra data cost to migrate or restart is negligible.\n\nOnly issue I could think about is that before VCN network switches to DUN, maybe end user will think they are using zero rating service but actually their traffic is counted?\n\nAlso I try to understand why it was not a problem previously. For example, previously when carrier requires an unmetered network, we can still fall back to an metered INTERNET network.\n\nAn alternative is to allow carrier to disable the fallback ability in VcnGatewatConnectionConfig.",
+      "parentUuid": "a1a44af8_3817667e",
+      "range": {
+        "startLine": 74,
+        "startChar": 42,
+        "endLine": 74,
+        "endChar": 51
+      },
+      "revId": "085bfd03d9d33dab018f2dba7d9150843e2e5072",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d558b842_a37e558f",
         "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
         "patchSetId": 8
@@ -37,6 +61,30 @@
       "writtenOn": "2022-12-06T01:54:36Z",
       "side": 1,
       "message": "will",
+      "range": {
+        "startLine": 76,
+        "startChar": 85,
+        "endLine": 76,
+        "endChar": 88
+      },
+      "revId": "085bfd03d9d33dab018f2dba7d9150843e2e5072",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c01aeb5a_1d6e3cc8",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-07T01:23:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d558b842_a37e558f",
       "range": {
         "startLine": 76,
         "startChar": 85,
@@ -60,6 +108,30 @@
       "writtenOn": "2022-12-06T01:54:36Z",
       "side": 1,
       "message": "just \"to any INTERNET network...\" is probably good enough",
+      "range": {
+        "startLine": 77,
+        "startChar": 10,
+        "endLine": 77,
+        "endChar": 16
+      },
+      "revId": "085bfd03d9d33dab018f2dba7d9150843e2e5072",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b168ebd_ab191f05",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-07T01:23:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "363bb436_1a923ae8",
       "range": {
         "startLine": 77,
         "startChar": 10,

@@ -353,6 +353,30 @@
       },
       "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f69c4c37_1bc149fc",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-07T01:23:01Z",
+      "side": 1,
+      "message": "Another thing is to make mPriorityClass final we can no longer cache a UnderlyingNetworkRecord instance in the UnderlyingNetworkRecord.Builder. Maybe we don\u0027t want to do that.",
+      "parentUuid": "65abec95_119c1b78",
+      "range": {
+        "startLine": 443,
+        "startChar": 0,
+        "endLine": 450,
+        "endChar": 13
+      },
+      "revId": "d87a106c2fcebafd09c57e7c3949978d12b6d2ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
