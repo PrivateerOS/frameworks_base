@@ -16,6 +16,24 @@
       "message": "This has been fixed internally. I will cherry-pick that fix into AOSP.",
       "revId": "ef7e92cc5bc2eb4f4026edc488bbfc44b1cf5740",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f34cb55a_62c95ab8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2022-12-07T01:46:42Z",
+      "side": 1,
+      "message": "https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2331005",
+      "parentUuid": "48f1daf4_d464d7a2",
+      "revId": "ef7e92cc5bc2eb4f4026edc488bbfc44b1cf5740",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
