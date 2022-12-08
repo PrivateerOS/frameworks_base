@@ -16,6 +16,23 @@
       "message": "Over to Sudheer who owns this code (was the code missing a test ?)\n\nI think this was introduced in aosp/1902411",
       "revId": "4366e753634412a21f6dc6f8d6b53efa884a304c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e36fde96_9d532736",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2022-12-08T22:34:03Z",
+      "side": 1,
+      "message": "Thanks for fixing this.",
+      "revId": "4366e753634412a21f6dc6f8d6b53efa884a304c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5973cd1d_184ef578",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyLogger.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2022-12-08T22:34:03Z",
+      "side": 0,
+      "message": "We still need to know about the case when this is null, which indicates no policy to block the network. Could you just remove the `toString()` here?",
+      "range": {
+        "startLine": 97,
+        "startChar": 78,
+        "endLine": 97,
+        "endChar": 89
+      },
+      "revId": "a7acd5d5a7aa273be82972d5663c5fe2242e66c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
