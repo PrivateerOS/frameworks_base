@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66a815ea_880e6490",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-10T02:46:58Z",
+      "side": 1,
+      "message": "Hmm, maybe it\u0027s worth having a \"getWifiNetworkRequestBuilder()\" that does the common work? it seems like we have some commonalities now",
+      "range": {
+        "startLine": 283,
+        "startChar": 0,
+        "endLine": 283,
+        "endChar": 75
+      },
+      "revId": "b8f7487647c0b2ddeace25e3720468444d8539ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97211d2f_ad8a1544",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-10T02:46:58Z",
+      "side": 1,
+      "message": "Extra space before this?",
+      "range": {
+        "startLine": 310,
+        "startChar": 8,
+        "endLine": 310,
+        "endChar": 14
+      },
+      "revId": "b8f7487647c0b2ddeace25e3720468444d8539ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8065515_bc8317f9",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkRecord.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-10T02:46:58Z",
+      "side": 1,
+      "message": "Let\u0027s discuss more on monday. It\u0027ll be nice if this could be a final integer, so we don\u0027t have to think about it being modifiable.",
+      "range": {
+        "startLine": 53,
+        "startChar": 33,
+        "endLine": 53,
+        "endChar": 50
+      },
+      "revId": "b8f7487647c0b2ddeace25e3720468444d8539ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

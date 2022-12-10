@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c0533171_d4ed6548",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-12-10T02:46:58Z",
+      "side": 1,
+      "message": "Yeah, this is /probably/ fine in the cases you outlined above. Theoretically what this means is that it\u0027ll hit an APN that isn\u0027t optimized for it while it fully starts up, which is likely fine.\n\nBut that said, these are still important edge cases to consider; if there was a bug in the past, we shouldn\u0027t necessarily perpetuate it.\n\nThe upside for the unmetered case is that ConnectivityService merges from underlying networks, so if the underlying becomes a metered network, the VCN network on top of it will become metered too",
+      "parentUuid": "d430f126_39ed8f3f",
+      "range": {
+        "startLine": 74,
+        "startChar": 42,
+        "endLine": 74,
+        "endChar": 51
+      },
+      "revId": "085bfd03d9d33dab018f2dba7d9150843e2e5072",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d558b842_a37e558f",
         "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
         "patchSetId": 8
