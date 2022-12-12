@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e53363a_bee7aa3b",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-12T23:27:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a94a0b35_0d7e6585",
+      "range": {
+        "startLine": 135,
+        "startChar": 15,
+        "endLine": 135,
+        "endChar": 23
+      },
+      "revId": "412739b3681e6869433f325e6f568d3d80ad5a23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "eabe85f4_81865d81",
@@ -70,6 +94,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "16455270_43541820",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-12T23:27:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "38e3d05b_89b68a64",
+      "range": {
+        "startLine": 139,
+        "startChar": 56,
+        "endLine": 139,
+        "endChar": 68
+      },
+      "revId": "412739b3681e6869433f325e6f568d3d80ad5a23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21337e0a_46800405",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-12T23:27:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eabe85f4_81865d81",
+      "range": {
+        "startLine": 139,
+        "startChar": 29,
+        "endLine": 139,
+        "endChar": 37
+      },
+      "revId": "412739b3681e6869433f325e6f568d3d80ad5a23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fc3ee69d_1f2c7ee1",
@@ -83,6 +155,30 @@
       "writtenOn": "2022-12-12T19:54:41Z",
       "side": 1,
       "message": "Note, this will get outdated pretty quick if we  add new options. Suggest either using -1, or defining a MAX_OPTIONS hidden constant, and doing that + 1",
+      "range": {
+        "startLine": 246,
+        "startChar": 92,
+        "endLine": 246,
+        "endChar": 96
+      },
+      "revId": "412739b3681e6869433f325e6f568d3d80ad5a23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "da230b9d_d7fc7004",
+        "filename": "tests/vcn/java/android/net/vcn/VcnGatewayConnectionConfigTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-12T23:27:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc3ee69d_1f2c7ee1",
       "range": {
         "startLine": 246,
         "startChar": 92,
