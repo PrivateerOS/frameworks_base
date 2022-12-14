@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff5bc818_2314e316",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-14T18:55:13Z",
+      "side": 1,
+      "message": "Fixed in aosp/2355953",
+      "parentUuid": "0fd4ff22_83b4a4e3",
+      "range": {
+        "startLine": 249,
+        "startChar": 58,
+        "endLine": 249,
+        "endChar": 65
+      },
+      "revId": "591380d5f7eff7a97043067f042963f7cd3b7efe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e6d41d1d_d74da4ab",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-12-13T01:25:09Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 300,
+        "startChar": 24,
+        "endLine": 300,
+        "endChar": 31
+      },
+      "revId": "591380d5f7eff7a97043067f042963f7cd3b7efe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "67398a6d_18b289fd",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-14T18:55:13Z",
+      "side": 1,
+      "message": "Fixed in aosp/2355953",
+      "parentUuid": "e6d41d1d_d74da4ab",
       "range": {
         "startLine": 300,
         "startChar": 24,
