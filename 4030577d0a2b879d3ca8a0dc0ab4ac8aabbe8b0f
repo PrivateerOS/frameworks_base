@@ -166,6 +166,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "71f9382f_11909d62",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkRecord.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-15T22:31:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "98bb104e_f384d260",
+      "range": {
+        "startLine": 164,
+        "startChar": 26,
+        "endLine": 164,
+        "endChar": 33
+      },
+      "revId": "4030577d0a2b879d3ca8a0dc0ab4ac8aabbe8b0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bd785848_7994df81",
