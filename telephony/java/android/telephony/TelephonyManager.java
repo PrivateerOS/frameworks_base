@@ -102,6 +102,8 @@ import android.telephony.ims.aidl.IImsConfig;
 import android.telephony.ims.aidl.IImsRegistration;
 import android.telephony.ims.feature.MmTelFeature;
 import android.telephony.ims.stub.ImsRegistrationImplBase;
+import android.telephony.UplmnInfo;
+
 import android.text.TextUtils;
 import android.util.Log;
 import android.util.Pair;
@@ -8316,6 +8318,61 @@ public class TelephonyManager {
     }
 
     /**
+     * Returns an array of user controlled PLMNs from the specified SIM App family
+     * Returns null if the query fails.
+     *
+     * @param subId subscription ID used for authentication
+     * @param appType the icc application type, like {@link #APPTYPE_USIM}
+     * @return uplmns an array of user controlled PLMNs
+     * @hide
+     */
+    public List<UplmnInfo> getUserControlledPlmns(int subId, int appType) {
+        try {
+            ITelephony telephony = getITelephony();
+            if (telephony == null)
+                return null;
+            return telephony.getUserControlledPlmns(subId, appType, mContext.getOpPackageName(),
+                    getAttributionTag());
+        } catch (RemoteException ex) {
+            return null;
+        } catch (NullPointerException ex) {
+            // This could happen before phone starts
+            return null;
+        }
+    }
+
+    /**
+     * Replace the contents of the user controlled PLMN SIM file with the provided values.
+     *
+     * <p>Requires Permission: {@link android.Manifest.permission#MODIFY_PHONE_STATE
+     * MODIFY_PHONE_STATE}
+     * or that the calling app has carrier privileges (see {@link #hasCarrierPrivileges}).
+     *
+     * @param uplmns a list of user controlled PLMNs.
+     *
+     * @return number of PLMNs that were successfully written to the SIM UPLMN list.
+     * @hide
+     */
+    @SuppressAutoDoc
+    @RequiresPermission(android.Manifest.permission.MODIFY_PHONE_STATE)
+    @RequiresFeature(PackageManager.FEATURE_TELEPHONY_SUBSCRIPTION)
+    @SystemApi
+    public int setUserControlledPlmns(int subId, @NonNull List<UplmnInfo> uplmns) {
+        try {
+            ITelephony telephony = getITelephony();
+            if (telephony == null) return -1;
+            return telephony.setUserControlledPlmns(
+                    subId, APPTYPE_USIM, uplmns, getOpPackageName(), getAttributionTag());
+        } catch (RemoteException ex) {
+            Rlog.e(TAG, "setForbiddenPlmns RemoteException: " + ex.getMessage());
+        } catch (NullPointerException ex) {
+            // This could happen before phone starts
+            Rlog.e(TAG, "setForbiddenPlmns NullPointerException: " + ex.getMessage());
+        }
+        return -1;
+    }
+
+    /**
      * Returns an array of Forbidden PLMNs from the USIM App
      * Returns null if the query fails.
      *
@@ -8340,7 +8397,6 @@ public class TelephonyManager {
      * @return fplmns an array of forbidden PLMNs
      * @hide
      */
-    @RequiresPermission(android.Manifest.permission.READ_PHONE_STATE)
     public String[] getForbiddenPlmns(int subId, int appType) {
         try {
             ITelephony telephony = getITelephony();
