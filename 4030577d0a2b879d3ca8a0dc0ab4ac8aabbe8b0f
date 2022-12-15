@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dec30142_448f1265",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-15T22:27:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "065a2e9c_61118ae3",
+      "range": {
+        "startLine": 352,
+        "startChar": 0,
+        "endLine": 352,
+        "endChar": 50
+      },
+      "revId": "4030577d0a2b879d3ca8a0dc0ab4ac8aabbe8b0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2b7d69bf_7d6a3e1b",
@@ -71,6 +95,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "804c89f3_f14982e1",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkRecord.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-15T22:27:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b7d69bf_7d6a3e1b",
+      "range": {
+        "startLine": 82,
+        "startChar": 0,
+        "endLine": 95,
+        "endChar": 8
+      },
+      "revId": "4030577d0a2b879d3ca8a0dc0ab4ac8aabbe8b0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "20c68740_0c1b4127",
@@ -84,6 +132,30 @@
       "writtenOn": "2022-12-15T19:05:31Z",
       "side": 1,
       "message": "Hmm, the risk with putting this as a new method is that other entities might also be using it; see VcnGatewayConnection; it does equality checks on the record object as well.\n\nPerhaps it\u0027d be worth adding an internal wrapper. But we can do that as a followup. Something like:\n- VcnNetworkPrioritizationRecord\n  - priorityClass\n  - isSelected\n  - UnderlyingNetworkRecord\n  \nand then we only send the actual UnderlyingNetworkRecord out to the rest of the VCN stack.",
+      "range": {
+        "startLine": 164,
+        "startChar": 26,
+        "endLine": 164,
+        "endChar": 33
+      },
+      "revId": "4030577d0a2b879d3ca8a0dc0ab4ac8aabbe8b0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98bb104e_f384d260",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkRecord.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-15T22:27:29Z",
+      "side": 1,
+      "message": "Ah yes VcnNetworkPrioritizationRecord deifinetlye sounds better. Will do that as a followup.",
+      "parentUuid": "20c68740_0c1b4127",
       "range": {
         "startLine": 164,
         "startChar": 26,
@@ -128,6 +200,30 @@
         "id": 1221725
       },
       "writtenOn": "2022-12-15T21:39:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd785848_7994df81",
+      "range": {
+        "startLine": 732,
+        "startChar": 17,
+        "endLine": 732,
+        "endChar": 21
+      },
+      "revId": "4030577d0a2b879d3ca8a0dc0ab4ac8aabbe8b0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf9867ab_134c7c2a",
+        "filename": "tests/vcn/java/com/android/server/vcn/routeselection/UnderlyingNetworkControllerTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 732,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-15T22:27:29Z",
       "side": 1,
       "message": "Done",
       "parentUuid": "bd785848_7994df81",

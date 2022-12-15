@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "04b8ab27_1eb1258f",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/NetworkPriorityClassifier.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-15T22:27:29Z",
+      "side": 1,
+      "message": "OK, I will keep that in mind.",
+      "parentUuid": "c0533171_d4ed6548",
+      "range": {
+        "startLine": 74,
+        "startChar": 42,
+        "endLine": 74,
+        "endChar": 51
+      },
+      "revId": "085bfd03d9d33dab018f2dba7d9150843e2e5072",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d558b842_a37e558f",

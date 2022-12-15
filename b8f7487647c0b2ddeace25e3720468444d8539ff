@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "830e3794_8c2f1cc8",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-15T22:27:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "66a815ea_880e6490",
+      "range": {
+        "startLine": 283,
+        "startChar": 0,
+        "endLine": 283,
+        "endChar": 75
+      },
+      "revId": "b8f7487647c0b2ddeace25e3720468444d8539ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "97211d2f_ad8a1544",
@@ -82,6 +106,30 @@
         "id": 1221725
       },
       "writtenOn": "2022-12-15T21:39:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "97211d2f_ad8a1544",
+      "range": {
+        "startLine": 310,
+        "startChar": 8,
+        "endLine": 310,
+        "endChar": 14
+      },
+      "revId": "b8f7487647c0b2ddeace25e3720468444d8539ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2510c33_a801ea0f",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-15T22:27:29Z",
       "side": 1,
       "message": "Done",
       "parentUuid": "97211d2f_ad8a1544",
@@ -131,6 +179,30 @@
       "writtenOn": "2022-12-15T21:39:44Z",
       "side": 1,
       "message": "Ack",
+      "parentUuid": "f8065515_bc8317f9",
+      "range": {
+        "startLine": 53,
+        "startChar": 33,
+        "endLine": 53,
+        "endChar": 50
+      },
+      "revId": "b8f7487647c0b2ddeace25e3720468444d8539ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85c1454f_f2f8908d",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkRecord.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-12-15T22:27:29Z",
+      "side": 1,
+      "message": "Done",
       "parentUuid": "f8065515_bc8317f9",
       "range": {
         "startLine": 53,
