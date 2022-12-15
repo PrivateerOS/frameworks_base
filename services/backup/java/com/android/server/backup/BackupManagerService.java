@@ -25,7 +25,6 @@ import android.annotation.UserIdInt;
 import android.app.ActivityManager;
 import android.app.admin.DevicePolicyManager;
 import android.app.backup.BackupManager;
-import android.app.backup.BackupManager.OperationType;
 import android.app.backup.IBackupManager;
 import android.app.backup.IBackupManagerMonitor;
 import android.app.backup.IBackupObserver;
@@ -83,8 +82,8 @@ import java.util.Set;
  * following two ways:
  *
  * <ul>
- *  <li>Temporary - call {@link #setBackupServiceActive(int, boolean)}, or
- *  <li>Permanent - set the system property {@link #BACKUP_DISABLE_PROPERTY} to true.
+ *   <li>Temporary - call {@link #setBackupServiceActive(int, boolean)}, or
+ *   <li>Permanent - set the system property {@link #BACKUP_DISABLE_PROPERTY} to true.
  * </ul>
  *
  * Temporary disabling is controlled by {@link #setBackupServiceActive(int, boolean)} through
@@ -143,17 +142,19 @@ public class BackupManagerService extends IBackupManager.Stub {
     /** Keeps track of all unlocked users registered with this service. Indexed by user id. */
     private final SparseArray<UserBackupManagerService> mUserServices;
 
-    private final BroadcastReceiver mUserRemovedReceiver = new BroadcastReceiver() {
-        @Override
-        public void onReceive(Context context, Intent intent) {
-            if (Intent.ACTION_USER_REMOVED.equals(intent.getAction())) {
-                int userId = intent.getIntExtra(Intent.EXTRA_USER_HANDLE, UserHandle.USER_NULL);
-                if (userId > 0) { // for only non system users
-                    mHandler.post(() -> onRemovedNonSystemUser(userId));
+    private final BroadcastReceiver mUserRemovedReceiver =
+            new BroadcastReceiver() {
+                @Override
+                public void onReceive(Context context, Intent intent) {
+                    if (Intent.ACTION_USER_REMOVED.equals(intent.getAction())) {
+                        int userId =
+                                intent.getIntExtra(Intent.EXTRA_USER_HANDLE, UserHandle.USER_NULL);
+                        if (userId > 0) { // for only non system users
+                            mHandler.post(() -> onRemovedNonSystemUser(userId));
+                        }
+                    }
                 }
-            }
-        }
-    };
+            };
 
     public BackupManagerService(Context context) {
         this(context, new SparseArray<>());
@@ -196,7 +197,8 @@ public class BackupManagerService extends IBackupManager.Stub {
 
     /** Stored in the system user's directory. */
     protected File getSuppressFileForSystemUser() {
-        return new File(UserBackupManagerFiles.getBaseStateDir(UserHandle.USER_SYSTEM),
+        return new File(
+                UserBackupManagerFiles.getBaseStateDir(UserHandle.USER_SYSTEM),
                 BACKUP_SUPPRESS_FILENAME);
     }
 
@@ -217,33 +219,35 @@ public class BackupManagerService extends IBackupManager.Stub {
      * the part of the user backup state which is in the system dir also gets removed.
      */
     private void onRemovedNonSystemUser(int userId) {
-        Slog.i(TAG, "Removing state for non system user " + userId);
+        Slog.i(TAG, addUserIdToLogMessage(userId, "Removing state for non system user"));
         File dir = UserBackupManagerFiles.getStateDirInSystemDir(userId);
         if (!FileUtils.deleteContentsAndDir(dir)) {
-            Slog.w(TAG, "Failed to delete state dir for removed user: " + userId);
+            Slog.w(
+                    TAG,
+                    addUserIdToLogMessage(userId, "Failed to delete state dir for removed user"));
         }
     }
 
     // TODO (b/124359804) move to util method in FileUtils
-    private void createFile(File file) throws IOException {
+    private void createFile(File file, int userId) throws IOException {
         if (file.exists()) {
             return;
         }
 
         file.getParentFile().mkdirs();
         if (!file.createNewFile()) {
-            Slog.w(TAG, "Failed to create file " + file.getPath());
+            Slog.w(TAG, addUserIdToLogMessage(userId, "Failed to create file " + file.getPath()));
         }
     }
 
     // TODO (b/124359804) move to util method in FileUtils
-    private void deleteFile(File file) {
+    private void deleteFile(File file, int userId) {
         if (!file.exists()) {
             return;
         }
 
         if (!file.delete()) {
-            Slog.w(TAG, "Failed to delete file " + file.getPath());
+            Slog.w(TAG, addUserIdToLogMessage(userId, "Failed to delete file " + file.getPath()));
         }
     }
 
@@ -255,9 +259,9 @@ public class BackupManagerService extends IBackupManager.Stub {
     @GuardedBy("mStateLock")
     private void deactivateBackupForUserLocked(int userId) throws IOException {
         if (userId == UserHandle.USER_SYSTEM) {
-            createFile(getSuppressFileForSystemUser());
+            createFile(getSuppressFileForSystemUser(), userId);
         } else {
-            deleteFile(getActivatedFileForNonSystemUser(userId));
+            deleteFile(getActivatedFileForNonSystemUser(userId), userId);
         }
     }
 
@@ -270,15 +274,16 @@ public class BackupManagerService extends IBackupManager.Stub {
     @GuardedBy("mStateLock")
     private void activateBackupForUserLocked(int userId) throws IOException {
         if (userId == UserHandle.USER_SYSTEM) {
-            deleteFile(getSuppressFileForSystemUser());
+            deleteFile(getSuppressFileForSystemUser(), userId);
         } else {
-            createFile(getActivatedFileForNonSystemUser(userId));
+            createFile(getActivatedFileForNonSystemUser(userId), userId);
         }
     }
 
     /**
-     * This method should not perform any I/O (e.g. do not call isBackupActivatedForUser),
-     * it's used in multiple places where I/O waits would cause system lock-ups.
+     * This method should not perform any I/O (e.g. do not call isBackupActivatedForUser), it's used
+     * in multiple places where I/O waits would cause system lock-ups.
+     *
      * @param userId User id for which this operation should be performed.
      * @return true if the user is ready for backup and false otherwise.
      */
@@ -333,18 +338,20 @@ public class BackupManagerService extends IBackupManager.Stub {
         // We know that the user is unlocked here because it is called from setBackupServiceActive
         // and unlockUser which have these guarantees. So we can check if the file exists.
         if (mGlobalDisable) {
-            Slog.i(TAG, "Backup service not supported");
+            Slog.i(TAG, addUserIdToLogMessage(userId, "Backup service not supported for "));
             return;
         }
         if (!isBackupActivatedForUser(userId)) {
-            Slog.i(TAG, "Backup not activated for user " + userId);
+            Slog.i(TAG, addUserIdToLogMessage(userId, "Backup not activated for user"));
             return;
         }
         if (mUserServices.get(userId) != null) {
-            Slog.i(TAG, "userId " + userId + " already started, so not starting again");
+            Slog.i(
+                    TAG,
+                    addUserIdToLogMessage(userId, "user already started, so not starting again"));
             return;
         }
-        Slog.i(TAG, "Starting service for user: " + userId);
+        Slog.i(TAG, addUserIdToLogMessage(userId, "Starting service"));
         UserBackupManagerService userBackupManagerService =
                 UserBackupManagerService.createAndInitializeService(
                         userId, mContext, this, mTransportWhitelist);
@@ -377,12 +384,12 @@ public class BackupManagerService extends IBackupManager.Stub {
     }
 
     /**
-     *  Returns a list of users currently unlocked that have a {@link UserBackupManagerService}
-     *  registered.
+     * Returns a list of users currently unlocked that have a {@link UserBackupManagerService}
+     * registered.
      *
-     *  Warning: Do NOT modify returned object as it's used inside.
+     * <p>Warning: Do NOT modify returned object as it's used inside.
      *
-     *  TODO: Return a copy or only expose read-only information through other means.
+     * <p>TODO: Return a copy or only expose read-only information through other means.
      */
     @VisibleForTesting
     SparseArray<UserBackupManagerService> getUserServices() {
@@ -397,7 +404,7 @@ public class BackupManagerService extends IBackupManager.Stub {
         postToHandler(
                 () -> {
                     if (!mGlobalDisable) {
-                        Slog.i(TAG, "Stopping service for user: " + userId);
+                        Slog.i(TAG, addUserIdToLogMessage(userId, "Stopping service"));
                         stopServiceForUser(userId);
                     }
                 });
@@ -452,25 +459,34 @@ public class BackupManagerService extends IBackupManager.Stub {
         if (userId != UserHandle.USER_SYSTEM) {
             try {
                 File rememberFile = getRememberActivatedFileForNonSystemUser(userId);
-                createFile(rememberFile);
+                createFile(rememberFile, userId);
                 RandomAccessFileUtils.writeBoolean(rememberFile, makeActive);
             } catch (IOException e) {
-                Slog.e(TAG, "Unable to persist backup service activity", e);
+                Slog.e(
+                        TAG,
+                        addUserIdToLogMessage(userId, "Unable to persist backup service activity"),
+                        e);
             }
         }
 
         if (mGlobalDisable) {
-            Slog.i(TAG, "Backup service not supported");
+            Slog.i(TAG, addUserIdToLogMessage(userId, "Backup service not supported"));
             return;
         }
 
         synchronized (mStateLock) {
-            Slog.i(TAG, "Making backup " + (makeActive ? "" : "in") + "active");
+            Slog.i(
+                    TAG,
+                    addUserIdToLogMessage(
+                            userId, "Making backup " + (makeActive ? "" : "in") + "active"));
             if (makeActive) {
                 try {
                     activateBackupForUserLocked(userId);
                 } catch (IOException e) {
-                    Slog.e(TAG, "Unable to persist backup service activity");
+                    Slog.e(
+                            TAG,
+                            addUserIdToLogMessage(
+                                    userId, "Unable to persist backup service activity"));
                 }
 
                 // If the user is unlocked, we can start the backup service for it. Otherwise we
@@ -487,12 +503,15 @@ public class BackupManagerService extends IBackupManager.Stub {
                 }
             } else {
                 try {
-                    //TODO(b/121198006): what if this throws an exception?
+                    // TODO(b/121198006): what if this throws an exception?
                     deactivateBackupForUserLocked(userId);
                 } catch (IOException e) {
-                    Slog.e(TAG, "Unable to persist backup service inactivity");
+                    Slog.e(
+                            TAG,
+                            addUserIdToLogMessage(
+                                    userId, "Unable to persist backup service inactivity"));
                 }
-                //TODO(b/121198006): loop through active users that have work profile and
+                // TODO(b/121198006): loop through active users that have work profile and
                 // stop them as well.
                 onStopUser(userId);
             }
@@ -512,8 +531,8 @@ public class BackupManagerService extends IBackupManager.Stub {
         int callingUid = Binder.getCallingUid();
         if (CompatChanges.isChangeEnabled(
                 BackupManager.IS_BACKUP_SERVICE_ACTIVE_ENFORCE_PERMISSION_IN_SERVICE, callingUid)) {
-            mContext.enforceCallingOrSelfPermission(android.Manifest.permission.BACKUP,
-                    "isBackupServiceActive");
+            mContext.enforceCallingOrSelfPermission(
+                    android.Manifest.permission.BACKUP, "isBackupServiceActive");
         }
         synchronized (mStateLock) {
             return !mGlobalDisable && isBackupActivatedForUser(userId);
@@ -591,8 +610,7 @@ public class BackupManagerService extends IBackupManager.Stub {
     }
 
     @Override
-    public void clearBackupData(String transportName, String packageName)
-            throws RemoteException {
+    public void clearBackupData(String transportName, String packageName) throws RemoteException {
         clearBackupDataForUser(binderGetCallingUserId(), transportName, packageName);
     }
 
@@ -880,8 +898,8 @@ public class BackupManagerService extends IBackupManager.Stub {
             IFullBackupRestoreObserver observer)
             throws RemoteException {
         if (isUserReadyForBackup(userId)) {
-            acknowledgeAdbBackupOrRestore(userId, token, allow,
-                    curPassword, encryptionPassword, observer);
+            acknowledgeAdbBackupOrRestore(
+                    userId, token, allow, curPassword, encryptionPassword, observer);
         }
     }
 
@@ -906,13 +924,16 @@ public class BackupManagerService extends IBackupManager.Stub {
     }
 
     @Override
-    public void acknowledgeFullBackupOrRestore(int token, boolean allow, String curPassword,
-            String encryptionPassword, IFullBackupRestoreObserver observer)
+    public void acknowledgeFullBackupOrRestore(
+            int token,
+            boolean allow,
+            String curPassword,
+            String encryptionPassword,
+            IFullBackupRestoreObserver observer)
             throws RemoteException {
         acknowledgeFullBackupOrRestoreForUser(
                 binderGetCallingUserId(), token, allow, curPassword, encryptionPassword, observer);
     }
-
 
     @Override
     public String getCurrentTransportForUser(int userId) throws RemoteException {
@@ -936,8 +957,8 @@ public class BackupManagerService extends IBackupManager.Stub {
     }
 
     /**
-     * Returns the {@link ComponentName} of the host service of the selected transport or
-     * {@code null} if no transport selected or if the transport selected is not registered.
+     * Returns the {@link ComponentName} of the host service of the selected transport or {@code
+     * null} if no transport selected or if the transport selected is not registered.
      */
     @Override
     @Nullable
@@ -982,8 +1003,7 @@ public class BackupManagerService extends IBackupManager.Stub {
 
     @Override
     public ComponentName[] listAllTransportComponentsForUser(int userId) throws RemoteException {
-        return (isUserReadyForBackup(userId))
-                ? listAllTransportComponents(userId) : null;
+        return (isUserReadyForBackup(userId)) ? listAllTransportComponents(userId) : null;
     }
 
     /** Report all known, available backup transports by {@link ComponentName}. */
@@ -1082,8 +1102,7 @@ public class BackupManagerService extends IBackupManager.Stub {
     @Override
     public String selectBackupTransportForUser(int userId, String transport)
             throws RemoteException {
-        return (isUserReadyForBackup(userId))
-                ? selectBackupTransport(userId, transport) : null;
+        return (isUserReadyForBackup(userId)) ? selectBackupTransport(userId, transport) : null;
     }
 
     @Override
@@ -1109,8 +1128,9 @@ public class BackupManagerService extends IBackupManager.Stub {
     }
 
     @Override
-    public void selectBackupTransportAsyncForUser(int userId, ComponentName transport,
-            ISelectBackupTransportCallback listener) throws RemoteException {
+    public void selectBackupTransportAsyncForUser(
+            int userId, ComponentName transport, ISelectBackupTransportCallback listener)
+            throws RemoteException {
         if (isUserReadyForBackup(userId)) {
             selectBackupTransportAsync(userId, transport, listener);
         } else {
@@ -1143,13 +1163,11 @@ public class BackupManagerService extends IBackupManager.Stub {
     @Override
     public Intent getConfigurationIntentForUser(int userId, String transport)
             throws RemoteException {
-        return isUserReadyForBackup(userId) ? getConfigurationIntent(userId, transport)
-                : null;
+        return isUserReadyForBackup(userId) ? getConfigurationIntent(userId, transport) : null;
     }
 
     @Override
-    public Intent getConfigurationIntent(String transport)
-            throws RemoteException {
+    public Intent getConfigurationIntent(String transport) throws RemoteException {
         return getConfigurationIntentForUser(binderGetCallingUserId(), transport);
     }
 
@@ -1170,8 +1188,7 @@ public class BackupManagerService extends IBackupManager.Stub {
 
     @Override
     public String getDestinationStringForUser(int userId, String transport) throws RemoteException {
-        return isUserReadyForBackup(userId) ? getDestinationString(userId, transport)
-                : null;
+        return isUserReadyForBackup(userId) ? getDestinationString(userId, transport) : null;
     }
 
     @Override
@@ -1201,13 +1218,11 @@ public class BackupManagerService extends IBackupManager.Stub {
     @Override
     public Intent getDataManagementIntentForUser(int userId, String transport)
             throws RemoteException {
-        return isUserReadyForBackup(userId)
-                ? getDataManagementIntent(userId, transport) : null;
+        return isUserReadyForBackup(userId) ? getDataManagementIntent(userId, transport) : null;
     }
 
     @Override
-    public Intent getDataManagementIntent(String transport)
-            throws RemoteException {
+    public Intent getDataManagementIntent(String transport) throws RemoteException {
         return getDataManagementIntentForUser(binderGetCallingUserId(), transport);
     }
 
@@ -1225,8 +1240,7 @@ public class BackupManagerService extends IBackupManager.Stub {
     @Override
     public CharSequence getDataManagementLabelForUser(int userId, String transport)
             throws RemoteException {
-        return isUserReadyForBackup(userId) ? getDataManagementLabel(userId, transport)
-                : null;
+        return isUserReadyForBackup(userId) ? getDataManagementLabel(userId, transport) : null;
     }
 
     /**
@@ -1247,7 +1261,8 @@ public class BackupManagerService extends IBackupManager.Stub {
     public IRestoreSession beginRestoreSessionForUser(
             int userId, String packageName, String transportID) throws RemoteException {
         return isUserReadyForBackup(userId)
-                ? beginRestoreSession(userId, packageName, transportID) : null;
+                ? beginRestoreSession(userId, packageName, transportID)
+                : null;
     }
 
     /**
@@ -1310,8 +1325,7 @@ public class BackupManagerService extends IBackupManager.Stub {
 
     @Override
     public boolean isAppEligibleForBackupForUser(int userId, String packageName) {
-        return isUserReadyForBackup(userId) && isAppEligibleForBackup(userId,
-                packageName);
+        return isUserReadyForBackup(userId) && isAppEligibleForBackup(userId, packageName);
     }
 
     /** Checks if the given package {@code packageName} is eligible for backup. */
@@ -1342,8 +1356,13 @@ public class BackupManagerService extends IBackupManager.Stub {
     }
 
     @Override
-    public int requestBackupForUser(@UserIdInt int userId, String[] packages, IBackupObserver
-            observer, IBackupManagerMonitor monitor, int flags) throws RemoteException {
+    public int requestBackupForUser(
+            @UserIdInt int userId,
+            String[] packages,
+            IBackupObserver observer,
+            IBackupManagerMonitor monitor,
+            int flags)
+            throws RemoteException {
         if (!isUserReadyForBackup(userId)) {
             return BackupManager.ERROR_BACKUP_NOT_ALLOWED;
         }
@@ -1351,11 +1370,10 @@ public class BackupManagerService extends IBackupManager.Stub {
     }
 
     @Override
-    public int requestBackup(String[] packages, IBackupObserver observer,
-            IBackupManagerMonitor monitor, int flags)
+    public int requestBackup(
+            String[] packages, IBackupObserver observer, IBackupManagerMonitor monitor, int flags)
             throws RemoteException {
-        return requestBackup(binderGetCallingUserId(), packages,
-                observer, monitor, flags);
+        return requestBackup(binderGetCallingUserId(), packages, observer, monitor, flags);
     }
 
     /**
@@ -1403,8 +1421,8 @@ public class BackupManagerService extends IBackupManager.Stub {
      * serial number of its ancestral work profile or null if there is no {@link
      * UserBackupManagerService} associated with that user.
      *
-     * <p> The ancestral work profile is set by {@link #setAncestralSerialNumber(long)}
-     * and it corresponds to the profile that was used to restore to the callers profile.
+     * <p>The ancestral work profile is set by {@link #setAncestralSerialNumber(long)} and it
+     * corresponds to the profile that was used to restore to the callers profile.
      */
     @Override
     @Nullable
@@ -1436,7 +1454,7 @@ public class BackupManagerService extends IBackupManager.Stub {
     /**
      * Sets the ancestral work profile for the calling user.
      *
-     * <p> The ancestral work profile corresponds to the profile that was used to restore to the
+     * <p>The ancestral work profile corresponds to the profile that was used to restore to the
      * callers profile.
      */
     @Override
@@ -1478,8 +1496,9 @@ public class BackupManagerService extends IBackupManager.Stub {
                     pw.println("  a[gents] : dump information about defined backup agents");
                     pw.println("  transportclients : dump information about transport clients");
                     pw.println("  transportstats : dump transport statts");
-                    pw.println("  users    : dump the list of users for which backup service "
-                            + "is running");
+                    pw.println(
+                            "  users    : dump the list of users for which backup service "
+                                    + "is running");
                     return;
                 } else if ("users".equals(arg.toLowerCase())) {
                     pw.print(DUMP_RUNNING_USERS_MESSAGE);
@@ -1538,14 +1557,18 @@ public class BackupManagerService extends IBackupManager.Stub {
 
     /**
      * Excludes keys from KV restore for a given package. The corresponding data will be excluded
-     * from the data set available the backup agent during restore. However,  final list  of keys
-     * that have been excluded will be passed to the agent to make it aware of the exclusions.
+     * from the data set available the backup agent during restore. However, final list of keys that
+     * have been excluded will be passed to the agent to make it aware of the exclusions.
      */
     public void excludeKeysFromRestore(String packageName, List<String> keys) {
         int userId = Binder.getCallingUserHandle().getIdentifier();
         if (!isUserReadyForBackup(userId)) {
-            Slog.w(TAG, "Returning from excludeKeysFromRestore as backup for user" + userId +
-                    " is not initialized yet");
+            Slog.w(
+                    TAG,
+                    addUserIdToLogMessage(
+                            userId,
+                            "Returning from excludeKeysFromRestore as backup for user is not"
+                                    + " initialized yet"));
             return;
         }
         UserBackupManagerService userBackupManagerService =
@@ -1574,7 +1597,7 @@ public class BackupManagerService extends IBackupManager.Stub {
         enforceCallingPermissionOnUserId(userId, caller);
         UserBackupManagerService userBackupManagerService = mUserServices.get(userId);
         if (userBackupManagerService == null) {
-            Slog.w(TAG, "Called " + caller + " for unknown user: " + userId);
+            Slog.w(TAG, addUserIdToLogMessage(userId, "Called " + caller + " for unknown user"));
         }
         return userBackupManagerService;
     }
@@ -1624,5 +1647,9 @@ public class BackupManagerService extends IBackupManager.Stub {
         void publishService(String name, IBinder service) {
             publishBinderService(name, service);
         }
+    }
+
+    private static String addUserIdToLogMessage(int userId, String message) {
+        return "[UserID:" + userId + "] " + message;
     }
 }
