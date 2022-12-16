@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c237aaf_a9ae5bf6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958655
+      },
+      "writtenOn": "2022-12-16T10:37:50Z",
+      "side": 1,
+      "message": "More OWNERS file changes, sorry! This (and the cherry-pick) should be the last set - PTAL, thank you.",
+      "revId": "c225351240c93aade82a7d51f3ac534a20e234a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
