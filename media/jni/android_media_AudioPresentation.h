@@ -19,9 +19,13 @@
 
 #include "jni.h"
 
+#include <aidl/android/hardware/tv/tuner/AudioPresentation.h>
 #include <media/stagefright/foundation/ADebug.h>  // CHECK
 #include <media/stagefright/foundation/AudioPresentationInfo.h>
 #include <nativehelper/ScopedLocalRef.h>
+
+using ::aidl::android::hardware::tv::tuner::AudioPresentationMasteredType;
+using tunerAudioPresentation = ::aidl::android::hardware::tv::tuner::AudioPresentation;
 
 namespace android {
 
@@ -94,6 +98,38 @@ struct JAudioPresentationInfo {
 
     static jobject asJobject(JNIEnv *env, const fields_t& fields) {
         return env->NewObject(fields.listClazz, fields.listConstructId);
+    }
+
+    static void addPresentations(JNIEnv *env, const fields_t& fields,
+            const std::vector<tunerAudioPresentation> tunerAudioPresentations,
+            jobject presentationsJObj) {
+        AudioPresentationCollection apc = {};
+        static const std::map<AudioPresentationMasteredType, MasteringIndication> masteringMap {
+            { AudioPresentationMasteredType::NOT_INDICATED, MASTERING_NOT_INDICATED },
+            { AudioPresentationMasteredType::STEREO, MASTERED_FOR_STEREO },
+            { AudioPresentationMasteredType::SURROUND, MASTERED_FOR_SURROUND },
+            { AudioPresentationMasteredType::THREE_DIMENSIONAL, MASTERED_FOR_3D },
+            { AudioPresentationMasteredType::HEADPHONE, MASTERED_FOR_HEADPHONE },
+        };
+        for (const auto tap : tunerAudioPresentations) {
+            AudioPresentationV1 ap;
+            ap.mPresentationId = tap.presentationId;
+            ap.mProgramId = tap.programId;
+            for (const auto label : tap.labels) {
+                ap.mLabels.insert(std::pair(label.locale, label.label));
+            }
+            ap.mLanguage = tap.language;
+            ap.mMasteringIndication = MASTERING_NOT_INDICATED;
+            auto masteringSearch = masteringMap.find(tap.masteringIndication);
+            if (masteringSearch != masteringMap.end()) {
+                ap.mMasteringIndication = masteringSearch->second;
+            }
+            ap.mAudioDescriptionAvailable = tap.hasAudioDescription;
+            ap.mSpokenSubtitlesAvailable = tap.hasSpokenSubtitles;
+            ap.mDialogueEnhancementAvailable = tap.hasDialogueEnhancement;
+            apc.push_back(ap);
+        }
+        addPresentations(env, fields, apc, presentationsJObj);
     }
 
     static void addPresentations(JNIEnv *env, const fields_t& fields,
