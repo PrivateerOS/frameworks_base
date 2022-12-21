@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00d856c5_a3f25f6c",
+        "filename": "media/java/android/media/AudioPresentation.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1281351
+      },
+      "writtenOn": "2022-12-21T20:53:43Z",
+      "side": 1,
+      "message": "An",
+      "range": {
+        "startLine": 31,
+        "startChar": 3,
+        "endLine": 31,
+        "endChar": 4
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11357b77_a21c52a6",
+        "filename": "media/java/android/media/AudioPresentation.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1281351
+      },
+      "writtenOn": "2022-12-21T20:53:43Z",
+      "side": 1,
+      "message": "differ by, for example, language,",
+      "range": {
+        "startLine": 34,
+        "startChar": 22,
+        "endLine": 34,
+        "endChar": 41
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43d0092e_ed6e00af",
+        "filename": "media/java/android/media/AudioPresentation.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1281351
+      },
+      "writtenOn": "2022-12-21T20:53:43Z",
+      "side": 1,
+      "message": "descriptive",
+      "range": {
+        "startLine": 35,
+        "startChar": 61,
+        "endLine": 35,
+        "endChar": 72
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5592b49c_f7a50be4",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1281351
+      },
+      "writtenOn": "2022-12-21T20:53:43Z",
+      "side": 1,
+      "message": "2018-2022?",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ac9de9a_a931297d",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 1281351
+      },
+      "writtenOn": "2022-12-21T20:53:43Z",
+      "side": 1,
+      "message": "Packages",
+      "range": {
+        "startLine": 479,
+        "startChar": 7,
+        "endLine": 479,
+        "endChar": 22
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bbfd21e6_77352d39",
+        "filename": "media/java/android/media/tv/ITvInputClient.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1281351
+      },
+      "writtenOn": "2022-12-21T20:53:43Z",
+      "side": 1,
+      "message": "2014-2022",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a62ea1b_0e7dd08c",
+        "filename": "media/java/android/media/tv/ITvInputClient.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1281351
+      },
+      "writtenOn": "2022-12-21T20:53:43Z",
+      "side": 1,
+      "message": "Delete as it appears below already?",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 23
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
