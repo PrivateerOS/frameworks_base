@@ -118,6 +118,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "80113994_722d43de",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 1927725
+      },
+      "writtenOn": "2022-12-22T20:26:02Z",
+      "side": 1,
+      "message": "better to use writeBoolean().",
+      "range": {
+        "startLine": 490,
+        "startChar": 0,
+        "endLine": 492,
+        "endChar": 56
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f4672b6_35ee2328",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 498,
+      "author": {
+        "id": 1927725
+      },
+      "writtenOn": "2022-12-22T20:26:02Z",
+      "side": 1,
+      "message": "why not use writeMap()?",
+      "range": {
+        "startLine": 494,
+        "startChar": 8,
+        "endLine": 498,
+        "endChar": 9
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bbfd21e6_77352d39",
         "filename": "media/java/android/media/tv/ITvInputClient.aidl",
         "patchSetId": 3
@@ -157,6 +203,75 @@
         "startChar": 0,
         "endLine": 25,
         "endChar": 23
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76ab8e43_0271cb74",
+        "filename": "media/java/android/media/tv/TvInputService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 1927725
+      },
+      "writtenOn": "2022-12-22T20:26:02Z",
+      "side": 1,
+      "message": "typo?",
+      "range": {
+        "startLine": 744,
+        "startChar": 20,
+        "endLine": 744,
+        "endChar": 24
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc036cd5_630af85d",
+        "filename": "media/java/android/media/tv/TvView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1927725
+      },
+      "writtenOn": "2022-12-22T20:26:02Z",
+      "side": 1,
+      "message": "mSession.getPresentations?",
+      "range": {
+        "startLine": 481,
+        "startChar": 8,
+        "endLine": 481,
+        "endChar": 50
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac3da3f3_8e404abe",
+        "filename": "media/java/android/media/tv/TvView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1311,
+      "author": {
+        "id": 1927725
+      },
+      "writtenOn": "2022-12-22T20:26:02Z",
+      "side": 1,
+      "message": "space",
+      "range": {
+        "startLine": 1311,
+        "startChar": 72,
+        "endLine": 1311,
+        "endChar": 73
       },
       "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
