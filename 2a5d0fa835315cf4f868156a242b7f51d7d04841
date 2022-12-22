@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5f63eab_cd23fd51",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3732,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-12-22T08:17:52Z",
+      "side": 1,
+      "message": "If mVpnRunner !\u003d this, then you don\u0027t run this code ; I don\u0027t think that\u0027s expected.\nYou also don\u0027t run this code if the error class is NOT_RECOVERABLE, which I think is the main use case here ? Same if there is a profile configuration error resulting in IAE.",
+      "range": {
+        "startLine": 3732,
+        "startChar": 16,
+        "endLine": 3732,
+        "endChar": 41
+      },
+      "revId": "2a5d0fa835315cf4f868156a242b7f51d7d04841",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
