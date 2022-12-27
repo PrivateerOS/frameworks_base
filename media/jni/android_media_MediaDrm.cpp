@@ -34,6 +34,7 @@
 #include <media/stagefright/foundation/ADebug.h>
 #include <media/stagefright/MediaErrors.h>
 #include <mediadrm/DrmMetricsConsumer.h>
+#include <mediadrm/DrmMetricsLogger.h>
 #include <mediadrm/DrmUtils.h>
 #include <mediadrm/IDrmMetricsConsumer.h>
 #include <mediadrm/IDrm.h>
@@ -510,7 +511,7 @@ sp<IDrm> JDrm::MakeDrm(const uint8_t uuid[16], const String8 &appPackageName) {
         return NULL;
     }
 
-    DrmStatus err = drm->createPlugin(uuid, appPackageName);
+    DrmStatus err = drm->createPlugin(uuid, appPackageName, DRM_METRIC_SDK);
 
     if (err != OK) {
         return NULL;
