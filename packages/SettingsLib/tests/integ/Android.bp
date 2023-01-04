@@ -38,7 +38,6 @@ android_test {
         "android.test.base",
     ],
 
-    platform_apis: true,
     test_suites: ["device-tests"],
 
     static_libs: [
