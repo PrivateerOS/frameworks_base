@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "07e5d81d_14956dcd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2023-01-06T08:20:22Z",
+      "side": 1,
+      "message": "The unit test is added in aosp/2375261.",
+      "parentUuid": "65469935_d095264f",
+      "revId": "2a5d0fa835315cf4f868156a242b7f51d7d04841",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c5f63eab_cd23fd51",
@@ -31,6 +49,30 @@
       "writtenOn": "2022-12-22T08:17:52Z",
       "side": 1,
       "message": "If mVpnRunner !\u003d this, then you don\u0027t run this code ; I don\u0027t think that\u0027s expected.\nYou also don\u0027t run this code if the error class is NOT_RECOVERABLE, which I think is the main use case here ? Same if there is a profile configuration error resulting in IAE.",
+      "range": {
+        "startLine": 3732,
+        "startChar": 16,
+        "endLine": 3732,
+        "endChar": 41
+      },
+      "revId": "2a5d0fa835315cf4f868156a242b7f51d7d04841",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f0a02921_cbec798f",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3732,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2023-01-06T08:20:22Z",
+      "side": 1,
+      "message": "\u003e If mVpnRunner !\u003d this, then you don\u0027t run this code ; I don\u0027t think that\u0027s expected.\n\nIf there is a stale Ikev2VpnRunner, which means the old Ikev2VpnRunner hasn\u0027t finished running disconnectVpnRunner() but the new Ikev2VpnRunner is created.\nSo we also really need to think about this kind of case that the VPN network preference isn\u0027t cleared when Ikev2VpnRunner became stale.\nI think the easiest way to fix this problem is that clearing the VPN network preference before the Ikev2VpnRunner becomes stale.\nIf we do this, the problem that you mentioned here will also be resolved.\n\n\u003e You also don\u0027t run this code if the error class is NOT_RECOVERABLE, which I think is the main use case here ? Same if there is a profile configuration error resulting in IAE.\n\nBoth of NOT_RECOVERABLE \u0026 IAE cases will call markFailedAndDisconnect(), and markFailedAndDisconnect() will call disconnectVpnRunner(), eventually clearVpnNetworkPreference() will be called.\nSo we already handled the cases of NOT_RECOVERABLE \u0026 IAE.\nIn the newest patch, to prevent the code duplication, I moved clearVpnNetworkPreference() from disconnectVpnRunner() to markFailedAndDisconnect().",
+      "parentUuid": "c5f63eab_cd23fd51",
       "range": {
         "startLine": 3732,
         "startChar": 16,
