@@ -210,6 +210,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ebe1d675_a21d0950",
+        "filename": "media/java/android/media/tv/TvInputManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1101748
+      },
+      "writtenOn": "2023-01-06T05:08:26Z",
+      "side": 1,
+      "message": "nit: indentation (see line 557 below)",
+      "range": {
+        "startLine": 546,
+        "startChar": 0,
+        "endLine": 546,
+        "endChar": 48
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66d0447d_56c7f8fb",
+        "filename": "media/java/android/media/tv/TvInputManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2634,
+      "author": {
+        "id": 1101748
+      },
+      "writtenOn": "2023-01-06T05:08:26Z",
+      "side": 1,
+      "message": "Please add a period because the line below may not be a new line when generating the doc (unless a \u003cp\u003e tag is used).",
+      "range": {
+        "startLine": 2634,
+        "startChar": 37,
+        "endLine": 2634,
+        "endChar": 50
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "76ab8e43_0271cb74",
         "filename": "media/java/android/media/tv/TvInputService.java",
         "patchSetId": 3
@@ -226,6 +272,75 @@
         "startChar": 20,
         "endLine": 744,
         "endChar": 24
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d15c173_d247d966",
+        "filename": "media/java/android/media/tv/TvInputService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 777,
+      "author": {
+        "id": 1101748
+      },
+      "writtenOn": "2023-01-06T05:08:26Z",
+      "side": 1,
+      "message": "How is the type sent?",
+      "range": {
+        "startLine": 777,
+        "startChar": 21,
+        "endLine": 777,
+        "endChar": 25
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a17b53d1_17de8714",
+        "filename": "media/java/android/media/tv/TvView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1101748
+      },
+      "writtenOn": "2023-01-06T05:08:26Z",
+      "side": 1,
+      "message": "To be clear, a sentence like this may be better:\n\n@return the list of audio presentations from the selected audio track, or an empty list if no audio presentations are available.",
+      "range": {
+        "startLine": 456,
+        "startChar": 15,
+        "endLine": 456,
+        "endChar": 66
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c96fbb31_73ee55a3",
+        "filename": "media/java/android/media/tv/TvView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1101748
+      },
+      "writtenOn": "2023-01-06T05:08:26Z",
+      "side": 1,
+      "message": "ditto.",
+      "range": {
+        "startLine": 472,
+        "startChar": 7,
+        "endLine": 472,
+        "endChar": 66
       },
       "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
