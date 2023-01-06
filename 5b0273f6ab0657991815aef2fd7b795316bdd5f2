@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07a232d7_ff29036b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1903913
+      },
+      "writtenOn": "2023-01-06T01:15:05Z",
+      "side": 1,
+      "message": "Hi Brad\nAs Vendor requested rapid deployment.\nI\u0027m manually cherry picking this topic.\n\nThanks",
+      "revId": "5b0273f6ab0657991815aef2fd7b795316bdd5f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
