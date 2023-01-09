@@ -224,6 +224,10 @@ public class ProxyTracker {
         }
     }
 
+    public void rebindPacService() {
+        mPacManager.rebindPacProxyService();
+    }
+
     /**
      * Sets the global proxy in memory. Also writes the values to the global settings of the device.
      *
@@ -282,7 +286,14 @@ public class ProxyTracker {
      */
     public void setDefaultProxy(@Nullable ProxyInfo proxyInfo) {
         synchronized (mProxyLock) {
-            if (Objects.equals(mDefaultProxy, proxyInfo)) return;
+            // The first call we get here comes on an EVENT_NETWORK_PROPERTIES_CHANGE,
+            // when the link properties accurately reflect the local proxy port.  The
+            // problem:  we need to do another broadcast *again* once the PacManager
+            // has performed a bind after the PAC has been properly set.  Thus, we
+            // ignore the original 'return' in these two instances.
+            if (Objects.equals(mDefaultProxy, proxyInfo)) {
+                Slog.w(TAG, "setDefaultProxy: Objects.equals(mDefaultProxy, proxyInfo)");
+            }
             if (proxyInfo != null &&  !proxyInfo.isValid()) {
                 if (DBG) Slog.d(TAG, "Invalid proxy properties, ignoring: " + proxyInfo);
                 return;
