@@ -1,0 +1,210 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09e17924_d66cf99a",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2418,
+      "author": {
+        "id": 1880948
+      },
+      "writtenOn": "2023-01-09T21:47:42Z",
+      "side": 1,
+      "message": "Stores / package name / packages name / intents",
+      "range": {
+        "startLine": 2418,
+        "startChar": 10,
+        "endLine": 2418,
+        "endChar": 99
+      },
+      "revId": "dedef8be376b644fcbdfe2a17696f6ed705c31d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7512a089_4bade594",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2421,
+      "author": {
+        "id": 1880948
+      },
+      "writtenOn": "2023-01-09T21:47:42Z",
+      "side": 1,
+      "message": "Could be simplified to\n```\n{@link #ACTION_NDEF_DISCOVERED}, {@link #ACTION_TECH_DISCOVERED} and {@link #ACTION_TAG_DISCOVERED} will not be sent to an Activity if its package name isn\u0027t in the allowlist.\n```",
+      "range": {
+        "startLine": 2419,
+        "startChar": 7,
+        "endLine": 2421,
+        "endChar": 74
+      },
+      "revId": "dedef8be376b644fcbdfe2a17696f6ed705c31d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29e39897_5f01935c",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2422,
+      "author": {
+        "id": 1880948
+      },
+      "writtenOn": "2023-01-09T21:47:42Z",
+      "side": 1,
+      "message": "You should also add the `@param` documentation here",
+      "range": {
+        "startLine": 2422,
+        "startChar": 5,
+        "endLine": 2422,
+        "endChar": 6
+      },
+      "revId": "dedef8be376b644fcbdfe2a17696f6ed705c31d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "15b334fc_b0ea26ab",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2455,
+      "author": {
+        "id": 1880948
+      },
+      "writtenOn": "2023-01-09T21:47:42Z",
+      "side": 1,
+      "message": "Missing dot",
+      "range": {
+        "startLine": 2455,
+        "startChar": 44,
+        "endLine": 2455,
+        "endChar": 50
+      },
+      "revId": "dedef8be376b644fcbdfe2a17696f6ed705c31d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2eaff55_46e65088",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2456,
+      "author": {
+        "id": 1880948
+      },
+      "writtenOn": "2023-01-09T21:47:42Z",
+      "side": 1,
+      "message": "You should also add the `@param` documentation here",
+      "range": {
+        "startLine": 2456,
+        "startChar": 5,
+        "endLine": 2456,
+        "endChar": 6
+      },
+      "revId": "dedef8be376b644fcbdfe2a17696f6ed705c31d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c2e706c_2e8127d3",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2468,
+      "author": {
+        "id": 1880948
+      },
+      "writtenOn": "2023-01-09T21:47:42Z",
+      "side": 1,
+      "message": "I think you should use `Collections.emptyMap()` here, as well as in the service.\nThis returns an empty and non modifiable map",
+      "revId": "dedef8be376b644fcbdfe2a17696f6ed705c31d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d2247e9_e4060e95",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2479,
+      "author": {
+        "id": 1880948
+      },
+      "writtenOn": "2023-01-09T21:47:42Z",
+      "side": 1,
+      "message": "You can\u0027t be returning null here as the API is declared `@NonNull`",
+      "revId": "dedef8be376b644fcbdfe2a17696f6ed705c31d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d046f1a_f31c004d",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2488,
+      "author": {
+        "id": 1880948
+      },
+      "writtenOn": "2023-01-09T21:47:42Z",
+      "side": 1,
+      "message": "You can\u0027t be returning null here as the API is declared `@NonNull`",
+      "revId": "dedef8be376b644fcbdfe2a17696f6ed705c31d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd727499_d637822b",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2493,
+      "author": {
+        "id": 1880948
+      },
+      "writtenOn": "2023-01-09T21:47:42Z",
+      "side": 1,
+      "message": "Missing dot",
+      "revId": "dedef8be376b644fcbdfe2a17696f6ed705c31d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef656e29_50a39a17",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2496,
+      "author": {
+        "id": 1880948
+      },
+      "writtenOn": "2023-01-09T21:47:42Z",
+      "side": 1,
+      "message": "There should not be a dot at the end of `@param`, `@return` and `@throws` documentation (same for above added APIs)",
+      "range": {
+        "startLine": 2496,
+        "startChar": 74,
+        "endLine": 2496,
+        "endChar": 75
+      },
+      "revId": "dedef8be376b644fcbdfe2a17696f6ed705c31d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
