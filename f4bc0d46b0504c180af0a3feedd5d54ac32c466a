@@ -16,6 +16,24 @@
       "message": "nit: define a OWNERS file for your team and include it here, i.,e, something like frameworks/base/TRACE_OWNERS",
       "revId": "f4bc0d46b0504c180af0a3feedd5d54ac32c466a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0f61780_c9648ebc",
+        "filename": "services/core/java/com/android/server/am/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1562839
+      },
+      "writtenOn": "2023-01-10T18:22:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3e5e8cb7_e0514243",
+      "revId": "f4bc0d46b0504c180af0a3feedd5d54ac32c466a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
