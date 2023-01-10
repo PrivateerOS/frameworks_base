@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e5e8cb7_e0514243",
+        "filename": "services/core/java/com/android/server/am/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2023-01-10T02:43:56Z",
+      "side": 1,
+      "message": "nit: define a OWNERS file for your team and include it here, i.,e, something like frameworks/base/TRACE_OWNERS",
+      "revId": "f4bc0d46b0504c180af0a3feedd5d54ac32c466a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
