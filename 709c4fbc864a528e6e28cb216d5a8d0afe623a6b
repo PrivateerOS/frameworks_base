@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9d76c94_cdc18de6",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2436,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-01-11T18:30:20Z",
+      "side": 1,
+      "message": "For any params annotated as @NonNull, please make sure you add some enforcement for this.",
+      "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86fd7437_fc3c8834",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2436,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-01-11T18:30:20Z",
+      "side": 1,
+      "message": "Please consider modifying these to return something more actionable than a boolean. See go/android-api-guidelines#return-error.",
+      "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71a26e28_51368386",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2439,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-01-11T18:30:20Z",
+      "side": 1,
+      "message": "nit: \"does not supported\" --\u003e \"is not supported\"",
+      "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2cbc627_e1336cb1",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2475,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-01-11T18:30:20Z",
+      "side": 1,
+      "message": "Same nit here",
+      "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e51d962_533fe633",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2504,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-01-11T18:30:20Z",
+      "side": 1,
+      "message": "Do the other APIs work if FEATURE_NFC is unavailable?",
+      "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
