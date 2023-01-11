@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6771a43_55a12c54",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2427,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2023-01-11T01:07:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "229b3cb7_00ae8524",
+      "revId": "aa57ba77993666e780ae895fa2e5708da490d488",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "daaf8960_702bc17b",
@@ -31,6 +49,24 @@
       "writtenOn": "2023-01-10T21:57:34Z",
       "side": 1,
       "message": "nit",
+      "revId": "aa57ba77993666e780ae895fa2e5708da490d488",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "353db663_8a110377",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2428,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2023-01-11T01:07:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "daaf8960_702bc17b",
       "revId": "aa57ba77993666e780ae895fa2e5708da490d488",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
