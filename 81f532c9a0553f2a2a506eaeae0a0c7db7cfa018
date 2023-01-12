@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e31d0bd_604a0769",
+        "filename": "core/java/android/security/net/config/SystemCertificateSource.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1334152
+      },
+      "writtenOn": "2023-01-12T10:13:14Z",
+      "side": 1,
+      "message": "nit: I\u0027d make this: length \u003e [some threshold].\n\nNot sure exactly what the threshold should be, maybe 50% of the current size, but we do know that if there are very few certificates in the store then something is wrong and we shouldn\u0027t use it.\n\nAlso tests :)\n\nBut let\u0027s merge this as-is for now so we can unblock the emulator guys, then iterate on the rest.",
+      "range": {
+        "startLine": 44,
+        "startChar": 63,
+        "endLine": 44,
+        "endChar": 72
+      },
+      "revId": "81f532c9a0553f2a2a506eaeae0a0c7db7cfa018",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
