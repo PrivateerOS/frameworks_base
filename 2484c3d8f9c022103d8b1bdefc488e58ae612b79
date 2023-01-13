@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b7bbe87_2f917165",
+        "filename": "media/java/android/media/AudioPresentation.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:18:18Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "00d856c5_a3f25f6c",
+      "range": {
+        "startLine": 31,
+        "startChar": 3,
+        "endLine": 31,
+        "endChar": 4
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "11357b77_a21c52a6",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3d42de7_5fb25a93",
+        "filename": "media/java/android/media/AudioPresentation.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:18:18Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "11357b77_a21c52a6",
+      "range": {
+        "startLine": 34,
+        "startChar": 22,
+        "endLine": 34,
+        "endChar": 41
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "43d0092e_ed6e00af",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-12-21T20:53:43Z",
       "side": 1,
       "message": "descriptive",
+      "range": {
+        "startLine": 35,
+        "startChar": 61,
+        "endLine": 35,
+        "endChar": 72
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "998f4cc1_762ef875",
+        "filename": "media/java/android/media/AudioPresentation.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:18:18Z",
+      "side": 1,
+      "message": "\"description\"/\"descriptive\" will be removed, with only \"labels\" remaining.",
+      "parentUuid": "43d0092e_ed6e00af",
       "range": {
         "startLine": 35,
         "startChar": 61,
@@ -106,6 +178,30 @@
       "writtenOn": "2022-12-21T20:53:43Z",
       "side": 1,
       "message": "Packages",
+      "range": {
+        "startLine": 479,
+        "startChar": 7,
+        "endLine": 479,
+        "endChar": 22
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd9c4730_0b5fabd9",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:18:18Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "0ac9de9a_a931297d",
       "range": {
         "startLine": 479,
         "startChar": 7,
@@ -187,6 +283,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3295f70e_ab8128fe",
+        "filename": "media/java/android/media/tv/ITvInputClient.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:18:18Z",
+      "side": 1,
+      "message": "No, as AOSP keeps first year only.",
+      "parentUuid": "bbfd21e6_77352d39",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2a62ea1b_0e7dd08c",
         "filename": "media/java/android/media/tv/ITvInputClient.aidl",
         "patchSetId": 3
@@ -198,6 +318,30 @@
       "writtenOn": "2022-12-21T20:53:43Z",
       "side": 1,
       "message": "Delete as it appears below already?",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 23
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f857c000_9a05498f",
+        "filename": "media/java/android/media/tv/ITvInputClient.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:18:18Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "2a62ea1b_0e7dd08c",
       "range": {
         "startLine": 25,
         "startChar": 0,
