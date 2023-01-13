@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b1264d6_2b6a2405",
+        "filename": "media/java/android/media/AudioTrack.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2023-01-13T03:34:58Z",
+      "side": 1,
+      "message": "as this is not @hide, can you please be more explicit on the metadata format in the comment here?",
+      "range": {
+        "startLine": 306,
+        "startChar": 0,
+        "endLine": 306,
+        "endChar": 7
+      },
+      "revId": "aab470d4e98e3f8e78c4acb83178ad8a85b9906d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
