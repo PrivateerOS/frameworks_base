@@ -259,6 +259,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "69f23c64_9f8ac100",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:28:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80113994_722d43de",
+      "range": {
+        "startLine": 490,
+        "startChar": 0,
+        "endLine": 492,
+        "endChar": 56
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4f4672b6_35ee2328",
@@ -272,6 +296,30 @@
       "writtenOn": "2022-12-22T20:26:02Z",
       "side": 1,
       "message": "why not use writeMap()?",
+      "range": {
+        "startLine": 494,
+        "startChar": 8,
+        "endLine": 498,
+        "endChar": 9
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f496fa5f_e5da0903",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 498,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:28:21Z",
+      "side": 1,
+      "message": "writeMap requires keys as strings, but our keys are Locale, so use writeSerializable.",
+      "parentUuid": "4f4672b6_35ee2328",
       "range": {
         "startLine": 494,
         "startChar": 8,
@@ -445,6 +493,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "edbc3e99_df140b26",
+        "filename": "media/java/android/media/tv/TvInputService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:28:21Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "76ab8e43_0271cb74",
+      "range": {
+        "startLine": 744,
+        "startChar": 20,
+        "endLine": 744,
+        "endChar": 24
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0d15c173_d247d966",
@@ -458,6 +530,30 @@
       "writtenOn": "2023-01-06T05:08:26Z",
       "side": 1,
       "message": "How is the type sent?",
+      "range": {
+        "startLine": 777,
+        "startChar": 21,
+        "endLine": 777,
+        "endChar": 25
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c37a90f_a5e22ccb",
+        "filename": "media/java/android/media/tv/TvInputService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 777,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:28:21Z",
+      "side": 1,
+      "message": "Ack, presentationId and programId should be described instead.",
+      "parentUuid": "0d15c173_d247d966",
       "range": {
         "startLine": 777,
         "startChar": 21,
@@ -491,6 +587,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c8d0bd0_d79495c2",
+        "filename": "media/java/android/media/tv/TvView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:28:21Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "a17b53d1_17de8714",
+      "range": {
+        "startLine": 456,
+        "startChar": 15,
+        "endLine": 456,
+        "endChar": 66
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c96fbb31_73ee55a3",
@@ -504,6 +624,30 @@
       "writtenOn": "2023-01-06T05:08:26Z",
       "side": 1,
       "message": "ditto.",
+      "range": {
+        "startLine": 472,
+        "startChar": 7,
+        "endLine": 472,
+        "endChar": 66
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2501e342_67a8218c",
+        "filename": "media/java/android/media/tv/TvView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:28:21Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "c96fbb31_73ee55a3",
       "range": {
         "startLine": 472,
         "startChar": 7,
@@ -539,6 +683,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3c92a15b_35bf2f23",
+        "filename": "media/java/android/media/tv/TvView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:28:21Z",
+      "side": 1,
+      "message": "This method is a duplicate of getAudioPresentations and will be rationalized in the next PS.",
+      "parentUuid": "cc036cd5_630af85d",
+      "range": {
+        "startLine": 481,
+        "startChar": 8,
+        "endLine": 481,
+        "endChar": 50
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ac3da3f3_8e404abe",
         "filename": "media/java/android/media/tv/TvView.java",
         "patchSetId": 3
@@ -550,6 +718,30 @@
       "writtenOn": "2022-12-22T20:26:02Z",
       "side": 1,
       "message": "space",
+      "range": {
+        "startLine": 1311,
+        "startChar": 72,
+        "endLine": 1311,
+        "endChar": 73
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "24267ecc_23ae7fb0",
+        "filename": "media/java/android/media/tv/TvView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1311,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:28:21Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ac3da3f3_8e404abe",
       "range": {
         "startLine": 1311,
         "startChar": 72,
