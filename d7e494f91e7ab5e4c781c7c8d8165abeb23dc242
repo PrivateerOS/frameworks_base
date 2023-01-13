@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f405b82_5bf9772f",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 2460,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-01-13T22:28:36Z",
+      "side": 1,
+      "message": "I would reword to describe it\u0027s functionality instead of the implementation. Something like \"Sets whether we dispatch NFC Tag intents to the package.\"",
+      "revId": "d7e494f91e7ab5e4c781c7c8d8165abeb23dc242",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "acd3acad_3d93e7d6",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 2462,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-01-13T22:28:36Z",
+      "side": 1,
+      "message": "I would omit this first sentence",
+      "revId": "d7e494f91e7ab5e4c781c7c8d8165abeb23dc242",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c57945f_7d8c0a77",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 2464,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-01-13T22:28:36Z",
+      "side": 1,
+      "message": "\"{@link #ACTION_NDEF_DISCOVERED}, {@link #ACTION_TECH_DISCOVERED} or {@link #ACTION_TAG_DISCOVERED} will not be dispatched to an Activity if its package is disallowed.\"",
+      "revId": "d7e494f91e7ab5e4c781c7c8d8165abeb23dc242",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0053981c_a816bceb",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 2466,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-01-13T22:28:36Z",
+      "side": 1,
+      "message": "I would reword this to something like \"An app is added to the preference list with the allowed flag set to {@code true} when a Tag intent is dispatched to the package for the first time. This API is called by settings to note that the user wants to change this default preference.",
+      "revId": "d7e494f91e7ab5e4c781c7c8d8165abeb23dc242",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27a4fd2d_3f2da8f2",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 2512,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-01-13T22:28:36Z",
+      "side": 1,
+      "message": "\"This returns a mapping of package names for this user id to whether we dispatch Tag intents to the package.\"",
+      "revId": "d7e494f91e7ab5e4c781c7c8d8165abeb23dc242",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
