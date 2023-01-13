@@ -447,6 +447,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ca63f13_4563e6dc",
+        "filename": "media/java/android/media/tv/TvInputManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:29:23Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ebe1d675_a21d0950",
+      "range": {
+        "startLine": 546,
+        "startChar": 0,
+        "endLine": 546,
+        "endChar": 48
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "66d0447d_56c7f8fb",
@@ -460,6 +484,30 @@
       "writtenOn": "2023-01-06T05:08:26Z",
       "side": 1,
       "message": "Please add a period because the line below may not be a new line when generating the doc (unless a \u003cp\u003e tag is used).",
+      "range": {
+        "startLine": 2634,
+        "startChar": 37,
+        "endLine": 2634,
+        "endChar": 50
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a615b8d7_d1fc15b2",
+        "filename": "media/java/android/media/tv/TvInputManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2634,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T04:29:23Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "66d0447d_56c7f8fb",
       "range": {
         "startLine": 2634,
         "startChar": 37,
