@@ -35,6 +35,42 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2d5ef9d_9a4425e7",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2436,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2023-01-13T07:34:39Z",
+      "side": 1,
+      "message": "Add Objects.requireNonNull",
+      "parentUuid": "e9d76c94_cdc18de6",
+      "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "580e6f43_c4443367",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2436,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2023-01-13T07:34:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86fd7437_fc3c8834",
+      "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "71a26e28_51368386",
@@ -48,6 +84,24 @@
       "writtenOn": "2023-01-11T18:30:20Z",
       "side": 1,
       "message": "nit: \"does not supported\" --\u003e \"is not supported\"",
+      "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "76e15e62_36e218ae",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2439,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2023-01-13T07:34:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "71a26e28_51368386",
       "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -69,6 +123,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc723a6d_c45fc953",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2475,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2023-01-13T07:34:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f2cbc627_e1336cb1",
+      "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1e51d962_533fe633",
@@ -82,6 +154,24 @@
       "writtenOn": "2023-01-11T18:30:20Z",
       "side": 1,
       "message": "Do the other APIs work if FEATURE_NFC is unavailable?",
+      "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87c1e722_dfef6df5",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2504,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2023-01-13T07:34:39Z",
+      "side": 1,
+      "message": "Yes, FEATURE_NFC is used for NFC Reader/Writer mode.\n\nNfc card emulation APIs reference to FEATURE_NFC_HOST_CARD_EMULATION and FEATURE_NFC_HOST_CARD_EMULATION_NFCF.",
+      "parentUuid": "1e51d962_533fe633",
       "revId": "709c4fbc864a528e6e28cb216d5a8d0afe623a6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }

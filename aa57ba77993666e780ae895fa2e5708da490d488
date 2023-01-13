@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "19d52840_322de6b0",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2419,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2023-01-13T07:34:39Z",
+      "side": 1,
+      "message": "Update the API name to TagIntentAppPreference for meet the use cases.",
+      "parentUuid": "a65864a8_c71906c0",
+      "revId": "aa57ba77993666e780ae895fa2e5708da490d488",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "229b3cb7_00ae8524",
@@ -101,6 +119,24 @@
       "writtenOn": "2023-01-11T18:30:20Z",
       "side": 1,
       "message": "Please update the docs to follow this section of the API guidelines: go/android-api-guidelines#code-font",
+      "revId": "aa57ba77993666e780ae895fa2e5708da490d488",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "51aeeafa_74ec6a9f",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2429,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2023-01-13T07:34:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bc2b51d7_ed692957",
       "revId": "aa57ba77993666e780ae895fa2e5708da490d488",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
