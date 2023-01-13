@@ -22,6 +22,30 @@
       },
       "revId": "f3146784d8e490ba06a998104427a31a77b5ef90",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2555d354_dceae27b",
+        "filename": "services/core/java/com/android/server/wm/TaskFragment.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1907,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2023-01-13T07:03:36Z",
+      "side": 1,
+      "message": "Should this be `getRootTask()`? Since `Task#shouldSleepActivities` is checking `isFocusedRootTaskOnDisplay`",
+      "parentUuid": "d57aa1fc_116166c7",
+      "range": {
+        "startLine": 1907,
+        "startChar": 8,
+        "endLine": 1907,
+        "endChar": 21
+      },
+      "revId": "f3146784d8e490ba06a998104427a31a77b5ef90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
