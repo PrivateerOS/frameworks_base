@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d57aa1fc_116166c7",
+        "filename": "services/core/java/com/android/server/wm/TaskFragment.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1907,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2023-01-13T06:57:38Z",
+      "side": 1,
+      "message": "How about updating here into something like below?\n```\n    final Task task \u003d getTask();\n    return task !\u003d null \u0026\u0026 task.shouldSleepActivities();\n```",
+      "range": {
+        "startLine": 1907,
+        "startChar": 8,
+        "endLine": 1907,
+        "endChar": 21
+      },
+      "revId": "f3146784d8e490ba06a998104427a31a77b5ef90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
