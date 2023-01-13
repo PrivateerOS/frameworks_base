@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "816c9935_4de6d3bc",
+        "filename": "media/java/android/media/AudioPresentation.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T11:15:13Z",
+      "side": 1,
+      "message": "This text is a duplication of AudioPresentation.java. It is all removed to be consistent with other *.aidl files in frameworks/base/media/java/android/media which don\u0027t have documentation.",
+      "parentUuid": "9b7bbe87_2f917165",
+      "range": {
+        "startLine": 31,
+        "startChar": 3,
+        "endLine": 31,
+        "endChar": 4
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "11357b77_a21c52a6",
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "Ack",
       "parentUuid": "11357b77_a21c52a6",
+      "range": {
+        "startLine": 34,
+        "startChar": 22,
+        "endLine": 34,
+        "endChar": 41
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17a5acd1_d1b1cdd0",
+        "filename": "media/java/android/media/AudioPresentation.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T11:15:13Z",
+      "side": 1,
+      "message": "This text is a duplication of AudioPresentation.java. It is all removed to be consistent with other *.aidl files in frameworks/base/media/java/android/media which don\u0027t have documentation.",
+      "parentUuid": "b3d42de7_5fb25a93",
       "range": {
         "startLine": 34,
         "startChar": 22,
@@ -144,6 +192,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bd9dadbe_a5dfb3e2",
+        "filename": "media/java/android/media/AudioPresentation.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T11:15:13Z",
+      "side": 1,
+      "message": "This text is a duplication of AudioPresentation.java. It is all removed to be consistent with other *.aidl files in frameworks/base/media/java/android/media which don\u0027t have documentation.",
+      "parentUuid": "998f4cc1_762ef875",
+      "range": {
+        "startLine": 35,
+        "startChar": 61,
+        "endLine": 35,
+        "endChar": 72
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5592b49c_f7a50be4",
         "filename": "media/java/android/media/AudioPresentation.java",
         "patchSetId": 3
@@ -179,6 +251,30 @@
       "side": 1,
       "message": "No as AOSP keeps first year only.",
       "parentUuid": "5592b49c_f7a50be4",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9260f714_bc584205",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T11:15:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "32a5a088_7d2b285a",
       "range": {
         "startLine": 2,
         "startChar": 17,
@@ -226,6 +322,30 @@
       "side": 1,
       "message": "Ack",
       "parentUuid": "0ac9de9a_a931297d",
+      "range": {
+        "startLine": 479,
+        "startChar": 7,
+        "endLine": 479,
+        "endChar": 22
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97924ffd_e6362b8f",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T11:15:13Z",
+      "side": 1,
+      "message": "writeToParcel documentation removed for consistency with other writeToParcel implementations in ./frameworks/base/media/java/android/media",
+      "parentUuid": "dd9c4730_0b5fabd9",
       "range": {
         "startLine": 479,
         "startChar": 7,
@@ -367,6 +487,30 @@
       "side": 1,
       "message": "No, as AOSP keeps first year only.",
       "parentUuid": "bbfd21e6_77352d39",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79a2818d_58ca937e",
+        "filename": "media/java/android/media/tv/ITvInputClient.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-13T11:15:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3295f70e_ab8128fe",
       "range": {
         "startLine": 2,
         "startChar": 17,
