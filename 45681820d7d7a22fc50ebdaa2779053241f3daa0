@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1edc780a_c270f433",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8344,
+      "author": {
+        "id": 1277460
+      },
+      "writtenOn": "2023-01-13T17:57:49Z",
+      "side": 0,
+      "message": "why are we removing this annotation?",
+      "range": {
+        "startLine": 8344,
+        "startChar": 20,
+        "endLine": 8344,
+        "endChar": 37
+      },
+      "revId": "45681820d7d7a22fc50ebdaa2779053241f3daa0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a426eae6_131b5771",
+        "filename": "core/api/current.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 43772,
+      "author": {
+        "id": 1277460
+      },
+      "writtenOn": "2023-01-13T17:57:49Z",
+      "side": 1,
+      "message": "nit: getNetworkMode",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9da14f1_15126213",
+        "filename": "core/api/current.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 43776,
+      "author": {
+        "id": 1277460
+      },
+      "writtenOn": "2023-01-13T17:57:49Z",
+      "side": 1,
+      "message": "setNetworkMode",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9eb56b1_6185d2b4",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8329,
+      "author": {
+        "id": 1277460
+      },
+      "writtenOn": "2023-01-13T17:57:49Z",
+      "side": 1,
+      "message": "nit: remove duplicate MODIFY_PHONE_STATE from comment?",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c238e92_872e9f79",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8372,
+      "author": {
+        "id": 1277460
+      },
+      "writtenOn": "2023-01-13T17:57:49Z",
+      "side": 1,
+      "message": "remove extra spaces?",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a8217a4_683b10e8",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8386,
+      "author": {
+        "id": 1277460
+      },
+      "writtenOn": "2023-01-13T17:57:49Z",
+      "side": 1,
+      "message": "remove debugging log? or derek from log?",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
