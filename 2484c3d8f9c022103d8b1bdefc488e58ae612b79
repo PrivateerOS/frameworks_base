@@ -214,6 +214,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6acf9486_c9459fe6",
+        "filename": "media/java/android/media/AudioPresentation.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-16T11:48:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd9dadbe_a5dfb3e2",
+      "range": {
+        "startLine": 35,
+        "startChar": 61,
+        "endLine": 35,
+        "endChar": 72
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5592b49c_f7a50be4",
@@ -887,6 +911,30 @@
       "side": 1,
       "message": "This method is a duplicate of getAudioPresentations and will be rationalized in the next PS.",
       "parentUuid": "cc036cd5_630af85d",
+      "range": {
+        "startLine": 481,
+        "startChar": 8,
+        "endLine": 481,
+        "endChar": 50
+      },
+      "revId": "2484c3d8f9c022103d8b1bdefc488e58ae612b79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0209b987_0bf32bf8",
+        "filename": "media/java/android/media/tv/TvView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-16T11:48:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3c92a15b_35bf2f23",
       "range": {
         "startLine": 481,
         "startChar": 8,
