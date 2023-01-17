@@ -103,6 +103,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a64d0729_fc1a5f4e",
+        "filename": "telephony/java/android/telephony/UplmnInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T07:25:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4e6efa5c_1253b1eb",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2097d262_d4b6f62b",
@@ -116,6 +134,24 @@
       "writtenOn": "2023-01-13T18:00:48Z",
       "side": 1,
       "message": "align to setNetworkMode/getNetworkMode change",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7577c104_97b5b4c1",
+        "filename": "telephony/java/android/telephony/UplmnInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T07:25:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2097d262_d4b6f62b",
       "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -137,6 +173,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "14cbd0f9_3d2f28cb",
+        "filename": "telephony/java/android/telephony/UplmnInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T07:25:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "28d86dd0_05af6a54",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "de0bb31f_7da35682",
@@ -150,6 +204,24 @@
       "writtenOn": "2023-01-13T18:00:48Z",
       "side": 1,
       "message": "nit: add additional text to identify the values more easily in the logging?",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0eead8f_73d86d99",
+        "filename": "telephony/java/android/telephony/UplmnInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T07:25:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "de0bb31f_7da35682",
       "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -184,6 +256,24 @@
       "writtenOn": "2023-01-13T18:00:48Z",
       "side": 1,
       "message": "nit: add a comment here describing setUserControllerPlmns as well? ie, int return value is number of read uplmns, etc",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dec21b76_5295aa92",
+        "filename": "telephony/java/com/android/internal/telephony/ITelephony.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 1635,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T07:25:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "028490c3_c41a37b5",
       "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
