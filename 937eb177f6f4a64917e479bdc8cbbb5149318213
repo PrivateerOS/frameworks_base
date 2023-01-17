@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab7abfc7_f74d0452",
+        "filename": "core/api/current.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 43772,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T07:57:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a426eae6_131b5771",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d9da14f1_15126213",
@@ -31,6 +49,24 @@
       "writtenOn": "2023-01-13T17:57:49Z",
       "side": 1,
       "message": "setNetworkMode",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3f7b5ee_95ff2962",
+        "filename": "core/api/current.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 43776,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T07:57:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d9da14f1_15126213",
       "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -52,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8e29ece_2a611b35",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8329,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T07:57:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e9eb56b1_6185d2b4",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7c238e92_872e9f79",
@@ -69,6 +123,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "06fd93b3_f99728ba",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8372,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T07:57:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7c238e92_872e9f79",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4a8217a4_683b10e8",
@@ -82,6 +154,24 @@
       "writtenOn": "2023-01-13T17:57:49Z",
       "side": 1,
       "message": "remove debugging log? or derek from log?",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33bb1931_23870f26",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8386,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T07:57:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4a8217a4_683b10e8",
       "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -239,6 +329,24 @@
       "writtenOn": "2023-01-13T18:00:48Z",
       "side": 1,
       "message": "nit: remove extra indents",
+      "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac20f4de_1e4221e4",
+        "filename": "telephony/java/android/telephony/UplmnInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T07:57:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1f5c9c3e_e1532314",
       "revId": "937eb177f6f4a64917e479bdc8cbbb5149318213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
