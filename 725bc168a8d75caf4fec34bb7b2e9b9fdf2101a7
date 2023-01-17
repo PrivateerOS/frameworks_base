@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d3bd80b_726bf9e6",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T13:55:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7940bc26_05f686a6",
+      "range": {
+        "startLine": 105,
+        "startChar": 15,
+        "endLine": 105,
+        "endChar": 24
+      },
+      "revId": "725bc168a8d75caf4fec34bb7b2e9b9fdf2101a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3251ae4b_5d44af7b",
@@ -77,6 +101,30 @@
       "writtenOn": "2023-01-17T09:15:15Z",
       "side": 1,
       "message": "Other parameters are missing like appType, callingPackage, callingFeatureId.",
+      "range": {
+        "startLine": 1630,
+        "startChar": 20,
+        "endLine": 1630,
+        "endChar": 21
+      },
+      "revId": "725bc168a8d75caf4fec34bb7b2e9b9fdf2101a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f44b7b8b_7b8049ee",
+        "filename": "telephony/java/com/android/internal/telephony/ITelephony.aidl",
+        "patchSetId": 8
+      },
+      "lineNbr": 1630,
+      "author": {
+        "id": 1170160
+      },
+      "writtenOn": "2023-01-17T13:55:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4e9043f4_fabf2724",
       "range": {
         "startLine": 1630,
         "startChar": 20,
