@@ -1248,10 +1248,12 @@ public class CentralSurfacesImpl extends CoreStartable implements
                 com.android.internal.R.dimen.config_wallpaperMaxScale);
         mNotificationShadeDepthControllerLazy.get().addListener(depth -> {
             float scale = MathUtils.lerp(maxWallpaperZoom, 1f, depth);
-            backdrop.setPivotX(backdrop.getWidth() / 2f);
-            backdrop.setPivotY(backdrop.getHeight() / 2f);
-            backdrop.setScaleX(scale);
-            backdrop.setScaleY(scale);
+            if (!Float.isNaN(scale)) {
+                backdrop.setPivotX(backdrop.getWidth() / 2f);
+                backdrop.setPivotY(backdrop.getHeight() / 2f);
+                backdrop.setScaleX(scale);
+                backdrop.setScaleY(scale);
+            }
         });
 
         // Set up the quick settings tile panel
