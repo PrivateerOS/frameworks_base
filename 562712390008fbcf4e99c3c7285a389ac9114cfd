@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6c26773_deb655ae",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-18T04:02:48Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "9aef66e7_3d551541",
+      "range": {
+        "startLine": 132,
+        "startChar": 35,
+        "endLine": 132,
+        "endChar": 47
+      },
+      "revId": "562712390008fbcf4e99c3c7285a389ac9114cfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1e26d37_a16e6086",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-01-18T02:12:22Z",
       "side": 1,
       "message": "can just use `ULocale` as it is already imported.",
+      "range": {
+        "startLine": 216,
+        "startChar": 8,
+        "endLine": 216,
+        "endChar": 121
+      },
+      "revId": "562712390008fbcf4e99c3c7285a389ac9114cfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a28cae0_53c600ac",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-18T04:02:48Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f1e26d37_a16e6086",
       "range": {
         "startLine": 216,
         "startChar": 8,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "281b64af_fe42c976",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-18T04:02:48Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "2106f32a_227d5559",
+      "range": {
+        "startLine": 221,
+        "startChar": 8,
+        "endLine": 221,
+        "endChar": 105
+      },
+      "revId": "562712390008fbcf4e99c3c7285a389ac9114cfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d32166de_5ebc630f",
@@ -83,6 +155,24 @@
       "writtenOn": "2023-01-18T02:12:22Z",
       "side": 1,
       "message": "add a period.",
+      "revId": "562712390008fbcf4e99c3c7285a389ac9114cfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "959a7b3b_4e617c3d",
+        "filename": "media/java/android/media/tv/TvView.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2023-01-18T04:02:48Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d32166de_5ebc630f",
       "revId": "562712390008fbcf4e99c3c7285a389ac9114cfd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
