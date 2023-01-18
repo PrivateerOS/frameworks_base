@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9aef66e7_3d551541",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1927725
+      },
+      "writtenOn": "2023-01-18T02:12:22Z",
+      "side": 1,
+      "message": "is it possible to change this to String? as CharSequence might not be serializable.",
+      "range": {
+        "startLine": 132,
+        "startChar": 35,
+        "endLine": 132,
+        "endChar": 47
+      },
+      "revId": "562712390008fbcf4e99c3c7285a389ac9114cfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1e26d37_a16e6086",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1927725
+      },
+      "writtenOn": "2023-01-18T02:12:22Z",
+      "side": 1,
+      "message": "can just use `ULocale` as it is already imported.",
+      "range": {
+        "startLine": 216,
+        "startChar": 8,
+        "endLine": 216,
+        "endChar": 121
+      },
+      "revId": "562712390008fbcf4e99c3c7285a389ac9114cfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2106f32a_227d5559",
+        "filename": "media/java/android/media/AudioPresentation.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1927725
+      },
+      "writtenOn": "2023-01-18T02:12:22Z",
+      "side": 1,
+      "message": "Same as above, can just use `HashMap`.",
+      "range": {
+        "startLine": 221,
+        "startChar": 8,
+        "endLine": 221,
+        "endChar": 105
+      },
+      "revId": "562712390008fbcf4e99c3c7285a389ac9114cfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d32166de_5ebc630f",
+        "filename": "media/java/android/media/tv/TvView.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1927725
+      },
+      "writtenOn": "2023-01-18T02:12:22Z",
+      "side": 1,
+      "message": "add a period.",
+      "revId": "562712390008fbcf4e99c3c7285a389ac9114cfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
