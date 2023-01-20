@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d07670a_6af4b041",
+        "filename": "core/java/com/android/internal/expresslog/CounterHistogram.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1827146
+      },
+      "writtenOn": "2023-01-20T22:32:16Z",
+      "side": 1,
+      "message": "ExpressHistogramSampleReported atom to be used",
+      "range": {
+        "startLine": 97,
+        "startChar": 50,
+        "endLine": 97,
+        "endChar": 72
+      },
+      "revId": "a86a7e5ae19bce37101ef6afbed8119f3f3fb78c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
