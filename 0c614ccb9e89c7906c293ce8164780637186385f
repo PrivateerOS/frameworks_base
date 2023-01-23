@@ -16,6 +16,24 @@
       "message": "Buckets boundary should probably be integers. That\u0027s what we do in APC and we never needed floating point numbers.",
       "revId": "0c614ccb9e89c7906c293ce8164780637186385f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ca16fbd_5487ed41",
+        "filename": "core/java/com/android/internal/expresslog/CounterHistogram.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1337780
+      },
+      "writtenOn": "2023-01-23T10:24:51Z",
+      "side": 1,
+      "message": "Ignore this comment, we actually support floating point numbers in APC.",
+      "parentUuid": "00d48501_2b17f130",
+      "revId": "0c614ccb9e89c7906c293ce8164780637186385f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
