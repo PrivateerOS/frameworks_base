@@ -57,6 +57,30 @@
       },
       "revId": "c0019b77921b5a105686f7313bcf8a59d8dd713f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e475e0c_3c178d3b",
+        "filename": "core/java/com/android/internal/expresslog/Histogram.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1827146
+      },
+      "writtenOn": "2023-01-24T17:20:21Z",
+      "side": 1,
+      "message": "I was thinking about it - the difference is that for Counter - we do not carry any helper entities such as BinOptions for Histogram, which we want to preserve between log APIs invocations\n\nWill come up with some options in separate CL\n\nThank you for the suggestion Oliver",
+      "parentUuid": "375481ef_0b8eecba",
+      "range": {
+        "startLine": 93,
+        "startChar": 37,
+        "endLine": 93,
+        "endChar": 45
+      },
+      "revId": "c0019b77921b5a105686f7313bcf8a59d8dd713f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
