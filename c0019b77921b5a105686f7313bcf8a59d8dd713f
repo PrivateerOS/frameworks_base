@@ -16,6 +16,29 @@
       "message": "min/max should be positive numbers?",
       "revId": "c0019b77921b5a105686f7313bcf8a59d8dd713f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "375481ef_0b8eecba",
+        "filename": "core/java/com/android/internal/expresslog/Histogram.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1337780
+      },
+      "writtenOn": "2023-01-24T11:52:29Z",
+      "side": 1,
+      "message": "nit: It would be great to be consistent with the #log method for Counter and Histograms. \n\nShould the Counter API also gets the metricId from the constructor?",
+      "range": {
+        "startLine": 93,
+        "startChar": 37,
+        "endLine": 93,
+        "endChar": 45
+      },
+      "revId": "c0019b77921b5a105686f7313bcf8a59d8dd713f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
