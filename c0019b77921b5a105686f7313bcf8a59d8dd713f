@@ -98,6 +98,24 @@
       "message": "are you planning on updating this test? Seems like this doesn\u0027t test anything?",
       "revId": "c0019b77921b5a105686f7313bcf8a59d8dd713f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "65c54aab_f9d1e4d8",
+        "filename": "core/tests/expresslog/src/com/android/internal/expresslog/CounterMetricTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1827146
+      },
+      "writtenOn": "2023-01-25T00:31:37Z",
+      "side": 1,
+      "message": "the intention is to provide the cts test to validate Telemetry Express atoms logging\n\nSee http://b/266629537 + http://b/266629618\n\nThese tests are for local testing \u0026 demonstration how APIs could be used",
+      "parentUuid": "737b025a_858bbfc6",
+      "revId": "c0019b77921b5a105686f7313bcf8a59d8dd713f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
