@@ -22,6 +22,30 @@
       },
       "revId": "58945eb87187f09360ac8b71390a736a80494266",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e092fb20_5bc7cc83",
+        "filename": "core/java/com/android/internal/expresslog/Histogram.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1827146
+      },
+      "writtenOn": "2023-01-25T21:07:27Z",
+      "side": 1,
+      "message": "like below?\n`mMetricIdHash, /*count*/ 1, binIndex);`",
+      "parentUuid": "5381b187_f6863180",
+      "range": {
+        "startLine": 42,
+        "startChar": 16,
+        "endLine": 42,
+        "endChar": 17
+      },
+      "revId": "58945eb87187f09360ac8b71390a736a80494266",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
