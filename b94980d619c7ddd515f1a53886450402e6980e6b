@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6721fe78_cadf7e8e",
+        "filename": "media/java/android/media/AudioTrack.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1002682
+      },
+      "writtenOn": "2023-01-27T20:23:05Z",
+      "side": 1,
+      "message": "please add the java definitions for the placement constants found in the native headers",
+      "range": {
+        "startLine": 307,
+        "startChar": 12,
+        "endLine": 307,
+        "endChar": 28
+      },
+      "revId": "b94980d619c7ddd515f1a53886450402e6980e6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
