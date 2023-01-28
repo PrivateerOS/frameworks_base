@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fbc0a2ef_58a20c78",
+        "filename": "core/java/com/android/internal/expresslog/Histogram.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1286922
+      },
+      "writtenOn": "2023-01-28T03:07:24Z",
+      "side": 1,
+      "message": "Copying over a comment, do you want to provide an override that provides a count for the sample to increment by more than 1? Similar to logIncrement(@NonNull String metricId, long amount)",
+      "revId": "58945eb87187f09360ac8b71390a736a80494266",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5381b187_f6863180",
         "filename": "core/java/com/android/internal/expresslog/Histogram.java",
         "patchSetId": 12
@@ -60,6 +77,86 @@
         "startChar": 16,
         "endLine": 42,
         "endChar": 17
+      },
+      "revId": "58945eb87187f09360ac8b71390a736a80494266",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b450108c_95280c63",
+        "filename": "core/java/com/android/internal/expresslog/Histogram.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1286922
+      },
+      "writtenOn": "2023-01-28T03:07:24Z",
+      "side": 1,
+      "message": "This probably does not matter too much either way, but why exclusive? I suppose it would make it inconsistent with the other buckets, since the upper end is typically exclusive (eg [0, 5), [5, 10)). However, as a user, I would probably expect to be able to provide a max value that is still valid (e.g. 10 should still be valid in the example above). WDYT?",
+      "range": {
+        "startLine": 70,
+        "startChar": 28,
+        "endLine": 70,
+        "endChar": 46
+      },
+      "revId": "58945eb87187f09360ac8b71390a736a80494266",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efdbc6a7_83d300b6",
+        "filename": "core/tests/expresslog/Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1286922
+      },
+      "writtenOn": "2023-01-28T03:07:24Z",
+      "side": 1,
+      "message": "nit: do you know if this can be general-tests instead? or is there something device specific about them",
+      "revId": "58945eb87187f09360ac8b71390a736a80494266",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17d7e901_86c874c1",
+        "filename": "core/tests/expresslog/AndroidManifest.xml",
+        "patchSetId": 12
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1286922
+      },
+      "writtenOn": "2023-01-28T03:07:24Z",
+      "side": 1,
+      "message": "I am pretty rusty on this, but do you know if an AndroidTest is needed? I recall needing to add one for FrameworkSatsdTest: https://source.corp.google.com/android-internal/packages/modules/StatsD/framework/test/unittests/AndroidTest.xml\n\nAlthough, perhaps that was because it needed to be added to MTS.",
+      "revId": "58945eb87187f09360ac8b71390a736a80494266",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cddabbb_ff771d64",
+        "filename": "core/tests/expresslog/src/com/android/internal/expresslog/UniformOptionsTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1286922
+      },
+      "writtenOn": "2023-01-28T03:07:24Z",
+      "side": 1,
+      "message": "testConstructMaxValueLessThanMinValue?",
+      "range": {
+        "startLine": 53,
+        "startChar": 29,
+        "endLine": 53,
+        "endChar": 39
       },
       "revId": "58945eb87187f09360ac8b71390a736a80494266",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"

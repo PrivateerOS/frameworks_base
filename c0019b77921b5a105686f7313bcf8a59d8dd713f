@@ -134,6 +134,24 @@
       "parentUuid": "737b025a_858bbfc6",
       "revId": "c0019b77921b5a105686f7313bcf8a59d8dd713f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49004e9f_2c040d7f",
+        "filename": "core/tests/expresslog/src/com/android/internal/expresslog/CounterMetricTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1286922
+      },
+      "writtenOn": "2023-01-28T03:07:24Z",
+      "side": 1,
+      "message": "Since these tests dont assert anything, I lean towards removing them since otherwise it can look like we have coverage on things that we don\u0027t. If you want to keep them, could you document clearly that it is for demonstration purposes? Same below for HistogramMetricTest.",
+      "parentUuid": "65c54aab_f9d1e4d8",
+      "revId": "c0019b77921b5a105686f7313bcf8a59d8dd713f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
