@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55d34203_2d3113a2",
+        "filename": "media/java/android/media/AudioTrack.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1002682
+      },
+      "writtenOn": "2023-01-28T00:18:20Z",
+      "side": 1,
+      "message": "Have you checked that this shows in the javadoc? I am not sure",
+      "range": {
+        "startLine": 308,
+        "startChar": 12,
+        "endLine": 308,
+        "endChar": 40
+      },
+      "revId": "6ea3c0b1c72fa46a03f645cfecbcc6169afe6783",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
