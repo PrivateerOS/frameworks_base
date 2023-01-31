@@ -152,6 +152,24 @@
       "parentUuid": "65c54aab_f9d1e4d8",
       "revId": "c0019b77921b5a105686f7313bcf8a59d8dd713f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "187a5cf8_9c0d2222",
+        "filename": "core/tests/expresslog/src/com/android/internal/expresslog/CounterMetricTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2023-01-31T00:36:56Z",
+      "side": 1,
+      "message": "+1, either test behavior or remove and add once you\u0027re ready to write tests. If you want to provide examples then I think you can do that in ways that don\u0027t look like tests (e.g. write examples in the javadoc, or find an early client and link to that code / CLs).",
+      "parentUuid": "49004e9f_2c040d7f",
+      "revId": "c0019b77921b5a105686f7313bcf8a59d8dd713f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

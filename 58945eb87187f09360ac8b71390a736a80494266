@@ -141,6 +141,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f4e6af64_45b65dad",
+        "filename": "core/tests/expresslog/src/com/android/internal/expresslog/UniformOptionsTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2023-01-31T00:36:56Z",
+      "side": 1,
+      "message": "nit: use static imports for static assert methods\n\nThe `Assert` class doesn\u0027t actually tell you anything since it\u0027s repeated in the method name; almost everywhere just imports them to shorten the lines.",
+      "range": {
+        "startLine": 33,
+        "startChar": 8,
+        "endLine": 33,
+        "endChar": 15
+      },
+      "revId": "58945eb87187f09360ac8b71390a736a80494266",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7cddabbb_ff771d64",
         "filename": "core/tests/expresslog/src/com/android/internal/expresslog/UniformOptionsTest.java",
         "patchSetId": 12
