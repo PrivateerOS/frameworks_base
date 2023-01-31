@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5007959_8c781e43",
+        "filename": "core/java/com/android/internal/expresslog/Histogram.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1827146
+      },
+      "writtenOn": "2023-01-31T02:25:09Z",
+      "side": 1,
+      "message": "The histogram metric has more logic on top of what counter metric proposes - that is the reason I have not added the implementation for `logSamples(float[] sample)` in the initial version\n\nIt falls under logging in the tight loop kind of story - see http://b/262790777\n\nthis",
+      "parentUuid": "fbc0a2ef_58a20c78",
+      "revId": "58945eb87187f09360ac8b71390a736a80494266",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5381b187_f6863180",
