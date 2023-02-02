@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a702be0d_5cab3754",
+        "filename": "core/tests/expresslog/src/com/android/internal/expresslog/UniformOptionsTest.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1431413
+      },
+      "writtenOn": "2023-02-02T21:47:16Z",
+      "side": 1,
+      "message": "nit: instead of annotating every test method, you can add @SmallTest to the Test class I think.",
+      "range": {
+        "startLine": 31,
+        "startChar": 4,
+        "endLine": 31,
+        "endChar": 14
+      },
+      "revId": "0033a7b83c91c3e941a107706559b914a42194e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
