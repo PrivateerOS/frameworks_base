@@ -65,6 +65,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c35209c1_5a87bb2a",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 8328,
+      "author": {
+        "id": 1970738
+      },
+      "writtenOn": "2023-02-02T09:22:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3251ae4b_5d44af7b",
+      "revId": "725bc168a8d75caf4fec34bb7b2e9b9fdf2101a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cd8cfcb3_420cbf18",
@@ -78,6 +96,30 @@
       "writtenOn": "2023-01-17T09:26:53Z",
       "side": 1,
       "message": "suppose it is defined as system api, the declation should be present at\nframeworks/base/core/api/system-current.txt",
+      "range": {
+        "startLine": 8358,
+        "startChar": 5,
+        "endLine": 8358,
+        "endChar": 14
+      },
+      "revId": "725bc168a8d75caf4fec34bb7b2e9b9fdf2101a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9ddb5c5_fd396074",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 8358,
+      "author": {
+        "id": 1970738
+      },
+      "writtenOn": "2023-02-02T09:22:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd8cfcb3_420cbf18",
       "range": {
         "startLine": 8358,
         "startChar": 5,
