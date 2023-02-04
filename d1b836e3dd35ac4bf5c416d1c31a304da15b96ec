@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c57e6c1_7673f9b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2023-02-04T01:38:07Z",
+      "side": 1,
+      "message": "Cherry-picking to aosp as [Bluetooth](https://cs.android.com/android/platform/superproject/+/master:packages/modules/Bluetooth/android/app/src/com/android/bluetooth/btservice/AdapterService.java;l\u003d897;drc\u003dc935977bb382a5c570f5273b7404c3beb6537d89) is calling this method with null.\n\n@sudheersai@google.com, can you +2 this pick to help merging it ?",
+      "revId": "d1b836e3dd35ac4bf5c416d1c31a304da15b96ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
