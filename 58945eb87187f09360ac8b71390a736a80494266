@@ -301,6 +301,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "82f3ba59_a6d83540",
+        "filename": "core/tests/expresslog/AndroidManifest.xml",
+        "patchSetId": 12
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1827146
+      },
+      "writtenOn": "2023-02-07T09:58:55Z",
+      "side": 1,
+      "message": "yes",
+      "parentUuid": "1a055ec1_33290c0f",
+      "revId": "58945eb87187f09360ac8b71390a736a80494266",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f4e6af64_45b65dad",
