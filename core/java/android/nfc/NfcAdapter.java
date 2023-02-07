@@ -419,6 +419,8 @@ public final class NfcAdapter {
     // Guarded by NfcAdapter.class
     static boolean sIsInitialized = false;
     static boolean sHasNfcFeature;
+    static boolean sHasHceFeature;
+    static boolean sHasOffHceFeature;
     static boolean sHasBeamFeature;
 
     // Final after first constructor, except for
@@ -484,7 +486,7 @@ public final class NfcAdapter {
      * to another device.
      * @see #setOnNdefPushCompleteCallback
      * @deprecated this feature is deprecated. File sharing can work using other technology like
-     * Bluetooth.
+     * Bluetooth
      */
     @java.lang.Deprecated
     public interface OnNdefPushCompleteCallback {
@@ -510,7 +512,7 @@ public final class NfcAdapter {
      * #setNdefPushMessage setNdefPushMessage()} if the {@link NdefMessage} always contains the
      * same data.
      * @deprecated this feature is deprecated. File sharing can work using other technology like
-     * Bluetooth.
+     * Bluetooth
      */
     @java.lang.Deprecated
     public interface CreateNdefMessageCallback {
@@ -540,7 +542,7 @@ public final class NfcAdapter {
 
      /**
      * @deprecated this feature is deprecated. File sharing can work using other technology like
-     * Bluetooth.
+     * Bluetooth
      */
     @java.lang.Deprecated
     public interface CreateBeamUrisCallback {
@@ -575,7 +577,7 @@ public final class NfcAdapter {
      *
      * @return List<String> containing secure elements on the device which supports
      *                      off host card emulation. eSE for Embedded secure element,
-     *                      SIM for UICC and so on.
+     *                      SIM for UICC and so on
      * @hide
      */
     public @NonNull List<String> getSupportedOffHostSecureElements() {
@@ -616,11 +618,14 @@ public final class NfcAdapter {
             pm = context.getPackageManager();
             sHasNfcFeature = pm.hasSystemFeature(PackageManager.FEATURE_NFC);
             sHasBeamFeature = pm.hasSystemFeature(PackageManager.FEATURE_NFC_BEAM);
-            boolean hasHceFeature =
+            sHasHceFeature =
                     pm.hasSystemFeature(PackageManager.FEATURE_NFC_HOST_CARD_EMULATION)
                     || pm.hasSystemFeature(PackageManager.FEATURE_NFC_HOST_CARD_EMULATION_NFCF);
+            sHasOffHceFeature =
+                    pm.hasSystemFeature(PackageManager.FEATURE_NFC_OFF_HOST_CARD_EMULATION_UICC)
+                    || pm.hasSystemFeature(PackageManager.FEATURE_NFC_OFF_HOST_CARD_EMULATION_ESE);
             /* is this device meant to have NFC */
-            if (!sHasNfcFeature && !hasHceFeature) {
+            if (!sHasNfcFeature && !sHasHceFeature && !sHasOffHceFeature) {
                 Log.v(TAG, "this device does not have NFC support");
                 throw new UnsupportedOperationException();
             }
@@ -637,7 +642,7 @@ public final class NfcAdapter {
                     throw new UnsupportedOperationException();
                 }
             }
-            if (hasHceFeature) {
+            if (sHasHceFeature || sHasOffHceFeature) {
                 try {
                     sNfcFCardEmulationService = sService.getNfcFCardEmulationInterface();
                 } catch (RemoteException e) {
@@ -1103,9 +1108,9 @@ public final class NfcAdapter {
      *
      * @param uris an array of Uri(s) to push over Android Beam
      * @param activity activity for which the Uri(s) will be pushed
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      * @deprecated this feature is deprecated. File sharing can work using other technology like
-     * Bluetooth.
+     * Bluetooth
      */
     @java.lang.Deprecated
     public void setBeamPushUris(Uri[] uris, Activity activity) {
@@ -1191,9 +1196,9 @@ public final class NfcAdapter {
      *
      * @param callback callback, or null to disable
      * @param activity activity for which the Uri(s) will be pushed
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      * @deprecated this feature is deprecated. File sharing can work using other technology like
-     * Bluetooth.
+     * Bluetooth
      */
     @java.lang.Deprecated
     public void setBeamPushUrisCallback(CreateBeamUrisCallback callback, Activity activity) {
@@ -1281,9 +1286,9 @@ public final class NfcAdapter {
      * @param activities optional additional activities, however we strongly recommend
      *        to only register one at a time, and to do so in that activity's
      *        {@link Activity#onCreate}
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      * @deprecated this feature is deprecated. File sharing can work using other technology like
-     * Bluetooth.
+     * Bluetooth
      */
     @java.lang.Deprecated
     public void setNdefPushMessage(NdefMessage message, Activity activity,
@@ -1400,9 +1405,9 @@ public final class NfcAdapter {
      * @param activities optional additional activities, however we strongly recommend
      *        to only register one at a time, and to do so in that activity's
      *        {@link Activity#onCreate}
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      * @deprecated this feature is deprecated. File sharing can work using other technology like
-     * Bluetooth.
+     * Bluetooth
      */
     @java.lang.Deprecated
     public void setNdefPushMessageCallback(CreateNdefMessageCallback callback, Activity activity,
@@ -1487,9 +1492,9 @@ public final class NfcAdapter {
      * @param activities optional additional activities, however we strongly recommend
      *        to only register one at a time, and to do so in that activity's
      *        {@link Activity#onCreate}
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      * @deprecated this feature is deprecated. File sharing can work using other technology like
-     * Bluetooth.
+     * Bluetooth
      */
     @java.lang.Deprecated
     public void setOnNdefPushCompleteCallback(OnNdefPushCompleteCallback callback,
@@ -1558,7 +1563,7 @@ public final class NfcAdapter {
      * @param techLists the tech lists used to perform matching for dispatching of the
      *      {@link NfcAdapter#ACTION_TECH_DISCOVERED} intent
      * @throws IllegalStateException if the Activity is not currently in the foreground
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      */
     public void enableForegroundDispatch(Activity activity, PendingIntent intent,
             IntentFilter[] filters, String[][] techLists) {
@@ -1600,7 +1605,7 @@ public final class NfcAdapter {
      *
      * @param activity the Activity to disable dispatch to
      * @throws IllegalStateException if the Activity has already been paused
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      */
     public void disableForegroundDispatch(Activity activity) {
         synchronized (NfcAdapter.class) {
@@ -1651,8 +1656,8 @@ public final class NfcAdapter {
      * @param activity the Activity that requests the adapter to be in reader mode
      * @param callback the callback to be called when a tag is discovered
      * @param flags Flags indicating poll technologies and other optional parameters
-     * @param extras Additional extras for configuring reader mode.
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @param extras Additional extras for configuring reader mode
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      */
     public void enableReaderMode(Activity activity, ReaderCallback callback, int flags,
             Bundle extras) {
@@ -1670,7 +1675,7 @@ public final class NfcAdapter {
      * all supported tag technologies.
      *
      * @param activity the Activity that currently has reader mode enabled
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      */
     public void disableReaderMode(Activity activity) {
         synchronized (NfcAdapter.class) {
@@ -1704,9 +1709,9 @@ public final class NfcAdapter {
      *
      * @param activity the current foreground Activity that has registered data to share
      * @return whether the Beam animation was successfully invoked
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      * @deprecated this feature is deprecated. File sharing can work using other technology like
-     * Bluetooth.
+     * Bluetooth
      */
     @java.lang.Deprecated
     public boolean invokeBeam(Activity activity) {
@@ -1771,7 +1776,7 @@ public final class NfcAdapter {
      * @param activity foreground activity
      * @param message a NDEF Message to push over NFC
      * @throws IllegalStateException if the activity is not currently in the foreground
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      * @deprecated use {@link #setNdefPushMessage} instead
      */
     @Deprecated
@@ -1808,7 +1813,7 @@ public final class NfcAdapter {
      *
      * @param activity the Foreground activity
      * @throws IllegalStateException if the Activity has already been paused
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      * @deprecated use {@link #setNdefPushMessage} instead
      */
     @Deprecated
@@ -1839,7 +1844,7 @@ public final class NfcAdapter {
     @SystemApi
     @RequiresPermission(android.Manifest.permission.WRITE_SECURE_SETTINGS)
     public boolean enableSecureNfc(boolean enable) {
-        if (!sHasNfcFeature) {
+        if (!sHasNfcFeature && !sHasHceFeature && !sHasOffHceFeature) {
             throw new UnsupportedOperationException();
         }
         try {
@@ -1864,10 +1869,13 @@ public final class NfcAdapter {
      * Checks if the device supports Secure NFC functionality.
      *
      * @return True if device supports Secure NFC, false otherwise
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC,
+     * FEATURE_NFC_HOST_CARD_EMULATION, FEATURE_NFC_HOST_CARD_EMULATION_NFCF,
+     * FEATURE_NFC_OFF_HOST_CARD_EMULATION_UICC and FEATURE_NFC_OFF_HOST_CARD_EMULATION_ESE
+     * are unavailable
      */
     public boolean isSecureNfcSupported() {
-        if (!sHasNfcFeature) {
+        if (!sHasNfcFeature && !sHasHceFeature && !sHasOffHceFeature) {
             throw new UnsupportedOperationException();
         }
         try {
@@ -1892,12 +1900,15 @@ public final class NfcAdapter {
      * Returns information regarding Nfc antennas on the device
      * such as their relative positioning on the device.
      *
-     * @return Information on the nfc antenna(s) on the device.
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @return Information on the nfc antenna(s) on the device
+     * @throws UnsupportedOperationException if FEATURE_NFC,
+     * FEATURE_NFC_HOST_CARD_EMULATION, FEATURE_NFC_HOST_CARD_EMULATION_NFCF,
+     * FEATURE_NFC_OFF_HOST_CARD_EMULATION_UICC and FEATURE_NFC_OFF_HOST_CARD_EMULATION_ESE
+     * are unavailable
      */
     @Nullable
     public NfcAntennaInfo getNfcAntennaInfo() {
-        if (!sHasNfcFeature) {
+        if (!sHasNfcFeature && !sHasHceFeature && !sHasOffHceFeature) {
             throw new UnsupportedOperationException();
         }
         try {
@@ -1922,12 +1933,12 @@ public final class NfcAdapter {
      * Checks Secure NFC feature is enabled.
      *
      * @return True if Secure NFC is enabled, false otherwise
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      * @throws UnsupportedOperationException if device doesn't support
      *         Secure NFC functionality. {@link #isSecureNfcSupported}
      */
     public boolean isSecureNfcEnabled() {
-        if (!sHasNfcFeature) {
+        if (!sHasNfcFeature && !sHasHceFeature && !sHasOffHceFeature) {
             throw new UnsupportedOperationException();
         }
         try {
@@ -2010,9 +2021,9 @@ public final class NfcAdapter {
      *
      * @see android.provider.Settings#ACTION_NFCSHARING_SETTINGS
      * @return true if NDEF Push feature is enabled
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable
      * @deprecated this feature is deprecated. File sharing can work using other technology like
-     * Bluetooth.
+     * Bluetooth
      */
     @java.lang.Deprecated
 
@@ -2057,16 +2068,16 @@ public final class NfcAdapter {
      *
      * Note 3: some tags have a random UID, in which case this API won't work reliably.
      *
-     * @param tag        the {@link android.nfc.Tag Tag} to ignore.
+     * @param tag        the {@link android.nfc.Tag Tag} to ignore
      * @param debounceMs minimum amount of time the tag needs to be out of range before being
-     *                   dispatched again.
-     * @param tagRemovedListener listener to be called when the tag is removed from the field.
+     *                   dispatched again
+     * @param tagRemovedListener listener to be called when the tag is removed from the field
      *                           Note that this will only be called if the tag has been out of range
      *                           for at least debounceMs, or if another tag came into range before
-     *                           debounceMs. May be null in case you don't want a callback.
+     *                           debounceMs. May be null in case you don't want a callback
      * @param handler the {@link android.os.Handler Handler} that will be used for delivering
      *                the callback. if the handler is null, then the thread used for delivering
-     *                the callback is unspecified.
+     *                the callback is unspecified
      * @return false if the tag couldn't be found (or has already gone out of range), true otherwise
      */
     public boolean ignore(final Tag tag, int debounceMs,
@@ -2273,15 +2284,18 @@ public final class NfcAdapter {
      * If this returns false, then there is some problem that prevents an attempt to turn NFCC
      * always on.
      * @param value if true the NFCC will be kept on (with no RF enabled if NFC adapter is
-     * disabled), if false the NFCC will follow completely the Nfc adapter state.
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * disabled), if false the NFCC will follow completely the Nfc adapter state
+     * @throws UnsupportedOperationException if FEATURE_NFC,
+     * FEATURE_NFC_HOST_CARD_EMULATION, FEATURE_NFC_HOST_CARD_EMULATION_NFCF,
+     * FEATURE_NFC_OFF_HOST_CARD_EMULATION_UICC and FEATURE_NFC_OFF_HOST_CARD_EMULATION_ESE
+     * are unavailable
      * @return void
      * @hide
      */
     @SystemApi
     @RequiresPermission(android.Manifest.permission.NFC_SET_CONTROLLER_ALWAYS_ON)
     public boolean setControllerAlwaysOn(boolean value) {
-        if (!sHasNfcFeature) {
+        if (!sHasNfcFeature && !sHasHceFeature && !sHasOffHceFeature) {
             throw new UnsupportedOperationException();
         }
         try {
@@ -2306,7 +2320,10 @@ public final class NfcAdapter {
      * Checks NFC controller always on feature is enabled.
      *
      * @return True if NFC controller always on is enabled, false otherwise
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC,
+     * FEATURE_NFC_HOST_CARD_EMULATION, FEATURE_NFC_HOST_CARD_EMULATION_NFCF,
+     * FEATURE_NFC_OFF_HOST_CARD_EMULATION_UICC and FEATURE_NFC_OFF_HOST_CARD_EMULATION_ESE
+     * are unavailable
      * @hide
      */
     @SystemApi
@@ -2334,13 +2351,16 @@ public final class NfcAdapter {
      * Checks if the device supports NFC controller always on functionality.
      *
      * @return True if device supports NFC controller always on, false otherwise
-     * @throws UnsupportedOperationException if FEATURE_NFC is unavailable.
+     * @throws UnsupportedOperationException if FEATURE_NFC,
+     * FEATURE_NFC_HOST_CARD_EMULATION, FEATURE_NFC_HOST_CARD_EMULATION_NFCF,
+     * FEATURE_NFC_OFF_HOST_CARD_EMULATION_UICC and FEATURE_NFC_OFF_HOST_CARD_EMULATION_ESE
+     * are unavailable
      * @hide
      */
     @SystemApi
     @RequiresPermission(android.Manifest.permission.NFC_SET_CONTROLLER_ALWAYS_ON)
     public boolean isControllerAlwaysOnSupported() {
-        if (!sHasNfcFeature) {
+        if (!sHasNfcFeature && !sHasHceFeature && !sHasOffHceFeature) {
             throw new UnsupportedOperationException();
         }
         try {
