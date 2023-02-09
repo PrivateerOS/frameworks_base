@@ -10,6 +10,7 @@ per-file *BatteryStats* = file:/BATTERY_STATS_OWNERS
 # Voice Interaction
 per-file *Assist* = file:/core/java/android/service/voice/OWNERS
 per-file *Hotword* = file:/core/java/android/service/voice/OWNERS
+per-file *SoundTrigger* = file:/media/java/android/media/soundtrigger/OWNERS
 per-file *Voice* = file:/core/java/android/service/voice/OWNERS
 per-file *VisualQuery* = file:/core/java/android/service/voice/OWNERS
 
