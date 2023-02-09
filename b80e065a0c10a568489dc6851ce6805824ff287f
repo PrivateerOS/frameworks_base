@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "60bd6adc_c23cb68a",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1970738
+      },
+      "writtenOn": "2023-02-09T07:49:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "21c1fb6b_c9f07bda",
+      "revId": "b80e065a0c10a568489dc6851ce6805824ff287f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d556cb9f_67ece9e7",
@@ -31,6 +49,24 @@
       "writtenOn": "2023-02-09T04:10:40Z",
       "side": 1,
       "message": "it mentions null is returned while failed, plz remove this annotation @NonNull",
+      "revId": "b80e065a0c10a568489dc6851ce6805824ff287f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "58fa0dd1_f35601aa",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8329,
+      "author": {
+        "id": 1970738
+      },
+      "writtenOn": "2023-02-09T07:49:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d556cb9f_67ece9e7",
       "revId": "b80e065a0c10a568489dc6851ce6805824ff287f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -58,6 +94,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "de0f1190_c3878f7d",
+        "filename": "telephony/java/android/telephony/UplmnInfo.aidl",
+        "patchSetId": 12
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1970738
+      },
+      "writtenOn": "2023-02-09T07:49:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5a6279c1_dad2e756",
+      "range": {
+        "startLine": 2,
+        "startChar": 21,
+        "endLine": 2,
+        "endChar": 22
+      },
+      "revId": "b80e065a0c10a568489dc6851ce6805824ff287f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1dff5f4e_0eeb1822",
@@ -71,6 +131,30 @@
       "writtenOn": "2023-02-09T04:10:40Z",
       "side": 1,
       "message": "2023?",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 22
+      },
+      "revId": "b80e065a0c10a568489dc6851ce6805824ff287f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1875f6f7_5c7a2567",
+        "filename": "telephony/java/android/telephony/UplmnInfo.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1970738
+      },
+      "writtenOn": "2023-02-09T07:49:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1dff5f4e_0eeb1822",
       "range": {
         "startLine": 2,
         "startChar": 17,
