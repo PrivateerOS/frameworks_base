@@ -16,6 +16,24 @@
       "message": "maybe keep in a separate section since all the other lines are for a different OWNERS file?",
       "revId": "61c5d964597b359f36f5ac72768831415b23c70d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95f7ed31_4e0867ec",
+        "filename": "core/java/com/android/internal/app/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1494236
+      },
+      "writtenOn": "2023-02-10T00:13:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0a682f43_3cace576",
+      "revId": "61c5d964597b359f36f5ac72768831415b23c70d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
