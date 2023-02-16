@@ -1,6 +1,40 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7055d8a_3f911524",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2023-02-16T07:42:01Z",
+      "side": 1,
+      "message": "Could you describe the use case of when the focused root task could be `null`?",
+      "revId": "8a40302a98373cebdeccb4c7b7c79f5ac9fbf181",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3703d25f_6da17170",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2023-02-16T07:42:01Z",
+      "side": 1,
+      "message": "Could you follow the below format to update the bug id and test?\n\n```\nBug: 265981088\nTest: what test has been done\n```",
+      "revId": "8a40302a98373cebdeccb4c7b7c79f5ac9fbf181",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "438d1dae_1f50b4c9",
@@ -14,6 +48,23 @@
       "writtenOn": "2023-01-19T16:32:33Z",
       "side": 1,
       "message": "Thanks for having a look.",
+      "revId": "8a40302a98373cebdeccb4c7b7c79f5ac9fbf181",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b5252f5_62049db5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2023-02-16T07:42:01Z",
+      "side": 1,
+      "message": "Thanks for the fix! LGTM with some nits.",
       "revId": "8a40302a98373cebdeccb4c7b7c79f5ac9fbf181",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
