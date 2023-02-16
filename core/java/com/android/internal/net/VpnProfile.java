@@ -34,7 +34,9 @@ import android.util.Log;
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.util.HexDump;
 import com.android.net.module.util.ProxyUtils;
+import com.android.server.vcn.util.PersistableBundleUtils;
 
+import java.io.IOException;
 import java.io.UnsupportedEncodingException;
 import java.net.InetAddress;
 import java.net.URLDecoder;
@@ -311,12 +313,8 @@ public final class VpnProfile implements Cloneable, Parcelable {
             final IkeTunnelConnectionParams tempIkeTunConnParams;
             // Assign null directly if the ikeTunConParams field is empty.
             if (values.length >= 28 && values[27].length() != 0) {
-                final Parcel parcel = Parcel.obtain();
                 final byte[] bytes = HexDump.hexStringToByteArray(values[27]);
-                parcel.unmarshall(bytes, 0, bytes.length);
-                parcel.setDataPosition(0);
-                final PersistableBundle bundle = (PersistableBundle) parcel.readValue(
-                        PersistableBundle.class.getClassLoader());
+                final PersistableBundle bundle = PersistableBundleUtils.fromDiskStableBytes(bytes);
                 tempIkeTunConnParams = TunnelConnectionParamsUtils.fromPersistableBundle(bundle);
             } else {
                 tempIkeTunConnParams = null;
@@ -440,9 +438,12 @@ public final class VpnProfile implements Cloneable, Parcelable {
         if (ikeTunConnParams != null) {
             final PersistableBundle bundle =
                     TunnelConnectionParamsUtils.toPersistableBundle(ikeTunConnParams);
-            final Parcel parcel = Parcel.obtain();
-            parcel.writeValue(bundle);
-            final byte[] bytes = parcel.marshall();
+            byte[] bytes = null;
+            try {
+                bytes = PersistableBundleUtils.toDiskStableBytes(bundle);
+            } catch (IOException e) {
+                Log.e(TAG, "Error parsing from bundle to byte array", e);
+            }
             builder.append(VALUE_DELIMITER).append(HexDump.toHexString(bytes));
         } else {
             builder.append(VALUE_DELIMITER).append("");
