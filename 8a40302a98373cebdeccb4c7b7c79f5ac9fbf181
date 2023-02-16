@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d047c13c_d9991862",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1986696
+      },
+      "writtenOn": "2023-02-16T09:40:33Z",
+      "side": 1,
+      "message": "There is a reproducer hopefully described in the bug ticket (I myself don\u0027t have access to the ticket, but I wrote the reproducer), as this is how we encounter this. I can\u0027t give you an explanation on how the reproducer leads to the focused root task being null, as I don\u0027t understand enough of how the system works internally. So it may be that there is another/an additional fix, which tackles the issue more at its root cause, potentially also in our code 😊\n\nI still think, however, that the null pointer check here is a correct thing to do.",
+      "parentUuid": "f7055d8a_3f911524",
+      "revId": "8a40302a98373cebdeccb4c7b7c79f5ac9fbf181",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3703d25f_6da17170",
@@ -31,6 +49,24 @@
       "writtenOn": "2023-02-16T07:42:01Z",
       "side": 1,
       "message": "Could you follow the below format to update the bug id and test?\n\n```\nBug: 265981088\nTest: what test has been done\n```",
+      "revId": "8a40302a98373cebdeccb4c7b7c79f5ac9fbf181",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73afad29_40bdbd2c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1986696
+      },
+      "writtenOn": "2023-02-16T09:40:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3703d25f_6da17170",
       "revId": "8a40302a98373cebdeccb4c7b7c79f5ac9fbf181",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
