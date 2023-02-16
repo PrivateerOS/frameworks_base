@@ -16,6 +16,24 @@
       "message": "control access via (android.Manifest.permission.BATTERY_STATS)",
       "revId": "5e30662b068be1eee5284aa711d1fb1d498318b4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "355caecf_587000d2",
+        "filename": "services/core/java/com/android/server/health/HealthServiceWrapperAidl.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1653796
+      },
+      "writtenOn": "2023-02-16T14:35:23Z",
+      "side": 1,
+      "message": "This is a internal file, put the access permission in BatteryManager.java",
+      "parentUuid": "41a9e7b8_f1e187db",
+      "revId": "5e30662b068be1eee5284aa711d1fb1d498318b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
