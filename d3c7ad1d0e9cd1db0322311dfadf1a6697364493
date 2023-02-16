@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8183f6fe_43f6e6c4",
+        "filename": "core/java/android/os/BatteryManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1003473
+      },
+      "writtenOn": "2023-02-16T20:05:40Z",
+      "side": 1,
+      "message": "Can we describe what the type of this property is (long?) and possible values or a link to where those values are defined?",
+      "revId": "d3c7ad1d0e9cd1db0322311dfadf1a6697364493",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
