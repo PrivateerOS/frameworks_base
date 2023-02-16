@@ -16,6 +16,24 @@
       "message": "nit use spaces",
       "revId": "82b56e237d88248b6cb7021fa5b0baa17bd9ce29",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4867ddeb_bf14bac1",
+        "filename": "core/java/com/android/internal/protolog/BaseProtoLogImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 258,
+      "author": {
+        "id": 1956493
+      },
+      "writtenOn": "2023-02-16T08:47:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "682192e2_8b6bac65",
+      "revId": "82b56e237d88248b6cb7021fa5b0baa17bd9ce29",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
