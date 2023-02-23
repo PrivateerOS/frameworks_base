@@ -16,6 +16,24 @@
       "message": "The change in and of itself looks correct, but I think we\u0027ll need to do some migration to make sure we don\u0027t cause a backward compatibility issue.\n\nSuggest also allowing parsing the old format, but writing only the new format (with either a sentinel value, or as a new value",
       "revId": "312ef5495364a7030eda255c0a5f4c77359db453",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed177dc8_56498276",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-02-23T02:49:53Z",
+      "side": 1,
+      "message": "Marking unresolved",
+      "parentUuid": "c9b6a754_86f7f226",
+      "revId": "312ef5495364a7030eda255c0a5f4c77359db453",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
