@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad0224ba_07974bd1",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 1114,
+      "author": {
+        "id": 1157913
+      },
+      "writtenOn": "2023-02-27T19:44:46Z",
+      "side": 1,
+      "message": "Sorry I missed this in the previous review, should this documentation and perhaps the config itself be changed to \"ComponentName\" instead of \"Activity Name\"? Since the implementation is doing `ComponentName.unflattenFromString`",
+      "range": {
+        "startLine": 1114,
+        "startChar": 9,
+        "endLine": 1114,
+        "endChar": 22
+      },
+      "revId": "95f768b2db8832c3e09210fcd919e85bc236d50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
