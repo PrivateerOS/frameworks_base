@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "588a73d1_a2864c2a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1950315
+      },
+      "writtenOn": "2023-02-27T19:37:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b03cf236_943a555d",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 56
+      },
+      "revId": "9aeadb91687f063b555095216bc31af53af56fe2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4c01cb18_0432e920",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-02-27T19:17:33Z",
       "side": 1,
       "message": "nit: remove extra spaces to keep formatting consistent with the rest of the file",
+      "range": {
+        "startLine": 1115,
+        "startChar": 9,
+        "endLine": 1115,
+        "endChar": 12
+      },
+      "revId": "9aeadb91687f063b555095216bc31af53af56fe2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d73cb88a_a33e87bb",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1115,
+      "author": {
+        "id": 1950315
+      },
+      "writtenOn": "2023-02-27T19:37:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4c01cb18_0432e920",
       "range": {
         "startLine": 1115,
         "startChar": 9,
