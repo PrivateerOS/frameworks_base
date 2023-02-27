@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b03cf236_943a555d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1157913
+      },
+      "writtenOn": "2023-02-27T19:17:33Z",
+      "side": 1,
+      "message": "This looks outdated, the commit message should probably describe `config_searchKeyBehavior` instead.\n\nThe implementation isn\u0027t Google Search specific either, so let\u0027s leave that out.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 56
+      },
+      "revId": "9aeadb91687f063b555095216bc31af53af56fe2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c01cb18_0432e920",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1115,
+      "author": {
+        "id": 1157913
+      },
+      "writtenOn": "2023-02-27T19:17:33Z",
+      "side": 1,
+      "message": "nit: remove extra spaces to keep formatting consistent with the rest of the file",
+      "range": {
+        "startLine": 1115,
+        "startChar": 9,
+        "endLine": 1115,
+        "endChar": 12
+      },
+      "revId": "9aeadb91687f063b555095216bc31af53af56fe2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
