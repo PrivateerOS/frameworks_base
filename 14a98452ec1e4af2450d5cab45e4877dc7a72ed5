@@ -22,6 +22,30 @@
       },
       "revId": "14a98452ec1e4af2450d5cab45e4877dc7a72ed5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bcd3f096_82f4bf5b",
+        "filename": "services/core/java/com/android/server/policy/PhoneWindowManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2967,
+      "author": {
+        "id": 1950315
+      },
+      "writtenOn": "2023-02-28T11:15:51Z",
+      "side": 1,
+      "message": "I suggested that as a way to follow the same pattern as other activity-opening shortcuts, but I don\u0027t anticipate it being used. Happy to remove it.",
+      "parentUuid": "2683474f_5dc53016",
+      "range": {
+        "startLine": 2967,
+        "startChar": 29,
+        "endLine": 2967,
+        "endChar": 59
+      },
+      "revId": "14a98452ec1e4af2450d5cab45e4877dc7a72ed5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
