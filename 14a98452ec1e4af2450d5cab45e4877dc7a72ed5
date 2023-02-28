@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2683474f_5dc53016",
+        "filename": "services/core/java/com/android/server/policy/PhoneWindowManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2967,
+      "author": {
+        "id": 1947830
+      },
+      "writtenOn": "2023-02-28T11:11:44Z",
+      "side": 1,
+      "message": "Is there a reason we have different behavior for nothing and default?\nIf we don\u0027t have a target activity to launch, we might as well allow the foreground app to handle the KEYCODE_SEARCH instead of consuming the KeyEvent in case of SEARCH_BEHAVIOR_NOTHING.\nIs there a valid use case where SEARCH_BEHAVIOR_NOTHING will be used?",
+      "range": {
+        "startLine": 2967,
+        "startChar": 29,
+        "endLine": 2967,
+        "endChar": 59
+      },
+      "revId": "14a98452ec1e4af2450d5cab45e4877dc7a72ed5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
