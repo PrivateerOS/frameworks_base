@@ -16,6 +16,24 @@
       "message": "+sunny for DrNo\n+winson for owner approval",
       "revId": "cde0e22e8fce1924a4e74ebb13b6b20b30faf837",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd057806_81ba19a8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060398
+      },
+      "writtenOn": "2023-03-03T17:39:55Z",
+      "side": 1,
+      "message": "I am not sure how DrNo works for AOSP. We probably need to merge it in some internal branch as well?",
+      "parentUuid": "0cb0337c_8cad06bf",
+      "revId": "cde0e22e8fce1924a4e74ebb13b6b20b30faf837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
