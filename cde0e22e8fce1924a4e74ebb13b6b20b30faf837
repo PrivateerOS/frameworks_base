@@ -34,6 +34,24 @@
       "parentUuid": "0cb0337c_8cad06bf",
       "revId": "cde0e22e8fce1924a4e74ebb13b6b20b30faf837",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99d9837e_4a19d2ac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1414465
+      },
+      "writtenOn": "2023-03-03T17:48:45Z",
+      "side": 1,
+      "message": "You need Ross or Maria to vote because this affects the public CTS release branch.",
+      "parentUuid": "cd057806_81ba19a8",
+      "revId": "cde0e22e8fce1924a4e74ebb13b6b20b30faf837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
