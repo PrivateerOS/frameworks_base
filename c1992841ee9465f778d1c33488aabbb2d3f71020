@@ -22,6 +22,30 @@
       },
       "revId": "c1992841ee9465f778d1c33488aabbb2d3f71020",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b4b49ca_f7b9ce3d",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2023-03-03T18:10:03Z",
+      "side": 0,
+      "message": "Hardly a new problem, though. Is there another approach that could be used?",
+      "parentUuid": "ce0af9b1_9332f8a1",
+      "range": {
+        "startLine": 548,
+        "startChar": 8,
+        "endLine": 548,
+        "endChar": 26
+      },
+      "revId": "c1992841ee9465f778d1c33488aabbb2d3f71020",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
