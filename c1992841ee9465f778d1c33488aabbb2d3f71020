@@ -46,6 +46,30 @@
       },
       "revId": "c1992841ee9465f778d1c33488aabbb2d3f71020",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14a65a6d_55cabbf8",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2023-03-03T18:14:05Z",
+      "side": 0,
+      "message": "I don\u0027t know. I was concerned that it might impact Bazel migration but it will need a solution for this anyway so an extra 2 directories isn\u0027t going to significantly increase the cost.",
+      "parentUuid": "6b4b49ca_f7b9ce3d",
+      "range": {
+        "startLine": 548,
+        "startChar": 8,
+        "endLine": 548,
+        "endChar": 26
+      },
+      "revId": "c1992841ee9465f778d1c33488aabbb2d3f71020",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
