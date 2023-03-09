@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "56a8ea42_ca8557bd",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2023-03-09T18:56:30Z",
+      "side": 1,
+      "message": "I think:\nOPSTR_ENABLE_MOBILE_DATA_BY_USER \n\nis a reasonable clarification and matches the actual setting.",
+      "parentUuid": "c0306eb9_a754dacf",
+      "range": {
+        "startLine": 490,
+        "startChar": 37,
+        "endLine": 490,
+        "endChar": 62
+      },
+      "revId": "a1d02fa793fec3b8618a1c05def58e5ef4a0ab93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c34f1368_fd9b81cd",
         "filename": "core/java/android/app/AppOpsManager.java",
         "patchSetId": 1
