@@ -46,6 +46,30 @@
       },
       "revId": "b129fa8724e5fad659a4effad93df86f264c7020",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc0c93d7_850f61bb",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3438,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2023-03-10T07:11:25Z",
+      "side": 1,
+      "message": "I think the whole logic could be simplified as:\n\n```\nif (ActivityManager.isProcStateCached(mLastProcessState) !\u003d ActivityManager.isProcStateCached(processState)) {\n    updateVmProcessState(processState);\n}\n```",
+      "parentUuid": "42143a79_dbf5a951",
+      "range": {
+        "startLine": 3437,
+        "startChar": 16,
+        "endLine": 3438,
+        "endChar": 51
+      },
+      "revId": "b129fa8724e5fad659a4effad93df86f264c7020",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
