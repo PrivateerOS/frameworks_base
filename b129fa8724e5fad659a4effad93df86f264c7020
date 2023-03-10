@@ -22,6 +22,30 @@
       },
       "revId": "b129fa8724e5fad659a4effad93df86f264c7020",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42143a79_dbf5a951",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3438,
+      "author": {
+        "id": 1651277
+      },
+      "writtenOn": "2023-03-10T06:59:02Z",
+      "side": 1,
+      "message": "In the current state we do update in these cases so I did not change that part of the behavior. From the ART side it should make no difference since we would be changing between 2 Jank perceptible cases.",
+      "parentUuid": "6f985cf4_7979ab7e",
+      "range": {
+        "startLine": 3437,
+        "startChar": 16,
+        "endLine": 3438,
+        "endChar": 51
+      },
+      "revId": "b129fa8724e5fad659a4effad93df86f264c7020",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
