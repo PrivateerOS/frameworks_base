@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1b43d54_5d3c7d87",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-03-10T06:15:47Z",
+      "side": 1,
+      "message": "LGTM when comments are addressed",
+      "revId": "23183a41bfc879f464ea2b9a17c861955ff7403a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76813cb5_506a1c82",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-03-10T06:15:47Z",
+      "side": 1,
+      "message": "Please add here :\n\n    Do not use this value for production code. Its numeric value will change in future versions.\n\nBetter yet, we could even read this from gconfig",
+      "range": {
+        "startLine": 294,
+        "startChar": 5,
+        "endLine": 294,
+        "endChar": 7
+      },
+      "revId": "23183a41bfc879f464ea2b9a17c861955ff7403a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1aa6ee9_e8ce9ce5",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-03-10T06:15:47Z",
+      "side": 1,
+      "message": "keepaliveDelayMs",
+      "range": {
+        "startLine": 418,
+        "startChar": 25,
+        "endLine": 418,
+        "endChar": 39
+      },
+      "revId": "23183a41bfc879f464ea2b9a17c861955ff7403a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43d8c369_c5919bf7",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-03-10T06:15:47Z",
+      "side": 1,
+      "message": "Do we have an intdef for this ?",
+      "range": {
+        "startLine": 419,
+        "startChar": 25,
+        "endLine": 419,
+        "endChar": 34
+      },
+      "revId": "23183a41bfc879f464ea2b9a17c861955ff7403a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8c54ed5_50d5f5a8",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3448,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-03-10T06:15:47Z",
+      "side": 1,
+      "message": "Maybe add more information about\n• Why we read this here\n• What is the network\n\nYou could just add the mcc/mnc in the CarrierConfigInfo object or something",
+      "range": {
+        "startLine": 3448,
+        "startChar": 28,
+        "endLine": 3448,
+        "endChar": 38
+      },
+      "revId": "23183a41bfc879f464ea2b9a17c861955ff7403a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
