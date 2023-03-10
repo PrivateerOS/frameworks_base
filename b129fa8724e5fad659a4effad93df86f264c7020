@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f985cf4_7979ab7e",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3438,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2023-03-10T06:37:16Z",
+      "side": 1,
+      "message": "Um. is this needed? if it switches between two non-cached state, we still update?",
+      "range": {
+        "startLine": 3437,
+        "startChar": 16,
+        "endLine": 3438,
+        "endChar": 51
+      },
+      "revId": "b129fa8724e5fad659a4effad93df86f264c7020",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
