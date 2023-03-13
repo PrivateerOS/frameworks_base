@@ -45,4 +45,8 @@ cc_test {
     required: [
         "UidImportanceHelperApp",
     ],
+    data: [
+        ":UidImportanceHelperApp",
+    ],
+    per_testcase_directory: true,
 }

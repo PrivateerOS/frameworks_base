@@ -722,6 +722,10 @@ cc_test {
         "tests/unit/VectorDrawableTests.cpp",
         "tests/unit/WebViewFunctorManagerTests.cpp",
     ],
+    data: [
+        ":hwuimicro",
+    ],
+    per_testcase_directory: true,
 }
 
 // ------------------------
