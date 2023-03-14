@@ -266,6 +266,13 @@ public class SettingsHelper {
                     return SILENT_RINGTONE;
                 }
             } else {
+                if (Settings.System.RINGTONE.equals(name)) {
+                    value = RingtoneManager.getActualDefaultRingtoneUri(mContext, RingtoneManager.TYPE_RINGTONE);
+                } else if (Settings.System.NOTIFICATION_SOUND.equals(name)) {
+                    value = RingtoneManager.getActualDefaultRingtoneUri(mContext, RingtoneManager.TYPE_NOTIFICATION);
+                } else {
+                    value = RingtoneManager.getActualDefaultRingtoneUri(mContext, RingtoneManager.TYPE_ALARM);
+                }
                 return getCanonicalRingtoneValue(value);
             }
         }
