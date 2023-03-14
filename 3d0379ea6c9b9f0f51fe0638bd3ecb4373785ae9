@@ -16,6 +16,24 @@
       "message": "Please add ref bug to the CL",
       "revId": "3d0379ea6c9b9f0f51fe0638bd3ecb4373785ae9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18651900_5937936d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1945920
+      },
+      "writtenOn": "2023-03-14T01:33:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fdb8b674_f54db3aa",
+      "revId": "3d0379ea6c9b9f0f51fe0638bd3ecb4373785ae9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
