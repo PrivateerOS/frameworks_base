@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "494f0968_bfa46a45",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2023-03-15T09:13:19Z",
+      "side": 1,
+      "message": "LGTM, I\u0027ll leave it for Pedro to approve, unless it\u0027s urgent (he\u0027s OOO this week)",
+      "revId": "7ffb4338a3ea6327b8e1fc18a688aaedc8d250f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
