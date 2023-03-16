@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b1611a0_c872e35d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1234492
+      },
+      "writtenOn": "2023-03-16T13:39:03Z",
+      "side": 1,
+      "message": "The issue is described in \nhttps://partnerissuetracker.corp.google.com/u/4/issues/273884219\n\nHow to add in comment \u0027Bug: \u0027 that would direct to the partner issuetracker? Thanks",
+      "revId": "8161ffb68bd8f94f75642563b9741d6f6b6e0256",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
