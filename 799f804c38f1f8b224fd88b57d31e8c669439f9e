@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5671aa3_8dc481f4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1944125
+      },
+      "writtenOn": "2023-03-17T09:02:36Z",
+      "side": 1,
+      "message": "I am not sure why I am included in this code review. Removing myself.",
+      "revId": "799f804c38f1f8b224fd88b57d31e8c669439f9e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
