@@ -385,7 +385,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
                 }
                 postBroadcastScoConnectionState(AudioManager.SCO_AUDIO_STATE_DISCONNECTED);
             }
-        } else if (!isBtScoRequested && wasBtScoRequested) {
+        } else if (!isBtScoRequested && (wasBtScoRequested || isBluetoothScoActive())) {
             mBtHelper.stopBluetoothSco(eventSource);
         }
 
