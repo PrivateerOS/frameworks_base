@@ -16,6 +16,23 @@
       "message": "The issue is described in \nhttps://partnerissuetracker.corp.google.com/u/4/issues/273884219\n\nHow to add in comment \u0027Bug: \u0027 that would direct to the partner issuetracker? Thanks",
       "revId": "8161ffb68bd8f94f75642563b9741d6f6b6e0256",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92aadfc5_8c165226",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1041813
+      },
+      "writtenOn": "2023-03-19T08:08:54Z",
+      "side": 1,
+      "message": "Just FYI, maybe a better solution could come out.\nThe beagle_x15 build has a boot crash with \"Abort message: \u0027JNI FatalError called: (system_server) Not allowlisted (40): /dev/pvrsrvkm\u0027\", guess this change is to resolve the similar error, and for the x15 build it needs to add \"/dev/pvrsrvkm\" and \"/dev/pvr_sync\" as well, though that still does not have it booted successfully.",
+      "revId": "8161ffb68bd8f94f75642563b9741d6f6b6e0256",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
