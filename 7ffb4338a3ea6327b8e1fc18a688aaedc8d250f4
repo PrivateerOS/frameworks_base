@@ -33,6 +33,23 @@
       "message": "aosp/2491195 probably has to go in first",
       "revId": "7ffb4338a3ea6327b8e1fc18a688aaedc8d250f4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2d7c665_0266f3f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2023-03-20T11:48:22Z",
+      "side": 1,
+      "message": "Happy that we don\u0027t need this anymore!",
+      "revId": "7ffb4338a3ea6327b8e1fc18a688aaedc8d250f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
