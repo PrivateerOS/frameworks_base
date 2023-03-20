@@ -33,6 +33,24 @@
       "message": "Just FYI, maybe a better solution could come out.\nThe beagle_x15 build has a boot crash with \"Abort message: \u0027JNI FatalError called: (system_server) Not allowlisted (40): /dev/pvrsrvkm\u0027\", guess this change is to resolve the similar error, and for the x15 build it needs to add \"/dev/pvrsrvkm\" and \"/dev/pvr_sync\" as well, though that still does not have it booted successfully.",
       "revId": "8161ffb68bd8f94f75642563b9741d6f6b6e0256",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2cc1073f_ff7f7597",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1234492
+      },
+      "writtenOn": "2023-03-20T10:20:07Z",
+      "side": 1,
+      "message": "Thanks for sharing. The failure of \"/dev/pvrsrvkm\" indicates that we are testing on different configurations.\nIn this commit, that fix is for renderD128 with general usage. I don\u0027t know how the vendor specific nodes will be handled by Google.\nWould you mind sending me an email of the DDK branch, build commands/configurations, and AOSP version?  It is interesting to take a further look.",
+      "parentUuid": "92aadfc5_8c165226",
+      "revId": "8161ffb68bd8f94f75642563b9741d6f6b6e0256",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
