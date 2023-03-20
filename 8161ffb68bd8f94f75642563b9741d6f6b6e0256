@@ -51,6 +51,24 @@
       "parentUuid": "92aadfc5_8c165226",
       "revId": "8161ffb68bd8f94f75642563b9741d6f6b6e0256",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d6a19c8_05090130",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096171
+      },
+      "writtenOn": "2023-03-20T16:49:45Z",
+      "side": 1,
+      "message": "This should have been caused by https://android-review.git.corp.google.com/c/platform/hardware/interfaces/+/2459229.\n\nI guess your gralloc implementations probably have static constructors to open those device nodes (and probably also initialize EGL in the case of beagle_x15?).  I might be best to revert my change.\n\nBTW, do your implementations have direct `android.hardware.graphics.mapper@4.0-impl` drivers which do not rely on the passthrough hal?  If so, they are preloaded as well.  How do they avoid this issue?",
+      "parentUuid": "2cc1073f_ff7f7597",
+      "revId": "8161ffb68bd8f94f75642563b9741d6f6b6e0256",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
