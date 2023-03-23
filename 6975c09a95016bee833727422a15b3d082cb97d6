@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1d248bb_fef047a0",
+        "filename": "services/core/java/com/android/server/am/ProcessList.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2576,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2023-03-23T21:15:25Z",
+      "side": 1,
+      "message": "nit: rename it to `appPid`",
+      "range": {
+        "startLine": 2576,
+        "startChar": 22,
+        "endLine": 2576,
+        "endChar": 29
+      },
+      "revId": "6975c09a95016bee833727422a15b3d082cb97d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6505e8c4_5d7b39b4",
+        "filename": "services/core/java/com/android/server/am/ProcessList.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2577,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2023-03-23T21:15:25Z",
+      "side": 1,
+      "message": "nit: add curly brackets after this line",
+      "revId": "6975c09a95016bee833727422a15b3d082cb97d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
