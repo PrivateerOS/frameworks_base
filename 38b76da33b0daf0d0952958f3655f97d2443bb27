@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a825ce5_cf605b2b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-03-23T02:45:34Z",
+      "side": 1,
+      "message": "Only difference with aosp/2470239 is the test file changes",
+      "revId": "38b76da33b0daf0d0952958f3655f97d2443bb27",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
