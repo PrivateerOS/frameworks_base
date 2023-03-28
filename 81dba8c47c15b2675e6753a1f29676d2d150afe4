@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "563768b4_b3973a36",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2023-03-28T01:54:43Z",
+      "side": 1,
+      "message": "Looks like a clean CP from internal ag/22201117.",
+      "revId": "81dba8c47c15b2675e6753a1f29676d2d150afe4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
