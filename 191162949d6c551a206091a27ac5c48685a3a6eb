@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a7da9a0_a2d9bc48",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-03-29T23:16:57Z",
+      "side": 1,
+      "message": "Failing tests are unrelated and were already failed without this CL. Failing tests are listed as follows:\n- `android.net.cts.NetworkWatchlistTest#testGetWatchlistConfigHash` failed since \n  9709767 on 2023-03-08\n- `org.chromium.net.impl.CronetLoggerTest` b/275865153 failed since 9668634 on \n  2023-03-05",
+      "revId": "191162949d6c551a206091a27ac5c48685a3a6eb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
