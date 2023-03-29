@@ -46,6 +46,30 @@
       },
       "revId": "f86450f907b6521e9ebb6623e3195fd8ac5cfcba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c16c62a_a0957635",
+        "filename": "services/core/java/com/android/server/audio/AudioDeviceInventory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1262,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2023-03-29T05:35:43Z",
+      "side": 1,
+      "message": "Yes, only a single Bluetooth device will be active at any time. We could have input only, output only, input + output, but only for the same Bluetooth device with a single MAC address",
+      "parentUuid": "505bbea8_3b1566c0",
+      "range": {
+        "startLine": 1262,
+        "startChar": 0,
+        "endLine": 1262,
+        "endChar": 60
+      },
+      "revId": "f86450f907b6521e9ebb6623e3195fd8ac5cfcba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
