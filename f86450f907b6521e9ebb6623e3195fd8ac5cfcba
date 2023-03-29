@@ -70,6 +70,30 @@
       },
       "revId": "f86450f907b6521e9ebb6623e3195fd8ac5cfcba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba0dfe62_46f0a47c",
+        "filename": "services/core/java/com/android/server/audio/AudioDeviceInventory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1262,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-03-29T15:33:02Z",
+      "side": 1,
+      "message": "Can we go from a state where input + output for a given device is connected to a state where only output (or input) is connected, and this for a steady duration (not during a disconnection phase where the input only state would be just transient). I am asking because in this state we would suspend LE when the input device is disconnected and output will be unavailable.",
+      "parentUuid": "7c16c62a_a0957635",
+      "range": {
+        "startLine": 1262,
+        "startChar": 0,
+        "endLine": 1262,
+        "endChar": 60
+      },
+      "revId": "f86450f907b6521e9ebb6623e3195fd8ac5cfcba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
