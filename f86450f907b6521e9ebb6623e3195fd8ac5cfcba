@@ -22,6 +22,30 @@
       },
       "revId": "f86450f907b6521e9ebb6623e3195fd8ac5cfcba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "505bbea8_3b1566c0",
+        "filename": "services/core/java/com/android/server/audio/AudioDeviceInventory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1262,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-03-29T02:02:07Z",
+      "side": 1,
+      "message": "Technically, our codebase is set up in a way that separates the input \u0026 output device, but we never allow 1 device to be active for output and another for input at the moment. @siyuanh@google.com wanted to get your thoughts here.",
+      "parentUuid": "e8daff87_852331e1",
+      "range": {
+        "startLine": 1262,
+        "startChar": 0,
+        "endLine": 1262,
+        "endChar": 60
+      },
+      "revId": "f86450f907b6521e9ebb6623e3195fd8ac5cfcba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
