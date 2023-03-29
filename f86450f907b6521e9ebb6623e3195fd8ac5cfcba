@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8daff87_852331e1",
+        "filename": "services/core/java/com/android/server/audio/AudioDeviceInventory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1262,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-03-29T00:28:37Z",
+      "side": 1,
+      "message": "given LE suspend does not discriminate on input or output devices, how should we handle the case where only the input or output device is connected?\n\nHere for instance, we do not want to suspend LE audio if we disconnect the input device while the output device is still connected.\n\nOr does the BT stack consider the connection of input only or output only device an invalid scenario?",
+      "range": {
+        "startLine": 1262,
+        "startChar": 0,
+        "endLine": 1262,
+        "endChar": 60
+      },
+      "revId": "f86450f907b6521e9ebb6623e3195fd8ac5cfcba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
