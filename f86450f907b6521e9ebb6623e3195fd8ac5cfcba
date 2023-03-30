@@ -94,6 +94,30 @@
       },
       "revId": "f86450f907b6521e9ebb6623e3195fd8ac5cfcba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d87d4d37_392eb79f",
+        "filename": "services/core/java/com/android/server/audio/AudioDeviceInventory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1262,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2023-03-30T00:42:56Z",
+      "side": 1,
+      "message": "In order for this to change, the device would need to alter its published audio capabilities to indicate that it doesn\u0027t support either the source or sink role. This would trigger an active device change in the BT stack and the BT stack would inform the audio framework via a call to handleBluetoothActiveDeviceChanged for the direction that was disabled. That being said, the other direction would still be active at this time.",
+      "parentUuid": "ba0dfe62_46f0a47c",
+      "range": {
+        "startLine": 1262,
+        "startChar": 0,
+        "endLine": 1262,
+        "endChar": 60
+      },
+      "revId": "f86450f907b6521e9ebb6623e3195fd8ac5cfcba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
