@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1f53a53_2a4246f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1286922
+      },
+      "writtenOn": "2023-03-31T23:51:21Z",
+      "side": 1,
+      "message": "Could you also mark the atom as deprecated and remove the framework module annotation in atoms.proto?",
+      "revId": "38e4de90e0560ebeaac52c3e097e35b56eff3a5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
