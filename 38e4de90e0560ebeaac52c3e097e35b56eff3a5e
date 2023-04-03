@@ -16,6 +16,24 @@
       "message": "Could you also mark the atom as deprecated and remove the framework module annotation in atoms.proto?",
       "revId": "38e4de90e0560ebeaac52c3e097e35b56eff3a5e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a13ff4de_2a533a61",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2023-04-03T15:08:01Z",
+      "side": 1,
+      "message": "I have another topic with the related atoms changes: https://android-review.git.corp.google.com/q/topic:%22rkp-pool-stats%22\n\nI wasn\u0027t aware I needed to remove the module annotation as well -- I\u0027ll take care of that.\n\nFor U, we want to deprecate a couple of atoms and add a new one. Are you a good reviewer to look at that? I also have an eldar update for our metrics: https://eldar.corp.google.com/assessments/956525663/drafts/331445570?jsmode\u003ddu",
+      "parentUuid": "a1f53a53_2a4246f6",
+      "revId": "38e4de90e0560ebeaac52c3e097e35b56eff3a5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
