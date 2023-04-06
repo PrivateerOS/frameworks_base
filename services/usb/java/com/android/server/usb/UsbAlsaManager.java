@@ -24,6 +24,7 @@ import android.media.IAudioService;
 import android.media.midi.MidiDeviceInfo;
 import android.os.Bundle;
 import android.os.ServiceManager;
+import android.os.SystemProperties;
 import android.provider.Settings;
 import android.service.usb.UsbAlsaManagerProto;
 import android.util.Slog;
@@ -47,7 +48,8 @@ public final class UsbAlsaManager {
 
     // Flag to turn on/off multi-peripheral select mode
     // Set to true to have single-device-only mode
-    private static final boolean mIsSingleMode = true;
+    private static final boolean mIsSingleMode = SystemProperties.getBoolean(
+            "ro.audio.single_usb_mode", true /*def*/);
 
     private static final String ALSA_DIRECTORY = "/dev/snd/";
 
