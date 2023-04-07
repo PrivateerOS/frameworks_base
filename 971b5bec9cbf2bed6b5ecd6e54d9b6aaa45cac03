@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac58e0b4_43b92115",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1967850
+      },
+      "writtenOn": "2023-04-07T21:14:44Z",
+      "side": 1,
+      "message": "Jean-Michel, can you please trigger the presubmit task? It seems that we cannot do this form the outside.",
+      "revId": "971b5bec9cbf2bed6b5ecd6e54d9b6aaa45cac03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
