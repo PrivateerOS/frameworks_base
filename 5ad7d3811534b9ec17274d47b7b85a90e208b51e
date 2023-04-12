@@ -16,6 +16,23 @@
       "message": "PTAL. Thanks!",
       "revId": "5ad7d3811534b9ec17274d47b7b85a90e208b51e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f72751ff_ebe14964",
+        "filename": "core/java/com/android/internal/os/Zygote.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1014,
+      "author": {
+        "id": 1041495
+      },
+      "writtenOn": "2023-04-12T13:36:48Z",
+      "side": 1,
+      "message": "Unrelated to this commit: it\u0027d be nice to use getBoolean() here instead.",
+      "revId": "5ad7d3811534b9ec17274d47b7b85a90e208b51e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
