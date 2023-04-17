@@ -16,6 +16,24 @@
       "message": "Jean-Michel, can you please re-trigger the autosubmit? Is there a merge conflict or test failures? We cannot open the links :)",
       "revId": "d70ee0bae5dc9107b9b068377d809b22414f0f7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19a495d0_27f3a456",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-04-17T17:53:08Z",
+      "side": 1,
+      "message": "the problem is a merge conflict to internal master",
+      "parentUuid": "07646b24_1f6ffa0e",
+      "revId": "d70ee0bae5dc9107b9b068377d809b22414f0f7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
