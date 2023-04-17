@@ -34,6 +34,24 @@
       "parentUuid": "07646b24_1f6ffa0e",
       "revId": "d70ee0bae5dc9107b9b068377d809b22414f0f7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "704819b2_3ed0d20d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1967850
+      },
+      "writtenOn": "2023-04-17T19:48:36Z",
+      "side": 1,
+      "message": "What do you recommend doing? We can upload it with DO NOT MERGE, if the internal bug is fixed but there are no CTS tests, or abandon the stack if you already have a fix + tests internally, or maybe the the issue is present in internal master but the conflict is something else?",
+      "parentUuid": "19a495d0_27f3a456",
+      "revId": "d70ee0bae5dc9107b9b068377d809b22414f0f7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
