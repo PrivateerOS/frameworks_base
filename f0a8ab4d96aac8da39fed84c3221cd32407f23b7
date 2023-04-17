@@ -73,6 +73,23 @@
       "message": "will be good if Steven and/or Carmen take a look.",
       "revId": "f0a8ab4d96aac8da39fed84c3221cd32407f23b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91d4d010_6fb134fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1935010
+      },
+      "writtenOn": "2023-04-17T17:16:28Z",
+      "side": 1,
+      "message": "I\u0027ll take a look.  IIRC there are situations where `mBlink` would be null and calling `resumeBlink()` would not engage the cursor when an app first starts.",
+      "revId": "f0a8ab4d96aac8da39fed84c3221cd32407f23b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
