@@ -709,6 +709,9 @@ public class Editor {
         }
 
         getPositionListener().addSubscriber(mCursorAnchorInfoNotifier, true);
+        if (mBlink != null) {
+            mBlink.uncancel();
+        }
         makeBlink();
     }
 
