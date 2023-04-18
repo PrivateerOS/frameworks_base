@@ -266,7 +266,6 @@ public final class ActivityThread extends ClientTransactionHandler
         implements ActivityThreadInternal {
     /** @hide */
     public static final String TAG = "ActivityThread";
-    private static final android.graphics.Bitmap.Config THUMBNAIL_FORMAT = Bitmap.Config.RGB_565;
     static final boolean localLOGV = false;
     static final boolean DEBUG_MESSAGES = false;
     /** @hide */
@@ -368,7 +367,7 @@ public final class ActivityThread extends ClientTransactionHandler
     private final AtomicInteger mNumLaunchingActivities = new AtomicInteger();
     @GuardedBy("mAppThread")
     private int mLastProcessState = PROCESS_STATE_UNKNOWN;
-    ArrayList<WeakReference<AssistStructure>> mLastAssistStructures = new ArrayList<>();
+    final ArrayList<WeakReference<AssistStructure>> mLastAssistStructures = new ArrayList<>();
     private int mLastSessionId;
     final ArrayMap<IBinder, CreateServiceData> mServicesData = new ArrayMap<>();
     @UnsupportedAppUsage
@@ -564,7 +563,7 @@ public final class ActivityThread extends ClientTransactionHandler
         Configuration createdConfig;
         Configuration overrideConfig;
         // Used for consolidating configs before sending on to Activity.
-        private Configuration tmpConfig = new Configuration();
+        private final Configuration mTmpConfig = new Configuration();
         // Callback used for updating activity override config and camera compat control state.
         ViewRootImpl.ActivityConfigCallback activityConfigCallback;
         ActivityClientRecord nextIdle;
@@ -769,7 +768,7 @@ public final class ActivityThread extends ClientTransactionHandler
         }
     }
 
-    final class ProviderClientRecord {
+    static final class ProviderClientRecord {
         final String[] mNames;
         @UnsupportedAppUsage
         final IContentProvider mProvider;
@@ -792,18 +791,18 @@ public final class ActivityThread extends ClientTransactionHandler
                 boolean ordered, boolean sticky, IBinder token, int sendingUser) {
             super(resultCode, resultData, resultExtras, TYPE_COMPONENT, ordered, sticky,
                     token, sendingUser, intent.getFlags());
-            this.intent = intent;
+            this.mIntent = intent;
         }
 
         @UnsupportedAppUsage
-        Intent intent;
+        final Intent mIntent;
         @UnsupportedAppUsage
         ActivityInfo info;
         @UnsupportedAppUsage
         CompatibilityInfo compatInfo;
         public String toString() {
-            return "ReceiverData{intent=" + intent + " packageName=" +
-                    info.packageName + " resultCode=" + getResultCode()
+            return "ReceiverData{intent=" + mIntent + " packageName="
+                    + info.packageName + " resultCode=" + getResultCode()
                     + " resultData=" + getResultData() + " resultExtras="
                     + getResultExtras(false) + "}";
         }
@@ -2147,9 +2146,9 @@ public final class ActivityThread extends ClientTransactionHandler
                 case RECEIVER:
                     if (Trace.isTagEnabled(Trace.TRACE_TAG_ACTIVITY_MANAGER)) {
                         ReceiverData rec = (ReceiverData) msg.obj;
-                        if (rec.intent != null) {
+                        if (rec.mIntent != null) {
                             Trace.traceBegin(Trace.TRACE_TAG_ACTIVITY_MANAGER,
-                                    "broadcastReceiveComp: " + rec.intent.getAction());
+                                    "broadcastReceiveComp: " + rec.mIntent.getAction());
                         } else {
                             Trace.traceBegin(Trace.TRACE_TAG_ACTIVITY_MANAGER,
                                     "broadcastReceiveComp");
@@ -3336,11 +3335,8 @@ public final class ActivityThread extends ClientTransactionHandler
     public void registerOnActivityPausedListener(Activity activity,
             OnActivityPausedListener listener) {
         synchronized (mOnPauseListeners) {
-            ArrayList<OnActivityPausedListener> list = mOnPauseListeners.get(activity);
-            if (list == null) {
-                list = new ArrayList<OnActivityPausedListener>();
-                mOnPauseListeners.put(activity, list);
-            }
+            ArrayList<OnActivityPausedListener> list =
+                    mOnPauseListeners.computeIfAbsent(activity, k -> new ArrayList<>());
             list.add(listener);
         }
     }
@@ -4272,7 +4268,7 @@ public final class ActivityThread extends ClientTransactionHandler
         // we are back active so skip it.
         unscheduleGcIdler();
 
-        String component = data.intent.getComponent().getClassName();
+        String component = data.mIntent.getComponent().getClassName();
 
         LoadedApk packageInfo = getPackageInfoNoCheck(
                 data.info.applicationInfo, data.compatInfo);
@@ -4293,16 +4289,16 @@ public final class ActivityThread extends ClientTransactionHandler
                 context = (ContextImpl) context.createAttributionContext(attributionTag);
             }
             java.lang.ClassLoader cl = context.getClassLoader();
-            data.intent.setExtrasClassLoader(cl);
-            data.intent.prepareToEnterProcess(
-                    isProtectedComponent(data.info) || isProtectedBroadcast(data.intent),
+            data.mIntent.setExtrasClassLoader(cl);
+            data.mIntent.prepareToEnterProcess(
+                    isProtectedComponent(data.info) || isProtectedBroadcast(data.mIntent),
                     context.getAttributionSource());
             data.setExtrasClassLoader(cl);
             receiver = packageInfo.getAppFactory()
-                    .instantiateReceiver(cl, data.info.name, data.intent);
+                    .instantiateReceiver(cl, data.info.name, data.mIntent);
         } catch (Exception e) {
             if (DEBUG_BROADCAST) Slog.i(TAG,
-                    "Finishing failed broadcast to " + data.intent.getComponent());
+                    "Finishing failed broadcast to " + data.mIntent.getComponent());
             data.sendFinished(mgr);
             throw new RuntimeException(
                 "Unable to instantiate receiver " + component
@@ -4311,20 +4307,20 @@ public final class ActivityThread extends ClientTransactionHandler
 
         try {
             if (localLOGV) Slog.v(
-                TAG, "Performing receive of " + data.intent
+                TAG, "Performing receive of " + data.mIntent
                 + ": app=" + app
                 + ", appName=" + app.getPackageName()
                 + ", pkg=" + packageInfo.getPackageName()
-                + ", comp=" + data.intent.getComponent().toShortString()
+                + ", comp=" + data.mIntent.getComponent().toShortString()
                 + ", dir=" + packageInfo.getAppDir());
 
-            sCurrentBroadcastIntent.set(data.intent);
+            sCurrentBroadcastIntent.set(data.mIntent);
             receiver.setPendingResult(data);
             receiver.onReceive(context.getReceiverRestrictedContext(),
-                    data.intent);
+                    data.mIntent);
         } catch (Exception e) {
             if (DEBUG_BROADCAST) Slog.i(TAG,
-                    "Finishing failed broadcast to " + data.intent.getComponent());
+                    "Finishing failed broadcast to " + data.mIntent.getComponent());
             data.sendFinished(mgr);
             if (!mInstrumentation.onException(receiver, e)) {
                 throw new RuntimeException(
@@ -5400,7 +5396,7 @@ public final class ActivityThread extends ClientTransactionHandler
     /** Core implementation of activity destroy call. */
     void performDestroyActivity(ActivityClientRecord r, boolean finishing,
             int configChanges, boolean getNonConfigInstance, String reason) {
-        Class<? extends Activity> activityClass = null;
+        Class<? extends Activity> activityClass;
         if (localLOGV) Slog.v(TAG, "Performing finish of " + r);
         activityClass = r.activity.getClass();
         r.activity.mConfigChangeFlags |= configChanges;
@@ -5860,7 +5856,7 @@ public final class ActivityThread extends ClientTransactionHandler
     /**
      * Updates the configuration for an Activity. The ActivityClientRecord's
      * {@link ActivityClientRecord#overrideConfig} is used to compute the final Configuration for
-     * that Activity. {@link ActivityClientRecord#tmpConfig} is used as a temporary for delivering
+     * that Activity. {@link ActivityClientRecord#mTmpConfig} is used as a temporary for delivering
      * the updated Configuration.
      * @param r ActivityClientRecord representing the Activity.
      * @param newBaseConfig The new configuration to use. This may be augmented with
@@ -5870,13 +5866,13 @@ public final class ActivityThread extends ClientTransactionHandler
      */
     private Configuration performConfigurationChangedForActivity(ActivityClientRecord r,
             Configuration newBaseConfig, int displayId) {
-        r.tmpConfig.setTo(newBaseConfig);
+        r.mTmpConfig.setTo(newBaseConfig);
         if (r.overrideConfig != null) {
-            r.tmpConfig.updateFrom(r.overrideConfig);
+            r.mTmpConfig.updateFrom(r.overrideConfig);
         }
         final Configuration reportedConfig = performActivityConfigurationChanged(r.activity,
-                r.tmpConfig, r.overrideConfig, displayId);
-        freeTextLayoutCachesIfNeeded(r.activity.mCurrentConfig.diff(r.tmpConfig));
+                r.mTmpConfig, r.overrideConfig, displayId);
+        freeTextLayoutCachesIfNeeded(r.activity.mCurrentConfig.diff(r.mTmpConfig));
         return reportedConfig;
     }
 
@@ -7051,7 +7047,7 @@ public final class ActivityThread extends ClientTransactionHandler
         // Note that we cannot hold the lock while acquiring and installing the
         // provider since it might take a long time to run and it could also potentially
         // be re-entrant in the case where the provider is in the same process.
-        ContentProviderHolder holder = null;
+        ContentProviderHolder holder;
         final ProviderKey key = getGetProviderKey(auth, userId);
         try {
             synchronized (key) {
@@ -7105,11 +7101,7 @@ public final class ActivityThread extends ClientTransactionHandler
     private ProviderKey getGetProviderKey(String auth, int userId) {
         final ProviderKey key = new ProviderKey(auth, userId);
         synchronized (mGetProviderKeys) {
-            ProviderKey lock = mGetProviderKeys.get(key);
-            if (lock == null) {
-                lock = key;
-                mGetProviderKeys.put(key, lock);
-            }
+            ProviderKey lock = mGetProviderKeys.computeIfAbsent(key, k -> k);
             return lock;
         }
     }
@@ -7539,7 +7531,6 @@ public final class ActivityThread extends ClientTransactionHandler
                         Slog.v(TAG, "installProvider: lost the race, "
                                 + "using existing local provider");
                     }
-                    provider = pr.mProvider;
                 } else {
                     holder = new ContentProviderHolder(info);
                     holder.provider = provider;
@@ -7744,7 +7735,7 @@ public final class ActivityThread extends ClientTransactionHandler
             if (!DEPRECATE_DATA_COLUMNS) return;
 
             // Install interception and make sure it sticks!
-            Os def = null;
+            Os def;
             do {
                 def = Os.getDefault();
             } while (!Os.compareAndSetDefault(def, new AndroidOs(def)));
