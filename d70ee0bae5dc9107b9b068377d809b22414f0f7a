@@ -52,6 +52,24 @@
       "parentUuid": "19a495d0_27f3a456",
       "revId": "d70ee0bae5dc9107b9b068377d809b22414f0f7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b644feae_017ed73a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-04-18T09:49:08Z",
+      "side": 1,
+      "message": "We have a different internal fix with no CTS test.\n\nWe can resolve the conflict and merge this internal and then add Merged-In the commit message and then merge the CTS test",
+      "parentUuid": "704819b2_3ed0d20d",
+      "revId": "d70ee0bae5dc9107b9b068377d809b22414f0f7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
