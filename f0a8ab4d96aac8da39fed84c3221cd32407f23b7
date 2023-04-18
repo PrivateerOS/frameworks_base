@@ -90,6 +90,24 @@
       "message": "I\u0027ll take a look.  IIRC there are situations where `mBlink` would be null and calling `resumeBlink()` would not engage the cursor when an app first starts.",
       "revId": "f0a8ab4d96aac8da39fed84c3221cd32407f23b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e6439e1_41b85641",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1862610
+      },
+      "writtenOn": "2023-04-18T02:01:10Z",
+      "side": 1,
+      "message": "how about change to this:\nif (mBlink !\u003d null) {\n    mBlink.uncancel();\n}\nmakeBlink();\n\nbecause if don\u0027t do uncancel, the mCancelled would be true and the blink cannot blink.",
+      "parentUuid": "91d4d010_6fb134fa",
+      "revId": "f0a8ab4d96aac8da39fed84c3221cd32407f23b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
