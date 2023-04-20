@@ -126,6 +126,24 @@
       "parentUuid": "5e6439e1_41b85641",
       "revId": "f0a8ab4d96aac8da39fed84c3221cd32407f23b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a36e08b_e7aebe45",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1935010
+      },
+      "writtenOn": "2023-04-20T22:21:02Z",
+      "side": 1,
+      "message": "Hi Yunyi, Apologies for the delay, thank you for sending this over! I added some tests around the situation you identified as well as a fix in this topic here - https://android-review.git.corp.google.com/q/topic:%22cursor_fix%22. It uses the same logic from your change just in a different code location.  Please let me know if that resolves your issue.  Thanks!",
+      "parentUuid": "e5389832_43de6eef",
+      "revId": "f0a8ab4d96aac8da39fed84c3221cd32407f23b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
