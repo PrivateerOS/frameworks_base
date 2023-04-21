@@ -51,6 +51,41 @@
       "parentUuid": "667de68b_54e091a6",
       "revId": "ea8ceac80eea0a0411c5f54e5953c8d7ace586d7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9b1d51d_90801b50",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1991441
+      },
+      "writtenOn": "2023-04-21T06:38:54Z",
+      "side": 1,
+      "message": "Hi, Thanks for code review on my patch.I saw the test case failure happened.If it doesn\u0027t affect merge,would you hit pre-submit button? Thanks.",
+      "revId": "ea8ceac80eea0a0411c5f54e5953c8d7ace586d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98524216_7301e489",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1991441
+      },
+      "writtenOn": "2023-04-21T06:38:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "88b79173_22853ebb",
+      "revId": "ea8ceac80eea0a0411c5f54e5953c8d7ace586d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
