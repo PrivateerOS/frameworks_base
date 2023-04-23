@@ -162,6 +162,24 @@
       "parentUuid": "4a36e08b_e7aebe45",
       "revId": "f0a8ab4d96aac8da39fed84c3221cd32407f23b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c2d2f7a_90533d6c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1862610
+      },
+      "writtenOn": "2023-04-23T03:24:33Z",
+      "side": 1,
+      "message": "yes, the problem has been solved, thanks a lot. By the way, I have another question that I want your help, about computing cursor position. Because I want to make some custom feature to the cursor, I wonder what is the usage of the \"contentWidth / 2\": Editor.java line5314 \"if (touchXInView \u003c leftBound - contentWidth / 2 || touchXInView \u003e rightBound + contentWidth / 2)\". Can I remove the contentWidth / 2 in my custom phone, like this \"if (touchXInView \u003c\u003d leftBound || touchXInView \u003e\u003d rightBound)\"?",
+      "parentUuid": "feb45bd9_e7462696",
+      "revId": "f0a8ab4d96aac8da39fed84c3221cd32407f23b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
