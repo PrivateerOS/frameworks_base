@@ -6021,4 +6021,8 @@
     <!-- List of certificate to be used for font fs-verity integrity verification -->
     <string-array translatable="false" name="config_fontManagerServiceCerts">
     </string-array>
+    <!-- System Nfc stack package name -->
+    <string name="config_systemNfcStack" translatable="false">
+        com.android.nfc
+    </string>
 </resources>
