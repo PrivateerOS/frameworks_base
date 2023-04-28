@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88d24286_e44bf2fc",
+        "filename": "Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 553,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2023-04-28T14:11:33Z",
+      "side": 1,
+      "message": "I think strictly speaking this would be viewed as a regression as we are trying to move away from referencing things using paths relative to the root. That would also be impossible in Bazel. However, I don\u0027t see that you have much choice and you\u0027re not making this substantially worse.\n\nI had a look and can\u0027t see anything like `droiddoc_exported_dir` or `cc_library_headers` for aidl that would allow the directory to be exported properly. It would be worth creating a bug against the Roboleaf team as that is a hole they will need to fill.",
+      "range": {
+        "startLine": 551,
+        "startChar": 0,
+        "endLine": 553,
+        "endChar": 0
+      },
+      "revId": "75a6d08aa488e5c4cae84888186acc5052fc938e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
