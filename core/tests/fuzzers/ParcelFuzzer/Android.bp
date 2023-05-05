@@ -34,6 +34,7 @@ java_fuzz {
             "smoreland@google.com",
             "waghpawan@google.com",
         ],
+        triage_assignee: "waghpawan@google.com",
         // Adds bugs to hotlist "AIDL fuzzers bugs" on buganizer
         hotlists: ["4637097"],
     },
