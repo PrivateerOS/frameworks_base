@@ -54,15 +54,15 @@ public class OemLockService extends SystemService {
     private OemLock mOemLock;
 
     public static boolean isHalPresent() {
-        return VendorLock.getOemLockHalService() != null;
+        return VendorLock.isHalPresented();
     }
 
     /** Select the OEM lock implementation */
     private static OemLock getOemLock(Context context) {
-        final IOemLock oemLockHal = VendorLock.getOemLockHalService();
-        if (oemLockHal != null) {
-            Slog.i(TAG, "Using vendor lock via the HAL");
-            return new VendorLock(context, oemLockHal);
+        final IOemLock hidlHal = VendorLock.getOemLockHidlService();
+        if (hidlHal != null) {
+            Slog.i(TAG, "Using vendor lock via the HIDL HAL");
+            return new VendorLock(hidlHal);
         } else {
             Slog.i(TAG, "Using persistent data block based lock");
             return new PersistentDataBlockLock(context);
