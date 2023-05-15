@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77a576df_b767b1c3",
+        "filename": "core/java/android/os/image/DynamicSystemManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1566802
+      },
+      "writtenOn": "2023-05-15T04:20:19Z",
+      "side": 1,
+      "message": "nit: @RequiresPermission(android.Manifest.permission.MANAGE_DYNAMIC_SYSTEM)",
+      "range": {
+        "startLine": 292,
+        "startChar": 4,
+        "endLine": 292,
+        "endChar": 38
+      },
+      "revId": "9f20273763575c9725bffa5324da7d2060556bdf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
