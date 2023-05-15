@@ -118,6 +118,30 @@
       },
       "revId": "d898c7c024b227554eb8b15178c6abef944b04a1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05af430d_542b59b0",
+        "filename": "services/core/java/com/android/server/oemlock/OemLockService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1893074
+      },
+      "writtenOn": "2023-05-15T17:28:29Z",
+      "side": 1,
+      "message": "Andrew, agreed and re-uploaded CL, thanks for the input",
+      "parentUuid": "8b26fe7b_039acd30",
+      "range": {
+        "startLine": 65,
+        "startChar": 23,
+        "endLine": 65,
+        "endChar": 33
+      },
+      "revId": "d898c7c024b227554eb8b15178c6abef944b04a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
