@@ -50,6 +50,23 @@
       "message": "Who will press the Submit button? It doesn\u0027t exist for me.",
       "revId": "fa8c01786a8542506908b2dba3b8e110e965d0e5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "65959c96_7e469c10",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1041495
+      },
+      "writtenOn": "2023-05-16T14:31:58Z",
+      "side": 1,
+      "message": "Thanks, Mark.",
+      "revId": "fa8c01786a8542506908b2dba3b8e110e965d0e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
