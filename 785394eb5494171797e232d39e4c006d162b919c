@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e55dcc0_2bd4c151",
+        "filename": "services/core/java/com/android/server/audio/BtHelper.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-05-17T12:03:31Z",
+      "side": 0,
+      "message": "you cannot call getName with a null device",
+      "range": {
+        "startLine": 613,
+        "startChar": 31,
+        "endLine": 613,
+        "endChar": 38
+      },
+      "revId": "785394eb5494171797e232d39e4c006d162b919c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

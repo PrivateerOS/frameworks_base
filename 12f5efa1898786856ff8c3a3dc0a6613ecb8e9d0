@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3c727ad_4db801e3",
+        "filename": "services/core/java/com/android/server/audio/BtHelper.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 650,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-05-17T12:03:31Z",
+      "side": 1,
+      "message": "previousActiveDevice for clarity.\n\nhandleBtScoActiveDeviceChange() cannot be called with a null bt device",
+      "range": {
+        "startLine": 650,
+        "startChar": 12,
+        "endLine": 650,
+        "endChar": 35
+      },
+      "revId": "12f5efa1898786856ff8c3a3dc0a6613ecb8e9d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd752212_d818c7f3",
+        "filename": "services/core/java/com/android/server/audio/BtHelper.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 656,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-05-17T12:03:31Z",
+      "side": 1,
+      "message": "please fix line length",
+      "range": {
+        "startLine": 656,
+        "startChar": 100,
+        "endLine": 656,
+        "endChar": 106
+      },
+      "revId": "12f5efa1898786856ff8c3a3dc0a6613ecb8e9d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
