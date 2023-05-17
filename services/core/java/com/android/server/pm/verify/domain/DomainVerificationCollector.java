@@ -83,7 +83,7 @@ public class DomainVerificationCollector {
      *           with no other schemes</li>
      * </ul>
      * <p>
-     * On prior versions of Android, Intent.CATEGORY_BROWSABLE was not a requirement, other
+     * On prior versions of Android, Intent.CATEGORY_DEFAULT was not a requirement, other
      * schemes were allowed, and setting autoVerify to true in any intent filter would implicitly
      * pretend that all intent filters were set to autoVerify="true".
      */
