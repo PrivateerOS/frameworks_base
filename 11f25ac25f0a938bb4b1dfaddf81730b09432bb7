@@ -70,6 +70,30 @@
       },
       "revId": "11f25ac25f0a938bb4b1dfaddf81730b09432bb7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70479307_948cf325",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2187,
+      "author": {
+        "id": 1931225
+      },
+      "writtenOn": "2023-05-26T01:48:03Z",
+      "side": 1,
+      "message": "How about change \u0027bool mNotifAliasRing\u0027 to \u0027int mNotifAliadStreanType\u0027 ?,and here code become: mStreamVolumeAlias[AudioSystem.STREAM_NOTIFICATION] \u003d mNotifAliadStreanType;",
+      "parentUuid": "17918ee9_13a7f71f",
+      "range": {
+        "startLine": 2187,
+        "startChar": 0,
+        "endLine": 2187,
+        "endChar": 65
+      },
+      "revId": "11f25ac25f0a938bb4b1dfaddf81730b09432bb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
