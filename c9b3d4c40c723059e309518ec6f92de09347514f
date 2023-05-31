@@ -16,6 +16,23 @@
       "message": "Eric - this seems like a small change. Are there any concerns based on Shuilong\u0027s feedback that SPDIF is fixed volume while HDMI can be adjusted. ",
       "revId": "c9b3d4c40c723059e309518ec6f92de09347514f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0181c3b_4049e2bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1972955
+      },
+      "writtenOn": "2023-05-31T13:35:56Z",
+      "side": 1,
+      "message": "Why we can\u0027t adjust volume on SoundBar and treat SPDIF as fixed volume ?\nlike this:\nTV SPDIF (fixed volume) -\u003e SoundBar (adjust volume)",
+      "revId": "c9b3d4c40c723059e309518ec6f92de09347514f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
