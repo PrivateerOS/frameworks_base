@@ -194,6 +194,9 @@ class TaskSnapshotController {
     }
 
     void snapshotTasks(ArraySet<Task> tasks) {
+        if (shouldDisableSnapshots()) {
+            return;
+        }
         snapshotTasks(tasks, false /* allowSnapshotHome */);
     }
 
