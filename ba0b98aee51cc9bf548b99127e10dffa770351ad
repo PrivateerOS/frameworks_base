@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfc9304d_4a0ebc68",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1414465
+      },
+      "writtenOn": "2023-06-05T16:52:38Z",
+      "side": 1,
+      "message": "We don\u0027t expect to handle newer API levels on outdated AGP versions. Either update AGP or don\u0027t test on U until a finalized SDK is released.",
+      "revId": "ba0b98aee51cc9bf548b99127e10dffa770351ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
