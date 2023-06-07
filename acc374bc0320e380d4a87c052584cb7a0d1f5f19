@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f4a6870_e0aeeb02",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-06-07T14:17:30Z",
+      "side": 1,
+      "message": "Jean-Michel,\n\nI let you review this one",
+      "revId": "acc374bc0320e380d4a87c052584cb7a0d1f5f19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b5773914_e625083b",
