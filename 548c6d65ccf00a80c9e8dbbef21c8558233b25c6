@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d9ec856_5d5f0376",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2023-06-07T22:51:54Z",
+      "side": 1,
+      "message": "We have these rules duplicated in several spots that we can remove after this lands (and this unblocks R8 full mode with a few other targets).",
+      "revId": "548c6d65ccf00a80c9e8dbbef21c8558233b25c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
