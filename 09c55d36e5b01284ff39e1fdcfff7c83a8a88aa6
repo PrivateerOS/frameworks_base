@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba8ff14e_2173214d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001986
+      },
+      "writtenOn": "2023-06-15T20:26:49Z",
+      "side": 1,
+      "message": "Does it really need 60 seconds? In general tests shouldn\u0027t take more than 30 seconds. Also, 60 seconds is too close to ANR timeouts. Consider using 30 if possible.",
+      "revId": "09c55d36e5b01284ff39e1fdcfff7c83a8a88aa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
