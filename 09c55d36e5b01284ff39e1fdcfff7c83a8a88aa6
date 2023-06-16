@@ -34,6 +34,23 @@
       "parentUuid": "ba8ff14e_2173214d",
       "revId": "09c55d36e5b01284ff39e1fdcfff7c83a8a88aa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84e02969_da2884dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1952191
+      },
+      "writtenOn": "2023-06-16T00:10:37Z",
+      "side": 1,
+      "message": "For Dr No approval",
+      "revId": "09c55d36e5b01284ff39e1fdcfff7c83a8a88aa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
