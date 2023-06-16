@@ -103,9 +103,10 @@ public class MediaOutputBroadcastDialog extends MediaOutputBaseDialog {
                 return;
             }
             boolean breakBroadcastCodeRuleTextLengthLessThanMin =
-                    s.length() > 0 && s.length() < BROADCAST_CODE_MIN_LENGTH;
+                    s.length() > 0 &&
+                    s.toString().getBytes().length < BROADCAST_CODE_MIN_LENGTH;
             boolean breakBroadcastCodeRuleTextLengthMoreThanMax =
-                    s.length() > BROADCAST_CODE_MAX_LENGTH;
+                    s.toString().getBytes().length > BROADCAST_CODE_MAX_LENGTH;
             boolean breakRule = breakBroadcastCodeRuleTextLengthLessThanMin
                     || breakBroadcastCodeRuleTextLengthMoreThanMax;
 
@@ -144,7 +145,7 @@ public class MediaOutputBroadcastDialog extends MediaOutputBaseDialog {
                 return;
             }
             boolean breakBroadcastNameRuleTextLengthMoreThanMax =
-                    s.length() > BROADCAST_NAME_MAX_LENGTH;
+                    s.toString().getBytes().length > BROADCAST_NAME_MAX_LENGTH;
             boolean breakRule = breakBroadcastNameRuleTextLengthMoreThanMax || (s.length() == 0);
 
             if (breakBroadcastNameRuleTextLengthMoreThanMax) {
