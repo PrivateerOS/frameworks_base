@@ -16,6 +16,24 @@
       "message": "Does it really need 60 seconds? In general tests shouldn\u0027t take more than 30 seconds. Also, 60 seconds is too close to ANR timeouts. Consider using 30 if possible.",
       "revId": "09c55d36e5b01284ff39e1fdcfff7c83a8a88aa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8eec33e8_618f0f03",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1952191
+      },
+      "writtenOn": "2023-06-16T00:09:50Z",
+      "side": 1,
+      "message": "Ack. There was already some discussion about this timeout here: ag/21305974.",
+      "parentUuid": "ba8ff14e_2173214d",
+      "revId": "09c55d36e5b01284ff39e1fdcfff7c83a8a88aa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
