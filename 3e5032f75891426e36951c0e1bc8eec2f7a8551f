@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2bc53fea_7315ed0e",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2187,
+      "author": {
+        "id": 1931225
+      },
+      "writtenOn": "2023-06-20T11:40:13Z",
+      "side": 1,
+      "message": "Hi Jean-Michl, how about this new patch set?",
+      "range": {
+        "startLine": 2187,
+        "startChar": 16,
+        "endLine": 2187,
+        "endChar": 38
+      },
+      "revId": "3e5032f75891426e36951c0e1bc8eec2f7a8551f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
