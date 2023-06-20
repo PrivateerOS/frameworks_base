@@ -1549,7 +1549,7 @@ class WindowState extends WindowContainer<WindowState> implements WindowManagerP
                             this, winAnimator.mSurfaceController);
                 }
                 winAnimator.mDrawState = DRAW_PENDING;
-                if (mActivityRecord != null) {
+                if (mActivityRecord != null && !mIsChildWindow) {
                     mActivityRecord.clearAllDrawn();
                 }
             }
