@@ -1085,11 +1085,13 @@ class WindowMagnificationController implements View.OnTouchListener, SurfaceHold
     }
 
     private void animateBounceEffect() {
-        final ObjectAnimator scaleAnimator = ObjectAnimator.ofPropertyValuesHolder(mMirrorView,
-                PropertyValuesHolder.ofFloat(View.SCALE_X, 1, mBounceEffectAnimationScale, 1),
-                PropertyValuesHolder.ofFloat(View.SCALE_Y, 1, mBounceEffectAnimationScale, 1));
-        scaleAnimator.setDuration(mBounceEffectDuration);
-        scaleAnimator.start();
+        if (mMirrorView != null) {
+            final ObjectAnimator scaleAnimator = ObjectAnimator.ofPropertyValuesHolder(mMirrorView,
+                    PropertyValuesHolder.ofFloat(View.SCALE_X, 1, mBounceEffectAnimationScale, 1),
+                    PropertyValuesHolder.ofFloat(View.SCALE_Y, 1, mBounceEffectAnimationScale, 1));
+            scaleAnimator.setDuration(mBounceEffectDuration);
+            scaleAnimator.start();
+        }
     }
 
     public void dump(PrintWriter pw) {

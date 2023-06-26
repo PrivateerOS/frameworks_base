@@ -152,6 +152,13 @@ class MagnificationGesturesObserver implements GesturesObserver.Listener {
         clear();
     }
 
+    public void notifyDetectionCancelIfNeed() {
+        if (mDelayedEventQueue != null) {
+            Slog.d(LOG_TAG, "notifyDetectionCancelIfNeed: " + mDelayedEventQueue);
+            notifyDetectionCancel();
+        }
+    }
+
     /**
      * Resets all state to default.
      */

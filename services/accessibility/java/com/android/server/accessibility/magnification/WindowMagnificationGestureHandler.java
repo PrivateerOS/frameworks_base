@@ -529,6 +529,13 @@ public class WindowMagnificationGestureHandler extends MagnificationGestureHandl
             }
             transitionTo(mDelegatingState);
         }
+
+        @Override
+        public void onExit() {
+            if (shouldStopDetection(null)) {
+                mGesturesObserver.notifyDetectionCancelIfNeed();
+            }
+        }
     }
 
     @Override
