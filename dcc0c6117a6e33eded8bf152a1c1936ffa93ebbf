@@ -16,6 +16,23 @@
       "message": "Hi, please review this change.",
       "revId": "dcc0c6117a6e33eded8bf152a1c1936ffa93ebbf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99cb6f97_dadecb44",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1961015
+      },
+      "writtenOn": "2023-06-27T16:41:52Z",
+      "side": 1,
+      "message": "Sorry I don\u0027t have knowledge in this part of code. Please reach out to reviewer that recently edited this code. Thanks!",
+      "revId": "dcc0c6117a6e33eded8bf152a1c1936ffa93ebbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
