@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0908e93a_1264fb24",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2023-07-05T20:23:37Z",
+      "side": 1,
+      "message": "Does this has to be a PackageManager FEATURE flag? PackageManager FEATURE flags are used to inform whether an app can be installed or function properly based on device capabilities. There were some misuses before but the latest API guideline is to prevent the abusing of PackageManager FEATURE flags.",
+      "revId": "5f602366381fd4d37182860c42517b1e3077476b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
