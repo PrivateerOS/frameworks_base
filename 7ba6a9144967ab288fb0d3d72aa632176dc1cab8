@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a37ae6df_ec926f57",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2023-07-06T15:09:08Z",
+      "side": 1,
+      "message": "Hey Chavi, do you think adding gesture monitors to the overlay is the right call here?",
+      "revId": "7ba6a9144967ab288fb0d3d72aa632176dc1cab8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
