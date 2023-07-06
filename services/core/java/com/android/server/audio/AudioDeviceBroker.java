@@ -122,6 +122,8 @@ import java.util.concurrent.atomic.AtomicBoolean;
     // lock always taken when accessing AudioService.mSetModeDeathHandlers
     // TODO do not "share" the lock between AudioService and BtHelpr, see b/123769055
     /*package*/ final Object mSetModeLock = new Object();
+    // lock always taken when accessing mModeOwnerPid
+    final Object mSetModeOwnerLock = new Object();
 
     /** AudioModeInfo contains information on current audio mode owner
      * communicated by AudioService */
@@ -225,7 +227,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
     // All post* methods are asynchronous
 
     /*package*/ void onSystemReady() {
-        synchronized (mSetModeLock) {
+        synchronized (mSetModeOwnerLock) {
             synchronized (mDeviceStateLock) {
                 mAudioModeOwner = mAudioService.getAudioModeOwner();
                 mBtHelper.onSystemReady();
@@ -260,7 +262,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
      * @param intent
      */
     /*package*/ void receiveBtEvent(@NonNull Intent intent) {
-        synchronized (mSetModeLock) {
+        synchronized (mSetModeOwnerLock) {
             synchronized (mDeviceStateLock) {
                 mBtHelper.receiveBtEvent(intent);
             }
@@ -292,7 +294,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
             Log.v(TAG, "setSpeakerphoneOn, on: " + on + " pid: " + pid);
         }
 
-        synchronized (mSetModeLock) {
+        synchronized (mSetModeOwnerLock) {
             synchronized (mDeviceStateLock) {
                 AudioDeviceAttributes device = null;
                 if (on) {
@@ -323,7 +325,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
             Log.v(TAG, "setCommunicationDevice, device: " + device + ", pid: " + pid);
         }
 
-        synchronized (mSetModeLock) {
+        synchronized (mSetModeOwnerLock) {
             synchronized (mDeviceStateLock) {
                 AudioDeviceAttributes deviceAttr = null;
                 if (device != null) {
@@ -894,7 +896,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
             Log.v(TAG, "startBluetoothScoForClient_Sync, pid: " + pid);
         }
 
-        synchronized (mSetModeLock) {
+        synchronized (mSetModeOwnerLock) {
             synchronized (mDeviceStateLock) {
                 AudioDeviceAttributes device =
                         new AudioDeviceAttributes(AudioSystem.DEVICE_OUT_BLUETOOTH_SCO, "");
@@ -912,7 +914,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
             Log.v(TAG, "stopBluetoothScoForClient_Sync, pid: " + pid);
         }
 
-        synchronized (mSetModeLock) {
+        synchronized (mSetModeOwnerLock) {
             synchronized (mDeviceStateLock) {
                 CommunicationRouteClient client = getCommunicationRouteClientForPid(pid);
                 if (client == null || !client.requestsBluetoothSco()) {
@@ -1365,7 +1367,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
         public void handleMessage(Message msg) {
             switch (msg.what) {
                 case MSG_RESTORE_DEVICES:
-                    synchronized (mSetModeLock) {
+                    synchronized (mSetModeOwnerLock) {
                         synchronized (mDeviceStateLock) {
                             initRoutingStrategyIds();
                             updateActiveCommunicationDevice();
@@ -1398,7 +1400,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
                     }
                     break;
                 case MSG_L_SET_BT_ACTIVE_DEVICE:
-                    synchronized (mSetModeLock) {
+                    synchronized (mSetModeOwnerLock) {
                         synchronized (mDeviceStateLock) {
                             BtDeviceInfo btInfo = (BtDeviceInfo) msg.obj;
                             mDeviceInventory.onSetBtActiveDevice(btInfo,
@@ -1414,7 +1416,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
                     }
                     break;
                 case MSG_BT_HEADSET_CNCT_FAILED:
-                    synchronized (mSetModeLock) {
+                    synchronized (mSetModeOwnerLock) {
                         synchronized (mDeviceStateLock) {
                             mBtHelper.resetBluetoothSco();
                         }
@@ -1463,7 +1465,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
                     }
                     break;
                 case MSG_I_SET_MODE_OWNER:
-                    synchronized (mSetModeLock) {
+                    synchronized (mSetModeOwnerLock) {
                         synchronized (mDeviceStateLock) {
                             mAudioModeOwner = (AudioModeInfo) msg.obj;
                             if (mAudioModeOwner.mMode != AudioSystem.MODE_RINGTONE) {
@@ -1474,7 +1476,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
                     break;
 
                 case MSG_L_SET_COMMUNICATION_ROUTE_FOR_CLIENT:
-                    synchronized (mSetModeLock) {
+                    synchronized (mSetModeOwnerLock) {
                         synchronized (mDeviceStateLock) {
                             CommunicationClientInfo info = (CommunicationClientInfo) msg.obj;
                             setCommunicationRouteForClient(info.mCb, info.mPid, info.mDevice,
@@ -1484,7 +1486,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
                     break;
 
                 case MSG_L_UPDATE_COMMUNICATION_ROUTE_CLIENT:
-                    synchronized (mSetModeLock) {
+                    synchronized (mSetModeOwnerLock) {
                         synchronized (mDeviceStateLock) {
                             onUpdateCommunicationRouteClient((String) msg.obj);
                         }
@@ -1492,7 +1494,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
                     break;
 
                 case MSG_L_UPDATE_COMMUNICATION_ROUTE:
-                    synchronized (mSetModeLock) {
+                    synchronized (mSetModeOwnerLock) {
                         synchronized (mDeviceStateLock) {
                             onUpdateCommunicationRoute((String) msg.obj);
                         }
@@ -1500,7 +1502,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
                     break;
 
                 case MSG_L_COMMUNICATION_ROUTE_CLIENT_DIED:
-                    synchronized (mSetModeLock) {
+                    synchronized (mSetModeOwnerLock) {
                         synchronized (mDeviceStateLock) {
                             onCommunicationRouteClientDied((CommunicationRouteClient) msg.obj);
                         }
@@ -1508,7 +1510,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
                     break;
 
                 case MSG_I_SCO_AUDIO_STATE_CHANGED:
-                    synchronized (mSetModeLock) {
+                    synchronized (mSetModeOwnerLock) {
                         synchronized (mDeviceStateLock) {
                             mBtHelper.onScoAudioStateChanged(msg.arg1);
                         }
@@ -1527,7 +1529,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
                             mDeviceInventory.onBtProfileDisconnected(msg.arg1);
                         }
                     } else {
-                        synchronized (mSetModeLock) {
+                        synchronized (mSetModeOwnerLock) {
                             synchronized (mDeviceStateLock) {
                                 mBtHelper.disconnectHeadset();
                             }
@@ -1540,7 +1542,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
                             mBtHelper.onBtProfileConnected(msg.arg1, (BluetoothProfile) msg.obj);
                         }
                     } else {
-                        synchronized (mSetModeLock) {
+                        synchronized (mSetModeOwnerLock) {
                             synchronized (mDeviceStateLock) {
                                 mBtHelper.onHeadsetProfileConnected((BluetoothHeadset) msg.obj);
                             }
@@ -1893,7 +1895,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
         }
     }
 
-    // @GuardedBy("mSetModeLock")
+    // @GuardedBy("mSetModeOwnerLock")
     @GuardedBy("mDeviceStateLock")
     private void onCommunicationRouteClientDied(CommunicationRouteClient client) {
         if (client == null) {
@@ -1993,7 +1995,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
         }
     }
 
-    // @GuardedBy("mSetModeLock")
+    // @GuardedBy("mSetModeOwnerLock")
     @GuardedBy("mDeviceStateLock")
     private void onUpdatePhoneStrategyDevice(AudioDeviceAttributes device) {
         boolean wasSpeakerphoneActive = isSpeakerphoneActive();
