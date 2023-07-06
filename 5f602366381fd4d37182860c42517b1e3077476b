@@ -34,6 +34,24 @@
       "parentUuid": "0908e93a_1264fb24",
       "revId": "5f602366381fd4d37182860c42517b1e3077476b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "160c5f03_473c8d48",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2023-07-06T18:14:30Z",
+      "side": 1,
+      "message": "Thanks for the context. The proposed change looks good to me.",
+      "parentUuid": "124fd551_7abfa507",
+      "revId": "5f602366381fd4d37182860c42517b1e3077476b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
