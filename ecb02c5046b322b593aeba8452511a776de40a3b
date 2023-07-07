@@ -16,6 +16,24 @@
       "message": "Thank you! Can you please add a list of steps to reproduce the crash in the commit message? I would like to try this for myself.",
       "revId": "ecb02c5046b322b593aeba8452511a776de40a3b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "426a255d_af6eed9d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1135528
+      },
+      "writtenOn": "2023-07-07T22:13:52Z",
+      "side": 1,
+      "message": "Ooops, marking unresolved.",
+      "parentUuid": "c1d3f3fc_1c03bf7e",
+      "revId": "ecb02c5046b322b593aeba8452511a776de40a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
