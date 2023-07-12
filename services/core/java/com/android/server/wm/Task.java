@@ -4869,8 +4869,8 @@ class Task extends TaskFragment {
     // TODO: Should be re-worked based on the fact that each task as a root task in most cases.
     void ensureActivitiesVisible(@Nullable ActivityRecord starting, int configChanges,
             boolean preserveWindows, boolean notifyClients) {
-        mTaskSupervisor.beginActivityVisibilityUpdate();
         try {
+            mTaskSupervisor.beginActivityVisibilityUpdate();
             forAllLeafTasks(task -> {
                 task.updateActivityVisibilities(starting, configChanges, preserveWindows,
                         notifyClients);

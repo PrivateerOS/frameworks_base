@@ -1794,8 +1794,8 @@ final class TaskDisplayArea extends DisplayArea<WindowContainer> {
 
     void ensureActivitiesVisible(ActivityRecord starting, int configChanges,
             boolean preserveWindows, boolean notifyClients) {
-        mAtmService.mTaskSupervisor.beginActivityVisibilityUpdate();
         try {
+            mAtmService.mTaskSupervisor.beginActivityVisibilityUpdate();
             forAllRootTasks(rootTask -> {
                 rootTask.ensureActivitiesVisible(starting, configChanges, preserveWindows,
                         notifyClients);

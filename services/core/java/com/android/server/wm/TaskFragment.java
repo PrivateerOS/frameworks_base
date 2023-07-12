@@ -1160,8 +1160,8 @@ class TaskFragment extends WindowContainer<WindowContainer> {
 
     final void updateActivityVisibilities(@Nullable ActivityRecord starting, int configChanges,
             boolean preserveWindows, boolean notifyClients) {
-        mTaskSupervisor.beginActivityVisibilityUpdate();
         try {
+            mTaskSupervisor.beginActivityVisibilityUpdate();
             mEnsureActivitiesVisibleHelper.process(
                     starting, configChanges, preserveWindows, notifyClients);
         } finally {

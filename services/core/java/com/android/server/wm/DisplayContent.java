@@ -6303,8 +6303,8 @@ class DisplayContent extends RootDisplayArea implements WindowManagerPolicy.Disp
             return;
         }
         mInEnsureActivitiesVisible = true;
-        mAtmService.mTaskSupervisor.beginActivityVisibilityUpdate();
         try {
+            mAtmService.mTaskSupervisor.beginActivityVisibilityUpdate();
             forAllRootTasks(rootTask -> {
                 rootTask.ensureActivitiesVisible(starting, configChanges, preserveWindows,
                         notifyClients);

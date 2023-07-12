@@ -2325,10 +2325,10 @@ public class ActivityTaskSupervisor implements RecentTasks.Callbacks {
 
     /** Starts a batch of visibility updates. */
     void beginActivityVisibilityUpdate() {
-        if (mVisibilityTransactionDepth == 0) {
+        mVisibilityTransactionDepth++;
+        if (mVisibilityTransactionDepth == 1) {
             getKeyguardController().updateVisibility();
         }
-        mVisibilityTransactionDepth++;
     }
 
     /** Ends a batch of visibility updates. */
