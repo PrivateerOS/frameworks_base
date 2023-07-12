@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "53405846_85ea54b1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040443
+      },
+      "writtenOn": "2023-07-12T14:25:01Z",
+      "side": 1,
+      "message": "Removing unused code always LGTM. Thanks so much.",
+      "revId": "52a667208f0dad43888b53123de9ec5e8f06729c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
