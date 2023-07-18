@@ -331,6 +331,7 @@ public final class JobServiceContext implements ServiceConnection {
                 if (DEBUG) {
                     Slog.d(TAG, job.getServiceComponent().getShortClassName() + " unavailable.");
                 }
+		mContext.unbindService(JobServiceContext.this);
                 mRunningJob = null;
                 mRunningJobWorkType = WORK_TYPE_NONE;
                 mRunningCallback = null;
@@ -1045,7 +1046,7 @@ public final class JobServiceContext implements ServiceConnection {
             mWakeLock.release();
         }
         final int workType = mRunningJobWorkType;
-        mContext.unbindService(JobServiceContext.this);
+	mContext.unbindService(JobServiceContext.this);
         mWakeLock = null;
         mRunningJob = null;
         mRunningJobWorkType = WORK_TYPE_NONE;
