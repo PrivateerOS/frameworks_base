@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8f6532b_334e6df9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1836235
+      },
+      "writtenOn": "2023-07-18T12:01:53Z",
+      "side": 1,
+      "message": "nit: it would be nice to distinguish between spec and impl: \n\"Even though the KeyMint v1+ spec supports the MGF_DIGEST tag, some implementations (notably the reference implementation in v1 / v2) had bugs where the tag was not correctly included in the key characteristics.\"",
+      "range": {
+        "startLine": 13,
+        "startChar": 52,
+        "endLine": 13,
+        "endChar": 55
+      },
+      "revId": "eed83858fb4cc41d236fbb1de9f72a49c7216580",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
