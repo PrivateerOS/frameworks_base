@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "394cf235_7f541b4d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1826738
+      },
+      "writtenOn": "2023-07-18T10:25:43Z",
+      "side": 1,
+      "message": "Could we delete the OWNERS files in print/pdf and printservice/recommendation?",
+      "revId": "2e6a57639220372ff7665de12c6321fcf23b81ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
