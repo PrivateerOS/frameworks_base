@@ -22,6 +22,30 @@
       },
       "revId": "eed83858fb4cc41d236fbb1de9f72a49c7216580",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b75598f1_b0017a21",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2023-07-18T15:43:13Z",
+      "side": 1,
+      "message": "Ack: Will address in a follow-up CL.",
+      "parentUuid": "c8f6532b_334e6df9",
+      "range": {
+        "startLine": 13,
+        "startChar": 52,
+        "endLine": 13,
+        "endChar": 55
+      },
+      "revId": "eed83858fb4cc41d236fbb1de9f72a49c7216580",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
