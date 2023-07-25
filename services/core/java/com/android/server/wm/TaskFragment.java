@@ -1096,8 +1096,7 @@ class TaskFragment extends WindowContainer<WindowContainer> {
                     continue;
                 }
                 return TASK_FRAGMENT_VISIBILITY_INVISIBLE;
-            } else if (otherWindowingMode == WINDOWING_MODE_MULTI_WINDOW
-                    && other.matchParentBounds()) {
+            } else if (other.inMultiWindowMode() && other.matchParentBounds()) {
                 if (isTranslucent(other, starting)) {
                     // Can be visible behind a translucent TaskFragment.
                     gotTranslucentFullscreen = true;
