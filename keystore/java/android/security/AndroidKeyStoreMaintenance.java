@@ -161,6 +161,17 @@ public class AndroidKeyStoreMaintenance {
     }
 
     /**
+     * Informs Keystore 2.0 that we are running CTS test.
+     */
+    public static void useTestKeymint() {
+        try {
+            getService().useCtsTestKeymintForSecurityLevel(true);
+        } catch (Exception e) {
+            Log.e(TAG, "Error while initializing testcase.", e);
+        }
+    }
+
+    /**
      * Migrates a key given by the source descriptor to the location designated by the destination
      * descriptor.
      *

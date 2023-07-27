@@ -140,6 +140,13 @@ public class KeyStore {
     }
 
     /**
+     * Notify keystore that this is a CTS test.
+     */
+    public void useTestKeymint(boolean useTestKeymint) {
+        AndroidKeyStoreMaintenance.useTestKeymint(useTestKeymint);
+    }
+
+    /**
      * Returns a {@link KeyStoreException} corresponding to the provided keystore/keymaster error
      * code.
      */
