@@ -52,6 +52,29 @@
       "parentUuid": "426a255d_af6eed9d",
       "revId": "ecb02c5046b322b593aeba8452511a776de40a3b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "053e3b49_3aef30c7",
+        "filename": "services/accessibility/java/com/android/server/accessibility/magnification/MagnificationGesturesObserver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1472174
+      },
+      "writtenOn": "2023-08-02T12:10:54Z",
+      "side": 1,
+      "message": "Maybe just use clear(), but invoking clear() is very critical(), so I feel adding a method like destroy() to indicate that this is invoked when we don\u0027t need to detect gesture anymore.",
+      "range": {
+        "startLine": 155,
+        "startChar": 4,
+        "endLine": 155,
+        "endChar": 43
+      },
+      "revId": "ecb02c5046b322b593aeba8452511a776de40a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
