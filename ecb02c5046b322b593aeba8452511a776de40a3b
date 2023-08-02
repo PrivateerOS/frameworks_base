@@ -34,6 +34,24 @@
       "parentUuid": "c1d3f3fc_1c03bf7e",
       "revId": "ecb02c5046b322b593aeba8452511a776de40a3b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f3198c9_d4ad90f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2002490
+      },
+      "writtenOn": "2023-08-02T01:19:43Z",
+      "side": 1,
+      "message": "1. Open Settings \u003e Accessibility \u003e Magnification.\n2. Click \"Magnification type\", select \"Magnify part of screen\", and save.\n3. Turn on the \"Magnification shortcut\", and \"got it\".\n4. Click the red button with a magnifier icon, an enlarged window will be displayed in the middle of the screen.\n5. Turn off the \"Magnification shortcut\", immediately click the button in the bottom right corner of the enlarged window.\n\nRepeat step 3 ~ 5.\nThis will cause SystemUI crash or system_server crash.",
+      "parentUuid": "426a255d_af6eed9d",
+      "revId": "ecb02c5046b322b593aeba8452511a776de40a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
