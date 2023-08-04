@@ -102,6 +102,14 @@ final class WiredAccessoryManager implements WiredAccessoryCallbacks {
 
         mExtconObserver = new WiredAccessoryExtconObserver();
         mObserver = new WiredAccessoryObserver();
+
+        if (mUseDevInputEventForAudioJack) {
+            if (mInputManager.getSwitchState(-1, InputDevice.SOURCE_ANY, SW_HEADPHONE_INSERT)
+                    == 1) {
+                mAudioManager.setWiredDeviceConnectionState(
+                        AudioManager.DEVICE_OUT_WIRED_HEADPHONE, 1, "", "");
+            }
+        }
     }
 
     private void onSystemReady() {
