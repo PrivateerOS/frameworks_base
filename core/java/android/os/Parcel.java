@@ -1296,8 +1296,8 @@ public final class Parcel {
      * growing dataCapacity() if needed.  The Map keys must be String objects.
      */
     /* package */ void writeArrayMapInternal(@Nullable ArrayMap<String, Object> val) {
-        if (val == null) {
-            writeInt(-1);
+        if (val == null || val.size() <= 0) {
+            writeInt(0);
             return;
         }
         // Keep the format of this Parcel in sync with writeToParcelInner() in
