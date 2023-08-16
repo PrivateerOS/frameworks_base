@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5f8ba4f_583fb31c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2023-08-16T20:04:17Z",
+      "side": 1,
+      "message": "I\u0027ll fix it internally and cherry-pick to aosp",
+      "revId": "6a5e3c2d187fd2ea3557e039652a6c6a2b9444cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
