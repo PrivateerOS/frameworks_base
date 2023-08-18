@@ -126,7 +126,7 @@ public class CrossProfileAppsServiceImplRoboTest {
         mockCrossProfileAppInstalledAndEnabledOnEachProfile();
         mockCrossProfileAppRequestsInteractAcrossProfiles();
         mockCrossProfileAppRegistersBroadcastReceiver();
-        mockCrossProfileAppWhitelisted();
+        mockCrossProfileAppAllowlisted();
     }
 
     private void initializeInstalledApplicationsMock() {
@@ -200,7 +200,7 @@ public class CrossProfileAppsServiceImplRoboTest {
         return resolveInfo;
     }
 
-    private void mockCrossProfileAppWhitelisted() {
+    private void mockCrossProfileAppAllowlisted() {
         when(mDevicePolicyManagerInternal.getAllCrossProfilePackages())
                 .thenReturn(Lists.newArrayList(CROSS_PROFILE_APP_PACKAGE_NAME));
     }
@@ -381,7 +381,7 @@ public class CrossProfileAppsServiceImplRoboTest {
 
     @Test
     public void setInteractAcrossProfilesAppOp_toAllowed_whenNotAbleToRequest_doesNotSet() {
-        mockCrossProfileAppNotWhitelisted();
+        mockCrossProfileAppNotAllowlisted();
         mCrossProfileAppsServiceImpl.setInteractAcrossProfilesAppOp(
                 CROSS_PROFILE_APP_PACKAGE_NAME, MODE_ALLOWED);
         assertThat(getCrossProfileAppOp()).isNotEqualTo(MODE_ALLOWED);
@@ -389,7 +389,7 @@ public class CrossProfileAppsServiceImplRoboTest {
 
     @Test
     public void setInteractAcrossProfilesAppOp_toAllowed_whenNotAbleToRequest_doesNotSendBroadcast() {
-        mockCrossProfileAppNotWhitelisted();
+        mockCrossProfileAppNotAllowlisted();
         mCrossProfileAppsServiceImpl.setInteractAcrossProfilesAppOp(
                 CROSS_PROFILE_APP_PACKAGE_NAME, MODE_ALLOWED);
         assertThat(receivedCanInteractAcrossProfilesChangedBroadcast()).isFalse();
@@ -494,7 +494,7 @@ public class CrossProfileAppsServiceImplRoboTest {
 
     @Test
     public void canConfigureInteractAcrossProfiles_packageNotWhitelisted_returnsFalse() {
-        mockCrossProfileAppNotWhitelisted();
+        mockCrossProfileAppNotAllowlisted();
         assertThat(mCrossProfileAppsServiceImpl
                 .canConfigureInteractAcrossProfiles(CROSS_PROFILE_APP_PACKAGE_NAME))
                 .isFalse();
@@ -526,7 +526,7 @@ public class CrossProfileAppsServiceImplRoboTest {
 
     @Test
     public void canUserAttemptToConfigureInteractAcrossProfiles_packageNotWhitelisted_returnsTrue() {
-        mockCrossProfileAppNotWhitelisted();
+        mockCrossProfileAppNotAllowlisted();
         assertThat(mCrossProfileAppsServiceImpl
                 .canUserAttemptToConfigureInteractAcrossProfiles(CROSS_PROFILE_APP_PACKAGE_NAME))
                 .isTrue();
@@ -534,7 +534,7 @@ public class CrossProfileAppsServiceImplRoboTest {
 
     @Test
     public void canUserAttemptToConfigureInteractAcrossProfiles_platformSignedAppWithAutomaticPermission_returnsFalse() {
-        mockCrossProfileAppNotWhitelistedByOem();
+        mockCrossProfileAppNotAllowlistedByOem();
         shadowOf(mContext).grantPermissions(
                 Process.myPid(),
                 PERSONAL_PROFILE_UID,
@@ -649,12 +649,12 @@ public class CrossProfileAppsServiceImplRoboTest {
                 .thenReturn(androidPackage);
     }
 
-    private void mockCrossProfileAppNotWhitelisted() {
+    private void mockCrossProfileAppNotAllowlisted() {
         when(mDevicePolicyManagerInternal.getAllCrossProfilePackages())
                 .thenReturn(new ArrayList<>());
     }
 
-    private void mockCrossProfileAppNotWhitelistedByOem() {
+    private void mockCrossProfileAppNotAllowlistedByOem() {
         when(mDevicePolicyManagerInternal.getDefaultCrossProfilePackages())
                 .thenReturn(new ArrayList<>());
     }
