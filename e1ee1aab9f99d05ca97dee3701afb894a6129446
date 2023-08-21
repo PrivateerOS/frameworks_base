@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a1d437f8_9d039d86",
+        "filename": "core/java/android/hardware/camera2/params/StreamConfigurationMap.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2023-08-21T18:26:38Z",
+      "side": 0,
+      "message": "unless RS is going to be fully disabled in parallel with this (so it\u0027ll be impossible to actually create an Allocation instance) I\u0027d leave the code in for now.",
+      "revId": "e1ee1aab9f99d05ca97dee3701afb894a6129446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "eb7ddf7c_a2c9996d",
         "filename": "core/java/android/hardware/camera2/params/StreamConfigurationMap.java",
         "patchSetId": 1
