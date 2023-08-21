@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4bfe7c91_1c2635bc",
+        "filename": "core/java/android/hardware/camera2/params/StreamConfigurationMap.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1998815
+      },
+      "writtenOn": "2023-08-21T19:17:42Z",
+      "side": 0,
+      "message": "Keeping it around until full removal makes sense, what do you think about keeping the documentation update removing the reference RenderScript being recommended?",
+      "parentUuid": "a1d437f8_9d039d86",
+      "revId": "e1ee1aab9f99d05ca97dee3701afb894a6129446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "eb7ddf7c_a2c9996d",
         "filename": "core/java/android/hardware/camera2/params/StreamConfigurationMap.java",
         "patchSetId": 1
