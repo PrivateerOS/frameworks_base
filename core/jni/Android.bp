@@ -40,6 +40,7 @@ cc_library_shared {
 
     srcs: [
         "android_animation_PropertyValuesHolder.cpp",
+        "android_hardware_display_DisplayViewport.cpp",
         "android_os_SystemClock.cpp",
         "android_os_SystemProperties.cpp",
         "android_os_Trace.cpp",
@@ -49,6 +50,13 @@ cc_library_shared {
         "android_util_StringBlock.cpp",
         "android_util_XmlBlock.cpp",
         "android_util_jar_StrictJarFile.cpp",
+        "android_view_KeyCharacterMap.cpp",
+        "android_view_KeyEvent.cpp",
+        "android_view_MotionEvent.cpp",
+        "android_view_Surface.cpp",
+        "android_view_VelocityTracker.cpp",
+        "android_view_VerifiedKeyEvent.cpp",
+        "android_view_VerifiedMotionEvent.cpp",
         "com_android_internal_util_VirtualRefBasePtr.cpp",
         ":deviceproductinfoconstants_aidl",
     ],
@@ -317,9 +325,18 @@ cc_library_shared {
             cflags: [
                 "-Wno-unused-const-variable",
                 "-Wno-unused-function",
+                "-DLOG_ALWAYS_FATAL_IF(cond, ...)=if(cond) LOG_ALWAYS_FATAL(...)",
+                "-DLOG_ALWAYS_FATAL(...)=__android_log_call_aborter(\"Fatal Error\")",
+                // Use all declarations in native_window.h in Layoutlib
+                "-D__INTRODUCED_IN(n)=",
+                "-D__ANDROID_API__=10000",
+                "-D__HOST_JVM__",
             ],
             srcs: [
                 "LayoutlibLoader.cpp",
+                "layoutlib/libcore_util_NativeAllocationRegistry_Delegate.cpp",
+                // Utilized to get rendered result pixels
+                ":libmedia_host_common",  // RM from LL, what is this??
             ],
             include_dirs: [
                 "external/vulkan-headers/include",
@@ -365,6 +382,8 @@ cc_library_shared {
                 "android_util_Binder.cpp",
 
                 "android_util_FileObserver.cpp",
+                "android_view_SurfaceControl.cpp",
+                "android_view_SurfaceSession.cpp",
             ],
             static_libs: [
                 "libinput",
