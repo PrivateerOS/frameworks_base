@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7820b7cb_90065e37",
+        "filename": "core/java/android/hardware/camera2/params/StreamConfigurationMap.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1998815
+      },
+      "writtenOn": "2023-08-21T19:26:27Z",
+      "side": 0,
+      "message": "Great, updated per your suggestions!",
+      "parentUuid": "a9a6966f_9b46945b",
+      "revId": "e1ee1aab9f99d05ca97dee3701afb894a6129446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "eb7ddf7c_a2c9996d",
