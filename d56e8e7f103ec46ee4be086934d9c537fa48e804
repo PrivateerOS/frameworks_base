@@ -34,6 +34,23 @@
       "parentUuid": "70963074_697d1a56",
       "revId": "d56e8e7f103ec46ee4be086934d9c537fa48e804",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2afb6432_9f9d2455",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2023-08-21T19:14:28Z",
+      "side": 1,
+      "message": "Yeah, these were never actually made functional, so are fine to remove.",
+      "revId": "d56e8e7f103ec46ee4be086934d9c537fa48e804",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
