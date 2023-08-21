@@ -16,6 +16,24 @@
       "message": "I think we can definitely start deprecating this functionality and mention in the docs that after some API level this is no longer going to work. So essentially not remove entirely but API gate for apps with some lower API level in order not to break all of them.",
       "revId": "d56e8e7f103ec46ee4be086934d9c537fa48e804",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fda7039d_d6471e96",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1998815
+      },
+      "writtenOn": "2023-08-21T19:12:04Z",
+      "side": 1,
+      "message": "These are annotated w/ `@hide` and have no code references, seems like they should be okay to remove? All `RenderScript` usage was deprecated in `R`, so they have been effectively deprecated for several releases.",
+      "parentUuid": "70963074_697d1a56",
+      "revId": "d56e8e7f103ec46ee4be086934d9c537fa48e804",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
