@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75c86954_3d9069cc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1990625
+      },
+      "writtenOn": "2023-08-22T10:07:26Z",
+      "side": 1,
+      "message": "OK but like we can\u0027t change the public API so we\u0027ll end up in an inconsistent state where the internal stuff uses allow and public facing stuff uses white and it will just make things confusing?\n\nAre we planning on deprecating non-inclusive APIs and replacing them with the proper terms as well?",
+      "revId": "321b09f9061ddca0e252ab900ae585f76b1f0bf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
