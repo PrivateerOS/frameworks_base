@@ -93,6 +93,30 @@
       },
       "revId": "e1ee1aab9f99d05ca97dee3701afb894a6129446",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec190712_43d8cc30",
+        "filename": "core/java/android/hardware/camera2/params/StreamConfigurationMap.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1998815
+      },
+      "writtenOn": "2023-08-22T19:49:54Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "eb7ddf7c_a2c9996d",
+      "range": {
+        "startLine": 502,
+        "startChar": 0,
+        "endLine": 503,
+        "endChar": 24
+      },
+      "revId": "e1ee1aab9f99d05ca97dee3701afb894a6129446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
