@@ -34,6 +34,24 @@
       "parentUuid": "75c86954_3d9069cc",
       "revId": "321b09f9061ddca0e252ab900ae585f76b1f0bf5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f48b3f61_166c6aab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1990625
+      },
+      "writtenOn": "2023-08-23T09:11:58Z",
+      "side": 1,
+      "message": "I\u0027d rather avoid an inconsistent state until we can make the full fix.",
+      "parentUuid": "72b7f93f_85b9555e",
+      "revId": "321b09f9061ddca0e252ab900ae585f76b1f0bf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
