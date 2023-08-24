@@ -22,6 +22,30 @@
       },
       "revId": "a2d740da81964480f384a4925fe7ddcf3782a498",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a105f9b_4f627646",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1308,
+      "author": {
+        "id": 1135107
+      },
+      "writtenOn": "2023-08-24T17:23:30Z",
+      "side": 0,
+      "message": "I preferred to avoid introducing new methods to String8/16 if it\u0027s not necessary - setTo usage across Android is quite niche, so I didn\u0027t think it\u0027s worth it.",
+      "parentUuid": "3a53a653_209dc49f",
+      "range": {
+        "startLine": 1308,
+        "startChar": 50,
+        "endLine": 1308,
+        "endChar": 55
+      },
+      "revId": "a2d740da81964480f384a4925fe7ddcf3782a498",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
