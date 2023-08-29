@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7fd6ba2c_049e5790",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1135107
+      },
+      "writtenOn": "2023-08-29T19:34:20Z",
+      "side": 1,
+      "message": "This change won\u0027t be passing presubmit until http://ag/24554816 resolves merge conflicts (it requires your +2 too).",
+      "revId": "ae9569a4bc81454a5527962da10d46bbc2f711f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
