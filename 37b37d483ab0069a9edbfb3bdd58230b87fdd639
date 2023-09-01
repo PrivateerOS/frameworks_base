@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99748011_87e9fe17",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2023-09-01T15:51:51Z",
+      "side": 1,
+      "message": "- Could you explain why your team needs to be able to update it regularly? For future reference, but also because I shouldn\u0027t just approve any OWNERS changes without any context, thanks!\n\n- Also do you have any \"group\" OWNER file that you can use instead of listing individual LDAP? See how CachedAppOptimizer.java refers to another way. That way, when team members change, you can just update that file.",
+      "revId": "37b37d483ab0069a9edbfb3bdd58230b87fdd639",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2984ef1d_60381775",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2023-09-01T15:51:51Z",
+      "side": 1,
+      "message": "Just to clea",
+      "revId": "37b37d483ab0069a9edbfb3bdd58230b87fdd639",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
