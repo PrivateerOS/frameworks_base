@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "ee6a2d46_d77c1230",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1981530
+      },
+      "writtenOn": "2023-09-01T16:11:08Z",
+      "side": 1,
+      "message": "(1) For sure. We need to update this list to onboard new clients to the code-flagging infra. Being added to this list allows flags to get pushed to system properties.\n(2 ) DM\u0027d you about this.",
+      "parentUuid": "99748011_87e9fe17",
+      "revId": "37b37d483ab0069a9edbfb3bdd58230b87fdd639",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "2984ef1d_60381775",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
