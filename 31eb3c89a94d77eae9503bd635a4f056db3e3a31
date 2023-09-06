@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c361a24_2a657724",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1135107
+      },
+      "writtenOn": "2023-09-06T16:33:24Z",
+      "side": 1,
+      "message": "Bypassing presubmit due to http://b/299149513 - it already passed in PS1",
+      "revId": "31eb3c89a94d77eae9503bd635a4f056db3e3a31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
