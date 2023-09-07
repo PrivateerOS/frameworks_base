@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c0971f0_50a6e915",
+        "filename": "core/java/android/hardware/input/input_framework.aconfig",
+        "patchSetId": 5
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1947830
+      },
+      "writtenOn": "2023-09-07T15:21:58Z",
+      "side": 1,
+      "message": "Copy paste error",
+      "range": {
+        "startLine": 3,
+        "startChar": 56,
+        "endLine": 3,
+        "endChar": 86
+      },
+      "revId": "33a8ef218b9338ec3af32c36a68d4ff65ae7122a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
