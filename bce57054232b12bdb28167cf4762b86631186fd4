@@ -22,6 +22,30 @@
       },
       "revId": "bce57054232b12bdb28167cf4762b86631186fd4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a39f8933_ddf220a1",
+        "filename": "core/java/android/hardware/input/input_framework.aconfig",
+        "patchSetId": 11
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1950315
+      },
+      "writtenOn": "2023-09-07T15:31:13Z",
+      "side": 1,
+      "message": "This is the namespace that we already had, but I will followup with @svv@google.com",
+      "parentUuid": "b5751c2c_9da9986f",
+      "range": {
+        "startLine": 6,
+        "startChar": 16,
+        "endLine": 6,
+        "endChar": 28
+      },
+      "revId": "bce57054232b12bdb28167cf4762b86631186fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
