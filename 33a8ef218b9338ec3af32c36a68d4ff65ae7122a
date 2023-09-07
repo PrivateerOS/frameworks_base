@@ -22,6 +22,30 @@
       },
       "revId": "33a8ef218b9338ec3af32c36a68d4ff65ae7122a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d2cfb56_28bcae8b",
+        "filename": "core/java/android/hardware/input/input_framework.aconfig",
+        "patchSetId": 5
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1950315
+      },
+      "writtenOn": "2023-09-07T15:46:45Z",
+      "side": 1,
+      "message": "Fixed, thanks!",
+      "parentUuid": "4c0971f0_50a6e915",
+      "range": {
+        "startLine": 3,
+        "startChar": 56,
+        "endLine": 3,
+        "endChar": 86
+      },
+      "revId": "33a8ef218b9338ec3af32c36a68d4ff65ae7122a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
