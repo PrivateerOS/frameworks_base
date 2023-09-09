@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "949d9694_c108cad7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2023-09-09T06:38:58Z",
+      "side": 1,
+      "message": "Hi, @jjaggi@google.com @hackbod@google.com\nAny opinion on this?\n\nRegards.",
+      "revId": "f886bc5a57c67ff328bdf19992a94e677939c1d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
