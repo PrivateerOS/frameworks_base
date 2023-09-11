@@ -16,6 +16,24 @@
       "message": "Do you have a privacy or design doc that explains why this permission is no longer necessary for this API?",
       "revId": "0793bc5dd0e196c38f355c3dd70433da64001f1a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50b1898b_770bb818",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1319951
+      },
+      "writtenOn": "2023-09-11T19:16:04Z",
+      "side": 1,
+      "message": "the initial permission (STATS) was not due to privacy but to Eng (we had no usecases where an application would require this permission). We do have a usecases now and we make it publicly accessibe.",
+      "parentUuid": "0c8c96de_5d0e9745",
+      "revId": "0793bc5dd0e196c38f355c3dd70433da64001f1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
