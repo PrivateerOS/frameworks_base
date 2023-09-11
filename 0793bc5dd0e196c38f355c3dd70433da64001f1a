@@ -55,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1a697836_efe7dd72",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2023-09-11T22:39:20Z",
+      "side": 1,
+      "message": "Typo - \"flagged per the trunk stable requirements\" (go/android-flags etc)",
+      "parentUuid": "9c99b1e7_3deabc81",
+      "revId": "0793bc5dd0e196c38f355c3dd70433da64001f1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a5c5ea4c_68d4315f",
         "filename": "core/java/android/os/BatteryManager.java",
         "patchSetId": 4
