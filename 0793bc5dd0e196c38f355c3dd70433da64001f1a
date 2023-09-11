@@ -34,6 +34,46 @@
       "parentUuid": "0c8c96de_5d0e9745",
       "revId": "0793bc5dd0e196c38f355c3dd70433da64001f1a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c99b1e7_3deabc81",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2023-09-11T19:25:25Z",
+      "side": 1,
+      "message": "This should be flagged per the trunks table requirements - I know this is moving from system to public but you also have code change involved.",
+      "revId": "0793bc5dd0e196c38f355c3dd70433da64001f1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a5c5ea4c_68d4315f",
+        "filename": "core/java/android/os/BatteryManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2023-09-11T19:25:25Z",
+      "side": 1,
+      "message": "this is a fairly long initial sentence for the doc output. (see https://developer.android.com/reference/android/os/BatteryManager on how the first sentence is used in the field table at the top)\n\n\nYou might want to separate the paranthetical into its own paragraph.",
+      "range": {
+        "startLine": 357,
+        "startChar": 68,
+        "endLine": 358,
+        "endChar": 74
+      },
+      "revId": "0793bc5dd0e196c38f355c3dd70433da64001f1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
