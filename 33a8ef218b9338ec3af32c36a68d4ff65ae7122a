@@ -46,6 +46,29 @@
       },
       "revId": "33a8ef218b9338ec3af32c36a68d4ff65ae7122a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "90d23134_3e0bf5a0",
+        "filename": "core/java/android/hardware/input/input_framework.aconfig",
+        "patchSetId": 5
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1947830
+      },
+      "writtenOn": "2023-09-11T08:56:27Z",
+      "side": 1,
+      "message": "Namespace different from native flags: ag/24526415",
+      "range": {
+        "startLine": 6,
+        "startChar": 16,
+        "endLine": 6,
+        "endChar": 28
+      },
+      "revId": "33a8ef218b9338ec3af32c36a68d4ff65ae7122a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
