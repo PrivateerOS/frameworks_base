@@ -215,7 +215,6 @@ final class ContentRecorder implements WindowContainerListener {
             // immediately.
             mDisplayContent.mWmService.mTransactionFactory.get().remove(mRecordedSurface).apply();
             mRecordedSurface = null;
-            clearContentRecordingSession();
             // Do not need to force remove the VirtualDisplay; this is handled by the media
             // projection service when the display is removed.
         }
