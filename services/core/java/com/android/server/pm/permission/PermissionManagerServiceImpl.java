@@ -3333,13 +3333,7 @@ public class PermissionManagerServiceImpl implements PermissionManagerServiceInt
             @NonNull String permission, String containingApexPackageName) {
         final SystemConfig systemConfig = SystemConfig.getInstance();
         final Set<String> permissions;
-        if (pkg.isVendor()) {
-            permissions = systemConfig.getVendorPrivAppPermissions(pkg.getPackageName());
-        } else if (pkg.isProduct()) {
-            permissions = systemConfig.getProductPrivAppPermissions(pkg.getPackageName());
-        } else if (pkg.isSystemExt()) {
-            permissions = systemConfig.getSystemExtPrivAppPermissions(pkg.getPackageName());
-        } else if (containingApexPackageName != null) {
+        if (containingApexPackageName != null) {
             final ApexManager apexManager = ApexManager.getInstance();
             final String apexName = apexManager.getApexModuleNameForPackageName(
                     containingApexPackageName);
@@ -3362,6 +3356,12 @@ public class PermissionManagerServiceImpl implements PermissionManagerServiceInt
             } else {
                 permissions = apexPermissions;
             }
+        } else if (pkg.isVendor()) {
+            permissions = systemConfig.getVendorPrivAppPermissions(pkg.getPackageName());
+        } else if (pkg.isProduct()) {
+            permissions = systemConfig.getProductPrivAppPermissions(pkg.getPackageName());
+        } else if (pkg.isSystemExt()) {
+            permissions = systemConfig.getSystemExtPrivAppPermissions(pkg.getPackageName());
         } else {
             permissions = systemConfig.getPrivAppPermissions(pkg.getPackageName());
         }
@@ -3372,15 +3372,15 @@ public class PermissionManagerServiceImpl implements PermissionManagerServiceInt
             @NonNull String permission, String containingApexPackageName) {
         final SystemConfig systemConfig = SystemConfig.getInstance();
         final Set<String> permissions;
-        if (pkg.isVendor()) {
+        if (containingApexPackageName != null) {
+            permissions = systemConfig.getApexPrivAppDenyPermissions(containingApexPackageName,
+                    pkg.getPackageName());
+        } else if (pkg.isVendor()) {
             permissions = systemConfig.getVendorPrivAppDenyPermissions(pkg.getPackageName());
         } else if (pkg.isProduct()) {
             permissions = systemConfig.getProductPrivAppDenyPermissions(pkg.getPackageName());
         } else if (pkg.isSystemExt()) {
             permissions = systemConfig.getSystemExtPrivAppDenyPermissions(pkg.getPackageName());
-        } else if (containingApexPackageName != null) {
-            permissions = systemConfig.getApexPrivAppDenyPermissions(containingApexPackageName,
-                    pkg.getPackageName());
         } else {
             permissions = systemConfig.getPrivAppDenyPermissions(pkg.getPackageName());
         }
