@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "4d1ca071_76a94927",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1653796
+      },
+      "writtenOn": "2023-09-14T12:13:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b008d512_dea62801",
+      "revId": "0793bc5dd0e196c38f355c3dd70433da64001f1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "0c8c96de_5d0e9745",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
@@ -105,6 +123,42 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "516ac407_ac12ab6f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1653796
+      },
+      "writtenOn": "2023-09-14T12:13:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1a697836_efe7dd72",
+      "revId": "0793bc5dd0e196c38f355c3dd70433da64001f1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "693f5c95_12190323",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1653796
+      },
+      "writtenOn": "2023-09-14T12:13:03Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "50b1898b_770bb818",
+      "revId": "0793bc5dd0e196c38f355c3dd70433da64001f1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a5c5ea4c_68d4315f",
@@ -118,6 +172,30 @@
       "writtenOn": "2023-09-11T19:25:25Z",
       "side": 1,
       "message": "this is a fairly long initial sentence for the doc output. (see https://developer.android.com/reference/android/os/BatteryManager on how the first sentence is used in the field table at the top)\n\n\nYou might want to separate the paranthetical into its own paragraph.",
+      "range": {
+        "startLine": 357,
+        "startChar": 68,
+        "endLine": 358,
+        "endChar": 74
+      },
+      "revId": "0793bc5dd0e196c38f355c3dd70433da64001f1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dab5aaa2_000e91f1",
+        "filename": "core/java/android/os/BatteryManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1653796
+      },
+      "writtenOn": "2023-09-14T12:13:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a5c5ea4c_68d4315f",
       "range": {
         "startLine": 357,
         "startChar": 68,
