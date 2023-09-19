@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a7ff7a35_03fc00c7",
+        "filename": "core/java/android/os/BatteryManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2023-09-19T18:11:30Z",
+      "side": 1,
+      "message": "grammar nit: maybe \"This is the remaining...\"",
+      "range": {
+        "startLine": 359,
+        "startChar": 18,
+        "endLine": 359,
+        "endChar": 22
+      },
+      "revId": "fbd0f73ec037bb208f0c0e062152c3cb7c8ce56c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

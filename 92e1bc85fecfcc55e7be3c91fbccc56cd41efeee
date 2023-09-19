@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62e0d33c_30a8d334",
+        "filename": "services/core/java/com/android/server/BatteryService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1283,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2023-09-19T18:11:30Z",
+      "side": 1,
+      "message": "Please use the flag to gate the implementation change.",
+      "revId": "92e1bc85fecfcc55e7be3c91fbccc56cd41efeee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
