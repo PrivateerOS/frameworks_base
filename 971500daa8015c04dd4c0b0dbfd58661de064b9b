@@ -19,6 +19,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f23eb73c_90e45a62",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1277460
+      },
+      "writtenOn": "2023-09-20T00:49:30Z",
+      "side": 1,
+      "message": "Acknowledged\n\nSuresh has provided CTS testcases here: https://android-review.googlesource.com/c/platform/cts/+/2377014",
+      "parentUuid": "ac724424_75850535",
+      "revId": "971500daa8015c04dd4c0b0dbfd58661de064b9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "17301de2_c094a877",
