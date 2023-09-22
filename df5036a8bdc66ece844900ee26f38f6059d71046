@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7abfce9e_41006c3d",
+        "filename": "core/java/android/os/Process.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2023-09-22T00:14:52Z",
+      "side": 1,
+      "message": "this is a very specific value in the range:\n\n    #define AID_OEM_RESERVED_START 2900\n    #define AID_OEM_RESERVED_END 2999\n\nYou might be able to use this downstream, but I think we would need a generic solution here. Otherwise 2918 is random here. It would also be insecure or problematic if many vendor things shared this UID, so I don\u0027t think we can take this change. You may need to take this change downstream only (but with a specific name, not a generic name, since it\u0027s a specific value)",
+      "revId": "df5036a8bdc66ece844900ee26f38f6059d71046",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
