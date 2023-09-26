@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3ba3114_ee896697",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1944206
+      },
+      "writtenOn": "2023-09-26T13:42:27Z",
+      "side": 1,
+      "message": "Nit: is it entirely necessary to split into two classes?  I don\u0027t have a strong opinion and haven\u0027t read closely enough, but my initial reaction is that we\u0027re creating a parent/child hierarchy for only one subclass.  Would it be better if this new logic was just directly a part of `SoongLintFix` until we have a 2nd use for `SoongWrapper`?",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 16
+      },
+      "revId": "19abbe40e4c5fe8ce8374f19f7ee3f30526f1834",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8d13d63_08a86d0d",
+        "filename": "tools/lint/fix/soong_lint_fix.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1944206
+      },
+      "writtenOn": "2023-09-26T13:42:27Z",
+      "side": 1,
+      "message": "Nit: `SoongLintWrapper` - it\u0027s still specific to lint, no?",
+      "revId": "19abbe40e4c5fe8ce8374f19f7ee3f30526f1834",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e70b0b0_9c29ee7c",
+        "filename": "tools/lint/fix/soong_lint_fix.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1944206
+      },
+      "writtenOn": "2023-09-26T13:42:27Z",
+      "side": 1,
+      "message": "`cached_property` - neat 😊",
+      "revId": "19abbe40e4c5fe8ce8374f19f7ee3f30526f1834",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
