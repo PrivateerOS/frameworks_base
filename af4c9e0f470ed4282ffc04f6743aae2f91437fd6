@@ -16,6 +16,23 @@
       "message": "please help TreeHugger to get this in after approval 😊",
       "revId": "af4c9e0f470ed4282ffc04f6743aae2f91437fd6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "11a44bd4_ad34fb4c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2023-09-27T07:28:10Z",
+      "side": 1,
+      "message": "Thanks Song Chun Fan, Treehugger is not submitting due to the Settings change is missing an approval, can you make sure that this and the Settings change is submitted? Thanks a lot in advance\nBR\nMattias",
+      "revId": "af4c9e0f470ed4282ffc04f6743aae2f91437fd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
