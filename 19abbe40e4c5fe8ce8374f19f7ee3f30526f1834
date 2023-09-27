@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e78db67_250a14d4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2023-09-27T02:58:00Z",
+      "side": 1,
+      "message": "There are 2 children for that class (SoongLintFix and EnforcePermissionMigratedCounter), and that\u0027s why I created a new class to capture the shared functionalities. This is actually similar to the original design of that class (where you documented that subclasses can then call each method according to their needs).",
+      "parentUuid": "e3b203f8_8e909c43",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 16
+      },
+      "revId": "19abbe40e4c5fe8ce8374f19f7ee3f30526f1834",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c8d13d63_08a86d0d",
@@ -61,6 +85,24 @@
       "writtenOn": "2023-09-26T13:42:27Z",
       "side": 1,
       "message": "Nit: `SoongLintWrapper` - it\u0027s still specific to lint, no?",
+      "revId": "19abbe40e4c5fe8ce8374f19f7ee3f30526f1834",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1221cc8_12ae208e",
+        "filename": "tools/lint/fix/soong_lint_fix.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2023-09-27T02:58:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c8d13d63_08a86d0d",
       "revId": "19abbe40e4c5fe8ce8374f19f7ee3f30526f1834",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
