@@ -16,6 +16,24 @@
       "message": "Please use the flag to gate the implementation change.",
       "revId": "92e1bc85fecfcc55e7be3c91fbccc56cd41efeee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d1a163f_0ff1acd9",
+        "filename": "services/core/java/com/android/server/BatteryService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1283,
+      "author": {
+        "id": 1653796
+      },
+      "writtenOn": "2023-10-06T10:34:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "62e0d33c_30a8d334",
+      "revId": "92e1bc85fecfcc55e7be3c91fbccc56cd41efeee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
