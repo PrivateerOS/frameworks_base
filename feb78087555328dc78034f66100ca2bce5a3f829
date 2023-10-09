@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3854f60_5809cd7f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2023-10-09T18:40:49Z",
+      "side": 1,
+      "message": "This could probably be upstreamed to GooglePlex `main` as well if you are inclined :)",
+      "revId": "feb78087555328dc78034f66100ca2bce5a3f829",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
