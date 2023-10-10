@@ -16,6 +16,24 @@
       "message": "TODO: actually verify on-device :) will let presubmit make a build for me",
       "revId": "e42429e6a931c95015a550e67f219e4c959f2e1f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2657bdd_eda8171b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1124543
+      },
+      "writtenOn": "2023-10-10T23:44:41Z",
+      "side": 1,
+      "message": "Confirming things display useful information, not just memory addresses now:\n```\n$ adb shell dumpsys telephony.registry | grep -i barring\n    mBarringInfo\u003dBarringInfo {mCellIdentity\u003dCellIdentityNr:{ ... }, mBarringServiceInfos\u003d{3\u003dBarringServiceInfo {mBarringType\u003d0, mIsConditionallyBarred\u003dfalse, mConditionalBarringFactor\u003d0, mConditionalBarringTimeSeconds\u003d0}, 4\u003dBarringServiceInfo {mBarringType\u003d0, mIsConditionallyBarred\u003dfalse, mConditionalBarringFactor\u003d0, mConditionalBarringTimeSeconds\u003d0}, 6\u003dBarringServiceInfo {mBarringType\u003d0, mIsConditionallyBarred\u003dfalse, mConditionalBarringFactor\u003d0, mConditionalBarringTimeSeconds\u003d0}, 7\u003dBarringServiceInfo {mBarringType\u003d0, mIsConditionallyBarred\u003dfalse, mConditionalBarringFactor\u003d0, mConditionalBarringTimeSeconds\u003d0}, 8\u003dBarringServiceInfo {mBarringType\u003d0, mIsConditionallyBarred\u003dfalse, mConditionalBarringFactor\u003d0, mConditionalBarringTimeSeconds\u003d0}, 9\u003dBarringServiceInfo {mBarringType\u003d0, mIsConditionallyBarred\u003dfalse, mConditionalBarringFactor\u003d0, mConditionalBarringTimeSeconds\u003d0}, 10\u003dBarringServiceInfo {mBarringType\u003d0, mIsConditionallyBarred\u003dfalse, mConditionalBarringFactor\u003d0, mConditionalBarringTimeSeconds\u003d0}}}\n\n```",
+      "parentUuid": "b5b3c197_e69ff483",
+      "revId": "e42429e6a931c95015a550e67f219e4c959f2e1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
