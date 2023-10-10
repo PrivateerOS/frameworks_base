@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc1906e5_73b5621b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2023-10-10T22:56:22Z",
+      "side": 1,
+      "message": "Flipped order of \"Add a verification flow for the user to exit repair mode\" and \"Replace isWeaverAvailable() with getWeaverService()\" to avoid auto-merge conflict to udc-dev-plus-aosp which already has the latter change, differing from the order the changes went into internal main.  Not clean cherry-picks from internal main anymore, but end result is identical.",
+      "revId": "d65105f8ded4d49dd6e9be794c949d425e2b232c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
