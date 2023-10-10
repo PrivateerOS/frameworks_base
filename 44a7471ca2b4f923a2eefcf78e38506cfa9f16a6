@@ -34,6 +34,24 @@
       "parentUuid": "26871204_bbec4070",
       "revId": "44a7471ca2b4f923a2eefcf78e38506cfa9f16a6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87028bd6_04aca1f5",
+        "filename": "packages/SystemUI/res/values/config.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2023-10-10T08:15:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "49c98e7d_e8d51d36",
+      "revId": "44a7471ca2b4f923a2eefcf78e38506cfa9f16a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

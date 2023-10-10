@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "63438cdb_69205afd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2023-10-10T08:15:36Z",
+      "side": 1,
+      "message": "resolving answered comments to not let that hinder a merge",
+      "revId": "7bfee6ecfaf00362e99130d993c5e66094d0bc56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
