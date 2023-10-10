@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5b3c197_e69ff483",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1124543
+      },
+      "writtenOn": "2023-10-10T02:10:54Z",
+      "side": 1,
+      "message": "TODO: actually verify on-device :) will let presubmit make a build for me",
+      "revId": "e42429e6a931c95015a550e67f219e4c959f2e1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
