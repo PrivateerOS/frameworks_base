@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2b6b2d7_86ea925a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2023-10-11T18:35:07Z",
+      "side": 1,
+      "message": "Java 14 started to support the fashionable switch expression. The `barringTypeToString` would be:\n```\n private static String barringTypeToString(@BarringType int barringType) {\n            return switch (barringType) {\n                case BARRING_TYPE_NONE -\u003e \"NONE\";\n                case BARRING_TYPE_CONDITIONAL -\u003e \"CONDITIONAL\";\n                case BARRING_TYPE_UNCONDITIONAL-\u003e \"UNCONDITIONAL\";\n                case BARRING_TYPE_UNKNOWN -\u003e \"UNKNOWN\";\n                default -\u003e\"UNKNOWN(\" + barringType + \")\";\n            }\n        }\n```\nI just can\u0027t see any benefit to use switch expression here :-)",
+      "revId": "80c46f99d0cb3084d1670d0ac62055736d7b6436",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
