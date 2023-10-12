@@ -16,6 +16,24 @@
       "message": "Looking at the bug it seems the path that\u0027s failing is `/storage/emulated/0/media_api/video/MPEG4_320_AAC_64.mp4`\n\nWe [recently changed](https://github.com/androidx/media/commit/5c5e7cd257100dea8946555e51a396a87bc5351f) the storage permissions and target SDK for the ExoPlayer demo app. We found that `android.permission.READ_MEDIA_VIDEO` was enough to give the app access to files ending in `.mp4` in `/sdcard/`, even when directly accessed with `file:///` URIs (and not via MediaStore) - and we didn\u0027t need to use `requestLegacyExternalStorage`.\n\nCan you try that change? I suspect you will also need to change the code to request `android.permission.READ_MEDIA_VIDEO` at runtime.",
       "revId": "a745b42a51dd3a0d7592863bccdf0d9dc904008d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "938cbb99_0613f4ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1546599
+      },
+      "writtenOn": "2023-10-12T16:53:31Z",
+      "side": 1,
+      "message": "Ian,\nThanks for the suggestion on READ_MEDIA* permissions.\n\nWhile I agree that this is the preferred solution for an application, I am not sure if this approach works well for the tests for the following reasons.\n\n- Requesting a runtime permission would mean it would be tricky to run the tests on a device that is connected to a remote machine/server. This setup is quite commonly used nowadays.\n\n- Runtime permission will also block any way to automate the tests fully in future (to be made to run as presubmit or postsubmit tests for example).  I understand that the tests currently require a manual push of the media files to sdcard, but this can be updated to be done as part of the test preparation.\n\n- Tests may need to access files other than media and the READ_MEDIA* permissions will not work for that case.\n  For example: Some tests may read from a text file. Some tests may have logic to dump the output to a file to make it easier to debug failures etc.\n\n- The changes proposed in the CL here are based on what was suggested by the storage team as allowed behavior for tests. This is the approach that is being followed in the media related CTS tests and unit tests that need sdcard access.\n\nIf I may ask, can you please share what are the disadvantages of the current proposed changes?\nThanks.",
+      "parentUuid": "c2455d0c_9c964a07",
+      "revId": "a745b42a51dd3a0d7592863bccdf0d9dc904008d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
