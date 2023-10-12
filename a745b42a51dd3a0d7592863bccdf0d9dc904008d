@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2455d0c_9c964a07",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1643005
+      },
+      "writtenOn": "2023-10-12T08:55:31Z",
+      "side": 1,
+      "message": "Looking at the bug it seems the path that\u0027s failing is `/storage/emulated/0/media_api/video/MPEG4_320_AAC_64.mp4`\n\nWe [recently changed](https://github.com/androidx/media/commit/5c5e7cd257100dea8946555e51a396a87bc5351f) the storage permissions and target SDK for the ExoPlayer demo app. We found that `android.permission.READ_MEDIA_VIDEO` was enough to give the app access to files ending in `.mp4` in `/sdcard/`, even when directly accessed with `file:///` URIs (and not via MediaStore) - and we didn\u0027t need to use `requestLegacyExternalStorage`.\n\nCan you try that change? I suspect you will also need to change the code to request `android.permission.READ_MEDIA_VIDEO` at runtime.",
+      "revId": "a745b42a51dd3a0d7592863bccdf0d9dc904008d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
