@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1fe55db6_2618ca7c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1546599
+      },
+      "writtenOn": "2023-10-13T18:18:50Z",
+      "side": 1,
+      "message": "Ian,\nBecause of presubmit warnings (unrelated to the current CL), autosubmit +1 doesn\u0027t work on this. \nCan you please submit manually as we don\u0027t have the submit permission?\nThanks.",
+      "revId": "c64d6a3e62a46c531c81e440711b1c0dd7472043",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
