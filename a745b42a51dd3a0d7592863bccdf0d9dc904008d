@@ -34,6 +34,47 @@
       "parentUuid": "c2455d0c_9c964a07",
       "revId": "a745b42a51dd3a0d7592863bccdf0d9dc904008d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dcbdb364_e452d447",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1643005
+      },
+      "writtenOn": "2023-10-13T09:03:48Z",
+      "side": 1,
+      "message": "Thanks for explaining - I agree with your reasoning that this is a different situation to our demo app.\n\n\u003e If I may ask, can you please share what are the disadvantages of the current proposed changes?\n\nI was mostly worried about the usage of `requestLegacyExternalStorage` since it sounds like it\u0027s going away - but actually I think it might already be a no-op and can be removed? Let\u0027s discuss in the other comment thread.",
+      "parentUuid": "938cbb99_0613f4ff",
+      "revId": "a745b42a51dd3a0d7592863bccdf0d9dc904008d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3aff423_ab3b0fcb",
+        "filename": "media/tests/MediaFrameworkTest/AndroidManifest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1643005
+      },
+      "writtenOn": "2023-10-13T09:03:48Z",
+      "side": 1,
+      "message": "is this flag still needed? It sounds like it only works if you target API 29 (so I assume it\u0027s a no-op here, since you\u0027re targeting 34 below): https://developer.android.com/about/versions/11/privacy/storage#scoped-storage",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 51
+      },
+      "revId": "a745b42a51dd3a0d7592863bccdf0d9dc904008d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
