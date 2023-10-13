@@ -99,6 +99,30 @@
       },
       "revId": "a745b42a51dd3a0d7592863bccdf0d9dc904008d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30b52626_a8de48b6",
+        "filename": "media/tests/MediaFrameworkTest/AndroidManifest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1546599
+      },
+      "writtenOn": "2023-10-13T14:57:12Z",
+      "side": 1,
+      "message": "I was able to remove requestLegacyExternalStorage\u003d\"true\" by adding isolated-storage\u003dfalse in AndroidTest.xml.\n\nI have also removed sdk version line as that is not required with isolated-storage and MANAGE_EXTERNAL_STORAGE permissions.\n\nCan you please review and suggest which of these solutions is acceptable?\nThanks.",
+      "parentUuid": "86c959da_00249064",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 51
+      },
+      "revId": "a745b42a51dd3a0d7592863bccdf0d9dc904008d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
