@@ -607,8 +607,13 @@ public final class NotificationPanelViewController implements ShadeSurface, Dump
     private int mOccludedToLockscreenTransitionTranslationY;
     private int mLockscreenToDreamingTransitionTranslationY;
     private int mGoneToDreamingTransitionTranslationY;
+<<<<<<< HEAD   (35adaf Merge "Stop active callbacks from being stopped on starting )
     private int mLockscreenToOccludedTransitionTranslationY;
 
+=======
+    private boolean mForceFlingAnimationForTest = false;
+    private SplitShadeStateController mSplitShadeStateController;
+>>>>>>> CHANGE (b9e3b6 Avoid keyguard fling transition interrupt for timing issue)
     private final Runnable mFlingCollapseRunnable = () -> fling(0, false /* expand */,
             mNextCollapseSpeedUpFactor, false /* expandBecauseOfFalsing */);
     private final Runnable mAnimateKeyguardBottomAreaInvisibleEndRunnable =
@@ -1995,8 +2000,16 @@ public final class NotificationPanelViewController implements ShadeSurface, Dump
                 }
             }
         });
+        if (!mScrimController.isScreenOn() && !mForceFlingAnimationForTest) {
+            animator.setDuration(1);
+        }
         setAnimator(animator);
         animator.start();
+    }
+
+    @VisibleForTesting
+    void setForceFlingAnimationForTest(boolean force) {
+        mForceFlingAnimationForTest = force;
     }
 
     @VisibleForTesting
