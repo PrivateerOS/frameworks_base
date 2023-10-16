@@ -2027,9 +2027,13 @@ public final class CameraExtensionSessionImpl extends CameraExtensionSession {
     private CameraMetadataNative initializeFilteredResults(TotalCaptureResult result) {
         CameraMetadataNative captureResults = new CameraMetadataNative();
         for (CaptureResult.Key key : mSupportedResultKeys) {
-            Object value = result.get(key);
-            if (value != null) {
-                captureResults.set(key, value);
+            try {
+                Object value = result.get(key);
+                if (value != null) {
+                    captureResults.set(key, value);
+                }
+            } catch (Exception e) {
+                Log.d("BBBBB", "exception ", e);
             }
         }
         return captureResults;
@@ -2091,7 +2095,7 @@ public final class CameraExtensionSessionImpl extends CameraExtensionSession {
         return parcelImage;
     }
 
-    private static List<CaptureBundle> initializeParcelable(
+    private List<CaptureBundle> initializeParcelable(
             HashMap<Integer, Pair<Image, TotalCaptureResult>> captureMap, Integer jpegOrientation,
             Byte jpegQuality) {
         ArrayList<CaptureBundle> ret = new ArrayList<>();
@@ -2101,7 +2105,7 @@ public final class CameraExtensionSessionImpl extends CameraExtensionSession {
             bundle.stage = stageId;
             bundle.captureImage = initializeParcelImage(entry.first);
             bundle.sequenceId = entry.second.getSequenceId();
-            bundle.captureResult = entry.second.getNativeMetadata();
+            bundle.captureResult = initializeFilteredResults(entry.second);
             if (jpegOrientation != null) {
                 bundle.captureResult.set(CaptureResult.JPEG_ORIENTATION, jpegOrientation);
             }
