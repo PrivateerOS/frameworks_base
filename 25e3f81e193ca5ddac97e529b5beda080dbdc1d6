@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e1fda5c_bb846e12",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1112033
+      },
+      "writtenOn": "2023-10-17T14:07:37Z",
+      "side": 1,
+      "message": "Hi, thanks for the patch! This branch is not taking changes anymore. \n\nThis is probably also not a correct fix - while I haven\u0027t tested against android11, in later versions, doing this work on cancellation in later versions caused bugs/lag when holding down physical keys to change volume. \n\nPlease see https://android.googlesource.com/platform/frameworks/base/+/06a390a1de73324048a54215e2c79c885b5317c4 for patch against current version.",
+      "revId": "25e3f81e193ca5ddac97e529b5beda080dbdc1d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
