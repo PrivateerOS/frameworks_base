@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5dafbf9d_ac4b0e82",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1076243
+      },
+      "writtenOn": "2023-10-21T10:19:37Z",
+      "side": 1,
+      "message": "All video players that are not granted android.permission.MANAGE_EXTERNAL_STORAGE need to be able to process and view all subtitles formats.\nNot considering this code modifications just make life harder to comply with API30+ requirements and rely on MediaStore only.\nCould someone at Google have a look at this and revive this \"active\" change?",
+      "revId": "0f0e57a94f91b9b8da5f2d200d4d038337108885",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
