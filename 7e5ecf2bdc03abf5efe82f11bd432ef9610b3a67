@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9a72dd4_e2d0e9d4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1102053
+      },
+      "writtenOn": "2023-10-23T09:57:06Z",
+      "side": 1,
+      "message": "Reland of https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2743418\n\nPTAL",
+      "revId": "7e5ecf2bdc03abf5efe82f11bd432ef9610b3a67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
