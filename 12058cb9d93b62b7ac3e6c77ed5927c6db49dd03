@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73d3857a_3edc29fd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2023-10-23T13:46:01Z",
+      "side": 1,
+      "message": "+1 for OWNERS, please follow-up with a CL that adds appropriate owners coverage for the NfcCommand.",
+      "revId": "12058cb9d93b62b7ac3e6c77ed5927c6db49dd03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
