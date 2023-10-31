@@ -1132,6 +1132,10 @@ public class HdmiControlService extends SystemService {
     @ServiceThreadOnly
     void sendCecCommand(HdmiCecMessage command, @Nullable SendMessageCallback callback) {
         assertRunOnServiceThread();
+        if (mHdmiControlEnabled == HdmiControlManager.HDMI_CEC_CONTROL_DISABLED) {
+            HdmiLogger.debug("sendCecCommand: #1: CEC is already disabled!");
+            return;
+        }
         if (mMessageValidator.isValid(command) == HdmiCecMessageValidator.OK) {
             mCecController.sendCommand(command, callback);
         } else {
@@ -1145,6 +1149,10 @@ public class HdmiControlService extends SystemService {
     @ServiceThreadOnly
     void sendCecCommand(HdmiCecMessage command) {
         assertRunOnServiceThread();
+        if (mHdmiControlEnabled == HdmiControlManager.HDMI_CEC_CONTROL_DISABLED) {
+            HdmiLogger.debug("sendCecCommand: #0: CEC is already disabled!");
+            return;
+        }
         sendCecCommand(command, null);
     }
 

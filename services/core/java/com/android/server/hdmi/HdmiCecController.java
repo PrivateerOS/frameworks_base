@@ -622,6 +622,11 @@ final class HdmiCecController {
     void sendCommand(final HdmiCecMessage cecMessage,
             final HdmiControlService.SendMessageCallback callback) {
         assertRunOnServiceThread();
+
+        if (!mService.isControlEnabled()) {
+            return;
+        }
+
         addCecMessageToHistory(false /* isReceived */, cecMessage);
         runOnIoThread(new Runnable() {
             @Override
@@ -666,8 +671,13 @@ final class HdmiCecController {
     @ServiceThreadOnly
     private void handleIncomingCecCommand(int srcAddress, int dstAddress, byte[] body) {
         assertRunOnServiceThread();
+
+        if (!mService.isControlEnabled()) {
+            return;
+        }
         HdmiCecMessage command = HdmiCecMessageBuilder.of(srcAddress, dstAddress, body);
         HdmiLogger.debug("[R]:" + command);
+
         addCecMessageToHistory(true /* isReceived */, command);
 
         mHdmiCecAtomWriter.messageReported(command,
