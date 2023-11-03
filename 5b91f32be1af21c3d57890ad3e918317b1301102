@@ -22,6 +22,30 @@
       },
       "revId": "5b91f32be1af21c3d57890ad3e918317b1301102",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ab05e21_636a77d9",
+        "filename": "tools/lint/global/checks/src/main/java/com/google/android/lint/aidl/EnforcePermissionDetector.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2023-11-03T00:32:31Z",
+      "side": 1,
+      "message": "Ack. Currently, both parameters (here or in areAnnotationsEquivalent) are equivalent. We don\u0027t treat one differently for the other, we simply check the equivalence. I think it still makes sense because we don\u0027t need the notion of subset or superset here.\n\nIf we end up changing the logic (e.g., the child should be a superset of the parent permissions), then yes changing the function name and parameter names would be imperative.\n\nKeeping trivial names right now, helps understanding that there is no asymetrical logic applied within the function.",
+      "parentUuid": "1fdde790_edff390d",
+      "range": {
+        "startLine": 122,
+        "startChar": 8,
+        "endLine": 123,
+        "endChar": 25
+      },
+      "revId": "5b91f32be1af21c3d57890ad3e918317b1301102",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
