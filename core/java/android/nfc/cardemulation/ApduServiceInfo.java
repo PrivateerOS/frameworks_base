@@ -827,16 +827,22 @@ public final class ApduServiceInfo implements Parcelable {
 
 
     /**
-     * @hide
+     * Set state of CATEGORY_OTHER service state.
+     *
+     * @param selected true to indicate if user has enabled this service
      */
+    @FlaggedApi(Flags.FLAG_ENABLE_NFC_MAINLINE)
     public void setOtherServiceState(boolean selected) {
         mOtherServiceSelectionState = selected;
     }
 
 
     /**
-     * @hide
+     * Get state of CATEGORY_OTHER service state.
+     *
+     * @return true to indicate if user has enabled this service
      */
+    @FlaggedApi(Flags.FLAG_ENABLE_NFC_MAINLINE)
     public boolean isSelectedOtherService() {
         return mOtherServiceSelectionState;
     }
