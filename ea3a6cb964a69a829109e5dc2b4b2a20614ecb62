@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc20a2b0_a3c5c5fb",
+        "filename": "services/core/java/com/android/server/wm/ActivityRecord.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4222,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2023-11-06T04:55:29Z",
+      "side": 1,
+      "message": "This was fixed internally with\n```\nif (task !\u003d null \u0026\u0026 task.mKillProcessesOnDestroyed) {\n    mTaskSupervisor.removeTimeoutOfKillProcessesOnProcessDied(this, task);\n}\n```\nIf you create a partner bug, I can share the patch.",
+      "revId": "ea3a6cb964a69a829109e5dc2b4b2a20614ecb62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
