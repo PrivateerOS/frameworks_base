@@ -859,7 +859,7 @@ void FilterClientCallbackImpl::getRestartEvent(const jobjectArray& arr, const in
 }
 
 void FilterClientCallbackImpl::onFilterEvent(const vector<DemuxFilterEvent> &events) {
-    ALOGV("FilterClientCallbackImpl::onFilterEvent");
+    ALOGV("FilterClientCallbackImpl::onFilterEvent mFilterObj:%p @:%p", mFilterObj, this);
     JNIEnv *env = AndroidRuntime::getJNIEnv();
     ScopedLocalRef<jobjectArray> array(env);
 
@@ -940,6 +940,11 @@ void FilterClientCallbackImpl::onFilterEvent(const vector<DemuxFilterEvent> &eve
             }
         }
     }
+    android::Mutex::Autolock autoLock(mFilterLock);
+    if (mFilterObj == nullptr) {
+        ALOGE("FilterClientCallbackImpl::onFilterEvent filter obj null");
+        return;
+    }
     ScopedLocalRef filter(env, env->NewLocalRef(mFilterObj));
     if (!env->IsSameObject(filter.get(), nullptr)) {
         jmethodID methodID = gFields.onFilterEventID;
@@ -955,7 +960,13 @@ void FilterClientCallbackImpl::onFilterEvent(const vector<DemuxFilterEvent> &eve
 
 void FilterClientCallbackImpl::onFilterStatus(const DemuxFilterStatus status) {
     ALOGV("FilterClientCallbackImpl::onFilterStatus");
+    android::Mutex::Autolock autoLock(mFilterLock);
+
     JNIEnv *env = AndroidRuntime::getJNIEnv();
+    if (mFilterObj == nullptr) {
+        ALOGE("FilterClientCallbackImpl::onFilterStatus: filter obj null");
+        return;
+    }
     ScopedLocalRef filter(env, env->NewLocalRef(mFilterObj));
     if (!env->IsSameObject(filter.get(), nullptr)) {
         jmethodID methodID = gFields.onFilterStatusID;
@@ -970,15 +981,21 @@ void FilterClientCallbackImpl::onFilterStatus(const DemuxFilterStatus status) {
 }
 
 void FilterClientCallbackImpl::setFilter(jweak filterObj, sp<FilterClient> filterClient) {
-    ALOGV("FilterClientCallbackImpl::setFilter");
+    ALOGV("FilterClientCallbackImpl::setFilter mFilterObj:%p @:%p", mFilterObj, this);
+    android::Mutex::Autolock autoLock(mFilterLock);
+
     // Java Object
     mFilterObj = filterObj;
     mFilterClient = filterClient;
     mSharedFilter = false;
+
+    ALOGV("FilterClientCallbackImpl::setFilter end mFilterObj:%p @:%p", mFilterObj, this);
 }
 
 void FilterClientCallbackImpl::setSharedFilter(jweak filterObj, sp<FilterClient> filterClient) {
     ALOGV("FilterClientCallbackImpl::setFilter");
+    android::Mutex::Autolock autoLock(mFilterLock);
+
     // Java Object
     mFilterObj = filterObj;
     mFilterClient = filterClient;
@@ -986,6 +1003,9 @@ void FilterClientCallbackImpl::setSharedFilter(jweak filterObj, sp<FilterClient>
 }
 
 FilterClientCallbackImpl::FilterClientCallbackImpl() {
+    ALOGV("FilterClientCallbackImpl::FilterClientCallbackImpl @%p", this);
+    mFilterObj = nullptr;
+
     JNIEnv *env = AndroidRuntime::getJNIEnv();
     ScopedLocalRef eventClass =
         ScopedLocalRef(env, env->FindClass("android/media/tv/tuner/filter/FilterEvent"));
@@ -1047,6 +1067,9 @@ FilterClientCallbackImpl::FilterClientCallbackImpl() {
 }
 
 FilterClientCallbackImpl::~FilterClientCallbackImpl() {
+    ALOGV("~FilterClientCallbackImpl  mFilterObj:%p @:%p", mFilterObj, this);
+    android::Mutex::Autolock autoLock(mFilterLock);
+
     JNIEnv *env = AndroidRuntime::getJNIEnv();
     if (mFilterObj != nullptr) {
         env->DeleteWeakGlobalRef(mFilterObj);
