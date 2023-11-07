@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d66ccc24_1fa9061c",
+        "filename": "tools/lint/framework/checks/src/main/java/com/google/android/lint/PermissionAnnotationDetector.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1944206
+      },
+      "writtenOn": "2023-11-07T15:34:37Z",
+      "side": 1,
+      "message": "I was initially surprised that this detector didn\u0027t extend `AidlImplementationDetector`.\n\nIs it because want to bail out if one of the annotations is already there, and skip the `isContainedInSubclassOfStub` logic?\n\nThere is also very similar logic (that we could potentially reuse) [here](https://source.corp.google.com/h/android/platform/superproject/+/master:frameworks/base/tools/lint/common/src/main/java/com/google/android/lint/aidl/EnforcePermissionUtils.kt;l\u003d33;drc\u003d96431b11ca53ec6dcb85f9e2f25b2208a540f95d), but I guess it\u0027s a bit more complex than this, even though it might get you the same result?",
+      "range": {
+        "startLine": 57,
+        "startChar": 12,
+        "endLine": 61,
+        "endChar": 41
+      },
+      "revId": "21d70cc8d11a73aed67c2e39cd63b7df50d5478c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5be7cb93_3bb32572",
+        "filename": "tools/lint/framework/checks/src/main/java/com/google/android/lint/PermissionAnnotationDetector.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1944206
+      },
+      "writtenOn": "2023-11-07T15:34:37Z",
+      "side": 1,
+      "message": "nit: do you need this one or can the method just exit?",
+      "range": {
+        "startLine": 69,
+        "startChar": 12,
+        "endLine": 69,
+        "endChar": 18
+      },
+      "revId": "21d70cc8d11a73aed67c2e39cd63b7df50d5478c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2986836d_f47502fd",
+        "filename": "tools/lint/framework/checks/src/test/java/com/google/android/lint/PermissionAnnotationDetectorTest.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1944206
+      },
+      "writtenOn": "2023-11-07T15:34:37Z",
+      "side": 1,
+      "message": "Should we test for false positives in the case 1) `isContainedInSubclassOfStub` returns `true`, 2) the method *does* have a super method, but 3) that super method is not an aidl method.\n\nMaking this up on the fly, maybe it\u0027s not possible:\n\n```\npublic class Bar extends IBar.Stub {\n  @Override\n  public void testMethod() { }\n  // not an AIDL method, just another method\n  public void someRandomMethod()\n}\n\npublic class Baz extends Bar {\n  @Override\n  public void someRandomMethod()\n}\n```\n\n`Baz#someRandomMethod`:\n1) `isContainedInSubclassOfStub`: true\n2) `parents.isEmpty()`: false\n\nWould this raise the issue, but be a FP?  I believe you discovered a similar problem with one of my original implementations recently.",
+      "range": {
+        "startLine": 54,
+        "startChar": 4,
+        "endLine": 54,
+        "endChar": 31
+      },
+      "revId": "21d70cc8d11a73aed67c2e39cd63b7df50d5478c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
