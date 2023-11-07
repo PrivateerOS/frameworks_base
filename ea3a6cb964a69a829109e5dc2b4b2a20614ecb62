@@ -34,6 +34,24 @@
       "parentUuid": "dc20a2b0_a3c5c5fb",
       "revId": "ea3a6cb964a69a829109e5dc2b4b2a20614ecb62",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2300c6cf_0ecb69a7",
+        "filename": "services/core/java/com/android/server/wm/ActivityRecord.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4222,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2023-11-07T10:30:57Z",
+      "side": 1,
+      "message": "The cherry-pick is merged to AOSP:\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/2817175",
+      "parentUuid": "d24a8aee_26503531",
+      "revId": "ea3a6cb964a69a829109e5dc2b4b2a20614ecb62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
