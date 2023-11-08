@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "756385dc_8f5a302c",
+        "filename": "tools/lint/framework/checks/src/main/java/com/google/android/lint/PermissionAnnotationDetector.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2023-11-08T03:01:19Z",
+      "side": 1,
+      "message": "No reason, I just forgot about AidlImplementationDetector. I will first fix the issue from your other comment. Thanks!",
+      "parentUuid": "d66ccc24_1fa9061c",
+      "range": {
+        "startLine": 57,
+        "startChar": 12,
+        "endLine": 61,
+        "endChar": 41
+      },
+      "revId": "21d70cc8d11a73aed67c2e39cd63b7df50d5478c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5be7cb93_3bb32572",
         "filename": "tools/lint/framework/checks/src/main/java/com/google/android/lint/PermissionAnnotationDetector.kt",
         "patchSetId": 1
@@ -60,6 +84,30 @@
       "writtenOn": "2023-11-07T15:34:37Z",
       "side": 1,
       "message": "Should we test for false positives in the case 1) `isContainedInSubclassOfStub` returns `true`, 2) the method *does* have a super method, but 3) that super method is not an aidl method.\n\nMaking this up on the fly, maybe it\u0027s not possible:\n\n```\npublic class Bar extends IBar.Stub {\n  @Override\n  public void testMethod() { }\n  // not an AIDL method, just another method\n  public void someRandomMethod()\n}\n\npublic class Baz extends Bar {\n  @Override\n  public void someRandomMethod()\n}\n```\n\n`Baz#someRandomMethod`:\n1) `isContainedInSubclassOfStub`: true\n2) `parents.isEmpty()`: false\n\nWould this raise the issue, but be a FP?  I believe you discovered a similar problem with one of my original implementations recently.",
+      "range": {
+        "startLine": 54,
+        "startChar": 4,
+        "endLine": 54,
+        "endChar": 31
+      },
+      "revId": "21d70cc8d11a73aed67c2e39cd63b7df50d5478c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2232cffd_85de89af",
+        "filename": "tools/lint/framework/checks/src/test/java/com/google/android/lint/PermissionAnnotationDetectorTest.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2023-11-08T03:01:19Z",
+      "side": 1,
+      "message": "Ack, create aosp/2821157 for it. I will merge that fix, before updating this change. Thanks.",
+      "parentUuid": "2986836d_f47502fd",
       "range": {
         "startLine": 54,
         "startChar": 4,
