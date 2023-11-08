@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c28740ff_9a41872b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2000378
+      },
+      "writtenOn": "2023-11-08T05:09:22Z",
+      "side": 1,
+      "message": "Uploaded the patch for https://partnerissuetracker.corp.google.com/issues/309573042.",
+      "revId": "29781f450d3acc1a1405a83a1a99bad73ed4ff91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
