@@ -16,6 +16,23 @@
       "message": "Hi Marvin, please review this CP. \n\nThis should downstream to android14-tests-dev with no conflict.",
       "revId": "566b3c6c300cd1a16e7da4e0a32b0aa699b6ad1a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd9d2e43_8919d05f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1891398
+      },
+      "writtenOn": "2023-11-09T09:23:23Z",
+      "side": 1,
+      "message": "Hi Fiona, is it possible to get OWNERS review for this CL, please? It is a conflict with aosp/2818398 since the OWNERS file was different between these 2 branches.\n\nThen, this should downstream to android14 branch with no conflict.",
+      "revId": "566b3c6c300cd1a16e7da4e0a32b0aa699b6ad1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
