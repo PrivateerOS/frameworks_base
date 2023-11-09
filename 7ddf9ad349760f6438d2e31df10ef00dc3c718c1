@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "052a3a35_a343ffdd",
+        "filename": "tools/lint/framework/checks/src/main/java/com/google/android/lint/PermissionAnnotationDetector.kt",
+        "patchSetId": 4
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1944206
+      },
+      "writtenOn": "2023-11-09T12:02:42Z",
+      "side": 1,
+      "message": "Please fix this WARNING reported by Build Warnings: the corresponding parameter in the supertype \u0027AidlImplementationDetector\u0027 is named \u0027body\u0027. This may cause problems when calling this function with named arguments.\n\nAnalyzer Description: Reports warnings that originate from build.log in the build artifacts.\nOwner: farivar@google.com\n\n    the corresponding parameter in the supertype \u0027AidlImplementationDetector\u0027 is named \u0027body\u0027. This may cause problems when calling this function with named arguments.\n          code: UBlockExpression\n          ^\n\nThis finding was found on https://android-build.googleplex.com/builds/build-details/P65225696/targets/errorprone-trunk_staging, but may also be present on other builds.\n\nThis is a different branch than your cl originated on (it was automerged), and thus might better reflect the state of the code in the git_main branch.",
+      "range": {
+        "startLine": 44,
+        "startChar": 7,
+        "endLine": 44,
+        "endChar": 28
+      },
+      "revId": "7ddf9ad349760f6438d2e31df10ef00dc3c718c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
