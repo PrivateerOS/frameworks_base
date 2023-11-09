@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4045cf43_17baa174",
+        "filename": "tools/lint/framework/checks/src/main/java/com/google/android/lint/PermissionAnnotationDetector.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2023-11-09T03:40:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "756385dc_8f5a302c",
+      "range": {
+        "startLine": 57,
+        "startChar": 12,
+        "endLine": 61,
+        "endChar": 41
+      },
+      "revId": "21d70cc8d11a73aed67c2e39cd63b7df50d5478c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5be7cb93_3bb32572",
@@ -61,6 +85,30 @@
       "writtenOn": "2023-11-07T15:34:37Z",
       "side": 1,
       "message": "nit: do you need this one or can the method just exit?",
+      "range": {
+        "startLine": 69,
+        "startChar": 12,
+        "endLine": 69,
+        "endChar": 18
+      },
+      "revId": "21d70cc8d11a73aed67c2e39cd63b7df50d5478c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86bd4fa2_87ffdfe4",
+        "filename": "tools/lint/framework/checks/src/main/java/com/google/android/lint/PermissionAnnotationDetector.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2023-11-09T03:40:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5be7cb93_3bb32572",
       "range": {
         "startLine": 69,
         "startChar": 12,
@@ -108,6 +156,30 @@
       "side": 1,
       "message": "Ack, create aosp/2821157 for it. I will merge that fix, before updating this change. Thanks.",
       "parentUuid": "2986836d_f47502fd",
+      "range": {
+        "startLine": 54,
+        "startChar": 4,
+        "endLine": 54,
+        "endChar": 31
+      },
+      "revId": "21d70cc8d11a73aed67c2e39cd63b7df50d5478c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "93116ccc_637c8eb6",
+        "filename": "tools/lint/framework/checks/src/test/java/com/google/android/lint/PermissionAnnotationDetectorTest.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2023-11-09T03:40:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2232cffd_85de89af",
       "range": {
         "startLine": 54,
         "startChar": 4,
