@@ -2,5 +2,9 @@
 
 include /services/core/java/com/android/server/display/OWNERS
 
+<<<<<<< TARGET BRANCH (c25a67 Merge "[DO NOT MERGE] Increase timeout for UIAutomation" int)
 marvinramin@google.com
 lcnathalie@google.com
+=======
+quxiangfang@google.com
+>>>>>>> SOURCE BRANCH (ee000f Merge "Merge "Update OWNERS (cherry picked from https://goog)
