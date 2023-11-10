@@ -22,6 +22,30 @@
       },
       "revId": "7ddf9ad349760f6438d2e31df10ef00dc3c718c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "78e04396_f5b25d9c",
+        "filename": "tools/lint/framework/checks/src/main/java/com/google/android/lint/PermissionAnnotationDetector.kt",
+        "patchSetId": 4
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2023-11-10T00:35:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "052a3a35_a343ffdd",
+      "range": {
+        "startLine": 44,
+        "startChar": 7,
+        "endLine": 44,
+        "endChar": 28
+      },
+      "revId": "7ddf9ad349760f6438d2e31df10ef00dc3c718c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
