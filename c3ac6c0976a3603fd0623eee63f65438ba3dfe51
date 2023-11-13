@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbbc9b12_4edc211f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958315
+      },
+      "writtenOn": "2023-11-13T10:39:41Z",
+      "side": 1,
+      "message": "Hi Anton,\n\nCould you please review this cl? This cl makes \"android.security.rkp_aidl-rust\" available for \"com.android.virt\" needed for pVM remote attestation.",
+      "revId": "c3ac6c0976a3603fd0623eee63f65438ba3dfe51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
