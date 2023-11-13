@@ -32,6 +32,7 @@ import android.system.keystore2.KeyEntryResponse;
 import android.system.keystore2.ResponseCode;
 import android.util.Log;
 
+import java.security.KeyStoreException;
 import java.util.Calendar;
 import java.util.Objects;
 
@@ -139,13 +140,20 @@ public class KeyStore2 {
         return new KeyStore2();
     }
 
-    @NonNull private synchronized IKeystoreService getService(boolean retryLookup) {
-        if (mBinder == null || retryLookup) {
-            mBinder = IKeystoreService.Stub.asInterface(ServiceManager
-                    .getService(KEYSTORE2_SERVICE_NAME));
-            Binder.allowBlocking(mBinder.asBinder());
+    private synchronized IKeystoreService getService(boolean retryLookup) throws
+            KeyStoreException {
+        try {
+            if (mBinder == null || retryLookup) {
+                mBinder = IKeystoreService.Stub.asInterface(ServiceManager
+                        .getService(KEYSTORE2_SERVICE_NAME));
+                Binder.allowBlocking(mBinder.asBinder());
+            }
+            Objects.requireNonNull(mBinder);
+        } catch (RemoteException e) {
+            Log.e(TAG, "error in getService", e);
+            throw new KeyStoreException(ResponseCode.SYSTEM_ERROR, "", e.getMessage());
         }
-        return Objects.requireNonNull(mBinder);
+        return mBinder;
     }
 
     void delete(KeyDescriptor descriptor) throws KeyStoreException {
