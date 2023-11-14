@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0701dcbe_9eba3802",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1891412
+      },
+      "writtenOn": "2023-11-14T19:37:56Z",
+      "side": 1,
+      "message": "Hi kyslov@, could you please BCO+1, it will cover DRNo approval. Thanks. \n\ndroidmonitored merge conflict: http://b/309911505",
+      "revId": "62bc9fd25c841a4fdeb81b1005230d9da71274cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
