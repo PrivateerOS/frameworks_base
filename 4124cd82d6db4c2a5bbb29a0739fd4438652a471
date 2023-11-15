@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "da878c30_9d6f6c20",
+        "filename": "core/java/android/os/OWNERS",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2023-11-15T05:54:08Z",
+      "side": 1,
+      "message": "can you move it like this, so we don\u0027t have the same list repeated?",
+      "range": {
+        "startLine": 11,
+        "startChar": 29,
+        "endLine": 11,
+        "endChar": 55
+      },
+      "revId": "4124cd82d6db4c2a5bbb29a0739fd4438652a471",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
