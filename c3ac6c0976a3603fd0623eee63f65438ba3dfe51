@@ -51,6 +51,24 @@
       "tag": "mailMessageId\u003d\u003cCAOye\u003d2EnZ0Nf4G1Tp8rd612zQYZZvvOwP8Zk9TqGZUP6JbvXVw@mail.gmail.com\u003e",
       "revId": "c3ac6c0976a3603fd0623eee63f65438ba3dfe51",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d824a2ae_67b56ab7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958315
+      },
+      "writtenOn": "2023-11-15T11:56:08Z",
+      "side": 1,
+      "message": "Yeah, I get it, but there are only three owners. Basically, this change is all about making \"android.security.rkp_aidl-rust\" available for \"com.android.virt\" so that we can do pVM remote attestation. In this case, could you rubberstamp the cl once Seth, who owns the RKP module, reviews it?\n\n+Seth, could you please take a look at this cl?",
+      "parentUuid": "c313e693_6df0c60a",
+      "revId": "c3ac6c0976a3603fd0623eee63f65438ba3dfe51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
