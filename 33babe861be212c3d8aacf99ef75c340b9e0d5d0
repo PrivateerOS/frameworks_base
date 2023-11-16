@@ -47,6 +47,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "934748bb_b153fbf5",
+        "filename": "THERMAL_OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1933945
+      },
+      "writtenOn": "2023-11-16T17:57:14Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "fc1f7d86_a9048e99",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 15
+      },
+      "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "320e87a0_4dfcf08b",
@@ -93,6 +117,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "54ca3040_fa2a780c",
+        "filename": "core/java/android/os/OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1933945
+      },
+      "writtenOn": "2023-11-16T17:57:14Z",
+      "side": 1,
+      "message": "I don\u0027t think we are expected to be power owners, PowerManager.java is special which includes the thermal APIs, which we would like to be owner.\n\nPowerManagerInternal is not necessary today as there isn\u0027t any thermal stuff, but I think it\u0027s ok to add it there just in case some other component needs a internal thermal entry point.",
+      "parentUuid": "4b4826e6_1daff151",
+      "range": {
+        "startLine": 8,
+        "startChar": 37,
+        "endLine": 8,
+        "endChar": 114
+      },
+      "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fac7c16a_19775c2b",
@@ -106,6 +154,54 @@
       "writtenOn": "2023-11-16T06:52:54Z",
       "side": 1,
       "message": "this seems like it should move to THERMAL_OWNERS, no?",
+      "range": {
+        "startLine": 1,
+        "startChar": 8,
+        "endLine": 1,
+        "endChar": 59
+      },
+      "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e0c95f0_8a3ff00f",
+        "filename": "services/tests/servicestests/src/com/android/server/power/OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1933945
+      },
+      "writtenOn": "2023-11-16T17:57:14Z",
+      "side": 1,
+      "message": "no I think, it\u0027s in reverse, more of thermal is a subset of power manager API",
+      "parentUuid": "fac7c16a_19775c2b",
+      "range": {
+        "startLine": 1,
+        "startChar": 8,
+        "endLine": 1,
+        "endChar": 59
+      },
+      "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12d6bc49_ea322132",
+        "filename": "services/tests/servicestests/src/com/android/server/power/OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1933945
+      },
+      "writtenOn": "2023-11-16T17:57:14Z",
+      "side": 1,
+      "message": "thermal APIs live within the power manager",
+      "parentUuid": "fac7c16a_19775c2b",
       "range": {
         "startLine": 1,
         "startChar": 8,
