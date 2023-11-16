@@ -26,6 +26,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fc1f7d86_a9048e99",
+        "filename": "THERMAL_OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1267775
+      },
+      "writtenOn": "2023-11-16T06:53:57Z",
+      "side": 1,
+      "message": "alphabet order please",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 15
+      },
+      "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "320e87a0_4dfcf08b",
         "filename": "core/java/android/os/OWNERS",
         "patchSetId": 5
