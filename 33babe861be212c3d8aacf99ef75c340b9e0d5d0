@@ -210,6 +210,30 @@
       },
       "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e3b5546_c61e910d",
+        "filename": "services/tests/servicestests/src/com/android/server/power/OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1933945
+      },
+      "writtenOn": "2023-11-16T17:59:44Z",
+      "side": 1,
+      "message": "Oh I misunderstood your Q, but curious will it cause circular dependency? As that specific power owner file also has a thermal owner reference.",
+      "parentUuid": "12d6bc49_ea322132",
+      "range": {
+        "startLine": 1,
+        "startChar": 8,
+        "endLine": 1,
+        "endChar": 59
+      },
+      "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
