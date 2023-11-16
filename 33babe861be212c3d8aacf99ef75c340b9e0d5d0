@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "222500b8_ec716c17",
+        "filename": "THERMAL_OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2023-11-16T06:52:54Z",
+      "side": 1,
+      "message": "Wei/Peiyong, please ack?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 14
+      },
+      "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "320e87a0_4dfcf08b",
+        "filename": "core/java/android/os/OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2023-11-16T06:52:54Z",
+      "side": 1,
+      "message": "Michael/Santos, can existing OWNERS ack?",
+      "range": {
+        "startLine": 7,
+        "startChar": 29,
+        "endLine": 7,
+        "endChar": 74
+      },
+      "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b4826e6_1daff151",
+        "filename": "core/java/android/os/OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2023-11-16T06:52:54Z",
+      "side": 1,
+      "message": "should there also be file:/POWER_OWNERS?",
+      "range": {
+        "startLine": 8,
+        "startChar": 37,
+        "endLine": 8,
+        "endChar": 114
+      },
+      "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fac7c16a_19775c2b",
+        "filename": "services/tests/servicestests/src/com/android/server/power/OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2023-11-16T06:52:54Z",
+      "side": 1,
+      "message": "this seems like it should move to THERMAL_OWNERS, no?",
+      "range": {
+        "startLine": 1,
+        "startChar": 8,
+        "endLine": 1,
+        "endChar": 59
+      },
+      "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
