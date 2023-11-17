@@ -96,6 +96,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cbd1ca27_3a4a1842",
+        "filename": "core/java/android/os/OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1933945
+      },
+      "writtenOn": "2023-11-17T22:18:10Z",
+      "side": 1,
+      "message": "Santos mentioned his concerns on exposing PowerManager* full stop so I\u0027m taking these off.",
+      "parentUuid": "320e87a0_4dfcf08b",
+      "range": {
+        "startLine": 7,
+        "startChar": 29,
+        "endLine": 7,
+        "endChar": 74
+      },
+      "revId": "33babe861be212c3d8aacf99ef75c340b9e0d5d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4b4826e6_1daff151",
         "filename": "core/java/android/os/OWNERS",
         "patchSetId": 5
