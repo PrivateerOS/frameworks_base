@@ -16,6 +16,29 @@
       "message": "Please help to review, thank you!",
       "revId": "4392f75ed4eb1011f97970bd2a62e672e89a749f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce4aeb93_d8c742c9",
+        "filename": "services/core/java/com/android/server/audio/SpatializerHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 970,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-11-20T11:10:54Z",
+      "side": 1,
+      "message": "a failure at this point can only be temporary (e.g. the native audio server ias restarting) so we can not reverse the state to NOT_SUPPORTED.\n\nWe should call postReset() instead.",
+      "range": {
+        "startLine": 970,
+        "startChar": 0,
+        "endLine": 970,
+        "endChar": 45
+      },
+      "revId": "4392f75ed4eb1011f97970bd2a62e672e89a749f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
