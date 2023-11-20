@@ -5969,11 +5969,7 @@ public class AudioService extends IAudioService.Stub
     /** @see AudioManager#getMode() */
     public int getMode() {
         synchronized (mDeviceBroker.mSetModeLock) {
-            SetModeDeathHandler currentModeHandler = getAudioModeOwnerHandler();
-            if (currentModeHandler != null) {
-                return currentModeHandler.getMode();
-            }
-            return AudioSystem.MODE_NORMAL;
+            return mMode.get();
         }
     }
 
