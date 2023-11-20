@@ -39,6 +39,30 @@
       },
       "revId": "4392f75ed4eb1011f97970bd2a62e672e89a749f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1d8c1b77_e37c8432",
+        "filename": "services/core/java/com/android/server/audio/SpatializerHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 970,
+      "author": {
+        "id": 1673919
+      },
+      "writtenOn": "2023-11-20T13:29:06Z",
+      "side": 1,
+      "message": "Ok, I have updated the change, help to review again, thank you!",
+      "parentUuid": "ce4aeb93_d8c742c9",
+      "range": {
+        "startLine": 970,
+        "startChar": 0,
+        "endLine": 970,
+        "endChar": 45
+      },
+      "revId": "4392f75ed4eb1011f97970bd2a62e672e89a749f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
