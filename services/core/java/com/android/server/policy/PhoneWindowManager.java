@@ -1737,15 +1737,14 @@ public class PhoneWindowManager implements WindowManagerPolicy {
 
     private void launchAllAppsAction() {
         Intent intent = new Intent(Intent.ACTION_ALL_APPS);
-        if (mHasFeatureLeanback) {
-            Intent intentLauncher = new Intent(Intent.ACTION_MAIN);
-            intentLauncher.addCategory(Intent.CATEGORY_HOME);
-            ResolveInfo resolveInfo = mPackageManager.resolveActivityAsUser(intentLauncher,
-                    PackageManager.MATCH_SYSTEM_ONLY,
-                    mCurrentUserId);
-            if (resolveInfo != null) {
-                intent.setPackage(resolveInfo.activityInfo.packageName);
-            }
+
+        Intent intentLauncher = new Intent(Intent.ACTION_MAIN);
+        intentLauncher.addCategory(Intent.CATEGORY_HOME);
+        ResolveInfo resolveInfo = mPackageManager.resolveActivityAsUser(intentLauncher,
+                PackageManager.MATCH_SYSTEM_ONLY,
+                mCurrentUserId);
+        if (resolveInfo != null) {
+            intent.setPackage(resolveInfo.activityInfo.packageName);
         }
         startActivityAsUser(intent, UserHandle.CURRENT);
     }
