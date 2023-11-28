@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "504ef740_fd623724",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1870086
+      },
+      "writtenOn": "2023-11-28T09:16:17Z",
+      "side": 1,
+      "message": "Hi, Google team, could you please the change or give some suggestions?DisplayShape#getShape is NonNull, but DisplayShape of DisplayInfo is Nullable, should we change the @NonNull to @Nullable? Thanks! cc @shawnlin@google.com",
+      "revId": "2809130a997a9b006d2cfb1ebfd8f9b8e18bd230",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
