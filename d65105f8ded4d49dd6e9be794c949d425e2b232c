@@ -3,6 +3,29 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "3704b324_4ac492ac",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2023-11-29T01:56:15Z",
+      "side": 1,
+      "message": "I just noticed that somehow I accidentally reset the Author and AuthorDate when rebasing this commit and fixing a conflict --- sorry about that.  Too late to fix now, but just for the record, the correct Author and AuthorDate can be found in PS1 as well as the original commit that this was cherry-picked from.",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 37
+      },
+      "revId": "d65105f8ded4d49dd6e9be794c949d425e2b232c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "fc1906e5_73b5621b",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 2
