@@ -16,6 +16,23 @@
       "message": "Hi Henry, please take a look.",
       "revId": "4bd0cbb2a249170f2a3af4e5b79af973c1349a51",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b23ca4a1_9f9435b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1891398
+      },
+      "writtenOn": "2023-11-30T11:38:32Z",
+      "side": 1,
+      "message": "Hi, Henry! Friendly ping",
+      "revId": "4bd0cbb2a249170f2a3af4e5b79af973c1349a51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
