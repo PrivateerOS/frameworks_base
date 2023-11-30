@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "21dbbc68_f3dc384c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1870086
+      },
+      "writtenOn": "2023-11-30T02:25:00Z",
+      "side": 1,
+      "message": "There are no cases that this is null currently, from coding perspective, \"displayShape !\u003d null \u0026\u0026 rotation !\u003d mDisplayInfo.rotation\", this means DisplayShape may be null, but the annotation of getShape is @NonNull. Meanwhile, the annotation of DisplayShape in DisplayInfo is also @Nullable. From the above, it is confusing.",
+      "parentUuid": "05f3bca0_a749c299",
+      "revId": "2809130a997a9b006d2cfb1ebfd8f9b8e18bd230",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "504ef740_fd623724",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
