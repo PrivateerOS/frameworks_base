@@ -16,6 +16,23 @@
       "message": "Please help to submit, thank you!",
       "revId": "be0757171d4f114b1a9357679412a1c0d9057686",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "364f377a_b27b4445",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1673919
+      },
+      "writtenOn": "2023-12-01T08:44:02Z",
+      "side": 1,
+      "message": "Hi Eric, this change looks need to be submitted manually, thank you!",
+      "revId": "be0757171d4f114b1a9357679412a1c0d9057686",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
