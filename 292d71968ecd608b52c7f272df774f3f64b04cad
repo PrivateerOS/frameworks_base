@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc2ef922_91f36639",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2023-12-01T07:49:08Z",
+      "side": 1,
+      "message": "This might have been fixed in next release, could you try:\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/2853062",
+      "revId": "292d71968ecd608b52c7f272df774f3f64b04cad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
