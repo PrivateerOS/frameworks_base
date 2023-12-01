@@ -16,6 +16,40 @@
       "message": "Seems reasonable to me. Nothing looks out of place or confusing, to my read.",
       "revId": "e68872baa71aafffda5b6590a8af65bcd64571c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8af59caa_c84eddbd",
+        "filename": "core/java/android/os/GraphicsEnvironment.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 378,
+      "author": {
+        "id": 1670415
+      },
+      "writtenOn": "2023-12-01T16:43:06Z",
+      "side": 1,
+      "message": "IIRC, String + plus operation has great performance enough, and don\u0027t need to use StringBuilder here.",
+      "revId": "e68872baa71aafffda5b6590a8af65bcd64571c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1b3f9af_697ee92c",
+        "filename": "core/jni/android_os_GraphicsEnvironment.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1670415
+      },
+      "writtenOn": "2023-12-01T16:43:06Z",
+      "side": 1,
+      "message": "Maybe using active_runtime.json for other architecture? AOSP is supporting RISC-V for Android(https://opensource.googleblog.com/2023/10/android-and-risc-v-what-you-need-to-know.html), and active_runtime.json is the default active_runtime.json if loader doesn\u0027t find active_runtime.\u003carch\u003e.json(https://registry.khronos.org/OpenXR/specs/1.0/loader.html#active-runtime-information). Logically, it\u0027s better to use active_runtime.json as default fallback for *other* architectures now.",
+      "revId": "e68872baa71aafffda5b6590a8af65bcd64571c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
