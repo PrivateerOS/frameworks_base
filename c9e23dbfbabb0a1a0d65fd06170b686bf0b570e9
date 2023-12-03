@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46003f08_e3daa2df",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396139
+      },
+      "writtenOn": "2023-12-03T03:00:35Z",
+      "side": 1,
+      "message": "Hello,\n\nSimilar to the setUidMode in change 2843775, AppOpsService#setMode will trigger callbacks regardless of whether PackageMode actually changes. This will cause unnecessary messages to accumulate in the MainHandler, which will lead to some abnormal problems. Please help review, thank you.",
+      "revId": "c9e23dbfbabb0a1a0d65fd06170b686bf0b570e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
