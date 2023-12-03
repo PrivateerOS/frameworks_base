@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc2b05d4_9a4cff55",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396139
+      },
+      "writtenOn": "2023-12-03T04:02:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eb1b495d_ecc65f6f",
+      "revId": "3abb7b903d2811b96e6d441d2919889c6bd3233d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f93912d3_82353ce3",
@@ -67,6 +85,24 @@
       "side": 1,
       "message": "The change is 8e4efdb \"Exclude TYPE_PRIVATE_PRESENTATION app visiblity\". It should be available in partner git (partner-android.googlesource.com) branch t-fs-release. If it is not accessible from your side, then may need to wait for the next public release.",
       "parentUuid": "6533be26_6bd76eb4",
+      "revId": "3abb7b903d2811b96e6d441d2919889c6bd3233d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f6a5d2d_e3aa5161",
+        "filename": "services/core/java/com/android/server/wm/WindowState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3536,
+      "author": {
+        "id": 1396139
+      },
+      "writtenOn": "2023-12-03T04:02:41Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "7ae40c34_7f2fe678",
       "revId": "3abb7b903d2811b96e6d441d2919889c6bd3233d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
