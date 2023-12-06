@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e75515c_1081d87f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060398
+      },
+      "writtenOn": "2023-12-06T18:44:26Z",
+      "side": 1,
+      "message": "Given the receiver is already open behind the permission \"android.permission.DUMP\", anyone with this permission can already call the receiver.\nI am not sure if we need to make this broadcast protected in that case, we can just send the directed broadcast to the Traceur package",
+      "revId": "863f32a434d4fab5410d23739ac33a5abfd31ec9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
