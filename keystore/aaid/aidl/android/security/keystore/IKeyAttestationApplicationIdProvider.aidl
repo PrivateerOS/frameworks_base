@@ -22,6 +22,9 @@ import android.security.keystore.KeyAttestationApplicationId;
 interface IKeyAttestationApplicationIdProvider {
     /**
      * Provides information describing the possible applications identified by a UID.
+     * If we fail to get the package ids we will throw a ServiceSpecificException with
+     * the KeyAttestationApplicationResult#GET_ATTESTATION_APPLICATION_ID_FAILED error
+     * code.
      * @hide
      */
     KeyAttestationApplicationId getKeyAttestationApplicationId(int uid);
