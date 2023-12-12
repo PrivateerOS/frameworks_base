@@ -16,6 +16,24 @@
       "message": "Is there a screenshot of what this dialog looks like? (Just so I don\u0027t have to imagine it from the code)",
       "revId": "7ed1b61d5cc7aeb708fb7ffe94488cddd293658b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9fe0e608_89a0ebb9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2023-12-12T18:37:35Z",
+      "side": 1,
+      "message": "my mistake, plesae find it attached to the Bug 😊.",
+      "parentUuid": "41ff363d_527fedc0",
+      "revId": "7ed1b61d5cc7aeb708fb7ffe94488cddd293658b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
