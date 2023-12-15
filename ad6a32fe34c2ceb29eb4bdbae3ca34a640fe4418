@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d04f85d6_c75a998a",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1435,
+      "author": {
+        "id": 1966927
+      },
+      "writtenOn": "2023-12-15T05:48:07Z",
+      "side": 1,
+      "message": "Only difference seems to be that the exception in the wtf below will not be wrapped in IllegalStateException but no issues with that.",
+      "revId": "ad6a32fe34c2ceb29eb4bdbae3ca34a640fe4418",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
