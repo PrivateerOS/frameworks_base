@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9719d15_20d83825",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096713
+      },
+      "writtenOn": "2023-12-16T00:09:08Z",
+      "side": 1,
+      "message": "(Internal link) https://android-build.corp.google.com/abtd/run/L97700030000862300/ is testing this revert to fix this build.  If that build run succeeds, then I\u0027m going to push pretty hard to get this revert landed.",
+      "revId": "8d8898c902fcd50cc453c1a5dbdb2151593123e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
