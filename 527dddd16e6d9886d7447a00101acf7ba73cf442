@@ -306,6 +306,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e04a7113_c3ce4f95",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluatorNextNwMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T20:20:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9b5e7c3c_2820766a",
+      "range": {
+        "startLine": 90,
+        "startChar": 8,
+        "endLine": 90,
+        "endChar": 25
+      },
+      "revId": "527dddd16e6d9886d7447a00101acf7ba73cf442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b4eb4b84_c918b428",
@@ -366,6 +390,30 @@
       "writtenOn": "2023-12-20T01:00:09Z",
       "side": 1,
       "message": "d",
+      "range": {
+        "startLine": 247,
+        "startChar": 17,
+        "endLine": 247,
+        "endChar": 18
+      },
+      "revId": "527dddd16e6d9886d7447a00101acf7ba73cf442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b1d6d6b_14b80d65",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluatorNextNwMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T20:20:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "72019628_ecdc44ce",
       "range": {
         "startLine": 247,
         "startChar": 17,

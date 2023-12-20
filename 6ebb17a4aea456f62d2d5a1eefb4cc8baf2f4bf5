@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "37f65143_60292285",
+        "filename": "tests/vcn/java/com/android/server/vcn/routeselection/UnderlyingNetworkControllerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T20:20:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f9f683af_6f06f4bd",
+      "revId": "6ebb17a4aea456f62d2d5a1eefb4cc8baf2f4bf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "20ab3a6d_d9c4ea93",
@@ -31,6 +49,30 @@
       "writtenOn": "2023-12-20T01:00:09Z",
       "side": 1,
       "message": "move to refactoring CL",
+      "range": {
+        "startLine": 800,
+        "startChar": 39,
+        "endLine": 800,
+        "endChar": 68
+      },
+      "revId": "6ebb17a4aea456f62d2d5a1eefb4cc8baf2f4bf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e9cde8b_0b31afe3",
+        "filename": "tests/vcn/java/com/android/server/vcn/routeselection/UnderlyingNetworkControllerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 800,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T20:20:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "20ab3a6d_d9c4ea93",
       "range": {
         "startLine": 800,
         "startChar": 39,
