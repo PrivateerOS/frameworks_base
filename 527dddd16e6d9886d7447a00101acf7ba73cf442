@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "228cd5d9_f9dabf8f",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1893,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T01:00:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f852bec6_73f567f1",
+      "range": {
+        "startLine": 1892,
+        "startChar": 58,
+        "endLine": 1893,
+        "endChar": 24
+      },
+      "revId": "527dddd16e6d9886d7447a00101acf7ba73cf442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "30e25579_c9904c64",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-12-15T22:53:39Z",
       "side": 1,
       "message": "Hmm, this is starting to evolve past a callback... Are we encapsulating in the right layer?",
+      "range": {
+        "startLine": 440,
+        "startChar": 8,
+        "endLine": 440,
+        "endChar": 31
+      },
+      "revId": "527dddd16e6d9886d7447a00101acf7ba73cf442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e0171e3_e43e07ef",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T01:00:09Z",
+      "side": 1,
+      "message": "Fixed it in aosp/2864848 by moving mUnderlyingNetworkRecords out of the callback",
+      "parentUuid": "30e25579_c9904c64",
       "range": {
         "startLine": 440,
         "startChar": 8,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "139808ce_e4e2aa22",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluatorNextNwMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T01:00:09Z",
+      "side": 1,
+      "message": "Moved to UnderlyingNetworkEvaluator",
+      "parentUuid": "f1f2bf2b_c3748355",
+      "range": {
+        "startLine": 43,
+        "startChar": 88,
+        "endLine": 44,
+        "endChar": 31
+      },
+      "revId": "527dddd16e6d9886d7447a00101acf7ba73cf442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c81bcf4d_1bf1d90a",
@@ -83,6 +155,30 @@
       "writtenOn": "2023-12-15T22:53:39Z",
       "side": 1,
       "message": "Nit transform",
+      "range": {
+        "startLine": 46,
+        "startChar": 70,
+        "endLine": 46,
+        "endChar": 79
+      },
+      "revId": "527dddd16e6d9886d7447a00101acf7ba73cf442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "43a3a1c6_bfb1fdd1",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluatorNextNwMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T01:00:09Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "c81bcf4d_1bf1d90a",
       "range": {
         "startLine": 46,
         "startChar": 70,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4ef5a35_c691a859",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluatorNextNwMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T01:00:09Z",
+      "side": 1,
+      "message": "Obsolete:  Merged this class into UnderlyingNetworkEvaluator",
+      "parentUuid": "420caad8_cd9f43bc",
+      "range": {
+        "startLine": 50,
+        "startChar": 13,
+        "endLine": 50,
+        "endChar": 52
+      },
+      "revId": "527dddd16e6d9886d7447a00101acf7ba73cf442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "753dc216_6291303b",
@@ -129,6 +249,30 @@
       "writtenOn": "2023-12-15T22:53:39Z",
       "side": 1,
       "message": "Should this be a list, so we can add/remove as needed?",
+      "range": {
+        "startLine": 58,
+        "startChar": 27,
+        "endLine": 58,
+        "endChar": 47
+      },
+      "revId": "527dddd16e6d9886d7447a00101acf7ba73cf442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9701c8d8_2fb3beaf",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluatorNextNwMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T01:00:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "753dc216_6291303b",
       "range": {
         "startLine": 58,
         "startChar": 27,
@@ -180,6 +324,53 @@
         "startChar": 28,
         "endLine": 99,
         "endChar": 36
+      },
+      "revId": "527dddd16e6d9886d7447a00101acf7ba73cf442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b5a897e_8ea2628c",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluatorNextNwMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T01:00:09Z",
+      "side": 1,
+      "message": "Renamed",
+      "parentUuid": "b4eb4b84_c918b428",
+      "range": {
+        "startLine": 99,
+        "startChar": 28,
+        "endLine": 99,
+        "endChar": 36
+      },
+      "revId": "527dddd16e6d9886d7447a00101acf7ba73cf442",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72019628_ecdc44ce",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluatorNextNwMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-20T01:00:09Z",
+      "side": 1,
+      "message": "d",
+      "range": {
+        "startLine": 247,
+        "startChar": 17,
+        "endLine": 247,
+        "endChar": 18
       },
       "revId": "527dddd16e6d9886d7447a00101acf7ba73cf442",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
