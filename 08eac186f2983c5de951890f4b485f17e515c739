@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "76061a52_0919c2b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2005120
+      },
+      "writtenOn": "2023-12-20T00:46:05Z",
+      "side": 1,
+      "message": "Upstream from Meta. This substitute previous patch https://android-review.googlesource.com/c/platform/frameworks/base/+/2610240/1",
+      "revId": "08eac186f2983c5de951890f4b485f17e515c739",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
