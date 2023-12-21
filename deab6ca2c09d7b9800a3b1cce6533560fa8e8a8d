@@ -63,6 +63,30 @@
       },
       "revId": "deab6ca2c09d7b9800a3b1cce6533560fa8e8a8d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b124195_9da4b172",
+        "filename": "libs/hwui/hwui/Bitmap.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1001100
+      },
+      "writtenOn": "2023-12-21T18:21:15Z",
+      "side": 1,
+      "message": "I did a quick try by calling `allocateHeapBitmap(SkBitmap* bitmap)`. As the header documentation suggests, that only allocates a new empty bitmap and does not fill it like `allocateHardwareBitmap(const SkBitmap\u0026 bitmap)` does.\n\nNow, there are 2 aspects heres:\n1- On one hand, the core issue on this bug is that BitmapFactory.decodeStream() is filling a temporary heap-allocated bitmap and then using `allocateHardwareBitmap()` to create the bitmap to return. We could thus just return the temporay bitmap as-is, or using one of the Bitmap wrapper methods and achieve the same result without any copy (as long as the underlying pixel storage is ref counted or something).\n2- On the other hand, doing so would violate the constness contract of this method by returning a bitmap that is linked to its source, and thus would be potentially modifiable if the source is mutable. Since this is a generic method, it\u0027s safer to just abide by its definition and return an actual copy.",
+      "parentUuid": "557b2636_2ead76a6",
+      "range": {
+        "startLine": 111,
+        "startChar": 0,
+        "endLine": 113,
+        "endChar": 0
+      },
+      "revId": "deab6ca2c09d7b9800a3b1cce6533560fa8e8a8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
