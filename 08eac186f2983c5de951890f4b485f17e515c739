@@ -16,6 +16,29 @@
       "message": "Upstream from Meta. This substitute previous patch https://android-review.googlesource.com/c/platform/frameworks/base/+/2610240/1",
       "revId": "08eac186f2983c5de951890f4b485f17e515c739",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce071b14_bc504365",
+        "filename": "core/java/com/android/internal/os/BaseCommand.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2023-12-21T16:54:03Z",
+      "side": 1,
+      "message": "- Actually, sorry, no... I misread it. This class doesn\u0027t actually use mArgs, and it seems like the output is fixed to System.out and System.err.\n\n- You also want to lush stdout before System.exit(1) too.\n\n- So let\u0027s refactor it like this?\n```\n        int status \u003d 1\n        try {\n            onRun();\n            status \u003d 0;\n        } catch (IllegalArgumentException e) {\n            onShowUsage(System.err);\n            System.err.println();\n            System.err.println(\"Error: \" + e.getMessage());\n        } catch (Exception e) {\n            e.printStackTrace(System.err);\n        } finally {\n            System.out.flish();\n            System.err.flish();\n        }\n        if (status !\u003d 0) {\n            System.exit(status);\n        }\n    }\n````",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 80,
+        "endChar": 9
+      },
+      "revId": "08eac186f2983c5de951890f4b485f17e515c739",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
