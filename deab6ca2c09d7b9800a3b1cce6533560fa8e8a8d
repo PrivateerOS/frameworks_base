@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc172369_bed067f6",
+        "filename": "libs/hwui/hwui/Bitmap.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2023-12-21T07:05:39Z",
+      "side": 1,
+      "message": "Nice, thanks for catching this.\n\nJust to confirm, is this the header comment?\n\nhttps://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/libs/hwui/hwui/Bitmap.h;l\u003d66-74?q\u003dallocateHeapBitmap%20\n\nIt says \"The factories that accept const SkBitmap\u0026 as a param will copy the contents of the provided bitmap into the newly allocated buffer.\"\n\nShould this then call the Bitmap::allocateHeapBitmap(SkBitmap* bitmap) below?",
+      "range": {
+        "startLine": 111,
+        "startChar": 0,
+        "endLine": 113,
+        "endChar": 0
+      },
+      "revId": "deab6ca2c09d7b9800a3b1cce6533560fa8e8a8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
