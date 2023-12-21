@@ -39,6 +39,30 @@
       },
       "revId": "deab6ca2c09d7b9800a3b1cce6533560fa8e8a8d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "557b2636_2ead76a6",
+        "filename": "libs/hwui/hwui/Bitmap.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1001100
+      },
+      "writtenOn": "2023-12-21T17:40:39Z",
+      "side": 1,
+      "message": "There\u0027s already a call to allocateHeapBitmap at line 109.\nIt\u0027s not entirely clear how the other call allocateHeapBitmap(SkBitmap* bitmap) differs. Implementation defers to a wrapper. I can try it.",
+      "parentUuid": "bc172369_bed067f6",
+      "range": {
+        "startLine": 111,
+        "startChar": 0,
+        "endLine": 113,
+        "endChar": 0
+      },
+      "revId": "deab6ca2c09d7b9800a3b1cce6533560fa8e8a8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
