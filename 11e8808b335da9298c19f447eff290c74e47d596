@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e871e853_adbec50e",
+        "filename": "libs/hwui/hwui/Bitmap.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2023-12-21T22:28:31Z",
+      "side": 1,
+      "message": "But you mentioned that the Bitmap::allocateHeapBitmap(SkBitmap *) below does not do copying?\n\nWould it be more accurate to say that the Android version of allocateHardwareBitmap does copying as well, so the host one should do copying?",
+      "revId": "11e8808b335da9298c19f447eff290c74e47d596",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e23f0612_89fec7c1",
+        "filename": "libs/hwui/hwui/Bitmap.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2023-12-21T22:28:31Z",
+      "side": 1,
+      "message": "Are there any alternative APIs for this? Isn\u0027t it possible for the memory layout of one bitmap to be different than the memory layout of another bitmap, like if the Bitmap.Config format is different?",
+      "revId": "11e8808b335da9298c19f447eff290c74e47d596",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
