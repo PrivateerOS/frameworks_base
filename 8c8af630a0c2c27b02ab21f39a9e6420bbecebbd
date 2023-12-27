@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0360f1a_e8f1d795",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1625880
+      },
+      "writtenOn": "2023-12-27T09:08:38Z",
+      "side": 1,
+      "message": "Wouldn\u0027t making the symbol / API version parser:\n\n* ignore this whitespace\n* error out on unexpected syntax\n\nbe a better change?",
+      "revId": "8c8af630a0c2c27b02ab21f39a9e6420bbecebbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
