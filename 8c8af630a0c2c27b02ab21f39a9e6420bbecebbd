@@ -34,6 +34,24 @@
       "parentUuid": "d0360f1a_e8f1d795",
       "revId": "8c8af630a0c2c27b02ab21f39a9e6420bbecebbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50c5b2fb_2d1af368",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2023-12-27T18:59:18Z",
+      "side": 1,
+      "message": "Doing that is exactly how I discovered this issue. See http://r.android.com/2886370. This no-op and the fix to remove spaces are in two separate changes so that they can be submitted in an order-independent way.",
+      "parentUuid": "e8bec80e_fc8f7da1",
+      "revId": "8c8af630a0c2c27b02ab21f39a9e6420bbecebbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
