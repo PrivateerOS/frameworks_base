@@ -39,6 +39,30 @@
       },
       "revId": "08eac186f2983c5de951890f4b485f17e515c739",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "46b9a470_10237ff7",
+        "filename": "core/java/com/android/internal/os/BaseCommand.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 2005120
+      },
+      "writtenOn": "2024-01-02T23:32:25Z",
+      "side": 1,
+      "message": "Just to keep the original behavior, I will add the status \u003d 0 in the IllegalArgument exception case, so the system only exits when it is any other exception besides IllegalArgument.",
+      "parentUuid": "ce071b14_bc504365",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 80,
+        "endChar": 9
+      },
+      "revId": "08eac186f2983c5de951890f4b485f17e515c739",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
