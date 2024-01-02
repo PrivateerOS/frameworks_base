@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb45fa3a_c8c50ca7",
+        "filename": "native/graphics/jni/libjnigraphics.map.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2024-01-02T19:23:24Z",
+      "side": 0,
+      "message": "these should all be fixed to `introduced\u003d31` not dropped. I\u0027m guessing that setting it to 31 causes some other build failure though? Can that be captured in a bug so it is fixed (filed against CoGs team)?",
+      "range": {
+        "startLine": 21,
+        "startChar": 31,
+        "endLine": 21,
+        "endChar": 49
+      },
+      "revId": "daf616ad5a4a03072f737d8d24e50c059fb36fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
