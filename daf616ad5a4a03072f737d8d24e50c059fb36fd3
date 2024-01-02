@@ -46,6 +46,30 @@
       },
       "revId": "daf616ad5a4a03072f737d8d24e50c059fb36fd3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12109296_760d1a8c",
+        "filename": "native/graphics/jni/libjnigraphics.map.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2024-01-02T19:26:02Z",
+      "side": 0,
+      "message": "Clearly I don\u0027t know how gerrit works, just realized that\u0027s a child CL of this CL. Carry on...",
+      "parentUuid": "1fd7a86c_e535dedb",
+      "range": {
+        "startLine": 21,
+        "startChar": 31,
+        "endLine": 21,
+        "endChar": 49
+      },
+      "revId": "daf616ad5a4a03072f737d8d24e50c059fb36fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
