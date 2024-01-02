@@ -22,6 +22,30 @@
       },
       "revId": "daf616ad5a4a03072f737d8d24e50c059fb36fd3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fd7a86c_e535dedb",
+        "filename": "native/graphics/jni/libjnigraphics.map.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2024-01-02T19:24:18Z",
+      "side": 0,
+      "message": "Oh, wait, you already did that over here instead: https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2887226\n\nLet\u0027s go with that CL instead",
+      "parentUuid": "bb45fa3a_c8c50ca7",
+      "range": {
+        "startLine": 21,
+        "startChar": 31,
+        "endLine": 21,
+        "endChar": 49
+      },
+      "revId": "daf616ad5a4a03072f737d8d24e50c059fb36fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
