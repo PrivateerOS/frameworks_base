@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7fe2becf_4f717ea4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096713
+      },
+      "writtenOn": "2024-01-02T17:06:57Z",
+      "side": 1,
+      "message": "I\u0027ve started https://android-build.corp.google.com/abtd/run/L40500030001080955/ to confirm this reland doesn\u0027t break the same Android Go \"next\" build it did before.  I\u0027d like to get confirmation from that before landing this.  Thanks!",
+      "revId": "225bfb760a3dade91aa599a86ecc3e818fa96b20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
