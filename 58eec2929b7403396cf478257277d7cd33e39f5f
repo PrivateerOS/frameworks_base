@@ -70,6 +70,24 @@
       "parentUuid": "9fd3d10e_efb6207a",
       "revId": "58eec2929b7403396cf478257277d7cd33e39f5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f0051134_92fa2feb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1962375
+      },
+      "writtenOn": "2024-01-03T17:40:00Z",
+      "side": 1,
+      "message": "As described in https://yaqs.corp.google.com/eng/q/9047495256387354624#a1 and Soong [documentation](https://android.googlesource.com/platform/build/soong/+/master/README.md#soong-config-variables), you would need to call `soong_config_set` in the `.mk` file to utilize the config variables, which is not being done in aosp/2892902. Can you please try if this resolves the local test failures?\n\nAlso, looking at the presubmit error messages in the change, you would need to call `java.PrepareForTestWithJavaDefaultModules` to resolve the undefined modules error.",
+      "parentUuid": "9d21fb70_ab2a120d",
+      "revId": "58eec2929b7403396cf478257277d7cd33e39f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
