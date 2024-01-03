@@ -34,6 +34,24 @@
       "parentUuid": "db47bd7d_1768f738",
       "revId": "58eec2929b7403396cf478257277d7cd33e39f5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9fd3d10e_efb6207a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2024-01-03T16:24:05Z",
+      "side": 1,
+      "message": "It looks like there\u0027s no combined_apis_defaults module type.  Having defaults is unfortunately opt-in for module types in soong.  Can you add it instead of doing this change.\n\nYou can follow the example of filegroup_defaults: https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:build/soong/android/filegroup.go;l\u003d33",
+      "parentUuid": "01bbe02a_dbcd9c2d",
+      "revId": "58eec2929b7403396cf478257277d7cd33e39f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
