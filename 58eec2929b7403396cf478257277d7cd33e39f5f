@@ -16,6 +16,24 @@
       "message": "Are you able to use soong config variables instead of adding this?\n\nhttps://yaqs.corp.google.com/eng/q/9047495256387354624#a1",
       "revId": "58eec2929b7403396cf478257277d7cd33e39f5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01bbe02a_dbcd9c2d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-01-03T16:05:37Z",
+      "side": 1,
+      "message": "Yes, I tried that: aosp/2882815, but it doesn\u0027t seem to working when I test it locally. (test case: aosp/2892902)",
+      "parentUuid": "db47bd7d_1768f738",
+      "revId": "58eec2929b7403396cf478257277d7cd33e39f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
