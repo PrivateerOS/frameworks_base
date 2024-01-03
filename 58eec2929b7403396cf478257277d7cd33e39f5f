@@ -52,6 +52,24 @@
       "parentUuid": "01bbe02a_dbcd9c2d",
       "revId": "58eec2929b7403396cf478257277d7cd33e39f5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d21fb70_ab2a120d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-01-03T16:48:55Z",
+      "side": 1,
+      "message": "I did came across filegroup_defaults, and following that I added `combined_api_defaults` (aosp/2882815).\n\nWhen testing it to check if it\u0027s working correctly (aosp/2892902), I printed the values of bootclasspath/system_server_class_path, it doesn\u0027t seem to be picking the new libraries (which are controlled using product variables) irrespective of the flag value in the test case.\n\nI\u0027m not sure if I\u0027m doing something incorrectly while adding `combined_api_defaults`, tried to keep very similar to `filegroup_defaults`, but that just doesn\u0027t seem to work\n\nAlso, although this is not the standard way of using soong config variable, but in my view this solution of controlling the new libraries seems better. I\u0027m open to do it using config variables, if you can please suggest a fix in aosp/2882815, that could make it work. Thanks!",
+      "parentUuid": "9fd3d10e_efb6207a",
+      "revId": "58eec2929b7403396cf478257277d7cd33e39f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
