@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db47bd7d_1768f738",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2024-01-03T16:02:06Z",
+      "side": 1,
+      "message": "Are you able to use soong config variables instead of adding this?\n\nhttps://yaqs.corp.google.com/eng/q/9047495256387354624#a1",
+      "revId": "58eec2929b7403396cf478257277d7cd33e39f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
