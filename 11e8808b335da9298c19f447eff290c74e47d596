@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a56fc57_88066f69",
+        "filename": "libs/hwui/hwui/Bitmap.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1001100
+      },
+      "writtenOn": "2024-01-08T19:04:08Z",
+      "side": 1,
+      "message": "I am purposely paraphrasing the comment from the header, and I do not try to reinterpret it. I think the header description is both clear and sufficient, it\u0027s just useful to have it here for context.",
+      "parentUuid": "e871e853_adbec50e",
+      "revId": "11e8808b335da9298c19f447eff290c74e47d596",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e23f0612_89fec7c1",
@@ -31,6 +49,24 @@
       "writtenOn": "2023-12-21T22:28:31Z",
       "side": 1,
       "message": "Are there any alternative APIs for this? Isn\u0027t it possible for the memory layout of one bitmap to be different than the memory layout of another bitmap, like if the Bitmap.Config format is different?",
+      "revId": "11e8808b335da9298c19f447eff290c74e47d596",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c3c96dc_4571b028",
+        "filename": "libs/hwui/hwui/Bitmap.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1001100
+      },
+      "writtenOn": "2024-01-08T19:04:08Z",
+      "side": 1,
+      "message": "The new bitmap is created on the previous line using the Bitmap.info from the source. How could they have different color configuration?",
+      "parentUuid": "e23f0612_89fec7c1",
       "revId": "11e8808b335da9298c19f447eff290c74e47d596",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
