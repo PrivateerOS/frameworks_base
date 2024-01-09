@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95876876_0cb29ae3",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2024-01-09T06:41:47Z",
+      "side": 1,
+      "message": "Nit: this could also be \"minutes\"",
+      "range": {
+        "startLine": 135,
+        "startChar": 69,
+        "endLine": 135,
+        "endChar": 75
+      },
+      "revId": "0357c7a137d8aeff3476fccb58562adf41a11cd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b9180c5_5094b7b1",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2024-01-09T06:41:47Z",
+      "side": 1,
+      "message": "Does this need to be in the previous CL?",
+      "range": {
+        "startLine": 457,
+        "startChar": 62,
+        "endLine": 457,
+        "endChar": 81
+      },
+      "revId": "0357c7a137d8aeff3476fccb58562adf41a11cd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff24fa48_9c3fec9f",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2024-01-09T06:41:47Z",
+      "side": 1,
+      "message": "should some of these have RequireNonNull checks?",
+      "range": {
+        "startLine": 84,
+        "startChar": 0,
+        "endLine": 84,
+        "endChar": 33
+      },
+      "revId": "0357c7a137d8aeff3476fccb58562adf41a11cd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d02176e5_ccba70b7",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2024-01-09T06:41:47Z",
+      "side": 1,
+      "message": "Can this be inlined as final on the declaration?",
+      "range": {
+        "startLine": 86,
+        "startChar": 0,
+        "endLine": 86,
+        "endChar": 42
+      },
+      "revId": "0357c7a137d8aeff3476fccb58562adf41a11cd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3651e4a2_3570a747",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2024-01-09T06:41:47Z",
+      "side": 1,
+      "message": "Do we have a way to track this to make sure it doesn\u0027t get lost? (that or a CL that will do so)",
+      "range": {
+        "startLine": 234,
+        "startChar": 0,
+        "endLine": 234,
+        "endChar": 78
+      },
+      "revId": "0357c7a137d8aeff3476fccb58562adf41a11cd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
