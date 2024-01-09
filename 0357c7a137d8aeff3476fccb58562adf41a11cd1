@@ -137,6 +137,30 @@
       },
       "revId": "0357c7a137d8aeff3476fccb58562adf41a11cd1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5bda0029_ec1d9881",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2024-01-09T06:48:08Z",
+      "side": 1,
+      "message": "Oh, I think I see it. stopping a metric resets the validation failure state; is that the thing I was missing?",
+      "parentUuid": "dc0b76f7_9030e2a0",
+      "range": {
+        "startLine": 257,
+        "startChar": 24,
+        "endLine": 257,
+        "endChar": 46
+      },
+      "revId": "0357c7a137d8aeff3476fccb58562adf41a11cd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
