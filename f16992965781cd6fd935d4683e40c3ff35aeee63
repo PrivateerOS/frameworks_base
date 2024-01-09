@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed8ea92f_0f06f7aa",
+        "filename": "core/java/com/android/internal/util/RingBuffer.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-01-09T16:41:36Z",
+      "side": 1,
+      "message": "It looks like we don\u0027t use `newBacking` or `capacity` elsewhere, any reason not to simply pass in the created buffer as an arg?",
+      "range": {
+        "startLine": 60,
+        "startChar": 43,
+        "endLine": 60,
+        "endChar": 54
+      },
+      "revId": "f16992965781cd6fd935d4683e40c3ff35aeee63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
