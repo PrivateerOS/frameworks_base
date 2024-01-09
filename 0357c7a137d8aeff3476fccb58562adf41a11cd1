@@ -114,6 +114,29 @@
       },
       "revId": "0357c7a137d8aeff3476fccb58562adf41a11cd1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc0b76f7_9030e2a0",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2024-01-09T06:46:48Z",
+      "side": 1,
+      "message": "Tied to this other comment: https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2873077/14/services/core/java/com/android/server/vcn/routeselection/IpSecPacketLossDetector.java#197\n\nWill this trigger a loop? Will the monitor have updated to show that validation is no longer failing? I would guess there\u0027s something I\u0027m missing as to why this will work properly, but I\u0027m missing it...",
+      "range": {
+        "startLine": 257,
+        "startChar": 24,
+        "endLine": 257,
+        "endChar": 46
+      },
+      "revId": "0357c7a137d8aeff3476fccb58562adf41a11cd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
