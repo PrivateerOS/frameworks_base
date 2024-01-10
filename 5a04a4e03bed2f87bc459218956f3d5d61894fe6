@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89b77b68_0b3ac553",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2024-01-10T20:17:57Z",
+      "side": 1,
+      "message": "FYI, for some other types of metrics (eg ping), we may want it to succeed before exiting the penalty box.\n\nBut that\u0027s further down the line. Might be worth putting a todo, but unless it\u0027s trivial, no need to change that in this CL.",
+      "range": {
+        "startLine": 264,
+        "startChar": 24,
+        "endLine": 264,
+        "endChar": 46
+      },
+      "revId": "5a04a4e03bed2f87bc459218956f3d5d61894fe6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
