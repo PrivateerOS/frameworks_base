@@ -1265,9 +1265,8 @@ public class ParsingPackageUtils {
             String name = sa.getNonResourceString(
                     R.styleable.AndroidManifestUsesPermission_name);
             if (TextUtils.length(name) > MAX_PERMISSION_NAME_LENGTH) {
-                return input.error(INSTALL_PARSE_FAILED_MANIFEST_MALFORMED,
-                        "The name in the <uses-permission> is greater than "
-                                + MAX_PERMISSION_NAME_LENGTH);
+                return input.error(INSTALL_PARSE_FAILED_UNEXPECTED_EXCEPTION,
+                        "String length limit exceeded for attribute in uses-permission");
             }
 
             int minSdkVersion =  parseMinOrMaxSdkVersion(sa,
