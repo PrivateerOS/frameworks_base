@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57769932_515a8cc7",
+        "filename": "core/java/android/app/DownloadManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1574,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2024-01-15T22:36:11Z",
+      "side": 1,
+      "message": "The same handling is used here.",
+      "revId": "b4ef2f059c6e34c9181f6b8a248cd8d280bc1fee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
