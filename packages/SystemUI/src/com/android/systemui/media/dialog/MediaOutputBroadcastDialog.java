@@ -348,6 +348,7 @@ public class MediaOutputBroadcastDialog extends MediaOutputBaseDialog {
                     /* onClickListener= */ null);
         });
         mBroadcastName = getDialogView().requireViewById(R.id.broadcast_name_summary);
+        mBroadcastName.setSelected(true);
         mBroadcastNameEdit = getDialogView().requireViewById(R.id.broadcast_name_edit);
         mBroadcastNameEdit.setOnClickListener(v -> {
             launchBroadcastUpdatedDialog(false, mBroadcastName.getText().toString());
