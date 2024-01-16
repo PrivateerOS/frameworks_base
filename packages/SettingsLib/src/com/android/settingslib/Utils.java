@@ -67,6 +67,7 @@ import com.android.launcher3.util.UserIconInfo;
 import com.android.settingslib.drawable.UserIconDrawable;
 import com.android.settingslib.fuelgauge.BatteryStatus;
 import com.android.settingslib.fuelgauge.BatteryUtils;
+import com.android.settingslib.location.LocationConsentDialog;
 import com.android.settingslib.utils.BuildCompatUtils;
 
 import java.util.List;
@@ -110,7 +111,14 @@ public class Utils {
                 context.getContentResolver(), Settings.Secure.LOCATION_CHANGER, source, userId);
 
         LocationManager locationManager = context.getSystemService(LocationManager.class);
-        locationManager.setLocationEnabledForUser(enabled, UserHandle.of(userId));
+        if (enabled && LocationConsentDialog.shouldShowConsentDialog(context)) {
+            // Get user consent before enabling location
+            LocationConsentDialog.showConsentDialog(context, userId, () -> {
+                locationManager.setLocationEnabledForUser(enabled, UserHandle.of(userId));
+            });
+        } else {
+            locationManager.setLocationEnabledForUser(enabled, UserHandle.of(userId));
+        }
     }
 
     /**
