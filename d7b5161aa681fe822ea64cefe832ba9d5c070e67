@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64fd1a6c_f69d3314",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1388435
+      },
+      "writtenOn": "2024-01-17T09:45:46Z",
+      "side": 1,
+      "message": "Since SettingsProvider owner already +2ed on patch 10.\n+2 from Settings pov.",
+      "revId": "d7b5161aa681fe822ea64cefe832ba9d5c070e67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
