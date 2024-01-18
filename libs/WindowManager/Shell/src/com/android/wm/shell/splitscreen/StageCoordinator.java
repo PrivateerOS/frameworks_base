@@ -504,7 +504,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
                     RemoteAnimationTarget[] nonApps,
                     final IRemoteAnimationFinishedCallback finishedCallback) {
                 if (isEnteringSplit && mSideStage.getChildCount() == 0) {
-                    mMainExecutor.execute(() -> exitSplitScreen(
+                    mMainExecutor.execute(() -> exitSplitScreenWithLegacyTransition(
                             null /* childrenToTop */, EXIT_REASON_UNKNOWN));
                     Log.w(TAG, splitFailureMessage("startShortcut",
                             "side stage was not populated"));
@@ -528,7 +528,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
             @Override
             public void onAnimationCancelled() {
                 if (isEnteringSplit) {
-                    mMainExecutor.execute(() -> exitSplitScreen(
+                    mMainExecutor.execute(() -> exitSplitScreenWithLegacyTransition(
                             mSideStage.getChildCount() == 0 ? mMainStage : mSideStage,
                             EXIT_REASON_UNKNOWN));
                 }
@@ -593,7 +593,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
                     IRemoteAnimationFinishedCallback finishedCallback,
                     SurfaceControl.Transaction t) {
                 if (isEnteringSplit && mSideStage.getChildCount() == 0) {
-                    mMainExecutor.execute(() -> exitSplitScreen(
+                    mMainExecutor.execute(() -> exitSplitScreenWithLegacyTransition(
                             null /* childrenToTop */, EXIT_REASON_UNKNOWN));
                     Log.w(TAG, splitFailureMessage("startIntentLegacy",
                             "side stage was not populated"));
@@ -809,7 +809,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
             // Launching a solo task.
             // Exit split first if this task under split roots.
             if (mMainStage.containsTask(taskId1) || mSideStage.containsTask(taskId1)) {
-                exitSplitScreen(null /* childrenToTop */, EXIT_REASON_RECREATE_SPLIT);
+                exitSplitScreenWithLegacyTransition(null /* childrenToTop */, EXIT_REASON_RECREATE_SPLIT);
             }
             ActivityOptions activityOptions = ActivityOptions.fromBundle(options1);
             activityOptions.update(ActivityOptions.makeRemoteAnimation(adapter));
@@ -965,7 +965,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
             @SplitPosition int sidePosition, float splitRatio, RemoteAnimationAdapter adapter,
             InstanceId instanceId) {
         if (!isSplitScreenVisible()) {
-            exitSplitScreen(null /* childrenToTop */, EXIT_REASON_RECREATE_SPLIT);
+            exitSplitScreenWithLegacyTransition(null /* childrenToTop */, EXIT_REASON_RECREATE_SPLIT);
         }
 
         // Init divider first to make divider leash for remote animation target.
@@ -1129,7 +1129,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
         // multi-instance, we should exit split and expand that app as full screen.
         if (mMainStage.getChildCount() == 0 || mSideStage.getChildCount() == 0) {
             mMainExecutor.execute(() ->
-                    exitSplitScreen(mMainStage.getChildCount() == 0
+                    exitSplitScreenWithLegacyTransition(mMainStage.getChildCount() == 0
                             ? mSideStage : mMainStage, EXIT_REASON_UNKNOWN));
             Log.w(TAG, splitFailureMessage("onRemoteAnimationFinishedOrCancelled",
                     "main or side stage was not populated."));
@@ -1150,7 +1150,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
         // nothing. This might happen if starting the same app on the both sides while not
         // supporting multi-instance. Exit the split screen and expand that app to full screen.
         if (mMainStage.getChildCount() == 0 || mSideStage.getChildCount() == 0) {
-            mMainExecutor.execute(() -> exitSplitScreen(mMainStage.getChildCount() == 0
+            mMainExecutor.execute(() -> exitSplitScreenWithLegacyTransition(mMainStage.getChildCount() == 0
                     ? mSideStage : mMainStage, EXIT_REASON_UNKNOWN));
             Log.w(TAG, splitFailureMessage("onRemoteAnimationFinished",
                     "main or side stage was not populated"));
@@ -1343,7 +1343,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
             // Also make sure the task contains show-when-locked activity remains on top after split
             // dismissed.
             final StageTaskListener toTop = mainStageVisible ? mMainStage : mSideStage;
-            exitSplitScreen(toTop, EXIT_REASON_SCREEN_LOCKED_SHOW_ON_TOP);
+            exitSplitScreenWithLegacyTransition(toTop, EXIT_REASON_SCREEN_LOCKED_SHOW_ON_TOP);
         }
 
         // Dismiss split if the flag record any side of stages.
@@ -1357,7 +1357,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
                 mSplitTransitions.startDismissTransition(wct, this,
                         mTopStageAfterFoldDismiss, EXIT_REASON_DEVICE_FOLDED);
             } else {
-                exitSplitScreen(
+                exitSplitScreenWithLegacyTransition(
                         mTopStageAfterFoldDismiss == STAGE_TYPE_MAIN ? mMainStage : mSideStage,
                         EXIT_REASON_DEVICE_FOLDED);
             }
@@ -1369,7 +1369,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
         mExitSplitScreenOnHide = exitSplitScreenOnHide;
     }
 
-    void exitSplitScreen(int toTopTaskId, @ExitReason int exitReason) {
+    void exitSplitScreenWithLegacyTransition(int toTopTaskId, @ExitReason int exitReason) {
         if (!mMainStage.isActive()) return;
 
         StageTaskListener childrenToTop = null;
@@ -1386,7 +1386,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
         applyExitSplitScreen(childrenToTop, wct, exitReason);
     }
 
-    private void exitSplitScreen(@Nullable StageTaskListener childrenToTop,
+    private void exitSplitScreenWithLegacyTransition(@Nullable StageTaskListener childrenToTop,
             @ExitReason int exitReason) {
         if (!mMainStage.isActive()) return;
 
@@ -1460,6 +1460,14 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
         }
     }
 
+    void dismissSplitScreen(int toTopTaskId, @ExitReason int exitReason) {
+        if (!mMainStage.isActive()) return;
+        final int stage = getStageOfTask(toTopTaskId);
+        final WindowContainerTransaction wct = new WindowContainerTransaction();
+        prepareExitSplitScreen(stage, wct);
+        mSplitTransitions.startDismissTransition(wct, this, stage, exitReason);
+    }
+
     /**
      * Overridden by child classes.
      */
@@ -1521,6 +1529,8 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
                 // The device is folded
             case EXIT_REASON_FULLSCREEN_SHORTCUT:
                 // User has used a keyboard shortcut to go back to fullscreen from split
+            case EXIT_REASON_UNKNOWN:
+                // Unknown reason
                 return true;
             default:
                 return false;
@@ -1936,7 +1946,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
 
         // Check if it needs to dismiss split screen when both stage invisible.
         if (!mainStageVisible && mExitSplitScreenOnHide) {
-            exitSplitScreen(null /* childrenToTop */, EXIT_REASON_RETURN_HOME);
+            exitSplitScreenWithLegacyTransition(null /* childrenToTop */, EXIT_REASON_RETURN_HOME);
             return;
         }
 
@@ -2078,7 +2088,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
                         EXIT_REASON_APP_FINISHED);
             } else if (!isSplitScreenVisible() && mSplitRequest == null) {
                 // Dismiss split screen in the background once any sides of the split become empty.
-                exitSplitScreen(null /* childrenToTop */, EXIT_REASON_APP_FINISHED);
+                exitSplitScreenWithLegacyTransition(null /* childrenToTop */, EXIT_REASON_APP_FINISHED);
             }
         } else if (isSideStage && hasChildren && !mMainStage.isActive()) {
             final WindowContainerTransaction wct = new WindowContainerTransaction();
@@ -2119,7 +2129,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
                         : mSideStagePosition == SPLIT_POSITION_TOP_OR_LEFT;
         final StageTaskListener toTopStage = mainStageToTop ? mMainStage : mSideStage;
         if (!ENABLE_SHELL_TRANSITIONS) {
-            exitSplitScreen(toTopStage, reason);
+            exitSplitScreenWithLegacyTransition(toTopStage, reason);
             return;
         }
 
@@ -3172,7 +3182,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
             // If split running background, exit split first.
             // Skip this on shell transition due to we could evict existing tasks on transition
             // finished.
-            exitSplitScreen(null /* childrenToTop */, EXIT_REASON_RECREATE_SPLIT);
+            exitSplitScreenWithLegacyTransition(null /* childrenToTop */, EXIT_REASON_RECREATE_SPLIT);
         }
         mLogger.enterRequestedByDrag(position, dragSessionId);
     }
@@ -3185,7 +3195,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
             // If split running background, exit split first.
             // Skip this on shell transition due to we could evict existing tasks on transition
             // finished.
-            exitSplitScreen(null /* childrenToTop */, EXIT_REASON_RECREATE_SPLIT);
+            exitSplitScreenWithLegacyTransition(null /* childrenToTop */, EXIT_REASON_RECREATE_SPLIT);
         }
         mLogger.enterRequested(sessionId, enterReason);
     }
@@ -3259,7 +3269,7 @@ public class StageCoordinator implements SplitLayout.SplitLayoutHandler,
             if (mMainStage.isActive()) {
                 final boolean isMainStage = mMainStageListener == this;
                 if (!ENABLE_SHELL_TRANSITIONS) {
-                    StageCoordinator.this.exitSplitScreen(isMainStage ? mMainStage : mSideStage,
+                    StageCoordinator.this.exitSplitScreenWithLegacyTransition(isMainStage ? mMainStage : mSideStage,
                             EXIT_REASON_APP_DOES_NOT_SUPPORT_MULTIWINDOW);
                     mSplitUnsupportedToast.show();
                     return;
