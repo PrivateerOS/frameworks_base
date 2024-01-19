@@ -22,6 +22,30 @@
       },
       "revId": "cb5e033e707eb05c04a7c56545d20af8ce851082",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acab7b53_d9e964a4",
+        "filename": "core/java/android/app/ActivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 708,
+      "author": {
+        "id": 1101726
+      },
+      "writtenOn": "2024-01-19T01:19:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e1f8dc75_65325c5b",
+      "range": {
+        "startLine": 708,
+        "startChar": 4,
+        "endLine": 708,
+        "endChar": 33
+      },
+      "revId": "cb5e033e707eb05c04a7c56545d20af8ce851082",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
