@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1f8dc75_65325c5b",
+        "filename": "core/java/android/app/ActivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 708,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2024-01-19T01:10:29Z",
+      "side": 1,
+      "message": "Same comment as http://ag/c/platform/frameworks/base/+/25941503/1/core/java/android/app/ActivityManager.java#714",
+      "range": {
+        "startLine": 708,
+        "startChar": 4,
+        "endLine": 708,
+        "endChar": 33
+      },
+      "revId": "cb5e033e707eb05c04a7c56545d20af8ce851082",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
