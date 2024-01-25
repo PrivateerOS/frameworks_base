@@ -21,7 +21,11 @@ import static android.companion.virtual.VirtualDeviceParams.POLICY_TYPE_AUDIO;
 import static android.content.Context.DEVICE_ID_DEFAULT;
 import static android.media.AudioManager.AUDIO_SESSION_ID_GENERATE;
 
+//import static com.android.media.audio.flags.Flags.FLAG_AUDIORECORD_VOLUME;
+import static com.android.media.codec.flags.Flags.FLAG_LARGE_AUDIO_FRAME;
+
 import android.annotation.CallbackExecutor;
+import android.annotation.FlaggedApi;
 import android.annotation.FloatRange;
 import android.annotation.IntDef;
 import android.annotation.IntRange;
@@ -2332,6 +2336,76 @@ public class AudioRecord implements AudioRouting, MicrophoneDirection,
     public LogSessionId getLogSessionId() {
         return mLogSessionId;
     }
+
+    //--------------------------------------------------------------------------
+    // Volume notifications
+    //--------------------
+
+    // OnVolumeChangedListener notifications uses an instance
+    // of ListenerList to manage its listeners.
+
+    private final Utils.ListenerList<Float> mVolumeChangedListeners =
+            new Utils.ListenerList();
+
+    /**
+     * Interface definition for a listener for volume changes.
+     * @hide
+     */
+    @FlaggedApi(FLAG_LARGE_AUDIO_FRAME)
+    @SystemApi
+    public interface OnVolumeChangedListener {
+        /**
+         * Called when the volume requested changes.
+         *
+         * @param audioRecord is the {@code AudioRecord} instance associated with the volume.
+         * @param volume is the gain requested by the external source to be applied by the
+         * {@code AudioRecord} client. A value of 0.0 means zero gain (silence), and a value of
+         *               1.0 means unity gain (signal unchanged).
+         */
+        void onVolumeChanged(
+                @NonNull AudioRecord audioRecord, float volume);
+    }
+
+    /**
+     * Adds an {@link AudioRecord.OnVolumeChangedListener} to receive notifications of
+     * volume change events on this {@code AudioRecord}.
+     *
+     * @param executor  Specifies the {@link Executor} object to control execution.
+     *
+     * @param listener The {@link AudioRecord.OnVolumeChangedListener} interface to receive
+     *     notifications of codec events.
+     * @hide
+     */
+    @FlaggedApi(FLAG_LARGE_AUDIO_FRAME)
+    @SystemApi
+    public void addOnVolumeChangedListener(
+            @NonNull @CallbackExecutor Executor executor,
+            @NonNull AudioRecord.OnVolumeChangedListener listener) { // NPE checks done by ListenerList.
+        mVolumeChangedListeners.add(
+                listener, /* key for removal */
+                executor,
+                (int eventCode, Float volume) -> {
+                    // eventCode is unused by this implementation.
+                    listener.onVolumeChanged(this, volume);
+                }
+        );
+    }
+
+    /**
+     * Removes an {@link AudioRecord.OnVolumeChangedListener} which has been previously added
+     * to receive volume change events.
+     *
+     * @param listener The previously added {@link AudioRecord.OnVolumeChangedListener} interface
+     * to remove.
+     * @hide
+     */
+    @FlaggedApi(FLAG_LARGE_AUDIO_FRAME)
+    @SystemApi
+    public void removeOnVolumeChangedListener(
+            @NonNull AudioRecord.OnVolumeChangedListener listener) {
+        mVolumeChangedListeners.remove(listener);  // NPE checks done by ListenerList.
+    }
+
 
     //---------------------------------------------------------
     // Interface definitions

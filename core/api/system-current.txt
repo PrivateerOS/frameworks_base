@@ -7074,9 +7074,11 @@ package android.media {
 
   public class AudioRecord implements android.media.AudioRecordingMonitor android.media.AudioRouting android.media.MicrophoneDirection {
     ctor @RequiresPermission(android.Manifest.permission.RECORD_AUDIO) public AudioRecord(android.media.AudioAttributes, android.media.AudioFormat, int, int) throws java.lang.IllegalArgumentException;
+    method @FlaggedApi("com.android.media.codec.flags.large_audio_frame") public void addOnVolumeChangedListener(@NonNull java.util.concurrent.Executor, @NonNull android.media.AudioRecord.OnVolumeChangedListener);
     method public static long getMaxSharedAudioHistoryMillis();
     method public boolean isHotwordLookbackStream();
     method public boolean isHotwordStream();
+    method @FlaggedApi("com.android.media.codec.flags.large_audio_frame") public void removeOnVolumeChangedListener(@NonNull android.media.AudioRecord.OnVolumeChangedListener);
     method @NonNull @RequiresPermission(android.Manifest.permission.CAPTURE_AUDIO_HOTWORD) public android.media.MediaSyncEvent shareAudioHistory(@NonNull String, @IntRange(from=0) long);
   }
 
@@ -7087,6 +7089,10 @@ package android.media {
     method @NonNull @RequiresPermission(android.Manifest.permission.CAPTURE_AUDIO_HOTWORD) public android.media.AudioRecord.Builder setRequestHotwordStream(boolean);
     method public android.media.AudioRecord.Builder setSessionId(int) throws java.lang.IllegalArgumentException;
     method @NonNull public android.media.AudioRecord.Builder setSharedAudioEvent(@NonNull android.media.MediaSyncEvent) throws java.lang.IllegalArgumentException;
+  }
+
+  @FlaggedApi("com.android.media.codec.flags.large_audio_frame") public static interface AudioRecord.OnVolumeChangedListener {
+    method public void onVolumeChanged(@NonNull android.media.AudioRecord, float);
   }
 
   public final class AudioRecordingConfiguration implements android.os.Parcelable {
