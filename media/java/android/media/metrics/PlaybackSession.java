@@ -24,7 +24,9 @@ import com.android.internal.util.AnnotationValidations;
 import java.util.Objects;
 
 /**
- * An instances of this class represents a session of media playback.
+ * An instance of this class represents a session of media playback used to report playback metrics and events.
+ *
+ * Create a new instance using {@link MediaMetricsManager.createPlaybackSesion()}.
  */
 public final class PlaybackSession implements AutoCloseable {
     private final @NonNull String mId;
@@ -80,6 +82,13 @@ public final class PlaybackSession implements AutoCloseable {
         mManager.reportTrackChangeEvent(mId, event);
     }
 
+    /**
+     * A session ID is used to identify a unique playback and to tie together lower-level playback components.
+     *
+     * Pass this into {@link MediaFormat} through {@link MediaFormat#LOG_SESSION_ID} when creating a {@link MediaCodec}
+     * or {@link AudioTrack}. For {@link MediaDrm} and {@link MediaCrypto}, call {@link MediaDrm#getPlaybackComponent}
+     * and then call {@link PlaybackComponent#setLogSessionId}.
+     * /
     public @NonNull LogSessionId getSessionId() {
         return mLogSessionId;
     }
