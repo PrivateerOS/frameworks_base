@@ -18,6 +18,7 @@ package android.provider;
 
 import android.Manifest;
 import android.annotation.CallbackExecutor;
+import android.annotation.FlaggedApi;
 import android.annotation.IntDef;
 import android.annotation.IntRange;
 import android.annotation.NonNull;
@@ -6612,7 +6613,6 @@ public final class Settings {
         }
 
         /**
-         *
          * Reset the settings to their defaults for a given user with a specific mode. The
          * optional tag argument is valid only for {@link #RESET_MODE_PACKAGE_DEFAULTS}
          * allowing resetting the settings made by a package and associated with the tag.
@@ -6629,6 +6629,9 @@ public final class Settings {
          *
          * @hide
          */
+        @SystemApi(client = SystemApi.Client.MODULE_LIBRARIES)
+        @RequiresPermission(Manifest.permission.WRITE_SECURE_SETTINGS)
+        @FlaggedApi(android.crashrecovery.flags.Flags.FLAG_ENABLE_CRASHRECOVERY)
         public static void resetToDefaultsAsUser(@NonNull ContentResolver resolver,
                 @Nullable String tag, @ResetMode int mode, @IntRange(from = 0) int userHandle) {
             try {
@@ -17056,6 +17059,9 @@ public final class Settings {
          *
          * @hide
          */
+        @SystemApi(client = SystemApi.Client.MODULE_LIBRARIES)
+        @RequiresPermission(Manifest.permission.WRITE_SECURE_SETTINGS)
+        @FlaggedApi(android.crashrecovery.flags.Flags.FLAG_ENABLE_CRASHRECOVERY)
         public static void resetToDefaultsAsUser(@NonNull ContentResolver resolver,
                 @Nullable String tag, @ResetMode int mode, @IntRange(from = 0) int userHandle) {
             try {
