@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f0872583_30a8a179",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9257,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2024-01-26T10:10:19Z",
+      "side": 0,
+      "message": "Bug here: pi will always be null as package name is not set, see https://cs.android.com/android/platform/superproject/+/master:frameworks/base/services/core/java/com/android/server/am/PendingIntentRecord.java;drc\u003d5fd5a733434bfc58cf432d2cabfc40664210c8cf;l\u003d171",
+      "range": {
+        "startLine": 9257,
+        "startChar": 0,
+        "endLine": 9257,
+        "endChar": 54
+      },
+      "revId": "8a1eb3cae5ffca33cd2d1772ca1f4128862fef00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
