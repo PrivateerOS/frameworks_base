@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0cb13138_da9904e9",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 8274,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2024-01-26T14:07:29Z",
+      "side": 1,
+      "message": "good catch! Can you consolidate the two places we create the PI into one method so they always stay in sync?",
+      "range": {
+        "startLine": 8241,
+        "startChar": 4,
+        "endLine": 8274,
+        "endChar": 5
+      },
+      "revId": "5cf0aec66563e6f13c116171773f50aa4cd3956e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
