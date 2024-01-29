@@ -164,7 +164,7 @@ class ConfigurationControllerImpl @Inject constructor(context: Context) : Config
 // a little more optimized inline version.
 inline fun <T> Collection<T>.filterForEach(f: (T) -> Boolean, execute: (T) -> Unit) {
     forEach {
-        if (f.invoke(it)) {
+        if (it != null && f.invoke(it)) {
             execute.invoke(it)
         }
     }
