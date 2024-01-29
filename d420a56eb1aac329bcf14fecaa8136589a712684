@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa4c678a_5b226bf4",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/ConfigurationControllerImpl.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1387515
+      },
+      "writtenOn": "2024-01-29T14:18:30Z",
+      "side": 1,
+      "message": "I would prefer if we solved this NPE by making `listeners` a `CopyOnWriteArrayList`:\n```suggestion\n    private val listeners: MutableList\u003cConfigurationController.ConfigurationListener\u003e \u003d CopyOnWriteArrayList()\n```",
+      "range": {
+        "startLine": 30,
+        "startChar": 88,
+        "endLine": 30,
+        "endChar": 97
+      },
+      "revId": "d420a56eb1aac329bcf14fecaa8136589a712684",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
