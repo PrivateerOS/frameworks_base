@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52b8716c_32141f2e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-01-29T17:11:08Z",
+      "side": 1,
+      "message": "This is a good change. Could we merge this please?",
+      "revId": "fbcf2d2fd093bd41a2b1b443bb9c1607fc9aa84a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
