@@ -22,6 +22,30 @@
       },
       "revId": "d420a56eb1aac329bcf14fecaa8136589a712684",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d499a21_ca6024ba",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/ConfigurationControllerImpl.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1004424
+      },
+      "writtenOn": "2024-01-30T07:14:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fa4c678a_5b226bf4",
+      "range": {
+        "startLine": 30,
+        "startChar": 88,
+        "endLine": 30,
+        "endChar": 97
+      },
+      "revId": "d420a56eb1aac329bcf14fecaa8136589a712684",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
