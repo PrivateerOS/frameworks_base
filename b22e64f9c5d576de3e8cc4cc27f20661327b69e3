@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec0d6eb3_6a71f2c4",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 8240,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2024-01-30T01:34:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4001ee97_a971b313",
+      "range": {
+        "startLine": 8240,
+        "startChar": 26,
+        "endLine": 8240,
+        "endChar": 42
+      },
+      "revId": "b22e64f9c5d576de3e8cc4cc27f20661327b69e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "654adf45_fb241cd7",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-01-29T15:41:20Z",
       "side": 1,
       "message": "Please rename to \"cancelScheduledTimeoutLocked\".",
+      "range": {
+        "startLine": 8265,
+        "startChar": 9,
+        "endLine": 8265,
+        "endChar": 33
+      },
+      "revId": "b22e64f9c5d576de3e8cc4cc27f20661327b69e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0a2aeef_541cc40b",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 8265,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2024-01-30T01:34:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "654adf45_fb241cd7",
       "range": {
         "startLine": 8265,
         "startChar": 9,
