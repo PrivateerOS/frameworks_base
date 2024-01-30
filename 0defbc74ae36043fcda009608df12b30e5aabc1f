@@ -34,6 +34,24 @@
       "parentUuid": "e113cb80_ac9c4904",
       "revId": "0defbc74ae36043fcda009608df12b30e5aabc1f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "becaf7c8_8cd76790",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-01-30T04:12:37Z",
+      "side": 1,
+      "message": "OK, I\u0027ll take the next steps.\nThanks again for sending this.",
+      "parentUuid": "0dfb456f_86b62f86",
+      "revId": "0defbc74ae36043fcda009608df12b30e5aabc1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
