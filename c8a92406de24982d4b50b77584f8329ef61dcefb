@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "668d85d5_a51ef7cb",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 8257,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2024-01-30T15:37:22Z",
+      "side": 1,
+      "message": "can you keep this as \u0027final PendingIntent\u0027?\n```suggestion\n            final PendingIntent pi \u003d getNotificationTimeoutPendingIntent(record, PendingIntent.FLAG_UPDATE_CURRENT);\n```",
+      "revId": "c8a92406de24982d4b50b77584f8329ef61dcefb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd71b47b_31fa56c5",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 8266,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2024-01-30T15:37:22Z",
+      "side": 1,
+      "message": "can you keep this as \u0027final PendingIntent\u0027?",
+      "revId": "c8a92406de24982d4b50b77584f8329ef61dcefb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
