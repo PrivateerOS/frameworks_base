@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0963625c_2cb0ae57",
+        "filename": "services/core/java/com/android/server/appop/AppOpsCheckingServiceInterface.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-01-31T17:00:24Z",
+      "side": 1,
+      "message": "It would probably be good document the return value as well.",
+      "range": {
+        "startLine": 113,
+        "startChar": 4,
+        "endLine": 113,
+        "endChar": 6
+      },
+      "revId": "9d95af276075c98638d12ad60d96dcf292027dba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
