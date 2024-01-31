@@ -33,6 +33,24 @@
       "message": "can you keep this as \u0027final PendingIntent\u0027?",
       "revId": "c8a92406de24982d4b50b77584f8329ef61dcefb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "686625d3_5b57ef50",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 8266,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2024-01-31T02:24:05Z",
+      "side": 1,
+      "message": "Well, the code block is very simple now, I don\u0027t think the `final` keyword would be necessary, and that would make the line be too long too",
+      "parentUuid": "fd71b47b_31fa56c5",
+      "revId": "c8a92406de24982d4b50b77584f8329ef61dcefb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
