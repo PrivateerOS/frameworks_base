@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6842eb5f_1cfda5b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-01-31T16:05:36Z",
+      "side": 1,
+      "message": "Abandoned in favor of internal cherrypick ag/26053961.\nThanks Michael!",
+      "revId": "a8bc1b8f5225bf6e4347ca977f92d9e40bb1c0f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
