@@ -3,6 +3,75 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8da07743_e043b084",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 668,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-02-02T07:30:17Z",
+      "side": 1,
+      "message": "keep_bounding_caps",
+      "range": {
+        "startLine": 668,
+        "startChar": 65,
+        "endLine": 668,
+        "endChar": 82
+      },
+      "revId": "f901f817bd77a470cb4be8ba1234472ba2e90476",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eab72117_44ebf81e",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 669,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-02-02T07:30:17Z",
+      "side": 1,
+      "message": "I know this was already this way, but this seems like a really fragile (and potentially dangerous) way to do this since any capability not currently being in the bounding set will result in exiting the for loop and failing to drop remaining caps from the bounding set. Shouldn\u0027t we instead just iterate through the entire bounding set and drop caps that shouldn\u0027t be there?",
+      "range": {
+        "startLine": 669,
+        "startChar": 18,
+        "endLine": 669,
+        "endChar": 58
+      },
+      "revId": "f901f817bd77a470cb4be8ba1234472ba2e90476",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9187f555_1a7fe732",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1782,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-02-02T07:30:17Z",
+      "side": 1,
+      "message": "keep_bounding_caps ?",
+      "range": {
+        "startLine": 1782,
+        "startChar": 10,
+        "endLine": 1782,
+        "endChar": 27
+      },
+      "revId": "f901f817bd77a470cb4be8ba1234472ba2e90476",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "50439bcb_586ceed7",
         "filename": "core/jni/com_android_internal_os_Zygote.cpp",
         "patchSetId": 2
