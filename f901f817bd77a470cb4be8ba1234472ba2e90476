@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50439bcb_586ceed7",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1799,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-02-02T01:11:23Z",
+      "side": 1,
+      "message": "It would be nicer if this (and the platform.xml) parts are separated from other changes.",
+      "range": {
+        "startLine": 1788,
+        "startChar": 0,
+        "endLine": 1799,
+        "endChar": 5
+      },
+      "revId": "f901f817bd77a470cb4be8ba1234472ba2e90476",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a1f20e8_b0a286ac",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 2066,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-02-02T01:11:23Z",
+      "side": 1,
+      "message": "I\u0027d like this to return capabilities and bounding_capabilities so that we can have the code for VM case in this function.",
+      "range": {
+        "startLine": 2066,
+        "startChar": 7,
+        "endLine": 2066,
+        "endChar": 34
+      },
+      "revId": "f901f817bd77a470cb4be8ba1234472ba2e90476",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
