@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f8e4ad9_c87fed4c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-02-05T00:32:14Z",
+      "side": 1,
+      "message": "LGTM, but there\u0027s an outstanding comment from Jeff.",
+      "revId": "94cf5ca11534fe66e19d0dd5679d67a00bf94f91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
