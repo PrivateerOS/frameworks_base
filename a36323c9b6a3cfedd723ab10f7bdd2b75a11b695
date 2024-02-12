@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "267db21f_aa89ca6f",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3239,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-02-12T22:35:56Z",
+      "side": 1,
+      "message": "I am okay with having two parallel arrays to avoid having to have a separate Pair object wrapping these BufferInfo and CryptoInfo objects. @jmtrivi@google.com what is your opinion?",
+      "range": {
+        "startLine": 3238,
+        "startChar": 44,
+        "endLine": 3239,
+        "endChar": 55
+      },
+      "revId": "a36323c9b6a3cfedd723ab10f7bdd2b75a11b695",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
