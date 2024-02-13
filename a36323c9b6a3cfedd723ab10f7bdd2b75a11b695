@@ -22,6 +22,30 @@
       },
       "revId": "a36323c9b6a3cfedd723ab10f7bdd2b75a11b695",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0abb5f20_2936027a",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3239,
+      "author": {
+        "id": 1002682
+      },
+      "writtenOn": "2024-02-13T18:13:30Z",
+      "side": 1,
+      "message": "I imagine that\u0027s easier to manage for developers but more importantly easier for them to move from the single buffer to multi-buffer approach, so I\u0027m ok with that",
+      "parentUuid": "267db21f_aa89ca6f",
+      "range": {
+        "startLine": 3238,
+        "startChar": 44,
+        "endLine": 3239,
+        "endChar": 55
+      },
+      "revId": "a36323c9b6a3cfedd723ab10f7bdd2b75a11b695",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
