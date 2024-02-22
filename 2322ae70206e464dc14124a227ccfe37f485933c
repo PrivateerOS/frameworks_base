@@ -22,6 +22,30 @@
       },
       "revId": "2322ae70206e464dc14124a227ccfe37f485933c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41fc59d2_846b7a47",
+        "filename": "services/core/java/com/android/server/pm/dex/PackageDynamicCodeLoading.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 544,
+      "author": {
+        "id": 1929575
+      },
+      "writtenOn": "2024-02-22T00:58:33Z",
+      "side": 1,
+      "message": "ok ,thanks,  i`ll abandon this cl",
+      "parentUuid": "b0c7e66d_018d2131",
+      "range": {
+        "startLine": 542,
+        "startChar": 0,
+        "endLine": 544,
+        "endChar": 33
+      },
+      "revId": "2322ae70206e464dc14124a227ccfe37f485933c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
