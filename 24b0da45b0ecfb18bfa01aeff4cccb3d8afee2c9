@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37c3403a_feda59bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2024-02-28T13:29:27Z",
+      "side": 1,
+      "message": "Relanding in AOSP after it was reintroduced in the merge of ag/26221214",
+      "revId": "24b0da45b0ecfb18bfa01aeff4cccb3d8afee2c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
