@@ -1,6 +1,98 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c407ade_9d3e689e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2024-02-28T05:48:04Z",
+      "side": 1,
+      "message": "Include the full error message GET_ATTESTATION_APPLICATION_ID_FAILED",
+      "range": {
+        "startLine": 7,
+        "startChar": 16,
+        "endLine": 7,
+        "endChar": 28
+      },
+      "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "beae7810_acd6911d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2024-02-28T05:48:04Z",
+      "side": 1,
+      "message": "More accurately to say that keystore2 returns an error for failing to get AAID.",
+      "range": {
+        "startLine": 9,
+        "startChar": 42,
+        "endLine": 10,
+        "endChar": 5
+      },
+      "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29f87c13_bf52bfbd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2024-02-28T05:48:04Z",
+      "side": 1,
+      "message": "We are explicitly failing here, but that is a transient error we expect the client to re-try.",
+      "range": {
+        "startLine": 10,
+        "startChar": 7,
+        "endLine": 10,
+        "endChar": 34
+      },
+      "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68ea457d_9bd60dfb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2024-02-28T05:48:04Z",
+      "side": 1,
+      "message": "\"without the calling application\u0027s identity\" is a more accurate description.",
+      "range": {
+        "startLine": 13,
+        "startChar": 27,
+        "endLine": 14,
+        "endChar": 23
+      },
+      "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "76745311_46839204",
@@ -14,6 +106,23 @@
       "writtenOn": "2024-02-22T04:49:16Z",
       "side": 1,
       "message": "+1 for Android.bp",
+      "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "caf39d27_61c80c9e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2024-02-28T05:48:04Z",
+      "side": 1,
+      "message": "Looks OK, left minor comments.\nPlease include - in the same topic - the change to Keystore2 that returns the error code.",
       "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
