@@ -16,6 +16,24 @@
       "message": "FrameworksCoreTests testLoadThumbnail_Aspect and friends\n\n\u003e java.lang.IllegalStateException: Attempted to take ownership of already-owned FileDescriptor\n\tat libcore.io.IoUtils.setFdOwner(IoUtils.java:158)",
       "revId": "f059d6d896e4615f033ffaad0f2e13d6e7c6704a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8fe7612_b414ddd7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1894651
+      },
+      "writtenOn": "2024-03-04T21:40:24Z",
+      "side": 1,
+      "message": "Can you paste the full stacktrace? I blew away my out directory because I\u0027m running out of disk, so I\u0027m waiting on a rebuild now",
+      "parentUuid": "186de672_21b08597",
+      "revId": "f059d6d896e4615f033ffaad0f2e13d6e7c6704a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
