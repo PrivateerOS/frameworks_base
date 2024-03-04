@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "186de672_21b08597",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-03-04T13:54:51Z",
+      "side": 1,
+      "message": "FrameworksCoreTests testLoadThumbnail_Aspect and friends\n\n\u003e java.lang.IllegalStateException: Attempted to take ownership of already-owned FileDescriptor\n\tat libcore.io.IoUtils.setFdOwner(IoUtils.java:158)",
+      "revId": "f059d6d896e4615f033ffaad0f2e13d6e7c6704a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
