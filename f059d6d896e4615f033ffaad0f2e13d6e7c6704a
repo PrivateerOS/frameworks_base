@@ -34,6 +34,24 @@
       "parentUuid": "186de672_21b08597",
       "revId": "f059d6d896e4615f033ffaad0f2e13d6e7c6704a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3d88880_ba4fb1a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1894651
+      },
+      "writtenOn": "2024-03-05T03:06:39Z",
+      "side": 1,
+      "message": "Ah, it\u0027s just a bug in the test: https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/tests/coretests/src/android/content/ContentResolverTest.java;l\u003d90\n\n```\njava.lang.IllegalStateException: Attempted to take ownership of already-owned FileDescriptor\n\tat libcore.io.IoUtils.setFdOwner(IoUtils.java:158)\n\tat android.os.ParcelFileDescriptor.\u003cinit\u003e(ParcelFileDescriptor.java:200)\n\tat android.os.ParcelFileDescriptor.\u003cinit\u003e(ParcelFileDescriptor.java:190)\n\tat android.content.ContentResolverTest.initImage(ContentResolverTest.java:90)\n\tat android.content.ContentResolverTest.testLoadThumbnail_Normal(ContentResolverTest.java:112)\n```\n\nFixed in PS3.",
+      "parentUuid": "c8fe7612_b414ddd7",
+      "revId": "f059d6d896e4615f033ffaad0f2e13d6e7c6704a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
