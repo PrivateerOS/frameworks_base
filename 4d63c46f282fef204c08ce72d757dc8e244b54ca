@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e17fb3cf_99683db1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-03-06T07:14:46Z",
+      "side": 1,
+      "message": "This was fixed in internal branch by posting the 2 `dispose` to the same thread (UiThread) of the input receiver.\n\nAs the comment `Must be called on the same Looper thread to which the receiver is attached.` of `InputEventReceiver#dispose`. It is better to make sure there won\u0027t be `onInputEvent` after `dispose`. (there could be queued message executed after dispose if they run on different threads)",
+      "revId": "4d63c46f282fef204c08ce72d757dc8e244b54ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
