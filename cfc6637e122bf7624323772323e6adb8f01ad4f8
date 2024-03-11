@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ba47f9a_450eb4b6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1355266
+      },
+      "writtenOn": "2024-03-11T07:06:00Z",
+      "side": 1,
+      "message": "Hi Alex,\n\nCould you help review it? It is cherry-picked from the internal main. Thanks.\n\nIt fixes that the test can\u0027t install `PackageManagerServiceServerTests.apk` with `armeabi-v7a`.\n\nThe log pattern:\n\nReason: \u0027INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res\u003d-113\u0027",
+      "revId": "cfc6637e122bf7624323772323e6adb8f01ad4f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
