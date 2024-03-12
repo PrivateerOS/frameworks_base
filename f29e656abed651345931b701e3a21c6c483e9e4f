@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "328811b4_0d7b40ab",
+        "filename": "core/java/android/hardware/camera2/impl/CameraExtensionSessionImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1830,
+      "author": {
+        "id": 1481938
+      },
+      "writtenOn": "2024-03-12T06:49:08Z",
+      "side": 1,
+      "message": "This part is still being executed when mInitialized \u003d\u003d false. Should we return in the beginning of onCaptureCompleted() to skip all codes when mInitialized \u003d\u003d false?",
+      "range": {
+        "startLine": 1806,
+        "startChar": 20,
+        "endLine": 1830,
+        "endChar": 24
+      },
+      "revId": "f29e656abed651345931b701e3a21c6c483e9e4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
