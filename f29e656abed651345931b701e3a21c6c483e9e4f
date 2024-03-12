@@ -22,6 +22,30 @@
       },
       "revId": "f29e656abed651345931b701e3a21c6c483e9e4f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d710c70_b7649a8c",
+        "filename": "core/java/android/hardware/camera2/impl/CameraExtensionSessionImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1830,
+      "author": {
+        "id": 1141048
+      },
+      "writtenOn": "2024-03-12T18:17:48Z",
+      "side": 1,
+      "message": "Good point, the client notification is unnecessary since we already released all resources.",
+      "parentUuid": "328811b4_0d7b40ab",
+      "range": {
+        "startLine": 1806,
+        "startChar": 20,
+        "endLine": 1830,
+        "endChar": 24
+      },
+      "revId": "f29e656abed651345931b701e3a21c6c483e9e4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
