@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b101038_61cf5434",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1546599
+      },
+      "writtenOn": "2024-03-13T21:26:05Z",
+      "side": 1,
+      "message": "This CL only fixes the issues seen for codecs which advertised 1x1 alignment.\n\nThe test still fails for s/w vp8, vp9 and av1 encoders as they do not support 1x1 alignment.",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 29
+      },
+      "revId": "1c144d886dd79efa44773bf4aa9a49ca633b458b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
