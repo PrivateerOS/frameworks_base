@@ -22,6 +22,30 @@
       },
       "revId": "1c144d886dd79efa44773bf4aa9a49ca633b458b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "36f31f00_7f03b554",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1546599
+      },
+      "writtenOn": "2024-03-14T21:00:50Z",
+      "side": 1,
+      "message": "Marking this as resolved as CL has Code-Review +2.",
+      "parentUuid": "0b101038_61cf5434",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 29
+      },
+      "revId": "1c144d886dd79efa44773bf4aa9a49ca633b458b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
