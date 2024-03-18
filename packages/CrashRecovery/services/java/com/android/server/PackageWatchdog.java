@@ -861,7 +861,7 @@ public class PackageWatchdog {
     /**
      * Returns the next duration in millis to sync the watchdog state.
      *
-     * @returns Long#MAX_VALUE if there are no observed packages.
+     * @return Long#MAX_VALUE if there are no observed packages.
      */
     @GuardedBy("mLock")
     private long getNextStateSyncMillisLocked() {
@@ -1230,7 +1230,7 @@ public class PackageWatchdog {
 
         /**
          * Increments failure counts of {@code packageName}.
-         * @returns {@code true} if failure threshold is exceeded, {@code false} otherwise
+         * @return {@code true} if failure threshold is exceeded, {@code false} otherwise
          */
         @GuardedBy("mLock")
         public boolean onPackageFailureLocked(String packageName) {
