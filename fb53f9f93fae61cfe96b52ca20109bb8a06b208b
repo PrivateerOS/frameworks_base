@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7923009_dfe73ebd",
+        "filename": "services/core/java/com/android/server/pm/DeletePackageHelper.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 533,
+      "author": {
+        "id": 1061144
+      },
+      "writtenOn": "2024-03-18T18:55:01Z",
+      "side": 1,
+      "message": "Please don\u0027t introduce this circular dependency.\n\nInstead, consider having OverlayManagerService register a package monitor callback via `PackageManager#registerPackageMonitorCallback` to get more immediate notice on delete. Hopefully that will give OverlayManagerService the time needed to update things before the process restarts.\n\nIf this call actually needs to be made inline, we need to expose the method call to OverlayManagerService indirectly by injecting an interface via PackageManagerServiceInjector.\n\n+schfan@google.com for awareness.",
+      "range": {
+        "startLine": 531,
+        "startChar": 0,
+        "endLine": 533,
+        "endChar": 0
+      },
+      "revId": "fb53f9f93fae61cfe96b52ca20109bb8a06b208b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
