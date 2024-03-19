@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1384d74a_b6c6fa39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038763
+      },
+      "writtenOn": "2024-03-19T17:06:57Z",
+      "side": 1,
+      "message": "How can NotificationChannelGroup be removed from another thread? It looks like all operations are serialized on WindowManagerService.mH",
+      "revId": "b9efffa9dc22f3b9421da53b34141fbe598b6b87",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
