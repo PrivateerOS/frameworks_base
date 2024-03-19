@@ -36,6 +36,7 @@
 
 #include <memory>
 
+#include "com_android_internal_content_FileSystemUtils.h"
 #include "core_jni_helpers.h"
 
 #define RS_BITCODE_SUFFIX ".bc"
@@ -143,7 +144,7 @@ copyFileIfChanged(JNIEnv *env, void* arg, ZipFileRO* zipFile, ZipEntryRO zipEntr
 
     uint16_t method;
     off64_t offset;
-
+    ALOGD("copyFileIfChanged: Reading zip file %s", zipFile->getZipFileName());
     if (!zipFile->getEntryInfo(zipEntry, &method, &uncompLen, nullptr, &offset, &when, &crc)) {
         ALOGE("Couldn't read zip entry info\n");
         return INSTALL_FAILED_INVALID_APK;
@@ -163,6 +164,11 @@ copyFileIfChanged(JNIEnv *env, void* arg, ZipFileRO* zipFile, ZipEntryRO zipEntr
             return INSTALL_FAILED_INVALID_APK;
         }
 
+        ALOGD("copyFileIfChanged: Punching uncompressed elf file :%s inside apk : %s at offset: "
+              "%llu",
+              fileName, zipFile->getZipFileName(), offset);
+        // if library is uncompressed, punch hole in it in place
+        punchHolesInELF(zipFile->getZipFileName(), offset);
         return INSTALL_SUCCEEDED;
     }
 
@@ -262,6 +268,11 @@ copyFileIfChanged(JNIEnv *env, void* arg, ZipFileRO* zipFile, ZipEntryRO zipEntr
         unlink(localTmpFileName);
         return INSTALL_FAILED_CONTAINER_ERROR;
     }
+
+    ALOGD("copyFileIfChanged: Punching extracted elf file :%s extracted from apk : %s",
+          localFileName, zipFile->getZipFileName());
+    // punch holes in copied file here
+    punchHolesInELF(localFileName);
 
     ALOGV("Successfully moved %s to %s\n", localTmpFileName, localFileName);
 

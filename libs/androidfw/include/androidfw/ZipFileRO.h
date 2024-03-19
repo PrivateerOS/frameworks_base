@@ -174,6 +174,8 @@ public:
      */
     bool uncompressEntry(ZipEntryRO entry, int fd) const;
 
+    const char* getZipFileName() { return mFileName; }
+
     ~ZipFileRO();
 
 private:
