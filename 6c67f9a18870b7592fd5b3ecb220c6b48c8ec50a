@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c375184_cfd0bcf3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2024-03-23T22:47:44Z",
+      "side": 1,
+      "message": "Could you limit the commit headline to 50 chars? See the guidelines for commit message here: https://source.android.com/docs/setup/contribute/submit-patches#commit-your-change",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 38
+      },
+      "revId": "6c67f9a18870b7592fd5b3ecb220c6b48c8ec50a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce44ce39_521b438b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2024-03-23T22:47:44Z",
+      "side": 1,
+      "message": "The lines in commit message body needs to wrap at 72 chars. See the guidelines for commit message here: https://source.android.com/docs/setup/contribute/submit-patches#commit-your-change",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 100
+      },
+      "revId": "6c67f9a18870b7592fd5b3ecb220c6b48c8ec50a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0043728_e9588a7f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2024-03-23T22:47:44Z",
+      "side": 1,
+      "message": "Only tests are built from this branch and changing the platform code in this branch would not have any affect. Could you cherrypick this to \u0027main\u0027 branch instead?",
+      "revId": "6c67f9a18870b7592fd5b3ecb220c6b48c8ec50a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b15ea079_67d97bce",
+        "filename": "services/usage/java/com/android/server/usage/BroadcastResponseStatsTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2024-03-23T22:47:44Z",
+      "side": 1,
+      "message": "It\u0027s okay to omit this as the commit message includes this and there isn\u0027t additional context in the bug.",
+      "range": {
+        "startLine": 180,
+        "startChar": 16,
+        "endLine": 181,
+        "endChar": 58
+      },
+      "revId": "6c67f9a18870b7592fd5b3ecb220c6b48c8ec50a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
