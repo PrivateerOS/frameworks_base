@@ -52,6 +52,24 @@
       "parentUuid": "8c422df5_401c7e51",
       "revId": "65384f28a2b077fb4a788c8640b4ed0ec2c5be34",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f206d46b_8380ea3c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-03-28T19:24:57Z",
+      "side": 1,
+      "message": "I say \"years\" because b/317747397 shows that the test fails due to error in metaversions, which has been changed since 2019: CL:1112046. The test should\u0027ve been failing since then.",
+      "parentUuid": "03840f74_945e53d8",
+      "revId": "65384f28a2b077fb4a788c8640b4ed0ec2c5be34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
