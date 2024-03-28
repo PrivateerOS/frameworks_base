@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3076f94c_862622d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-03-28T19:17:50Z",
+      "side": 1,
+      "message": "any reason not to give permission instead? I\u0027m not sure if anything else exercises this function",
+      "revId": "65384f28a2b077fb4a788c8640b4ed0ec2c5be34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
