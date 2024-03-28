@@ -16,6 +16,24 @@
       "message": "any reason not to give permission instead? I\u0027m not sure if anything else exercises this function",
       "revId": "65384f28a2b077fb4a788c8640b4ed0ec2c5be34",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c422df5_401c7e51",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-03-28T19:22:14Z",
+      "side": 1,
+      "message": "Using audit2allow, I can see that the permission was to add platform_app to read apex_info_file:\n\n```\nallow platform_app apex_info_file:file { getattr read };\n```\n\nThis is probably because the test app is less privileged than the EDI app that collects device info.\n\nDo you think this should be added? IMO this permission is too broad. To properly define this, we need to set FrameworksCoreTests app to some special domain that can read the file, which I think is an overkill.",
+      "parentUuid": "3076f94c_862622d6",
+      "revId": "65384f28a2b077fb4a788c8640b4ed0ec2c5be34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
