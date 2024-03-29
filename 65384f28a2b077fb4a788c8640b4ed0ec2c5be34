@@ -70,6 +70,24 @@
       "parentUuid": "03840f74_945e53d8",
       "revId": "65384f28a2b077fb4a788c8640b4ed0ec2c5be34",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "671eb610_3eb49253",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2024-03-29T22:36:02Z",
+      "side": 1,
+      "message": "Does this mean we\u0027ll make apex-info-list available to apps? I remember the security team didn\u0027t want to expose apex-info-list to apps because it contains info that helps fingerprinting.",
+      "parentUuid": "f206d46b_8380ea3c",
+      "revId": "65384f28a2b077fb4a788c8640b4ed0ec2c5be34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
