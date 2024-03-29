@@ -88,6 +88,24 @@
       "parentUuid": "f206d46b_8380ea3c",
       "revId": "65384f28a2b077fb4a788c8640b4ed0ec2c5be34",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "881a6966_76e8b070",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2024-03-29T22:37:39Z",
+      "side": 1,
+      "message": "\u003e I\u0027m not sure if anything else exercises this function\n\nCan we have a unit test with root privilege if this is the only concern?",
+      "parentUuid": "671eb610_3eb49253",
+      "revId": "65384f28a2b077fb4a788c8640b4ed0ec2c5be34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
