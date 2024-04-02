@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a36954bc_20cf3336",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2024-04-02T21:25:49Z",
+      "side": 1,
+      "message": "The presubmit failure looks like a legit issue, as it\u0027s related to an aapt2 run. I don\u0027t think retrying it will help much need to repro locally to investigate further",
+      "revId": "f831138f9dedda843d3357fa264f7ae7a9f0ca6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
