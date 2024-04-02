@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f00f254_4407e369",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1893,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-04-02T21:33:06Z",
+      "side": 1,
+      "message": "Did you intend to add these log statements permanently?",
+      "revId": "0465cad5aadb4d0f57231d00946cc83fa1330bab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ccbb38d4_71f7a059",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1901,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-04-02T21:33:06Z",
+      "side": 1,
+      "message": "Ditto",
+      "revId": "0465cad5aadb4d0f57231d00946cc83fa1330bab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75083e6e_737fec31",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1919,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-04-02T21:33:06Z",
+      "side": 1,
+      "message": "I think what this logic is doing is ensuring that after a reboot (e.g. by WARM_REBOOT or rollback) we apply mitigations without waiting for count \u003e 5. Can we clarify it a bit?",
+      "revId": "0465cad5aadb4d0f57231d00946cc83fa1330bab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "13b3824d_4bf1aace",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1928,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-04-02T21:33:06Z",
+      "side": 1,
+      "message": "Can we rename this to performedMitigationsDuringWindow() or something?",
+      "revId": "0465cad5aadb4d0f57231d00946cc83fa1330bab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9548d202_8298b41a",
+        "filename": "tests/PackageWatchdog/src/com/android/server/CrashRecoveryTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-04-02T21:33:06Z",
+      "side": 1,
+      "message": "We could at some point in here reset count if that\u0027s possible in tests, to verify the logic you added to check for previous mitigations having been run before a reboot.",
+      "revId": "0465cad5aadb4d0f57231d00946cc83fa1330bab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
