@@ -252,9 +252,9 @@ cc_genrule {
     cmd: "for file in $(locations integration-tests/**/*); do " +
         "  relative_dir=`dirname $$(echo $$file | cut -d '/' -f 5-)` && " +
         "  mkdir -p $(genDir)/$$relative_dir && " +
-        "  cp $$file $(genDir)/$$relative_dir; " +
+        "  \\cp $$file $(genDir)/$$relative_dir/; " +
         "done && " +
-        "cp $(locations :aapt2_tests) $(genDir)/ && " +
+        "\\cp $(locations :aapt2_tests) $(genDir)/ && " +
         "$(genDir)/aapt2_tests " +
         "--gtest_output=xml:$(out) " +
         ">/dev/null 2>&1 ; true",
