@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4d4e50b_bc8482ee",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1894,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-04-03T16:24:50Z",
+      "side": 1,
+      "message": "Remove this too?",
+      "revId": "76b697e0cf690b8ba59435bf392d03537f6f8a58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
