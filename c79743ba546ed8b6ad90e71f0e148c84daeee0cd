@@ -51,6 +51,24 @@
       "message": "Can you explain the problem this produces? Even if the second tap is passed through, it should not trigger any incorrect behavior. It should just stop touch exploration.",
       "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d8c6e1d_4187d078",
+        "filename": "services/accessibility/java/com/android/server/accessibility/gestures/GestureManifold.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 3336621
+      },
+      "writtenOn": "2024-04-03T19:54:15Z",
+      "side": 1,
+      "message": "Today, the second finger\u0027s taps will be passed through to the app. When you perform a second finger multi tap, you will also tap past the touch exploration twice, which I don\u0027t think is intended.  The user could hit buttons or flip switches, etc when they just wanted to click on the item with a11y focus.",
+      "parentUuid": "34ce5426_ec24a832",
+      "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
