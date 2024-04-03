@@ -3,6 +3,57 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c595e68c_2a15c749",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-04-03T12:24:30Z",
+      "side": 1,
+      "message": "please fix the typos in the commit message.",
+      "revId": "0465cad5aadb4d0f57231d00946cc83fa1330bab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "459803cc_e95f017d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-04-03T12:24:30Z",
+      "side": 1,
+      "message": "It would be better if you could add the `atest` commands that you used for testing.",
+      "revId": "0465cad5aadb4d0f57231d00946cc83fa1330bab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c01feca0_7900de05",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1832,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-04-03T12:24:30Z",
+      "side": 1,
+      "message": "From my understanding since we are saving mitigation count to metadata file, so it does get persisted across reboots. right?",
+      "revId": "0465cad5aadb4d0f57231d00946cc83fa1330bab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7f00f254_4407e369",
         "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
         "patchSetId": 6
