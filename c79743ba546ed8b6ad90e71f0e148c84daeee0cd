@@ -34,6 +34,23 @@
       "parentUuid": "dc6a79ab_b2c2ca67",
       "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34ce5426_ec24a832",
+        "filename": "services/accessibility/java/com/android/server/accessibility/gestures/GestureManifold.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1778340
+      },
+      "writtenOn": "2024-04-03T18:45:51Z",
+      "side": 1,
+      "message": "Can you explain the problem this produces? Even if the second tap is passed through, it should not trigger any incorrect behavior. It should just stop touch exploration.",
+      "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
