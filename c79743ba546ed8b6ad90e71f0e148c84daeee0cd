@@ -16,6 +16,24 @@
       "message": "Hi Ameer, is there anything else needed on this CL?",
       "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aed2a2bf_73f3f55a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3336621
+      },
+      "writtenOn": "2024-04-03T16:42:05Z",
+      "side": 1,
+      "message": "Unresolving",
+      "parentUuid": "dc6a79ab_b2c2ca67",
+      "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
