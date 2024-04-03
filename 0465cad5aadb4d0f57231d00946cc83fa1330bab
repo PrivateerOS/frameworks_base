@@ -261,6 +261,24 @@
       "message": "We could at some point in here reset count if that\u0027s possible in tests, to verify the logic you added to check for previous mitigations having been run before a reboot.",
       "revId": "0465cad5aadb4d0f57231d00946cc83fa1330bab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9cf2b401_0778379b",
+        "filename": "tests/PackageWatchdog/src/com/android/server/CrashRecoveryTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1977615
+      },
+      "writtenOn": "2024-04-03T16:52:18Z",
+      "side": 1,
+      "message": "Added a move time forward (to uptime after de-escalation window) and verified it was reset. This doesnt exactly replicate the real time behavior since we dont actually restart the system_server but i think this the closest we can do in unit test. Will add test in host-side to replicate the behavior more closesly.",
+      "parentUuid": "9548d202_8298b41a",
+      "revId": "0465cad5aadb4d0f57231d00946cc83fa1330bab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
