@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71eaf8f8_ee2b060a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1932911
+      },
+      "writtenOn": "2024-04-04T20:22:31Z",
+      "side": 1,
+      "message": "Hi Wale! Please take a look at this CL when have time",
+      "revId": "bd32b151f643042ab907b345f1e1886e63de985d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
