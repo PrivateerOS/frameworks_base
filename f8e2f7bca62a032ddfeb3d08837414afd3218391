@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1519f204_04bb0a47",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1845626
+      },
+      "writtenOn": "2024-04-04T08:11:17Z",
+      "side": 1,
+      "message": "Sorry, we already had https://android-review.googlesource.com/c/platform/frameworks/base/+/2984617",
+      "revId": "f8e2f7bca62a032ddfeb3d08837414afd3218391",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
