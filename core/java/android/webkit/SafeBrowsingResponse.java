@@ -16,6 +16,8 @@
 
 package android.webkit;
 
+import android.annotation.SystemApi;
+
 /**
  * Used to indicate an action to take when hitting a malicious URL. Instances of this class are
  * created by the WebView and passed to {@link android.webkit.WebViewClient#onSafeBrowsingHit}. The
@@ -29,9 +31,10 @@ package android.webkit;
 public abstract class SafeBrowsingResponse {
     /**
      * @deprecated This class should not be constructed by applications.
+     * @hide This is only meant for internal use.
      */
-    // TODO(ntfschr): mark this as @SystemApi after a year.
     @Deprecated
+    @SystemApi
     public SafeBrowsingResponse() {}
 
     /**
