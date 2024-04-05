@@ -16,6 +16,24 @@
       "message": "Do the others above also keep owners with this?",
       "revId": "11b8f124907dce91df8335225103ea3530e35cd7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8c2bd18_8d1bb2ce",
+        "filename": "core/res/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1059880
+      },
+      "writtenOn": "2024-04-05T15:24:05Z",
+      "side": 1,
+      "message": "Seems like they will yes",
+      "parentUuid": "3ce4a5fb_640d9ad9",
+      "revId": "11b8f124907dce91df8335225103ea3530e35cd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
