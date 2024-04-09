@@ -123,6 +123,24 @@
       "parentUuid": "be4838b7_4d4e3e9c",
       "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ca250d80_3853a5a1",
+        "filename": "services/accessibility/java/com/android/server/accessibility/gestures/GestureManifold.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1778340
+      },
+      "writtenOn": "2024-04-09T16:46:03Z",
+      "side": 1,
+      "message": "In the strict sense yes it\u0027s a multi-finger gesture, but historically it existed before the introduction of the new gesture set of what we call multi-finger gestures so we don\u0027t qualify it as one. File a bug on this and we can determine the most appropriate fix.",
+      "parentUuid": "eb68575e_99656ae0",
+      "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
