@@ -105,6 +105,24 @@
       "parentUuid": "64afb2b1_d5316739",
       "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb68575e_99656ae0",
+        "filename": "services/accessibility/java/com/android/server/accessibility/gestures/GestureManifold.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 3336621
+      },
+      "writtenOn": "2024-04-09T16:28:12Z",
+      "side": 1,
+      "message": "Yes, the app will receive two sets of ACTION_DOWN and ACTION_UP events from the second finger.\n\nIf the service is not detecting multi finger gestures, then the second finger in a SecondFingerMultiTap will always be passed through to the app right? So shouldn\u0027t this be considered a multi finger gesture?",
+      "parentUuid": "be4838b7_4d4e3e9c",
+      "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
