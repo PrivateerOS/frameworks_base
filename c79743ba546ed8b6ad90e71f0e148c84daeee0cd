@@ -87,6 +87,24 @@
       "parentUuid": "6d8c6e1d_4187d078",
       "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be4838b7_4d4e3e9c",
+        "filename": "services/accessibility/java/com/android/server/accessibility/gestures/GestureManifold.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1778340
+      },
+      "writtenOn": "2024-04-09T00:21:30Z",
+      "side": 1,
+      "message": "Do you mean that the app receives ACTION_DOWN and ACTION_UP? If so that\u0027s a bug but the solution will likely be  something else.",
+      "parentUuid": "64afb2b1_d5316739",
+      "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
