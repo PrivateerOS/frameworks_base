@@ -159,6 +159,24 @@
       "parentUuid": "ca250d80_3853a5a1",
       "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a166a485_ecb1845e",
+        "filename": "services/accessibility/java/com/android/server/accessibility/gestures/GestureManifold.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1778340
+      },
+      "writtenOn": "2024-04-10T18:12:34Z",
+      "side": 1,
+      "message": "Go to https://source.android.com/docs/setup/contribute/report-bugs and you can see how to file bugs for different areas of the android platform. Choose accessibility. The gesture detection code is largely in talkback now so it\u0027s a little more complicated to determine exactly where a change should be made.",
+      "parentUuid": "df99ca50_fd4d1073",
+      "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
