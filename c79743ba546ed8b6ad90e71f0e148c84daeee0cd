@@ -141,6 +141,24 @@
       "parentUuid": "eb68575e_99656ae0",
       "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df99ca50_fd4d1073",
+        "filename": "services/accessibility/java/com/android/server/accessibility/gestures/GestureManifold.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 3336621
+      },
+      "writtenOn": "2024-04-10T17:21:57Z",
+      "side": 1,
+      "message": "Okay, thanks Ameer.  Can you provide a link to where I can file a bug?\n\nI will post a revision of this change which fixes the bug in SecondFingerMultiTap.java.  I don\u0027t think this gesture has worked since Android 9 or 10",
+      "parentUuid": "ca250d80_3853a5a1",
+      "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
