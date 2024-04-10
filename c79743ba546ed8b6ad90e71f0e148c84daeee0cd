@@ -177,6 +177,24 @@
       "parentUuid": "df99ca50_fd4d1073",
       "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18dd1a2c_2163e6d8",
+        "filename": "services/accessibility/java/com/android/server/accessibility/gestures/GestureManifold.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 3336621
+      },
+      "writtenOn": "2024-04-10T20:38:31Z",
+      "side": 1,
+      "message": "Opened a bug: https://issuetracker.google.com/issues/333645516\n\nWill post a revision to this change soon",
+      "parentUuid": "a166a485_ecb1845e",
+      "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
