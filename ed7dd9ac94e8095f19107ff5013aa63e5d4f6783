@@ -16,6 +16,23 @@
       "message": "Have cherry picked to main, please review and approve\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/3011273",
       "revId": "ed7dd9ac94e8095f19107ff5013aa63e5d4f6783",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e82652d2_a0b6f015",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2024-04-10T20:39:08Z",
+      "side": 1,
+      "message": "https://android-review.git.corp.google.com/c/platform/frameworks/base/+/3011273 has been merged. This can be abandoned.",
+      "revId": "ed7dd9ac94e8095f19107ff5013aa63e5d4f6783",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
