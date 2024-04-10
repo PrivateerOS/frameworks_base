@@ -60,6 +60,7 @@ import androidx.annotation.NonNull;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.atomic.AtomicInteger;
 
 /**
  * This activity is launched when a new application is installed via side loading
@@ -92,7 +93,7 @@ public class PackageInstallerActivity extends Activity {
     private Uri mReferrerURI;
     private int mOriginatingUid = Process.INVALID_UID;
     private String mOriginatingPackage; // The package name corresponding to #mOriginatingUid
-    private int mActivityResultCode = Activity.RESULT_CANCELED;
+    private AtomicInteger mActivityResultCode = new AtomicInteger(Activity.RESULT_CANCELED);
     private int mPendingUserActionReason = -1;
 
     private final boolean mLocalLOGV = false;
@@ -520,14 +521,14 @@ public class PackageInstallerActivity extends Activity {
     }
 
     private void setActivityResult(int resultCode) {
-        mActivityResultCode = resultCode;
+        mActivityResultCode.set(resultCode);
         super.setResult(resultCode);
     }
 
     @Override
     public void finish() {
         if (mSessionId != -1) {
-            if (mActivityResultCode == Activity.RESULT_OK) {
+             if (mActivityResultCode.get() == Activity.RESULT_OK) {
                 mInstaller.setPermissionsResult(mSessionId, true);
             } else {
                 mInstaller.setPermissionsResult(mSessionId, false);
