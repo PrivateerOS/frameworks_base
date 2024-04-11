@@ -36,6 +36,7 @@ final class NonRequiredPackageDeleteObserver extends IPackageDeleteObserver.Stub
     private final AtomicInteger mPackageCount = new AtomicInteger(/* initialValue= */ 0);
     private final CountDownLatch mLatch;
     private boolean mSuccess;
+    private boolean mFailed = false;
 
     NonRequiredPackageDeleteObserver(int packageCount) {
         this.mLatch = new CountDownLatch(packageCount);
@@ -46,14 +47,17 @@ final class NonRequiredPackageDeleteObserver extends IPackageDeleteObserver.Stub
     public void packageDeleted(String packageName, int returnCode) {
         if (returnCode != PackageManager.DELETE_SUCCEEDED) {
             Slog.e(LOG_TAG, "Failed to delete package: " + packageName);
-            mLatch.notifyAll();
-            return;
+            mFailed = true;
         }
         int currentPackageCount = mPackageCount.decrementAndGet();
         if (currentPackageCount == 0) {
-            mSuccess = true;
-            Slog.i(LOG_TAG, "All non-required system apps with launcher icon, "
-                    + "and all disallowed apps have been uninstalled.");
+            if (mFailed) {
+                mSuccess = false;
+            } else {
+                mSuccess = true;
+                Slog.i(LOG_TAG, "All non-required system apps with launcher icon, "
+                        + "and all disallowed apps have been uninstalled.");
+            }
         }
         mLatch.countDown();
     }
