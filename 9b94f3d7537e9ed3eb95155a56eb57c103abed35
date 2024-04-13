@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ab2ca5fd_1a6e163f",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/IpSecPacketLossDetector.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-04-13T02:41:48Z",
+      "side": 1,
+      "message": "I set a very relax restriction that allows value \u003e\u003d -1. This ensures the code won\u0027t crash or has undeterministic behavior, and also ensure the implementation is simple.\n\nAlso although zero or any small number does not make sense, I don\u0027t want to block them because test code may need them and finding the right lower bound is very difficult.\n\nThoughts?",
+      "parentUuid": "0f470891_f004f70c",
+      "range": {
+        "startLine": 227,
+        "startChar": 8,
+        "endLine": 227,
+        "endChar": 9
+      },
+      "revId": "9b94f3d7537e9ed3eb95155a56eb57c103abed35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8591ee7e_548ee20d",
         "filename": "services/core/java/com/android/server/vcn/routeselection/IpSecPacketLossDetector.java",
         "patchSetId": 4
@@ -37,6 +61,30 @@
       "writtenOn": "2024-04-12T22:35:54Z",
       "side": 1,
       "message": "please add a comment here. It wasn\u0027t obvious that this is also intended to run in the UNUSUAL_SEQ_NUM_LEAP case.\n\nThere might be a way to restructure this code to make it more obvious, but I don\u0027t see it off the top of my head. There are 5 cases with 4 different expected behaviors.",
+      "range": {
+        "startLine": 403,
+        "startChar": 22,
+        "endLine": 403,
+        "endChar": 48
+      },
+      "revId": "9b94f3d7537e9ed3eb95155a56eb57c103abed35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d26bc45_59435bb1",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/IpSecPacketLossDetector.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-04-13T02:41:48Z",
+      "side": 1,
+      "message": "Yeah I don\u0027t have a good idea to restructure the code",
+      "parentUuid": "8591ee7e_548ee20d",
       "range": {
         "startLine": 403,
         "startChar": 22,
@@ -60,6 +108,30 @@
       "writtenOn": "2024-04-12T22:35:54Z",
       "side": 1,
       "message": "with relatively short windows this is giving up a lot of precision. If we aren\u0027t worried about overflow, I would probably just convert to millis and use it.",
+      "range": {
+        "startLine": 447,
+        "startChar": 94,
+        "endLine": 447,
+        "endChar": 97
+      },
+      "revId": "9b94f3d7537e9ed3eb95155a56eb57c103abed35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d77b54c_539c8087",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/IpSecPacketLossDetector.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-04-13T02:41:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "124db692_b6799ecd",
       "range": {
         "startLine": 447,
         "startChar": 94,
