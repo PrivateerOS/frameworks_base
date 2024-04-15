@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77bc9a43_3464c27c",
+        "filename": "services/core/java/com/android/server/biometrics/BiometricService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 854,
+      "author": {
+        "id": 1960060
+      },
+      "writtenOn": "2024-04-15T18:27:19Z",
+      "side": 1,
+      "message": "I don\u0027t think this will mitigate the issue. In the bug, it looks like the method was called via `FaceResetLockoutClient`. Not sure how using the handler in `BiometricService` will help other than creating a bit of delay. Since there is no bugreport in the bug, I can only assume that you believe there are two calls being made to the method concurrently. My suggestion is to make the method synchronous. WDYT?\n\ncc: @jbolinger@google.com",
+      "range": {
+        "startLine": 851,
+        "startChar": 12,
+        "endLine": 854,
+        "endChar": 15
+      },
+      "revId": "4bcbb7204e5c917c166cbe180e2a7c3028b99577",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
