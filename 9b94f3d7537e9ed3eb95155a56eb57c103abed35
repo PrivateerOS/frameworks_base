@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0fd6ee94_92a1286a",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/IpSecPacketLossDetector.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2024-04-15T21:19:37Z",
+      "side": 1,
+      "message": "The most important thing is that whatever the values are, they shouldn\u0027t be able to generate a crash. So, avoiding divide-by-zero (for instance) or some kind of ugly overflow... so if this works, then this works. I don\u0027t know: is zero safe!?",
+      "parentUuid": "ab2ca5fd_1a6e163f",
+      "range": {
+        "startLine": 227,
+        "startChar": 8,
+        "endLine": 227,
+        "endChar": 9
+      },
+      "revId": "9b94f3d7537e9ed3eb95155a56eb57c103abed35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8591ee7e_548ee20d",
         "filename": "services/core/java/com/android/server/vcn/routeselection/IpSecPacketLossDetector.java",
         "patchSetId": 4
