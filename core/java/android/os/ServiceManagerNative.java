@@ -17,6 +17,7 @@
 package android.os;
 
 import android.compat.annotation.UnsupportedAppUsage;
+import android.util.Log;
 
 /**
  * Native implementation of the service manager.  Most clients will only
@@ -48,9 +49,10 @@ public final class ServiceManagerNative {
 // This class should be deleted and replaced with IServiceManager.Stub whenever
 // mRemote is no longer used
 class ServiceManagerProxy implements IServiceManager {
+    private static final String TAG = "ServiceManagerProxy";
     public ServiceManagerProxy(IBinder remote) {
         mRemote = remote;
-        mServiceManager = IServiceManager.Stub.asInterface(remote);
+        mServiceManager = IServiceManager.Stub.asInterface(this.getNativeServiceManager());
     }
 
     public IBinder asBinder() {
@@ -69,6 +71,7 @@ class ServiceManagerProxy implements IServiceManager {
 
     public void addService(String name, IBinder service, boolean allowIsolated, int dumpPriority)
             throws RemoteException {
+        Log.i(TAG, "Java addService WOOOHOOO2!!! " + name);
         mServiceManager.addService(name, service, allowIsolated, dumpPriority);
     }
 
@@ -128,4 +131,6 @@ class ServiceManagerProxy implements IServiceManager {
     private IBinder mRemote;
 
     private IServiceManager mServiceManager;
+
+    private native IBinder getNativeServiceManager();
 }
