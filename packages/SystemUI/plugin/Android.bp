@@ -22,8 +22,7 @@ package {
     default_applicable_licenses: ["frameworks_base_packages_SystemUI_license"],
 }
 
-java_library {
-
+android_library {
     name: "SystemUIPluginLib",
 
     srcs: [
