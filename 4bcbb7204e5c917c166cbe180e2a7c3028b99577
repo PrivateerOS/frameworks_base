@@ -22,6 +22,30 @@
       },
       "revId": "4bcbb7204e5c917c166cbe180e2a7c3028b99577",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8cbea753_91092d85",
+        "filename": "services/core/java/com/android/server/biometrics/BiometricService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 854,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2024-04-19T04:39:17Z",
+      "side": 1,
+      "message": "Hello,google:\n  In AuthSessionCoordinator.java file,all methods that call the addApiCall mthod is \n  \nexecuted in handler(main handler),like the crash log as title.Only except the binder call is not in hanler to execute.This cause the exception by multithread.This CL can make call the addApiCall in same thread and no ArrayIndexOutofBoundsException happen.Otherwise,in android V version,the hanlder is BiometricsCallbackHandler if Flags.deHidl.if  make the method synchronous,Affects the efficiency of execution。\n@diyab@google.com  please see the detail in bug:333986670",
+      "parentUuid": "77bc9a43_3464c27c",
+      "range": {
+        "startLine": 851,
+        "startChar": 12,
+        "endLine": 854,
+        "endChar": 15
+      },
+      "revId": "4bcbb7204e5c917c166cbe180e2a7c3028b99577",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
