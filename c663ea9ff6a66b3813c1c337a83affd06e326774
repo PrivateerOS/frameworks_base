@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "169377b4_c45b6e1f",
+        "filename": "tools/aapt2/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2024-04-26T16:51:15Z",
+      "side": 1,
+      "message": "how is this a fix? shouldn\u0027t we copy the files into the same dir?",
+      "range": {
+        "startLine": 251,
+        "startChar": 89,
+        "endLine": 251,
+        "endChar": 100
+      },
+      "revId": "c663ea9ff6a66b3813c1c337a83affd06e326774",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
