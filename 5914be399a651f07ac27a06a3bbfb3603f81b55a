@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e68d93ef_7fd65d66",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-04-26T20:55:22Z",
+      "side": 1,
+      "message": "I\u0027m very confused. This seems to have stemmed from [this comment](https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2974972/comment/6cdd2bc0_d8116b3c/), but this seems to have gone in a new direction.\n\nI just meant to break up logical changes into separate CLs. I didn\u0027t necessarily mean that you needed new files. \n\nTo make this more explicit: The line I was commenting on was \"Created input stream from buffer and fd APIs.\". What I meant was that you should have just added `init(const uint8_t* data, size_t size, bool useFileDescriptor)` in a separate CL - the old location in the code was fine.\n\nI don\u0027t follow what you\u0027re doing here. This looks like half a CL to me. You\u0027ve added stuff to these new files, but you don\u0027t use them anywhere. Or even compile them. As it stands, I like [patch set 6 of the original](https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2974972/6) better.",
+      "revId": "5914be399a651f07ac27a06a3bbfb3603f81b55a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
