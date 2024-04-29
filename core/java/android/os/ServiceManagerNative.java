@@ -106,6 +106,10 @@ class ServiceManagerProxy implements IServiceManager {
         return mServiceManager.getConnectionInfo(name);
     }
 
+    public AccessorConfig getAccessorConfig(String name) throws RemoteException {
+        return mServiceManager.getAccessorConfig(name);
+    }
+
     public void registerClientCallback(String name, IBinder service, IClientCallback cb)
             throws RemoteException {
         throw new RemoteException();
