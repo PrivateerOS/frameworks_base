@@ -298,8 +298,14 @@ public class AudioSystemAdapter implements AudioSystem.RoutingUpdateCallback,
         }
     }
 
+    public @NonNull List<AudioDeviceAttributes> getDevicesForAttributes(
+            @NonNull AudioAttributes attributes, int uid, boolean forVolume) {
+        // not using cache for version with UID. Would need to generate a key with UserId? Uid?
+        return AudioSystem.getDevicesForAttributes(attributes, uid, forVolume);
+    }
+
     /**
-     * Same as {@link AudioSystem#getDevicesForAttributes(AudioAttributes)}
+     * Same as {@link AudioSystem#getDevicesForAttributes(AudioAttributes, boolean)}
      * @param attributes the attributes for which the routing is queried
      * @return the devices that the stream with the given attributes would be routed to
      */
@@ -555,6 +561,12 @@ public class AudioSystemAdapter implements AudioSystem.RoutingUpdateCallback,
     public int setVolumeIndexForAttributes(AudioAttributes attributes, int index, boolean muted,
             int device) {
         return AudioSystem.setVolumeIndexForAttributes(attributes, index, muted, device);
+    }
+
+    /** Same as {@link AudioSystem#setVolumeGroupVolumeIndex(int, int, int, boolean, int)} */
+    public int setVolumeGroupVolumeIndex(int groupId, int uid, int index, boolean muted,
+            int device) {
+        return AudioSystem.setVolumeGroupVolumeIndex(groupId, uid, index, muted, device);
     }
 
     /**

@@ -482,7 +482,12 @@ interface IAudioService {
     @EnforcePermission("MODIFY_AUDIO_ROUTING")
     List<AudioDeviceAttributes> getNonDefaultDevicesForStrategy(in int strategy);
 
+    @EnforcePermission(anyOf = {"MODIFY_AUDIO_ROUTING", "QUERY_AUDIO_STATE"})
     List<AudioDeviceAttributes> getDevicesForAttributes(in AudioAttributes attributes);
+
+    @EnforcePermission(anyOf = {"MODIFY_AUDIO_ROUTING", "QUERY_AUDIO_STATE"})
+    List<AudioDeviceAttributes> getDevicesForAttributesAndUid(in AudioAttributes attributes,
+            in int uid);
 
     List<AudioDeviceAttributes> getDevicesForAttributesUnprotected(in AudioAttributes attributes);
 

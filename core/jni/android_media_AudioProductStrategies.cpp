@@ -26,6 +26,8 @@
 #include <utils/Log.h>
 #include <vector>
 
+#include <android_media_audiopolicy.h>
+
 #include <media/AudioSystem.h>
 #include <media/AudioPolicy.h>
 
@@ -35,6 +37,8 @@
 #include "android_media_AudioErrors.h"
 
 // ----------------------------------------------------------------------------
+
+namespace audio_flags = android::media::audiopolicy;
 
 using namespace android;
 
@@ -48,6 +52,7 @@ static const char* const kAudioAttributesGroupsClassPathName =
 
 static jclass gAudioProductStrategyClass;
 static jmethodID gAudioProductStrategyCstor;
+static jmethodID gAudioProductStrategyCstorWithZoneId;
 static struct {
     jfieldID    mAudioAttributesGroups;
     jfieldID    mName;
@@ -225,7 +230,7 @@ int register_android_media_AudioProductStrategies(JNIEnv *env)
 
     jclass audioProductStrategyClass = FindClassOrDie(env, kAudioProductStrategyClassPathName);
     gAudioProductStrategyClass = MakeGlobalRefOrDie(env, audioProductStrategyClass);
-    gAudioProductStrategyCstor = GetMethodIDOrDie(
+    gAudioProductStrategyCstorWithZoneId = GetMethodIDOrDie(
                 env, audioProductStrategyClass, "<init>",
                 "(Ljava/lang/String;I[Landroid/media/audiopolicy/AudioProductStrategy$AudioAttributesGroup;)V");
     gAudioProductStrategyFields.mAudioAttributesGroups = GetFieldIDOrDie(
