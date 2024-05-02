@@ -16,11 +16,14 @@
 
 package com.android.wm.shell.windowdecor;
 
+import static android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS;
+
 import static com.android.wm.shell.windowdecor.DragResizeWindowGeometry.getFineResizeCornerSize;
 import static com.android.wm.shell.windowdecor.DragResizeWindowGeometry.getLargeResizeCornerSize;
 import static com.android.wm.shell.windowdecor.DragResizeWindowGeometry.getResizeEdgeHandleSize;
 
 import android.annotation.NonNull;
+import android.app.ActivityManager;
 import android.app.ActivityManager.RunningTaskInfo;
 import android.app.WindowConfiguration;
 import android.app.WindowConfiguration.WindowingMode;
@@ -258,17 +261,22 @@ public class CaptionWindowDecoration extends WindowDecoration<WindowDecorLinearL
         maximize.setOnClickListener(mOnCaptionButtonClickListener);
     }
 
-    void setCaptionColor(int captionColor) {
+    void setCaptionColor(ActivityManager.TaskDescription taskDescription) {
         if (mResult.mRootView == null) {
             return;
         }
 
         final View caption = mResult.mRootView.findViewById(R.id.caption);
         final GradientDrawable captionDrawable = (GradientDrawable) caption.getBackground();
-        captionDrawable.setColor(captionColor);
+        final int statusBarColor = taskDescription.getStatusBarColor();
+        captionDrawable.setColor(statusBarColor);
+
+        final boolean useLightCaptionColors = Color.alpha(statusBarColor) != 0
+                ? Color.valueOf(statusBarColor).luminance() < 0.5
+                : (taskDescription.getSystemBarsAppearance() & APPEARANCE_LIGHT_STATUS_BARS) == 0;
 
         final int buttonTintColorRes =
-                Color.valueOf(captionColor).luminance() < 0.5
+                useLightCaptionColors
                         ? R.color.decor_button_light_color
                         : R.color.decor_button_dark_color;
         final ColorStateList buttonTintColor =

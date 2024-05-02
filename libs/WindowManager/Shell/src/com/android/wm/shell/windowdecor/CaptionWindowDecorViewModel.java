@@ -178,8 +178,7 @@ public class CaptionWindowDecorViewModel implements WindowDecorViewModel {
     }
 
     private void setupCaptionColor(RunningTaskInfo taskInfo, CaptionWindowDecoration decoration) {
-        final int statusBarColor = taskInfo.taskDescription.getStatusBarColor();
-        decoration.setCaptionColor(statusBarColor);
+        decoration.setCaptionColor(taskInfo.taskDescription);
     }
 
     private boolean shouldShowWindowDecor(RunningTaskInfo taskInfo) {
