@@ -1,0 +1,726 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5317b28_3566ea8c",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "Default zone id for audio product strategies, product strategies without assigned zone id will be this value.",
+      "range": {
+        "startLine": 57,
+        "startChar": 7,
+        "endLine": 57,
+        "endChar": 14
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "9dcf6df4_0bd8565c",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 57,
+                "startChar": 0,
+                "endLine": 58,
+                "endChar": 0
+              },
+              "replacement": "     * Default zone id for audio product strategies, product strategies without\n     * assigned zone id will be this value.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df1215d7_47792e9c",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "New line before @hide",
+      "range": {
+        "startLine": 58,
+        "startChar": 7,
+        "endLine": 58,
+        "endChar": 12
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "fe7872c9_d245d2ae",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 58,
+                "startChar": 0,
+                "endLine": 58,
+                "endChar": 0
+              },
+              "replacement": "     *\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b08d7a9a_138aa81a",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "Can we move the @hide after the return and also add a new line in between the @return and @hide.\n\n```\n/**\n * @return ...\n *\n * @hide\n */\n```",
+      "range": {
+        "startLine": 87,
+        "startChar": 5,
+        "endLine": 87,
+        "endChar": 12
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "5bd31b0b_e6288e30",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 87,
+                "startChar": 0,
+                "endLine": 87,
+                "endChar": 0
+              },
+              "replacement": "     * @return the product strategy zone ID, default is {@code DEFAULT_ZONE_ID}.\n     *\n"
+            },
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 88,
+                "startChar": 0,
+                "endLine": 89,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98f97226_e5f2d2a8",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "Do we need the @system API the whole class is system, same for the new APIs.",
+      "range": {
+        "startLine": 91,
+        "startChar": 4,
+        "endLine": 91,
+        "endChar": 14
+      },
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4fa9297_7de2eef0",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "We need to slightly modify this to use flags given the API is relying on an API that should be guarded under flags.\n\n```\nif (flag) {\n   return getAudioProductStrategyForAudioAttributes(..zoneId);\n} \nreturn getAudioProductStrategyForAudioAttributes(); // Previous method\n```\nHere is an example: https://cs.android.com/android/platform/superproject/main/+/main:packages/services/Car/car-lib/src/android/car/media/CarVolumeGroupInfo.java;drc\u003d57d3248122e7cc715f131760f4ed1ed3dc9d6c37;l\u003d293\n\nAdds more code but luckily we get to come back and clean up all the other methods as soon as the feature is released 😊",
+      "range": {
+        "startLine": 127,
+        "startChar": 15,
+        "endLine": 127,
+        "endChar": 56
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "f97406bb_0dcbeddf",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 127,
+                "startChar": 0,
+                "endLine": 129,
+                "endChar": 0
+              },
+              "replacement": "        if (AudioSystem.supportsMultizone()) {\n            return getAudioProductStrategyForAudioAttributes(attributes, DEFAULT_ZONE_ID,\n                    fallbackOnDefault);\n        }\n        return getAudioProductStrategyForAudioAttributes(attributes, fallbackOnDefault);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4723c972_4e762c80",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "Selects the best matching zone id for a volume group id.",
+      "fixSuggestions": [
+        {
+          "fixId": "32b0b2cb_9d0ff80e",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 132,
+                "startChar": 0,
+                "endLine": 135,
+                "endChar": 0
+              },
+              "replacement": "     * Selects the best zone id for a volume group id.\n     * @param groupId the volume group id to be considered\n     * @return the zone id associated with the given volume group id, default zone id if not found\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c3efaa4_4e06d278",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "Should we return an invalid zone id, presumably if legacy volume groups are being used this would not be needed.",
+      "range": {
+        "startLine": 147,
+        "startChar": 15,
+        "endLine": 147,
+        "endChar": 31
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "04fb3611_95ee108f",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 140,
+                "startChar": 0,
+                "endLine": 140,
+                "endChar": 0
+              },
+              "replacement": "        if (groupId \u003d\u003d DEFAULT_VOLUME_GROUP) {\n            return DEFAULT_ZONE_ID;\n        }\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4bd1e39d_baf81b80",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "Similar comment here, need to skip the check if the flag is not enabled...\nIn car code we used added private methods to skip the check if the flags was not enabled: https://cs.android.com/android/platform/superproject/main/+/main:packages/services/Car/car-lib/src/android/car/media/CarVolumeGroupInfo.java;drc\u003d57d3248122e7cc715f131760f4ed1ed3dc9d6c37;l\u003d302",
+      "range": {
+        "startLine": 325,
+        "startChar": 39,
+        "endLine": 325,
+        "endChar": 73
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "ec7019b4_1ea163d6",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 325,
+                "startChar": 0,
+                "endLine": 326,
+                "endChar": 0
+              },
+              "replacement": "        return mId \u003d\u003d thatStrategy.mId\n                \u0026\u0026 (mZoneId \u003d\u003d thatStrategy.mZoneId || mZoneId \u003d\u003d DEFAULT_ZONE_ID)\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ba249c5_532133e5",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "Should zone impact the hash?\n\nIf zone then here is an example of a hash with a flag: https://cs.android.com/android/platform/superproject/main/+/main:packages/services/Car/car-lib/src/android/car/media/CarVolumeGroupInfo.java;drc\u003d57d3248122e7cc715f131760f4ed1ed3dc9d6c37;l\u003d293",
+      "range": {
+        "startLine": 331,
+        "startChar": 15,
+        "endLine": 331,
+        "endChar": 23
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "20f4d43e_751c34c4",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 332,
+                "startChar": 0,
+                "endLine": 333,
+                "endChar": 0
+              },
+              "replacement": "        return Objects.hash(mId, mName, mZoneId, Arrays.hashCode(mAudioAttributesGroups));\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8fbe25f2_fcfeea8c",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "@hide after the return statement.",
+      "range": {
+        "startLine": 364,
+        "startChar": 0,
+        "endLine": 364,
+        "endChar": 12
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "0bd5481b_0e7516e0",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 87,
+                "startChar": 0,
+                "endLine": 88,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 89,
+                "startChar": 0,
+                "endLine": 89,
+                "endChar": 0
+              },
+              "replacement": "     * @hide\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b1bae190_f15f4ecc",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "Same here, new code should typically not be executed if flags is not enabled.\n\nThis is a test API but in general we follow the same rule, since the flag can easily be turned off and on if something breaks, otherwise the whole CL needs to be reverted.",
+      "range": {
+        "startLine": 415,
+        "startChar": 62,
+        "endLine": 415,
+        "endChar": 71
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "5c2f49c2_dbbc7dad",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 414,
+                "startChar": 0,
+                "endLine": 420,
+                "endChar": 0
+              },
+              "replacement": "        if (AudioSystem.getFlagsForStrategy(AudioSystem.STRATEGY_DEFAULT)\n                !\u003d AudioSystem.FLAG_DEFAULT) {\n            Pair\u003cInteger, AudioAttributesGroup\u003e scoredAag \u003d\n                    getScoredAttributeGroupForAttribute(attributes, mZoneId);\n            AudioAttributesGroup aag \u003d scoredAag.second;\n            int score \u003d scoredAag.first;\n            return (aag !\u003d null \u0026\u0026 score !\u003d MATCH_ON_DEFAULT_SCORE \u0026\u0026 score !\u003d MATCH_ON_ZONE_ID_SCORE)\n                    ? aag.getStreamType() : AudioSystem.STREAM_DEFAULT;\n        }\n        return AudioSystem.STREAM_DEFAULT;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09e945a8_b4fff497",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "@hide after return\n\nAlso need to add description:\nDetermines if the product strategy supports the audio attributes and zone id",
+      "range": {
+        "startLine": 434,
+        "startChar": 4,
+        "endLine": 434,
+        "endChar": 12
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "24d1ae07_4da9f44c",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 434,
+                "startChar": 0,
+                "endLine": 435,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 439,
+                "startChar": 0,
+                "endLine": 439,
+                "endChar": 0
+              },
+              "replacement": "     * @hide\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4e31453_29b91850",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 608,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "This will seem very redundant, but this code should be skipped flag for MZ is disabled.",
+      "range": {
+        "startLine": 605,
+        "startChar": 8,
+        "endLine": 608,
+        "endChar": 9
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "c8b94eca_ee427fec",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 605,
+                "startChar": 0,
+                "endLine": 606,
+                "endChar": 0
+              },
+              "replacement": "        if (!AudioSystem.isMultizoneEnabled() \u0026\u0026 zoneId !\u003d refZoneId\n                \u0026\u0026 refZoneId !\u003d DEFAULT_ZONE_ID) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5fd88c60_a2dedafa",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 612,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "Same here for skip if flag is disabled, refactoring private method is fine with flags check if new data is added. At least that is the rule we been following in AAOS, it if is a pure refactor to clean up we skip the flags but that may get tricky in the future too.",
+      "range": {
+        "startLine": 610,
+        "startChar": 8,
+        "endLine": 612,
+        "endChar": 9
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "ba16fe77_0b8a810e",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 605,
+                "startChar": 0,
+                "endLine": 609,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 610,
+                "startChar": 0,
+                "endLine": 611,
+                "endChar": 0
+              },
+              "replacement": "        if (refZoneId \u003d\u003d zoneId || refZoneId \u003d\u003d DEFAULT_ZONE_ID) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "941989f0_3efdcaff",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 738,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "Need to update documentation above.",
+      "range": {
+        "startLine": 738,
+        "startChar": 0,
+        "endLine": 738,
+        "endChar": 8
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "238564bb_a9c40664",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 735,
+                "startChar": 0,
+                "endLine": 735,
+                "endChar": 0
+              },
+              "replacement": "         * @param refZoneId to be considered\n         * @param zoneId to be considered\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4b11fdf_81db14e7",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 738,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2024-05-03T23:52:25Z",
+      "side": 1,
+      "message": "Does this needs to be public? Class is private",
+      "range": {
+        "startLine": 738,
+        "startChar": 8,
+        "endLine": 738,
+        "endChar": 14
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "437afe11_edcf2b77",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 465,
+                "startChar": 0,
+                "endLine": 466,
+                "endChar": 0
+              },
+              "replacement": "            int score \u003d aag.getAttributesMatchingScore(aa, zoneId);\n"
+            },
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 602,
+                "startChar": 0,
+                "endLine": 603,
+                "endChar": 0
+              },
+              "replacement": "            @NonNull AudioAttributes attr, int zoneId) {\n"
+            },
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 605,
+                "startChar": 0,
+                "endLine": 609,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 610,
+                "startChar": 0,
+                "endLine": 611,
+                "endChar": 0
+              },
+              "replacement": "        if (zoneId \u003d\u003d DEFAULT_ZONE_ID) {\n"
+            },
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 738,
+                "startChar": 0,
+                "endLine": 740,
+                "endChar": 0
+              },
+              "replacement": "        private int getAttributesMatchingScore(@NonNull AudioAttributes attributes, int zoneId) {\n"
+            },
+            {
+              "path": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+              "range": {
+                "startLine": 742,
+                "startChar": 0,
+                "endLine": 744,
+                "endChar": 0
+              },
+              "replacement": "                int attributesGroupScore \u003d attributesMatchesScore(refAa, attributes, zoneId);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
