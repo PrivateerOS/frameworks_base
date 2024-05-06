@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bff75078_7621b9ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1998260
+      },
+      "writtenOn": "2024-05-06T16:45:24Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "aed2a2bf_73f3f55a",
+      "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "34ce5426_ec24a832",
@@ -211,6 +229,24 @@
       "side": 1,
       "message": "Hi @aarmaly@google.com I\u0027ve posted a revision for this change. Now this change only fixes the SecondFingerDoubleTap, and it is still considered a single finger gesture",
       "parentUuid": "18dd1a2c_2163e6d8",
+      "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72b7646b_1baa08d6",
+        "filename": "services/accessibility/java/com/android/server/accessibility/gestures/GestureManifold.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1998260
+      },
+      "writtenOn": "2024-05-06T16:45:24Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "f8204619_130e4eb7",
       "revId": "c79743ba546ed8b6ad90e71f0e148c84daeee0cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }

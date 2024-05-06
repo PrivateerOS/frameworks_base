@@ -16,6 +16,24 @@
       "message": "Hi @aarmaly@google.com is there anything else needed on this change?",
       "revId": "fd58c862840ec4a3fe82b760e82f7275ea5aba4f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "39b78c05_59929851",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1998260
+      },
+      "writtenOn": "2024-05-06T16:45:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "47fb7194_663329e7",
+      "revId": "fd58c862840ec4a3fe82b760e82f7275ea5aba4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
