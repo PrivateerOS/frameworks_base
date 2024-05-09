@@ -38,8 +38,8 @@ import com.android.systemui.unfold.util.UnfoldKeyguardVisibilityProvider
 import com.android.systemui.util.mockito.any
 import com.android.systemui.util.mockito.capture
 import com.google.common.truth.Truth.assertThat
-import junit.framework.Assert.fail
 import java.util.concurrent.Executor
+import junit.framework.Assert.fail
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -104,15 +104,15 @@ class DeviceFoldStateProviderTest : SysuiTestCase() {
 
         foldStateProvider =
             DeviceFoldStateProvider(
-                    config,
-                    context,
-                    screenOnStatusProvider,
-                    activityTypeProvider,
-                    unfoldKeyguardVisibilityProvider,
-                    foldProvider,
-                    testHingeAngleProvider,
-                    rotationChangeProvider,
-                    handler
+                config,
+                context,
+                screenOnStatusProvider,
+                activityTypeProvider,
+                unfoldKeyguardVisibilityProvider,
+                foldProvider,
+                testHingeAngleProvider,
+                rotationChangeProvider,
+                handler
             )
 
         foldStateProvider.addCallback(
@@ -654,7 +654,12 @@ class DeviceFoldStateProviderTest : SysuiTestCase() {
     }
 
     private fun setIsLargeScreen(isLargeScreen: Boolean) {
-        val smallestScreenWidth = if (isLargeScreen) { 601 } else { 10 }
+        val smallestScreenWidth =
+            if (isLargeScreen) {
+                601
+            } else {
+                10
+            }
         val configuration = Configuration()
         configuration.smallestScreenWidthDp = smallestScreenWidth
         whenever(resources.configuration).thenReturn(configuration)

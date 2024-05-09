@@ -42,7 +42,7 @@ class ShadeTransitionControllerTest : SysuiTestCase() {
                 context,
                 scrimShadeTransitionController,
                 statusBarStateController,
-                    ResourcesSplitShadeStateController()
+                ResourcesSplitShadeStateController()
             )
     }
 
@@ -70,6 +70,7 @@ class ShadeTransitionControllerTest : SysuiTestCase() {
                 fraction = 0.5f,
                 expanded = true,
                 tracking = true,
-                dragDownPxAmount = DEFAULT_DRAG_DOWN_AMOUNT)
+                dragDownPxAmount = DEFAULT_DRAG_DOWN_AMOUNT
+            )
     }
 }

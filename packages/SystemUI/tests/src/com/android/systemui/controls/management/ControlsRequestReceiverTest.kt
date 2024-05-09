@@ -49,12 +49,9 @@ import org.mockito.MockitoAnnotations
 @RunWith(AndroidTestingRunner::class)
 class ControlsRequestReceiverTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var packageManager: PackageManager
-    @Mock
-    private lateinit var activityManager: ActivityManager
-    @Mock
-    private lateinit var control: Control
+    @Mock private lateinit var packageManager: PackageManager
+    @Mock private lateinit var activityManager: ActivityManager
+    @Mock private lateinit var control: Control
 
     private val componentName = ComponentName("test_pkg", "test_cls")
     private lateinit var receiver: ControlsRequestReceiver
@@ -73,16 +70,17 @@ class ControlsRequestReceiverTest : SysuiTestCase() {
 
         wrapper = MyWrapper(context)
 
-        intent = Intent(ControlsProviderService.ACTION_ADD_CONTROL).apply {
-            putExtra(Intent.EXTRA_COMPONENT_NAME, componentName)
-            putExtra(ControlsProviderService.EXTRA_CONTROL, control)
-        }
+        intent =
+            Intent(ControlsProviderService.ACTION_ADD_CONTROL).apply {
+                putExtra(Intent.EXTRA_COMPONENT_NAME, componentName)
+                putExtra(ControlsProviderService.EXTRA_CONTROL, control)
+            }
     }
 
     @Test
     fun testPackageVerification_nonExistentPackage() {
         `when`(packageManager.getPackageUid(anyString(), anyInt()))
-                .thenThrow(PackageManager.NameNotFoundException::class.java)
+            .thenThrow(PackageManager.NameNotFoundException::class.java)
 
         assertFalse(ControlsRequestReceiver.isPackageInForeground(mContext, "TEST"))
     }
@@ -109,7 +107,7 @@ class ControlsRequestReceiverTest : SysuiTestCase() {
     @Test
     fun testOnReceive_packageNotVerified_nameNotFound() {
         `when`(packageManager.getPackageUid(eq(componentName.packageName), anyInt()))
-                .thenThrow(PackageManager.NameNotFoundException::class.java)
+            .thenThrow(PackageManager.NameNotFoundException::class.java)
 
         receiver.onReceive(wrapper, intent)
 
@@ -119,7 +117,7 @@ class ControlsRequestReceiverTest : SysuiTestCase() {
     @Test
     fun testOnReceive_packageNotVerified_notForeground() {
         `when`(packageManager.getPackageUid(eq(componentName.packageName), anyInt()))
-                .thenReturn(12345)
+            .thenReturn(12345)
 
         `when`(activityManager.getUidImportance(anyInt())).thenReturn(IMPORTANCE_GONE)
 
@@ -131,7 +129,7 @@ class ControlsRequestReceiverTest : SysuiTestCase() {
     @Test
     fun testOnReceive_OK() {
         `when`(packageManager.getPackageUid(eq(componentName.packageName), anyInt()))
-                .thenReturn(12345)
+            .thenReturn(12345)
 
         `when`(activityManager.getUidImportance(eq(12345))).thenReturn(IMPORTANCE_FOREGROUND)
 
@@ -143,7 +141,8 @@ class ControlsRequestReceiverTest : SysuiTestCase() {
             assertEquals(control, it.getParcelableExtra(ControlsProviderService.EXTRA_CONTROL))
 
             assertEquals(componentName, it.getParcelableExtra(Intent.EXTRA_COMPONENT_NAME))
-        } ?: run { fail("Null start intent") }
+        }
+            ?: run { fail("Null start intent") }
     }
 
     @Test
@@ -156,10 +155,11 @@ class ControlsRequestReceiverTest : SysuiTestCase() {
 
     @Test
     fun testClassCastExceptionComponentName_noCrash() {
-        val badIntent = Intent(ControlsProviderService.ACTION_ADD_CONTROL).apply {
-            putExtra(Intent.EXTRA_COMPONENT_NAME, Intent())
-            putExtra(ControlsProviderService.EXTRA_CONTROL, control)
-        }
+        val badIntent =
+            Intent(ControlsProviderService.ACTION_ADD_CONTROL).apply {
+                putExtra(Intent.EXTRA_COMPONENT_NAME, Intent())
+                putExtra(ControlsProviderService.EXTRA_CONTROL, control)
+            }
         receiver.onReceive(wrapper, badIntent)
 
         assertNull(wrapper.intent)
@@ -167,10 +167,11 @@ class ControlsRequestReceiverTest : SysuiTestCase() {
 
     @Test
     fun testClassCastExceptionControl_noCrash() {
-        val badIntent = Intent(ControlsProviderService.ACTION_ADD_CONTROL).apply {
-            putExtra(Intent.EXTRA_COMPONENT_NAME, componentName)
-            putExtra(ControlsProviderService.EXTRA_CONTROL, Intent())
-        }
+        val badIntent =
+            Intent(ControlsProviderService.ACTION_ADD_CONTROL).apply {
+                putExtra(Intent.EXTRA_COMPONENT_NAME, componentName)
+                putExtra(ControlsProviderService.EXTRA_CONTROL, Intent())
+            }
         receiver.onReceive(wrapper, badIntent)
 
         assertNull(wrapper.intent)

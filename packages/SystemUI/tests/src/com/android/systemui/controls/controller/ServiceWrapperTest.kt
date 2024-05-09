@@ -37,28 +37,23 @@ import org.mockito.ArgumentMatchers.eq
 import org.mockito.Captor
 import org.mockito.Mock
 import org.mockito.Mockito.any
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
 class ServiceWrapperTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var service: IControlsProvider
+    @Mock private lateinit var service: IControlsProvider
 
-    @Mock
-    private lateinit var subscription: IControlsSubscription
+    @Mock private lateinit var subscription: IControlsSubscription
 
-    @Mock
-    private lateinit var subscriber: IControlsSubscriber
+    @Mock private lateinit var subscriber: IControlsSubscriber
 
-    @Mock
-    private lateinit var actionCallback: IControlsActionCallback
+    @Mock private lateinit var actionCallback: IControlsActionCallback
 
-    @Captor
-    private lateinit var wrapperCaptor: ArgumentCaptor<ControlActionWrapper>
+    @Captor private lateinit var wrapperCaptor: ArgumentCaptor<ControlActionWrapper>
 
     private val exception = RemoteException()
 
@@ -150,8 +145,7 @@ class ServiceWrapperTest : SysuiTestCase() {
         val result = wrapper.action(id, action, actionCallback)
 
         assertTrue(result)
-        verify(service).action(eq(id), capture(wrapperCaptor),
-                eq(actionCallback))
+        verify(service).action(eq(id), capture(wrapperCaptor), eq(actionCallback))
         assertEquals(action, wrapperCaptor.getValue().getWrappedAction())
     }
 

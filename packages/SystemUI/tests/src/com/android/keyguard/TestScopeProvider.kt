@@ -14,7 +14,9 @@
  * limitations under the License
  */
 package com.android.keyguard
+
 import kotlinx.coroutines.test.TestScope
+
 class TestScopeProvider {
     companion object {
         @JvmStatic fun getTestScope() = TestScope()

@@ -53,14 +53,10 @@ import org.mockito.MockitoAnnotations
 @SmallTest
 class SmartspaceDedupingCoordinatorTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var statusBarStateController: SysuiStatusBarStateController
-    @Mock
-    private lateinit var smartspaceController: LockscreenSmartspaceController
-    @Mock
-    private lateinit var notifPipeline: NotifPipeline
-    @Mock
-    private lateinit var pluggableListener: Pluggable.PluggableListener<NotifFilter>
+    @Mock private lateinit var statusBarStateController: SysuiStatusBarStateController
+    @Mock private lateinit var smartspaceController: LockscreenSmartspaceController
+    @Mock private lateinit var notifPipeline: NotifPipeline
+    @Mock private lateinit var pluggableListener: Pluggable.PluggableListener<NotifFilter>
 
     private lateinit var filter: NotifFilter
     private lateinit var collectionListener: NotifCollectionListener
@@ -89,20 +85,19 @@ class SmartspaceDedupingCoordinatorTest : SysuiTestCase() {
         `when`(statusBarStateController.state).thenReturn(StatusBarState.KEYGUARD)
 
         // Build the deduper
-        deduper = SmartspaceDedupingCoordinator(
+        deduper =
+            SmartspaceDedupingCoordinator(
                 statusBarStateController,
                 smartspaceController,
                 notifPipeline,
                 executor,
                 clock
-        )
+            )
 
         // Attach the deduper and capture the listeners/filters that it registers
         deduper.attach(notifPipeline)
 
-        filter = withArgCaptor {
-            verify(notifPipeline).addPreGroupFilter(capture())
-        }
+        filter = withArgCaptor { verify(notifPipeline).addPreGroupFilter(capture()) }
         filter.setInvalidationListener(pluggableListener)
 
         collectionListener = withArgCaptor {
@@ -113,29 +108,23 @@ class SmartspaceDedupingCoordinatorTest : SysuiTestCase() {
             verify(statusBarStateController).addCallback(capture())
         }
 
-        newTargetListener = withArgCaptor {
-            verify(smartspaceController).addListener(capture())
-        }
+        newTargetListener = withArgCaptor { verify(smartspaceController).addListener(capture()) }
 
         // Initialize some test data
-        entry1HasRecentlyAlerted = NotificationEntryBuilder()
+        entry1HasRecentlyAlerted =
+            NotificationEntryBuilder()
                 .setPkg(PACKAGE_1)
                 .setId(11)
                 .setLastAudiblyAlertedMs(now - 10000)
                 .build()
-        entry2HasNotRecentlyAlerted = NotificationEntryBuilder()
-                .setPkg(PACKAGE_2)
-                .setId(22)
-                .build()
-        entry3NotAssociatedWithTarget = NotificationEntryBuilder()
+        entry2HasNotRecentlyAlerted = NotificationEntryBuilder().setPkg(PACKAGE_2).setId(22).build()
+        entry3NotAssociatedWithTarget =
+            NotificationEntryBuilder()
                 .setPkg("com.test.package.3")
                 .setId(33)
                 .setLastAudiblyAlertedMs(now - 10000)
                 .build()
-        entry4HasNotRecentlyAlerted = NotificationEntryBuilder()
-                .setPkg(PACKAGE_2)
-                .setId(44)
-                .build()
+        entry4HasNotRecentlyAlerted = NotificationEntryBuilder().setPkg(PACKAGE_2).setId(44).build()
 
         target1 = buildTargetFor(entry1HasRecentlyAlerted)
         target2 = buildTargetFor(entry2HasNotRecentlyAlerted)
@@ -146,9 +135,10 @@ class SmartspaceDedupingCoordinatorTest : SysuiTestCase() {
     fun testBasicFiltering() {
         // GIVEN a few notifications
         addEntries(
-                entry2HasNotRecentlyAlerted,
-                entry3NotAssociatedWithTarget,
-                entry4HasNotRecentlyAlerted)
+            entry2HasNotRecentlyAlerted,
+            entry3NotAssociatedWithTarget,
+            entry4HasNotRecentlyAlerted
+        )
 
         // WHEN we receive smartspace targets associated with entry 2 and 3
         sendTargets(target2, target4)
@@ -180,7 +170,8 @@ class SmartspaceDedupingCoordinatorTest : SysuiTestCase() {
     @Test
     fun testFilterAlertedButNotRecentNotifs() {
         // GIVEN a notification that alerted, but a very long time ago
-        val entryOldAlert = NotificationEntryBuilder(entry1HasRecentlyAlerted)
+        val entryOldAlert =
+            NotificationEntryBuilder(entry1HasRecentlyAlerted)
                 .setLastAudiblyAlertedMs(now - 40000)
                 .build()
         addEntries(entryOldAlert)
@@ -237,8 +228,8 @@ class SmartspaceDedupingCoordinatorTest : SysuiTestCase() {
 
         // GIVEN the notif is updated with a much more recent alert time
         NotificationEntryBuilder(entry1HasRecentlyAlerted)
-                .setLastAudiblyAlertedMs(clock.currentTimeMillis() - 500)
-                .apply(entry1HasRecentlyAlerted)
+            .setLastAudiblyAlertedMs(clock.currentTimeMillis() - 500)
+            .apply(entry1HasRecentlyAlerted)
         updateEntries(entry1HasRecentlyAlerted)
         assertFalse(filter.shouldFilterOut(entry1HasRecentlyAlerted, clock.uptimeMillis()))
 
@@ -266,7 +257,8 @@ class SmartspaceDedupingCoordinatorTest : SysuiTestCase() {
         clearPipelineInvocations()
 
         // WHEN a higher-ranked target arrives
-        val newerEntry = NotificationEntryBuilder()
+        val newerEntry =
+            NotificationEntryBuilder()
                 .setPkg(PACKAGE_2)
                 .setId(55)
                 .setLastAudiblyAlertedMs(now - 1000)
@@ -347,10 +339,9 @@ class SmartspaceDedupingCoordinatorTest : SysuiTestCase() {
     }
 
     private fun buildTargetFor(entry: NotificationEntry): SmartspaceTarget {
-        return SmartspaceTarget
-                .Builder("test", ComponentName("test", "class"), UserHandle.CURRENT)
-                .setSourceNotificationKey(entry.key)
-                .build()
+        return SmartspaceTarget.Builder("test", ComponentName("test", "class"), UserHandle.CURRENT)
+            .setSourceNotificationKey(entry.key)
+            .build()
     }
 
     private fun addEntries(vararg entries: NotificationEntry) {

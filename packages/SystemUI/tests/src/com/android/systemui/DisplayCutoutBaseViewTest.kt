@@ -39,8 +39,8 @@ import org.junit.runner.RunWith
 import org.mockito.Mock
 import org.mockito.Mockito.spy
 import org.mockito.Mockito.verify
-import org.mockito.MockitoAnnotations
 import org.mockito.Mockito.`when` as whenever
+import org.mockito.MockitoAnnotations
 
 @RunWith(AndroidTestingRunner::class)
 @SmallTest
@@ -52,7 +52,8 @@ class DisplayCutoutBaseViewTest : SysuiTestCase() {
     @Mock private lateinit var mockContext: Context
 
     private lateinit var cutoutBaseView: DisplayCutoutBaseView
-    private val cutout: DisplayCutout = DisplayCutout.Builder()
+    private val cutout: DisplayCutout =
+        DisplayCutout.Builder()
             .setSafeInsets(Insets.of(0, 2, 0, 0))
             .setBoundingRectTop(Rect(1, 0, 2, 2))
             .build()
@@ -165,9 +166,13 @@ class DisplayCutoutBaseViewTest : SysuiTestCase() {
 
     private fun setupDisplayCutoutBaseView(fillCutout: Boolean, hasCutout: Boolean) {
         mContext.orCreateTestableResources.addOverride(
-                R.array.config_displayUniqueIdArray, arrayOf<String>())
+            R.array.config_displayUniqueIdArray,
+            arrayOf<String>()
+        )
         mContext.orCreateTestableResources.addOverride(
-                R.bool.config_fillMainBuiltInDisplayCutout, fillCutout)
+            R.bool.config_fillMainBuiltInDisplayCutout,
+            fillCutout
+        )
 
         cutoutBaseView = spy(DisplayCutoutBaseView(mContext))
 
@@ -176,8 +181,7 @@ class DisplayCutoutBaseViewTest : SysuiTestCase() {
         whenever(mockDisplay.uniqueId).thenReturn("mockDisplayUniqueId")
         whenever(cutoutBaseView.rootView).thenReturn(mockRootView)
         whenever(cutoutBaseView.getPhysicalPixelDisplaySizeRatio()).thenReturn(1f)
-        whenever(mockDisplay.getDisplayInfo(eq(cutoutBaseView.displayInfo))
-        ).then {
+        whenever(mockDisplay.getDisplayInfo(eq(cutoutBaseView.displayInfo))).then {
             val info = it.getArgument<DisplayInfo>(0)
             info.displayCutout = if (hasCutout) cutout else null
             return@then true

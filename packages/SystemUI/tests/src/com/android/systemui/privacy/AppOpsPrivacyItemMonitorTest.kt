@@ -33,9 +33,9 @@ import org.hamcrest.Matchers.hasItem
 import org.hamcrest.Matchers.not
 import org.hamcrest.Matchers.nullValue
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertThat
 import org.junit.Assert.assertTrue
-import org.junit.Assert.assertFalse
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -44,12 +44,12 @@ import org.mockito.ArgumentMatchers.anyBoolean
 import org.mockito.Captor
 import org.mockito.Mock
 import org.mockito.Mockito
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.atLeastOnce
 import org.mockito.Mockito.doReturn
 import org.mockito.Mockito.never
 import org.mockito.Mockito.reset
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
 
 @RunWith(AndroidTestingRunner::class)
@@ -67,37 +67,31 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
         fun <T> any(): T = Mockito.any<T>()
     }
 
-    @Mock
-    private lateinit var appOpsController: AppOpsController
+    @Mock private lateinit var appOpsController: AppOpsController
 
-    @Mock
-    private lateinit var callback: PrivacyItemMonitor.Callback
+    @Mock private lateinit var callback: PrivacyItemMonitor.Callback
 
-    @Mock
-    private lateinit var userTracker: UserTracker
+    @Mock private lateinit var userTracker: UserTracker
 
-    @Mock
-    private lateinit var privacyConfig: PrivacyConfig
+    @Mock private lateinit var privacyConfig: PrivacyConfig
 
-    @Mock
-    private lateinit var logger: PrivacyLogger
+    @Mock private lateinit var logger: PrivacyLogger
 
-    @Captor
-    private lateinit var argCaptorConfigCallback: ArgumentCaptor<PrivacyConfig.Callback>
+    @Captor private lateinit var argCaptorConfigCallback: ArgumentCaptor<PrivacyConfig.Callback>
 
-    @Captor
-    private lateinit var argCaptorCallback: ArgumentCaptor<AppOpsController.Callback>
+    @Captor private lateinit var argCaptorCallback: ArgumentCaptor<AppOpsController.Callback>
 
     private lateinit var appOpsPrivacyItemMonitor: AppOpsPrivacyItemMonitor
     private lateinit var executor: FakeExecutor
 
     fun createAppOpsPrivacyItemMonitor(): AppOpsPrivacyItemMonitor {
         return AppOpsPrivacyItemMonitor(
-                appOpsController,
-                userTracker,
-                privacyConfig,
-                executor,
-                logger)
+            appOpsController,
+            userTracker,
+            privacyConfig,
+            executor,
+            logger
+        )
     }
 
     @Before
@@ -108,8 +102,8 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
         // Listen to everything by default
         `when`(privacyConfig.micCameraAvailable).thenReturn(true)
         `when`(privacyConfig.locationAvailable).thenReturn(true)
-        `when`(userTracker.userProfiles).thenReturn(
-                listOf(UserInfo(CURRENT_USER_ID, TEST_PACKAGE_NAME, 0)))
+        `when`(userTracker.userProfiles)
+            .thenReturn(listOf(UserInfo(CURRENT_USER_ID, TEST_PACKAGE_NAME, 0)))
 
         appOpsPrivacyItemMonitor = createAppOpsPrivacyItemMonitor()
         verify(privacyConfig).addCallback(capture(argCaptorConfigCallback))
@@ -135,18 +129,32 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
 
     @Test
     fun testDistinctItems() {
-        doReturn(listOf(AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0),
-                AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0)))
-                .`when`(appOpsController).getActiveAppOps(anyBoolean())
+        doReturn(
+                listOf(
+                    AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0),
+                    AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0)
+                )
+            )
+            .`when`(appOpsController)
+            .getActiveAppOps(anyBoolean())
 
         assertEquals(1, appOpsPrivacyItemMonitor.getActivePrivacyItems().size)
     }
 
     @Test
     fun testVoiceActivationPrivacyItems() {
-        doReturn(listOf(AppOpItem(AppOpsManager.OP_RECEIVE_SANDBOX_TRIGGER_AUDIO, TEST_UID,
-                TEST_PACKAGE_NAME, 0)))
-                .`when`(appOpsController).getActiveAppOps(anyBoolean())
+        doReturn(
+                listOf(
+                    AppOpItem(
+                        AppOpsManager.OP_RECEIVE_SANDBOX_TRIGGER_AUDIO,
+                        TEST_UID,
+                        TEST_PACKAGE_NAME,
+                        0
+                    )
+                )
+            )
+            .`when`(appOpsController)
+            .getActiveAppOps(anyBoolean())
         val privacyItems = appOpsPrivacyItemMonitor.getActivePrivacyItems()
         assertEquals(1, privacyItems.size)
         assertEquals(PrivacyType.TYPE_MICROPHONE, privacyItems[0].privacyType)
@@ -154,9 +162,14 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
 
     @Test
     fun testSimilarItemsDifferentTimeStamp() {
-        doReturn(listOf(AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0),
-                AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 1)))
-                .`when`(appOpsController).getActiveAppOps(anyBoolean())
+        doReturn(
+                listOf(
+                    AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0),
+                    AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 1)
+                )
+            )
+            .`when`(appOpsController)
+            .getActiveAppOps(anyBoolean())
 
         assertEquals(2, appOpsPrivacyItemMonitor.getActivePrivacyItems().size)
     }
@@ -165,10 +178,10 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
     fun testRegisterUserTrackerCallback() {
         appOpsPrivacyItemMonitor.startListening(callback)
         executor.runAllReady()
-        verify(userTracker, atLeastOnce()).addCallback(
-                eq(appOpsPrivacyItemMonitor.userTrackerCallback), any())
-        verify(userTracker, never()).removeCallback(
-                eq(appOpsPrivacyItemMonitor.userTrackerCallback))
+        verify(userTracker, atLeastOnce())
+            .addCallback(eq(appOpsPrivacyItemMonitor.userTrackerCallback), any())
+        verify(userTracker, never())
+            .removeCallback(eq(appOpsPrivacyItemMonitor.userTrackerCallback))
     }
 
     @Test
@@ -214,9 +227,14 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
 
     @Test
     fun testListShouldNotHaveNull() {
-        doReturn(listOf(AppOpItem(AppOpsManager.OP_ACTIVATE_VPN, TEST_UID, TEST_PACKAGE_NAME, 0),
-                AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0)))
-                .`when`(appOpsController).getActiveAppOps(anyBoolean())
+        doReturn(
+                listOf(
+                    AppOpItem(AppOpsManager.OP_ACTIVATE_VPN, TEST_UID, TEST_PACKAGE_NAME, 0),
+                    AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0)
+                )
+            )
+            .`when`(appOpsController)
+            .getActiveAppOps(anyBoolean())
 
         assertThat(appOpsPrivacyItemMonitor.getActivePrivacyItems(), not(hasItem(nullValue())))
     }
@@ -236,9 +254,14 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
         changeLocation(false)
         executor.runAllReady()
 
-        doReturn(listOf(AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0),
-                AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0)))
-                .`when`(appOpsController).getActiveAppOps(anyBoolean())
+        doReturn(
+                listOf(
+                    AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0),
+                    AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0)
+                )
+            )
+            .`when`(appOpsController)
+            .getActiveAppOps(anyBoolean())
 
         val privacyItems = appOpsPrivacyItemMonitor.getActivePrivacyItems()
         assertEquals(1, privacyItems.size)
@@ -247,9 +270,11 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
 
     @Test
     fun testNotUpdated_LocationChangeWhenLocationDisabled() {
-        doReturn(listOf(
-                AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0)))
-                .`when`(appOpsController).getActiveAppOps(anyBoolean())
+        doReturn(
+                listOf(AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0))
+            )
+            .`when`(appOpsController)
+            .getActiveAppOps(anyBoolean())
 
         appOpsPrivacyItemMonitor.startListening(callback)
         changeLocation(false)
@@ -258,7 +283,11 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
 
         verify(appOpsController).addCallback(any(), capture(argCaptorCallback))
         argCaptorCallback.value.onActiveStateChanged(
-                AppOpsManager.OP_FINE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, true)
+            AppOpsManager.OP_FINE_LOCATION,
+            TEST_UID,
+            TEST_PACKAGE_NAME,
+            true
+        )
 
         verify(callback, never()).onPrivacyItemsChanged()
     }
@@ -270,10 +299,19 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
 
         verify(appOpsController).addCallback(any(), capture(argCaptorCallback))
         argCaptorCallback.value.onActiveStateChanged(
-                AppOpsManager.OP_FINE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, true)
+            AppOpsManager.OP_FINE_LOCATION,
+            TEST_UID,
+            TEST_PACKAGE_NAME,
+            true
+        )
 
-        verify(logger).logUpdatedItemFromAppOps(
-                AppOpsManager.OP_FINE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, true)
+        verify(logger)
+            .logUpdatedItemFromAppOps(
+                AppOpsManager.OP_FINE_LOCATION,
+                TEST_UID,
+                TEST_PACKAGE_NAME,
+                true
+            )
     }
 
     @Test
@@ -287,12 +325,16 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
         val otherUser = CURRENT_USER_ID + 1
         val otherUserUid = otherUser * UserHandle.PER_USER_RANGE
         `when`(userTracker.userProfiles)
-                .thenReturn(listOf(UserInfo(otherUser, TEST_PACKAGE_NAME, 0)))
+            .thenReturn(listOf(UserInfo(otherUser, TEST_PACKAGE_NAME, 0)))
 
-        doReturn(listOf(
-                AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0),
-                AppOpItem(AppOpsManager.OP_CAMERA, otherUserUid, TEST_PACKAGE_NAME, 0))
-        ).`when`(appOpsController).getActiveAppOps(anyBoolean())
+        doReturn(
+                listOf(
+                    AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0),
+                    AppOpItem(AppOpsManager.OP_CAMERA, otherUserUid, TEST_PACKAGE_NAME, 0)
+                )
+            )
+            .`when`(appOpsController)
+            .getActiveAppOps(anyBoolean())
 
         appOpsPrivacyItemMonitor.userTrackerCallback.onUserChanged(otherUser, mContext)
         executor.runAllReady()
@@ -311,13 +353,17 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
     fun testAlwaysGetPhoneCameraOps() {
         val otherUser = CURRENT_USER_ID + 1
         `when`(userTracker.userProfiles)
-                .thenReturn(listOf(UserInfo(otherUser, TEST_PACKAGE_NAME, 0)))
+            .thenReturn(listOf(UserInfo(otherUser, TEST_PACKAGE_NAME, 0)))
 
-        doReturn(listOf(
-                AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0),
-                AppOpItem(AppOpsManager.OP_RECORD_AUDIO, TEST_UID, TEST_PACKAGE_NAME, 0),
-                AppOpItem(AppOpsManager.OP_PHONE_CALL_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0))
-        ).`when`(appOpsController).getActiveAppOps(anyBoolean())
+        doReturn(
+                listOf(
+                    AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0),
+                    AppOpItem(AppOpsManager.OP_RECORD_AUDIO, TEST_UID, TEST_PACKAGE_NAME, 0),
+                    AppOpItem(AppOpsManager.OP_PHONE_CALL_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0)
+                )
+            )
+            .`when`(appOpsController)
+            .getActiveAppOps(anyBoolean())
 
         appOpsPrivacyItemMonitor.userTrackerCallback.onUserChanged(otherUser, mContext)
         executor.runAllReady()
@@ -335,13 +381,22 @@ class AppOpsPrivacyItemMonitorTest : SysuiTestCase() {
     fun testAlwaysGetPhoneMicOps() {
         val otherUser = CURRENT_USER_ID + 1
         `when`(userTracker.userProfiles)
-                .thenReturn(listOf(UserInfo(otherUser, TEST_PACKAGE_NAME, 0)))
+            .thenReturn(listOf(UserInfo(otherUser, TEST_PACKAGE_NAME, 0)))
 
-        doReturn(listOf(
-                AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0),
-                AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0),
-                AppOpItem(AppOpsManager.OP_PHONE_CALL_MICROPHONE, TEST_UID, TEST_PACKAGE_NAME, 0))
-        ).`when`(appOpsController).getActiveAppOps(anyBoolean())
+        doReturn(
+                listOf(
+                    AppOpItem(AppOpsManager.OP_COARSE_LOCATION, TEST_UID, TEST_PACKAGE_NAME, 0),
+                    AppOpItem(AppOpsManager.OP_CAMERA, TEST_UID, TEST_PACKAGE_NAME, 0),
+                    AppOpItem(
+                        AppOpsManager.OP_PHONE_CALL_MICROPHONE,
+                        TEST_UID,
+                        TEST_PACKAGE_NAME,
+                        0
+                    )
+                )
+            )
+            .`when`(appOpsController)
+            .getActiveAppOps(anyBoolean())
 
         appOpsPrivacyItemMonitor.userTrackerCallback.onUserChanged(otherUser, mContext)
         executor.runAllReady()

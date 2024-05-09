@@ -27,21 +27,18 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Answers
 import org.mockito.Mock
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
 class QuickStatusBarHeaderControllerTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var view: QuickStatusBarHeader
-    @Mock
-    private lateinit var quickQSPanelController: QuickQSPanelController
+    @Mock private lateinit var view: QuickStatusBarHeader
+    @Mock private lateinit var quickQSPanelController: QuickQSPanelController
 
-    @Mock(answer = Answers.RETURNS_DEEP_STUBS)
-    private lateinit var context: Context
+    @Mock(answer = Answers.RETURNS_DEEP_STUBS) private lateinit var context: Context
 
     private val sceneContainerFlags = FakeSceneContainerFlags()
 
@@ -54,11 +51,12 @@ class QuickStatusBarHeaderControllerTest : SysuiTestCase() {
         `when`(view.isAttachedToWindow).thenReturn(true)
         `when`(view.context).thenReturn(context)
 
-        controller = QuickStatusBarHeaderController(
+        controller =
+            QuickStatusBarHeaderController(
                 view,
                 quickQSPanelController,
                 sceneContainerFlags,
-        )
+            )
     }
 
     @After

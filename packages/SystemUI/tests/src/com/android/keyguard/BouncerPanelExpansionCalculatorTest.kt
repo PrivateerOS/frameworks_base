@@ -29,43 +29,38 @@ import org.junit.runner.RunWith
 class BouncerPanelExpansionCalculatorTest : SysuiTestCase() {
     @Test
     fun testGetHostViewScaledExpansion() {
-        assertThat(BouncerPanelExpansionCalculator.showBouncerProgress(1f))
-                .isEqualTo(1f)
-        assertThat(BouncerPanelExpansionCalculator.showBouncerProgress(0.9f))
-                .isEqualTo(1f)
-        assertThat(BouncerPanelExpansionCalculator.showBouncerProgress(0.59f))
-                .isEqualTo(0f)
-        assertThat(BouncerPanelExpansionCalculator.showBouncerProgress(0f))
-                .isEqualTo(0f)
-        assertEquals(BouncerPanelExpansionCalculator
-                .showBouncerProgress(0.8f), 2f / 3f, 0.01f)
+        assertThat(BouncerPanelExpansionCalculator.showBouncerProgress(1f)).isEqualTo(1f)
+        assertThat(BouncerPanelExpansionCalculator.showBouncerProgress(0.9f)).isEqualTo(1f)
+        assertThat(BouncerPanelExpansionCalculator.showBouncerProgress(0.59f)).isEqualTo(0f)
+        assertThat(BouncerPanelExpansionCalculator.showBouncerProgress(0f)).isEqualTo(0f)
+        assertEquals(BouncerPanelExpansionCalculator.showBouncerProgress(0.8f), 2f / 3f, 0.01f)
     }
 
     @Test
     fun testGetBackScrimScaledExpansion() {
-        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(1f))
-                .isEqualTo(1f)
-        assertEquals(BouncerPanelExpansionCalculator
-                .aboutToShowBouncerProgress(0.95f), 1f / 2f, 0.01f)
-        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(0.9f))
-                .isEqualTo(0f)
-        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(0.5f))
-                .isEqualTo(0f)
-        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(0f))
-                .isEqualTo(0f)
+        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(1f)).isEqualTo(1f)
+        assertEquals(
+            BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(0.95f),
+            1f / 2f,
+            0.01f
+        )
+        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(0.9f)).isEqualTo(0f)
+        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(0.5f)).isEqualTo(0f)
+        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(0f)).isEqualTo(0f)
     }
 
     @Test
     fun testGetKeyguardClockScaledExpansion() {
         assertThat(BouncerPanelExpansionCalculator.getKeyguardClockScaledExpansion(1f))
-                .isEqualTo(1f)
-        assertEquals(BouncerPanelExpansionCalculator
-                .getKeyguardClockScaledExpansion(0.8f), 1f / 3f, 0.01f)
+            .isEqualTo(1f)
+        assertEquals(
+            BouncerPanelExpansionCalculator.getKeyguardClockScaledExpansion(0.8f),
+            1f / 3f,
+            0.01f
+        )
         assertThat(BouncerPanelExpansionCalculator.getKeyguardClockScaledExpansion(0.7f))
-                .isEqualTo(0f)
-        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(0.5f))
-                .isEqualTo(0f)
-        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(0f))
-                .isEqualTo(0f)
+            .isEqualTo(0f)
+        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(0.5f)).isEqualTo(0f)
+        assertThat(BouncerPanelExpansionCalculator.aboutToShowBouncerProgress(0f)).isEqualTo(0f)
     }
 }

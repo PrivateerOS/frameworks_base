@@ -27,8 +27,7 @@ class TestFoldStateProvider : FoldStateProvider {
     val hasListeners: Boolean
         get() = listeners.isNotEmpty()
 
-    override fun start() {
-    }
+    override fun start() {}
 
     override fun stop() {
         listeners.clear()

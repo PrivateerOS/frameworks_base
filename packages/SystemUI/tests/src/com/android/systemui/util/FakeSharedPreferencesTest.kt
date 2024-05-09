@@ -36,8 +36,7 @@ import org.mockito.MockitoAnnotations
 @RunWith(AndroidJUnit4::class)
 class FakeSharedPreferencesTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var listener: SharedPreferences.OnSharedPreferenceChangeListener
+    @Mock private lateinit var listener: SharedPreferences.OnSharedPreferenceChangeListener
 
     private lateinit var sharedPreferences: SharedPreferences
 
@@ -93,43 +92,35 @@ class FakeSharedPreferencesTest : SysuiTestCase() {
     @Test
     fun testPutValuesAndRetrieve() {
         val editor = sharedPreferences.edit()
-        val data = listOf<Data<*>>(
-            Data(
-                "keyString",
-                "value",
-                SharedPreferences.Editor::putString,
-                { getString(it, "") }
-            ),
-            Data(
-                "keyStringSet",
-                setOf("one", "two"),
-                SharedPreferences.Editor::putStringSet,
-                { getStringSet(it, emptySet()) }
-            ),
-            Data("keyInt", 10, SharedPreferences.Editor::putInt, { getInt(it, 0) }),
-            Data("keyLong", 11L, SharedPreferences.Editor::putLong, { getLong(it, 0L) }),
-            Data(
-                "keyFloat",
-                1.3f,
-                SharedPreferences.Editor::putFloat,
-                { getFloat(it, 0f) }
-            ),
-            Data(
-                "keyBoolean",
-                true,
-                SharedPreferences.Editor::putBoolean,
-                { getBoolean(it, false) }
+        val data =
+            listOf<Data<*>>(
+                Data(
+                    "keyString",
+                    "value",
+                    SharedPreferences.Editor::putString,
+                    { getString(it, "") }
+                ),
+                Data(
+                    "keyStringSet",
+                    setOf("one", "two"),
+                    SharedPreferences.Editor::putStringSet,
+                    { getStringSet(it, emptySet()) }
+                ),
+                Data("keyInt", 10, SharedPreferences.Editor::putInt, { getInt(it, 0) }),
+                Data("keyLong", 11L, SharedPreferences.Editor::putLong, { getLong(it, 0L) }),
+                Data("keyFloat", 1.3f, SharedPreferences.Editor::putFloat, { getFloat(it, 0f) }),
+                Data(
+                    "keyBoolean",
+                    true,
+                    SharedPreferences.Editor::putBoolean,
+                    { getBoolean(it, false) }
+                )
             )
-        )
 
-        data.fold(editor) { ed, d ->
-            d.set(ed)
-        }
+        data.fold(editor) { ed, d -> d.set(ed) }
         editor.commit()
 
-        data.forEach {
-            assertThat(it.get(sharedPreferences)).isEqualTo(it.value)
-        }
+        data.forEach { assertThat(it.get(sharedPreferences)).isEqualTo(it.value) }
     }
 
     @Test
@@ -213,7 +204,8 @@ class FakeSharedPreferencesTest : SysuiTestCase() {
 
     @Test
     fun testListenerNotifiedOnRemoval() {
-        sharedPreferences.edit()
+        sharedPreferences
+            .edit()
             .putString("keyString", "a")
             .putStringSet("keySet", setOf("a"))
             .commit()

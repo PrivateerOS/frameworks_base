@@ -33,16 +33,16 @@ import com.android.systemui.util.mockito.capture
 import com.android.systemui.util.mockito.mock
 import com.android.systemui.util.time.FakeSystemClock
 import com.google.common.truth.Truth.assertThat
+import java.text.Collator
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
 import org.mockito.Mock
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.clearInvocations
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
-import java.text.Collator
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
@@ -66,8 +66,8 @@ class AppAdapterTest : SysuiTestCase() {
     @Test
     fun testOnServicesUpdated_nullLoadLabel() {
         adapter = createAdapterWithAuthorizedPanels(emptySet())
-        val captor = ArgumentCaptor
-            .forClass(ControlsListingController.ControlsListingCallback::class.java)
+        val captor =
+            ArgumentCaptor.forClass(ControlsListingController.ControlsListingCallback::class.java)
         val controlsServiceInfo = mock<ControlsServiceInfo>()
         val serviceInfo = listOf(controlsServiceInfo)
         `when`(controlsServiceInfo.loadLabel()).thenReturn(null)
@@ -82,12 +82,10 @@ class AppAdapterTest : SysuiTestCase() {
     @Test
     fun testOnServicesUpdated_showsNotAuthorizedPanels() {
         adapter = createAdapterWithAuthorizedPanels(emptySet())
-        val captor = ArgumentCaptor
-                .forClass(ControlsListingController.ControlsListingCallback::class.java)
-        val serviceInfo = listOf(
-                ControlsServiceInfo("no panel", null),
-                ControlsServiceInfo("panel", mock())
-        )
+        val captor =
+            ArgumentCaptor.forClass(ControlsListingController.ControlsListingCallback::class.java)
+        val serviceInfo =
+            listOf(ControlsServiceInfo("no panel", null), ControlsServiceInfo("panel", mock()))
         verify(controlsListingController).observe(any(Lifecycle::class.java), captor.capture())
 
         captor.value.onServicesUpdated(serviceInfo)
@@ -100,12 +98,13 @@ class AppAdapterTest : SysuiTestCase() {
     fun testOnServicesUpdated_doesntShowAuthorizedPanels() {
         adapter = createAdapterWithAuthorizedPanels(setOf(TEST_PACKAGE))
 
-        val captor = ArgumentCaptor
-                .forClass(ControlsListingController.ControlsListingCallback::class.java)
-        val serviceInfo = listOf(
+        val captor =
+            ArgumentCaptor.forClass(ControlsListingController.ControlsListingCallback::class.java)
+        val serviceInfo =
+            listOf(
                 ControlsServiceInfo("no panel", null),
                 ControlsServiceInfo("panel", ComponentName(TEST_PACKAGE, "cls"))
-        )
+            )
         verify(controlsListingController).observe(any(Lifecycle::class.java), captor.capture())
 
         captor.value.onServicesUpdated(serviceInfo)
@@ -118,21 +117,24 @@ class AppAdapterTest : SysuiTestCase() {
     fun testOnBindSetsClickListenerToCallOnAppSelected() {
         adapter = createAdapterWithAuthorizedPanels(emptySet())
 
-        val captor = ArgumentCaptor
-                .forClass(ControlsListingController.ControlsListingCallback::class.java)
-        val serviceInfo = listOf(
+        val captor =
+            ArgumentCaptor.forClass(ControlsListingController.ControlsListingCallback::class.java)
+        val serviceInfo =
+            listOf(
                 ControlsServiceInfo("no panel", null),
                 ControlsServiceInfo("panel", ComponentName(TEST_PACKAGE, "cls"))
-        )
+            )
         verify(controlsListingController).observe(any(Lifecycle::class.java), captor.capture())
 
         captor.value.onServicesUpdated(serviceInfo)
         FakeExecutor.exhaustExecutors(backgroundExecutor, uiExecutor)
 
-        val sorted = serviceInfo.sortedWith(
+        val sorted =
+            serviceInfo.sortedWith(
                 compareBy(Collator.getInstance(resources.configuration.locales[0])) {
                     it.loadLabel() ?: ""
-                })
+                }
+            )
 
         sorted.forEachIndexed { index, info ->
             val fakeView: View = mock()
@@ -150,21 +152,23 @@ class AppAdapterTest : SysuiTestCase() {
     }
 
     private fun createAdapterWithAuthorizedPanels(packages: Set<String>): AppAdapter {
-        return AppAdapter(backgroundExecutor,
-                uiExecutor,
-                lifecycle,
-                controlsListingController,
-                layoutInflater,
-                onAppSelected,
-                favoritesRenderer,
-                resources,
-                packages)
+        return AppAdapter(
+            backgroundExecutor,
+            uiExecutor,
+            lifecycle,
+            controlsListingController,
+            layoutInflater,
+            onAppSelected,
+            favoritesRenderer,
+            resources,
+            packages
+        )
     }
 
     companion object {
         private fun ControlsServiceInfo(
-                label: CharSequence,
-                panelComponentName: ComponentName? = null
+            label: CharSequence,
+            panelComponentName: ComponentName? = null
         ): ControlsServiceInfo {
             return mock {
                 `when`(loadLabel()).thenReturn(label)

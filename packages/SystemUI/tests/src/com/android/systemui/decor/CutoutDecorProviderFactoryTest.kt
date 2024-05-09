@@ -55,7 +55,8 @@ class CutoutDecorProviderFactoryTest : SysuiTestCase() {
 
     private fun setupFillCutout(fillCutout: Boolean) {
         testableRes!!.addOverride(
-            com.android.internal.R.bool.config_fillMainBuiltInDisplayCutout, fillCutout
+            com.android.internal.R.bool.config_fillMainBuiltInDisplayCutout,
+            fillCutout
         )
     }
 
@@ -65,13 +66,15 @@ class CutoutDecorProviderFactoryTest : SysuiTestCase() {
         displayId: Int = -1
     ) {
         doAnswer {
-            it.getArgument<DisplayInfo>(0).let { info ->
-                info.displayCutout = displayCutout
-                info.rotation = rotation
-                info.displayId = displayId
+                it.getArgument<DisplayInfo>(0).let { info ->
+                    info.displayCutout = displayCutout
+                    info.rotation = rotation
+                    info.displayId = displayId
+                }
+                true
             }
-            true
-        }.`when`(display).getDisplayInfo(any<DisplayInfo>())
+            .`when`(display)
+            .getDisplayInfo(any<DisplayInfo>())
     }
 
     private fun getCutout(
@@ -175,12 +178,7 @@ class CutoutDecorProviderFactoryTest : SysuiTestCase() {
         setupDisplayInfo(
             getCutout(
                 safeInsets = Insets.of(0, 1, 1, 0),
-                cutoutBounds = arrayOf(
-                    null,
-                    Rect(9, 0, 10, 1),
-                    Rect(99, 40, 100, 60),
-                    null
-                ),
+                cutoutBounds = arrayOf(null, Rect(9, 0, 10, 1), Rect(99, 40, 100, 60), null),
                 rotation = Surface.ROTATION_180
             ),
             Surface.ROTATION_180
@@ -192,9 +190,11 @@ class CutoutDecorProviderFactoryTest : SysuiTestCase() {
         Assert.assertEquals(2, providers.size)
         Assert.assertEquals(1, providers[0].numOfAlignedBound)
         Assert.assertEquals(1, providers[1].numOfAlignedBound)
-        providers.sortedBy { it.alignedBounds[0] }.let {
-            Assert.assertEquals(DisplayCutout.BOUNDS_POSITION_TOP, it[0].alignedBounds[0])
-            Assert.assertEquals(DisplayCutout.BOUNDS_POSITION_RIGHT, it[1].alignedBounds[0])
-        }
+        providers
+            .sortedBy { it.alignedBounds[0] }
+            .let {
+                Assert.assertEquals(DisplayCutout.BOUNDS_POSITION_TOP, it[0].alignedBounds[0])
+                Assert.assertEquals(DisplayCutout.BOUNDS_POSITION_RIGHT, it[1].alignedBounds[0])
+            }
     }
 }

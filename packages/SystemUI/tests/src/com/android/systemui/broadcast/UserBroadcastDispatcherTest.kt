@@ -28,6 +28,7 @@ import com.android.systemui.SysuiTestCase
 import com.android.systemui.broadcast.logging.BroadcastDispatcherLogger
 import com.android.systemui.util.concurrency.FakeExecutor
 import com.android.systemui.util.time.FakeSystemClock
+import java.util.concurrent.Executor
 import junit.framework.Assert.assertFalse
 import junit.framework.Assert.assertNotNull
 import junit.framework.Assert.assertNotSame
@@ -41,7 +42,6 @@ import org.mockito.Mockito.mock
 import org.mockito.Mockito.nullable
 import org.mockito.Mockito.verify
 import org.mockito.MockitoAnnotations
-import java.util.concurrent.Executor
 
 @RunWith(AndroidTestingRunner::class)
 @TestableLooper.RunWithLooper
@@ -60,16 +60,11 @@ class UserBroadcastDispatcherTest : SysuiTestCase() {
         fun <T> eq(v: T) = Mockito.eq(v) ?: v
     }
 
-    @Mock
-    private lateinit var broadcastReceiver: BroadcastReceiver
-    @Mock
-    private lateinit var broadcastReceiverOther: BroadcastReceiver
-    @Mock
-    private lateinit var mockContext: Context
-    @Mock
-    private lateinit var logger: BroadcastDispatcherLogger
-    @Mock
-    private lateinit var removalPendingStore: PendingRemovalStore
+    @Mock private lateinit var broadcastReceiver: BroadcastReceiver
+    @Mock private lateinit var broadcastReceiverOther: BroadcastReceiver
+    @Mock private lateinit var mockContext: Context
+    @Mock private lateinit var logger: BroadcastDispatcherLogger
+    @Mock private lateinit var removalPendingStore: PendingRemovalStore
 
     private lateinit var testableLooper: TestableLooper
     private lateinit var userBroadcastDispatcher: UserBroadcastDispatcher
@@ -85,22 +80,24 @@ class UserBroadcastDispatcherTest : SysuiTestCase() {
         handler = Handler(testableLooper.looper)
         fakeExecutor = FakeExecutor(FakeSystemClock())
 
-        userBroadcastDispatcher = object : UserBroadcastDispatcher(
-                mockContext,
-                USER_ID,
-                testableLooper.looper,
-                mock(Executor::class.java),
-                logger,
-                removalPendingStore
-        ) {
-            override fun createActionReceiver(
-                action: String,
-                permission: String?,
-                flags: Int
-            ): ActionReceiver {
-                return mock(ActionReceiver::class.java)
+        userBroadcastDispatcher =
+            object :
+                UserBroadcastDispatcher(
+                    mockContext,
+                    USER_ID,
+                    testableLooper.looper,
+                    mock(Executor::class.java),
+                    logger,
+                    removalPendingStore
+                ) {
+                override fun createActionReceiver(
+                    action: String,
+                    permission: String?,
+                    flags: Int
+                ): ActionReceiver {
+                    return mock(ActionReceiver::class.java)
+                }
             }
-        }
     }
 
     @Test
@@ -129,8 +126,8 @@ class UserBroadcastDispatcherTest : SysuiTestCase() {
         testableLooper.processAllMessages()
 
         assertNotSame(
-                userBroadcastDispatcher.getActionReceiver(ACTION_1, flag1),
-                userBroadcastDispatcher.getActionReceiver(ACTION_1, flag2)
+            userBroadcastDispatcher.getActionReceiver(ACTION_1, flag1),
+            userBroadcastDispatcher.getActionReceiver(ACTION_1, flag2)
         )
     }
 
@@ -157,7 +154,9 @@ class UserBroadcastDispatcherTest : SysuiTestCase() {
         intentFilter = IntentFilter(ACTION_1)
 
         userBroadcastDispatcher.registerReceiver(
-                ReceiverData(broadcastReceiver, intentFilter, fakeExecutor, USER_HANDLE), FLAG)
+            ReceiverData(broadcastReceiver, intentFilter, fakeExecutor, USER_HANDLE),
+            FLAG
+        )
         testableLooper.processAllMessages()
 
         verify(logger).logReceiverRegistered(USER_HANDLE.identifier, broadcastReceiver, FLAG)
@@ -168,7 +167,9 @@ class UserBroadcastDispatcherTest : SysuiTestCase() {
         intentFilter = IntentFilter(ACTION_1)
 
         userBroadcastDispatcher.registerReceiver(
-                ReceiverData(broadcastReceiver, intentFilter, fakeExecutor, USER_HANDLE), FLAG)
+            ReceiverData(broadcastReceiver, intentFilter, fakeExecutor, USER_HANDLE),
+            FLAG
+        )
         testableLooper.processAllMessages()
 
         userBroadcastDispatcher.unregisterReceiver(broadcastReceiver)
@@ -184,7 +185,9 @@ class UserBroadcastDispatcherTest : SysuiTestCase() {
         intentFilter = IntentFilter(ACTION_1)
 
         userBroadcastDispatcher.registerReceiver(
-                ReceiverData(broadcastReceiver, intentFilter, fakeExecutor, USER_HANDLE), FLAG)
+            ReceiverData(broadcastReceiver, intentFilter, fakeExecutor, USER_HANDLE),
+            FLAG
+        )
         testableLooper.processAllMessages()
 
         userBroadcastDispatcher.unregisterReceiver(broadcastReceiver)
@@ -197,17 +200,15 @@ class UserBroadcastDispatcherTest : SysuiTestCase() {
     fun testRemoveReceiverReferences() {
         intentFilter = IntentFilter(ACTION_1)
         userBroadcastDispatcher.registerReceiver(
-                ReceiverData(broadcastReceiver, intentFilter, fakeExecutor, USER_HANDLE), FLAG)
+            ReceiverData(broadcastReceiver, intentFilter, fakeExecutor, USER_HANDLE),
+            FLAG
+        )
 
         intentFilterOther = IntentFilter(ACTION_1)
         intentFilterOther.addAction(ACTION_2)
         userBroadcastDispatcher.registerReceiver(
-                ReceiverData(
-                        broadcastReceiverOther,
-                        intentFilterOther,
-                        fakeExecutor,
-                        USER_HANDLE
-                ), FLAG
+            ReceiverData(broadcastReceiverOther, intentFilterOther, fakeExecutor, USER_HANDLE),
+            FLAG
         )
 
         userBroadcastDispatcher.unregisterReceiver(broadcastReceiver)
@@ -219,42 +220,46 @@ class UserBroadcastDispatcherTest : SysuiTestCase() {
 
     @Test
     fun testCreateActionReceiver_registerWithFlag() {
-        val uBR = UserBroadcastDispatcher(
+        val uBR =
+            UserBroadcastDispatcher(
                 mockContext,
                 USER_ID,
                 testableLooper.looper,
                 fakeExecutor,
                 logger,
                 removalPendingStore
-        )
+            )
         uBR.registerReceiver(
-                ReceiverData(
-                        broadcastReceiver,
-                        IntentFilter(ACTION_1),
-                        fakeExecutor,
-                        USER_HANDLE
-                ),
-                FLAG
+            ReceiverData(broadcastReceiver, IntentFilter(ACTION_1), fakeExecutor, USER_HANDLE),
+            FLAG
         )
 
         testableLooper.processAllMessages()
         fakeExecutor.runAllReady()
 
-        verify(mockContext).registerReceiverAsUser(
-                any(), any(), any(), nullable(String::class.java), any(), eq(FLAG))
+        verify(mockContext)
+            .registerReceiverAsUser(
+                any(),
+                any(),
+                any(),
+                nullable(String::class.java),
+                any(),
+                eq(FLAG)
+            )
     }
 
     @Test
     fun testCreateActionReceiver_registerWithPermission() {
         val permission = "CUSTOM_PERMISSION"
-        val uBR = UserBroadcastDispatcher(
-            mockContext,
-            USER_ID,
-            testableLooper.looper,
-            fakeExecutor,
-            logger,
-            removalPendingStore
-        )
+        val uBR =
+            UserBroadcastDispatcher(
+                mockContext,
+                USER_ID,
+                testableLooper.looper,
+                fakeExecutor,
+                logger,
+                removalPendingStore
+            )
         uBR.registerReceiver(
             ReceiverData(
                 broadcastReceiver,
@@ -269,8 +274,8 @@ class UserBroadcastDispatcherTest : SysuiTestCase() {
         testableLooper.processAllMessages()
         fakeExecutor.runAllReady()
 
-        verify(mockContext).registerReceiverAsUser(
-            any(), any(), any(), eq(permission), any(), eq(FLAG))
+        verify(mockContext)
+            .registerReceiverAsUser(any(), any(), any(), eq(permission), any(), eq(FLAG))
     }
 
     private fun UserBroadcastDispatcher.getActionReceiver(
@@ -279,11 +284,7 @@ class UserBroadcastDispatcherTest : SysuiTestCase() {
         permission: String? = null
     ): ActionReceiver? {
         return actionsToActionsReceivers.get(
-            UserBroadcastDispatcher.ReceiverProperties(
-                action,
-                flags,
-                permission
-            )
+            UserBroadcastDispatcher.ReceiverProperties(action, flags, permission)
         )
     }
 }

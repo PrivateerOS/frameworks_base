@@ -41,22 +41,21 @@ class NotifPipelineChoreographerTest : SysuiTestCase() {
 
     val viewChoreographer: Choreographer = mock()
     val timeoueSubscription: Runnable = mock()
-    val executor: DelayableExecutor = mock<DelayableExecutor>().also {
-        whenever(it.executeDelayed(any(), anyLong())).thenReturn(timeoueSubscription)
-    }
+    val executor: DelayableExecutor =
+        mock<DelayableExecutor>().also {
+            whenever(it.executeDelayed(any(), anyLong())).thenReturn(timeoueSubscription)
+        }
 
     val pipelineChoreographer: NotifPipelineChoreographer =
         DaggerNotifPipelineChoreographerTestComponent.factory()
-                .create(viewChoreographer, executor)
-                .choreographer
+            .create(viewChoreographer, executor)
+            .choreographer
 
     @Test
     fun scheduleThenEvalFrameCallback() {
         // GIVEN a registered eval listener and scheduled choreographer
         var hasEvaluated = false
-        pipelineChoreographer.addOnEvalListener {
-            hasEvaluated = true
-        }
+        pipelineChoreographer.addOnEvalListener { hasEvaluated = true }
         pipelineChoreographer.schedule()
         val frameCallback: Choreographer.FrameCallback = withArgCaptor {
             verify(viewChoreographer).postFrameCallback(capture())
@@ -73,9 +72,7 @@ class NotifPipelineChoreographerTest : SysuiTestCase() {
     fun scheduleThenEvalTimeoutCallback() {
         // GIVEN a registered eval listener and scheduled choreographer
         var hasEvaluated = false
-        pipelineChoreographer.addOnEvalListener {
-            hasEvaluated = true
-        }
+        pipelineChoreographer.addOnEvalListener { hasEvaluated = true }
         pipelineChoreographer.schedule()
         val frameCallback: Choreographer.FrameCallback = withArgCaptor {
             verify(viewChoreographer).postFrameCallback(capture())

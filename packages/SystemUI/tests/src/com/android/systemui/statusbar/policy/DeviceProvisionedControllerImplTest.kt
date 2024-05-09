@@ -55,22 +55,16 @@ class DeviceProvisionedControllerImplTest : SysuiTestCase() {
 
     private lateinit var controller: DeviceProvisionedControllerImpl
 
-    @Mock
-    private lateinit var userTracker: UserTracker
-    @Mock
-    private lateinit var dumpManager: DumpManager
-    @Mock
-    private lateinit var listener: DeviceProvisionedController.DeviceProvisionedListener
-    @Mock
-    private lateinit var buildInfo: BuildInfo
-    @Captor
-    private lateinit var userTrackerCallbackCaptor: ArgumentCaptor<UserTracker.Callback>
+    @Mock private lateinit var userTracker: UserTracker
+    @Mock private lateinit var dumpManager: DumpManager
+    @Mock private lateinit var listener: DeviceProvisionedController.DeviceProvisionedListener
+    @Mock private lateinit var buildInfo: BuildInfo
+    @Captor private lateinit var userTrackerCallbackCaptor: ArgumentCaptor<UserTracker.Callback>
 
     private lateinit var mainExecutor: FakeExecutor
     private lateinit var testableLooper: TestableLooper
     private lateinit var secureSettings: FakeSettings
     private lateinit var globalSettings: FakeGlobalSettings
-
 
     @Before
     fun setUp() {
@@ -81,7 +75,8 @@ class DeviceProvisionedControllerImplTest : SysuiTestCase() {
         globalSettings = FakeGlobalSettings()
         `when`(userTracker.userId).thenReturn(START_USER)
         whenever(buildInfo.isDebuggable).thenReturn(false)
-        controller = DeviceProvisionedControllerImpl(
+        controller =
+            DeviceProvisionedControllerImpl(
                 secureSettings,
                 globalSettings,
                 userTracker,
@@ -89,7 +84,7 @@ class DeviceProvisionedControllerImplTest : SysuiTestCase() {
                 buildInfo,
                 Handler(testableLooper.looper),
                 mainExecutor
-        )
+            )
     }
 
     @Test

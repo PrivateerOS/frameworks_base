@@ -18,9 +18,8 @@ import android.content.res.Configuration
 import android.testing.AndroidTestingRunner
 import android.testing.TestableLooper.RunWithLooper
 import androidx.test.filters.SmallTest
-
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
+import com.android.systemui.res.R
 import com.android.systemui.statusbar.CommandQueue
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
@@ -47,17 +46,20 @@ class RemoteInputQuickSettingsDisablerTest : SysuiTestCase() {
     fun setUp() {
         MockitoAnnotations.initMocks(this)
 
-        remoteInputQuickSettingsDisabler = RemoteInputQuickSettingsDisabler(
-            mContext,
-            commandQueue,
+        remoteInputQuickSettingsDisabler =
+            RemoteInputQuickSettingsDisabler(
+                mContext,
+                commandQueue,
                 ResourcesSplitShadeStateController(),
-            Mockito.mock(ConfigurationController::class.java),
-        )
+                Mockito.mock(ConfigurationController::class.java),
+            )
         configuration = Configuration(mContext.resources.configuration)
 
         // Default these conditions to what they need to be to disable QS.
-        mContext.orCreateTestableResources
-            .addOverride(R.bool.config_use_split_notification_shade, /* value= */false)
+        mContext.orCreateTestableResources.addOverride(
+            R.bool.config_use_split_notification_shade,
+            /* value= */ false
+        )
         remoteInputQuickSettingsDisabler.setRemoteInputActive(true)
         configuration.orientation = Configuration.ORIENTATION_LANDSCAPE
         remoteInputQuickSettingsDisabler.onConfigChanged(configuration)
@@ -65,37 +67,26 @@ class RemoteInputQuickSettingsDisablerTest : SysuiTestCase() {
 
     @Test
     fun whenRemoteInputActiveAndLandscapeAndNotSplitShade_shouldDisableQs() {
-        assertThat(
-            shouldDisableQs(
-                remoteInputQuickSettingsDisabler.adjustDisableFlags(0)
-            )
-        )
-            .isTrue()
+        assertThat(shouldDisableQs(remoteInputQuickSettingsDisabler.adjustDisableFlags(0))).isTrue()
     }
 
     @Test
     fun whenRemoteInputNotActive_shouldNotDisableQs() {
         remoteInputQuickSettingsDisabler.setRemoteInputActive(false)
 
-        assertThat(
-            shouldDisableQs(
-                remoteInputQuickSettingsDisabler.adjustDisableFlags(0)
-            )
-        )
+        assertThat(shouldDisableQs(remoteInputQuickSettingsDisabler.adjustDisableFlags(0)))
             .isFalse()
     }
 
     @Test
     fun whenSplitShadeEnabled_shouldNotDisableQs() {
-        mContext.orCreateTestableResources
-            .addOverride(R.bool.config_use_split_notification_shade, /* value= */true)
+        mContext.orCreateTestableResources.addOverride(
+            R.bool.config_use_split_notification_shade,
+            /* value= */ true
+        )
         remoteInputQuickSettingsDisabler.onConfigChanged(configuration)
 
-        assertThat(
-            shouldDisableQs(
-                remoteInputQuickSettingsDisabler.adjustDisableFlags(0)
-            )
-        )
+        assertThat(shouldDisableQs(remoteInputQuickSettingsDisabler.adjustDisableFlags(0)))
             .isFalse()
     }
 
@@ -104,11 +95,7 @@ class RemoteInputQuickSettingsDisablerTest : SysuiTestCase() {
         configuration.orientation = Configuration.ORIENTATION_PORTRAIT
         remoteInputQuickSettingsDisabler.onConfigChanged(configuration)
 
-        assertThat(
-            shouldDisableQs(
-                remoteInputQuickSettingsDisabler.adjustDisableFlags(0)
-            )
-        )
+        assertThat(shouldDisableQs(remoteInputQuickSettingsDisabler.adjustDisableFlags(0)))
             .isFalse()
     }
 
@@ -116,9 +103,7 @@ class RemoteInputQuickSettingsDisablerTest : SysuiTestCase() {
     fun whenRemoteInputChanges_recomputeTriggered() {
         remoteInputQuickSettingsDisabler.setRemoteInputActive(false)
 
-        verify(commandQueue, atLeastOnce()).recomputeDisableFlags(
-            anyInt(), anyBoolean()
-        )
+        verify(commandQueue, atLeastOnce()).recomputeDisableFlags(anyInt(), anyBoolean())
     }
 
     @Test
@@ -126,9 +111,7 @@ class RemoteInputQuickSettingsDisablerTest : SysuiTestCase() {
         configuration.orientation = Configuration.ORIENTATION_PORTRAIT
         remoteInputQuickSettingsDisabler.onConfigChanged(configuration)
 
-        verify(commandQueue, atLeastOnce()).recomputeDisableFlags(
-            anyInt(), anyBoolean()
-        )
+        verify(commandQueue, atLeastOnce()).recomputeDisableFlags(anyInt(), anyBoolean())
     }
 
     private fun shouldDisableQs(state: Int): Boolean {

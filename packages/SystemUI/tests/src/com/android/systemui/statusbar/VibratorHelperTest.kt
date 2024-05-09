@@ -12,6 +12,7 @@ import androidx.test.filters.SmallTest
 import com.android.systemui.SysuiTestCase
 import com.android.systemui.util.mockito.eq
 import com.google.common.truth.Truth.assertThat
+import java.util.concurrent.Executor
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -19,19 +20,17 @@ import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
 import org.mockito.Captor
 import org.mockito.Mock
-import org.mockito.Mockito.`when` as whenever
 import org.mockito.Mockito.any
 import org.mockito.Mockito.mock
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when` as whenever
 import org.mockito.junit.MockitoJUnit
-import java.util.concurrent.Executor
 
 @RunWith(AndroidTestingRunner::class)
 @SmallTest
 class VibratorHelperTest : SysuiTestCase() {
 
-    @JvmField @Rule
-    var rule = MockitoJUnit.rule()
+    @JvmField @Rule var rule = MockitoJUnit.rule()
 
     @Mock lateinit var vibrator: Vibrator
     @Mock lateinit var executor: Executor
@@ -48,18 +47,27 @@ class VibratorHelperTest : SysuiTestCase() {
     @Test
     fun testVibrate() {
         vibratorHelper.vibrate(VibrationEffect.EFFECT_CLICK)
-        verifyAsync().vibrate(any(VibrationEffect::class.java),
-                any(VibrationAttributes::class.java))
+        verifyAsync()
+            .vibrate(any(VibrationEffect::class.java), any(VibrationAttributes::class.java))
     }
 
     @Test
     fun testVibrate2() {
-        vibratorHelper.vibrate(UserHandle.USER_CURRENT, "package",
-                mock(VibrationEffect::class.java), "reason",
-                mock(VibrationAttributes::class.java))
-        verifyAsync().vibrate(eq(UserHandle.USER_CURRENT), eq("package"),
-                any(VibrationEffect::class.java), eq("reason"),
-                any(VibrationAttributes::class.java))
+        vibratorHelper.vibrate(
+            UserHandle.USER_CURRENT,
+            "package",
+            mock(VibrationEffect::class.java),
+            "reason",
+            mock(VibrationAttributes::class.java)
+        )
+        verifyAsync()
+            .vibrate(
+                eq(UserHandle.USER_CURRENT),
+                eq("package"),
+                any(VibrationEffect::class.java),
+                eq("reason"),
+                any(VibrationAttributes::class.java)
+            )
     }
 
     @Test
@@ -80,10 +88,8 @@ class VibratorHelperTest : SysuiTestCase() {
             mock(VibrationEffect::class.java),
             mock(VibrationAttributes::class.java)
         )
-        verifyAsync().vibrate(
-            any(VibrationEffect::class.java),
-            any(VibrationAttributes::class.java)
-        )
+        verifyAsync()
+            .vibrate(any(VibrationEffect::class.java), any(VibrationAttributes::class.java))
     }
 
     @Test

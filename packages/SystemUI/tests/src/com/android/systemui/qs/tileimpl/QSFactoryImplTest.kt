@@ -53,17 +53,18 @@ import com.android.systemui.qs.tiles.WorkModeTile
 import com.android.systemui.util.leak.GarbageMonitor
 import com.android.systemui.util.mockito.any
 import com.google.common.truth.Truth.assertThat
+import javax.inject.Provider
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentMatchers.anyString
 import org.mockito.Mock
 import org.mockito.Mockito.inOrder
-import org.mockito.MockitoAnnotations
-import javax.inject.Provider
 import org.mockito.Mockito.`when` as whenever
+import org.mockito.MockitoAnnotations
 
-private val specMap = mapOf(
+private val specMap =
+    mapOf(
         "internet" to InternetTile::class.java,
         "bt" to BluetoothTile::class.java,
         "dnd" to DndTile::class.java,
@@ -92,7 +93,7 @@ private val specMap = mapOf(
         "color_correction" to ColorCorrectionTile::class.java,
         "dream" to DreamTile::class.java,
         "font_scaling" to FontScalingTile::class.java
-)
+    )
 
 @RunWith(AndroidTestingRunner::class)
 @SmallTest
@@ -142,50 +143,50 @@ class QSFactoryImplTest : SysuiTestCase() {
         whenever(qsHost.userContext).thenReturn(mContext)
         whenever(customTileFactory.create(anyString(), any())).thenReturn(customTile)
 
-        val tileMap = mutableMapOf<String, Provider<QSTileImpl<*>>>(
-            "internet" to Provider { internetTile },
-            "bt" to Provider { bluetoothTile },
-            "dnd" to Provider { dndTile },
-            "inversion" to Provider { colorInversionTile },
-            "airplane" to Provider { airplaneTile },
-            "work" to Provider { workTile },
-            "rotation" to Provider { rotationTile },
-            "flashlight" to Provider { flashlightTile },
-            "location" to Provider { locationTile },
-            "cast" to Provider { castTile },
-            "hotspot" to Provider { hotspotTile },
-            "battery" to Provider { batterySaverTile },
-            "saver" to Provider { dataSaverTile },
-            "night" to Provider { nightDisplayTile },
-            "nfc" to Provider { nfcTile },
-            "dark" to Provider { darkModeTile },
-            "screenrecord" to Provider { screenRecordTile },
-            "reduce_brightness" to Provider { reduceBrightColorsTile },
-            "cameratoggle" to Provider { cameraToggleTile },
-            "mictoggle" to Provider { microphoneToggleTile },
-            "controls" to Provider { deviceControlsTile },
-            "alarm" to Provider { alarmTile },
-            "wallet" to Provider { quickAccessWalletTile },
-            "qr_code_scanner" to Provider { qrCodeScannerTile },
-            "onehanded" to Provider { oneHandedModeTile },
-            "color_correction" to Provider { colorCorrectionTile },
-            "dream" to Provider { dreamTile },
-            "font_scaling" to Provider { fontScalingTile }
-        )
+        val tileMap =
+            mutableMapOf<String, Provider<QSTileImpl<*>>>(
+                "internet" to Provider { internetTile },
+                "bt" to Provider { bluetoothTile },
+                "dnd" to Provider { dndTile },
+                "inversion" to Provider { colorInversionTile },
+                "airplane" to Provider { airplaneTile },
+                "work" to Provider { workTile },
+                "rotation" to Provider { rotationTile },
+                "flashlight" to Provider { flashlightTile },
+                "location" to Provider { locationTile },
+                "cast" to Provider { castTile },
+                "hotspot" to Provider { hotspotTile },
+                "battery" to Provider { batterySaverTile },
+                "saver" to Provider { dataSaverTile },
+                "night" to Provider { nightDisplayTile },
+                "nfc" to Provider { nfcTile },
+                "dark" to Provider { darkModeTile },
+                "screenrecord" to Provider { screenRecordTile },
+                "reduce_brightness" to Provider { reduceBrightColorsTile },
+                "cameratoggle" to Provider { cameraToggleTile },
+                "mictoggle" to Provider { microphoneToggleTile },
+                "controls" to Provider { deviceControlsTile },
+                "alarm" to Provider { alarmTile },
+                "wallet" to Provider { quickAccessWalletTile },
+                "qr_code_scanner" to Provider { qrCodeScannerTile },
+                "onehanded" to Provider { oneHandedModeTile },
+                "color_correction" to Provider { colorCorrectionTile },
+                "dream" to Provider { dreamTile },
+                "font_scaling" to Provider { fontScalingTile }
+            )
 
-        factory = QSFactoryImpl(
+        factory =
+            QSFactoryImpl(
                 { qsHost },
                 { customTileFactory },
                 tileMap,
-        )
+            )
         // When adding/removing tiles, fix also [specMap] and [tileMap]
     }
 
     @Test
     fun testCorrectTileClassStock() {
-        specMap.forEach { spec, klazz ->
-            assertThat(factory.createTile(spec)).isInstanceOf(klazz)
-        }
+        specMap.forEach { spec, klazz -> assertThat(factory.createTile(spec)).isInstanceOf(klazz) }
     }
 
     @Test

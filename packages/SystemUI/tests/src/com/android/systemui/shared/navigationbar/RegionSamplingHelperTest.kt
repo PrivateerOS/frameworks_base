@@ -48,20 +48,13 @@ import org.mockito.junit.MockitoJUnit
 @RunWithLooper
 class RegionSamplingHelperTest : SysuiTestCase() {
 
-    @Mock
-    lateinit var sampledView: View
-    @Mock
-    lateinit var samplingCallback: RegionSamplingHelper.SamplingCallback
-    @Mock
-    lateinit var compositionListener: RegionSamplingHelper.SysuiCompositionSamplingListener
-    @Mock
-    lateinit var viewRootImpl: ViewRootImpl
-    @Mock
-    lateinit var surfaceControl: SurfaceControl
-    @Mock
-    lateinit var wrappedSurfaceControl: SurfaceControl
-    @JvmField @Rule
-    var rule = MockitoJUnit.rule()
+    @Mock lateinit var sampledView: View
+    @Mock lateinit var samplingCallback: RegionSamplingHelper.SamplingCallback
+    @Mock lateinit var compositionListener: RegionSamplingHelper.SysuiCompositionSamplingListener
+    @Mock lateinit var viewRootImpl: ViewRootImpl
+    @Mock lateinit var surfaceControl: SurfaceControl
+    @Mock lateinit var wrappedSurfaceControl: SurfaceControl
+    @JvmField @Rule var rule = MockitoJUnit.rule()
     lateinit var regionSamplingHelper: RegionSamplingHelper
 
     @Before
@@ -72,12 +65,19 @@ class RegionSamplingHelperTest : SysuiTestCase() {
         whenever(surfaceControl.isValid).thenReturn(true)
         whenever(wrappedSurfaceControl.isValid).thenReturn(true)
         whenever(samplingCallback.isSamplingEnabled).thenReturn(true)
-        regionSamplingHelper = object : RegionSamplingHelper(sampledView, samplingCallback,
-                DirectExecutor.INSTANCE, DirectExecutor.INSTANCE, compositionListener) {
-            override fun wrap(stopLayerControl: SurfaceControl?): SurfaceControl {
-                return wrappedSurfaceControl
+        regionSamplingHelper =
+            object :
+                RegionSamplingHelper(
+                    sampledView,
+                    samplingCallback,
+                    DirectExecutor.INSTANCE,
+                    DirectExecutor.INSTANCE,
+                    compositionListener
+                ) {
+                override fun wrap(stopLayerControl: SurfaceControl?): SurfaceControl {
+                    return wrappedSurfaceControl
+                }
             }
-        }
         regionSamplingHelper.setWindowVisible(true)
     }
 
@@ -99,7 +99,7 @@ class RegionSamplingHelperTest : SysuiTestCase() {
         regionSamplingHelper.setWindowHasBlurs(true)
         regionSamplingHelper.start(Rect(0, 0, 100, 100))
         verify(compositionListener, never())
-                .register(any(), anyInt(), eq(wrappedSurfaceControl), any())
+            .register(any(), anyInt(), eq(wrappedSurfaceControl), any())
     }
 
     @Test
@@ -118,12 +118,19 @@ class RegionSamplingHelperTest : SysuiTestCase() {
         whenever(fakeSamplingCallback.isSamplingEnabled).thenReturn(true)
         whenever(wrappedSurfaceControl.isValid).thenReturn(true)
 
-        regionSamplingHelper = object : RegionSamplingHelper(sampledView, fakeSamplingCallback,
-                DirectExecutor.INSTANCE, fakeExecutor, compositionListener) {
-            override fun wrap(stopLayerControl: SurfaceControl?): SurfaceControl {
-                return wrappedSurfaceControl
+        regionSamplingHelper =
+            object :
+                RegionSamplingHelper(
+                    sampledView,
+                    fakeSamplingCallback,
+                    DirectExecutor.INSTANCE,
+                    fakeExecutor,
+                    compositionListener
+                ) {
+                override fun wrap(stopLayerControl: SurfaceControl?): SurfaceControl {
+                    return wrappedSurfaceControl
+                }
             }
-        }
         regionSamplingHelper.setWindowVisible(true)
         regionSamplingHelper.start(Rect(0, 0, 100, 100))
 
@@ -139,8 +146,8 @@ class RegionSamplingHelperTest : SysuiTestCase() {
 
         // grab Rect passed into compositionSamplingListener and make sure it's not empty
         val argumentGrabber = argumentCaptor<Rect>()
-        verify(compositionListener).register(any(), anyInt(), eq(wrappedSurfaceControl),
-                argumentGrabber.capture())
+        verify(compositionListener)
+            .register(any(), anyInt(), eq(wrappedSurfaceControl), argumentGrabber.capture())
         assertThat(argumentGrabber.value.isEmpty).isFalse()
     }
 }

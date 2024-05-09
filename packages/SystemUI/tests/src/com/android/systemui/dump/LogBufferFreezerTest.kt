@@ -45,12 +45,9 @@ class LogBufferFreezerTest : SysuiTestCase() {
     lateinit var freezer: LogBufferFreezer
     lateinit var receiver: BroadcastReceiver
 
-    @Mock
-    lateinit var dumpManager: DumpManager
-    @Mock
-    lateinit var broadcastDispatcher: BroadcastDispatcher
-    @Captor
-    lateinit var receiverCaptor: ArgumentCaptor<BroadcastReceiver>
+    @Mock lateinit var dumpManager: DumpManager
+    @Mock lateinit var broadcastDispatcher: BroadcastDispatcher
+    @Captor lateinit var receiverCaptor: ArgumentCaptor<BroadcastReceiver>
 
     val clock = FakeSystemClock()
     val executor = FakeExecutor(clock)
@@ -64,13 +61,14 @@ class LogBufferFreezerTest : SysuiTestCase() {
         freezer.attach(broadcastDispatcher)
 
         verify(broadcastDispatcher)
-                .registerReceiver(
-                        capture(receiverCaptor),
-                        any(IntentFilter::class.java),
-                        eq(executor),
-                        any(UserHandle::class.java),
-                        anyInt(),
-                        nullable())
+            .registerReceiver(
+                capture(receiverCaptor),
+                any(IntentFilter::class.java),
+                eq(executor),
+                any(UserHandle::class.java),
+                anyInt(),
+                nullable()
+            )
         receiver = receiverCaptor.value
     }
 

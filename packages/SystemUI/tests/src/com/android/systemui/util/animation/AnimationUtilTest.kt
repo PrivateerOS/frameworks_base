@@ -19,8 +19,8 @@ package com.android.systemui.util.animation
 import androidx.test.filters.SmallTest
 import com.android.systemui.SysuiTestCase
 import com.google.common.truth.Truth.assertThat
-import org.junit.Test
 import java.lang.IllegalArgumentException
+import org.junit.Test
 
 @SmallTest
 class AnimationUtilTest : SysuiTestCase() {

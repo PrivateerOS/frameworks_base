@@ -31,9 +31,7 @@ class ResourceIconTest : SysuiTestCase() {
 
     @Test
     fun testMultipleThreadedPut() {
-        resIds.parallelStream().forEach {
-            QSTileImpl.ResourceIcon.get(it)
-        }
+        resIds.parallelStream().forEach { QSTileImpl.ResourceIcon.get(it) }
         resIds.forEach {
             assertEquals(it, (QSTileImpl.ResourceIcon.get(it) as QSTileImpl.ResourceIcon).mResId)
         }

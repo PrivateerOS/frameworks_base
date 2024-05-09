@@ -24,11 +24,10 @@ import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.widget.LinearLayout
 import androidx.test.filters.SmallTest
 import com.android.systemui.SysuiTestCase
-import org.junit.Before
-import org.junit.runner.RunWith
-
 import com.google.common.truth.Truth.assertThat
+import org.junit.Before
 import org.junit.Test
+import org.junit.runner.RunWith
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
@@ -114,16 +113,11 @@ class ClockTest : SysuiTestCase() {
     }
 
     private fun measureClock() {
-        clockView.measure(
-                makeMeasureSpec(0, UNSPECIFIED),
-                makeMeasureSpec(0, UNSPECIFIED)
-        )
+        clockView.measure(makeMeasureSpec(0, UNSPECIFIED), makeMeasureSpec(0, UNSPECIFIED))
     }
 }
 
-/**
- * In a non-monospace font, it is expected that "0:00" is wider than "1:11"
- */
+/** In a non-monospace font, it is expected that "0:00" is wider than "1:11" */
 private const val ZERO_3 = "0:00"
 private const val ZERO_4 = "00:00"
 private const val ONE_3 = "1:11"

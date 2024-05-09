@@ -43,6 +43,9 @@ import com.android.systemui.util.concurrency.FakeExecutor
 import com.android.systemui.util.mockito.whenever
 import com.android.systemui.util.time.FakeSystemClock
 import com.google.common.truth.Truth.assertThat
+import java.io.File
+import java.util.*
+import java.util.function.Consumer
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -68,46 +71,33 @@ import org.mockito.Mockito.verify
 import org.mockito.Mockito.verifyNoMoreInteractions
 import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
-import java.io.File
-import java.util.*
-import java.util.function.Consumer
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
 class ControlsControllerImplTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var uiController: ControlsUiController
-    @Mock
-    private lateinit var bindingController: ControlsBindingController
-    @Mock
-    private lateinit var pendingIntent: PendingIntent
-    @Mock
-    private lateinit var persistenceWrapper: ControlsFavoritePersistenceWrapper
-    @Mock
-    private lateinit var auxiliaryPersistenceWrapper: AuxiliaryPersistenceWrapper
-    @Mock
-    private lateinit var listingController: ControlsListingController
-    @Mock
-    private lateinit var userTracker: UserTracker
-    @Mock
-    private lateinit var userFileManager: UserFileManager
-    @Mock
-    private lateinit var authorizedPanelsRepository: AuthorizedPanelsRepository
+    @Mock private lateinit var uiController: ControlsUiController
+    @Mock private lateinit var bindingController: ControlsBindingController
+    @Mock private lateinit var pendingIntent: PendingIntent
+    @Mock private lateinit var persistenceWrapper: ControlsFavoritePersistenceWrapper
+    @Mock private lateinit var auxiliaryPersistenceWrapper: AuxiliaryPersistenceWrapper
+    @Mock private lateinit var listingController: ControlsListingController
+    @Mock private lateinit var userTracker: UserTracker
+    @Mock private lateinit var userFileManager: UserFileManager
+    @Mock private lateinit var authorizedPanelsRepository: AuthorizedPanelsRepository
 
-    @Captor
-    private lateinit var structureInfoCaptor: ArgumentCaptor<StructureInfo>
+    @Captor private lateinit var structureInfoCaptor: ArgumentCaptor<StructureInfo>
 
     @Captor
     private lateinit var controlLoadCallbackCaptor:
-            ArgumentCaptor<ControlsBindingController.LoadCallback>
+        ArgumentCaptor<ControlsBindingController.LoadCallback>
     @Captor
     private lateinit var controlLoadCallbackCaptor2:
-            ArgumentCaptor<ControlsBindingController.LoadCallback>
+        ArgumentCaptor<ControlsBindingController.LoadCallback>
 
     @Captor
     private lateinit var listingCallbackCaptor:
-            ArgumentCaptor<ControlsListingController.ControlsListingCallback>
+        ArgumentCaptor<ControlsListingController.ControlsListingCallback>
 
     private val preferredPanelRepository = FakeSelectedComponentRepository()
 
@@ -126,10 +116,15 @@ class ControlsControllerImplTest : SysuiTestCase() {
         private const val TEST_CONTROL_SUBTITLE = "TestSub"
         private const val TEST_DEVICE_TYPE = DeviceTypes.TYPE_AC_HEATER
         private const val TEST_STRUCTURE = ""
-        private val TEST_CONTROL_INFO = ControlInfo(TEST_CONTROL_ID,
-                TEST_CONTROL_TITLE, TEST_CONTROL_SUBTITLE, TEST_DEVICE_TYPE)
-        private val TEST_STRUCTURE_INFO = StructureInfo(TEST_COMPONENT,
-                TEST_STRUCTURE, listOf(TEST_CONTROL_INFO))
+        private val TEST_CONTROL_INFO =
+            ControlInfo(
+                TEST_CONTROL_ID,
+                TEST_CONTROL_TITLE,
+                TEST_CONTROL_SUBTITLE,
+                TEST_DEVICE_TYPE
+            )
+        private val TEST_STRUCTURE_INFO =
+            StructureInfo(TEST_COMPONENT, TEST_STRUCTURE, listOf(TEST_CONTROL_INFO))
 
         private val TEST_COMPONENT_2 = ComponentName("test.pkg", "test.class.2")
         private const val TEST_CONTROL_ID_2 = "control2"
@@ -137,10 +132,15 @@ class ControlsControllerImplTest : SysuiTestCase() {
         private const val TEST_CONTROL_SUBTITLE_2 = "TestSub 2"
         private const val TEST_DEVICE_TYPE_2 = DeviceTypes.TYPE_CAMERA
         private const val TEST_STRUCTURE_2 = "My House"
-        private val TEST_CONTROL_INFO_2 = ControlInfo(TEST_CONTROL_ID_2,
-                TEST_CONTROL_TITLE_2, TEST_CONTROL_SUBTITLE_2, TEST_DEVICE_TYPE_2)
-        private val TEST_STRUCTURE_INFO_2 = StructureInfo(TEST_COMPONENT_2,
-                TEST_STRUCTURE_2, listOf(TEST_CONTROL_INFO_2))
+        private val TEST_CONTROL_INFO_2 =
+            ControlInfo(
+                TEST_CONTROL_ID_2,
+                TEST_CONTROL_TITLE_2,
+                TEST_CONTROL_SUBTITLE_2,
+                TEST_DEVICE_TYPE_2
+            )
+        private val TEST_STRUCTURE_INFO_2 =
+            StructureInfo(TEST_COMPONENT_2, TEST_STRUCTURE_2, listOf(TEST_CONTROL_INFO_2))
     }
 
     private val user = mContext.userId
@@ -155,11 +155,12 @@ class ControlsControllerImplTest : SysuiTestCase() {
 
         delayableExecutor = FakeExecutor(FakeSystemClock())
 
-        val wrapper = object : ContextWrapper(mContext) {
-            override fun createContextAsUser(user: UserHandle, flags: Int): Context {
-                return baseContext
+        val wrapper =
+            object : ContextWrapper(mContext) {
+                override fun createContextAsUser(user: UserHandle, flags: Int): Context {
+                    return baseContext
+                }
             }
-        }
 
         canceller = DidRunRunnable()
         `when`(bindingController.bindAndLoad(any(), any())).thenReturn(canceller)
@@ -167,7 +168,8 @@ class ControlsControllerImplTest : SysuiTestCase() {
         `when`(userFileManager.getSharedPreferences(anyString(), anyInt(), anyInt()))
             .thenReturn(context.getSharedPreferences("test", Context.MODE_PRIVATE))
 
-        controller = ControlsControllerImpl(
+        controller =
+            ControlsControllerImpl(
                 wrapper,
                 delayableExecutor,
                 uiController,
@@ -179,7 +181,7 @@ class ControlsControllerImplTest : SysuiTestCase() {
                 authorizedPanelsRepository,
                 Optional.of(persistenceWrapper),
                 mock(DumpManager::class.java)
-        )
+            )
         controller.auxiliaryPersistenceWrapper = auxiliaryPersistenceWrapper
 
         verify(listingController).addCallback(capture(listingCallbackCaptor))
@@ -195,8 +197,10 @@ class ControlsControllerImplTest : SysuiTestCase() {
         structure: CharSequence = ""
     ): Control.StatelessBuilder {
         return Control.StatelessBuilder(controlInfo.controlId, pendingIntent)
-                .setDeviceType(controlInfo.deviceType).setTitle(controlInfo.controlTitle)
-                .setSubtitle(controlInfo.controlSubtitle).setStructure(structure)
+            .setDeviceType(controlInfo.deviceType)
+            .setTitle(controlInfo.controlTitle)
+            .setSubtitle(controlInfo.controlSubtitle)
+            .setStructure(structure)
     }
 
     private fun statefulBuilderFromInfo(
@@ -204,8 +208,10 @@ class ControlsControllerImplTest : SysuiTestCase() {
         structure: CharSequence = ""
     ): Control.StatefulBuilder {
         return Control.StatefulBuilder(controlInfo.controlId, pendingIntent)
-                .setDeviceType(controlInfo.deviceType).setTitle(controlInfo.controlTitle)
-                .setSubtitle(controlInfo.controlSubtitle).setStructure(structure)
+            .setDeviceType(controlInfo.deviceType)
+            .setTitle(controlInfo.controlTitle)
+            .setSubtitle(controlInfo.controlSubtitle)
+            .setStructure(structure)
     }
 
     @Test
@@ -221,7 +227,8 @@ class ControlsControllerImplTest : SysuiTestCase() {
     @Test
     fun testStartWithSavedFavorites() {
         `when`(persistenceWrapper.readFavorites()).thenReturn(listOf(TEST_STRUCTURE_INFO))
-        val controller_other = ControlsControllerImpl(
+        val controller_other =
+            ControlsControllerImpl(
                 mContext,
                 delayableExecutor,
                 uiController,
@@ -233,7 +240,7 @@ class ControlsControllerImplTest : SysuiTestCase() {
                 authorizedPanelsRepository,
                 Optional.of(persistenceWrapper),
                 mock(DumpManager::class.java)
-        )
+            )
         assertEquals(listOf(TEST_STRUCTURE_INFO), controller_other.getFavorites())
     }
 
@@ -242,28 +249,28 @@ class ControlsControllerImplTest : SysuiTestCase() {
         clearInvocations(authorizedPanelsRepository)
         `when`(persistenceWrapper.readFavorites()).thenReturn(listOf(TEST_STRUCTURE_INFO))
         ControlsControllerImpl(
-                mContext,
-                delayableExecutor,
-                uiController,
-                preferredPanelRepository,
-                bindingController,
-                listingController,
-                userFileManager,
-                userTracker,
-                authorizedPanelsRepository,
-                Optional.of(persistenceWrapper),
-                mock(DumpManager::class.java)
+            mContext,
+            delayableExecutor,
+            uiController,
+            preferredPanelRepository,
+            bindingController,
+            listingController,
+            userFileManager,
+            userTracker,
+            authorizedPanelsRepository,
+            Optional.of(persistenceWrapper),
+            mock(DumpManager::class.java)
         )
         verify(authorizedPanelsRepository)
-                .addAuthorizedPanels(setOf(TEST_STRUCTURE_INFO.componentName.packageName))
+            .addAuthorizedPanels(setOf(TEST_STRUCTURE_INFO.componentName.packageName))
     }
 
     @Test
     fun testOnActionResponse() {
         controller.onActionResponse(TEST_COMPONENT, TEST_CONTROL_ID, ControlAction.RESPONSE_OK)
 
-        verify(uiController).onActionResponse(TEST_COMPONENT, TEST_CONTROL_ID,
-                ControlAction.RESPONSE_OK)
+        verify(uiController)
+            .onActionResponse(TEST_COMPONENT, TEST_CONTROL_ID, ControlAction.RESPONSE_OK)
     }
 
     @Test
@@ -300,20 +307,24 @@ class ControlsControllerImplTest : SysuiTestCase() {
         var loaded = false
         val control = statelessBuilderFromInfo(TEST_CONTROL_INFO).build()
 
-        controller.loadForComponent(TEST_COMPONENT, Consumer { data ->
-            val controls = data.allControls
-            val favorites = data.favoritesIds
-            loaded = true
-            assertEquals(1, controls.size)
-            val controlStatus = controls[0]
-            assertEquals(ControlStatus(control, TEST_COMPONENT, false), controlStatus)
+        controller.loadForComponent(
+            TEST_COMPONENT,
+            Consumer { data ->
+                val controls = data.allControls
+                val favorites = data.favoritesIds
+                loaded = true
+                assertEquals(1, controls.size)
+                val controlStatus = controls[0]
+                assertEquals(ControlStatus(control, TEST_COMPONENT, false), controlStatus)
 
-            assertTrue(favorites.isEmpty())
-            assertFalse(data.errorOnLoad)
-        }, Consumer {})
+                assertTrue(favorites.isEmpty())
+                assertFalse(data.errorOnLoad)
+            },
+            Consumer {}
+        )
 
-        verify(bindingController).bindAndLoad(eq(TEST_COMPONENT),
-                capture(controlLoadCallbackCaptor))
+        verify(bindingController)
+            .bindAndLoad(eq(TEST_COMPONENT), capture(controlLoadCallbackCaptor))
 
         controlLoadCallbackCaptor.value.accept(listOf(control))
 
@@ -331,24 +342,28 @@ class ControlsControllerImplTest : SysuiTestCase() {
         controller.replaceFavoritesForStructure(TEST_STRUCTURE_INFO_2)
         delayableExecutor.runAllReady()
 
-        controller.loadForComponent(TEST_COMPONENT, Consumer { data ->
-            val controls = data.allControls
-            val favorites = data.favoritesIds
-            loaded = true
-            assertEquals(2, controls.size)
-            val controlStatus = controls.first { it.control.controlId == TEST_CONTROL_ID }
-            assertEquals(ControlStatus(control, TEST_COMPONENT, true), controlStatus)
+        controller.loadForComponent(
+            TEST_COMPONENT,
+            Consumer { data ->
+                val controls = data.allControls
+                val favorites = data.favoritesIds
+                loaded = true
+                assertEquals(2, controls.size)
+                val controlStatus = controls.first { it.control.controlId == TEST_CONTROL_ID }
+                assertEquals(ControlStatus(control, TEST_COMPONENT, true), controlStatus)
 
-            val controlStatus2 = controls.first { it.control.controlId == TEST_CONTROL_ID_2 }
-            assertEquals(ControlStatus(control2, TEST_COMPONENT, false), controlStatus2)
+                val controlStatus2 = controls.first { it.control.controlId == TEST_CONTROL_ID_2 }
+                assertEquals(ControlStatus(control2, TEST_COMPONENT, false), controlStatus2)
 
-            assertEquals(1, favorites.size)
-            assertEquals(TEST_CONTROL_ID, favorites[0])
-            assertFalse(data.errorOnLoad)
-        }, Consumer {})
+                assertEquals(1, favorites.size)
+                assertEquals(TEST_CONTROL_ID, favorites[0])
+                assertFalse(data.errorOnLoad)
+            },
+            Consumer {}
+        )
 
-        verify(bindingController).bindAndLoad(eq(TEST_COMPONENT),
-                capture(controlLoadCallbackCaptor))
+        verify(bindingController)
+            .bindAndLoad(eq(TEST_COMPONENT), capture(controlLoadCallbackCaptor))
 
         controlLoadCallbackCaptor.value.accept(listOf(control, control2))
         delayableExecutor.runAllReady()
@@ -362,24 +377,28 @@ class ControlsControllerImplTest : SysuiTestCase() {
         controller.replaceFavoritesForStructure(TEST_STRUCTURE_INFO)
         delayableExecutor.runAllReady()
 
-        controller.loadForComponent(TEST_COMPONENT, Consumer { data ->
-            val controls = data.allControls
-            val favorites = data.favoritesIds
-            loaded = true
-            assertEquals(1, controls.size)
-            val controlStatus = controls[0]
-            assertEquals(TEST_CONTROL_ID, controlStatus.control.controlId)
-            assertEquals(TEST_STRUCTURE_INFO.structure, controlStatus.control.structure)
-            assertTrue(controlStatus.favorite)
-            assertTrue(controlStatus.removed)
+        controller.loadForComponent(
+            TEST_COMPONENT,
+            Consumer { data ->
+                val controls = data.allControls
+                val favorites = data.favoritesIds
+                loaded = true
+                assertEquals(1, controls.size)
+                val controlStatus = controls[0]
+                assertEquals(TEST_CONTROL_ID, controlStatus.control.controlId)
+                assertEquals(TEST_STRUCTURE_INFO.structure, controlStatus.control.structure)
+                assertTrue(controlStatus.favorite)
+                assertTrue(controlStatus.removed)
 
-            assertEquals(1, favorites.size)
-            assertEquals(TEST_CONTROL_ID, favorites[0])
-            assertFalse(data.errorOnLoad)
-        }, Consumer {})
+                assertEquals(1, favorites.size)
+                assertEquals(TEST_CONTROL_ID, favorites[0])
+                assertFalse(data.errorOnLoad)
+            },
+            Consumer {}
+        )
 
-        verify(bindingController).bindAndLoad(eq(TEST_COMPONENT),
-                capture(controlLoadCallbackCaptor))
+        verify(bindingController)
+            .bindAndLoad(eq(TEST_COMPONENT), capture(controlLoadCallbackCaptor))
 
         controlLoadCallbackCaptor.value.accept(emptyList())
         delayableExecutor.runAllReady()
@@ -393,24 +412,28 @@ class ControlsControllerImplTest : SysuiTestCase() {
         controller.replaceFavoritesForStructure(TEST_STRUCTURE_INFO)
         delayableExecutor.runAllReady()
 
-        controller.loadForComponent(TEST_COMPONENT, Consumer { data ->
-            val controls = data.allControls
-            val favorites = data.favoritesIds
-            loaded = true
-            assertEquals(1, controls.size)
-            val controlStatus = controls[0]
-            assertEquals(TEST_CONTROL_ID, controlStatus.control.controlId)
-            assertEquals(TEST_STRUCTURE_INFO.structure, controlStatus.control.structure)
-            assertTrue(controlStatus.favorite)
-            assertFalse(controlStatus.removed)
+        controller.loadForComponent(
+            TEST_COMPONENT,
+            Consumer { data ->
+                val controls = data.allControls
+                val favorites = data.favoritesIds
+                loaded = true
+                assertEquals(1, controls.size)
+                val controlStatus = controls[0]
+                assertEquals(TEST_CONTROL_ID, controlStatus.control.controlId)
+                assertEquals(TEST_STRUCTURE_INFO.structure, controlStatus.control.structure)
+                assertTrue(controlStatus.favorite)
+                assertFalse(controlStatus.removed)
 
-            assertEquals(1, favorites.size)
-            assertEquals(TEST_CONTROL_ID, favorites[0])
-            assertTrue(data.errorOnLoad)
-        }, Consumer {})
+                assertEquals(1, favorites.size)
+                assertEquals(TEST_CONTROL_ID, favorites[0])
+                assertTrue(data.errorOnLoad)
+            },
+            Consumer {}
+        )
 
-        verify(bindingController).bindAndLoad(eq(TEST_COMPONENT),
-                capture(controlLoadCallbackCaptor))
+        verify(bindingController)
+            .bindAndLoad(eq(TEST_COMPONENT), capture(controlLoadCallbackCaptor))
 
         controlLoadCallbackCaptor.value.error("")
 
@@ -425,9 +448,11 @@ class ControlsControllerImplTest : SysuiTestCase() {
         var cancelRunnable: Runnable? = null
         controller.replaceFavoritesForStructure(TEST_STRUCTURE_INFO)
         delayableExecutor.runAllReady()
-        controller.loadForComponent(TEST_COMPONENT, Consumer {
-            loaded = true
-        }, Consumer { runnable -> cancelRunnable = runnable })
+        controller.loadForComponent(
+            TEST_COMPONENT,
+            Consumer { loaded = true },
+            Consumer { runnable -> cancelRunnable = runnable }
+        )
 
         cancelRunnable?.run()
         delayableExecutor.runAllReady()
@@ -442,12 +467,14 @@ class ControlsControllerImplTest : SysuiTestCase() {
         var cancelRunnable: Runnable? = null
         controller.replaceFavoritesForStructure(TEST_STRUCTURE_INFO)
         delayableExecutor.runAllReady()
-        controller.loadForComponent(TEST_COMPONENT, Consumer {
-            loaded = true
-        }, Consumer { runnable -> cancelRunnable = runnable })
+        controller.loadForComponent(
+            TEST_COMPONENT,
+            Consumer { loaded = true },
+            Consumer { runnable -> cancelRunnable = runnable }
+        )
 
-        verify(bindingController).bindAndLoad(eq(TEST_COMPONENT),
-            capture(controlLoadCallbackCaptor))
+        verify(bindingController)
+            .bindAndLoad(eq(TEST_COMPONENT), capture(controlLoadCallbackCaptor))
 
         controlLoadCallbackCaptor.value.accept(emptyList())
 
@@ -464,12 +491,14 @@ class ControlsControllerImplTest : SysuiTestCase() {
         var cancelRunnable: Runnable? = null
         controller.replaceFavoritesForStructure(TEST_STRUCTURE_INFO)
         delayableExecutor.runAllReady()
-        controller.loadForComponent(TEST_COMPONENT, Consumer {
-            loaded = true
-        }, Consumer { runnable -> cancelRunnable = runnable })
+        controller.loadForComponent(
+            TEST_COMPONENT,
+            Consumer { loaded = true },
+            Consumer { runnable -> cancelRunnable = runnable }
+        )
 
-        verify(bindingController).bindAndLoad(eq(TEST_COMPONENT),
-            capture(controlLoadCallbackCaptor))
+        verify(bindingController)
+            .bindAndLoad(eq(TEST_COMPONENT), capture(controlLoadCallbackCaptor))
 
         controlLoadCallbackCaptor.value.error("")
 
@@ -490,8 +519,8 @@ class ControlsControllerImplTest : SysuiTestCase() {
 
         controller.loadForComponent(TEST_COMPONENT, Consumer {}, Consumer {})
 
-        verify(bindingController).bindAndLoad(eq(TEST_COMPONENT),
-                capture(controlLoadCallbackCaptor))
+        verify(bindingController)
+            .bindAndLoad(eq(TEST_COMPONENT), capture(controlLoadCallbackCaptor))
 
         controlLoadCallbackCaptor.value.accept(listOf(control))
         delayableExecutor.runAllReady()
@@ -522,8 +551,8 @@ class ControlsControllerImplTest : SysuiTestCase() {
         controller.replaceFavoritesForStructure(TEST_STRUCTURE_INFO)
 
         val newControlInfo = TEST_CONTROL_INFO.copy(controlTitle = TEST_CONTROL_TITLE_2)
-        val control = statefulBuilderFromInfo(newControlInfo).setStatus(Control.STATUS_ERROR)
-            .build()
+        val control =
+            statefulBuilderFromInfo(newControlInfo).setStatus(Control.STATUS_ERROR).build()
 
         controller.refreshStatus(TEST_COMPONENT, control)
 
@@ -576,8 +605,10 @@ class ControlsControllerImplTest : SysuiTestCase() {
         controller.replaceFavoritesForStructure(TEST_STRUCTURE_INFO)
         delayableExecutor.runAllReady()
 
-        assertEquals(listOf(TEST_STRUCTURE_INFO),
-            controller.getFavoritesForComponent(TEST_COMPONENT))
+        assertEquals(
+            listOf(TEST_STRUCTURE_INFO),
+            controller.getFavoritesForComponent(TEST_COMPONENT)
+        )
     }
 
     @Test
@@ -593,26 +624,24 @@ class ControlsControllerImplTest : SysuiTestCase() {
         val controlInfo = ControlInfo("id", "title", "subtitle", 0)
 
         controller.replaceFavoritesForStructure(
-            StructureInfo(
-                TEST_COMPONENT,
-                "Home",
-                listOf(TEST_CONTROL_INFO, controlInfo)
-        ))
+            StructureInfo(TEST_COMPONENT, "Home", listOf(TEST_CONTROL_INFO, controlInfo))
+        )
         delayableExecutor.runAllReady()
 
-        assertEquals(listOf(TEST_CONTROL_INFO, controlInfo),
-            controller.getFavoritesForComponent(TEST_COMPONENT).flatMap { it.controls })
+        assertEquals(
+            listOf(TEST_CONTROL_INFO, controlInfo),
+            controller.getFavoritesForComponent(TEST_COMPONENT).flatMap { it.controls }
+        )
 
         controller.replaceFavoritesForStructure(
-            StructureInfo(
-                TEST_COMPONENT,
-                "Home",
-                listOf(controlInfo, TEST_CONTROL_INFO)
-        ))
+            StructureInfo(TEST_COMPONENT, "Home", listOf(controlInfo, TEST_CONTROL_INFO))
+        )
         delayableExecutor.runAllReady()
 
-        assertEquals(listOf(controlInfo, TEST_CONTROL_INFO),
-            controller.getFavoritesForComponent(TEST_COMPONENT).flatMap { it.controls })
+        assertEquals(
+            listOf(controlInfo, TEST_CONTROL_INFO),
+            controller.getFavoritesForComponent(TEST_COMPONENT).flatMap { it.controls }
+        )
     }
 
     @Test
@@ -621,14 +650,17 @@ class ControlsControllerImplTest : SysuiTestCase() {
         delayableExecutor.runAllReady()
 
         assertEquals(1, controller.countFavoritesForComponent(TEST_COMPONENT))
-        assertEquals(listOf(TEST_STRUCTURE_INFO),
-            controller.getFavoritesForComponent(TEST_COMPONENT))
+        assertEquals(
+            listOf(TEST_STRUCTURE_INFO),
+            controller.getFavoritesForComponent(TEST_COMPONENT)
+        )
     }
 
     @Test
     fun testReplaceFavoritesForStructure_doNotStoreEmptyStructure() {
         controller.replaceFavoritesForStructure(
-            StructureInfo(TEST_COMPONENT, "Home", emptyList<ControlInfo>()))
+            StructureInfo(TEST_COMPONENT, "Home", emptyList<ControlInfo>())
+        )
         delayableExecutor.runAllReady()
 
         assertEquals(0, controller.countFavoritesForComponent(TEST_COMPONENT))
@@ -642,8 +674,10 @@ class ControlsControllerImplTest : SysuiTestCase() {
         delayableExecutor.runAllReady()
 
         assertEquals(1, controller.countFavoritesForComponent(TEST_COMPONENT))
-        assertEquals(listOf(TEST_CONTROL_INFO),
-            controller.getFavoritesForComponent(TEST_COMPONENT).flatMap { it.controls })
+        assertEquals(
+            listOf(TEST_CONTROL_INFO),
+            controller.getFavoritesForComponent(TEST_COMPONENT).flatMap { it.controls }
+        )
     }
 
     @Test
@@ -654,22 +688,18 @@ class ControlsControllerImplTest : SysuiTestCase() {
         val newComponent = ComponentName("test.pkg", "test.class.3")
 
         controller.replaceFavoritesForStructure(
-            StructureInfo(
-                newComponent,
-                "Home",
-                listOf(controlInfo)
-        ))
+            StructureInfo(newComponent, "Home", listOf(controlInfo))
+        )
         controller.replaceFavoritesForStructure(
-            StructureInfo(
-                newComponent,
-                "Home",
-                listOf(TEST_CONTROL_INFO)
-        ))
+            StructureInfo(newComponent, "Home", listOf(TEST_CONTROL_INFO))
+        )
         delayableExecutor.runAllReady()
 
         assertEquals(1, controller.countFavoritesForComponent(newComponent))
-        assertEquals(listOf(TEST_CONTROL_INFO), controller
-            .getFavoritesForComponent(newComponent).flatMap { it.controls })
+        assertEquals(
+            listOf(TEST_CONTROL_INFO),
+            controller.getFavoritesForComponent(newComponent).flatMap { it.controls }
+        )
     }
 
     @Test
@@ -682,8 +712,10 @@ class ControlsControllerImplTest : SysuiTestCase() {
         delayableExecutor.runAllReady()
 
         assertEquals(2, controller.countFavoritesForComponent(TEST_COMPONENT))
-        assertEquals(listOrder1, controller.getFavoritesForComponent(TEST_COMPONENT)
-            .flatMap { it.controls })
+        assertEquals(
+            listOrder1,
+            controller.getFavoritesForComponent(TEST_COMPONENT).flatMap { it.controls }
+        )
 
         val listOrder2 = listOf(controlInfo, TEST_CONTROL_INFO)
         val structure2 = StructureInfo(TEST_COMPONENT, "Home", listOrder2)
@@ -692,8 +724,10 @@ class ControlsControllerImplTest : SysuiTestCase() {
         delayableExecutor.runAllReady()
 
         assertEquals(2, controller.countFavoritesForComponent(TEST_COMPONENT))
-        assertEquals(listOrder2, controller.getFavoritesForComponent(TEST_COMPONENT)
-            .flatMap { it.controls })
+        assertEquals(
+            listOrder2,
+            controller.getFavoritesForComponent(TEST_COMPONENT).flatMap { it.controls }
+        )
     }
 
     @Test
@@ -744,8 +778,8 @@ class ControlsControllerImplTest : SysuiTestCase() {
 
     @Test
     fun testExistingPackage_removedFromCache() {
-        `when`(auxiliaryPersistenceWrapper.favorites).thenReturn(
-            listOf(TEST_STRUCTURE_INFO, TEST_STRUCTURE_INFO_2))
+        `when`(auxiliaryPersistenceWrapper.favorites)
+            .thenReturn(listOf(TEST_STRUCTURE_INFO, TEST_STRUCTURE_INFO_2))
 
         controller.replaceFavoritesForStructure(TEST_STRUCTURE_INFO)
         delayableExecutor.runAllReady()
@@ -762,8 +796,8 @@ class ControlsControllerImplTest : SysuiTestCase() {
 
     @Test
     fun testAddedPackage_requestedFromCache() {
-        `when`(auxiliaryPersistenceWrapper.favorites).thenReturn(
-            listOf(TEST_STRUCTURE_INFO, TEST_STRUCTURE_INFO_2))
+        `when`(auxiliaryPersistenceWrapper.favorites)
+            .thenReturn(listOf(TEST_STRUCTURE_INFO, TEST_STRUCTURE_INFO_2))
 
         val serviceInfo = mock(ServiceInfo::class.java)
         `when`(serviceInfo.componentName).thenReturn(TEST_COMPONENT)
@@ -774,7 +808,7 @@ class ControlsControllerImplTest : SysuiTestCase() {
 
         verify(auxiliaryPersistenceWrapper).getCachedFavoritesAndRemoveFor(TEST_COMPONENT)
         verify(auxiliaryPersistenceWrapper, never())
-                .getCachedFavoritesAndRemoveFor(TEST_COMPONENT_2)
+            .getCachedFavoritesAndRemoveFor(TEST_COMPONENT_2)
     }
 
     @Test
@@ -783,32 +817,55 @@ class ControlsControllerImplTest : SysuiTestCase() {
 
         val controls1 = mutableListOf<Control>()
         for (i in 1..10) {
-            controls1.add(statelessBuilderFromInfo(ControlInfo("id1:$i", TEST_CONTROL_TITLE,
-                TEST_CONTROL_SUBTITLE, TEST_DEVICE_TYPE), "testStructure").build())
+            controls1.add(
+                statelessBuilderFromInfo(
+                        ControlInfo(
+                            "id1:$i",
+                            TEST_CONTROL_TITLE,
+                            TEST_CONTROL_SUBTITLE,
+                            TEST_DEVICE_TYPE
+                        ),
+                        "testStructure"
+                    )
+                    .build()
+            )
         }
         val controls2 = mutableListOf<Control>()
         for (i in 1..3) {
-            controls2.add(statelessBuilderFromInfo(ControlInfo("id2:$i", TEST_CONTROL_TITLE,
-                TEST_CONTROL_SUBTITLE, TEST_DEVICE_TYPE), "testStructure2").build())
+            controls2.add(
+                statelessBuilderFromInfo(
+                        ControlInfo(
+                            "id2:$i",
+                            TEST_CONTROL_TITLE,
+                            TEST_CONTROL_SUBTITLE,
+                            TEST_DEVICE_TYPE
+                        ),
+                        "testStructure2"
+                    )
+                    .build()
+            )
         }
-        controller.seedFavoritesForComponents(listOf(TEST_COMPONENT, TEST_COMPONENT_2), Consumer {
-            resp -> responses.add(resp)
-        })
+        controller.seedFavoritesForComponents(
+            listOf(TEST_COMPONENT, TEST_COMPONENT_2),
+            Consumer { resp -> responses.add(resp) }
+        )
 
-        verify(bindingController).bindAndLoadSuggested(eq(TEST_COMPONENT),
-                capture(controlLoadCallbackCaptor))
+        verify(bindingController)
+            .bindAndLoadSuggested(eq(TEST_COMPONENT), capture(controlLoadCallbackCaptor))
         controlLoadCallbackCaptor.value.accept(controls1)
         delayableExecutor.runAllReady()
 
-        verify(bindingController).bindAndLoadSuggested(eq(TEST_COMPONENT_2),
-                capture(controlLoadCallbackCaptor2))
+        verify(bindingController)
+            .bindAndLoadSuggested(eq(TEST_COMPONENT_2), capture(controlLoadCallbackCaptor2))
         controlLoadCallbackCaptor2.value.accept(controls2)
         delayableExecutor.runAllReady()
 
         // COMPONENT 1
         val structureInfo = controller.getFavoritesForComponent(TEST_COMPONENT)[0]
-        assertEquals(structureInfo.controls.size,
-            ControlsControllerImpl.SUGGESTED_CONTROLS_PER_STRUCTURE)
+        assertEquals(
+            structureInfo.controls.size,
+            ControlsControllerImpl.SUGGESTED_CONTROLS_PER_STRUCTURE
+        )
 
         var i = 1
         structureInfo.controls.forEach {
@@ -833,12 +890,13 @@ class ControlsControllerImplTest : SysuiTestCase() {
     fun testSeedFavoritesForComponents_error() {
         var response: SeedResponse? = null
 
-        controller.seedFavoritesForComponents(listOf(TEST_COMPONENT), Consumer { resp ->
-            response = resp
-        })
+        controller.seedFavoritesForComponents(
+            listOf(TEST_COMPONENT),
+            Consumer { resp -> response = resp }
+        )
 
-        verify(bindingController).bindAndLoadSuggested(eq(TEST_COMPONENT),
-                capture(controlLoadCallbackCaptor))
+        verify(bindingController)
+            .bindAndLoadSuggested(eq(TEST_COMPONENT), capture(controlLoadCallbackCaptor))
 
         controlLoadCallbackCaptor.value.error("Error loading")
 
@@ -852,25 +910,26 @@ class ControlsControllerImplTest : SysuiTestCase() {
     fun testSeedFavoritesForComponents_inProgressCallback() {
         var response: SeedResponse? = null
         var seeded = false
-        val control = statelessBuilderFromInfo(TEST_CONTROL_INFO, TEST_STRUCTURE_INFO.structure)
-            .build()
+        val control =
+            statelessBuilderFromInfo(TEST_CONTROL_INFO, TEST_STRUCTURE_INFO.structure).build()
 
-        controller.seedFavoritesForComponents(listOf(TEST_COMPONENT), Consumer { resp ->
-            response = resp
-        })
+        controller.seedFavoritesForComponents(
+            listOf(TEST_COMPONENT),
+            Consumer { resp -> response = resp }
+        )
 
-        verify(bindingController).bindAndLoadSuggested(eq(TEST_COMPONENT),
-                capture(controlLoadCallbackCaptor))
+        verify(bindingController)
+            .bindAndLoadSuggested(eq(TEST_COMPONENT), capture(controlLoadCallbackCaptor))
 
-        controller.addSeedingFavoritesCallback(Consumer { accepted ->
-            seeded = accepted
-        })
+        controller.addSeedingFavoritesCallback(Consumer { accepted -> seeded = accepted })
         controlLoadCallbackCaptor.value.accept(listOf(control))
 
         delayableExecutor.runAllReady()
 
-        assertEquals(listOf(TEST_STRUCTURE_INFO),
-            controller.getFavoritesForComponent(TEST_COMPONENT))
+        assertEquals(
+            listOf(TEST_STRUCTURE_INFO),
+            controller.getFavoritesForComponent(TEST_COMPONENT)
+        )
         assertEquals(SeedResponse(TEST_COMPONENT.packageName, true), response)
         assertTrue(seeded)
     }
@@ -915,13 +974,18 @@ class ControlsControllerImplTest : SysuiTestCase() {
     fun testGetFavoritesForStructure() {
         controller.replaceFavoritesForStructure(TEST_STRUCTURE_INFO)
         controller.replaceFavoritesForStructure(
-                TEST_STRUCTURE_INFO_2.copy(componentName = TEST_COMPONENT))
+            TEST_STRUCTURE_INFO_2.copy(componentName = TEST_COMPONENT)
+        )
         delayableExecutor.runAllReady()
 
-        assertEquals(TEST_STRUCTURE_INFO.controls,
-                controller.getFavoritesForStructure(TEST_COMPONENT, TEST_STRUCTURE))
-        assertEquals(TEST_STRUCTURE_INFO_2.controls,
-                controller.getFavoritesForStructure(TEST_COMPONENT, TEST_STRUCTURE_2))
+        assertEquals(
+            TEST_STRUCTURE_INFO.controls,
+            controller.getFavoritesForStructure(TEST_COMPONENT, TEST_STRUCTURE)
+        )
+        assertEquals(
+            TEST_STRUCTURE_INFO_2.controls,
+            controller.getFavoritesForStructure(TEST_COMPONENT, TEST_STRUCTURE_2)
+        )
     }
 
     @Test
@@ -958,21 +1022,21 @@ class ControlsControllerImplTest : SysuiTestCase() {
     fun testRemoveFavoriteRemovesFavorite() {
         val componentName = ComponentName(context, "test.Cls")
         controller.addFavorite(
-                componentName,
-                "test structure",
-                ControlInfo(
-                        controlId = "testId",
-                        controlTitle = "Test Control",
-                        controlSubtitle = "test control subtitle",
-                        deviceType = DeviceTypes.TYPE_LIGHT,
-                ),
+            componentName,
+            "test structure",
+            ControlInfo(
+                controlId = "testId",
+                controlTitle = "Test Control",
+                controlSubtitle = "test control subtitle",
+                deviceType = DeviceTypes.TYPE_LIGHT,
+            ),
         )
 
         controller.removeFavorites(componentName)
         delayableExecutor.runAllReady()
 
         verify(authorizedPanelsRepository)
-                .removeAuthorizedPanels(eq(setOf(componentName.packageName)))
+            .removeAuthorizedPanels(eq(setOf(componentName.packageName)))
         assertThat(controller.getFavorites()).isEmpty()
     }
 }

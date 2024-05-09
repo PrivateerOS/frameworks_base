@@ -23,8 +23,8 @@ import android.view.DisplayCutout
 import android.view.Surface
 import android.view.View
 import androidx.test.filters.SmallTest
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
+import com.android.systemui.res.R
 import org.junit.Assert
 import org.junit.Before
 import org.junit.Test
@@ -52,30 +52,33 @@ class OverlayWindowTest : SysuiTestCase() {
 
     @Before
     fun setUp() {
-        decorProvider1 = spy(
-            PrivacyDotCornerDecorProviderImpl(
-                viewId = TEST_DECOR_VIEW_ID_1,
-                alignedBound1 = DisplayCutout.BOUNDS_POSITION_TOP,
-                alignedBound2 = DisplayCutout.BOUNDS_POSITION_LEFT,
-                layoutId = R.layout.privacy_dot_top_left
+        decorProvider1 =
+            spy(
+                PrivacyDotCornerDecorProviderImpl(
+                    viewId = TEST_DECOR_VIEW_ID_1,
+                    alignedBound1 = DisplayCutout.BOUNDS_POSITION_TOP,
+                    alignedBound2 = DisplayCutout.BOUNDS_POSITION_LEFT,
+                    layoutId = R.layout.privacy_dot_top_left
+                )
             )
-        )
-        decorProvider2 = spy(
-            PrivacyDotCornerDecorProviderImpl(
-                viewId = TEST_DECOR_VIEW_ID_2,
-                alignedBound1 = DisplayCutout.BOUNDS_POSITION_BOTTOM,
-                alignedBound2 = DisplayCutout.BOUNDS_POSITION_LEFT,
-                layoutId = R.layout.privacy_dot_bottom_left
+        decorProvider2 =
+            spy(
+                PrivacyDotCornerDecorProviderImpl(
+                    viewId = TEST_DECOR_VIEW_ID_2,
+                    alignedBound1 = DisplayCutout.BOUNDS_POSITION_BOTTOM,
+                    alignedBound2 = DisplayCutout.BOUNDS_POSITION_LEFT,
+                    layoutId = R.layout.privacy_dot_bottom_left
+                )
             )
-        )
-        decorProvider3 = spy(
-            PrivacyDotCornerDecorProviderImpl(
-                viewId = TEST_DECOR_VIEW_ID_3,
-                alignedBound1 = DisplayCutout.BOUNDS_POSITION_BOTTOM,
-                alignedBound2 = DisplayCutout.BOUNDS_POSITION_RIGHT,
-                layoutId = R.layout.privacy_dot_bottom_right
+        decorProvider3 =
+            spy(
+                PrivacyDotCornerDecorProviderImpl(
+                    viewId = TEST_DECOR_VIEW_ID_3,
+                    alignedBound1 = DisplayCutout.BOUNDS_POSITION_BOTTOM,
+                    alignedBound2 = DisplayCutout.BOUNDS_POSITION_RIGHT,
+                    layoutId = R.layout.privacy_dot_bottom_right
+                )
             )
-        )
         overlay = OverlayWindow(mContext)
     }
 
@@ -85,12 +88,10 @@ class OverlayWindowTest : SysuiTestCase() {
         overlay.addDecorProvider(decorProvider1, rotation, Color.BLACK)
         overlay.addDecorProvider(decorProvider2, rotation, Color.YELLOW)
 
-        verify(decorProvider1, times(1)).inflateView(
-                mContext, overlay.rootView, rotation, Color.BLACK
-        )
-        verify(decorProvider2, times(1)).inflateView(
-                mContext, overlay.rootView, rotation, Color.YELLOW
-        )
+        verify(decorProvider1, times(1))
+            .inflateView(mContext, overlay.rootView, rotation, Color.BLACK)
+        verify(decorProvider2, times(1))
+            .inflateView(mContext, overlay.rootView, rotation, Color.YELLOW)
 
         val view1FoundFromRootView = overlay.rootView.findViewById<View>(TEST_DECOR_VIEW_ID_1)
         Assert.assertNotNull(view1FoundFromRootView)
@@ -122,12 +123,22 @@ class OverlayWindowTest : SysuiTestCase() {
             tintColor = Color.BLACK,
             displayUniqueId = null
         )
-        verify(decorProvider1, times(1)).onReloadResAndMeasure(
-                overlay.getView(TEST_DECOR_VIEW_ID_1)!!, 1, Surface.ROTATION_90, Color.BLACK, null
-        )
-        verify(decorProvider2, times(1)).onReloadResAndMeasure(
-                overlay.getView(TEST_DECOR_VIEW_ID_2)!!, 1, Surface.ROTATION_90, Color.BLACK, null
-        )
+        verify(decorProvider1, times(1))
+            .onReloadResAndMeasure(
+                overlay.getView(TEST_DECOR_VIEW_ID_1)!!,
+                1,
+                Surface.ROTATION_90,
+                Color.BLACK,
+                null
+            )
+        verify(decorProvider2, times(1))
+            .onReloadResAndMeasure(
+                overlay.getView(TEST_DECOR_VIEW_ID_2)!!,
+                1,
+                Surface.ROTATION_90,
+                Color.BLACK,
+                null
+            )
     }
 
     @Test
@@ -142,12 +153,22 @@ class OverlayWindowTest : SysuiTestCase() {
             tintColor = Color.BLACK,
             displayUniqueId = null
         )
-        verify(decorProvider1, never()).onReloadResAndMeasure(
-                overlay.getView(TEST_DECOR_VIEW_ID_1)!!, 1, Surface.ROTATION_90, Color.BLACK, null
-        )
-        verify(decorProvider2, times(1)).onReloadResAndMeasure(
-                overlay.getView(TEST_DECOR_VIEW_ID_2)!!, 1, Surface.ROTATION_90, Color.BLACK, null
-        )
+        verify(decorProvider1, never())
+            .onReloadResAndMeasure(
+                overlay.getView(TEST_DECOR_VIEW_ID_1)!!,
+                1,
+                Surface.ROTATION_90,
+                Color.BLACK,
+                null
+            )
+        verify(decorProvider2, times(1))
+            .onReloadResAndMeasure(
+                overlay.getView(TEST_DECOR_VIEW_ID_2)!!,
+                1,
+                Surface.ROTATION_90,
+                Color.BLACK,
+                null
+            )
     }
 
     @Test

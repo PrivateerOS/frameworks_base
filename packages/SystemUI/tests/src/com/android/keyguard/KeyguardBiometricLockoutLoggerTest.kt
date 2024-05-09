@@ -35,27 +35,20 @@ import org.mockito.Captor
 import org.mockito.Mock
 import org.mockito.Mockito.verify
 import org.mockito.Mockito.verifyNoMoreInteractions
-import org.mockito.MockitoAnnotations
 import org.mockito.Mockito.`when` as whenever
+import org.mockito.MockitoAnnotations
 
 @RunWith(AndroidTestingRunner::class)
 @SmallTest
 class KeyguardBiometricLockoutLoggerTest : SysuiTestCase() {
-    @Mock
-    lateinit var uiEventLogger: UiEventLogger
-    @Mock
-    lateinit var keyguardUpdateMonitor: KeyguardUpdateMonitor
-    @Mock
-    lateinit var strongAuthTracker: KeyguardUpdateMonitor.StrongAuthTracker
-    @Mock
-    lateinit var sessionTracker: SessionTracker
-    @Mock
-    lateinit var sessionId: InstanceId
-    @Mock
-    lateinit var mSelectedUserInteractor: SelectedUserInteractor
+    @Mock lateinit var uiEventLogger: UiEventLogger
+    @Mock lateinit var keyguardUpdateMonitor: KeyguardUpdateMonitor
+    @Mock lateinit var strongAuthTracker: KeyguardUpdateMonitor.StrongAuthTracker
+    @Mock lateinit var sessionTracker: SessionTracker
+    @Mock lateinit var sessionId: InstanceId
+    @Mock lateinit var mSelectedUserInteractor: SelectedUserInteractor
 
-    @Captor
-    lateinit var updateMonitorCallbackCaptor: ArgumentCaptor<KeyguardUpdateMonitorCallback>
+    @Captor lateinit var updateMonitorCallbackCaptor: ArgumentCaptor<KeyguardUpdateMonitorCallback>
     lateinit var updateMonitorCallback: KeyguardUpdateMonitorCallback
 
     lateinit var keyguardBiometricLockoutLogger: KeyguardBiometricLockoutLogger
@@ -65,25 +58,30 @@ class KeyguardBiometricLockoutLoggerTest : SysuiTestCase() {
         MockitoAnnotations.initMocks(this)
         whenever(keyguardUpdateMonitor.strongAuthTracker).thenReturn(strongAuthTracker)
         whenever(sessionTracker.getSessionId(anyInt())).thenReturn(sessionId)
-        keyguardBiometricLockoutLogger = KeyguardBiometricLockoutLogger(
+        keyguardBiometricLockoutLogger =
+            KeyguardBiometricLockoutLogger(
                 uiEventLogger,
                 keyguardUpdateMonitor,
                 sessionTracker,
-                mSelectedUserInteractor)
+                mSelectedUserInteractor
+            )
     }
 
     @Test
     fun test_logsOnStart() {
         // GIVEN is encrypted / lockdown before start
-        whenever(keyguardUpdateMonitor.isEncryptedOrLockdown(anyInt()))
-                .thenReturn(true)
+        whenever(keyguardUpdateMonitor.isEncryptedOrLockdown(anyInt())).thenReturn(true)
 
         // WHEN start
         keyguardBiometricLockoutLogger.start()
 
         // THEN encrypted / lockdown state is logged
-        verify(uiEventLogger).log(KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
-                .PRIMARY_AUTH_REQUIRED_ENCRYPTED_OR_LOCKDOWN, sessionId)
+        verify(uiEventLogger)
+            .log(
+                KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
+                    .PRIMARY_AUTH_REQUIRED_ENCRYPTED_OR_LOCKDOWN,
+                sessionId
+            )
     }
 
     @Test
@@ -93,14 +91,18 @@ class KeyguardBiometricLockoutLoggerTest : SysuiTestCase() {
 
         // GIVEN primary auth required b/c timeout
         whenever(strongAuthTracker.getStrongAuthForUser(anyInt()))
-                .thenReturn(STRONG_AUTH_REQUIRED_AFTER_TIMEOUT)
+            .thenReturn(STRONG_AUTH_REQUIRED_AFTER_TIMEOUT)
 
         // WHEN primary auth requirement changes
         updateMonitorCallback.onStrongAuthStateChanged(0)
 
         // THEN primary auth required state is logged
-        verify(uiEventLogger).log(KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
-                .PRIMARY_AUTH_REQUIRED_TIMEOUT, sessionId)
+        verify(uiEventLogger)
+            .log(
+                KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
+                    .PRIMARY_AUTH_REQUIRED_TIMEOUT,
+                sessionId
+            )
     }
 
     @Test
@@ -110,14 +112,18 @@ class KeyguardBiometricLockoutLoggerTest : SysuiTestCase() {
 
         // GIVEN primary auth required b/c unattended update
         whenever(strongAuthTracker.getStrongAuthForUser(anyInt()))
-                .thenReturn(STRONG_AUTH_REQUIRED_FOR_UNATTENDED_UPDATE)
+            .thenReturn(STRONG_AUTH_REQUIRED_FOR_UNATTENDED_UPDATE)
 
         // WHEN primary auth requirement changes
         updateMonitorCallback.onStrongAuthStateChanged(0)
 
         // THEN primary auth required state is logged
-        verify(uiEventLogger).log(KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
-                .PRIMARY_AUTH_REQUIRED_UNATTENDED_UPDATE, sessionId)
+        verify(uiEventLogger)
+            .log(
+                KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
+                    .PRIMARY_AUTH_REQUIRED_UNATTENDED_UPDATE,
+                sessionId
+            )
     }
 
     @Test
@@ -127,17 +133,26 @@ class KeyguardBiometricLockoutLoggerTest : SysuiTestCase() {
 
         // GIVEN primary auth required b/c timeout
         whenever(strongAuthTracker.getStrongAuthForUser(anyInt()))
-                .thenReturn(STRONG_AUTH_REQUIRED_AFTER_TIMEOUT
-                        or STRONG_AUTH_REQUIRED_FOR_UNATTENDED_UPDATE)
+            .thenReturn(
+                STRONG_AUTH_REQUIRED_AFTER_TIMEOUT or STRONG_AUTH_REQUIRED_FOR_UNATTENDED_UPDATE
+            )
 
         // WHEN primary auth requirement changes
         updateMonitorCallback.onStrongAuthStateChanged(0)
 
         // THEN primary auth required state is logged with all the reasons
-        verify(uiEventLogger).log(KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
-                .PRIMARY_AUTH_REQUIRED_TIMEOUT, sessionId)
-        verify(uiEventLogger).log(KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
-                .PRIMARY_AUTH_REQUIRED_UNATTENDED_UPDATE, sessionId)
+        verify(uiEventLogger)
+            .log(
+                KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
+                    .PRIMARY_AUTH_REQUIRED_TIMEOUT,
+                sessionId
+            )
+        verify(uiEventLogger)
+            .log(
+                KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
+                    .PRIMARY_AUTH_REQUIRED_UNATTENDED_UPDATE,
+                sessionId
+            )
 
         // WHEN onStrongAuthStateChanged is called again
         updateMonitorCallback.onStrongAuthStateChanged(0)
@@ -158,16 +173,24 @@ class KeyguardBiometricLockoutLoggerTest : SysuiTestCase() {
         updateMonitorCallback.onLockedOutStateChanged(BiometricSourceType.FACE)
 
         // THEN primary auth required state is logged
-        verify(uiEventLogger).log(KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
-                .PRIMARY_AUTH_REQUIRED_FACE_LOCKED_OUT, sessionId)
+        verify(uiEventLogger)
+            .log(
+                KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
+                    .PRIMARY_AUTH_REQUIRED_FACE_LOCKED_OUT,
+                sessionId
+            )
 
         // WHEN face lockout is reset
         whenever(keyguardUpdateMonitor.isFaceLockedOut).thenReturn(false)
         updateMonitorCallback.onLockedOutStateChanged(BiometricSourceType.FACE)
 
         // THEN primary auth required state is logged
-        verify(uiEventLogger).log(KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
-                .PRIMARY_AUTH_REQUIRED_FACE_LOCKED_OUT_RESET, sessionId)
+        verify(uiEventLogger)
+            .log(
+                KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
+                    .PRIMARY_AUTH_REQUIRED_FACE_LOCKED_OUT_RESET,
+                sessionId
+            )
     }
 
     @Test
@@ -182,16 +205,24 @@ class KeyguardBiometricLockoutLoggerTest : SysuiTestCase() {
         updateMonitorCallback.onLockedOutStateChanged(BiometricSourceType.FINGERPRINT)
 
         // THEN primary auth required state is logged
-        verify(uiEventLogger).log(KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
-                .PRIMARY_AUTH_REQUIRED_FINGERPRINT_LOCKED_OUT, sessionId)
+        verify(uiEventLogger)
+            .log(
+                KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
+                    .PRIMARY_AUTH_REQUIRED_FINGERPRINT_LOCKED_OUT,
+                sessionId
+            )
 
         // WHEN fingerprint lockout is reset
         whenever(keyguardUpdateMonitor.isFingerprintLockedOut).thenReturn(false)
         updateMonitorCallback.onLockedOutStateChanged(BiometricSourceType.FINGERPRINT)
 
         // THEN primary auth required state is logged
-        verify(uiEventLogger).log(KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
-                .PRIMARY_AUTH_REQUIRED_FINGERPRINT_LOCKED_OUT_RESET, sessionId)
+        verify(uiEventLogger)
+            .log(
+                KeyguardBiometricLockoutLogger.PrimaryAuthRequiredEvent
+                    .PRIMARY_AUTH_REQUIRED_FINGERPRINT_LOCKED_OUT_RESET,
+                sessionId
+            )
     }
 
     fun captureUpdateMonitorCallback() {

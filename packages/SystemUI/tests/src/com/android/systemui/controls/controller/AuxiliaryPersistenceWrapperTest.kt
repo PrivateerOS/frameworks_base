@@ -20,6 +20,7 @@ import android.content.ComponentName
 import android.testing.AndroidTestingRunner
 import androidx.test.filters.SmallTest
 import com.android.systemui.SysuiTestCase
+import java.io.File
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Before
@@ -28,13 +29,12 @@ import org.junit.runner.RunWith
 import org.mockito.ArgumentMatchers
 import org.mockito.Mock
 import org.mockito.Mockito
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.inOrder
 import org.mockito.Mockito.mock
 import org.mockito.Mockito.never
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
-import java.io.File
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
@@ -47,14 +47,10 @@ class AuxiliaryPersistenceWrapperTest : SysuiTestCase() {
             ComponentName.unflattenFromString("test_pkg/.test_other")!!
     }
 
-    @Mock
-    private lateinit var persistenceWrapper: ControlsFavoritePersistenceWrapper
-    @Mock
-    private lateinit var structure1: StructureInfo
-    @Mock
-    private lateinit var structure2: StructureInfo
-    @Mock
-    private lateinit var structure3: StructureInfo
+    @Mock private lateinit var persistenceWrapper: ControlsFavoritePersistenceWrapper
+    @Mock private lateinit var structure1: StructureInfo
+    @Mock private lateinit var structure2: StructureInfo
+    @Mock private lateinit var structure3: StructureInfo
 
     private lateinit var auxiliaryFileWrapper: AuxiliaryPersistenceWrapper
 
@@ -67,8 +63,8 @@ class AuxiliaryPersistenceWrapperTest : SysuiTestCase() {
         `when`(structure3.componentName).thenReturn(TEST_COMPONENT)
 
         `when`(persistenceWrapper.fileExists).thenReturn(true)
-        `when`(persistenceWrapper.readFavorites()).thenReturn(
-            listOf(structure1, structure2, structure3))
+        `when`(persistenceWrapper.readFavorites())
+            .thenReturn(listOf(structure1, structure2, structure3))
 
         auxiliaryFileWrapper = AuxiliaryPersistenceWrapper(persistenceWrapper)
     }
@@ -112,8 +108,9 @@ class AuxiliaryPersistenceWrapperTest : SysuiTestCase() {
     fun testChangeFile() {
         auxiliaryFileWrapper.changeFile(mock(File::class.java))
         val inOrder = inOrder(persistenceWrapper)
-        inOrder.verify(persistenceWrapper).changeFileAndBackupManager(
-                any(), ArgumentMatchers.isNull())
+        inOrder
+            .verify(persistenceWrapper)
+            .changeFileAndBackupManager(any(), ArgumentMatchers.isNull())
         inOrder.verify(persistenceWrapper).readFavorites()
     }
 
@@ -121,10 +118,14 @@ class AuxiliaryPersistenceWrapperTest : SysuiTestCase() {
     fun testFileRemoved() {
         `when`(persistenceWrapper.fileExists).thenReturn(false)
 
-        assertEquals(emptyList<StructureInfo>(),
-            auxiliaryFileWrapper.getCachedFavoritesAndRemoveFor(TEST_COMPONENT))
-        assertEquals(emptyList<StructureInfo>(),
-            auxiliaryFileWrapper.getCachedFavoritesAndRemoveFor(TEST_COMPONENT_OTHER))
+        assertEquals(
+            emptyList<StructureInfo>(),
+            auxiliaryFileWrapper.getCachedFavoritesAndRemoveFor(TEST_COMPONENT)
+        )
+        assertEquals(
+            emptyList<StructureInfo>(),
+            auxiliaryFileWrapper.getCachedFavoritesAndRemoveFor(TEST_COMPONENT_OTHER)
+        )
 
         verify(persistenceWrapper, never()).storeFavorites(ArgumentMatchers.anyList())
     }

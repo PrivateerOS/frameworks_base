@@ -39,7 +39,6 @@ import org.mockito.ArgumentMatchers.anyList
 import org.mockito.Captor
 import org.mockito.Mock
 import org.mockito.Mockito
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.atLeastOnce
 import org.mockito.Mockito.doReturn
 import org.mockito.Mockito.mock
@@ -47,6 +46,7 @@ import org.mockito.Mockito.never
 import org.mockito.Mockito.reset
 import org.mockito.Mockito.verify
 import org.mockito.Mockito.verifyNoMoreInteractions
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
 
 @RunWith(AndroidTestingRunner::class)
@@ -63,24 +63,15 @@ class PrivacyItemControllerTest : SysuiTestCase() {
         fun <T> any(): T = Mockito.any<T>()
     }
 
-    @Mock
-    private lateinit var callback: PrivacyItemController.Callback
-    @Mock
-    private lateinit var privacyConfig: PrivacyConfig
-    @Mock
-    private lateinit var privacyItemMonitor: PrivacyItemMonitor
-    @Mock
-    private lateinit var privacyItemMonitor2: PrivacyItemMonitor
-    @Mock
-    private lateinit var dumpManager: DumpManager
-    @Mock
-    private lateinit var logger: PrivacyLogger
-    @Captor
-    private lateinit var argCaptor: ArgumentCaptor<List<PrivacyItem>>
-    @Captor
-    private lateinit var argCaptorCallback: ArgumentCaptor<PrivacyItemMonitor.Callback>
-    @Captor
-    private lateinit var argCaptorConfigCallback: ArgumentCaptor<PrivacyConfig.Callback>
+    @Mock private lateinit var callback: PrivacyItemController.Callback
+    @Mock private lateinit var privacyConfig: PrivacyConfig
+    @Mock private lateinit var privacyItemMonitor: PrivacyItemMonitor
+    @Mock private lateinit var privacyItemMonitor2: PrivacyItemMonitor
+    @Mock private lateinit var dumpManager: DumpManager
+    @Mock private lateinit var logger: PrivacyLogger
+    @Captor private lateinit var argCaptor: ArgumentCaptor<List<PrivacyItem>>
+    @Captor private lateinit var argCaptorCallback: ArgumentCaptor<PrivacyItemMonitor.Callback>
+    @Captor private lateinit var argCaptorConfigCallback: ArgumentCaptor<PrivacyConfig.Callback>
 
     private lateinit var privacyItemController: PrivacyItemController
     private lateinit var executor: FakeExecutor
@@ -89,13 +80,14 @@ class PrivacyItemControllerTest : SysuiTestCase() {
 
     fun createPrivacyItemController(): PrivacyItemController {
         return PrivacyItemController(
-                executor,
-                executor,
-                privacyConfig,
-                setOf(privacyItemMonitor, privacyItemMonitor2),
-                logger,
-                fakeClock,
-                dumpManager)
+            executor,
+            executor,
+            privacyConfig,
+            setOf(privacyItemMonitor, privacyItemMonitor2),
+            logger,
+            fakeClock,
+            dumpManager
+        )
     }
 
     @Before
@@ -130,14 +122,16 @@ class PrivacyItemControllerTest : SysuiTestCase() {
 
     @Test
     fun testPrivacyItemsAggregated() {
-        val item1 = PrivacyItem(PrivacyType.TYPE_CAMERA,
-                PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 0)
-        val item2 = PrivacyItem(PrivacyType.TYPE_MICROPHONE,
-                PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 1)
-        doReturn(listOf(item1))
-                .`when`(privacyItemMonitor).getActivePrivacyItems()
-        doReturn(listOf(item2))
-                .`when`(privacyItemMonitor2).getActivePrivacyItems()
+        val item1 =
+            PrivacyItem(PrivacyType.TYPE_CAMERA, PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 0)
+        val item2 =
+            PrivacyItem(
+                PrivacyType.TYPE_MICROPHONE,
+                PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
+                1
+            )
+        doReturn(listOf(item1)).`when`(privacyItemMonitor).getActivePrivacyItems()
+        doReturn(listOf(item2)).`when`(privacyItemMonitor2).getActivePrivacyItems()
 
         privacyItemController.addCallback(callback)
         executor.runAllReady()
@@ -149,16 +143,33 @@ class PrivacyItemControllerTest : SysuiTestCase() {
 
     @Test
     fun testDistinctItems() {
-        doReturn(listOf(
-                PrivacyItem(PrivacyType.TYPE_CAMERA,
-                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 0),
-                PrivacyItem(PrivacyType.TYPE_CAMERA,
-                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 0)))
-                .`when`(privacyItemMonitor).getActivePrivacyItems()
-        doReturn(listOf(
-                PrivacyItem(PrivacyType.TYPE_CAMERA,
-                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 0)))
-                .`when`(privacyItemMonitor2).getActivePrivacyItems()
+        doReturn(
+                listOf(
+                    PrivacyItem(
+                        PrivacyType.TYPE_CAMERA,
+                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
+                        0
+                    ),
+                    PrivacyItem(
+                        PrivacyType.TYPE_CAMERA,
+                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
+                        0
+                    )
+                )
+            )
+            .`when`(privacyItemMonitor)
+            .getActivePrivacyItems()
+        doReturn(
+                listOf(
+                    PrivacyItem(
+                        PrivacyType.TYPE_CAMERA,
+                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
+                        0
+                    )
+                )
+            )
+            .`when`(privacyItemMonitor2)
+            .getActivePrivacyItems()
 
         privacyItemController.addCallback(callback)
         executor.runAllReady()
@@ -168,12 +179,22 @@ class PrivacyItemControllerTest : SysuiTestCase() {
 
     @Test
     fun testSimilarItemsDifferentTimeStamp() {
-        doReturn(listOf(
-                PrivacyItem(PrivacyType.TYPE_CAMERA,
-                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 0),
-                PrivacyItem(PrivacyType.TYPE_CAMERA,
-                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 1)))
-                .`when`(privacyItemMonitor).getActivePrivacyItems()
+        doReturn(
+                listOf(
+                    PrivacyItem(
+                        PrivacyType.TYPE_CAMERA,
+                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
+                        0
+                    ),
+                    PrivacyItem(
+                        PrivacyType.TYPE_CAMERA,
+                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
+                        1
+                    )
+                )
+            )
+            .`when`(privacyItemMonitor)
+            .getActivePrivacyItems()
 
         privacyItemController.addCallback(callback)
         executor.runAllReady()
@@ -234,8 +255,14 @@ class PrivacyItemControllerTest : SysuiTestCase() {
 
     @Test
     fun testListShouldBeCopy() {
-        val list = listOf(PrivacyItem(PrivacyType.TYPE_CAMERA,
-                PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 0))
+        val list =
+            listOf(
+                PrivacyItem(
+                    PrivacyType.TYPE_CAMERA,
+                    PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
+                    0
+                )
+            )
         privacyItemController.privacyList = list
         val privacyList = privacyItemController.privacyList
         assertEquals(list, privacyList)
@@ -244,11 +271,12 @@ class PrivacyItemControllerTest : SysuiTestCase() {
 
     @Test
     fun testLogListUpdated() {
-        val privacyItem = PrivacyItem(
+        val privacyItem =
+            PrivacyItem(
                 PrivacyType.TYPE_LOCATION,
                 PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
                 0
-        )
+            )
 
         doReturn(listOf(privacyItem)).`when`(privacyItemMonitor).getActivePrivacyItems()
 
@@ -268,10 +296,17 @@ class PrivacyItemControllerTest : SysuiTestCase() {
 
     @Test
     fun testPassageOfTimeDoesNotRemoveIndicators() {
-        doReturn(listOf(
-                PrivacyItem(PrivacyType.TYPE_CAMERA,
-                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 0)
-        )).`when`(privacyItemMonitor).getActivePrivacyItems()
+        doReturn(
+                listOf(
+                    PrivacyItem(
+                        PrivacyType.TYPE_CAMERA,
+                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
+                        0
+                    )
+                )
+            )
+            .`when`(privacyItemMonitor)
+            .getActivePrivacyItems()
 
         privacyItemController.addCallback(callback)
 
@@ -285,10 +320,17 @@ class PrivacyItemControllerTest : SysuiTestCase() {
     @Test
     fun testNotHeldAfterTimeIsOff() {
         // Start with some element at time 0
-        doReturn(listOf(
-                PrivacyItem(PrivacyType.TYPE_CAMERA,
-                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 0)
-        )).`when`(privacyItemMonitor).getActivePrivacyItems()
+        doReturn(
+                listOf(
+                    PrivacyItem(
+                        PrivacyType.TYPE_CAMERA,
+                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
+                        0
+                    )
+                )
+            )
+            .`when`(privacyItemMonitor)
+            .getActivePrivacyItems()
         privacyItemController.addCallback(callback)
         executor.runAllReady()
 
@@ -308,11 +350,17 @@ class PrivacyItemControllerTest : SysuiTestCase() {
     @Test
     fun testElementNotRemovedBeforeHoldTime() {
         // Start with some element at current time
-        doReturn(listOf(
-                PrivacyItem(PrivacyType.TYPE_CAMERA,
+        doReturn(
+                listOf(
+                    PrivacyItem(
+                        PrivacyType.TYPE_CAMERA,
                         PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
-                        fakeClock.elapsedRealtime())
-        )).`when`(privacyItemMonitor).getActivePrivacyItems()
+                        fakeClock.elapsedRealtime()
+                    )
+                )
+            )
+            .`when`(privacyItemMonitor)
+            .getActivePrivacyItems()
         privacyItemController.addCallback(callback)
         executor.runAllReady()
 
@@ -332,10 +380,17 @@ class PrivacyItemControllerTest : SysuiTestCase() {
     @Test
     fun testElementAutoRemovedAfterHoldTime() {
         // Start with some element at time 0
-        doReturn(listOf(
-                PrivacyItem(PrivacyType.TYPE_CAMERA,
-                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 0)
-        )).`when`(privacyItemMonitor).getActivePrivacyItems()
+        doReturn(
+                listOf(
+                    PrivacyItem(
+                        PrivacyType.TYPE_CAMERA,
+                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
+                        0
+                    )
+                )
+            )
+            .`when`(privacyItemMonitor)
+            .getActivePrivacyItems()
         privacyItemController.addCallback(callback)
         executor.runAllReady()
 
@@ -407,10 +462,18 @@ class PrivacyItemControllerTest : SysuiTestCase() {
 
     @Test
     fun testPausedElementsAreRemoved() {
-        doReturn(listOf(
-                PrivacyItem(PrivacyType.TYPE_MICROPHONE,
-                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID), 0, true)))
-                .`when`(privacyItemMonitor).getActivePrivacyItems()
+        doReturn(
+                listOf(
+                    PrivacyItem(
+                        PrivacyType.TYPE_MICROPHONE,
+                        PrivacyApplication(TEST_PACKAGE_NAME, TEST_UID),
+                        0,
+                        true
+                    )
+                )
+            )
+            .`when`(privacyItemMonitor)
+            .getActivePrivacyItems()
 
         privacyItemController.addCallback(callback)
         executor.runAllReady()

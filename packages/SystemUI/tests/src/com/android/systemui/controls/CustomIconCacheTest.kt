@@ -40,10 +40,8 @@ class CustomIconCacheTest : SysuiTestCase() {
         private const val CONTROL_ID_2 = "TEST_CONTROL_2"
     }
 
-    @Mock(stubOnly = true)
-    private lateinit var icon1: Icon
-    @Mock(stubOnly = true)
-    private lateinit var icon2: Icon
+    @Mock(stubOnly = true) private lateinit var icon1: Icon
+    @Mock(stubOnly = true) private lateinit var icon2: Icon
     private lateinit var customIconCache: CustomIconCache
 
     @Before

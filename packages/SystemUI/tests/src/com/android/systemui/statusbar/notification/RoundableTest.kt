@@ -190,11 +190,8 @@ class RoundableTest : SysuiTestCase() {
         assertEquals("bottomCornerRadius", bottom, roundable.bottomCornerRadius)
     }
 
-    class FakeRoundable(
-        targetView: View,
-        radius: Float = MAX_RADIUS,
-        featureFlags: FeatureFlags
-    ) : Roundable {
+    class FakeRoundable(targetView: View, radius: Float = MAX_RADIUS, featureFlags: FeatureFlags) :
+        Roundable {
         override val roundableState =
             RoundableState(
                 targetView = targetView,

@@ -65,9 +65,10 @@ class FlagManagerTest : SysuiTestCase() {
 
         // adding the first listener registers the observer
         mFlagManager.addListener(ReleasedFlag("1", "test"), listener1)
-        val observer = withArgCaptor<ContentObserver> {
-            verify(mFlagSettingsHelper).registerContentObserver(any(), any(), capture())
-        }
+        val observer =
+            withArgCaptor<ContentObserver> {
+                verify(mFlagSettingsHelper).registerContentObserver(any(), any(), capture())
+            }
         verifyNoMoreInteractions(mFlagSettingsHelper)
 
         // adding another listener does nothing
@@ -90,9 +91,10 @@ class FlagManagerTest : SysuiTestCase() {
         val clearCacheAction = mock<Consumer<String>>()
         mFlagManager.clearCacheAction = clearCacheAction
         mFlagManager.addListener(ReleasedFlag("1", "test"), listener)
-        val observer = withArgCaptor<ContentObserver> {
-            verify(mFlagSettingsHelper).registerContentObserver(any(), any(), capture())
-        }
+        val observer =
+            withArgCaptor<ContentObserver> {
+                verify(mFlagSettingsHelper).registerContentObserver(any(), any(), capture())
+            }
         observer.onChange(false, flagUri(1))
         verify(clearCacheAction).accept(eq("1"))
     }
@@ -103,20 +105,19 @@ class FlagManagerTest : SysuiTestCase() {
         val listener10 = mock<FlagListenable.Listener>()
         mFlagManager.addListener(ReleasedFlag("1", "test"), listener1)
         mFlagManager.addListener(ReleasedFlag("10", "test"), listener10)
-        val observer = withArgCaptor<ContentObserver> {
-            verify(mFlagSettingsHelper).registerContentObserver(any(), any(), capture())
-        }
+        val observer =
+            withArgCaptor<ContentObserver> {
+                verify(mFlagSettingsHelper).registerContentObserver(any(), any(), capture())
+            }
         observer.onChange(false, flagUri(1))
-        val flagEvent1 = withArgCaptor<FlagListenable.FlagEvent> {
-            verify(listener1).onFlagChanged(capture())
-        }
+        val flagEvent1 =
+            withArgCaptor<FlagListenable.FlagEvent> { verify(listener1).onFlagChanged(capture()) }
         assertThat(flagEvent1.flagName).isEqualTo("1")
         verifyNoMoreInteractions(listener1, listener10)
 
         observer.onChange(false, flagUri(10))
-        val flagEvent10 = withArgCaptor<FlagListenable.FlagEvent> {
-            verify(listener10).onFlagChanged(capture())
-        }
+        val flagEvent10 =
+            withArgCaptor<FlagListenable.FlagEvent> { verify(listener10).onFlagChanged(capture()) }
         assertThat(flagEvent10.flagName).isEqualTo("10")
         verifyNoMoreInteractions(listener1, listener10)
     }
@@ -131,16 +132,14 @@ class FlagManagerTest : SysuiTestCase() {
         mFlagManager.addListener(ReleasedFlag("10", "test"), listener10)
 
         mFlagManager.dispatchListenersAndMaybeRestart("1", null)
-        val flagEvent1 = withArgCaptor<FlagListenable.FlagEvent> {
-            verify(listener1).onFlagChanged(capture())
-        }
+        val flagEvent1 =
+            withArgCaptor<FlagListenable.FlagEvent> { verify(listener1).onFlagChanged(capture()) }
         assertThat(flagEvent1.flagName).isEqualTo("1")
         verifyNoMoreInteractions(listener1, listener10)
 
         mFlagManager.dispatchListenersAndMaybeRestart("10", null)
-        val flagEvent10 = withArgCaptor<FlagListenable.FlagEvent> {
-            verify(listener10).onFlagChanged(capture())
-        }
+        val flagEvent10 =
+            withArgCaptor<FlagListenable.FlagEvent> { verify(listener10).onFlagChanged(capture()) }
         assertThat(flagEvent10.flagName).isEqualTo("10")
         verifyNoMoreInteractions(listener1, listener10)
     }
@@ -152,16 +151,16 @@ class FlagManagerTest : SysuiTestCase() {
         mFlagManager.addListener(ReleasedFlag("10", "test"), listener)
 
         mFlagManager.dispatchListenersAndMaybeRestart("1", null)
-        val flagEvent1 = withArgCaptor<FlagListenable.FlagEvent> {
-            verify(listener).onFlagChanged(capture())
-        }
+        val flagEvent1 =
+            withArgCaptor<FlagListenable.FlagEvent> { verify(listener).onFlagChanged(capture()) }
         assertThat(flagEvent1.flagName).isEqualTo("1")
         verifyNoMoreInteractions(listener)
 
         mFlagManager.dispatchListenersAndMaybeRestart("10", null)
-        val flagEvent10 = withArgCaptor<FlagListenable.FlagEvent> {
-            verify(listener, times(2)).onFlagChanged(capture())
-        }
+        val flagEvent10 =
+            withArgCaptor<FlagListenable.FlagEvent> {
+                verify(listener, times(2)).onFlagChanged(capture())
+            }
         assertThat(flagEvent10.flagName).isEqualTo("10")
         verifyNoMoreInteractions(listener)
     }
@@ -177,9 +176,7 @@ class FlagManagerTest : SysuiTestCase() {
     @Test
     fun testListenerCanSuppressRestart() {
         val restartAction = mock<Consumer<Boolean>>()
-        mFlagManager.addListener(ReleasedFlag("1", "test")) { event ->
-            event.requestNoRestart()
-        }
+        mFlagManager.addListener(ReleasedFlag("1", "test")) { event -> event.requestNoRestart() }
         mFlagManager.dispatchListenersAndMaybeRestart("1", restartAction)
         verify(restartAction).accept(eq(true))
         verifyNoMoreInteractions(restartAction)
@@ -188,9 +185,7 @@ class FlagManagerTest : SysuiTestCase() {
     @Test
     fun testListenerOnlySuppressesRestartForOwnFlag() {
         val restartAction = mock<Consumer<Boolean>>()
-        mFlagManager.addListener(ReleasedFlag("10", "test")) { event ->
-            event.requestNoRestart()
-        }
+        mFlagManager.addListener(ReleasedFlag("10", "test")) { event -> event.requestNoRestart() }
         mFlagManager.dispatchListenersAndMaybeRestart("1", restartAction)
         verify(restartAction).accept(eq(false))
         verifyNoMoreInteractions(restartAction)
@@ -199,9 +194,7 @@ class FlagManagerTest : SysuiTestCase() {
     @Test
     fun testRestartWhenNotAllListenersRequestSuppress() {
         val restartAction = mock<Consumer<Boolean>>()
-        mFlagManager.addListener(ReleasedFlag("10", "test")) { event ->
-            event.requestNoRestart()
-        }
+        mFlagManager.addListener(ReleasedFlag("10", "test")) { event -> event.requestNoRestart() }
         mFlagManager.addListener(ReleasedFlag("10", "test")) {
             // do not request
         }

@@ -19,13 +19,10 @@ package com.android.systemui.statusbar.policy
 import android.app.NotificationManager
 import android.testing.AndroidTestingRunner
 import android.testing.TestableLooper.RunWithLooper
-
 import androidx.test.filters.SmallTest
-
 import com.android.systemui.SysuiTestCase
 import com.android.systemui.util.concurrency.FakeExecutor
 import com.android.systemui.util.time.FakeSystemClock
-
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith

@@ -32,32 +32,37 @@ import org.junit.runner.RunWith
 @RunWithLooper
 class RotationButtonControllerTest : SysuiTestCase() {
 
-  private lateinit var mController: RotationButtonController
+    private lateinit var mController: RotationButtonController
 
-  @Before
-  fun setUp() {
-    mController = RotationButtonController(
-      mContext,
-      /* lightIconColor = */ 0,
-      /* darkIconColor = */ 0,
-      /* iconCcwStart0ResId = */ 0,
-      /* iconCcwStart90ResId = */ 0,
-      /* iconCwStart0ResId = */ 0,
-      /* iconCwStart90ResId = */ 0
-    ) { 0 }
-  }
+    @Before
+    fun setUp() {
+        mController =
+            RotationButtonController(
+                mContext,
+                /* lightIconColor = */ 0,
+                /* darkIconColor = */ 0,
+                /* iconCcwStart0ResId = */ 0,
+                /* iconCcwStart90ResId = */ 0,
+                /* iconCwStart0ResId = */ 0,
+                /* iconCwStart90ResId = */ 0
+            ) {
+                0
+            }
+    }
 
-  @Test
-  fun ifGestural_showRotationSuggestion() {
-    mController.onNavigationBarWindowVisibilityChange( /* showing = */ false)
-    mController.onBehaviorChanged(Display.DEFAULT_DISPLAY,
-                                  WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE)
-    mController.onNavigationModeChanged(WindowManagerPolicyConstants.NAV_BAR_MODE_3BUTTON)
-    mController.onTaskbarStateChange( /* visible = */ false, /* stashed = */ false)
-    assertThat(mController.canShowRotationButton()).isFalse()
+    @Test
+    fun ifGestural_showRotationSuggestion() {
+        mController.onNavigationBarWindowVisibilityChange(/* showing = */ false)
+        mController.onBehaviorChanged(
+            Display.DEFAULT_DISPLAY,
+            WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+        )
+        mController.onNavigationModeChanged(WindowManagerPolicyConstants.NAV_BAR_MODE_3BUTTON)
+        mController.onTaskbarStateChange(/* visible = */ false, /* stashed = */ false)
+        assertThat(mController.canShowRotationButton()).isFalse()
 
-    mController.onNavigationModeChanged(WindowManagerPolicyConstants.NAV_BAR_MODE_GESTURAL)
+        mController.onNavigationModeChanged(WindowManagerPolicyConstants.NAV_BAR_MODE_GESTURAL)
 
-    assertThat(mController.canShowRotationButton()).isTrue()
-  }
+        assertThat(mController.canShowRotationButton()).isTrue()
+    }
 }

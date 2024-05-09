@@ -44,10 +44,8 @@ class AllModelTest : SysuiTestCase() {
         private const val EMPTY_STRING = "Other"
     }
 
-    @Mock
-    lateinit var pendingIntent: PendingIntent
-    @Mock
-    lateinit var controlsModelCallback: ControlsModel.ControlsModelCallback
+    @Mock lateinit var pendingIntent: PendingIntent
+    @Mock lateinit var controlsModelCallback: ControlsModel.ControlsModelCallback
 
     val idPrefix = "controlId"
     val favoritesIndices = listOf(7, 3, 1, 9)
@@ -80,15 +78,16 @@ class AllModelTest : SysuiTestCase() {
         // controlId9 --> zone = 1, favorite
         // controlId10 --> zone = ""
         // controlId11 --> zone = null
-        controls = (0..11).map {
-            ControlStatus(
+        controls =
+            (0..11).map {
+                ControlStatus(
                     Control.StatelessBuilder("$idPrefix$it", pendingIntent)
-                            .setZone(zoneMap(it))
-                            .build(),
+                        .setZone(zoneMap(it))
+                        .build(),
                     ComponentName("", ""),
                     it in favoritesIndices
-            )
-        }
+                )
+            }
         model = AllModel(controls, favoritesList, EMPTY_STRING, controlsModelCallback)
     }
 
@@ -96,7 +95,8 @@ class AllModelTest : SysuiTestCase() {
     fun testElements() {
 
         // Zones are sorted by order of appearance, with empty at the end with special header.
-        val expected = listOf(
+        val expected =
+            listOf(
                 ZoneNameWrapper("1"),
                 ControlStatusWrapper(controls[0]),
                 ControlStatusWrapper(controls[3]),
@@ -113,7 +113,7 @@ class AllModelTest : SysuiTestCase() {
                 ZoneNameWrapper(EMPTY_STRING),
                 ControlStatusWrapper(controls[10]),
                 ControlStatusWrapper(controls[11])
-        )
+            )
         expected.zip(model.elements).forEachIndexed { index, it ->
             assertEquals("Error in item at index $index", it.first, it.second)
         }
@@ -121,20 +121,18 @@ class AllModelTest : SysuiTestCase() {
 
     private fun sameControl(controlInfo: ControlInfo, control: Control): Boolean {
         return controlInfo.controlId == control.controlId &&
-                controlInfo.controlTitle == control.title &&
-                controlInfo.controlSubtitle == control.subtitle &&
-                controlInfo.deviceType == control.deviceType
+            controlInfo.controlTitle == control.title &&
+            controlInfo.controlSubtitle == control.subtitle &&
+            controlInfo.deviceType == control.deviceType
     }
 
     @Test
     fun testAllEmpty_noHeader() {
         val selected_controls = listOf(controls[10], controls[11])
-        val new_model = AllModel(selected_controls, emptyList(), EMPTY_STRING,
-                controlsModelCallback)
-        val expected = listOf(
-                ControlStatusWrapper(controls[10]),
-                ControlStatusWrapper(controls[11])
-        )
+        val new_model =
+            AllModel(selected_controls, emptyList(), EMPTY_STRING, controlsModelCallback)
+        val expected =
+            listOf(ControlStatusWrapper(controls[10]), ControlStatusWrapper(controls[11]))
 
         expected.zip(new_model.elements).forEachIndexed { index, it ->
             assertEquals("Error in item at index $index", it.first, it.second)
@@ -154,7 +152,8 @@ class AllModelTest : SysuiTestCase() {
         val indexToAdd = 6
         model.changeFavoriteStatus("$idPrefix$indexToAdd", true)
 
-        val expectedFavorites = favoritesIndices.map(controls::get).map(ControlStatus::control) +
+        val expectedFavorites =
+            favoritesIndices.map(controls::get).map(ControlStatus::control) +
                 controls[indexToAdd].control
 
         model.favorites.zip(expectedFavorites).forEach {
@@ -171,10 +170,11 @@ class AllModelTest : SysuiTestCase() {
         val id = "$idPrefix$indexToAdd"
         model.changeFavoriteStatus(id, true)
         assertTrue(
-                (model.elements.first {
+            (model.elements.first {
                     it is ControlStatusWrapper && it.controlStatus.control.controlId == id
                 } as ControlStatusWrapper)
-                        .controlStatus.favorite
+                .controlStatus
+                .favorite
         )
 
         verify(controlsModelCallback).onFirstChange()
@@ -202,7 +202,8 @@ class AllModelTest : SysuiTestCase() {
         val indexToRemove = 3
         model.changeFavoriteStatus("$idPrefix$indexToRemove", false)
 
-        val expectedFavorites = (favoritesIndices.filterNot { it == indexToRemove })
+        val expectedFavorites =
+            (favoritesIndices.filterNot { it == indexToRemove })
                 .map(controls::get)
                 .map(ControlStatus::control)
 
@@ -220,10 +221,11 @@ class AllModelTest : SysuiTestCase() {
         val id = "$idPrefix$indexToRemove"
         model.changeFavoriteStatus(id, false)
         assertFalse(
-                (model.elements.first {
+            (model.elements.first {
                     it is ControlStatusWrapper && it.controlStatus.control.controlId == id
                 } as ControlStatusWrapper)
-                        .controlStatus.favorite
+                .controlStatus
+                .favorite
         )
 
         verify(controlsModelCallback).onFirstChange()

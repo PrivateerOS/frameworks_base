@@ -35,12 +35,12 @@ import org.mockito.ArgumentCaptor
 import org.mockito.ArgumentMatchers.eq
 import org.mockito.ArgumentMatchers.same
 import org.mockito.Mock
-import org.mockito.MockitoAnnotations
 import org.mockito.Mockito.never
 import org.mockito.Mockito.reset
 import org.mockito.Mockito.times
 import org.mockito.Mockito.verify
 import org.mockito.Mockito.`when`
+import org.mockito.MockitoAnnotations
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
@@ -49,16 +49,11 @@ class SafetyControllerTest : SysuiTestCase() {
     private val TEST_PC_PKG = "testPermissionControllerPackageName"
     private val OTHER_PKG = "otherPackageName"
 
-    @Mock
-    private lateinit var context: Context
-    @Mock
-    private lateinit var scm: SafetyCenterManager
-    @Mock
-    private lateinit var pm: PackageManager
-    @Mock
-    private lateinit var handler: Handler
-    @Mock
-    private lateinit var listener: SafetyController.Listener
+    @Mock private lateinit var context: Context
+    @Mock private lateinit var scm: SafetyCenterManager
+    @Mock private lateinit var pm: PackageManager
+    @Mock private lateinit var handler: Handler
+    @Mock private lateinit var listener: SafetyController.Listener
 
     private val packageDataScheme = "package"
 
@@ -83,8 +78,8 @@ class SafetyControllerTest : SysuiTestCase() {
         controller.addCallback(listener)
         verify(listener, times(1)).onSafetyCenterEnableChanged(true)
         val filter = ArgumentCaptor.forClass(IntentFilter::class.java)
-        verify(context, times(1)).registerReceiver(
-            same(controller.mPermControllerChangeReceiver), filter.capture())
+        verify(context, times(1))
+            .registerReceiver(same(controller.mPermControllerChangeReceiver), filter.capture())
         assertEquals(Intent.ACTION_PACKAGE_CHANGED, filter.value.getAction(0))
         assertEquals(packageDataScheme, filter.value.getDataScheme(0))
     }
@@ -93,8 +88,7 @@ class SafetyControllerTest : SysuiTestCase() {
     fun removingLastListenerDeregistersReceiver() {
         controller.addCallback(listener)
         controller.removeCallback(listener)
-        verify(context, times(1)).unregisterReceiver(
-            eq(controller.mPermControllerChangeReceiver))
+        verify(context, times(1)).unregisterReceiver(eq(controller.mPermControllerChangeReceiver))
     }
 
     @Test

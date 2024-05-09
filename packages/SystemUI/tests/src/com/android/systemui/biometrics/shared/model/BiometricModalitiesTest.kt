@@ -39,9 +39,11 @@ class BiometricModalitiesTest : SysuiTestCase() {
     fun hasUdfps() {
         with(
             BiometricModalities(
-                fingerprintProperties = fingerprintSensorPropertiesInternal(
-                    sensorType = FingerprintSensorProperties.TYPE_UDFPS_OPTICAL
-                ).first(),
+                fingerprintProperties =
+                    fingerprintSensorPropertiesInternal(
+                            sensorType = FingerprintSensorProperties.TYPE_UDFPS_OPTICAL
+                        )
+                        .first(),
             )
         ) {
             assertThat(isEmpty).isFalse()
@@ -59,9 +61,11 @@ class BiometricModalitiesTest : SysuiTestCase() {
     fun hasSfps() {
         with(
             BiometricModalities(
-                fingerprintProperties = fingerprintSensorPropertiesInternal(
-                    sensorType = FingerprintSensorProperties.TYPE_POWER_BUTTON
-                ).first(),
+                fingerprintProperties =
+                    fingerprintSensorPropertiesInternal(
+                            sensorType = FingerprintSensorProperties.TYPE_POWER_BUTTON
+                        )
+                        .first(),
             )
         ) {
             assertThat(isEmpty).isFalse()

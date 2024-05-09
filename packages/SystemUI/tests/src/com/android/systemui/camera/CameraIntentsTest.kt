@@ -37,8 +37,11 @@ class CameraIntentsTest : SysuiTestCase() {
     fun testIsSecureCameraIntent() {
         assertTrue(CameraIntents.isSecureCameraIntent(VALID_SECURE_INTENT))
         // an intent with a specific package is still a valid secure camera intent
-        assertTrue(CameraIntents.isSecureCameraIntent(
-                Intent(VALID_SECURE_INTENT).setPackage("com.example")))
+        assertTrue(
+            CameraIntents.isSecureCameraIntent(
+                Intent(VALID_SECURE_INTENT).setPackage("com.example")
+            )
+        )
         assertFalse(CameraIntents.isSecureCameraIntent(null))
         assertFalse(CameraIntents.isSecureCameraIntent(Intent()))
         assertFalse(CameraIntents.isSecureCameraIntent(Intent(Intent.ACTION_MAIN)))
@@ -47,8 +50,11 @@ class CameraIntentsTest : SysuiTestCase() {
     fun testIsInsecureCameraIntent() {
         assertTrue(CameraIntents.isInsecureCameraIntent(VALID_INSECURE_INTENT))
         // an intent with a specific package is still a valid secure camera intent
-        assertTrue(CameraIntents.isInsecureCameraIntent(
-                Intent(VALID_INSECURE_INTENT).setPackage("com.example")))
+        assertTrue(
+            CameraIntents.isInsecureCameraIntent(
+                Intent(VALID_INSECURE_INTENT).setPackage("com.example")
+            )
+        )
         assertFalse(CameraIntents.isInsecureCameraIntent(null))
         assertFalse(CameraIntents.isInsecureCameraIntent(Intent()))
         assertFalse(CameraIntents.isInsecureCameraIntent(Intent(Intent.ACTION_MAIN)))

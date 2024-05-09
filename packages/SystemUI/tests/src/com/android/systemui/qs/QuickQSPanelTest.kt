@@ -40,9 +40,7 @@ class QuickQSPanelTest : SysuiTestCase() {
 
             quickQSPanel.onFinishInflate()
             // Provides a parent with non-zero size for QSPanel
-            parentView = FrameLayout(mContext).apply {
-                addView(quickQSPanel)
-            }
+            parentView = FrameLayout(mContext).apply { addView(quickQSPanel) }
         }
     }
 

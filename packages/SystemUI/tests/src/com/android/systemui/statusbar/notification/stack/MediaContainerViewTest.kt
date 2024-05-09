@@ -11,20 +11,19 @@ import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 
-/**
- * Tests for {@link MediaContainView}.
- */
+/** Tests for {@link MediaContainView}. */
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
 @TestableLooper.RunWithLooper
 class MediaContainerViewTest : SysuiTestCase() {
 
-    lateinit var mediaContainerView : MediaContainerView
+    lateinit var mediaContainerView: MediaContainerView
 
     @Before
     fun setUp() {
-        mediaContainerView = LayoutInflater.from(context).inflate(
-                R.layout.keyguard_media_container, null, false) as MediaContainerView
+        mediaContainerView =
+            LayoutInflater.from(context).inflate(R.layout.keyguard_media_container, null, false)
+                as MediaContainerView
     }
 
     @Test

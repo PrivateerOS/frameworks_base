@@ -26,8 +26,8 @@ class QSSquishinessControllerTest : SysuiTestCase() {
 
     @Before
     fun setup() {
-        qsSquishinessController = QSSquishinessController(qsAnimator,
-                qsPanelController, quickQsPanelController)
+        qsSquishinessController =
+            QSSquishinessController(qsAnimator, qsPanelController, quickQsPanelController)
     }
 
     @Test

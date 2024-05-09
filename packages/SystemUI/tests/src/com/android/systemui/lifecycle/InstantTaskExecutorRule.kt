@@ -23,8 +23,8 @@ import org.junit.rules.TestWatcher
 import org.junit.runner.Description
 
 /**
- * Test rule that makes ArchTaskExecutor main thread assertions pass. There is one such assert
- * in LifecycleRegistry.
+ * Test rule that makes ArchTaskExecutor main thread assertions pass. There is one such assert in
+ * LifecycleRegistry.
  */
 class InstantTaskExecutorRule : TestWatcher() {
     // TODO(b/240620122): This is a copy of

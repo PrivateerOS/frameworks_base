@@ -47,17 +47,13 @@ import org.mockito.MockitoAnnotations
 @RunWith(AndroidTestingRunner::class)
 class FlashlightControllerImplTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var dumpManager: DumpManager
+    @Mock private lateinit var dumpManager: DumpManager
 
-    @Mock
-    private lateinit var cameraManager: CameraManager
+    @Mock private lateinit var cameraManager: CameraManager
 
-    @Mock
-    private lateinit var broadcastSender: BroadcastSender
+    @Mock private lateinit var broadcastSender: BroadcastSender
 
-    @Mock
-    private lateinit var packageManager: PackageManager
+    @Mock private lateinit var packageManager: PackageManager
 
     private lateinit var fakeSettings: FakeSettings
     private lateinit var fakeSystemClock: FakeSystemClock
@@ -73,16 +69,17 @@ class FlashlightControllerImplTest : SysuiTestCase() {
         fakeSettings = FakeSettings()
 
         `when`(packageManager.hasSystemFeature(PackageManager.FEATURE_CAMERA_FLASH))
-                .thenReturn(true)
+            .thenReturn(true)
 
-        controller = FlashlightControllerImpl(
+        controller =
+            FlashlightControllerImpl(
                 dumpManager,
                 cameraManager,
                 backgroundExecutor,
                 fakeSettings,
                 broadcastSender,
                 packageManager
-        )
+            )
     }
 
     @Test
@@ -133,10 +130,13 @@ class FlashlightControllerImplTest : SysuiTestCase() {
         facing: Int = CameraCharacteristics.LENS_FACING_BACK
     ): String {
         val cameraID = "ID"
-        val camera = CameraCharacteristics(CameraMetadataNative().apply {
-            set(CameraCharacteristics.FLASH_INFO_AVAILABLE, flash)
-            set(CameraCharacteristics.LENS_FACING, facing)
-        })
+        val camera =
+            CameraCharacteristics(
+                CameraMetadataNative().apply {
+                    set(CameraCharacteristics.FLASH_INFO_AVAILABLE, flash)
+                    set(CameraCharacteristics.LENS_FACING, facing)
+                }
+            )
         `when`(cameraManager.cameraIdList).thenReturn(arrayOf(cameraID))
         `when`(cameraManager.getCameraCharacteristics(cameraID)).thenReturn(camera)
         return cameraID

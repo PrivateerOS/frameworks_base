@@ -30,26 +30,22 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Mock
 import org.mockito.Mockito.never
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.times
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
 class StatefulControlSubscriberTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var controller: ControlsController
+    @Mock private lateinit var controller: ControlsController
 
-    @Mock
-    private lateinit var subscription: IControlsSubscription
+    @Mock private lateinit var subscription: IControlsSubscription
 
-    @Mock
-    private lateinit var provider: ControlsProviderLifecycleManager
+    @Mock private lateinit var provider: ControlsProviderLifecycleManager
 
-    @Mock
-    private lateinit var control: Control
+    @Mock private lateinit var control: Control
 
     private val executor = FakeExecutor(FakeSystemClock())
     private val token = Binder()

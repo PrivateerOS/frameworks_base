@@ -16,14 +16,16 @@
 
 package com.android.systemui.privacy
 
+import android.content.Intent
 import android.testing.AndroidTestingRunner
 import android.testing.TestableLooper
+import android.text.TextUtils
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.test.filters.SmallTest
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
+import com.android.systemui.res.R
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Before
@@ -34,8 +36,6 @@ import org.mockito.Mockito.mock
 import org.mockito.Mockito.never
 import org.mockito.Mockito.verify
 import org.mockito.MockitoAnnotations
-import android.content.Intent
-import android.text.TextUtils
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
@@ -48,8 +48,7 @@ class PrivacyDialogTest : SysuiTestCase() {
         private const val TEST_PERM_GROUP = "test_perm_group"
     }
 
-    @Mock
-    private lateinit var starter: (String, Int, CharSequence?, Intent?) -> Unit
+    @Mock private lateinit var starter: (String, Int, CharSequence?, Intent?) -> Unit
     private lateinit var dialog: PrivacyDialog
 
     @Before
@@ -66,23 +65,24 @@ class PrivacyDialogTest : SysuiTestCase() {
 
     @Test
     fun testStarterCalledWithCorrectParams() {
-        val list = listOf(
+        val list =
+            listOf(
                 PrivacyDialog.PrivacyElement(
-                        PrivacyType.TYPE_MICROPHONE,
-                        TEST_PACKAGE_NAME,
-                        TEST_USER_ID,
-                        "App",
-                        null,
-                        null,
-                        null,
-                        0L,
-                        false,
-                        false,
-                        false,
-                        TEST_PERM_GROUP,
-                        null
+                    PrivacyType.TYPE_MICROPHONE,
+                    TEST_PACKAGE_NAME,
+                    TEST_USER_ID,
+                    "App",
+                    null,
+                    null,
+                    null,
+                    0L,
+                    false,
+                    false,
+                    false,
+                    TEST_PERM_GROUP,
+                    null
                 )
-        )
+            )
         dialog = PrivacyDialog(context, list, starter)
         dialog.show()
         dialog.requireViewById<View>(R.id.privacy_item).callOnClick()
@@ -114,38 +114,39 @@ class PrivacyDialogTest : SysuiTestCase() {
 
     @Test
     fun testCorrectNumElements() {
-        val list = listOf(
+        val list =
+            listOf(
                 PrivacyDialog.PrivacyElement(
-                        PrivacyType.TYPE_CAMERA,
-                        TEST_PACKAGE_NAME,
-                        TEST_USER_ID,
-                        "App",
-                        null,
-                        null,
-                        null,
-                        0L,
-                        true,
-                        false,
-                        false,
-                        TEST_PERM_GROUP,
-                        null
+                    PrivacyType.TYPE_CAMERA,
+                    TEST_PACKAGE_NAME,
+                    TEST_USER_ID,
+                    "App",
+                    null,
+                    null,
+                    null,
+                    0L,
+                    true,
+                    false,
+                    false,
+                    TEST_PERM_GROUP,
+                    null
                 ),
                 PrivacyDialog.PrivacyElement(
-                        PrivacyType.TYPE_MICROPHONE,
-                        TEST_PACKAGE_NAME,
-                        TEST_USER_ID,
-                        "App",
-                        null,
-                        null,
-                        null,
-                        0L,
-                        false,
-                        false,
-                        false,
-                        TEST_PERM_GROUP,
-                        null
+                    PrivacyType.TYPE_MICROPHONE,
+                    TEST_PACKAGE_NAME,
+                    TEST_USER_ID,
+                    "App",
+                    null,
+                    null,
+                    null,
+                    0L,
+                    false,
+                    false,
+                    false,
+                    TEST_PERM_GROUP,
+                    null
                 )
-        )
+            )
         dialog = PrivacyDialog(context, list, starter)
         dialog.show()
         assertThat(dialog.requireViewById<ViewGroup>(R.id.root).childCount).isEqualTo(2)
@@ -153,7 +154,8 @@ class PrivacyDialogTest : SysuiTestCase() {
 
     @Test
     fun testUsingText() {
-        val element = PrivacyDialog.PrivacyElement(
+        val element =
+            PrivacyDialog.PrivacyElement(
                 PrivacyType.TYPE_CAMERA,
                 TEST_PACKAGE_NAME,
                 TEST_USER_ID,
@@ -167,219 +169,24 @@ class PrivacyDialogTest : SysuiTestCase() {
                 false,
                 TEST_PERM_GROUP,
                 null
-        )
+            )
 
         val list = listOf(element)
         dialog = PrivacyDialog(context, list, starter)
         dialog.show()
-        assertThat(dialog.requireViewById<TextView>(R.id.text).text).isEqualTo(
+        assertThat(dialog.requireViewById<TextView>(R.id.text).text)
+            .isEqualTo(
                 context.getString(
-                        R.string.ongoing_privacy_dialog_using_op,
-                        element.applicationName,
-                        element.type.getName(context)
+                    R.string.ongoing_privacy_dialog_using_op,
+                    element.applicationName,
+                    element.type.getName(context)
                 )
-        )
+            )
     }
 
     @Test
     fun testRecentText() {
-        val element = PrivacyDialog.PrivacyElement(
-                PrivacyType.TYPE_MICROPHONE,
-                TEST_PACKAGE_NAME,
-                TEST_USER_ID,
-                "App",
-                null,
-                null,
-                null,
-                0L,
-                false,
-                false,
-                false,
-                TEST_PERM_GROUP,
-                null
-        )
-
-        val list = listOf(element)
-        dialog = PrivacyDialog(context, list, starter)
-        dialog.show()
-        assertThat(dialog.requireViewById<TextView>(R.id.text).text).isEqualTo(
-                context.getString(
-                        R.string.ongoing_privacy_dialog_recent_op,
-                        element.applicationName,
-                        element.type.getName(context)
-                )
-        )
-    }
-
-    @Test
-    fun testEnterprise() {
-        val element = PrivacyDialog.PrivacyElement(
-                PrivacyType.TYPE_MICROPHONE,
-                TEST_PACKAGE_NAME,
-                TEST_USER_ID,
-                "App",
-                null,
-                null,
-                null,
-                0L,
-                false,
-                true,
-                false,
-                TEST_PERM_GROUP,
-                null
-        )
-
-        val list = listOf(element)
-        dialog = PrivacyDialog(context, list, starter)
-        dialog.show()
-        assertThat(dialog.requireViewById<TextView>(R.id.text).text.toString()).contains(
-                context.getString(R.string.ongoing_privacy_dialog_enterprise)
-        )
-    }
-
-    @Test
-    fun testPhoneCall() {
-        val element = PrivacyDialog.PrivacyElement(
-                PrivacyType.TYPE_MICROPHONE,
-                TEST_PACKAGE_NAME,
-                TEST_USER_ID,
-                "App",
-                null,
-                null,
-                null,
-                0L,
-                false,
-                false,
-                true,
-                TEST_PERM_GROUP,
-                null
-        )
-
-        val list = listOf(element)
-        dialog = PrivacyDialog(context, list, starter)
-        dialog.show()
-        assertThat(dialog.requireViewById<TextView>(R.id.text).text.toString()).contains(
-                context.getString(R.string.ongoing_privacy_dialog_phonecall)
-        )
-    }
-
-    @Test
-    fun testPhoneCallNotClickable() {
-        val element = PrivacyDialog.PrivacyElement(
-                PrivacyType.TYPE_MICROPHONE,
-                TEST_PACKAGE_NAME,
-                TEST_USER_ID,
-                "App",
-                null,
-                null,
-                null,
-                0L,
-                false,
-                false,
-                true,
-                TEST_PERM_GROUP,
-                null
-        )
-
-        val list = listOf(element)
-        dialog = PrivacyDialog(context, list, starter)
-        dialog.show()
-        assertThat(dialog.requireViewById<View>(R.id.privacy_item).isClickable).isFalse()
-        assertThat(dialog.requireViewById<View>(R.id.chevron).visibility).isEqualTo(View.GONE)
-    }
-
-    @Test
-    fun testProxyLabel() {
-        val element = PrivacyDialog.PrivacyElement(
-                PrivacyType.TYPE_MICROPHONE,
-                TEST_PACKAGE_NAME,
-                TEST_USER_ID,
-                "App",
-                null,
-                null,
-                "proxyLabel",
-                0L,
-                false,
-                false,
-                true,
-                TEST_PERM_GROUP,
-                null
-        )
-
-        val list = listOf(element)
-        dialog = PrivacyDialog(context, list, starter)
-        dialog.show()
-        assertThat(dialog.requireViewById<TextView>(R.id.text).text.toString()).contains(
-                context.getString(
-                        R.string.ongoing_privacy_dialog_attribution_text,
-                        element.proxyLabel
-                )
-        )
-    }
-
-    @Test
-    fun testSubattribution() {
-        val element = PrivacyDialog.PrivacyElement(
-                PrivacyType.TYPE_MICROPHONE,
-                TEST_PACKAGE_NAME,
-                TEST_USER_ID,
-                "App",
-                null,
-                "For subattribution",
-                null,
-                0L,
-                true,
-                false,
-                false,
-                TEST_PERM_GROUP,
-                null
-        )
-
-        val list = listOf(element)
-        dialog = PrivacyDialog(context, list, starter)
-        dialog.show()
-        assertThat(dialog.requireViewById<TextView>(R.id.text).text.toString()).contains(
-                context.getString(
-                        R.string.ongoing_privacy_dialog_attribution_label,
-                        element.attributionLabel
-                )
-        )
-    }
-
-    @Test
-    fun testSubattributionAndProxyLabel() {
-        val element = PrivacyDialog.PrivacyElement(
-                PrivacyType.TYPE_MICROPHONE,
-                TEST_PACKAGE_NAME,
-                TEST_USER_ID,
-                "App",
-                null,
-                "For subattribution",
-                "proxy label",
-                0L,
-                true,
-                false,
-                false,
-                TEST_PERM_GROUP,
-                null
-        )
-
-        val list = listOf(element)
-        dialog = PrivacyDialog(context, list, starter)
-        dialog.show()
-        assertThat(dialog.requireViewById<TextView>(R.id.text).text.toString()).contains(
-                context.getString(
-                        R.string.ongoing_privacy_dialog_attribution_proxy_label,
-                        element.attributionLabel, element.proxyLabel
-                )
-        )
-    }
-
-    @Test
-    fun testDialogHasTitle() {
-        // Dialog must have a non-empty title for a11y purposes.
-
-        val list = listOf(
+        val element =
             PrivacyDialog.PrivacyElement(
                 PrivacyType.TYPE_MICROPHONE,
                 TEST_PACKAGE_NAME,
@@ -395,7 +202,214 @@ class PrivacyDialogTest : SysuiTestCase() {
                 TEST_PERM_GROUP,
                 null
             )
-        )
+
+        val list = listOf(element)
+        dialog = PrivacyDialog(context, list, starter)
+        dialog.show()
+        assertThat(dialog.requireViewById<TextView>(R.id.text).text)
+            .isEqualTo(
+                context.getString(
+                    R.string.ongoing_privacy_dialog_recent_op,
+                    element.applicationName,
+                    element.type.getName(context)
+                )
+            )
+    }
+
+    @Test
+    fun testEnterprise() {
+        val element =
+            PrivacyDialog.PrivacyElement(
+                PrivacyType.TYPE_MICROPHONE,
+                TEST_PACKAGE_NAME,
+                TEST_USER_ID,
+                "App",
+                null,
+                null,
+                null,
+                0L,
+                false,
+                true,
+                false,
+                TEST_PERM_GROUP,
+                null
+            )
+
+        val list = listOf(element)
+        dialog = PrivacyDialog(context, list, starter)
+        dialog.show()
+        assertThat(dialog.requireViewById<TextView>(R.id.text).text.toString())
+            .contains(context.getString(R.string.ongoing_privacy_dialog_enterprise))
+    }
+
+    @Test
+    fun testPhoneCall() {
+        val element =
+            PrivacyDialog.PrivacyElement(
+                PrivacyType.TYPE_MICROPHONE,
+                TEST_PACKAGE_NAME,
+                TEST_USER_ID,
+                "App",
+                null,
+                null,
+                null,
+                0L,
+                false,
+                false,
+                true,
+                TEST_PERM_GROUP,
+                null
+            )
+
+        val list = listOf(element)
+        dialog = PrivacyDialog(context, list, starter)
+        dialog.show()
+        assertThat(dialog.requireViewById<TextView>(R.id.text).text.toString())
+            .contains(context.getString(R.string.ongoing_privacy_dialog_phonecall))
+    }
+
+    @Test
+    fun testPhoneCallNotClickable() {
+        val element =
+            PrivacyDialog.PrivacyElement(
+                PrivacyType.TYPE_MICROPHONE,
+                TEST_PACKAGE_NAME,
+                TEST_USER_ID,
+                "App",
+                null,
+                null,
+                null,
+                0L,
+                false,
+                false,
+                true,
+                TEST_PERM_GROUP,
+                null
+            )
+
+        val list = listOf(element)
+        dialog = PrivacyDialog(context, list, starter)
+        dialog.show()
+        assertThat(dialog.requireViewById<View>(R.id.privacy_item).isClickable).isFalse()
+        assertThat(dialog.requireViewById<View>(R.id.chevron).visibility).isEqualTo(View.GONE)
+    }
+
+    @Test
+    fun testProxyLabel() {
+        val element =
+            PrivacyDialog.PrivacyElement(
+                PrivacyType.TYPE_MICROPHONE,
+                TEST_PACKAGE_NAME,
+                TEST_USER_ID,
+                "App",
+                null,
+                null,
+                "proxyLabel",
+                0L,
+                false,
+                false,
+                true,
+                TEST_PERM_GROUP,
+                null
+            )
+
+        val list = listOf(element)
+        dialog = PrivacyDialog(context, list, starter)
+        dialog.show()
+        assertThat(dialog.requireViewById<TextView>(R.id.text).text.toString())
+            .contains(
+                context.getString(
+                    R.string.ongoing_privacy_dialog_attribution_text,
+                    element.proxyLabel
+                )
+            )
+    }
+
+    @Test
+    fun testSubattribution() {
+        val element =
+            PrivacyDialog.PrivacyElement(
+                PrivacyType.TYPE_MICROPHONE,
+                TEST_PACKAGE_NAME,
+                TEST_USER_ID,
+                "App",
+                null,
+                "For subattribution",
+                null,
+                0L,
+                true,
+                false,
+                false,
+                TEST_PERM_GROUP,
+                null
+            )
+
+        val list = listOf(element)
+        dialog = PrivacyDialog(context, list, starter)
+        dialog.show()
+        assertThat(dialog.requireViewById<TextView>(R.id.text).text.toString())
+            .contains(
+                context.getString(
+                    R.string.ongoing_privacy_dialog_attribution_label,
+                    element.attributionLabel
+                )
+            )
+    }
+
+    @Test
+    fun testSubattributionAndProxyLabel() {
+        val element =
+            PrivacyDialog.PrivacyElement(
+                PrivacyType.TYPE_MICROPHONE,
+                TEST_PACKAGE_NAME,
+                TEST_USER_ID,
+                "App",
+                null,
+                "For subattribution",
+                "proxy label",
+                0L,
+                true,
+                false,
+                false,
+                TEST_PERM_GROUP,
+                null
+            )
+
+        val list = listOf(element)
+        dialog = PrivacyDialog(context, list, starter)
+        dialog.show()
+        assertThat(dialog.requireViewById<TextView>(R.id.text).text.toString())
+            .contains(
+                context.getString(
+                    R.string.ongoing_privacy_dialog_attribution_proxy_label,
+                    element.attributionLabel,
+                    element.proxyLabel
+                )
+            )
+    }
+
+    @Test
+    fun testDialogHasTitle() {
+        // Dialog must have a non-empty title for a11y purposes.
+
+        val list =
+            listOf(
+                PrivacyDialog.PrivacyElement(
+                    PrivacyType.TYPE_MICROPHONE,
+                    TEST_PACKAGE_NAME,
+                    TEST_USER_ID,
+                    "App",
+                    null,
+                    null,
+                    null,
+                    0L,
+                    false,
+                    false,
+                    false,
+                    TEST_PERM_GROUP,
+                    null
+                )
+            )
         dialog = PrivacyDialog(context, list, starter)
         dialog.show()
 

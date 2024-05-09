@@ -23,8 +23,8 @@ import android.util.Size
 import androidx.annotation.DrawableRes
 import androidx.test.filters.SmallTest
 import com.android.internal.R as InternalR
-import com.android.systemui.res.R as SystemUIR
 import com.android.systemui.SysuiTestCase
+import com.android.systemui.res.R as SystemUIR
 import com.android.systemui.tests.R
 import org.junit.Assert.assertEquals
 import org.junit.Before
@@ -71,18 +71,22 @@ class RoundedCornerResDelegateTest : SysuiTestCase() {
 
     @Test
     fun testUpdateDisplayUniqueId() {
-        setupResources(radius = 100,
-                roundedTopDrawable = getTestsDrawable(R.drawable.rounded3px),
-                roundedBottomDrawable = getTestsDrawable(R.drawable.rounded4px))
+        setupResources(
+            radius = 100,
+            roundedTopDrawable = getTestsDrawable(R.drawable.rounded3px),
+            roundedBottomDrawable = getTestsDrawable(R.drawable.rounded4px)
+        )
 
         roundedCornerResDelegate = RoundedCornerResDelegateImpl(mContext.resources, null)
 
         assertEquals(Size(3, 3), roundedCornerResDelegate.topRoundedSize)
         assertEquals(Size(4, 4), roundedCornerResDelegate.bottomRoundedSize)
 
-        setupResources(radius = 100,
-                roundedTopDrawable = getTestsDrawable(R.drawable.rounded4px),
-                roundedBottomDrawable = getTestsDrawable(R.drawable.rounded5px))
+        setupResources(
+            radius = 100,
+            roundedTopDrawable = getTestsDrawable(R.drawable.rounded4px),
+            roundedBottomDrawable = getTestsDrawable(R.drawable.rounded5px)
+        )
 
         roundedCornerResDelegate.updateDisplayUniqueId("test", null)
 
@@ -92,9 +96,11 @@ class RoundedCornerResDelegateTest : SysuiTestCase() {
 
     @Test
     fun testNotUpdateDisplayUniqueIdButChangeRefreshToken() {
-        setupResources(radius = 100,
-                roundedTopDrawable = getTestsDrawable(R.drawable.rounded3px),
-                roundedBottomDrawable = getTestsDrawable(R.drawable.rounded4px))
+        setupResources(
+            radius = 100,
+            roundedTopDrawable = getTestsDrawable(R.drawable.rounded3px),
+            roundedBottomDrawable = getTestsDrawable(R.drawable.rounded4px)
+        )
 
         roundedCornerResDelegate = RoundedCornerResDelegateImpl(mContext.resources, null)
 
@@ -111,8 +117,9 @@ class RoundedCornerResDelegateTest : SysuiTestCase() {
     @Test
     fun testPhysicalPixelDisplaySizeChanged() {
         setupResources(
-                roundedTopDrawable = getTestsDrawable(R.drawable.rounded4px),
-                roundedBottomDrawable = getTestsDrawable(R.drawable.rounded4px))
+            roundedTopDrawable = getTestsDrawable(R.drawable.rounded4px),
+            roundedBottomDrawable = getTestsDrawable(R.drawable.rounded4px)
+        )
 
         roundedCornerResDelegate = RoundedCornerResDelegateImpl(mContext.resources, null)
         assertEquals(Size(4, 4), roundedCornerResDelegate.topRoundedSize)
@@ -125,8 +132,9 @@ class RoundedCornerResDelegateTest : SysuiTestCase() {
     }
 
     private fun getTestsDrawable(@DrawableRes drawableId: Int): Drawable? {
-        return mContext.createPackageContext("com.android.systemui.tests", 0)
-                .getDrawable(drawableId)
+        return mContext
+            .createPackageContext("com.android.systemui.tests", 0)
+            .getDrawable(drawableId)
     }
 
     private fun setupResources(
@@ -146,8 +154,10 @@ class RoundedCornerResDelegateTest : SysuiTestCase() {
             res.addOverride(SystemUIR.array.config_roundedCornerBottomDrawableArray, mockTypedArray)
             res.addOverride(com.android.internal.R.dimen.rounded_corner_radius, radius ?: 0)
             res.addOverride(com.android.internal.R.dimen.rounded_corner_radius_top, radiusTop ?: 0)
-            res.addOverride(com.android.internal.R.dimen.rounded_corner_radius_bottom,
-                    radiusBottom ?: 0)
+            res.addOverride(
+                com.android.internal.R.dimen.rounded_corner_radius_bottom,
+                radiusBottom ?: 0
+            )
             roundedTopDrawable?.let { drawable ->
                 res.addOverride(SystemUIR.drawable.rounded_corner_top, drawable)
             }

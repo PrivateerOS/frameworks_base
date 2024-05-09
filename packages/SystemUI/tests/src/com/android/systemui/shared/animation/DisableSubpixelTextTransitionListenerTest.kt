@@ -121,7 +121,7 @@ class DisableSubpixelTextTransitionListenerTest : SysuiTestCase() {
         rootViewWithNoTextView.addView(childViewWithNoTextView)
         rootView.addView(rootViewWithNoTextView)
         disableSubpixelTextTransitionListener =
-                DisableSubpixelTextTransitionListener(rootViewWithNoTextView)
+            DisableSubpixelTextTransitionListener(rootViewWithNoTextView)
 
         disableSubpixelTextTransitionListener.onTransitionStarted()
 

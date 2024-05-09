@@ -49,17 +49,13 @@ class FavoritesModelTest : SysuiTestCase() {
     companion object {
         private val TEST_COMPONENT = ComponentName.unflattenFromString("test_pkg/.test_cls")!!
         private val ID_PREFIX = "control"
-        private val INITIAL_FAVORITES = (0..5).map {
-            ControlInfo("$ID_PREFIX$it", "title$it", "subtitle$it", it)
-        }
+        private val INITIAL_FAVORITES =
+            (0..5).map { ControlInfo("$ID_PREFIX$it", "title$it", "subtitle$it", it) }
     }
 
-    @Mock
-    private lateinit var callback: FavoritesModel.FavoritesModelCallback
-    @Mock
-    private lateinit var adapter: RecyclerView.Adapter<*>
-    @Mock
-    private lateinit var customIconCache: CustomIconCache
+    @Mock private lateinit var callback: FavoritesModel.FavoritesModelCallback
+    @Mock private lateinit var adapter: RecyclerView.Adapter<*>
+    @Mock private lateinit var customIconCache: CustomIconCache
     private lateinit var model: FavoritesModel
     private lateinit var dividerWrapper: DividerWrapper
 
@@ -84,16 +80,18 @@ class FavoritesModelTest : SysuiTestCase() {
                 assertEquals(index < dividerIndex, element.favorite)
             }
         }
-        assertEquals(model.favorites, model.elements.take(dividerIndex).map {
-            (it as ControlInfoWrapper).controlInfo
-        })
+        assertEquals(
+            model.favorites,
+            model.elements.take(dividerIndex).map { (it as ControlInfoWrapper).controlInfo }
+        )
     }
 
     @Test
     fun testInitialElements() {
-        val expected = INITIAL_FAVORITES.map {
-            ControlInfoWrapper(TEST_COMPONENT, it, true, customIconCache::retrieve)
-        } + DividerWrapper()
+        val expected =
+            INITIAL_FAVORITES.map {
+                ControlInfoWrapper(TEST_COMPONENT, it, true, customIconCache::retrieve)
+            } + DividerWrapper()
         assertEquals(expected, model.elements)
     }
 
@@ -120,8 +118,10 @@ class FavoritesModelTest : SysuiTestCase() {
         val id = "$ID_PREFIX$removed"
         model.changeFavoriteStatus(id, false)
 
-        assertEquals(ControlInfoWrapper(
-                TEST_COMPONENT, INITIAL_FAVORITES[4], false), model.elements.last())
+        assertEquals(
+            ControlInfoWrapper(TEST_COMPONENT, INITIAL_FAVORITES[4], false),
+            model.elements.last()
+        )
         verify(callback).onFirstChange()
     }
 
@@ -184,19 +184,20 @@ class FavoritesModelTest : SysuiTestCase() {
         model.changeFavoriteStatus("$ID_PREFIX$removedFirst", false)
         model.changeFavoriteStatus("$ID_PREFIX$removedSecond", false)
 
-        assertEquals(listOf(
+        assertEquals(
+            listOf(
                 ControlInfoWrapper(TEST_COMPONENT, INITIAL_FAVORITES[removedFirst], false),
                 ControlInfoWrapper(TEST_COMPONENT, INITIAL_FAVORITES[removedSecond], false)
-        ), model.elements.takeLast(2))
+            ),
+            model.elements.takeLast(2)
+        )
 
         verify(callback).onFirstChange()
     }
 
     @Test
     fun testRemoveAll_showNone() {
-        INITIAL_FAVORITES.forEach {
-            model.changeFavoriteStatus(it.controlId, false)
-        }
+        INITIAL_FAVORITES.forEach { model.changeFavoriteStatus(it.controlId, false) }
         assertEquals(dividerWrapper, model.elements.first())
         assertTrue(dividerWrapper.showNone)
         verify(adapter, times(2)).notifyItemChanged(anyInt()) // divider
@@ -260,9 +261,7 @@ class FavoritesModelTest : SysuiTestCase() {
 
     @Test
     fun testAddFirstFavorite_dividerNotShowsNone() {
-        INITIAL_FAVORITES.forEach {
-            model.changeFavoriteStatus(it.controlId, false)
-        }
+        INITIAL_FAVORITES.forEach { model.changeFavoriteStatus(it.controlId, false) }
 
         verify(callback).onNoneChanged(true)
 
@@ -281,8 +280,8 @@ class FavoritesModelTest : SysuiTestCase() {
 
         model.onMoveItem(from, to)
         assertEquals(
-                listOf(0, 1, 3, 4, 2, 5).map { "$ID_PREFIX$it" },
-                model.favorites.map(ControlInfo::controlId)
+            listOf(0, 1, 3, 4, 2, 5).map { "$ID_PREFIX$it" },
+            model.favorites.map(ControlInfo::controlId)
         )
         verify(adapter).notifyItemMoved(from, to)
         verify(adapter, never()).notifyItemChanged(anyInt(), any(Any::class.java))

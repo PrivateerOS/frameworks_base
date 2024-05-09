@@ -166,7 +166,8 @@ class FoldStateLoggingProviderTest : SysuiTestCase() {
         assertThat(foldLoggingUpdates)
             .containsExactly(
                 FoldStateChange(FULLY_OPENED, FULLY_CLOSED, foldTime),
-                FoldStateChange(FULLY_CLOSED, FULLY_OPENED, unfoldTime))
+                FoldStateChange(FULLY_CLOSED, FULLY_OPENED, unfoldTime)
+            )
     }
 
     @Test

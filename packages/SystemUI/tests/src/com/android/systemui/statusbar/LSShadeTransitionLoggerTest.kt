@@ -20,19 +20,14 @@ import org.mockito.junit.MockitoJUnit
 @SmallTest
 class LSShadeTransitionLoggerTest : SysuiTestCase() {
     lateinit var logger: LSShadeTransitionLogger
-    @Mock
-    lateinit var gestureLogger: LockscreenGestureLogger
-    @Mock
-    lateinit var displayMetrics: DisplayMetrics
-    @JvmField @Rule
-    val mockito = MockitoJUnit.rule()
+    @Mock lateinit var gestureLogger: LockscreenGestureLogger
+    @Mock lateinit var displayMetrics: DisplayMetrics
+    @JvmField @Rule val mockito = MockitoJUnit.rule()
 
     @Before
     fun setup() {
-        logger = LSShadeTransitionLogger(
-                LogBuffer("Test", 10, mock()),
-                gestureLogger,
-                displayMetrics)
+        logger =
+            LSShadeTransitionLogger(LogBuffer("Test", 10, mock()), gestureLogger, displayMetrics)
     }
 
     @Test

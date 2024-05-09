@@ -21,18 +21,16 @@ import android.content.Context
 import android.content.pm.ServiceInfo
 import android.provider.Settings
 import android.testing.AndroidTestingRunner
-
 import androidx.test.filters.SmallTest
-
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
 import com.android.systemui.controls.ControlsServiceInfo
-import com.android.systemui.controls.dagger.ControlsComponent
 import com.android.systemui.controls.controller.ControlsController
 import com.android.systemui.controls.controller.SeedResponse
 import com.android.systemui.controls.controller.StructureInfo
+import com.android.systemui.controls.dagger.ControlsComponent
 import com.android.systemui.controls.management.ControlsListingController
 import com.android.systemui.controls.management.ControlsListingController.ControlsListingCallback
+import com.android.systemui.res.R
 import com.android.systemui.settings.UserContextProvider
 import com.android.systemui.statusbar.policy.DeviceControlsControllerImpl.Companion.PREFS_CONTROLS_FILE
 import com.android.systemui.statusbar.policy.DeviceControlsControllerImpl.Companion.PREFS_CONTROLS_SEEDING_COMPLETED
@@ -40,49 +38,36 @@ import com.android.systemui.statusbar.policy.DeviceControlsControllerImpl.Compan
 import com.android.systemui.statusbar.policy.DeviceControlsControllerImpl.Companion.QS_PRIORITY_POSITION
 import com.android.systemui.util.mockito.mock
 import com.android.systemui.util.settings.SecureSettings
-
 import java.util.Optional
 import java.util.function.Consumer
-
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
-
 import org.mockito.ArgumentCaptor
+import org.mockito.ArgumentMatchers.anyInt
+import org.mockito.ArgumentMatchers.anyObject
 import org.mockito.Captor
 import org.mockito.Mock
 import org.mockito.Mockito
-import org.mockito.MockitoAnnotations
 import org.mockito.Mockito.never
 import org.mockito.Mockito.verify
 import org.mockito.Mockito.`when`
-import org.mockito.ArgumentMatchers.anyInt
-import org.mockito.ArgumentMatchers.anyObject
+import org.mockito.MockitoAnnotations
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
 class DeviceControlsControllerImplTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var controlsComponent: ControlsComponent
-    @Mock
-    private lateinit var controlsController: ControlsController
-    @Mock
-    private lateinit var controlsListingController: ControlsListingController
-    @Mock
-    private lateinit var callback: DeviceControlsController.Callback
-    @Captor
-    private lateinit var listingCallbackCaptor: ArgumentCaptor<ControlsListingCallback>
-    @Mock
-    private lateinit var structureInfo: StructureInfo
-    @Mock
-    private lateinit var serviceInfo: ServiceInfo
-    @Mock
-    private lateinit var userContextProvider: UserContextProvider
-    @Mock
-    private lateinit var secureSettings: SecureSettings
-    @Captor
-    private lateinit var seedCallback: ArgumentCaptor<Consumer<SeedResponse>>
+    @Mock private lateinit var controlsComponent: ControlsComponent
+    @Mock private lateinit var controlsController: ControlsController
+    @Mock private lateinit var controlsListingController: ControlsListingController
+    @Mock private lateinit var callback: DeviceControlsController.Callback
+    @Captor private lateinit var listingCallbackCaptor: ArgumentCaptor<ControlsListingCallback>
+    @Mock private lateinit var structureInfo: StructureInfo
+    @Mock private lateinit var serviceInfo: ServiceInfo
+    @Mock private lateinit var userContextProvider: UserContextProvider
+    @Mock private lateinit var secureSettings: SecureSettings
+    @Captor private lateinit var seedCallback: ArgumentCaptor<Consumer<SeedResponse>>
 
     private lateinit var controlsServiceInfo: ControlsServiceInfo
     private lateinit var controller: DeviceControlsControllerImpl
@@ -99,18 +84,19 @@ class DeviceControlsControllerImplTest : SysuiTestCase() {
         MockitoAnnotations.initMocks(this)
 
         `when`(controlsComponent.getControlsController())
-                .thenReturn(Optional.of(controlsController))
+            .thenReturn(Optional.of(controlsController))
         `when`(controlsComponent.getControlsListingController())
-                .thenReturn(Optional.of(controlsListingController))
+            .thenReturn(Optional.of(controlsListingController))
 
         `when`(controlsComponent.isEnabled()).thenReturn(true)
 
-        controller = DeviceControlsControllerImpl(
-            mContext,
-            controlsComponent,
-            userContextProvider,
-            secureSettings
-        )
+        controller =
+            DeviceControlsControllerImpl(
+                mContext,
+                controlsComponent,
+                userContextProvider,
+                secureSettings
+            )
 
         `when`(secureSettings.getInt(Settings.Secure.CONTROLS_ENABLED, 1)).thenReturn(1)
 
@@ -118,7 +104,9 @@ class DeviceControlsControllerImplTest : SysuiTestCase() {
         controlsServiceInfo = ControlsServiceInfo(mContext, serviceInfo)
 
         `when`(userContextProvider.userContext).thenReturn(mContext)
-        mContext.getSharedPreferences(PREFS_CONTROLS_FILE, Context.MODE_PRIVATE).edit()
+        mContext
+            .getSharedPreferences(PREFS_CONTROLS_FILE, Context.MODE_PRIVATE)
+            .edit()
             .putStringSet(PREFS_CONTROLS_SEEDING_COMPLETED, emptySet())
             .apply()
     }
@@ -157,17 +145,15 @@ class DeviceControlsControllerImplTest : SysuiTestCase() {
         `when`(controlsController.getFavorites()).thenReturn(emptyList())
         controller.setCallback(callback)
 
-        mContext.getOrCreateTestableResources().addOverride(
-                R.array.config_controlsPreferredPackages,
-                arrayOf(TEST_PKG))
+        mContext
+            .getOrCreateTestableResources()
+            .addOverride(R.array.config_controlsPreferredPackages, arrayOf(TEST_PKG))
 
         verify(controlsListingController).addCallback(capture(listingCallbackCaptor))
         listingCallbackCaptor.value.onServicesUpdated(listOf(controlsServiceInfo))
 
-        verify(controlsController).seedFavoritesForComponents(
-            eq(listOf(TEST_COMPONENT)),
-            capture(seedCallback)
-        )
+        verify(controlsController)
+            .seedFavoritesForComponents(eq(listOf(TEST_COMPONENT)), capture(seedCallback))
         seedCallback.value.accept(SeedResponse(TEST_PKG, true))
         verify(callback).onControlsUpdate(QS_DEFAULT_POSITION)
     }

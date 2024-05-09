@@ -18,12 +18,9 @@ import org.mockito.MockitoAnnotations
 @SmallTest
 class PendingRemovalStoreTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var logger: BroadcastDispatcherLogger
-    @Mock
-    private lateinit var receiverOne: BroadcastReceiver
-    @Mock
-    private lateinit var receiverTwo: BroadcastReceiver
+    @Mock private lateinit var logger: BroadcastDispatcherLogger
+    @Mock private lateinit var receiverOne: BroadcastReceiver
+    @Mock private lateinit var receiverTwo: BroadcastReceiver
 
     private lateinit var store: PendingRemovalStore
 

@@ -24,34 +24,38 @@ import org.junit.Test
 
 @SmallTest
 class DisableFlagsLoggerTest : SysuiTestCase() {
-    private val disable1Flags = listOf(
+    private val disable1Flags =
+        listOf(
             DisableFlagsLogger.DisableFlag(0b100, 'A', 'a'),
             DisableFlagsLogger.DisableFlag(0b010, 'B', 'b'),
             DisableFlagsLogger.DisableFlag(0b001, 'C', 'c'),
-    )
-    private val disable2Flags = listOf(
+        )
+    private val disable2Flags =
+        listOf(
             DisableFlagsLogger.DisableFlag(0b10, 'M', 'm'),
             DisableFlagsLogger.DisableFlag(0b01, 'N', 'n'),
-    )
+        )
 
     private val disableFlagsLogger = DisableFlagsLogger(disable1Flags, disable2Flags)
 
     @Test
     fun getDisableFlagsString_nullLocalModification_localModNotLogged() {
-        val result = disableFlagsLogger.getDisableFlagsString(
+        val result =
+            disableFlagsLogger.getDisableFlagsString(
                 DisableFlagsLogger.DisableState(1, 1),
                 newAfterLocalModification = null
-        )
+            )
 
         assertThat(result).doesNotContain("local modification")
     }
 
     @Test
     fun getDisableFlagsString_newAfterLocalModificationSameAsNew_localModNotLogged() {
-        val newState = DisableFlagsLogger.DisableState(
+        val newState =
+            DisableFlagsLogger.DisableState(
                 0b001, // abC
                 0b10 // mn
-        )
+            )
 
         val result = disableFlagsLogger.getDisableFlagsString(newState, newState)
 
@@ -60,32 +64,36 @@ class DisableFlagsLoggerTest : SysuiTestCase() {
 
     @Test
     fun getDisableFlagsString_newAfterLocalModificationDifferent_localModAndDiffLogged() {
-        val result = disableFlagsLogger.getDisableFlagsString(
-                new = DisableFlagsLogger.DisableState(
+        val result =
+            disableFlagsLogger.getDisableFlagsString(
+                new =
+                    DisableFlagsLogger.DisableState(
                         0b000, // abc
                         0b00 // mn
-                ),
-                newAfterLocalModification = DisableFlagsLogger.DisableState(
+                    ),
+                newAfterLocalModification =
+                    DisableFlagsLogger.DisableState(
                         0b100, // Abc
                         0b10 // Mn
-                )
-        )
+                    )
+            )
 
         assertThat(result).contains("local modification: Abc.Mn (changed: A.M)")
     }
 
     @Test
     fun getDisableFlagsString_onlyDisable2Different_diffLoggedCorrectly() {
-        val result = disableFlagsLogger.getDisableFlagsString(
-            DisableFlagsLogger.DisableState(
-                0b001, // abC
-                0b01, // mN
-            ),
-            DisableFlagsLogger.DisableState(
-                0b001, // abC
-                0b00 // mn
+        val result =
+            disableFlagsLogger.getDisableFlagsString(
+                DisableFlagsLogger.DisableState(
+                    0b001, // abC
+                    0b01, // mN
+                ),
+                DisableFlagsLogger.DisableState(
+                    0b001, // abC
+                    0b00 // mn
+                )
             )
-        )
 
         assertThat(result).contains("(changed: .n)")
     }
@@ -101,11 +109,12 @@ class DisableFlagsLoggerTest : SysuiTestCase() {
     fun constructor_disable1_FlagIsSetSymbolNotUnique_exception() {
         assertThrows(IllegalArgumentException::class.java) {
             DisableFlagsLogger(
-                    disable1FlagsList = listOf(
-                            DisableFlagsLogger.DisableFlag(0b100, 'A', 'a'),
-                            DisableFlagsLogger.DisableFlag(0b010, 'A', 'b'),
+                disable1FlagsList =
+                    listOf(
+                        DisableFlagsLogger.DisableFlag(0b100, 'A', 'a'),
+                        DisableFlagsLogger.DisableFlag(0b010, 'A', 'b'),
                     ),
-                    listOf()
+                listOf()
             )
         }
     }
@@ -114,11 +123,12 @@ class DisableFlagsLoggerTest : SysuiTestCase() {
     fun constructor_disable1_FlagNotSetSymbolNotUnique_exception() {
         assertThrows(IllegalArgumentException::class.java) {
             DisableFlagsLogger(
-                    disable1FlagsList = listOf(
-                            DisableFlagsLogger.DisableFlag(0b100, 'A', 'a'),
-                            DisableFlagsLogger.DisableFlag(0b010, 'B', 'a'),
+                disable1FlagsList =
+                    listOf(
+                        DisableFlagsLogger.DisableFlag(0b100, 'A', 'a'),
+                        DisableFlagsLogger.DisableFlag(0b010, 'B', 'a'),
                     ),
-                    listOf()
+                listOf()
             )
         }
     }
@@ -127,10 +137,11 @@ class DisableFlagsLoggerTest : SysuiTestCase() {
     fun constructor_disable2_FlagIsSetSymbolNotUnique_exception() {
         assertThrows(IllegalArgumentException::class.java) {
             DisableFlagsLogger(
-                    disable1FlagsList = listOf(),
-                    disable2FlagsList = listOf(
-                            DisableFlagsLogger.DisableFlag(0b100, 'A', 'a'),
-                            DisableFlagsLogger.DisableFlag(0b010, 'A', 'b'),
+                disable1FlagsList = listOf(),
+                disable2FlagsList =
+                    listOf(
+                        DisableFlagsLogger.DisableFlag(0b100, 'A', 'a'),
+                        DisableFlagsLogger.DisableFlag(0b010, 'A', 'b'),
                     ),
             )
         }
@@ -140,10 +151,11 @@ class DisableFlagsLoggerTest : SysuiTestCase() {
     fun constructor_disable2_FlagNotSetSymbolNotUnique_exception() {
         assertThrows(IllegalArgumentException::class.java) {
             DisableFlagsLogger(
-                    disable1FlagsList = listOf(),
-                    disable2FlagsList = listOf(
-                            DisableFlagsLogger.DisableFlag(0b100, 'A', 'a'),
-                            DisableFlagsLogger.DisableFlag(0b010, 'B', 'a'),
+                disable1FlagsList = listOf(),
+                disable2FlagsList =
+                    listOf(
+                        DisableFlagsLogger.DisableFlag(0b100, 'A', 'a'),
+                        DisableFlagsLogger.DisableFlag(0b010, 'B', 'a'),
                     ),
             )
         }

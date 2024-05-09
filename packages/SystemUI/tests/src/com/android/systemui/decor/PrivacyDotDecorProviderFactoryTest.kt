@@ -20,8 +20,8 @@ import android.content.res.Resources
 import android.testing.AndroidTestingRunner
 import android.view.DisplayCutout
 import androidx.test.filters.SmallTest
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
+import com.android.systemui.res.R
 import org.junit.Assert
 import org.junit.Before
 import org.junit.Test
@@ -62,25 +62,37 @@ class PrivacyDotDecorProviderFactoryTest : SysuiTestCase() {
 
         Assert.assertEquals(true, mPrivacyDotDecorProviderFactory.hasProviders)
         Assert.assertEquals(4, providers.size)
-        Assert.assertEquals(1, providers.count {
-            ((it.viewId == R.id.privacy_dot_top_left_container)
-                    and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP)
-                    and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
-        })
-        Assert.assertEquals(1, providers.count {
-            ((it.viewId == R.id.privacy_dot_top_right_container)
-                    and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP)
-                    and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
-        })
-        Assert.assertEquals(1, providers.count {
-            ((it.viewId == R.id.privacy_dot_bottom_left_container)
-                    and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM)
-                    and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
-        })
-        Assert.assertEquals(1, providers.count {
-            ((it.viewId == R.id.privacy_dot_bottom_right_container)
-                    and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM)
-                    and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
-        })
+        Assert.assertEquals(
+            1,
+            providers.count {
+                ((it.viewId == R.id.privacy_dot_top_left_container) and
+                    it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP) and
+                    it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
+            }
+        )
+        Assert.assertEquals(
+            1,
+            providers.count {
+                ((it.viewId == R.id.privacy_dot_top_right_container) and
+                    it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP) and
+                    it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
+            }
+        )
+        Assert.assertEquals(
+            1,
+            providers.count {
+                ((it.viewId == R.id.privacy_dot_bottom_left_container) and
+                    it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM) and
+                    it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
+            }
+        )
+        Assert.assertEquals(
+            1,
+            providers.count {
+                ((it.viewId == R.id.privacy_dot_bottom_right_container) and
+                    it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM) and
+                    it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
+            }
+        )
     }
 }

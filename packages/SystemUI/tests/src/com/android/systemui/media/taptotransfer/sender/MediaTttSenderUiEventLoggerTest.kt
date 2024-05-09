@@ -14,7 +14,7 @@ class MediaTttSenderUiEventLoggerTest : SysuiTestCase() {
     private lateinit var logger: MediaTttSenderUiEventLogger
 
     @Before
-    fun setUp () {
+    fun setUp() {
         uiEventLoggerFake = UiEventLoggerFake()
         logger = MediaTttSenderUiEventLogger(uiEventLoggerFake)
     }

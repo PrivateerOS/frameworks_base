@@ -21,12 +21,10 @@ import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
 
-
 /**
- * A test that checks that we load correct resources in
- * ResourceUnfoldTransitionConfig as we use strings there instead of R constants.
- * Internal Android resource constants are not available in public APIs,
- * so we can't use them there directly.
+ * A test that checks that we load correct resources in ResourceUnfoldTransitionConfig as we use
+ * strings there instead of R constants. Internal Android resource constants are not available in
+ * public APIs, so we can't use them there directly.
  */
 @RunWith(AndroidTestingRunner::class)
 @SmallTest
@@ -36,19 +34,31 @@ class ResourceUnfoldTransitionConfigTest : SysuiTestCase() {
 
     @Test
     fun testIsEnabled() {
-        assertThat(config.isEnabled).isEqualTo(mContext.resources
-            .getBoolean(com.android.internal.R.bool.config_unfoldTransitionEnabled))
+        assertThat(config.isEnabled)
+            .isEqualTo(
+                mContext.resources.getBoolean(
+                    com.android.internal.R.bool.config_unfoldTransitionEnabled
+                )
+            )
     }
 
     @Test
     fun testHingeAngleEnabled() {
-        assertThat(config.isHingeAngleEnabled).isEqualTo(mContext.resources
-            .getBoolean(com.android.internal.R.bool.config_unfoldTransitionHingeAngle))
+        assertThat(config.isHingeAngleEnabled)
+            .isEqualTo(
+                mContext.resources.getBoolean(
+                    com.android.internal.R.bool.config_unfoldTransitionHingeAngle
+                )
+            )
     }
 
     @Test
     fun testHalfFoldedTimeout() {
-        assertThat(config.halfFoldedTimeoutMillis).isEqualTo(mContext.resources
-            .getInteger(com.android.internal.R.integer.config_unfoldTransitionHalfFoldedTimeout))
+        assertThat(config.halfFoldedTimeoutMillis)
+            .isEqualTo(
+                mContext.resources.getInteger(
+                    com.android.internal.R.integer.config_unfoldTransitionHalfFoldedTimeout
+                )
+            )
     }
 }

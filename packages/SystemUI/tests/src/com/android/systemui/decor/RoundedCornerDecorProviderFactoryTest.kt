@@ -20,8 +20,8 @@ import android.testing.AndroidTestingRunner
 import android.util.Size
 import android.view.DisplayCutout
 import androidx.test.filters.SmallTest
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
+import com.android.systemui.res.R
 import org.junit.Assert
 import org.junit.Before
 import org.junit.Test
@@ -48,7 +48,7 @@ class RoundedCornerDecorProviderFactoryTest : SysuiTestCase() {
         Mockito.doReturn(false).`when`(roundedCornerResDelegate).hasBottom
 
         roundedCornerDecorProviderFactory =
-                RoundedCornerDecorProviderFactory(roundedCornerResDelegate)
+            RoundedCornerDecorProviderFactory(roundedCornerResDelegate)
 
         Assert.assertEquals(false, roundedCornerDecorProviderFactory.hasProviders)
         Assert.assertEquals(0, roundedCornerDecorProviderFactory.providers.size)
@@ -61,21 +61,27 @@ class RoundedCornerDecorProviderFactoryTest : SysuiTestCase() {
         Mockito.doReturn(Size(1, 1)).`when`(roundedCornerResDelegate).topRoundedSize
 
         roundedCornerDecorProviderFactory =
-                RoundedCornerDecorProviderFactory(roundedCornerResDelegate)
+            RoundedCornerDecorProviderFactory(roundedCornerResDelegate)
 
         Assert.assertEquals(true, roundedCornerDecorProviderFactory.hasProviders)
         roundedCornerDecorProviderFactory.providers.let { providers ->
             Assert.assertEquals(2, providers.size)
-            Assert.assertEquals(1, providers.count {
-                ((it.viewId == R.id.rounded_corner_top_left)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
-            })
-            Assert.assertEquals(1, providers.count {
-                ((it.viewId == R.id.rounded_corner_top_right)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
-            })
+            Assert.assertEquals(
+                1,
+                providers.count {
+                    ((it.viewId == R.id.rounded_corner_top_left) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
+                }
+            )
+            Assert.assertEquals(
+                1,
+                providers.count {
+                    ((it.viewId == R.id.rounded_corner_top_right) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
+                }
+            )
         }
     }
 
@@ -86,21 +92,27 @@ class RoundedCornerDecorProviderFactoryTest : SysuiTestCase() {
         Mockito.doReturn(Size(1, 1)).`when`(roundedCornerResDelegate).bottomRoundedSize
 
         roundedCornerDecorProviderFactory =
-                RoundedCornerDecorProviderFactory(roundedCornerResDelegate)
+            RoundedCornerDecorProviderFactory(roundedCornerResDelegate)
 
         Assert.assertEquals(true, roundedCornerDecorProviderFactory.hasProviders)
         roundedCornerDecorProviderFactory.providers.let { providers ->
             Assert.assertEquals(2, providers.size)
-            Assert.assertEquals(1, providers.count {
-                ((it.viewId == R.id.rounded_corner_bottom_left)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
-            })
-            Assert.assertEquals(1, providers.count {
-                ((it.viewId == R.id.rounded_corner_bottom_right)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
-            })
+            Assert.assertEquals(
+                1,
+                providers.count {
+                    ((it.viewId == R.id.rounded_corner_bottom_left) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
+                }
+            )
+            Assert.assertEquals(
+                1,
+                providers.count {
+                    ((it.viewId == R.id.rounded_corner_bottom_right) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
+                }
+            )
         }
     }
 
@@ -112,31 +124,43 @@ class RoundedCornerDecorProviderFactoryTest : SysuiTestCase() {
         Mockito.doReturn(Size(10, 10)).`when`(roundedCornerResDelegate).bottomRoundedSize
 
         roundedCornerDecorProviderFactory =
-                RoundedCornerDecorProviderFactory(roundedCornerResDelegate)
+            RoundedCornerDecorProviderFactory(roundedCornerResDelegate)
 
         Assert.assertEquals(true, roundedCornerDecorProviderFactory.hasProviders)
         roundedCornerDecorProviderFactory.providers.let { providers ->
             Assert.assertEquals(4, providers.size)
-            Assert.assertEquals(1, providers.count {
-                ((it.viewId == R.id.rounded_corner_top_left)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
-            })
-            Assert.assertEquals(1, providers.count {
-                ((it.viewId == R.id.rounded_corner_top_right)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
-            })
-            Assert.assertEquals(1, providers.count {
-                ((it.viewId == R.id.rounded_corner_bottom_left)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
-            })
-            Assert.assertEquals(1, providers.count {
-                ((it.viewId == R.id.rounded_corner_bottom_right)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM)
-                        and it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
-            })
+            Assert.assertEquals(
+                1,
+                providers.count {
+                    ((it.viewId == R.id.rounded_corner_top_left) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
+                }
+            )
+            Assert.assertEquals(
+                1,
+                providers.count {
+                    ((it.viewId == R.id.rounded_corner_top_right) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_TOP) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
+                }
+            )
+            Assert.assertEquals(
+                1,
+                providers.count {
+                    ((it.viewId == R.id.rounded_corner_bottom_left) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_LEFT))
+                }
+            )
+            Assert.assertEquals(
+                1,
+                providers.count {
+                    ((it.viewId == R.id.rounded_corner_bottom_right) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_BOTTOM) and
+                        it.alignedBounds.contains(DisplayCutout.BOUNDS_POSITION_RIGHT))
+                }
+            )
         }
     }
 }

@@ -41,7 +41,7 @@ class TileRequestDialogEventLoggerTest : SysuiTestCase() {
 
     private lateinit var uiEventLogger: UiEventLoggerFake
     private val instanceIdSequence =
-            InstanceIdSequenceFake(TileRequestDialogEventLogger.MAX_INSTANCE_ID)
+        InstanceIdSequenceFake(TileRequestDialogEventLogger.MAX_INSTANCE_ID)
     private lateinit var logger: TileRequestDialogEventLogger
 
     @Before
@@ -65,8 +65,8 @@ class TileRequestDialogEventLoggerTest : SysuiTestCase() {
 
         assertThat(uiEventLogger.numLogs()).isEqualTo(1)
         uiEventLogger[0].match(
-                TileRequestDialogEvent.TILE_REQUEST_DIALOG_TILE_ALREADY_ADDED,
-                instanceId
+            TileRequestDialogEvent.TILE_REQUEST_DIALOG_TILE_ALREADY_ADDED,
+            instanceId
         )
     }
 
@@ -83,9 +83,9 @@ class TileRequestDialogEventLoggerTest : SysuiTestCase() {
     fun testLogDialogDismissed() {
         val instanceId = instanceIdSequence.newInstanceId()
         logger.logUserResponse(
-                StatusBarManager.TILE_ADD_REQUEST_RESULT_DIALOG_DISMISSED,
-                PACKAGE_NAME,
-                instanceId
+            StatusBarManager.TILE_ADD_REQUEST_RESULT_DIALOG_DISMISSED,
+            PACKAGE_NAME,
+            instanceId
         )
 
         assertThat(uiEventLogger.numLogs()).isEqualTo(1)
@@ -96,23 +96,25 @@ class TileRequestDialogEventLoggerTest : SysuiTestCase() {
     fun testLogDialogTileNotAdded() {
         val instanceId = instanceIdSequence.newInstanceId()
         logger.logUserResponse(
-                StatusBarManager.TILE_ADD_REQUEST_RESULT_TILE_NOT_ADDED,
-                PACKAGE_NAME,
-                instanceId
+            StatusBarManager.TILE_ADD_REQUEST_RESULT_TILE_NOT_ADDED,
+            PACKAGE_NAME,
+            instanceId
         )
 
         assertThat(uiEventLogger.numLogs()).isEqualTo(1)
-        uiEventLogger[0]
-                .match(TileRequestDialogEvent.TILE_REQUEST_DIALOG_TILE_NOT_ADDED, instanceId)
+        uiEventLogger[0].match(
+            TileRequestDialogEvent.TILE_REQUEST_DIALOG_TILE_NOT_ADDED,
+            instanceId
+        )
     }
 
     @Test
     fun testLogDialogTileAdded() {
         val instanceId = instanceIdSequence.newInstanceId()
         logger.logUserResponse(
-                StatusBarManager.TILE_ADD_REQUEST_RESULT_TILE_ADDED,
-                PACKAGE_NAME,
-                instanceId
+            StatusBarManager.TILE_ADD_REQUEST_RESULT_TILE_ADDED,
+            PACKAGE_NAME,
+            instanceId
         )
 
         assertThat(uiEventLogger.numLogs()).isEqualTo(1)
@@ -122,11 +124,7 @@ class TileRequestDialogEventLoggerTest : SysuiTestCase() {
     @Test(expected = IllegalArgumentException::class)
     fun testLogResponseInvalid_throws() {
         val instanceId = instanceIdSequence.newInstanceId()
-        logger.logUserResponse(
-                -1,
-                PACKAGE_NAME,
-                instanceId
-        )
+        logger.logUserResponse(-1, PACKAGE_NAME, instanceId)
     }
 
     private fun UiEventLoggerFake.FakeUiEvent.match(

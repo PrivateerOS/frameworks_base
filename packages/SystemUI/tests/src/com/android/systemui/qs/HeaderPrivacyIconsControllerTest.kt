@@ -39,44 +39,31 @@ import org.mockito.Mockito
 import org.mockito.Mockito.never
 import org.mockito.Mockito.times
 import org.mockito.Mockito.verify
-import org.mockito.MockitoAnnotations
 import org.mockito.Mockito.`when` as whenever
+import org.mockito.MockitoAnnotations
 
 private fun <T> eq(value: T): T = Mockito.eq(value) ?: value
+
 private fun <T> any(): T = Mockito.any<T>()
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
 class HeaderPrivacyIconsControllerTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var privacyItemController: PrivacyItemController
-    @Mock
-    private lateinit var uiEventLogger: UiEventLogger
-    @Mock
-    private lateinit var privacyChip: OngoingPrivacyChip
-    @Mock
-    private lateinit var privacyDialogController: PrivacyDialogController
-    @Mock
-    private lateinit var privacyDialogControllerV2: PrivacyDialogControllerV2
-    @Mock
-    private lateinit var privacyLogger: PrivacyLogger
-    @Mock
-    private lateinit var iconContainer: StatusIconContainer
-    @Mock
-    private lateinit var permissionManager: PermissionManager
-    @Mock
-    private lateinit var activityStarter: ActivityStarter
-    @Mock
-    private lateinit var appOpsController: AppOpsController
-    @Mock
-    private lateinit var broadcastDispatcher: BroadcastDispatcher
-    @Mock
-    private lateinit var safetyCenterManager: SafetyCenterManager
-    @Mock
-    private lateinit var deviceProvisionedController: DeviceProvisionedController
-    @Mock
-    private lateinit var featureFlags: FeatureFlags
+    @Mock private lateinit var privacyItemController: PrivacyItemController
+    @Mock private lateinit var uiEventLogger: UiEventLogger
+    @Mock private lateinit var privacyChip: OngoingPrivacyChip
+    @Mock private lateinit var privacyDialogController: PrivacyDialogController
+    @Mock private lateinit var privacyDialogControllerV2: PrivacyDialogControllerV2
+    @Mock private lateinit var privacyLogger: PrivacyLogger
+    @Mock private lateinit var iconContainer: StatusIconContainer
+    @Mock private lateinit var permissionManager: PermissionManager
+    @Mock private lateinit var activityStarter: ActivityStarter
+    @Mock private lateinit var appOpsController: AppOpsController
+    @Mock private lateinit var broadcastDispatcher: BroadcastDispatcher
+    @Mock private lateinit var safetyCenterManager: SafetyCenterManager
+    @Mock private lateinit var deviceProvisionedController: DeviceProvisionedController
+    @Mock private lateinit var featureFlags: FeatureFlags
 
     private val uiExecutor = FakeExecutor(FakeSystemClock())
     private val backgroundExecutor = FakeExecutor(FakeSystemClock())
@@ -97,7 +84,8 @@ class HeaderPrivacyIconsControllerTest : SysuiTestCase() {
         microphoneSlotName = context.getString(com.android.internal.R.string.status_bar_microphone)
         locationSlotName = context.getString(com.android.internal.R.string.status_bar_location)
 
-        controller = HeaderPrivacyIconsController(
+        controller =
+            HeaderPrivacyIconsController(
                 privacyItemController,
                 uiEventLogger,
                 privacyChip,
@@ -114,7 +102,7 @@ class HeaderPrivacyIconsControllerTest : SysuiTestCase() {
                 safetyCenterManager,
                 deviceProvisionedController,
                 featureFlags
-        )
+            )
 
         backgroundExecutor.runAllReady()
     }
@@ -186,7 +174,7 @@ class HeaderPrivacyIconsControllerTest : SysuiTestCase() {
         captor.value.onClick(privacyChip)
         verify(privacyDialogController).showDialog(any(Context::class.java))
         verify(privacyDialogControllerV2, never())
-                .showDialog(any(Context::class.java), any(View::class.java))
+            .showDialog(any(Context::class.java), any(View::class.java))
     }
 
     @Test
@@ -194,11 +182,18 @@ class HeaderPrivacyIconsControllerTest : SysuiTestCase() {
         whenever(featureFlags.isEnabled(Flags.ENABLE_NEW_PRIVACY_DIALOG)).thenReturn(false)
         val receiverCaptor = argumentCaptor<BroadcastReceiver>()
         whenever(safetyCenterManager.isSafetyCenterEnabled).thenReturn(true)
-        verify(broadcastDispatcher).registerReceiver(capture(receiverCaptor),
-                any(), any(), nullable(), anyInt(), nullable())
+        verify(broadcastDispatcher)
+            .registerReceiver(
+                capture(receiverCaptor),
+                any(),
+                any(),
+                nullable(),
+                anyInt(),
+                nullable()
+            )
         receiverCaptor.value.onReceive(
-                context,
-                Intent(SafetyCenterManager.ACTION_SAFETY_CENTER_ENABLED_CHANGED)
+            context,
+            Intent(SafetyCenterManager.ACTION_SAFETY_CENTER_ENABLED_CHANGED)
         )
         backgroundExecutor.runAllReady()
         controller.onParentVisible()
@@ -215,11 +210,18 @@ class HeaderPrivacyIconsControllerTest : SysuiTestCase() {
         whenever(featureFlags.isEnabled(Flags.ENABLE_NEW_PRIVACY_DIALOG)).thenReturn(true)
         val receiverCaptor = argumentCaptor<BroadcastReceiver>()
         whenever(safetyCenterManager.isSafetyCenterEnabled).thenReturn(true)
-        verify(broadcastDispatcher).registerReceiver(capture(receiverCaptor),
-                any(), any(), nullable(), anyInt(), nullable())
+        verify(broadcastDispatcher)
+            .registerReceiver(
+                capture(receiverCaptor),
+                any(),
+                any(),
+                nullable(),
+                anyInt(),
+                nullable()
+            )
         receiverCaptor.value.onReceive(
-                context,
-                Intent(SafetyCenterManager.ACTION_SAFETY_CENTER_ENABLED_CHANGED)
+            context,
+            Intent(SafetyCenterManager.ACTION_SAFETY_CENTER_ENABLED_CHANGED)
         )
         backgroundExecutor.runAllReady()
         controller.onParentVisible()
@@ -247,10 +249,15 @@ class HeaderPrivacyIconsControllerTest : SysuiTestCase() {
         val broadcastReceiverCaptor = argumentCaptor<BroadcastReceiver>()
         val intentFilterCaptor = argumentCaptor<IntentFilter>()
         // Broadcast receiver is registered on init and when privacy chip is attached
-        verify(broadcastDispatcher, times(2)).registerReceiver(
-            capture(broadcastReceiverCaptor),
-            capture(intentFilterCaptor), any(), nullable(), anyInt(), nullable()
-        )
+        verify(broadcastDispatcher, times(2))
+            .registerReceiver(
+                capture(broadcastReceiverCaptor),
+                capture(intentFilterCaptor),
+                any(),
+                nullable(),
+                anyInt(),
+                nullable()
+            )
     }
 
     @Test

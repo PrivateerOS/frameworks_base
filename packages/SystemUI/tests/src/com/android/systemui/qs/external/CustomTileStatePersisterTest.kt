@@ -58,30 +58,26 @@ class CustomTileStatePersisterTest : SysuiTestCase() {
 
         private fun Tile.isEqualTo(other: Tile): Boolean {
             return state == other.state &&
-                    label == other.label &&
-                    subtitle == other.subtitle &&
-                    contentDescription == other.contentDescription &&
-                    stateDescription == other.stateDescription
+                label == other.label &&
+                subtitle == other.subtitle &&
+                contentDescription == other.contentDescription &&
+                stateDescription == other.stateDescription
         }
     }
 
-    @Mock
-    private lateinit var mockContext: Context
-    @Mock
-    private lateinit var sharedPreferences: SharedPreferences
-    @Mock(answer = Answers.RETURNS_SELF)
-    private lateinit var editor: SharedPreferences.Editor
+    @Mock private lateinit var mockContext: Context
+    @Mock private lateinit var sharedPreferences: SharedPreferences
+    @Mock(answer = Answers.RETURNS_SELF) private lateinit var editor: SharedPreferences.Editor
     private lateinit var tile: Tile
     private lateinit var customTileStatePersister: CustomTileStatePersister
 
-    @Captor
-    private lateinit var stringCaptor: ArgumentCaptor<String>
+    @Captor private lateinit var stringCaptor: ArgumentCaptor<String>
 
     @Before
     fun setUp() {
         MockitoAnnotations.initMocks(this)
         `when`(mockContext.getSharedPreferences(anyString(), anyInt()))
-                .thenReturn(sharedPreferences)
+            .thenReturn(sharedPreferences)
         `when`(sharedPreferences.edit()).thenReturn(editor)
 
         tile = Tile()
@@ -116,16 +112,14 @@ class CustomTileStatePersisterTest : SysuiTestCase() {
         }
 
         `when`(sharedPreferences.getString(eq(KEY.toString()), any()))
-                .thenReturn(writeToString(tile))
+            .thenReturn(writeToString(tile))
 
         assertThat(tile.isEqualTo(customTileStatePersister.readState(KEY)!!)).isTrue()
     }
 
     @Test
     fun testReadStateDefault() {
-        `when`(sharedPreferences.getString(any(), any())).thenAnswer {
-            it.getArgument(1)
-        }
+        `when`(sharedPreferences.getString(any(), any())).thenAnswer { it.getArgument(1) }
 
         assertThat(customTileStatePersister.readState(KEY)).isNull()
     }
@@ -146,7 +140,7 @@ class CustomTileStatePersisterTest : SysuiTestCase() {
         assertThat(tile.label).isNull()
 
         `when`(sharedPreferences.getString(eq(KEY.toString()), any()))
-                .thenReturn(writeToString(tile))
+            .thenReturn(writeToString(tile))
 
         assertThat(customTileStatePersister.readState(KEY)!!.label).isNull()
     }
@@ -163,7 +157,7 @@ class CustomTileStatePersisterTest : SysuiTestCase() {
         tile.setDefaultLabel(TEST_DEFAULT_LABEL)
 
         `when`(sharedPreferences.getString(eq(KEY.toString()), any()))
-                .thenReturn(writeToString(tile))
+            .thenReturn(writeToString(tile))
 
         assertThat(customTileStatePersister.readState(KEY)!!.label).isNull()
     }

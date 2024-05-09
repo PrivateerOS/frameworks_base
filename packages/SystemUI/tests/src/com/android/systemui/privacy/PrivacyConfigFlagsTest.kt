@@ -44,24 +44,19 @@ class PrivacyConfigFlagsTest : SysuiTestCase() {
         private const val MIC_CAMERA = SystemUiDeviceConfigFlags.PROPERTY_MIC_CAMERA_ENABLED
         private const val LOCATION = SystemUiDeviceConfigFlags.PROPERTY_LOCATION_INDICATORS_ENABLED
         private const val MEDIA_PROJECTION =
-                SystemUiDeviceConfigFlags.PROPERTY_MEDIA_PROJECTION_INDICATORS_ENABLED
+            SystemUiDeviceConfigFlags.PROPERTY_MEDIA_PROJECTION_INDICATORS_ENABLED
     }
 
     private lateinit var privacyConfig: PrivacyConfig
 
-    @Mock
-    private lateinit var callback: PrivacyConfig.Callback
-    @Mock
-    private lateinit var dumpManager: DumpManager
+    @Mock private lateinit var callback: PrivacyConfig.Callback
+    @Mock private lateinit var dumpManager: DumpManager
 
     private lateinit var executor: FakeExecutor
     private lateinit var deviceConfigProxy: DeviceConfigProxy
 
     fun createPrivacyConfig(): PrivacyConfig {
-        return PrivacyConfig(
-                executor,
-                deviceConfigProxy,
-                dumpManager)
+        return PrivacyConfig(executor, deviceConfigProxy, dumpManager)
     }
 
     @Before
@@ -140,10 +135,10 @@ class PrivacyConfigFlagsTest : SysuiTestCase() {
 
     private fun changeProperty(name: String, value: Boolean?) {
         deviceConfigProxy.setProperty(
-                DeviceConfig.NAMESPACE_PRIVACY,
-                name,
-                value?.toString(),
-                false
+            DeviceConfig.NAMESPACE_PRIVACY,
+            name,
+            value?.toString(),
+            false
         )
     }
 }

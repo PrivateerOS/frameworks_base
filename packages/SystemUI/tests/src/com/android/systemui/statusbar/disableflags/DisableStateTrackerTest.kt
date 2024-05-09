@@ -48,7 +48,7 @@ class DisableStateTrackerTest : SysuiTestCase() {
 
     @Test
     fun startTracking_commandQueueGetsCallback() {
-        underTest = DisableStateTracker(0, 0) { }
+        underTest = DisableStateTracker(0, 0) {}
 
         underTest.startTracking(commandQueue, displayId = 0)
 
@@ -57,7 +57,7 @@ class DisableStateTrackerTest : SysuiTestCase() {
 
     @Test
     fun stopTracking_commandQueueLosesCallback() {
-        underTest = DisableStateTracker(0, 0) { }
+        underTest = DisableStateTracker(0, 0) {}
 
         underTest.stopTracking(commandQueue)
 
@@ -66,7 +66,7 @@ class DisableStateTrackerTest : SysuiTestCase() {
 
     @Test
     fun disable_hadNotStartedTracking_isDisabledFalse() {
-        underTest = DisableStateTracker(DISABLE_CLOCK, 0) { }
+        underTest = DisableStateTracker(DISABLE_CLOCK, 0) {}
 
         underTest.disable(displayId = 0, state1 = DISABLE_CLOCK, state2 = 0, animate = false)
 
@@ -75,7 +75,7 @@ class DisableStateTrackerTest : SysuiTestCase() {
 
     @Test
     fun disable_wrongDisplayId_isDisabledFalse() {
-        underTest = DisableStateTracker(DISABLE_CLOCK, 0) { }
+        underTest = DisableStateTracker(DISABLE_CLOCK, 0) {}
         underTest.startTracking(commandQueue, displayId = 15)
 
         underTest.disable(displayId = 20, state1 = DISABLE_CLOCK, state2 = 0, animate = false)
@@ -85,11 +85,14 @@ class DisableStateTrackerTest : SysuiTestCase() {
 
     @Test
     fun disable_irrelevantFlagsUpdated_isDisabledFalse() {
-        underTest = DisableStateTracker(DISABLE_CLOCK, DISABLE2_GLOBAL_ACTIONS) { }
+        underTest = DisableStateTracker(DISABLE_CLOCK, DISABLE2_GLOBAL_ACTIONS) {}
         underTest.startTracking(commandQueue, DISPLAY_ID)
 
         underTest.disable(
-            DISPLAY_ID, state1 = DISABLE_EXPAND, state2 = DISABLE2_QUICK_SETTINGS, animate = false
+            DISPLAY_ID,
+            state1 = DISABLE_EXPAND,
+            state2 = DISABLE2_QUICK_SETTINGS,
+            animate = false
         )
 
         assertThat(underTest.isDisabled).isFalse()
@@ -97,10 +100,11 @@ class DisableStateTrackerTest : SysuiTestCase() {
 
     @Test
     fun disable_partOfMask1True_isDisabledTrue() {
-        underTest = DisableStateTracker(
-            mask1 = DISABLE_CLOCK or DISABLE_EXPAND or DISABLE_NAVIGATION,
-            mask2 = DISABLE2_GLOBAL_ACTIONS
-        ) { }
+        underTest =
+            DisableStateTracker(
+                mask1 = DISABLE_CLOCK or DISABLE_EXPAND or DISABLE_NAVIGATION,
+                mask2 = DISABLE2_GLOBAL_ACTIONS
+            ) {}
         underTest.startTracking(commandQueue, DISPLAY_ID)
 
         underTest.disable(DISPLAY_ID, state1 = DISABLE_EXPAND, state2 = 0, animate = false)
@@ -110,10 +114,11 @@ class DisableStateTrackerTest : SysuiTestCase() {
 
     @Test
     fun disable_partOfMask2True_isDisabledTrue() {
-        underTest = DisableStateTracker(
-            mask1 = DISABLE_CLOCK,
-            mask2 = DISABLE2_GLOBAL_ACTIONS or DISABLE2_SYSTEM_ICONS
-        ) { }
+        underTest =
+            DisableStateTracker(
+                mask1 = DISABLE_CLOCK,
+                mask2 = DISABLE2_GLOBAL_ACTIONS or DISABLE2_SYSTEM_ICONS
+            ) {}
         underTest.startTracking(commandQueue, DISPLAY_ID)
 
         underTest.disable(DISPLAY_ID, state1 = 0, state2 = DISABLE2_SYSTEM_ICONS, animate = false)
@@ -125,10 +130,10 @@ class DisableStateTrackerTest : SysuiTestCase() {
     fun disable_isDisabledChangesFromFalseToTrue_callbackNotified() {
         var callbackCalled = false
 
-        underTest = DisableStateTracker(
-            mask1 = DISABLE_CLOCK,
-            mask2 = DISABLE2_GLOBAL_ACTIONS
-        ) { callbackCalled = true }
+        underTest =
+            DisableStateTracker(mask1 = DISABLE_CLOCK, mask2 = DISABLE2_GLOBAL_ACTIONS) {
+                callbackCalled = true
+            }
         underTest.startTracking(commandQueue, DISPLAY_ID)
 
         underTest.disable(DISPLAY_ID, state1 = DISABLE_CLOCK, state2 = 0, animate = false)
@@ -140,10 +145,10 @@ class DisableStateTrackerTest : SysuiTestCase() {
     fun disable_isDisabledChangesFromTrueToFalse_callbackNotified() {
         var callbackCalled: Boolean
 
-        underTest = DisableStateTracker(
-            mask1 = DISABLE_CLOCK,
-            mask2 = DISABLE2_GLOBAL_ACTIONS
-        ) { callbackCalled = true }
+        underTest =
+            DisableStateTracker(mask1 = DISABLE_CLOCK, mask2 = DISABLE2_GLOBAL_ACTIONS) {
+                callbackCalled = true
+            }
         underTest.startTracking(commandQueue, DISPLAY_ID)
 
         // First, update isDisabled to true
@@ -160,10 +165,11 @@ class DisableStateTrackerTest : SysuiTestCase() {
 
     @Test
     fun disable_manyUpdates_isDisabledUpdatesAppropriately() {
-        underTest = DisableStateTracker(
-            mask1 = DISABLE_CLOCK or DISABLE_EXPAND or DISABLE_NAVIGATION,
-            mask2 = DISABLE2_GLOBAL_ACTIONS or DISABLE2_SYSTEM_ICONS
-        ) { }
+        underTest =
+            DisableStateTracker(
+                mask1 = DISABLE_CLOCK or DISABLE_EXPAND or DISABLE_NAVIGATION,
+                mask2 = DISABLE2_GLOBAL_ACTIONS or DISABLE2_SYSTEM_ICONS
+            ) {}
         underTest.startTracking(commandQueue, DISPLAY_ID)
 
         // All flags from mask1 -> isDisabled = true

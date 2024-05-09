@@ -25,25 +25,22 @@ import android.content.pm.ParceledListSlice
 import android.graphics.Color
 import android.graphics.drawable.ColorDrawable
 import android.print.PrintManager.PRINT_SPOOLER_PACKAGE_NAME
-import androidx.test.filters.SmallTest
 import android.testing.AndroidTestingRunner
 import android.testing.TestableLooper
 import android.view.View
-
+import androidx.test.filters.SmallTest
 import com.android.systemui.SysuiTestCase
-
 import org.junit.Assert.assertEquals
 import org.junit.Before
-import org.junit.runner.RunWith
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.mockito.Answers
-import org.mockito.ArgumentMatchers.anyBoolean
 import org.mockito.ArgumentMatchers.eq
 import org.mockito.Mock
 import org.mockito.Mockito
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.times
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
 
 @SmallTest
@@ -59,12 +56,10 @@ class ChannelEditorDialogControllerTest : SysuiTestCase() {
 
     private val appIcon = ColorDrawable(Color.MAGENTA)
 
-    @Mock
-    private lateinit var mockNoMan: INotificationManager
+    @Mock private lateinit var mockNoMan: INotificationManager
     @Mock(answer = Answers.RETURNS_SELF)
     private lateinit var dialogBuilder: ChannelEditorDialog.Builder
-    @Mock
-    private lateinit var dialog: ChannelEditorDialog
+    @Mock private lateinit var dialog: ChannelEditorDialog
 
     @Before
     fun setup() {
@@ -74,17 +69,25 @@ class ChannelEditorDialogControllerTest : SysuiTestCase() {
 
         channel1 = NotificationChannel(TEST_CHANNEL, TEST_CHANNEL_NAME, IMPORTANCE_DEFAULT)
         channel2 = NotificationChannel(TEST_CHANNEL2, TEST_CHANNEL_NAME2, IMPORTANCE_NONE)
-        channelDefault = NotificationChannel(
-                NotificationChannel.DEFAULT_CHANNEL_ID, TEST_CHANNEL_NAME, IMPORTANCE_DEFAULT)
+        channelDefault =
+            NotificationChannel(
+                NotificationChannel.DEFAULT_CHANNEL_ID,
+                TEST_CHANNEL_NAME,
+                IMPORTANCE_DEFAULT
+            )
 
         group = NotificationChannelGroup(TEST_GROUP_ID, TEST_GROUP_NAME)
 
-        `when`(mockNoMan.getRecentBlockedNotificationChannelGroupsForPackage(
-                eq(TEST_PACKAGE_NAME), eq(TEST_UID)))
-                .thenReturn(ParceledListSlice(listOf(group)))
+        `when`(
+                mockNoMan.getRecentBlockedNotificationChannelGroupsForPackage(
+                    eq(TEST_PACKAGE_NAME),
+                    eq(TEST_UID)
+                )
+            )
+            .thenReturn(ParceledListSlice(listOf(group)))
 
         `when`(mockNoMan.areNotificationsEnabledForPackage(eq(TEST_PACKAGE_NAME), eq(TEST_UID)))
-                .thenReturn(true)
+            .thenReturn(true)
     }
 
     @Test
@@ -92,8 +95,14 @@ class ChannelEditorDialogControllerTest : SysuiTestCase() {
         channel1.group = group.id
         channel2.group = group.id
         group.channels = listOf(channel1, channel2)
-        controller.prepareDialogForApp(TEST_APP_NAME, TEST_PACKAGE_NAME, TEST_UID,
-                channel1, appIcon, clickListener)
+        controller.prepareDialogForApp(
+            TEST_APP_NAME,
+            TEST_PACKAGE_NAME,
+            TEST_UID,
+            channel1,
+            appIcon,
+            clickListener
+        )
 
         assertEquals(2, controller.channelList.size)
     }
@@ -102,11 +111,20 @@ class ChannelEditorDialogControllerTest : SysuiTestCase() {
     fun testPrepareDialogForApp_onlyDefaultChannel() {
         group.addChannel(channelDefault)
 
-        controller.prepareDialogForApp(TEST_APP_NAME, TEST_PACKAGE_NAME, TEST_UID,
-                channelDefault, appIcon, clickListener)
+        controller.prepareDialogForApp(
+            TEST_APP_NAME,
+            TEST_PACKAGE_NAME,
+            TEST_UID,
+            channelDefault,
+            appIcon,
+            clickListener
+        )
 
-        assertEquals("No channels should be shown when there is only the miscellaneous channel",
-                0, controller.channelList.size)
+        assertEquals(
+            "No channels should be shown when there is only the miscellaneous channel",
+            0,
+            controller.channelList.size
+        )
     }
 
     @Test
@@ -119,92 +137,143 @@ class ChannelEditorDialogControllerTest : SysuiTestCase() {
         val channel5 = NotificationChannel("test_channel_5", "Test channel 5", IMPORTANCE_DEFAULT)
         channel5.group = group.id
 
-        `when`(mockNoMan.getRecentBlockedNotificationChannelGroupsForPackage(
-                eq(TEST_PACKAGE_NAME), eq(TEST_UID)))
-                .thenReturn(ParceledListSlice(listOf(group, group2)))
+        `when`(
+                mockNoMan.getRecentBlockedNotificationChannelGroupsForPackage(
+                    eq(TEST_PACKAGE_NAME),
+                    eq(TEST_UID)
+                )
+            )
+            .thenReturn(ParceledListSlice(listOf(group, group2)))
 
         group.channels = listOf(channel1, channel2, channel4, channel5)
         group2.channels = listOf(channel3)
 
-        controller.prepareDialogForApp(TEST_APP_NAME, TEST_PACKAGE_NAME, TEST_UID,
-                channel1, appIcon, clickListener)
+        controller.prepareDialogForApp(
+            TEST_APP_NAME,
+            TEST_PACKAGE_NAME,
+            TEST_UID,
+            channel1,
+            appIcon,
+            clickListener
+        )
 
-        assertEquals("ChannelEditorDialog should show all channels",
-                5, controller.channelList.size)
+        assertEquals("ChannelEditorDialog should show all channels", 5, controller.channelList.size)
     }
 
     @Test
     fun testApply_demoteChannel() {
         group.channels = listOf(channel1, channel2)
-        controller.prepareDialogForApp(TEST_APP_NAME, TEST_PACKAGE_NAME, TEST_UID,
-                channel1, appIcon, clickListener)
+        controller.prepareDialogForApp(
+            TEST_APP_NAME,
+            TEST_PACKAGE_NAME,
+            TEST_UID,
+            channel1,
+            appIcon,
+            clickListener
+        )
 
         // propose an adjustment of channel1
         controller.proposeEditForChannel(channel1, IMPORTANCE_NONE)
 
         controller.apply()
 
-        assertEquals("Proposed edits should take effect after apply",
-                IMPORTANCE_NONE, channel1.importance)
+        assertEquals(
+            "Proposed edits should take effect after apply",
+            IMPORTANCE_NONE,
+            channel1.importance
+        )
 
         // Channel 2 shouldn't have changed
-        assertEquals("Proposed edits should take effect after apply",
-                IMPORTANCE_NONE, channel2.importance)
+        assertEquals(
+            "Proposed edits should take effect after apply",
+            IMPORTANCE_NONE,
+            channel2.importance
+        )
     }
 
     @Test
     fun testApply_promoteChannel() {
         group.channels = listOf(channel1, channel2)
-        controller.prepareDialogForApp(TEST_APP_NAME, TEST_PACKAGE_NAME, TEST_UID,
-                channel1, appIcon, clickListener)
+        controller.prepareDialogForApp(
+            TEST_APP_NAME,
+            TEST_PACKAGE_NAME,
+            TEST_UID,
+            channel1,
+            appIcon,
+            clickListener
+        )
 
         // propose an adjustment of channel1
         controller.proposeEditForChannel(channel2, IMPORTANCE_DEFAULT)
 
         controller.apply()
 
-        assertEquals("Proposed edits should take effect after apply",
-                IMPORTANCE_DEFAULT, channel2.importance)
+        assertEquals(
+            "Proposed edits should take effect after apply",
+            IMPORTANCE_DEFAULT,
+            channel2.importance
+        )
 
         // Channel 1 shouldn't have changed
-        assertEquals("Proposed edits should take effect after apply",
-                IMPORTANCE_DEFAULT, channel1.importance)
+        assertEquals(
+            "Proposed edits should take effect after apply",
+            IMPORTANCE_DEFAULT,
+            channel1.importance
+        )
     }
 
     @Test
     fun testApply_demoteApp() {
         group.channels = listOf(channel1, channel2)
-        controller.prepareDialogForApp(TEST_APP_NAME, TEST_PACKAGE_NAME, TEST_UID,
-                channel1, appIcon, clickListener)
+        controller.prepareDialogForApp(
+            TEST_APP_NAME,
+            TEST_PACKAGE_NAME,
+            TEST_UID,
+            channel1,
+            appIcon,
+            clickListener
+        )
 
         controller.proposeSetAppNotificationsEnabled(false)
         controller.apply()
 
-        verify(mockNoMan, times(1)).setNotificationsEnabledForPackage(
-                eq(TEST_PACKAGE_NAME), eq(TEST_UID), eq(false))
+        verify(mockNoMan, times(1))
+            .setNotificationsEnabledForPackage(eq(TEST_PACKAGE_NAME), eq(TEST_UID), eq(false))
     }
 
     @Test
     fun testApply_promoteApp() {
         // App starts out disabled
         `when`(mockNoMan.areNotificationsEnabledForPackage(eq(TEST_PACKAGE_NAME), eq(TEST_UID)))
-                .thenReturn(false)
+            .thenReturn(false)
 
-        controller.prepareDialogForApp(TEST_APP_NAME, TEST_PACKAGE_NAME, TEST_UID,
-                channel1, appIcon, clickListener)
+        controller.prepareDialogForApp(
+            TEST_APP_NAME,
+            TEST_PACKAGE_NAME,
+            TEST_UID,
+            channel1,
+            appIcon,
+            clickListener
+        )
         controller.proposeSetAppNotificationsEnabled(true)
         controller.apply()
 
-        verify(mockNoMan, times(1)).setNotificationsEnabledForPackage(
-                eq(TEST_PACKAGE_NAME), eq(TEST_UID), eq(true))
+        verify(mockNoMan, times(1))
+            .setNotificationsEnabledForPackage(eq(TEST_PACKAGE_NAME), eq(TEST_UID), eq(true))
     }
 
     @Test
     fun testSettingsClickListenerNull_noCrash() {
         // GIVEN editor dialog
         group.channels = listOf(channel1, channel2)
-        controller.prepareDialogForApp(TEST_APP_NAME, TEST_PACKAGE_NAME, TEST_UID,
-                channel1, appIcon, null)
+        controller.prepareDialogForApp(
+            TEST_APP_NAME,
+            TEST_PACKAGE_NAME,
+            TEST_UID,
+            channel1,
+            appIcon,
+            null
+        )
 
         // WHEN user taps settings
         // Pass in any old view, it should never actually be used
@@ -219,8 +288,14 @@ class ChannelEditorDialogControllerTest : SysuiTestCase() {
         `when`(dialogBuilder.build()).thenReturn(dialog)
 
         group.channels = listOf(channel1, channel2)
-        controller.prepareDialogForApp(TEST_APP_NAME, TEST_PACKAGE_NAME, TEST_UID,
-                channel1, appIcon, null)
+        controller.prepareDialogForApp(
+            TEST_APP_NAME,
+            TEST_PACKAGE_NAME,
+            TEST_UID,
+            channel1,
+            appIcon,
+            null
+        )
 
         // WHEN the user proposes a change
         controller.proposeEditForChannel(channel1, IMPORTANCE_NONE)
@@ -236,8 +311,14 @@ class ChannelEditorDialogControllerTest : SysuiTestCase() {
         `when`(dialogBuilder.build()).thenReturn(dialog)
 
         group.channels = listOf(channel1, channel2)
-        controller.prepareDialogForApp(TEST_APP_NAME, TEST_PACKAGE_NAME, TEST_UID,
-                channel1, appIcon, null)
+        controller.prepareDialogForApp(
+            TEST_APP_NAME,
+            TEST_PACKAGE_NAME,
+            TEST_UID,
+            channel1,
+            appIcon,
+            null
+        )
 
         // WHEN the user proposes a change
         controller.proposeEditForChannel(channel1, IMPORTANCE_NONE)
@@ -249,10 +330,10 @@ class ChannelEditorDialogControllerTest : SysuiTestCase() {
         inOrderDialog.verify(dialog, times(1)).updateDoneButtonText(eq(false))
     }
 
-    private val clickListener = object : NotificationInfo.OnSettingsClickListener {
-        override fun onClick(v: View, c: NotificationChannel, appUid: Int) {
+    private val clickListener =
+        object : NotificationInfo.OnSettingsClickListener {
+            override fun onClick(v: View, c: NotificationChannel, appUid: Int) {}
         }
-    }
 
     companion object {
         const val TEST_APP_NAME = "Test App Name"

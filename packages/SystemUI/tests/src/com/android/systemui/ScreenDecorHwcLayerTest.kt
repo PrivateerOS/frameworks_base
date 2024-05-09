@@ -36,8 +36,8 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Mock
 import org.mockito.Mockito
-import org.mockito.MockitoAnnotations
 import org.mockito.Mockito.`when` as whenever
+import org.mockito.MockitoAnnotations
 
 @RunWith(AndroidTestingRunner::class)
 @SmallTest
@@ -54,23 +54,29 @@ class ScreenDecorHwcLayerTest : SysuiTestCase() {
     private val roundedSizeBottom = 20
 
     private lateinit var decorHwcLayer: ScreenDecorHwcLayer
-    private val cutoutTop: DisplayCutout = DisplayCutout.Builder()
-        .setSafeInsets(Insets.of(0, cutoutSize, 0, 0))
-        .setBoundingRectTop(Rect(1, 0, 2, cutoutSize))
-        .build()
+    private val cutoutTop: DisplayCutout =
+        DisplayCutout.Builder()
+            .setSafeInsets(Insets.of(0, cutoutSize, 0, 0))
+            .setBoundingRectTop(Rect(1, 0, 2, cutoutSize))
+            .build()
 
-    private val cutoutRight: DisplayCutout = DisplayCutout.Builder()
-        .setSafeInsets(Insets.of(0, 0, cutoutSize, 0))
-        .setBoundingRectRight(Rect(displayWidth - cutoutSize, 50, displayWidth, 52))
-        .build()
+    private val cutoutRight: DisplayCutout =
+        DisplayCutout.Builder()
+            .setSafeInsets(Insets.of(0, 0, cutoutSize, 0))
+            .setBoundingRectRight(Rect(displayWidth - cutoutSize, 50, displayWidth, 52))
+            .build()
 
     @Before
     fun setUp() {
         MockitoAnnotations.initMocks(this)
         mContext.orCreateTestableResources.addOverride(
-            R.array.config_displayUniqueIdArray, arrayOf<String>())
+            R.array.config_displayUniqueIdArray,
+            arrayOf<String>()
+        )
         mContext.orCreateTestableResources.addOverride(
-            R.bool.config_fillMainBuiltInDisplayCutout, true)
+            R.bool.config_fillMainBuiltInDisplayCutout,
+            true
+        )
 
         val decorationSupport = DisplayDecorationSupport()
         decorationSupport.format = PixelFormat.R_8
@@ -94,7 +100,7 @@ class ScreenDecorHwcLayerTest : SysuiTestCase() {
         decorHwcLayer.calculateTransparentRect()
 
         assertThat(decorHwcLayer.transparentRect)
-                .isEqualTo(Rect(0, 0, decorHwcLayer.width, decorHwcLayer.height))
+            .isEqualTo(Rect(0, 0, decorHwcLayer.width, decorHwcLayer.height))
     }
 
     @Test
@@ -104,7 +110,7 @@ class ScreenDecorHwcLayerTest : SysuiTestCase() {
         decorHwcLayer.calculateTransparentRect()
 
         assertThat(decorHwcLayer.transparentRect)
-                .isEqualTo(Rect(0, cutoutSize, decorHwcLayer.width, decorHwcLayer.height))
+            .isEqualTo(Rect(0, cutoutSize, decorHwcLayer.width, decorHwcLayer.height))
     }
 
     @Test
@@ -114,7 +120,7 @@ class ScreenDecorHwcLayerTest : SysuiTestCase() {
         decorHwcLayer.calculateTransparentRect()
 
         assertThat(decorHwcLayer.transparentRect)
-                .isEqualTo(Rect(0, 0, decorHwcLayer.width - cutoutSize, decorHwcLayer.height))
+            .isEqualTo(Rect(0, 0, decorHwcLayer.width - cutoutSize, decorHwcLayer.height))
     }
 
     @Test
@@ -124,8 +130,14 @@ class ScreenDecorHwcLayerTest : SysuiTestCase() {
         decorHwcLayer.calculateTransparentRect()
 
         assertThat(decorHwcLayer.transparentRect)
-            .isEqualTo(Rect(0, roundedSizeTop, decorHwcLayer.width,
-                decorHwcLayer.height - roundedSizeBottom))
+            .isEqualTo(
+                Rect(
+                    0,
+                    roundedSizeTop,
+                    decorHwcLayer.width,
+                    decorHwcLayer.height - roundedSizeBottom
+                )
+            )
     }
 
     @Test
@@ -147,8 +159,15 @@ class ScreenDecorHwcLayerTest : SysuiTestCase() {
 
     @Test
     fun testTransparentRegion_hasShortEdgeCutout_hasRoundedCorner_hasCutoutProtection() {
-        setupConfigs(cutoutTop, true, true, roundedSizeTop, roundedSizeBottom,
-                RectF(48f, 1f, 52f, 5f), 1f)
+        setupConfigs(
+            cutoutTop,
+            true,
+            true,
+            roundedSizeTop,
+            roundedSizeBottom,
+            RectF(48f, 1f, 52f, 5f),
+            1f
+        )
 
         decorHwcLayer.calculateTransparentRect()
 
@@ -158,8 +177,15 @@ class ScreenDecorHwcLayerTest : SysuiTestCase() {
 
     @Test
     fun testTransparentRegion_hasLongEdgeCutout_hasRoundedCorner_hasCutoutProtection() {
-        setupConfigs(cutoutRight, true, true, roundedSizeTop, roundedSizeBottom,
-                RectF(48f, 1f, 52f, 5f), 1f)
+        setupConfigs(
+            cutoutRight,
+            true,
+            true,
+            roundedSizeTop,
+            roundedSizeBottom,
+            RectF(48f, 1f, 52f, 5f),
+            1f
+        )
 
         decorHwcLayer.calculateTransparentRect()
 
@@ -176,14 +202,17 @@ class ScreenDecorHwcLayerTest : SysuiTestCase() {
         protectionRect: RectF,
         protectionProgress: Float
     ) {
-        whenever(mockDisplay.getDisplayInfo(eq(decorHwcLayer.displayInfo))
-        ).then {
+        whenever(mockDisplay.getDisplayInfo(eq(decorHwcLayer.displayInfo))).then {
             val info = it.getArgument<DisplayInfo>(0)
             info.displayCutout = cutout
             return@then true
         }
-        decorHwcLayer.updateRoundedCornerExistenceAndSize(hasRoundedTop, hasRoundedBottom,
-                roundedTop, roundedBottom)
+        decorHwcLayer.updateRoundedCornerExistenceAndSize(
+            hasRoundedTop,
+            hasRoundedBottom,
+            roundedTop,
+            roundedBottom
+        )
         decorHwcLayer.protectionRect.set(protectionRect)
         decorHwcLayer.cameraProtectionProgress = protectionProgress
         decorHwcLayer.updateCutout()

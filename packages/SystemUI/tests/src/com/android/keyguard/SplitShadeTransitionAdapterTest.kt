@@ -19,7 +19,6 @@ import android.animation.Animator
 import android.testing.AndroidTestingRunner
 import android.transition.TransitionValues
 import android.view.View
-import android.view.ViewGroup
 import androidx.test.filters.SmallTest
 import com.android.keyguard.KeyguardStatusViewController.SplitShadeTransitionAdapter
 import com.android.systemui.SysuiTestCase

@@ -58,20 +58,19 @@ class ScreenshotPolicyImplTest : SysuiTestCase() {
                     ),
                     Rect(0, 0, 1080, 2400),
                     UserHandle.of(MANAGED_PROFILE_USER),
-                    65))
+                    65
+                )
+            )
     }
 
     @Test
     fun findPrimaryContent_ignoresPipTask() = runBlocking {
-        val policy = fakeTasksPolicyImpl(
-            mContext,
-            shadeExpanded = false,
-            tasks = listOf(
-                    pipTask,
-                    fullScreenWorkProfileTask,
-                    launcherTask,
-                    emptyTask)
-        )
+        val policy =
+            fakeTasksPolicyImpl(
+                mContext,
+                shadeExpanded = false,
+                tasks = listOf(pipTask, fullScreenWorkProfileTask, launcherTask, emptyTask)
+            )
 
         val info = policy.findPrimaryContent(DISPLAY_ID)
         assertThat(info).isEqualTo(fullScreenWorkProfileTask.toDisplayContentInfo())
@@ -79,14 +78,12 @@ class ScreenshotPolicyImplTest : SysuiTestCase() {
 
     @Test
     fun findPrimaryContent_shadeExpanded_ignoresTopTask() = runBlocking {
-        val policy = fakeTasksPolicyImpl(
-            mContext,
-            shadeExpanded = true,
-            tasks = listOf(
-                fullScreenWorkProfileTask,
-                launcherTask,
-                emptyTask)
-        )
+        val policy =
+            fakeTasksPolicyImpl(
+                mContext,
+                shadeExpanded = true,
+                tasks = listOf(fullScreenWorkProfileTask, launcherTask, emptyTask)
+            )
 
         val info = policy.findPrimaryContent(DISPLAY_ID)
         assertThat(info).isEqualTo(policy.systemUiContent)
@@ -94,11 +91,7 @@ class ScreenshotPolicyImplTest : SysuiTestCase() {
 
     @Test
     fun findPrimaryContent_emptyTaskList() = runBlocking {
-        val policy = fakeTasksPolicyImpl(
-            mContext,
-            shadeExpanded = false,
-            tasks = listOf()
-        )
+        val policy = fakeTasksPolicyImpl(mContext, shadeExpanded = false, tasks = listOf())
 
         val info = policy.findPrimaryContent(DISPLAY_ID)
         assertThat(info).isEqualTo(policy.systemUiContent)
@@ -106,14 +99,12 @@ class ScreenshotPolicyImplTest : SysuiTestCase() {
 
     @Test
     fun findPrimaryContent_workProfileNotOnTop() = runBlocking {
-        val policy = fakeTasksPolicyImpl(
-            mContext,
-            shadeExpanded = false,
-            tasks = listOf(
-                launcherTask,
-                fullScreenWorkProfileTask,
-                emptyTask)
-        )
+        val policy =
+            fakeTasksPolicyImpl(
+                mContext,
+                shadeExpanded = false,
+                tasks = listOf(launcherTask, fullScreenWorkProfileTask, emptyTask)
+            )
 
         val info = policy.findPrimaryContent(DISPLAY_ID)
         assertThat(info).isEqualTo(launcherTask.toDisplayContentInfo())
@@ -129,102 +120,118 @@ class ScreenshotPolicyImplTest : SysuiTestCase() {
         val dispatcher = Dispatchers.Unconfined
         val displayTracker = FakeDisplayTracker(context)
 
-        return object : ScreenshotPolicyImpl(context, userManager, atmService, dispatcher,
-                displayTracker) {
+        return object :
+            ScreenshotPolicyImpl(context, userManager, atmService, dispatcher, displayTracker) {
             override suspend fun isManagedProfile(userId: Int) = (userId == MANAGED_PROFILE_USER)
             override suspend fun getAllRootTaskInfosOnDisplay(displayId: Int) = tasks
             override suspend fun isNotificationShadeExpanded() = shadeExpanded
         }
     }
 
-    private val pipTask = RootTaskInfo().apply {
-        configuration.windowConfiguration.apply {
-            windowingMode = WINDOWING_MODE_PINNED
-            setBounds(Rect(628, 1885, 1038, 2295))
-            activityType = ACTIVITY_TYPE_STANDARD
+    private val pipTask =
+        RootTaskInfo().apply {
+            configuration.windowConfiguration.apply {
+                windowingMode = WINDOWING_MODE_PINNED
+                setBounds(Rect(628, 1885, 1038, 2295))
+                activityType = ACTIVITY_TYPE_STANDARD
+            }
+            displayId = DISPLAY_ID
+            userId = PRIMARY_USER
+            taskId = 66
+            visible = true
+            isVisible = true
+            isRunning = true
+            numActivities = 1
+            topActivity =
+                ComponentName(
+                    "com.google.android.youtube",
+                    "com.google.android.apps.youtube.app.watchwhile.WatchWhileActivity"
+                )
+            childTaskIds = intArrayOf(66)
+            childTaskNames =
+                arrayOf(
+                    "com.google.android.youtube/" +
+                        "com.google.android.youtube.app.honeycomb.Shell\$HomeActivity"
+                )
+            childTaskUserIds = intArrayOf(0)
+            childTaskBounds = arrayOf(Rect(628, 1885, 1038, 2295))
         }
-        displayId = DISPLAY_ID
-        userId = PRIMARY_USER
-        taskId = 66
-        visible = true
-        isVisible = true
-        isRunning = true
-        numActivities = 1
-        topActivity = ComponentName(
-            "com.google.android.youtube",
-            "com.google.android.apps.youtube.app.watchwhile.WatchWhileActivity"
-        )
-        childTaskIds = intArrayOf(66)
-        childTaskNames = arrayOf("com.google.android.youtube/" +
-                "com.google.android.youtube.app.honeycomb.Shell\$HomeActivity")
-        childTaskUserIds = intArrayOf(0)
-        childTaskBounds = arrayOf(Rect(628, 1885, 1038, 2295))
-    }
 
-    private val fullScreenWorkProfileTask = RootTaskInfo().apply {
-        configuration.windowConfiguration.apply {
-            windowingMode = WINDOWING_MODE_FULLSCREEN
-            setBounds(Rect(0, 0, 1080, 2400))
-            activityType = ACTIVITY_TYPE_STANDARD
+    private val fullScreenWorkProfileTask =
+        RootTaskInfo().apply {
+            configuration.windowConfiguration.apply {
+                windowingMode = WINDOWING_MODE_FULLSCREEN
+                setBounds(Rect(0, 0, 1080, 2400))
+                activityType = ACTIVITY_TYPE_STANDARD
+            }
+            displayId = DISPLAY_ID
+            userId = MANAGED_PROFILE_USER
+            taskId = 65
+            visible = true
+            isVisible = true
+            isRunning = true
+            numActivities = 1
+            topActivity =
+                ComponentName(
+                    "com.google.android.apps.nbu.files",
+                    "com.google.android.apps.nbu.files.home.HomeActivity"
+                )
+            childTaskIds = intArrayOf(65)
+            childTaskNames =
+                arrayOf(
+                    "com.google.android.apps.nbu.files/" +
+                        "com.google.android.apps.nbu.files.home.HomeActivity"
+                )
+            childTaskUserIds = intArrayOf(MANAGED_PROFILE_USER)
+            childTaskBounds = arrayOf(Rect(0, 0, 1080, 2400))
         }
-        displayId = DISPLAY_ID
-        userId = MANAGED_PROFILE_USER
-        taskId = 65
-        visible = true
-        isVisible = true
-        isRunning = true
-        numActivities = 1
-        topActivity = ComponentName(
-            "com.google.android.apps.nbu.files",
-            "com.google.android.apps.nbu.files.home.HomeActivity"
-        )
-        childTaskIds = intArrayOf(65)
-        childTaskNames = arrayOf("com.google.android.apps.nbu.files/" +
-                "com.google.android.apps.nbu.files.home.HomeActivity")
-        childTaskUserIds = intArrayOf(MANAGED_PROFILE_USER)
-        childTaskBounds = arrayOf(Rect(0, 0, 1080, 2400))
-    }
 
-    private val launcherTask = RootTaskInfo().apply {
-        configuration.windowConfiguration.apply {
-            windowingMode = WINDOWING_MODE_FULLSCREEN
-            setBounds(Rect(0, 0, 1080, 2400))
-            activityType = ACTIVITY_TYPE_HOME
+    private val launcherTask =
+        RootTaskInfo().apply {
+            configuration.windowConfiguration.apply {
+                windowingMode = WINDOWING_MODE_FULLSCREEN
+                setBounds(Rect(0, 0, 1080, 2400))
+                activityType = ACTIVITY_TYPE_HOME
+            }
+            displayId = DISPLAY_ID
+            taskId = 1
+            userId = PRIMARY_USER
+            visible = true
+            isVisible = true
+            isRunning = true
+            numActivities = 1
+            topActivity =
+                ComponentName(
+                    "com.google.android.apps.nexuslauncher",
+                    "com.google.android.apps.nexuslauncher.NexusLauncherActivity",
+                )
+            childTaskIds = intArrayOf(1)
+            childTaskNames =
+                arrayOf(
+                    "com.google.android.apps.nexuslauncher/" +
+                        "com.google.android.apps.nexuslauncher.NexusLauncherActivity"
+                )
+            childTaskUserIds = intArrayOf(0)
+            childTaskBounds = arrayOf(Rect(0, 0, 1080, 2400))
         }
-        displayId = DISPLAY_ID
-        taskId = 1
-        userId = PRIMARY_USER
-        visible = true
-        isVisible = true
-        isRunning = true
-        numActivities = 1
-        topActivity = ComponentName(
-            "com.google.android.apps.nexuslauncher",
-            "com.google.android.apps.nexuslauncher.NexusLauncherActivity",
-        )
-        childTaskIds = intArrayOf(1)
-        childTaskNames = arrayOf("com.google.android.apps.nexuslauncher/" +
-                "com.google.android.apps.nexuslauncher.NexusLauncherActivity")
-        childTaskUserIds = intArrayOf(0)
-        childTaskBounds = arrayOf(Rect(0, 0, 1080, 2400))
-    }
 
-    private val emptyTask = RootTaskInfo().apply {
-        configuration.windowConfiguration.apply {
-            windowingMode = WINDOWING_MODE_FULLSCREEN
-            setBounds(Rect(0, 0, 1080, 2400))
-            activityType = ACTIVITY_TYPE_UNDEFINED
+    private val emptyTask =
+        RootTaskInfo().apply {
+            configuration.windowConfiguration.apply {
+                windowingMode = WINDOWING_MODE_FULLSCREEN
+                setBounds(Rect(0, 0, 1080, 2400))
+                activityType = ACTIVITY_TYPE_UNDEFINED
+            }
+            displayId = DISPLAY_ID
+            taskId = 2
+            userId = PRIMARY_USER
+            visible = false
+            isVisible = false
+            isRunning = false
+            numActivities = 0
+            childTaskIds = intArrayOf(3, 4)
+            childTaskNames = arrayOf("", "")
+            childTaskUserIds = intArrayOf(0, 0)
+            childTaskBounds = arrayOf(Rect(0, 0, 1080, 2400), Rect(0, 2400, 1080, 4800))
         }
-        displayId = DISPLAY_ID
-        taskId = 2
-        userId = PRIMARY_USER
-        visible = false
-        isVisible = false
-        isRunning = false
-        numActivities = 0
-        childTaskIds = intArrayOf(3, 4)
-        childTaskNames = arrayOf("", "")
-        childTaskUserIds = intArrayOf(0, 0)
-        childTaskBounds = arrayOf(Rect(0, 0, 1080, 2400), Rect(0, 2400, 1080, 4800))
-    }
 }

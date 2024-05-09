@@ -38,8 +38,7 @@ import org.mockito.MockitoAnnotations
 @SmallTest
 class BroadcastSenderTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var mockContext: Context
+    @Mock private lateinit var mockContext: Context
 
     private lateinit var broadcastSender: BroadcastSender
     private lateinit var executor: FakeExecutor
@@ -60,9 +59,7 @@ class BroadcastSenderTest : SysuiTestCase() {
         val intent = Intent(Intent.ACTION_VIEW)
         broadcastSender.sendBroadcast(intent)
 
-        runExecutorAssertingWakelock {
-            verify(mockContext).sendBroadcast(intent)
-        }
+        runExecutorAssertingWakelock { verify(mockContext).sendBroadcast(intent) }
     }
 
     @Test
@@ -71,9 +68,7 @@ class BroadcastSenderTest : SysuiTestCase() {
         val permission = "Permission"
         broadcastSender.sendBroadcast(intent, permission)
 
-        runExecutorAssertingWakelock {
-            verify(mockContext).sendBroadcast(intent, permission)
-        }
+        runExecutorAssertingWakelock { verify(mockContext).sendBroadcast(intent, permission) }
     }
 
     @Test
@@ -127,9 +122,7 @@ class BroadcastSenderTest : SysuiTestCase() {
     fun sendCloseSystemDialogs_dispatchesWithWakelock() {
         broadcastSender.closeSystemDialogs()
 
-        runExecutorAssertingWakelock {
-            verify(mockContext).closeSystemDialogs()
-        }
+        runExecutorAssertingWakelock { verify(mockContext).closeSystemDialogs() }
     }
 
     private fun runExecutorAssertingWakelock(verification: () -> Unit) {

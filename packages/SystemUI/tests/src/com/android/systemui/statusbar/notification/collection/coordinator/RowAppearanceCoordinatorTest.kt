@@ -63,11 +63,8 @@ class RowAppearanceCoordinatorTest : SysuiTestCase() {
     @Before
     fun setUp() {
         initMocks(this)
-        coordinator = RowAppearanceCoordinator(
-            mContext,
-            assistantFeedbackController,
-            sectionStyleProvider
-        )
+        coordinator =
+            RowAppearanceCoordinator(mContext, assistantFeedbackController, sectionStyleProvider)
         coordinator.attach(pipeline)
         beforeRenderListListener = withArgCaptor {
             verify(pipeline).addOnBeforeRenderListListener(capture())

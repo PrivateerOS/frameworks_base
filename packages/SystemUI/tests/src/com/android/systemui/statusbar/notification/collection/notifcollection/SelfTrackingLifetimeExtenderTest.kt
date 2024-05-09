@@ -25,20 +25,20 @@ import com.android.systemui.statusbar.notification.collection.NotificationEntryB
 import com.android.systemui.statusbar.notification.collection.notifcollection.NotifLifetimeExtender.OnEndLifetimeExtensionCallback
 import com.android.systemui.util.mockito.withArgCaptor
 import com.google.common.truth.Truth.assertThat
+import java.util.function.Consumer
+import java.util.function.Predicate
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Mock
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.any
 import org.mockito.Mockito.anyLong
 import org.mockito.Mockito.eq
 import org.mockito.Mockito.never
 import org.mockito.Mockito.times
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations.initMocks
-import java.util.function.Consumer
-import java.util.function.Predicate
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
@@ -49,16 +49,11 @@ class SelfTrackingLifetimeExtenderTest : SysuiTestCase() {
     private lateinit var entry1: NotificationEntry
     private lateinit var entry2: NotificationEntry
 
-    @Mock
-    private lateinit var callback: OnEndLifetimeExtensionCallback
-    @Mock
-    private lateinit var mainHandler: Handler
-    @Mock
-    private lateinit var shouldExtend: Predicate<NotificationEntry>
-    @Mock
-    private lateinit var onStarted: Consumer<NotificationEntry>
-    @Mock
-    private lateinit var onCanceled: Consumer<NotificationEntry>
+    @Mock private lateinit var callback: OnEndLifetimeExtensionCallback
+    @Mock private lateinit var mainHandler: Handler
+    @Mock private lateinit var shouldExtend: Predicate<NotificationEntry>
+    @Mock private lateinit var onStarted: Consumer<NotificationEntry>
+    @Mock private lateinit var onCanceled: Consumer<NotificationEntry>
 
     @Before
     fun setUp() {
@@ -125,9 +120,10 @@ class SelfTrackingLifetimeExtenderTest : SysuiTestCase() {
 
         // Call the method and capture the posted runnable
         extender.endLifetimeExtensionAfterDelay(entry1.key, 1234)
-        val runnable = withArgCaptor<Runnable> {
-            verify(mainHandler).postDelayed(capture(), eq(1234.toLong()))
-        }
+        val runnable =
+            withArgCaptor<Runnable> {
+                verify(mainHandler).postDelayed(capture(), eq(1234.toLong()))
+            }
         assertThat(extender.isExtending(entry1.key)).isTrue()
         verify(callback, never()).onEndLifetimeExtension(any(), any())
 
@@ -214,10 +210,9 @@ class SelfTrackingLifetimeExtenderTest : SysuiTestCase() {
     }
 
     inner class TestableSelfTrackingLifetimeExtender(debug: Boolean = false) :
-            SelfTrackingLifetimeExtender("Test", "Testable", debug, mainHandler) {
+        SelfTrackingLifetimeExtender("Test", "Testable", debug, mainHandler) {
 
-        override fun queryShouldExtendLifetime(entry: NotificationEntry) =
-                shouldExtend.test(entry)
+        override fun queryShouldExtendLifetime(entry: NotificationEntry) = shouldExtend.test(entry)
 
         override fun onStartedLifetimeExtension(entry: NotificationEntry) {
             onStarted.accept(entry)

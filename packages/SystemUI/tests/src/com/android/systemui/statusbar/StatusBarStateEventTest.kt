@@ -29,18 +29,15 @@ class StatusBarStateEventTest : SysuiTestCase() {
 
     @Test
     fun testFromState() {
-        val events = listOf(
+        val events =
+            listOf(
                 StatusBarStateEvent.STATUS_BAR_STATE_SHADE,
                 StatusBarStateEvent.STATUS_BAR_STATE_SHADE_LOCKED,
                 StatusBarStateEvent.STATUS_BAR_STATE_KEYGUARD,
                 StatusBarStateEvent.STATUS_BAR_STATE_UNKNOWN
-        )
-        val states = listOf(
-                StatusBarState.SHADE,
-                StatusBarState.SHADE_LOCKED,
-                StatusBarState.KEYGUARD,
-                -1
-        )
+            )
+        val states =
+            listOf(StatusBarState.SHADE, StatusBarState.SHADE_LOCKED, StatusBarState.KEYGUARD, -1)
         events.zip(states).forEach { (event, state) ->
             assertEquals(event, StatusBarStateEvent.fromState(state))
         }

@@ -130,6 +130,6 @@ class ScaleAwareUnfoldProgressProviderTest : SysuiTestCase() {
             durationScale.toString()
         )
 
-        animatorDurationScaleListenerCaptor.value.dispatchChange(/* selfChange= */false)
+        animatorDurationScaleListenerCaptor.value.dispatchChange(/* selfChange= */ false)
     }
 }

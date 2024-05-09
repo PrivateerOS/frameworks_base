@@ -54,11 +54,7 @@ class DialogLaunchAnimatorTest : SysuiTestCase() {
 
     @After
     fun tearDown() {
-        runOnMainThreadAndWaitForIdleSync {
-            attachedViews.forEach {
-                ViewUtils.detachView(it)
-            }
-        }
+        runOnMainThreadAndWaitForIdleSync { attachedViews.forEach { ViewUtils.detachView(it) } }
     }
 
     @Test
@@ -93,14 +89,10 @@ class DialogLaunchAnimatorTest : SysuiTestCase() {
         assertEquals(dialog.windowBackground, dialogContentWithBackground.background)
 
         // The dialog content is inside this fake window view.
-        assertNotNull(
-            dialogContentWithBackground.findViewByPredicate { it === dialog.contentView }
-        )
+        assertNotNull(dialogContentWithBackground.findViewByPredicate { it === dialog.contentView })
 
         // Clicking the transparent background should dismiss the dialog.
-        runOnMainThreadAndWaitForIdleSync {
-            transparentBackground.performClick()
-        }
+        runOnMainThreadAndWaitForIdleSync { transparentBackground.performClick() }
         assertFalse(dialog.isShowing)
     }
 
@@ -111,9 +103,7 @@ class DialogLaunchAnimatorTest : SysuiTestCase() {
 
         assertTrue(firstDialog.isShowing)
         assertTrue(secondDialog.isShowing)
-        runOnMainThreadAndWaitForIdleSync {
-            dialogLaunchAnimator.dismissStack(secondDialog)
-        }
+        runOnMainThreadAndWaitForIdleSync { dialogLaunchAnimator.dismissStack(secondDialog) }
 
         assertFalse(firstDialog.isShowing)
         assertFalse(secondDialog.isShowing)
@@ -145,9 +135,7 @@ class DialogLaunchAnimatorTest : SysuiTestCase() {
     @Test
     fun testActivityLaunchFromHiddenDialog() {
         val dialog = createAndShowDialog()
-        runOnMainThreadAndWaitForIdleSync {
-            dialog.hide()
-        }
+        runOnMainThreadAndWaitForIdleSync { dialog.hide() }
         assertNull(dialogLaunchAnimator.createActivityLaunchController(dialog.contentView))
     }
 
@@ -189,7 +177,10 @@ class DialogLaunchAnimatorTest : SysuiTestCase() {
         runOnMainThreadAndWaitForIdleSync {
             val dialog = TestDialog(context)
             dialogLaunchAnimator.showFromView(
-                dialog, touchSurface, cuj = DialogCuj(InteractionJankMonitor.CUJ_SHADE_DIALOG_OPEN))
+                dialog,
+                touchSurface,
+                cuj = DialogCuj(InteractionJankMonitor.CUJ_SHADE_DIALOG_OPEN)
+            )
         }
 
         verify(interactionJankMonitor).begin(any())
@@ -202,7 +193,10 @@ class DialogLaunchAnimatorTest : SysuiTestCase() {
         runOnMainThreadAndWaitForIdleSync {
             val dialog = TestDialog(context)
             dialogLaunchAnimator.showFromDialog(
-                dialog, firstDialog, cuj = DialogCuj(InteractionJankMonitor.CUJ_USER_DIALOG_OPEN))
+                dialog,
+                firstDialog,
+                cuj = DialogCuj(InteractionJankMonitor.CUJ_USER_DIALOG_OPEN)
+            )
             dialog
         }
         verify(interactionJankMonitor).begin(any())
@@ -318,9 +312,7 @@ class DialogLaunchAnimatorTest : SysuiTestCase() {
 
     private fun <T : Any> runOnMainThreadAndWaitForIdleSync(f: () -> T): T {
         lateinit var result: T
-        context.mainExecutor.execute {
-            result = f()
-        }
+        context.mainExecutor.execute { result = f() }
         waitForIdleSync()
         return result
     }

@@ -29,10 +29,8 @@ class UserCreatorTest : SysuiTestCase() {
         const val USER_NAME = "abc"
     }
 
-    @Mock
-    private lateinit var userCreator: UserCreator
-    @Mock
-    private lateinit var userManager: UserManager
+    @Mock private lateinit var userCreator: UserCreator
+    @Mock private lateinit var userManager: UserManager
     private lateinit var mainExecutor: FakeExecutor
     private lateinit var bgExecutor: FakeExecutor
     private lateinit var user: UserInfo
@@ -57,7 +55,8 @@ class UserCreatorTest : SysuiTestCase() {
             USER_NAME,
             null,
             successCallback as Consumer<UserInfo?>,
-            errorCallback)
+            errorCallback
+        )
 
         verify(userManager, never()).createUser(USER_NAME, UserManager.USER_TYPE_FULL_SECONDARY, 0)
         bgExecutor.runAllReady()

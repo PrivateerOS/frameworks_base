@@ -23,11 +23,11 @@ import com.android.systemui.SysuiTestCase
 import com.android.systemui.util.concurrency.FakeExecutor
 import com.android.systemui.util.time.FakeSystemClock
 import com.google.common.truth.Truth.assertThat
+import java.lang.UnsupportedOperationException
 import org.junit.Assert
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
-import java.lang.UnsupportedOperationException
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
@@ -88,13 +88,9 @@ class NotifLiveDataStoreImplTest : SysuiTestCase() {
         val entry2 = NotificationEntryBuilder().setId(2).build()
         val observer: (List<NotificationEntry>) -> Unit = { providedValue ->
             val provided = providedValue as MutableList<NotificationEntry>
-            Assert.assertThrows(UnsupportedOperationException::class.java) {
-                provided.clear()
-            }
+            Assert.assertThrows(UnsupportedOperationException::class.java) { provided.clear() }
             val current = liveDataStoreImpl.activeNotifList.value as MutableList<NotificationEntry>
-            Assert.assertThrows(UnsupportedOperationException::class.java) {
-                current.clear()
-            }
+            Assert.assertThrows(UnsupportedOperationException::class.java) { current.clear() }
             assertThat(liveDataStoreImpl.activeNotifList.value).isEqualTo(listOf(entry1, entry2))
         }
         liveDataStoreImpl.activeNotifList.addSyncObserver(observer)

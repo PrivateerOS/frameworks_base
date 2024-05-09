@@ -51,7 +51,8 @@ class SplitShadeLockScreenOverScrollerTest : SysuiTestCase() {
                 scrimController,
                 statusBarStateController,
                 { qS },
-                { nsslController })
+                { nsslController }
+            )
     }
 
     @Test

@@ -66,11 +66,12 @@ class NotifCollectionInconsistencyTrackerTest : SysuiTestCase() {
             newEntriesWithoutRankings = mapOfEntries(entry2),
             rankingMap = rankingMap
         )
-        verify(logger).logMissingRankings(
-            newlyInconsistentEntries = eq(listOf(entry2)),
-            totalInconsistent = eq(1),
-            rankingMap = eq(rankingMap),
-        )
+        verify(logger)
+            .logMissingRankings(
+                newlyInconsistentEntries = eq(listOf(entry2)),
+                totalInconsistent = eq(1),
+                rankingMap = eq(rankingMap),
+            )
         verifyNoMoreInteractions(logger)
     }
 
@@ -91,10 +92,11 @@ class NotifCollectionInconsistencyTrackerTest : SysuiTestCase() {
             newEntriesWithoutRankings = mapOfEntries(),
             rankingMap = rankingMapOf(entry1, entry2)
         )
-        verify(logger).logRecoveredRankings(
-            newlyConsistentKeys = eq(listOf(entry2.key)),
-            totalInconsistent = eq(0),
-        )
+        verify(logger)
+            .logRecoveredRankings(
+                newlyConsistentKeys = eq(listOf(entry2.key)),
+                totalInconsistent = eq(0),
+            )
         verifyNoMoreInteractions(logger)
     }
 
@@ -114,10 +116,11 @@ class NotifCollectionInconsistencyTrackerTest : SysuiTestCase() {
             oldMissingKeys = setOf("a"),
             newMissingKeys = setOf("a", "b"),
         )
-        verify(logger).logMissingNotifications(
-            newlyMissingKeys = eq(listOf("b")),
-            totalMissing = eq(2),
-        )
+        verify(logger)
+            .logMissingNotifications(
+                newlyMissingKeys = eq(listOf("b")),
+                totalMissing = eq(2),
+            )
         verifyNoMoreInteractions(logger)
     }
 
@@ -127,10 +130,11 @@ class NotifCollectionInconsistencyTrackerTest : SysuiTestCase() {
             oldMissingKeys = setOf("a", "b"),
             newMissingKeys = setOf("a"),
         )
-        verify(logger).logFoundNotifications(
-            newlyFoundKeys = eq(listOf("b")),
-            totalMissing = eq(1),
-        )
+        verify(logger)
+            .logFoundNotifications(
+                newlyFoundKeys = eq(listOf("b")),
+                totalMissing = eq(1),
+            )
         verifyNoMoreInteractions(logger)
     }
 
@@ -140,14 +144,16 @@ class NotifCollectionInconsistencyTrackerTest : SysuiTestCase() {
             oldMissingKeys = setOf("a"),
             newMissingKeys = setOf("b"),
         )
-        verify(logger).logFoundNotifications(
-            newlyFoundKeys = eq(listOf("a")),
-            totalMissing = eq(1),
-        )
-        verify(logger).logMissingNotifications(
-            newlyMissingKeys = eq(listOf("b")),
-            totalMissing = eq(1),
-        )
+        verify(logger)
+            .logFoundNotifications(
+                newlyFoundKeys = eq(listOf("a")),
+                totalMissing = eq(1),
+            )
+        verify(logger)
+            .logMissingNotifications(
+                newlyMissingKeys = eq(listOf("b")),
+                totalMissing = eq(1),
+            )
         verifyNoMoreInteractions(logger)
     }
 
@@ -194,10 +200,11 @@ class NotifCollectionInconsistencyTrackerTest : SysuiTestCase() {
 
         collectionSet.add(entry1.key)
         inconsistencyTracker.logNewMissingNotifications(rankingMapOf(entry1, entry2))
-        verify(logger).logMissingNotifications(
-            newlyMissingKeys = eq(listOf(entry2.key)),
-            totalMissing = eq(1),
-        )
+        verify(logger)
+            .logMissingNotifications(
+                newlyMissingKeys = eq(listOf(entry2.key)),
+                totalMissing = eq(1),
+            )
         verifyNoMoreInteractions(logger)
         clearInvocations(logger)
 
@@ -206,10 +213,11 @@ class NotifCollectionInconsistencyTrackerTest : SysuiTestCase() {
 
         coalescedSet.add(entry2.key)
         inconsistencyTracker.logNewMissingNotifications(rankingMapOf(entry1, entry2))
-        verify(logger).logFoundNotifications(
-            newlyFoundKeys = eq(listOf(entry2.key)),
-            totalMissing = eq(0),
-        )
+        verify(logger)
+            .logFoundNotifications(
+                newlyFoundKeys = eq(listOf(entry2.key)),
+                totalMissing = eq(0),
+            )
         verifyNoMoreInteractions(logger)
         clearInvocations(logger)
     }

@@ -25,32 +25,27 @@ import com.android.systemui.unfold.FoldAodAnimationController
 import com.android.systemui.unfold.SysUIUnfoldComponent
 import com.android.systemui.unfold.UnfoldLightRevealOverlayAnimation
 import com.android.systemui.util.mockito.capture
+import java.util.Optional
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
 import org.mockito.Captor
 import org.mockito.Mock
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.never
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
-import java.util.Optional
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
 class ScreenOnCoordinatorTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var runnable: Runnable
-    @Mock
-    private lateinit var unfoldComponent: SysUIUnfoldComponent
-    @Mock
-    private lateinit var foldAodAnimationController: FoldAodAnimationController
-    @Mock
-    private lateinit var unfoldAnimation: UnfoldLightRevealOverlayAnimation
-    @Captor
-    private lateinit var readyCaptor: ArgumentCaptor<Runnable>
+    @Mock private lateinit var runnable: Runnable
+    @Mock private lateinit var unfoldComponent: SysUIUnfoldComponent
+    @Mock private lateinit var foldAodAnimationController: FoldAodAnimationController
+    @Mock private lateinit var unfoldAnimation: UnfoldLightRevealOverlayAnimation
+    @Captor private lateinit var readyCaptor: ArgumentCaptor<Runnable>
 
     private val testHandler = Handler(Looper.getMainLooper())
 
@@ -60,15 +55,11 @@ class ScreenOnCoordinatorTest : SysuiTestCase() {
     fun setUp() {
         MockitoAnnotations.initMocks(this)
 
-        `when`(unfoldComponent.getUnfoldLightRevealOverlayAnimation())
-                .thenReturn(unfoldAnimation)
+        `when`(unfoldComponent.getUnfoldLightRevealOverlayAnimation()).thenReturn(unfoldAnimation)
         `when`(unfoldComponent.getFoldAodAnimationController())
-                .thenReturn(foldAodAnimationController)
+            .thenReturn(foldAodAnimationController)
 
-        screenOnCoordinator = ScreenOnCoordinator(
-            Optional.of(unfoldComponent),
-            testHandler
-        )
+        screenOnCoordinator = ScreenOnCoordinator(Optional.of(unfoldComponent), testHandler)
     }
 
     @Test
@@ -113,10 +104,7 @@ class ScreenOnCoordinatorTest : SysuiTestCase() {
     @Test
     fun testUnfoldTransitionDisabledDrawnTasksReady_onScreenTurningOn_callsDrawnCallback() {
         // Recreate with empty unfoldComponent
-        screenOnCoordinator = ScreenOnCoordinator(
-            Optional.empty(),
-            testHandler
-        )
+        screenOnCoordinator = ScreenOnCoordinator(Optional.empty(), testHandler)
         screenOnCoordinator.onScreenTurningOn(runnable)
         waitHandlerIdle(testHandler)
 
@@ -135,6 +123,6 @@ class ScreenOnCoordinatorTest : SysuiTestCase() {
     }
 
     private fun waitHandlerIdle(handler: Handler) {
-        handler.runWithScissors({},  /* timeout= */ 0)
+        handler.runWithScissors({}, /* timeout= */ 0)
     }
 }

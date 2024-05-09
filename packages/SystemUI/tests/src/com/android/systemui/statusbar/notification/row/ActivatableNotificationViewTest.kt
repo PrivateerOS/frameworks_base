@@ -22,8 +22,8 @@ import android.testing.TestableLooper.RunWithLooper
 import android.view.View
 import androidx.test.filters.SmallTest
 import com.android.settingslib.Utils
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
+import com.android.systemui.res.R
 import com.android.systemui.statusbar.notification.FakeShadowView
 import com.android.systemui.statusbar.notification.NotificationUtils
 import com.android.systemui.statusbar.notification.SourceType
@@ -40,30 +40,35 @@ class ActivatableNotificationViewTest : SysuiTestCase() {
     private val mContentView: View = mock()
     private lateinit var mView: ActivatableNotificationView
 
-    @ColorInt
-    private var mNormalColor = 0
+    @ColorInt private var mNormalColor = 0
 
     @Before
     fun setUp() {
-        mView = object : ActivatableNotificationView(mContext, null) {
+        mView =
+            object : ActivatableNotificationView(mContext, null) {
 
-            init {
-                onFinishInflate()
+                init {
+                    onFinishInflate()
+                }
+
+                override fun getContentView(): View {
+                    return mContentView
+                }
+
+                override fun <T : View> findViewTraversal(id: Int): T? =
+                    when (id) {
+                        R.id.backgroundNormal -> mock<NotificationBackgroundView>()
+                        R.id.fake_shadow -> mock<FakeShadowView>()
+                        else -> null
+                    }
+                        as T?
             }
 
-            override fun getContentView(): View {
-                return mContentView
-            }
-
-            override fun <T : View> findViewTraversal(id: Int): T? = when (id) {
-                R.id.backgroundNormal -> mock<NotificationBackgroundView>()
-                R.id.fake_shadow -> mock<FakeShadowView>()
-                else -> null
-            } as T?
-        }
-
-        mNormalColor = Utils.getColorAttrDefaultColor(mContext,
-                com.android.internal.R.attr.materialColorSurfaceContainerHigh)
+        mNormalColor =
+            Utils.getColorAttrDefaultColor(
+                mContext,
+                com.android.internal.R.attr.materialColorSurfaceContainerHigh
+            )
     }
 
     @Test

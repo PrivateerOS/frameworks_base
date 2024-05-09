@@ -21,8 +21,8 @@ import android.content.SharedPreferences
 /**
  * Fake [SharedPreferences] to use within tests
  *
- * This will act in the same way as a real one for a particular file, but will store all the
- * data in memory in the instance.
+ * This will act in the same way as a real one for a particular file, but will store all the data in
+ * memory in the instance.
  *
  * [SharedPreferences.Editor.apply] and [SharedPreferences.Editor.commit] both act in the same way,
  * synchronously modifying the stored data. Listeners are dispatched in the same thread, also

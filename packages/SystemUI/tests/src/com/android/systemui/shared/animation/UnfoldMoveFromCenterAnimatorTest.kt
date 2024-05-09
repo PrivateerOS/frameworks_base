@@ -33,18 +33,16 @@ import org.mockito.Mock
 import org.mockito.Mockito.doAnswer
 import org.mockito.Mockito.mock
 import org.mockito.Mockito.spy
-import org.mockito.junit.MockitoJUnit
 import org.mockito.Mockito.`when` as whenever
+import org.mockito.junit.MockitoJUnit
 
 @RunWith(AndroidTestingRunner::class)
 @SmallTest
 class UnfoldMoveFromCenterAnimatorTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var windowManager: WindowManager
+    @Mock private lateinit var windowManager: WindowManager
 
-    @get:Rule
-    val mockito = MockitoJUnit.rule()
+    @get:Rule val mockito = MockitoJUnit.rule()
 
     private lateinit var animator: UnfoldMoveFromCenterAnimator
 
@@ -182,11 +180,13 @@ class UnfoldMoveFromCenterAnimatorTest : SysuiTestCase() {
     ): View {
         val view = spy(View(context))
         doAnswer {
-            val location = (it.arguments[0] as IntArray)
-            location[0] = x
-            location[1] = y
-            Unit
-        }.`when`(view).getLocationOnScreen(any())
+                val location = (it.arguments[0] as IntArray)
+                location[0] = x
+                location[1] = y
+                Unit
+            }
+            .`when`(view)
+            .getLocationOnScreen(any())
 
         whenever(view.width).thenReturn(width)
         whenever(view.height).thenReturn(height)
@@ -205,11 +205,13 @@ class UnfoldMoveFromCenterAnimatorTest : SysuiTestCase() {
         translationY: Float = 0f
     ) {
         doAnswer {
-            val location = (it.arguments[0] as IntArray)
-            location[0] = x
-            location[1] = y
-            Unit
-        }.`when`(this).getLocationOnScreen(any())
+                val location = (it.arguments[0] as IntArray)
+                location[0] = x
+                location[1] = y
+                Unit
+            }
+            .`when`(this)
+            .getLocationOnScreen(any())
 
         whenever(this.width).thenReturn(width)
         whenever(this.height).thenReturn(height)
@@ -220,11 +222,7 @@ class UnfoldMoveFromCenterAnimatorTest : SysuiTestCase() {
         }
     }
 
-    private fun givenScreen(
-        width: Int = 100,
-        height: Int = 100,
-        rotation: Int = ROTATION_0
-    ) {
+    private fun givenScreen(width: Int = 100, height: Int = 100, rotation: Int = ROTATION_0) {
         val display = mock(Display::class.java)
         whenever(display.getSize(any())).thenAnswer {
             val size = (it.arguments[0] as Point)

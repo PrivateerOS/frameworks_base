@@ -16,16 +16,14 @@
 
 package com.android.systemui.qs
 
-import com.google.common.truth.Truth.assertThat
-
-import androidx.test.filters.SmallTest
-
 import android.testing.AndroidTestingRunner
 import android.view.View
 import android.view.ViewGroup
 import android.widget.FrameLayout
+import androidx.test.filters.SmallTest
 import com.android.systemui.SysuiTestCase
 import com.android.systemui.util.children
+import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -80,13 +78,9 @@ class QSPanelSwitchToParentTest : SysuiTestCase() {
     fun testMoveToEndNoParent() {
         QSPanel.switchToParent(movingView, parent2, -1, "")
 
-        assertThat(parent1.childrenList).containsExactly(
-                view1A, view1B, view1C
-        )
+        assertThat(parent1.childrenList).containsExactly(view1A, view1B, view1C)
 
-        assertThat(parent2.childrenList).containsExactly(
-                view2A, view2B, view2C, movingView
-        )
+        assertThat(parent2.childrenList).containsExactly(view2A, view2B, view2C, movingView)
     }
 
     @Test
@@ -95,12 +89,8 @@ class QSPanelSwitchToParentTest : SysuiTestCase() {
 
         QSPanel.switchToParent(movingView, parent2, -1, "")
 
-        assertThat(parent1.childrenList).containsExactly(
-                view1A, view1B, view1C
-        )
-        assertThat(parent2.childrenList).containsExactly(
-                view2A, view2B, view2C, movingView
-        )
+        assertThat(parent1.childrenList).containsExactly(view1A, view1B, view1C)
+        assertThat(parent2.childrenList).containsExactly(view2A, view2B, view2C, movingView)
     }
 
     @Test
@@ -109,24 +99,16 @@ class QSPanelSwitchToParentTest : SysuiTestCase() {
 
         QSPanel.switchToParent(movingView, parent2, -1, "")
 
-        assertThat(parent1.childrenList).containsExactly(
-                view1A, view1B, view1C
-        )
-        assertThat(parent2.childrenList).containsExactly(
-                view2A, view2B, view2C, movingView
-        )
+        assertThat(parent1.childrenList).containsExactly(view1A, view1B, view1C)
+        assertThat(parent2.childrenList).containsExactly(view2A, view2B, view2C, movingView)
     }
 
     @Test
     fun testMoveToMiddleFromNoParent() {
         QSPanel.switchToParent(movingView, parent2, 1, "")
 
-        assertThat(parent1.childrenList).containsExactly(
-                view1A, view1B, view1C
-        )
-        assertThat(parent2.childrenList).containsExactly(
-                view2A, movingView, view2B, view2C
-        )
+        assertThat(parent1.childrenList).containsExactly(view1A, view1B, view1C)
+        assertThat(parent2.childrenList).containsExactly(view2A, movingView, view2B, view2C)
     }
 
     @Test
@@ -135,12 +117,8 @@ class QSPanelSwitchToParentTest : SysuiTestCase() {
 
         QSPanel.switchToParent(movingView, parent2, 2, "")
 
-        assertThat(parent1.childrenList).containsExactly(
-                view1A, view1B, view1C
-        )
-        assertThat(parent2.childrenList).containsExactly(
-                view2A, view2B, movingView, view2C
-        )
+        assertThat(parent1.childrenList).containsExactly(view1A, view1B, view1C)
+        assertThat(parent2.childrenList).containsExactly(view2A, view2B, movingView, view2C)
     }
 
     @Test
@@ -149,12 +127,8 @@ class QSPanelSwitchToParentTest : SysuiTestCase() {
 
         QSPanel.switchToParent(movingView, parent2, 1, "")
 
-        assertThat(parent1.childrenList).containsExactly(
-                view1A, view1B, view1C
-        )
-        assertThat(parent2.childrenList).containsExactly(
-                view2A, movingView, view2B, view2C
-        )
+        assertThat(parent1.childrenList).containsExactly(view1A, view1B, view1C)
+        assertThat(parent2.childrenList).containsExactly(view2A, movingView, view2B, view2C)
     }
 
     private val ViewGroup.childrenList: List<View>

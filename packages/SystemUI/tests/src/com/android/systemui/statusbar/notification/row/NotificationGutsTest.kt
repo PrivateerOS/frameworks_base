@@ -22,8 +22,8 @@ import android.testing.ViewUtils
 import android.view.LayoutInflater
 import android.view.View
 import androidx.test.filters.SmallTest
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
+import com.android.systemui.res.R
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
@@ -41,11 +41,9 @@ class NotificationGutsTest : SysuiTestCase() {
     private lateinit var guts: NotificationGuts
     private lateinit var gutsContentView: View
 
-    @Mock
-    private lateinit var gutsContent: NotificationGuts.GutsContent
+    @Mock private lateinit var gutsContent: NotificationGuts.GutsContent
 
-    @Mock
-    private lateinit var gutsClosedListener: NotificationGuts.OnGutsClosedListener
+    @Mock private lateinit var gutsClosedListener: NotificationGuts.OnGutsClosedListener
 
     @Before
     fun setUp() {

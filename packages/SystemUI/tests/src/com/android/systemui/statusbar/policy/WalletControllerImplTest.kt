@@ -18,28 +18,22 @@ package com.android.systemui.statusbar.policy
 
 import android.service.quickaccesswallet.QuickAccessWalletClient
 import android.testing.AndroidTestingRunner
-
 import androidx.test.filters.SmallTest
-
 import com.android.systemui.SysuiTestCase
 import com.android.systemui.statusbar.policy.DeviceControlsControllerImpl.Companion.QS_PRIORITY_POSITION
-
 import com.google.common.truth.Truth.assertThat
-
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
-
 import org.mockito.Mock
-import org.mockito.MockitoAnnotations
 import org.mockito.Mockito.`when`
+import org.mockito.MockitoAnnotations
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
 class WalletControllerImplTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var quickAccessWalletClient: QuickAccessWalletClient
+    @Mock private lateinit var quickAccessWalletClient: QuickAccessWalletClient
 
     private lateinit var controller: WalletController
 

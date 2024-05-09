@@ -23,10 +23,9 @@ object FoldableTestUtils {
 
     /** Finds device state for folded and unfolded. */
     fun findDeviceStates(context: Context): FoldableDeviceStates {
-        val foldedDeviceStates: IntArray = context.resources.getIntArray(
-            com.android.internal.R.array.config_foldedDeviceStates)
-        assumeTrue("Test should be launched on a foldable device",
-            foldedDeviceStates.isNotEmpty())
+        val foldedDeviceStates: IntArray =
+            context.resources.getIntArray(com.android.internal.R.array.config_foldedDeviceStates)
+        assumeTrue("Test should be launched on a foldable device", foldedDeviceStates.isNotEmpty())
 
         val folded = foldedDeviceStates.maxOrNull()!!
         val unfolded = folded + 1

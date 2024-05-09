@@ -18,8 +18,8 @@ package com.android.keyguard
 import android.testing.AndroidTestingRunner
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.test.filters.SmallTest
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
+import com.android.systemui.res.R
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Test
@@ -40,14 +40,13 @@ class KeyguardUserSwitcherAnchorTest : SysuiTestCase() {
     fun roleDescription_is_set_to_pulldown_menu() {
         // GIVEN
         val roleDescriptionString =
-                context.getString(R.string.accessibility_multi_user_list_switcher)
+            context.getString(R.string.accessibility_multi_user_list_switcher)
 
         // WHEN
         val result = keyguardUserSwitcherAnchor.createAccessibilityNodeInfo()
 
         // THEN
-        assertThat(
-                AccessibilityNodeInfoCompat.wrap(result).roleDescription
-        ).isEqualTo(roleDescriptionString)
+        assertThat(AccessibilityNodeInfoCompat.wrap(result).roleDescription)
+            .isEqualTo(roleDescriptionString)
     }
 }

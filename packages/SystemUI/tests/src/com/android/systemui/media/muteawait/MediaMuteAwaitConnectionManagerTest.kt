@@ -27,8 +27,8 @@ import android.media.AudioManager.MuteAwaitConnectionCallback.EVENT_CONNECTION
 import androidx.test.filters.SmallTest
 import com.android.settingslib.media.DeviceIconUtil
 import com.android.settingslib.media.LocalMediaManager
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
+import com.android.systemui.res.R
 import com.android.systemui.util.concurrency.FakeExecutor
 import com.android.systemui.util.mockito.any
 import com.android.systemui.util.mockito.eq
@@ -43,18 +43,13 @@ import org.mockito.Mockito.verify
 import org.mockito.Mockito.`when` as whenever
 import org.mockito.MockitoAnnotations
 
-
 @SmallTest
 class MediaMuteAwaitConnectionManagerTest : SysuiTestCase() {
     private lateinit var muteAwaitConnectionManager: MediaMuteAwaitConnectionManager
-    @Mock
-    private lateinit var audioManager: AudioManager
-    @Mock
-    private lateinit var deviceIconUtil: DeviceIconUtil
-    @Mock
-    private lateinit var localMediaManager: LocalMediaManager
-    @Mock
-    private lateinit var logger: MediaMuteAwaitLogger
+    @Mock private lateinit var audioManager: AudioManager
+    @Mock private lateinit var deviceIconUtil: DeviceIconUtil
+    @Mock private lateinit var localMediaManager: LocalMediaManager
+    @Mock private lateinit var logger: MediaMuteAwaitLogger
     private lateinit var icon: Drawable
 
     @Before
@@ -64,13 +59,14 @@ class MediaMuteAwaitConnectionManagerTest : SysuiTestCase() {
         icon = context.getDrawable(R.drawable.ic_cake)!!
         whenever(deviceIconUtil.getIconFromAudioDeviceType(any(), any())).thenReturn(icon)
 
-        muteAwaitConnectionManager = MediaMuteAwaitConnectionManager(
-            FakeExecutor(FakeSystemClock()),
-            localMediaManager,
-            context,
-            deviceIconUtil,
-            logger
-        )
+        muteAwaitConnectionManager =
+            MediaMuteAwaitConnectionManager(
+                FakeExecutor(FakeSystemClock()),
+                localMediaManager,
+                context,
+                deviceIconUtil,
+                logger
+            )
     }
 
     @Test
@@ -107,9 +103,8 @@ class MediaMuteAwaitConnectionManagerTest : SysuiTestCase() {
 
         muteAwaitConnectionManager.startListening()
 
-        verify(localMediaManager).dispatchAboutToConnectDeviceAdded(
-            eq(DEVICE_ADDRESS), eq(DEVICE_NAME), eq(icon)
-        )
+        verify(localMediaManager)
+            .dispatchAboutToConnectDeviceAdded(eq(DEVICE_ADDRESS), eq(DEVICE_NAME), eq(icon))
     }
 
     @Test
@@ -127,12 +122,10 @@ class MediaMuteAwaitConnectionManagerTest : SysuiTestCase() {
         muteAwaitConnectionManager.startListening()
         val muteAwaitListener = getMuteAwaitListener()
 
-
         muteAwaitListener.onMutedUntilConnection(DEVICE, intArrayOf(USAGE_MEDIA))
 
-        verify(localMediaManager).dispatchAboutToConnectDeviceAdded(
-            eq(DEVICE_ADDRESS), eq(DEVICE_NAME), eq(icon)
-        )
+        verify(localMediaManager)
+            .dispatchAboutToConnectDeviceAdded(eq(DEVICE_ADDRESS), eq(DEVICE_NAME), eq(icon))
     }
 
     @Test
@@ -152,14 +145,15 @@ class MediaMuteAwaitConnectionManagerTest : SysuiTestCase() {
         muteAwaitListener.onMutedUntilConnection(DEVICE, intArrayOf(USAGE_MEDIA))
         reset(localMediaManager)
 
-        val otherDevice = AudioDeviceAttributes(
+        val otherDevice =
+            AudioDeviceAttributes(
                 AudioDeviceAttributes.ROLE_OUTPUT,
                 AudioDeviceInfo.TYPE_USB_HEADSET,
                 "address",
                 "DifferentName",
                 listOf(),
                 listOf(),
-        )
+            )
         muteAwaitListener.onUnmutedEvent(EVENT_CONNECTION, otherDevice, intArrayOf(USAGE_MEDIA))
 
         verify(localMediaManager, never()).dispatchAboutToConnectDeviceAdded(any(), any(), any())
@@ -204,9 +198,13 @@ class MediaMuteAwaitConnectionManagerTest : SysuiTestCase() {
 
         getMuteAwaitListener().onUnmutedEvent(EVENT_CONNECTION, DEVICE, intArrayOf(USAGE_MEDIA))
 
-        verify(logger).logMutedDeviceRemoved(
-            DEVICE_ADDRESS, DEVICE_NAME, hasMediaUsage = true, isMostRecentDevice = false
-        )
+        verify(logger)
+            .logMutedDeviceRemoved(
+                DEVICE_ADDRESS,
+                DEVICE_NAME,
+                hasMediaUsage = true,
+                isMostRecentDevice = false
+            )
     }
 
     @Test
@@ -217,15 +215,18 @@ class MediaMuteAwaitConnectionManagerTest : SysuiTestCase() {
         muteAwaitListener.onMutedUntilConnection(DEVICE, intArrayOf(USAGE_MEDIA))
         muteAwaitListener.onUnmutedEvent(EVENT_CONNECTION, DEVICE, intArrayOf(USAGE_MEDIA))
 
-        verify(logger).logMutedDeviceRemoved(
-            DEVICE_ADDRESS, DEVICE_NAME, hasMediaUsage = true, isMostRecentDevice = true
-        )
+        verify(logger)
+            .logMutedDeviceRemoved(
+                DEVICE_ADDRESS,
+                DEVICE_NAME,
+                hasMediaUsage = true,
+                isMostRecentDevice = true
+            )
     }
 
     private fun getMuteAwaitListener(): AudioManager.MuteAwaitConnectionCallback {
-        val listenerCaptor = ArgumentCaptor.forClass(
-                AudioManager.MuteAwaitConnectionCallback::class.java
-        )
+        val listenerCaptor =
+            ArgumentCaptor.forClass(AudioManager.MuteAwaitConnectionCallback::class.java)
         verify(audioManager).registerMuteAwaitConnectionCallback(any(), listenerCaptor.capture())
         return listenerCaptor.value!!
     }
@@ -233,11 +234,12 @@ class MediaMuteAwaitConnectionManagerTest : SysuiTestCase() {
 
 private const val DEVICE_ADDRESS = "DeviceAddress"
 private const val DEVICE_NAME = "DeviceName"
-private val DEVICE = AudioDeviceAttributes(
+private val DEVICE =
+    AudioDeviceAttributes(
         AudioDeviceAttributes.ROLE_OUTPUT,
         AudioDeviceInfo.TYPE_USB_HEADSET,
         DEVICE_ADDRESS,
         DEVICE_NAME,
         listOf(),
         listOf(),
-)
+    )

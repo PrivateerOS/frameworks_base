@@ -37,6 +37,7 @@ import com.android.systemui.controls.controller.ControlsController
 import com.android.systemui.settings.UserTracker
 import com.android.systemui.util.mockito.capture
 import com.android.systemui.util.mockito.eq
+import java.util.concurrent.Executor
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
@@ -50,7 +51,6 @@ import org.mockito.Mock
 import org.mockito.Mockito.verify
 import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
-import java.util.concurrent.Executor
 
 @MediumTest
 @RunWith(AndroidTestingRunner::class)
@@ -65,34 +65,24 @@ class ControlsRequestDialogTest : SysuiTestCase() {
         private const val CONTROL_ID = "id"
     }
 
-    @Mock
-    private lateinit var controller: ControlsController
+    @Mock private lateinit var controller: ControlsController
 
-    @Mock
-    private lateinit var mainExecutor: Executor
-    @Mock
-    private lateinit var userTracker: UserTracker
-    @Mock
-    private lateinit var listingController: ControlsListingController
-    @Mock
-    private lateinit var iIntentSender: IIntentSender
-    @Captor
-    private lateinit var captor: ArgumentCaptor<ControlInfo>
+    @Mock private lateinit var mainExecutor: Executor
+    @Mock private lateinit var userTracker: UserTracker
+    @Mock private lateinit var listingController: ControlsListingController
+    @Mock private lateinit var iIntentSender: IIntentSender
+    @Captor private lateinit var captor: ArgumentCaptor<ControlInfo>
 
     @Rule
     @JvmField
-    var activityRule = ActivityTestRule(
-        /* activityFactory= */ SingleActivityFactory {
-            TestControlsRequestDialog(
-                    mainExecutor,
-                    controller,
-                    userTracker,
-                    listingController
-            )
-        },
-        /* initialTouchMode= */ false,
-        /* launchActivity= */ false,
-    )
+    var activityRule =
+        ActivityTestRule(
+            /* activityFactory= */ SingleActivityFactory {
+                TestControlsRequestDialog(mainExecutor, controller, userTracker, listingController)
+            },
+            /* initialTouchMode= */ false,
+            /* launchActivity= */ false,
+        )
 
     private lateinit var control: Control
 
@@ -100,7 +90,8 @@ class ControlsRequestDialogTest : SysuiTestCase() {
     fun setUp() {
         MockitoAnnotations.initMocks(this)
 
-        control = Control.StatelessBuilder(CONTROL_ID, PendingIntent(iIntentSender))
+        control =
+            Control.StatelessBuilder(CONTROL_ID, PendingIntent(iIntentSender))
                 .setTitle("TITLE")
                 .setSubtitle("SUBTITLE")
                 .setDeviceType(DeviceTypes.TYPE_LIGHT)
@@ -126,8 +117,10 @@ class ControlsRequestDialogTest : SysuiTestCase() {
 
     @Test
     fun testActivityNotFinished() {
-        assertNotEquals(Lifecycle.State.DESTROYED,
-                activityRule.getActivity().lifecycle.currentState)
+        assertNotEquals(
+            Lifecycle.State.DESTROYED,
+            activityRule.getActivity().lifecycle.currentState
+        )
     }
 
     @Test
@@ -135,7 +128,7 @@ class ControlsRequestDialogTest : SysuiTestCase() {
         activityRule.activity.onClick(null, Dialog.BUTTON_POSITIVE)
 
         verify(controller)
-                .addFavorite(eq(CONTROL_COMPONENT), eq(control.structure!!), capture(captor))
+            .addFavorite(eq(CONTROL_COMPONENT), eq(control.structure!!), capture(captor))
 
         captor.value.let {
             assertEquals(control.controlId, it.controlId)

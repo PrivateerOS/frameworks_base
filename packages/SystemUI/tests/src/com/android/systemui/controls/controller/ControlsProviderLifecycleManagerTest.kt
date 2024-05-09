@@ -60,16 +60,11 @@ import org.mockito.MockitoAnnotations
 @RunWith(AndroidTestingRunner::class)
 class ControlsProviderLifecycleManagerTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var actionCallbackService: IControlsActionCallback.Stub
-    @Mock
-    private lateinit var subscriberService: IControlsSubscriber.Stub
-    @Mock
-    private lateinit var service: IControlsProvider.Stub
-    @Mock
-    private lateinit var packageUpdateMonitor: PackageUpdateMonitor
-    @Captor
-    private lateinit var wrapperCaptor: ArgumentCaptor<ControlActionWrapper>
+    @Mock private lateinit var actionCallbackService: IControlsActionCallback.Stub
+    @Mock private lateinit var subscriberService: IControlsSubscriber.Stub
+    @Mock private lateinit var service: IControlsProvider.Stub
+    @Mock private lateinit var packageUpdateMonitor: PackageUpdateMonitor
+    @Captor private lateinit var wrapperCaptor: ArgumentCaptor<ControlActionWrapper>
 
     private lateinit var packageUpdateMonitorFactory: FakePackageUpdateMonitorFactory
 
@@ -95,14 +90,15 @@ class ControlsProviderLifecycleManagerTest : SysuiTestCase() {
 
         packageUpdateMonitorFactory = FakePackageUpdateMonitorFactory(packageUpdateMonitor)
 
-        manager = ControlsProviderLifecycleManager(
+        manager =
+            ControlsProviderLifecycleManager(
                 context,
                 executor,
                 actionCallbackService,
                 USER,
                 componentName,
                 packageUpdateMonitorFactory,
-        )
+            )
     }
 
     @After
@@ -148,14 +144,15 @@ class ControlsProviderLifecycleManagerTest : SysuiTestCase() {
             }
         }
 
-        val nullManager = ControlsProviderLifecycleManager(
+        val nullManager =
+            ControlsProviderLifecycleManager(
                 mockContext,
                 executor,
                 actionCallbackService,
                 USER,
                 componentName,
                 packageUpdateMonitorFactory,
-        )
+            )
 
         nullManager.bindService()
         executor.runAllReady()
@@ -236,8 +233,7 @@ class ControlsProviderLifecycleManagerTest : SysuiTestCase() {
         executor.runAllReady()
 
         assertTrue(context.isBound(componentName))
-        verify(service).action(eq(controlId), capture(wrapperCaptor),
-                eq(actionCallbackService))
+        verify(service).action(eq(controlId), capture(wrapperCaptor), eq(actionCallbackService))
         assertEquals(action, wrapperCaptor.getValue().getWrappedAction())
     }
 
@@ -245,20 +241,19 @@ class ControlsProviderLifecycleManagerTest : SysuiTestCase() {
     fun testFalseBindCallsUnbind() {
         val falseContext = mock<Context>()
         `when`(falseContext.bindServiceAsUser(any(), any(), anyInt(), any())).thenReturn(false)
-        val manager = ControlsProviderLifecycleManager(
-            falseContext,
-            executor,
-            actionCallbackService,
-            USER,
-            componentName,
-            packageUpdateMonitorFactory,
-        )
+        val manager =
+            ControlsProviderLifecycleManager(
+                falseContext,
+                executor,
+                actionCallbackService,
+                USER,
+                componentName,
+                packageUpdateMonitorFactory,
+            )
         manager.bindService()
         executor.runAllReady()
 
-        val captor = ArgumentCaptor.forClass(
-            ServiceConnection::class.java
-        )
+        val captor = ArgumentCaptor.forClass(ServiceConnection::class.java)
         verify(falseContext).bindServiceAsUser(any(), captor.capture(), anyInt(), any())
         verify(falseContext).unbindService(captor.value)
     }
@@ -280,18 +275,20 @@ class ControlsProviderLifecycleManagerTest : SysuiTestCase() {
 
     @Test
     fun testOnPackageUpdateWhileBound_unbound_thenBindAgain() {
-        val mockContext = mock<Context> {
-            `when`(bindServiceAsUser(any(), any(), anyInt(), any())).thenReturn(true)
-        }
+        val mockContext =
+            mock<Context> {
+                `when`(bindServiceAsUser(any(), any(), anyInt(), any())).thenReturn(true)
+            }
 
-        val manager = ControlsProviderLifecycleManager(
-            mockContext,
-            executor,
-            actionCallbackService,
-            USER,
-            componentName,
-            packageUpdateMonitorFactory,
-        )
+        val manager =
+            ControlsProviderLifecycleManager(
+                mockContext,
+                executor,
+                actionCallbackService,
+                USER,
+                componentName,
+                packageUpdateMonitorFactory,
+            )
 
         manager.bindService()
         executor.runAllReady()
@@ -307,9 +304,10 @@ class ControlsProviderLifecycleManagerTest : SysuiTestCase() {
 
     @Test
     fun testOnPackageUpdateWhenNotBound_nothingHappens() {
-        val mockContext = mock<Context> {
-            `when`(bindServiceAsUser(any(), any(), anyInt(), any())).thenReturn(true)
-        }
+        val mockContext =
+            mock<Context> {
+                `when`(bindServiceAsUser(any(), any(), anyInt(), any())).thenReturn(true)
+            }
 
         ControlsProviderLifecycleManager(
             mockContext,
@@ -335,18 +333,20 @@ class ControlsProviderLifecycleManagerTest : SysuiTestCase() {
 
     @Test
     fun testRebindForPanelWithSameFlags() {
-        val mockContext = mock<Context> {
-            `when`(bindServiceAsUser(any(), any(), anyInt(), any())).thenReturn(true)
-        }
+        val mockContext =
+            mock<Context> {
+                `when`(bindServiceAsUser(any(), any(), anyInt(), any())).thenReturn(true)
+            }
 
-        val manager = ControlsProviderLifecycleManager(
-            mockContext,
-            executor,
-            actionCallbackService,
-            USER,
-            componentName,
-            packageUpdateMonitorFactory,
-        )
+        val manager =
+            ControlsProviderLifecycleManager(
+                mockContext,
+                executor,
+                actionCallbackService,
+                USER,
+                componentName,
+                packageUpdateMonitorFactory,
+            )
 
         manager.bindServiceForPanel()
         executor.runAllReady()
@@ -363,19 +363,21 @@ class ControlsProviderLifecycleManagerTest : SysuiTestCase() {
 
     @Test
     fun testBindAfterSecurityExceptionWorks() {
-        val mockContext = mock<Context> {
-            `when`(bindServiceAsUser(any(), any(), anyInt(), any()))
-                .thenThrow(SecurityException("exception"))
-        }
+        val mockContext =
+            mock<Context> {
+                `when`(bindServiceAsUser(any(), any(), anyInt(), any()))
+                    .thenThrow(SecurityException("exception"))
+            }
 
-        val manager = ControlsProviderLifecycleManager(
-            mockContext,
-            executor,
-            actionCallbackService,
-            USER,
-            componentName,
-            packageUpdateMonitorFactory,
-        )
+        val manager =
+            ControlsProviderLifecycleManager(
+                mockContext,
+                executor,
+                actionCallbackService,
+                USER,
+                componentName,
+                packageUpdateMonitorFactory,
+            )
 
         manager.bindServiceForPanel()
         executor.runAllReady()
@@ -388,9 +390,8 @@ class ControlsProviderLifecycleManagerTest : SysuiTestCase() {
         verify(mockContext, times(2)).bindServiceAsUser(any(), any(), anyInt(), any())
     }
 
-    private class FakePackageUpdateMonitorFactory(
-        private val monitor: PackageUpdateMonitor
-    ) : PackageUpdateMonitor.Factory {
+    private class FakePackageUpdateMonitorFactory(private val monitor: PackageUpdateMonitor) :
+        PackageUpdateMonitor.Factory {
 
         var lastUser: UserHandle? = null
         var lastPackage: String? = null
@@ -408,4 +409,3 @@ class ControlsProviderLifecycleManagerTest : SysuiTestCase() {
         }
     }
 }
-

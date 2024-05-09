@@ -5,9 +5,9 @@ import android.testing.TestableLooper
 import android.view.View
 import android.widget.FrameLayout
 import androidx.test.filters.SmallTest
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
 import com.android.systemui.qs.customize.QSCustomizer
+import com.android.systemui.res.R
 import com.android.systemui.util.mockito.eq
 import org.junit.Before
 import org.junit.Test
@@ -15,24 +15,19 @@ import org.junit.runner.RunWith
 import org.mockito.Mock
 import org.mockito.Mockito.anyInt
 import org.mockito.Mockito.verify
-import org.mockito.MockitoAnnotations
 import org.mockito.Mockito.`when` as whenever
+import org.mockito.MockitoAnnotations
 
 @RunWith(AndroidTestingRunner::class)
 @TestableLooper.RunWithLooper
 @SmallTest
 class QSContainerImplTest : SysuiTestCase() {
 
-    @Mock
-    private lateinit var quickStatusBarHeader: QuickStatusBarHeader
-    @Mock
-    private lateinit var qsCustomizer: QSCustomizer
-    @Mock
-    private lateinit var qsPanelContainer: NonInterceptingScrollView
-    @Mock
-    private lateinit var qsPanelController: QSPanelController
-    @Mock
-    private lateinit var quickStatusBarHeaderController: QuickStatusBarHeaderController
+    @Mock private lateinit var quickStatusBarHeader: QuickStatusBarHeader
+    @Mock private lateinit var qsCustomizer: QSCustomizer
+    @Mock private lateinit var qsPanelContainer: NonInterceptingScrollView
+    @Mock private lateinit var qsPanelController: QSPanelController
+    @Mock private lateinit var quickStatusBarHeaderController: QuickStatusBarHeaderController
 
     private lateinit var qsContainer: QSContainerImpl
 
@@ -58,16 +53,8 @@ class QSContainerImplTest : SysuiTestCase() {
     @Test
     fun testContainerBottomPadding() {
         val originalPadding = qsPanelContainer.paddingBottom
-        qsContainer.updateResources(
-            qsPanelController,
-            quickStatusBarHeaderController
-        )
+        qsContainer.updateResources(qsPanelController, quickStatusBarHeaderController)
         verify(qsPanelContainer)
-            .setPaddingRelative(
-                anyInt(),
-                anyInt(),
-                anyInt(),
-                eq(originalPadding)
-            )
+            .setPaddingRelative(anyInt(), anyInt(), anyInt(), eq(originalPadding))
     }
 }

@@ -33,14 +33,14 @@ import com.android.systemui.util.mockito.eq
 import com.android.systemui.util.mockito.nullable
 import com.android.systemui.util.time.FakeSystemClock
 import com.google.common.truth.Truth.assertThat
+import java.io.PrintWriter
+import java.io.StringWriter
+import java.util.concurrent.Executor
 import org.junit.Before
 import org.junit.Test
 import org.mockito.Mock
 import org.mockito.Mockito.verify
 import org.mockito.MockitoAnnotations
-import java.io.PrintWriter
-import java.io.StringWriter
-import java.util.concurrent.Executor
 
 @SmallTest
 class MediaTttCommandLineHelperTest : SysuiTestCase() {
@@ -51,8 +51,7 @@ class MediaTttCommandLineHelperTest : SysuiTestCase() {
 
     private lateinit var mediaTttCommandLineHelper: MediaTttCommandLineHelper
 
-    @Mock
-    private lateinit var statusBarManager: StatusBarManager
+    @Mock private lateinit var statusBarManager: StatusBarManager
 
     @Before
     fun setUp() {
@@ -84,156 +83,184 @@ class MediaTttCommandLineHelperTest : SysuiTestCase() {
     @Test
     fun sender_almostCloseToStartCast_serviceCallbackCalled() {
         commandRegistry.onShellCommand(
-            pw, getSenderCommand(ChipStateSender.ALMOST_CLOSE_TO_START_CAST.name)
+            pw,
+            getSenderCommand(ChipStateSender.ALMOST_CLOSE_TO_START_CAST.name)
         )
 
         val routeInfoCaptor = argumentCaptor<MediaRoute2Info>()
-        verify(statusBarManager).updateMediaTapToTransferSenderDisplay(
-            eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_ALMOST_CLOSE_TO_START_CAST),
-            capture(routeInfoCaptor),
-            nullable(),
-            nullable())
+        verify(statusBarManager)
+            .updateMediaTapToTransferSenderDisplay(
+                eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_ALMOST_CLOSE_TO_START_CAST),
+                capture(routeInfoCaptor),
+                nullable(),
+                nullable()
+            )
         assertThat(routeInfoCaptor.value!!.name).isEqualTo(DEVICE_NAME)
     }
 
     @Test
     fun sender_almostCloseToEndCast_serviceCallbackCalled() {
         commandRegistry.onShellCommand(
-            pw, getSenderCommand(ChipStateSender.ALMOST_CLOSE_TO_END_CAST.name)
+            pw,
+            getSenderCommand(ChipStateSender.ALMOST_CLOSE_TO_END_CAST.name)
         )
 
         val routeInfoCaptor = argumentCaptor<MediaRoute2Info>()
-        verify(statusBarManager).updateMediaTapToTransferSenderDisplay(
-            eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_ALMOST_CLOSE_TO_END_CAST),
-            capture(routeInfoCaptor),
-            nullable(),
-            nullable())
+        verify(statusBarManager)
+            .updateMediaTapToTransferSenderDisplay(
+                eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_ALMOST_CLOSE_TO_END_CAST),
+                capture(routeInfoCaptor),
+                nullable(),
+                nullable()
+            )
         assertThat(routeInfoCaptor.value!!.name).isEqualTo(DEVICE_NAME)
     }
 
     @Test
     fun sender_transferToReceiverTriggered_chipDisplayWithCorrectState() {
         commandRegistry.onShellCommand(
-            pw, getSenderCommand(ChipStateSender.TRANSFER_TO_RECEIVER_TRIGGERED.name)
+            pw,
+            getSenderCommand(ChipStateSender.TRANSFER_TO_RECEIVER_TRIGGERED.name)
         )
 
         val routeInfoCaptor = argumentCaptor<MediaRoute2Info>()
-        verify(statusBarManager).updateMediaTapToTransferSenderDisplay(
-            eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_RECEIVER_TRIGGERED),
-            capture(routeInfoCaptor),
-            nullable(),
-            nullable())
+        verify(statusBarManager)
+            .updateMediaTapToTransferSenderDisplay(
+                eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_RECEIVER_TRIGGERED),
+                capture(routeInfoCaptor),
+                nullable(),
+                nullable()
+            )
         assertThat(routeInfoCaptor.value!!.name).isEqualTo(DEVICE_NAME)
     }
 
     @Test
     fun sender_transferToThisDeviceTriggered_chipDisplayWithCorrectState() {
         commandRegistry.onShellCommand(
-            pw, getSenderCommand(ChipStateSender.TRANSFER_TO_THIS_DEVICE_TRIGGERED.name)
+            pw,
+            getSenderCommand(ChipStateSender.TRANSFER_TO_THIS_DEVICE_TRIGGERED.name)
         )
 
-        verify(statusBarManager).updateMediaTapToTransferSenderDisplay(
-            eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_THIS_DEVICE_TRIGGERED),
-            any(),
-            nullable(),
-            nullable())
+        verify(statusBarManager)
+            .updateMediaTapToTransferSenderDisplay(
+                eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_THIS_DEVICE_TRIGGERED),
+                any(),
+                nullable(),
+                nullable()
+            )
     }
 
     @Test
     fun sender_transferToReceiverSucceeded_chipDisplayWithCorrectState() {
         commandRegistry.onShellCommand(
-            pw, getSenderCommand(ChipStateSender.TRANSFER_TO_RECEIVER_SUCCEEDED.name)
+            pw,
+            getSenderCommand(ChipStateSender.TRANSFER_TO_RECEIVER_SUCCEEDED.name)
         )
 
         val routeInfoCaptor = argumentCaptor<MediaRoute2Info>()
-        verify(statusBarManager).updateMediaTapToTransferSenderDisplay(
-            eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_RECEIVER_SUCCEEDED),
-            capture(routeInfoCaptor),
-            nullable(),
-            nullable())
+        verify(statusBarManager)
+            .updateMediaTapToTransferSenderDisplay(
+                eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_RECEIVER_SUCCEEDED),
+                capture(routeInfoCaptor),
+                nullable(),
+                nullable()
+            )
         assertThat(routeInfoCaptor.value!!.name).isEqualTo(DEVICE_NAME)
     }
 
     @Test
     fun sender_transferToThisDeviceSucceeded_chipDisplayWithCorrectState() {
         commandRegistry.onShellCommand(
-            pw, getSenderCommand(ChipStateSender.TRANSFER_TO_THIS_DEVICE_SUCCEEDED.name)
+            pw,
+            getSenderCommand(ChipStateSender.TRANSFER_TO_THIS_DEVICE_SUCCEEDED.name)
         )
 
         val routeInfoCaptor = argumentCaptor<MediaRoute2Info>()
-        verify(statusBarManager).updateMediaTapToTransferSenderDisplay(
-            eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_THIS_DEVICE_SUCCEEDED),
-            capture(routeInfoCaptor),
-            nullable(),
-            nullable())
+        verify(statusBarManager)
+            .updateMediaTapToTransferSenderDisplay(
+                eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_THIS_DEVICE_SUCCEEDED),
+                capture(routeInfoCaptor),
+                nullable(),
+                nullable()
+            )
         assertThat(routeInfoCaptor.value!!.name).isEqualTo(DEVICE_NAME)
     }
 
     @Test
     fun sender_transferToReceiverFailed_serviceCallbackCalled() {
         commandRegistry.onShellCommand(
-            pw, getSenderCommand(ChipStateSender.TRANSFER_TO_RECEIVER_FAILED.name)
+            pw,
+            getSenderCommand(ChipStateSender.TRANSFER_TO_RECEIVER_FAILED.name)
         )
 
-        verify(statusBarManager).updateMediaTapToTransferSenderDisplay(
-            eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_RECEIVER_FAILED),
-            any(),
-            nullable(),
-            nullable())
+        verify(statusBarManager)
+            .updateMediaTapToTransferSenderDisplay(
+                eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_RECEIVER_FAILED),
+                any(),
+                nullable(),
+                nullable()
+            )
     }
 
     @Test
     fun sender_transferToThisDeviceFailed_serviceCallbackCalled() {
         commandRegistry.onShellCommand(
-            pw, getSenderCommand(ChipStateSender.TRANSFER_TO_THIS_DEVICE_FAILED.name)
+            pw,
+            getSenderCommand(ChipStateSender.TRANSFER_TO_THIS_DEVICE_FAILED.name)
         )
 
-        verify(statusBarManager).updateMediaTapToTransferSenderDisplay(
-            eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_THIS_DEVICE_FAILED),
-            any(),
-            nullable(),
-            nullable())
+        verify(statusBarManager)
+            .updateMediaTapToTransferSenderDisplay(
+                eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_TRANSFER_TO_THIS_DEVICE_FAILED),
+                any(),
+                nullable(),
+                nullable()
+            )
     }
 
     @Test
     fun sender_farFromReceiver_serviceCallbackCalled() {
-        commandRegistry.onShellCommand(
-            pw, getSenderCommand(ChipStateSender.FAR_FROM_RECEIVER.name)
-        )
+        commandRegistry.onShellCommand(pw, getSenderCommand(ChipStateSender.FAR_FROM_RECEIVER.name))
 
-        verify(statusBarManager).updateMediaTapToTransferSenderDisplay(
-            eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_FAR_FROM_RECEIVER),
-            any(),
-            nullable(),
-            nullable())
+        verify(statusBarManager)
+            .updateMediaTapToTransferSenderDisplay(
+                eq(StatusBarManager.MEDIA_TRANSFER_SENDER_STATE_FAR_FROM_RECEIVER),
+                any(),
+                nullable(),
+                nullable()
+            )
     }
 
     @Test
     fun receiver_closeToSender_serviceCallbackCalled() {
         commandRegistry.onShellCommand(
-            pw, getReceiverCommand(ChipStateReceiver.CLOSE_TO_SENDER.name)
+            pw,
+            getReceiverCommand(ChipStateReceiver.CLOSE_TO_SENDER.name)
         )
 
-        verify(statusBarManager).updateMediaTapToTransferReceiverDisplay(
-            eq(StatusBarManager.MEDIA_TRANSFER_RECEIVER_STATE_CLOSE_TO_SENDER),
-            any(),
-            nullable(),
-            nullable()
-        )
+        verify(statusBarManager)
+            .updateMediaTapToTransferReceiverDisplay(
+                eq(StatusBarManager.MEDIA_TRANSFER_RECEIVER_STATE_CLOSE_TO_SENDER),
+                any(),
+                nullable(),
+                nullable()
+            )
     }
 
     @Test
     fun receiver_farFromSender_serviceCallbackCalled() {
         commandRegistry.onShellCommand(
-            pw, getReceiverCommand(ChipStateReceiver.FAR_FROM_SENDER.name)
+            pw,
+            getReceiverCommand(ChipStateReceiver.FAR_FROM_SENDER.name)
         )
 
-        verify(statusBarManager).updateMediaTapToTransferReceiverDisplay(
-            eq(StatusBarManager.MEDIA_TRANSFER_RECEIVER_STATE_FAR_FROM_SENDER),
-            any(),
-            nullable(),
-            nullable()
-        )
+        verify(statusBarManager)
+            .updateMediaTapToTransferReceiverDisplay(
+                eq(StatusBarManager.MEDIA_TRANSFER_RECEIVER_STATE_FAR_FROM_SENDER),
+                any(),
+                nullable(),
+                nullable()
+            )
     }
 
     private fun getSenderCommand(displayState: String): Array<String> =
@@ -243,11 +270,9 @@ class MediaTttCommandLineHelperTest : SysuiTestCase() {
         arrayOf(RECEIVER_COMMAND, displayState)
 
     class EmptyCommand : Command {
-        override fun execute(pw: PrintWriter, args: List<String>) {
-        }
+        override fun execute(pw: PrintWriter, args: List<String>) {}
 
-        override fun help(pw: PrintWriter) {
-        }
+        override fun help(pw: PrintWriter) {}
     }
 }
 

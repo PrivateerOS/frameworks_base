@@ -26,10 +26,10 @@ import android.view.accessibility.AccessibilityManager
 import androidx.test.filters.SmallTest
 import com.android.internal.logging.InstanceId
 import com.android.internal.logging.testing.UiEventLoggerFake
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
 import com.android.systemui.dagger.qualifiers.Main
 import com.android.systemui.dump.DumpManager
+import com.android.systemui.res.R
 import com.android.systemui.statusbar.policy.ConfigurationController
 import com.android.systemui.statusbar.policy.ConfigurationController.ConfigurationListener
 import com.android.systemui.util.concurrency.DelayableExecutor
@@ -65,25 +65,20 @@ class TemporaryViewDisplayControllerTest : SysuiTestCase() {
     private lateinit var fakeUiEventLogger: UiEventLoggerFake
     private lateinit var uiEventLogger: TemporaryViewUiEventLogger
 
-    @Mock
-    private lateinit var logger: TemporaryViewLogger<ViewInfo>
-    @Mock
-    private lateinit var accessibilityManager: AccessibilityManager
-    @Mock
-    private lateinit var configurationController: ConfigurationController
-    @Mock
-    private lateinit var dumpManager: DumpManager
-    @Mock
-    private lateinit var windowManager: WindowManager
-    @Mock
-    private lateinit var powerManager: PowerManager
+    @Mock private lateinit var logger: TemporaryViewLogger<ViewInfo>
+    @Mock private lateinit var accessibilityManager: AccessibilityManager
+    @Mock private lateinit var configurationController: ConfigurationController
+    @Mock private lateinit var dumpManager: DumpManager
+    @Mock private lateinit var windowManager: WindowManager
+    @Mock private lateinit var powerManager: PowerManager
 
     @Before
     fun setUp() {
         MockitoAnnotations.initMocks(this)
 
-        whenever(accessibilityManager.getRecommendedTimeoutMillis(any(), any()))
-            .thenAnswer { it.arguments[0] }
+        whenever(accessibilityManager.getRecommendedTimeoutMillis(any(), any())).thenAnswer {
+            it.arguments[0]
+        }
 
         fakeClock = FakeSystemClock()
         fakeExecutor = FakeExecutor(fakeClock)
@@ -95,19 +90,20 @@ class TemporaryViewDisplayControllerTest : SysuiTestCase() {
         fakeUiEventLogger = UiEventLoggerFake()
         uiEventLogger = TemporaryViewUiEventLogger(fakeUiEventLogger)
 
-        underTest = TestController(
-            context,
-            logger,
-            windowManager,
-            fakeExecutor,
-            accessibilityManager,
-            configurationController,
-            dumpManager,
-            powerManager,
-            fakeWakeLockBuilder,
-            fakeClock,
-            uiEventLogger,
-        )
+        underTest =
+            TestController(
+                context,
+                logger,
+                windowManager,
+                fakeExecutor,
+                accessibilityManager,
+                configurationController,
+                dumpManager,
+                powerManager,
+                fakeWakeLockBuilder,
+                fakeClock,
+                uiEventLogger,
+            )
         underTest.start()
     }
 
@@ -127,16 +123,17 @@ class TemporaryViewDisplayControllerTest : SysuiTestCase() {
 
     @Test
     fun displayView_logged() {
-        val info = ViewInfo(
-            name = "name",
-            windowTitle = "Fake Window Title",
-        )
+        val info =
+            ViewInfo(
+                name = "name",
+                windowTitle = "Fake Window Title",
+            )
 
         underTest.displayView(info)
 
         verify(logger).logViewAddition(info)
         assertThat(fakeUiEventLogger.eventId(0))
-                .isEqualTo(TemporaryViewUiEvent.TEMPORARY_VIEW_ADDED.id)
+            .isEqualTo(TemporaryViewUiEvent.TEMPORARY_VIEW_ADDED.id)
     }
 
     @Test
@@ -303,19 +300,11 @@ class TemporaryViewDisplayControllerTest : SysuiTestCase() {
         val listener = registerListener()
 
         underTest.displayView(
-            ViewInfo(
-                name = "name",
-                windowTitle = "First Fake Window Title",
-                id = "id1"
-            )
+            ViewInfo(name = "name", windowTitle = "First Fake Window Title", id = "id1")
         )
 
         underTest.displayView(
-            ViewInfo(
-                name = "name",
-                windowTitle = "Second Fake Window Title",
-                id = "id2"
-            )
+            ViewInfo(name = "name", windowTitle = "Second Fake Window Title", id = "id2")
         )
 
         val viewCaptor = argumentCaptor<View>()
@@ -871,13 +860,14 @@ class TemporaryViewDisplayControllerTest : SysuiTestCase() {
         // While the higher priority view is displayed, update the lower priority view with new
         // information
         fakeClock.advanceTime(1000)
-        val updatedViewInfo = ViewInfo(
-            name = "normal with update",
-            windowTitle = "Normal Window Title",
-            id = "normal",
-            priority = ViewPriority.NORMAL,
-            timeoutMs = 4000,
-        )
+        val updatedViewInfo =
+            ViewInfo(
+                name = "normal with update",
+                windowTitle = "Normal Window Title",
+                id = "normal",
+                priority = ViewPriority.NORMAL,
+                timeoutMs = 4000,
+            )
         underTest.displayView(updatedViewInfo)
 
         verify(windowManager, never()).removeView(viewCaptor.value)
@@ -948,13 +938,14 @@ class TemporaryViewDisplayControllerTest : SysuiTestCase() {
 
         // While the id2 view is displayed, re-display the id1 view with new information
         fakeClock.advanceTime(1000)
-        val updatedViewInfo = ViewInfo(
-            name = "name 1 with update",
-            windowTitle = "Name 1 Title",
-            id = "id1",
-            priority = ViewPriority.NORMAL,
-            timeoutMs = 3000,
-        )
+        val updatedViewInfo =
+            ViewInfo(
+                name = "name 1 with update",
+                windowTitle = "Name 1 Title",
+                id = "id1",
+                priority = ViewPriority.NORMAL,
+                timeoutMs = 3000,
+            )
         underTest.displayView(updatedViewInfo)
 
         verify(windowManager).removeView(viewCaptor.value)
@@ -1001,13 +992,14 @@ class TemporaryViewDisplayControllerTest : SysuiTestCase() {
         // While the id2 view is displayed, re-display the id1 view with new information *and a
         // longer timeout*
         fakeClock.advanceTime(1000)
-        val updatedViewInfo = ViewInfo(
-            name = "name 1 with update",
-            windowTitle = "Name 1 Title",
-            id = "id1",
-            priority = ViewPriority.NORMAL,
-            timeoutMs = 30000,
-        )
+        val updatedViewInfo =
+            ViewInfo(
+                name = "name 1 with update",
+                windowTitle = "Name 1 Title",
+                id = "id1",
+                priority = ViewPriority.NORMAL,
+                timeoutMs = 30000,
+            )
         underTest.displayView(updatedViewInfo)
 
         val viewCaptor = argumentCaptor<View>()
@@ -1042,7 +1034,7 @@ class TemporaryViewDisplayControllerTest : SysuiTestCase() {
         assertThat(listener.permanentlyRemovedIds).containsExactly(DEFAULT_ID)
         assertThat(fakeUiEventLogger.logs.size).isEqualTo(1)
         assertThat(fakeUiEventLogger.eventId(0))
-                .isEqualTo(TemporaryViewUiEvent.TEMPORARY_VIEW_ADDED.id)
+            .isEqualTo(TemporaryViewUiEvent.TEMPORARY_VIEW_ADDED.id)
     }
 
     @Test
@@ -1123,9 +1115,7 @@ class TemporaryViewDisplayControllerTest : SysuiTestCase() {
     }
 
     private fun registerListener(): Listener {
-        return Listener().also {
-            underTest.registerListener(it)
-        }
+        return Listener().also { underTest.registerListener(it) }
     }
 
     private fun getState(name: String = "name") = ViewInfo(name)
@@ -1148,20 +1138,21 @@ class TemporaryViewDisplayControllerTest : SysuiTestCase() {
         wakeLockBuilder: WakeLock.Builder,
         systemClock: SystemClock,
         uiEventLogger: TemporaryViewUiEventLogger,
-    ) : TemporaryViewDisplayController<ViewInfo, TemporaryViewLogger<ViewInfo>>(
-        context,
-        logger,
-        windowManager,
-        mainExecutor,
-        accessibilityManager,
-        configurationController,
-        dumpManager,
-        powerManager,
-        R.layout.chipbar,
-        wakeLockBuilder,
-        systemClock,
-        uiEventLogger,
-    ) {
+    ) :
+        TemporaryViewDisplayController<ViewInfo, TemporaryViewLogger<ViewInfo>>(
+            context,
+            logger,
+            windowManager,
+            mainExecutor,
+            accessibilityManager,
+            configurationController,
+            dumpManager,
+            powerManager,
+            R.layout.chipbar,
+            wakeLockBuilder,
+            systemClock,
+            uiEventLogger,
+        ) {
         var mostRecentViewInfo: ViewInfo? = null
 
         override val windowLayoutParams = commonWindowLayoutParams

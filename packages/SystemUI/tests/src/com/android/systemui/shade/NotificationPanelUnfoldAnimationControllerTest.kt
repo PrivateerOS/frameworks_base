@@ -20,9 +20,9 @@ import android.testing.AndroidTestingRunner
 import android.view.View
 import android.view.ViewGroup
 import androidx.test.filters.SmallTest
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
 import com.android.systemui.plugins.statusbar.StatusBarStateController
+import com.android.systemui.res.R
 import com.android.systemui.statusbar.StatusBarState.KEYGUARD
 import com.android.systemui.statusbar.StatusBarState.SHADE
 import com.android.systemui.statusbar.StatusBarState.SHADE_LOCKED
@@ -76,9 +76,8 @@ class NotificationPanelUnfoldAnimationControllerTest : SysuiTestCase() {
                 statusBarStateController,
                 progressProvider
             )
-        whenever(parent.findViewById<ViewGroup>(R.id.split_shade_status_bar)).thenReturn(
-            splitShadeStatusBar
-        )
+        whenever(parent.findViewById<ViewGroup>(R.id.split_shade_status_bar))
+            .thenReturn(splitShadeStatusBar)
         underTest.setup(parent)
 
         verify(progressProvider, atLeastOnce()).addCallback(capture(progressListenerCaptor))
@@ -215,5 +214,4 @@ class NotificationPanelUnfoldAnimationControllerTest : SysuiTestCase() {
     private fun onTransitionFinished() {
         progressListeners.forEach { it.onTransitionFinished() }
     }
-
 }

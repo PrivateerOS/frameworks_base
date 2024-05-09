@@ -117,11 +117,14 @@ class VisualStabilityProviderTest : SysuiTestCase() {
 
     @Test
     fun testPersistentListenerCanRemoveSelf() {
-        val selfRemovingListener = spy(object : OnReorderingAllowedListener {
-            override fun onReorderingAllowed() {
-                visualStabilityProvider.removeReorderingAllowedListener(this)
-            }
-        })
+        val selfRemovingListener =
+            spy(
+                object : OnReorderingAllowedListener {
+                    override fun onReorderingAllowed() {
+                        visualStabilityProvider.removeReorderingAllowedListener(this)
+                    }
+                }
+            )
         visualStabilityProvider.addPersistentReorderingAllowedListener(selfRemovingListener)
         visualStabilityProvider.isReorderingAllowed = false
         visualStabilityProvider.isReorderingAllowed = true
@@ -134,11 +137,14 @@ class VisualStabilityProviderTest : SysuiTestCase() {
 
     @Test
     fun testTemporaryListenerCanReAddSelf() {
-        val selfAddingListener = spy(object : OnReorderingAllowedListener {
-            override fun onReorderingAllowed() {
-                visualStabilityProvider.addTemporaryReorderingAllowedListener(this)
-            }
-        })
+        val selfAddingListener =
+            spy(
+                object : OnReorderingAllowedListener {
+                    override fun onReorderingAllowed() {
+                        visualStabilityProvider.addTemporaryReorderingAllowedListener(this)
+                    }
+                }
+            )
         visualStabilityProvider.addTemporaryReorderingAllowedListener(selfAddingListener)
         visualStabilityProvider.isReorderingAllowed = false
         visualStabilityProvider.isReorderingAllowed = true

@@ -23,13 +23,13 @@ import androidx.test.filters.SmallTest
 import com.android.systemui.SysuiTestCase
 import com.android.systemui.util.concurrency.FakeExecutor
 import com.android.systemui.util.time.FakeSystemClock
+import java.io.File
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
-import java.io.File
 
 @SmallTest
 @RunWith(AndroidTestingRunner::class)
@@ -56,22 +56,22 @@ class ControlsFavoritePersistenceWrapperTest : SysuiTestCase() {
 
     @Test
     fun testSaveAndRestore() {
-        val structureInfo1 = StructureInfo(
-            ComponentName.unflattenFromString("TEST_PKG/.TEST_CLS_1")!!,
-            "",
-            listOf(
-                ControlInfo("id1", "name_1", "", DeviceTypes.TYPE_UNKNOWN)
+        val structureInfo1 =
+            StructureInfo(
+                ComponentName.unflattenFromString("TEST_PKG/.TEST_CLS_1")!!,
+                "",
+                listOf(ControlInfo("id1", "name_1", "", DeviceTypes.TYPE_UNKNOWN))
             )
-        )
 
-        val structureInfo2 = StructureInfo(
-            ComponentName.unflattenFromString("TEST_PKG/.TEST_CLS_2")!!,
-            "structure1",
-            listOf(
-                ControlInfo("id2", "name_2", "sub2", DeviceTypes.TYPE_GENERIC_ON_OFF),
-                ControlInfo("id3", "name_3", "sub3", DeviceTypes.TYPE_GENERIC_ON_OFF)
+        val structureInfo2 =
+            StructureInfo(
+                ComponentName.unflattenFromString("TEST_PKG/.TEST_CLS_2")!!,
+                "structure1",
+                listOf(
+                    ControlInfo("id2", "name_2", "sub2", DeviceTypes.TYPE_GENERIC_ON_OFF),
+                    ControlInfo("id3", "name_3", "sub3", DeviceTypes.TYPE_GENERIC_ON_OFF)
+                )
             )
-        )
         val list = listOf(structureInfo1, structureInfo2)
         wrapper.storeFavorites(list)
 

@@ -53,37 +53,25 @@ import org.mockito.MockitoAnnotations
 class UnlockedScreenOffAnimationControllerTest : SysuiTestCase() {
 
     private lateinit var controller: UnlockedScreenOffAnimationController
-    @Mock
-    private lateinit var keyguardViewMediator: KeyguardViewMediator
-    @Mock
-    private lateinit var dozeParameters: DozeParameters
-    @Mock
-    private lateinit var keyguardStateController: KeyguardStateController
-    @Mock
-    private lateinit var globalSettings: GlobalSettings
-    @Mock
-    private lateinit var centralSurfaces: CentralSurfaces
-    @Mock
-    private lateinit var shadeViewController: ShadeViewController
-    @Mock
-    private lateinit var notifShadeWindowController: NotificationShadeWindowController
-    @Mock
-    private lateinit var lightRevealScrim: LightRevealScrim
-    @Mock
-    private lateinit var wakefulnessLifecycle: WakefulnessLifecycle
-    @Mock
-    private lateinit var statusBarStateController: StatusBarStateControllerImpl
-    @Mock
-    private lateinit var interactionJankMonitor: InteractionJankMonitor
-    @Mock
-    private lateinit var powerManager: PowerManager
-    @Mock
-    private lateinit var handler: Handler
+    @Mock private lateinit var keyguardViewMediator: KeyguardViewMediator
+    @Mock private lateinit var dozeParameters: DozeParameters
+    @Mock private lateinit var keyguardStateController: KeyguardStateController
+    @Mock private lateinit var globalSettings: GlobalSettings
+    @Mock private lateinit var centralSurfaces: CentralSurfaces
+    @Mock private lateinit var shadeViewController: ShadeViewController
+    @Mock private lateinit var notifShadeWindowController: NotificationShadeWindowController
+    @Mock private lateinit var lightRevealScrim: LightRevealScrim
+    @Mock private lateinit var wakefulnessLifecycle: WakefulnessLifecycle
+    @Mock private lateinit var statusBarStateController: StatusBarStateControllerImpl
+    @Mock private lateinit var interactionJankMonitor: InteractionJankMonitor
+    @Mock private lateinit var powerManager: PowerManager
+    @Mock private lateinit var handler: Handler
 
     @Before
     fun setUp() {
         MockitoAnnotations.initMocks(this)
-        controller = UnlockedScreenOffAnimationController(
+        controller =
+            UnlockedScreenOffAnimationController(
                 context,
                 wakefulnessLifecycle,
                 statusBarStateController,
@@ -95,7 +83,7 @@ class UnlockedScreenOffAnimationControllerTest : SysuiTestCase() {
                 interactionJankMonitor,
                 powerManager,
                 handler = handler,
-        )
+            )
         controller.initialize(centralSurfaces, shadeViewController, lightRevealScrim)
 
         // Screen off does not run if the panel is expanded, so we should say it's collapsed to test

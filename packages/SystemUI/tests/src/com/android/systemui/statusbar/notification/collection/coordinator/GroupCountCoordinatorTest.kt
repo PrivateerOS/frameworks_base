@@ -68,10 +68,11 @@ class GroupCountCoordinatorTest : SysuiTestCase() {
 
     @Test
     fun testSetUntruncatedChildCount() {
-        val groupEntry = GroupEntryBuilder()
-            .setSummary(summaryEntry)
-            .setChildren(listOf(childEntry1, childEntry2))
-            .build()
+        val groupEntry =
+            GroupEntryBuilder()
+                .setSummary(summaryEntry)
+                .setChildren(listOf(childEntry1, childEntry2))
+                .build()
         beforeFinalizeFilterListener.onBeforeFinalizeFilter(listOf(groupEntry))
         afterRenderGroupListener.onAfterRenderGroup(groupEntry, groupController)
         verify(groupController).setUntruncatedChildCount(eq(2))

@@ -2,10 +2,10 @@ package com.android.systemui.media.nearby
 
 import android.media.INearbyMediaDevicesProvider
 import android.media.INearbyMediaDevicesUpdateCallback
-import androidx.test.filters.SmallTest
-import com.android.systemui.SysuiTestCase
 import android.media.NearbyDevice
 import android.os.IBinder
+import androidx.test.filters.SmallTest
+import com.android.systemui.SysuiTestCase
 import com.android.systemui.statusbar.CommandQueue
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
@@ -23,10 +23,8 @@ import org.mockito.MockitoAnnotations
 class NearbyMediaDevicesManagerTest : SysuiTestCase() {
 
     private lateinit var manager: NearbyMediaDevicesManager
-    @Mock
-    private lateinit var logger: NearbyMediaDevicesLogger
-    @Mock
-    private lateinit var commandQueue: CommandQueue
+    @Mock private lateinit var logger: NearbyMediaDevicesLogger
+    @Mock private lateinit var commandQueue: CommandQueue
     private lateinit var commandQueueCallbacks: CommandQueue.Callbacks
 
     @Before
@@ -42,9 +40,11 @@ class NearbyMediaDevicesManagerTest : SysuiTestCase() {
     @Test
     fun registerNearbyDevicesCallback_noProviderRegistered_noCrash() {
         // No assert, just needs no crash
-        manager.registerNearbyDevicesCallback(object : INearbyMediaDevicesUpdateCallback.Stub() {
-            override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
-        })
+        manager.registerNearbyDevicesCallback(
+            object : INearbyMediaDevicesUpdateCallback.Stub() {
+                override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
+            }
+        )
     }
 
     @Test
@@ -52,9 +52,10 @@ class NearbyMediaDevicesManagerTest : SysuiTestCase() {
         val provider = TestProvider()
         commandQueueCallbacks.registerNearbyMediaDevicesProvider(provider)
 
-        val callback = object : INearbyMediaDevicesUpdateCallback.Stub() {
-            override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
-        }
+        val callback =
+            object : INearbyMediaDevicesUpdateCallback.Stub() {
+                override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
+            }
 
         manager.registerNearbyDevicesCallback(callback)
 
@@ -68,9 +69,10 @@ class NearbyMediaDevicesManagerTest : SysuiTestCase() {
         commandQueueCallbacks.registerNearbyMediaDevicesProvider(provider1)
         commandQueueCallbacks.registerNearbyMediaDevicesProvider(provider2)
 
-        val callback = object : INearbyMediaDevicesUpdateCallback.Stub() {
-            override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
-        }
+        val callback =
+            object : INearbyMediaDevicesUpdateCallback.Stub() {
+                override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
+            }
 
         manager.registerNearbyDevicesCallback(callback)
 
@@ -81,9 +83,11 @@ class NearbyMediaDevicesManagerTest : SysuiTestCase() {
     @Test
     fun unregisterNearbyDevicesCallback_noProviderRegistered_noCrash() {
         // No assert, just needs no crash
-        manager.unregisterNearbyDevicesCallback(object : INearbyMediaDevicesUpdateCallback.Stub() {
-            override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
-        })
+        manager.unregisterNearbyDevicesCallback(
+            object : INearbyMediaDevicesUpdateCallback.Stub() {
+                override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
+            }
+        )
     }
 
     @Test
@@ -91,9 +95,10 @@ class NearbyMediaDevicesManagerTest : SysuiTestCase() {
         val provider = TestProvider()
         commandQueueCallbacks.registerNearbyMediaDevicesProvider(provider)
 
-        val callback = object : INearbyMediaDevicesUpdateCallback.Stub() {
-            override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
-        }
+        val callback =
+            object : INearbyMediaDevicesUpdateCallback.Stub() {
+                override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
+            }
 
         manager.unregisterNearbyDevicesCallback(callback)
 
@@ -107,9 +112,10 @@ class NearbyMediaDevicesManagerTest : SysuiTestCase() {
         commandQueueCallbacks.registerNearbyMediaDevicesProvider(provider1)
         commandQueueCallbacks.registerNearbyMediaDevicesProvider(provider2)
 
-        val callback = object : INearbyMediaDevicesUpdateCallback.Stub() {
-            override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
-        }
+        val callback =
+            object : INearbyMediaDevicesUpdateCallback.Stub() {
+                override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
+            }
 
         manager.unregisterNearbyDevicesCallback(callback)
 
@@ -122,9 +128,10 @@ class NearbyMediaDevicesManagerTest : SysuiTestCase() {
         // Start off with an existing provider and callback
         val provider1 = TestProvider()
         commandQueueCallbacks.registerNearbyMediaDevicesProvider(provider1)
-        val callback = object : INearbyMediaDevicesUpdateCallback.Stub() {
-            override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
-        }
+        val callback =
+            object : INearbyMediaDevicesUpdateCallback.Stub() {
+                override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
+            }
         manager.registerNearbyDevicesCallback(callback)
 
         // Add a new provider
@@ -141,9 +148,10 @@ class NearbyMediaDevicesManagerTest : SysuiTestCase() {
         commandQueueCallbacks.registerNearbyMediaDevicesProvider(provider)
         commandQueueCallbacks.unregisterNearbyMediaDevicesProvider(provider)
 
-        val callback = object : INearbyMediaDevicesUpdateCallback.Stub() {
-            override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
-        }
+        val callback =
+            object : INearbyMediaDevicesUpdateCallback.Stub() {
+                override fun onDevicesUpdated(nearbyDevices: List<NearbyDevice>) {}
+            }
         manager.registerNearbyDevicesCallback(callback)
 
         assertThat(provider.lastRegisteredCallback).isEqualTo(null)
@@ -221,15 +229,11 @@ class NearbyMediaDevicesManagerTest : SysuiTestCase() {
         var lastUnregisteredCallback: INearbyMediaDevicesUpdateCallback? = null
         var deathRecipient: IBinder.DeathRecipient? = null
 
-        override fun registerNearbyDevicesCallback(
-            callback: INearbyMediaDevicesUpdateCallback
-        ) {
+        override fun registerNearbyDevicesCallback(callback: INearbyMediaDevicesUpdateCallback) {
             lastRegisteredCallback = callback
         }
 
-        override fun unregisterNearbyDevicesCallback(
-            callback: INearbyMediaDevicesUpdateCallback
-        ) {
+        override fun unregisterNearbyDevicesCallback(callback: INearbyMediaDevicesUpdateCallback) {
             lastUnregisteredCallback = callback
         }
 

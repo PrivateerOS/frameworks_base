@@ -30,11 +30,11 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.test.filters.SmallTest
-import com.android.systemui.res.R
 import com.android.systemui.SysuiTestCase
 import com.android.systemui.controls.ControlsMetricsLogger
 import com.android.systemui.controls.controller.ControlInfo
 import com.android.systemui.controls.controller.ControlsController
+import com.android.systemui.res.R
 import com.android.systemui.util.concurrency.FakeExecutor
 import com.android.systemui.util.time.FakeSystemClock
 import com.google.common.truth.Truth.assertThat
@@ -56,10 +56,12 @@ class ControlViewHolderTest : SysuiTestCase() {
     @Before
     fun setUp() {
         TestableLooper.get(this).runWithLooper {
-            baseLayout = LayoutInflater.from(mContext).inflate(
-                    R.layout.controls_base_item, null, false) as ViewGroup
+            baseLayout =
+                LayoutInflater.from(mContext).inflate(R.layout.controls_base_item, null, false)
+                    as ViewGroup
 
-            cvh = ControlViewHolder(
+            cvh =
+                ControlViewHolder(
                     baseLayout,
                     mock(ControlsController::class.java),
                     FakeExecutor(clock),
@@ -68,15 +70,19 @@ class ControlViewHolderTest : SysuiTestCase() {
                     mock(ControlsMetricsLogger::class.java),
                     uid = 100,
                     0,
-            )
+                )
 
-            val cws = ControlWithState(
+            val cws =
+                ControlWithState(
                     ComponentName.createRelative("pkg", "cls"),
                     ControlInfo(
-                            CONTROL_ID, CONTROL_TITLE, "subtitle", DeviceTypes.TYPE_AIR_FRESHENER
+                        CONTROL_ID,
+                        CONTROL_TITLE,
+                        "subtitle",
+                        DeviceTypes.TYPE_AIR_FRESHENER
                     ),
                     Control.StatelessBuilder(CONTROL_ID, mock(PendingIntent::class.java)).build()
-            )
+                )
 
             cvh.bindData(cws, isLocked = false)
         }
@@ -84,10 +90,11 @@ class ControlViewHolderTest : SysuiTestCase() {
 
     @Test
     fun updateStatusRow_customIconWithTint_iconTintRemains() {
-        val control = Control.StatelessBuilder(DEFAULT_CONTROL)
+        val control =
+            Control.StatelessBuilder(DEFAULT_CONTROL)
                 .setCustomIcon(
-                        Icon.createWithResource(mContext.resources, R.drawable.ic_emergency_star)
-                                .setTint(TINT_COLOR)
+                    Icon.createWithResource(mContext.resources, R.drawable.ic_emergency_star)
+                        .setTint(TINT_COLOR)
                 )
                 .build()
 
@@ -99,10 +106,11 @@ class ControlViewHolderTest : SysuiTestCase() {
     @Test
     fun updateStatusRow_customIconWithTintList_iconTintListRemains() {
         val customIconTintList = ColorStateList.valueOf(TINT_COLOR)
-        val control = Control.StatelessBuilder(CONTROL_ID, mock(PendingIntent::class.java))
+        val control =
+            Control.StatelessBuilder(CONTROL_ID, mock(PendingIntent::class.java))
                 .setCustomIcon(
-                        Icon.createWithResource(mContext.resources, R.drawable.ic_emergency_star)
-                                .setTintList(customIconTintList)
+                    Icon.createWithResource(mContext.resources, R.drawable.ic_emergency_star)
+                        .setTintList(customIconTintList)
                 )
                 .build()
 
@@ -113,17 +121,17 @@ class ControlViewHolderTest : SysuiTestCase() {
 
     @Test
     fun chevronIcon() {
-        val control = Control.StatefulBuilder(CONTROL_ID, mock(PendingIntent::class.java))
-            .setStatus(Control.STATUS_OK)
-            .setControlTemplate(ControlTemplate.NO_TEMPLATE)
-            .build()
-        val cws = ControlWithState(
-            ComponentName.createRelative("pkg", "cls"),
-            ControlInfo(
-                CONTROL_ID, CONTROL_TITLE, "subtitle", DeviceTypes.TYPE_AIR_FRESHENER
-            ),
-            control
-        )
+        val control =
+            Control.StatefulBuilder(CONTROL_ID, mock(PendingIntent::class.java))
+                .setStatus(Control.STATUS_OK)
+                .setControlTemplate(ControlTemplate.NO_TEMPLATE)
+                .build()
+        val cws =
+            ControlWithState(
+                ComponentName.createRelative("pkg", "cls"),
+                ControlInfo(CONTROL_ID, CONTROL_TITLE, "subtitle", DeviceTypes.TYPE_AIR_FRESHENER),
+                control
+            )
         cvh.bindData(cws, false)
         val chevronIcon = baseLayout.requireViewById<View>(R.id.chevron_icon)
 
@@ -137,5 +145,5 @@ private const val TINT_COLOR = 0x00ff00 // Should be different from [COLOR]
 
 private val DRAWABLE = GradientDrawable()
 private val COLOR = ColorStateList.valueOf(0xffff00)
-private val DEFAULT_CONTROL = Control.StatelessBuilder(
-        CONTROL_ID, mock(PendingIntent::class.java)).build()
+private val DEFAULT_CONTROL =
+    Control.StatelessBuilder(CONTROL_ID, mock(PendingIntent::class.java)).build()

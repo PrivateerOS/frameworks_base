@@ -31,6 +31,9 @@ import com.android.systemui.util.mockito.any
 import com.android.systemui.util.mockito.capture
 import com.android.systemui.util.mockito.eq
 import com.android.systemui.util.time.FakeSystemClock
+import java.lang.IllegalArgumentException
+import java.lang.IllegalStateException
+import java.util.concurrent.Executor
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Before
@@ -42,14 +45,11 @@ import org.mockito.ArgumentMatchers.anyString
 import org.mockito.Captor
 import org.mockito.Mock
 import org.mockito.Mockito
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.mock
 import org.mockito.Mockito.never
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
-import java.lang.IllegalArgumentException
-import java.lang.IllegalStateException
-import java.util.concurrent.Executor
 
 @RunWith(AndroidTestingRunner::class)
 @TestableLooper.RunWithLooper
@@ -66,31 +66,25 @@ class ActionReceiverTest : SysuiTestCase() {
         fun IntentFilter.matchesOther(it: IntentFilter): Boolean {
             val actions = actionsIterator()?.asSequence()?.toSet() ?: emptySet()
             val categories = categoriesIterator()?.asSequence()?.toSet() ?: emptySet()
-            return (it.actionsIterator()?.asSequence()?.toSet() ?: emptySet()) == actions &&
-                    (it.categoriesIterator()?.asSequence()?.toSet() ?: emptySet()) == categories &&
-                    it.countDataAuthorities() == 0 &&
-                    it.countDataPaths() == 0 &&
-                    it.countDataSchemes() == 0 &&
-                    it.countDataTypes() == 0 &&
-                    it.countMimeGroups() == 0 &&
-                    it.priority == 0
+            return (it.actionsIterator()?.asSequence()?.toSet()
+                ?: emptySet()) == actions &&
+                (it.categoriesIterator()?.asSequence()?.toSet() ?: emptySet()) == categories &&
+                it.countDataAuthorities() == 0 &&
+                it.countDataPaths() == 0 &&
+                it.countDataSchemes() == 0 &&
+                it.countDataTypes() == 0 &&
+                it.countMimeGroups() == 0 &&
+                it.priority == 0
         }
     }
 
-    @Mock
-    private lateinit var registerFunction: BroadcastReceiver.(IntentFilter) -> Unit
-    @Mock
-    private lateinit var unregisterFunction: BroadcastReceiver.() -> Unit
-    @Mock
-    private lateinit var isPendingRemovalFunction: (BroadcastReceiver, Int) -> Boolean
-    @Mock
-    private lateinit var receiver1: BroadcastReceiver
-    @Mock
-    private lateinit var receiver2: BroadcastReceiver
-    @Mock
-    private lateinit var logger: BroadcastDispatcherLogger
-    @Captor
-    private lateinit var intentFilterCaptor: ArgumentCaptor<IntentFilter>
+    @Mock private lateinit var registerFunction: BroadcastReceiver.(IntentFilter) -> Unit
+    @Mock private lateinit var unregisterFunction: BroadcastReceiver.() -> Unit
+    @Mock private lateinit var isPendingRemovalFunction: (BroadcastReceiver, Int) -> Boolean
+    @Mock private lateinit var receiver1: BroadcastReceiver
+    @Mock private lateinit var receiver2: BroadcastReceiver
+    @Mock private lateinit var logger: BroadcastDispatcherLogger
+    @Captor private lateinit var intentFilterCaptor: ArgumentCaptor<IntentFilter>
 
     private lateinit var executor: FakeExecutor
     private lateinit var actionReceiver: ActionReceiver
@@ -103,7 +97,8 @@ class ActionReceiverTest : SysuiTestCase() {
 
         `when`(isPendingRemovalFunction(any(), anyInt())).thenReturn(false)
 
-        actionReceiver = ActionReceiver(
+        actionReceiver =
+            ActionReceiver(
                 ACTION1,
                 USER.identifier,
                 registerFunction,
@@ -111,14 +106,14 @@ class ActionReceiverTest : SysuiTestCase() {
                 executor,
                 logger,
                 isPendingRemovalFunction
-        )
+            )
     }
 
     @Test
     fun testStartsUnregistered() {
         assertFalse(actionReceiver.registered)
-        verify(registerFunction, never()).invoke(sameNotNull(actionReceiver),
-                any(IntentFilter::class.java))
+        verify(registerFunction, never())
+            .invoke(sameNotNull(actionReceiver), any(IntentFilter::class.java))
     }
 
     @Test
@@ -247,8 +242,8 @@ class ActionReceiverTest : SysuiTestCase() {
         actionReceiver.onReceive(mContext, intent)
         verify(logger).logBroadcastReceived(anyInt(), eq(USER.identifier), eq(intent))
 
-        verify(logger, never()).logBroadcastDispatched(anyInt(), anyString(),
-                any(BroadcastReceiver::class.java))
+        verify(logger, never())
+            .logBroadcastDispatched(anyInt(), anyString(), any(BroadcastReceiver::class.java))
 
         executor.runAllReady()
 

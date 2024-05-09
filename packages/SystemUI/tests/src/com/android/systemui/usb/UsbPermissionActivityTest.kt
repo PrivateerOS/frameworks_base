@@ -28,18 +28,14 @@ import androidx.test.rule.ActivityTestRule
 import com.android.systemui.SysuiTestCase
 import com.android.systemui.activity.SingleActivityFactory
 import com.google.common.truth.Truth.assertThat
-
 import javax.inject.Inject
-
 import org.junit.After
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
-/**
- * UsbPermissionActivityTest
- */
+/** UsbPermissionActivityTest */
 @RunWith(AndroidTestingRunner::class)
 @SmallTest
 @TestableLooper.RunWithLooper
@@ -47,43 +43,51 @@ class UsbPermissionActivityTest : SysuiTestCase() {
 
     private var mMessage: UsbAudioWarningDialogMessage = UsbAudioWarningDialogMessage()
 
-    open class UsbPermissionActivityTestable @Inject constructor (
-        val message: UsbAudioWarningDialogMessage
-    ) : UsbPermissionActivity(UsbAudioWarningDialogMessage())
+    open class UsbPermissionActivityTestable
+    @Inject
+    constructor(val message: UsbAudioWarningDialogMessage) :
+        UsbPermissionActivity(UsbAudioWarningDialogMessage())
 
     @Rule
     @JvmField
-    var activityRule = ActivityTestRule(
+    var activityRule =
+        ActivityTestRule(
             /* activityFactory= */ SingleActivityFactory {
                 UsbPermissionActivityTestable(mMessage)
             },
             /* initialTouchMode= */ false,
             /* launchActivity= */ false,
-    )
+        )
 
-    private val activityIntent = Intent(mContext, UsbPermissionActivityTestable::class.java)
-            .apply {
-                flags = Intent.FLAG_ACTIVITY_NEW_TASK
-                putExtra(UsbManager.EXTRA_PACKAGE, "com.android.systemui")
-                putExtra(Intent.EXTRA_INTENT, PendingIntent.getBroadcast(
-                        mContext,
-                        334,
-                        Intent("NO_ACTION").apply {
-                                setPackage("com.android.systemui.tests")
-                        },
-                        PendingIntent.FLAG_MUTABLE))
-                putExtra(UsbManager.EXTRA_ACCESSORY, UsbAccessory(
-                        "manufacturer",
-                        "model",
-                        "description",
-                        "version",
-                        "uri",
-                        object : IUsbSerialReader.Stub() {
-                            override fun getSerial(packageName: String): String {
-                                return "serial"
-                            }
-                        }))
-            }
+    private val activityIntent =
+        Intent(mContext, UsbPermissionActivityTestable::class.java).apply {
+            flags = Intent.FLAG_ACTIVITY_NEW_TASK
+            putExtra(UsbManager.EXTRA_PACKAGE, "com.android.systemui")
+            putExtra(
+                Intent.EXTRA_INTENT,
+                PendingIntent.getBroadcast(
+                    mContext,
+                    334,
+                    Intent("NO_ACTION").apply { setPackage("com.android.systemui.tests") },
+                    PendingIntent.FLAG_MUTABLE
+                )
+            )
+            putExtra(
+                UsbManager.EXTRA_ACCESSORY,
+                UsbAccessory(
+                    "manufacturer",
+                    "model",
+                    "description",
+                    "version",
+                    "uri",
+                    object : IUsbSerialReader.Stub() {
+                        override fun getSerial(packageName: String): String {
+                            return "serial"
+                        }
+                    }
+                )
+            )
+        }
 
     @Before
     fun setUp() {
@@ -99,8 +103,10 @@ class UsbPermissionActivityTest : SysuiTestCase() {
     @Test
     @Throws(Exception::class)
     fun testHideNonSystemOverlay() {
-        assertThat(activityRule.activity.window.attributes.privateFlags and
-                SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
-                .isEqualTo(SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+        assertThat(
+                activityRule.activity.window.attributes.privateFlags and
+                    SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS
+            )
+            .isEqualTo(SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
     }
 }

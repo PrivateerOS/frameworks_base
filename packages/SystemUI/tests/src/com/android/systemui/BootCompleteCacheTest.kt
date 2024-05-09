@@ -35,8 +35,7 @@ import org.mockito.MockitoAnnotations
 class BootCompleteCacheTest : SysuiTestCase() {
 
     private lateinit var bootCompleteCache: BootCompleteCacheImpl
-    @Mock
-    private lateinit var bootCompleteListener: BootCompleteCache.BootCompleteListener
+    @Mock private lateinit var bootCompleteListener: BootCompleteCache.BootCompleteListener
 
     @Before
     fun setUp() {

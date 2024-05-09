@@ -17,30 +17,22 @@
 package com.android.systemui.dump
 
 import androidx.test.filters.SmallTest
-
 import com.android.systemui.SysuiTestCase
 import com.google.common.truth.Truth.assertThat
-
+import java.io.PrintWriter
+import java.io.StringWriter
 import org.junit.Assert.assertEquals
 import org.junit.Before
 import org.junit.Test
 
-import java.io.PrintWriter
-import java.io.StringWriter
-
 @SmallTest
 class DumpsysTableLoggerTest : SysuiTestCase() {
-    private val logger = DumpsysTableLogger(
-            TEST_SECTION_NAME,
-            TEST_COLUMNS,
-            TEST_DATA_VALID)
+    private val logger = DumpsysTableLogger(TEST_SECTION_NAME, TEST_COLUMNS, TEST_DATA_VALID)
 
     private val stringWriter = StringWriter()
     private val printWriter = PrintWriter(stringWriter)
 
-    @Before
-    fun setup() {
-    }
+    @Before fun setup() {}
 
     @Test
     fun testTableLogger_header() {
@@ -49,8 +41,7 @@ class DumpsysTableLoggerTest : SysuiTestCase() {
 
         val line1 = lines[0]
 
-        assertEquals("table logger header is incorrect",
-                HEADER_PREFIX + TEST_SECTION_NAME, line1)
+        assertEquals("table logger header is incorrect", HEADER_PREFIX + TEST_SECTION_NAME, line1)
     }
 
     @Test
@@ -60,8 +51,7 @@ class DumpsysTableLoggerTest : SysuiTestCase() {
 
         val line2 = lines[1]
 
-        assertEquals("version probably shouldn't have changed",
-        "version $VERSION", line2)
+        assertEquals("version probably shouldn't have changed", "version $VERSION", line2)
     }
 
     @Test
@@ -73,8 +63,7 @@ class DumpsysTableLoggerTest : SysuiTestCase() {
         android.util.Log.d("evanevan", footer)
         android.util.Log.d("evanevan", lines.toString())
 
-        assertEquals("table logger footer is incorrect",
-                FOOTER_PREFIX + TEST_SECTION_NAME, footer)
+        assertEquals("table logger footer is incorrect", FOOTER_PREFIX + TEST_SECTION_NAME, footer)
     }
 
     @Test
@@ -95,26 +84,17 @@ class DumpsysTableLoggerTest : SysuiTestCase() {
         // Header is always 2 lines long so data is lines[2..last()-1]
         val data = lines.subList(3, lines.size - 1)
 
-        data.forEach { dataLine ->
-            assertEquals(TEST_COLUMNS.size, dataLine.split(SEPARATOR).size)
-        }
+        data.forEach { dataLine -> assertEquals(TEST_COLUMNS.size, dataLine.split(SEPARATOR).size) }
     }
 
     @Test
     fun testInvalidLinesAreFiltered() {
         // GIVEN an invalid data row, by virtue of having an extra field
-        val invalidLine = List(TEST_COLUMNS.size) { col ->
-            "data${col}X"
-        } + "INVALID COLUMN"
-        val invalidData = TEST_DATA_VALID.toMutableList().also {
-            it.add(invalidLine)
-        }
+        val invalidLine = List(TEST_COLUMNS.size) { col -> "data${col}X" } + "INVALID COLUMN"
+        val invalidData = TEST_DATA_VALID.toMutableList().also { it.add(invalidLine) }
 
         // WHEN the table logger is created and asked to print the table
-        val tableLogger = DumpsysTableLogger(
-                TEST_SECTION_NAME,
-                TEST_COLUMNS,
-                invalidData)
+        val tableLogger = DumpsysTableLogger(TEST_SECTION_NAME, TEST_COLUMNS, invalidData)
 
         tableLogger.printTableData(printWriter)
 
@@ -139,8 +119,5 @@ private const val VERSION = "1"
 const val TEST_SECTION_NAME = "TestTableSection"
 const val TEST_DATA_LENGTH = 5
 val TEST_COLUMNS = arrayListOf("col1", "col2", "col3")
-val TEST_DATA_VALID = List(TEST_DATA_LENGTH) { row ->
-    List(TEST_COLUMNS.size) { col ->
-        "data$col$row"
-    }
-}
+val TEST_DATA_VALID =
+    List(TEST_DATA_LENGTH) { row -> List(TEST_COLUMNS.size) { col -> "data$col$row" } }

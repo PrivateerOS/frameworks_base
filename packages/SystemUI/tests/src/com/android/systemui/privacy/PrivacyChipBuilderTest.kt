@@ -33,14 +33,10 @@ class PrivacyChipBuilderTest : SysuiTestCase() {
 
     @Test
     fun testGenerateAppsList() {
-        val bar2 = PrivacyItem(Privacy.TYPE_CAMERA, PrivacyApplication(
-                "Bar", TEST_UID))
-        val bar3 = PrivacyItem(Privacy.TYPE_LOCATION, PrivacyApplication(
-                "Bar", TEST_UID))
-        val foo0 = PrivacyItem(Privacy.TYPE_MICROPHONE, PrivacyApplication(
-                "Foo", TEST_UID))
-        val baz1 = PrivacyItem(Privacy.TYPE_CAMERA, PrivacyApplication(
-                "Baz", TEST_UID))
+        val bar2 = PrivacyItem(Privacy.TYPE_CAMERA, PrivacyApplication("Bar", TEST_UID))
+        val bar3 = PrivacyItem(Privacy.TYPE_LOCATION, PrivacyApplication("Bar", TEST_UID))
+        val foo0 = PrivacyItem(Privacy.TYPE_MICROPHONE, PrivacyApplication("Foo", TEST_UID))
+        val baz1 = PrivacyItem(Privacy.TYPE_CAMERA, PrivacyApplication("Baz", TEST_UID))
 
         val items = listOf(bar2, foo0, baz1, bar3)
 
@@ -60,14 +56,11 @@ class PrivacyChipBuilderTest : SysuiTestCase() {
     @Test
     fun testOrder() {
         // We want location to always go last, so it will go in the "+ other apps"
-        val appCamera = PrivacyItem(PrivacyType.TYPE_CAMERA,
-                PrivacyApplication("Camera", TEST_UID))
+        val appCamera = PrivacyItem(PrivacyType.TYPE_CAMERA, PrivacyApplication("Camera", TEST_UID))
         val appMicrophone =
-                PrivacyItem(PrivacyType.TYPE_MICROPHONE,
-                        PrivacyApplication("Microphone", TEST_UID))
+            PrivacyItem(PrivacyType.TYPE_MICROPHONE, PrivacyApplication("Microphone", TEST_UID))
         val appLocation =
-                PrivacyItem(PrivacyType.TYPE_LOCATION,
-                        PrivacyApplication("Location", TEST_UID))
+            PrivacyItem(PrivacyType.TYPE_LOCATION, PrivacyApplication("Location", TEST_UID))
 
         val items = listOf(appLocation, appMicrophone, appCamera)
         val textBuilder = PrivacyChipBuilder(context, items)
