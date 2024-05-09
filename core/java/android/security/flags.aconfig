@@ -84,3 +84,11 @@ flag {
   description: "Report primary auth attempts from LockSettingsService"
   bug: "285053096"
 }
+
+flag {
+    name: "dump_verifications"
+    is_exported: true
+    namespace: "attestation_verification"
+    description: "Add a dump capability for attestation_verification service"
+    bug: "335068579"
+}
