@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d06d096f_71fbed8f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470474
+      },
+      "writtenOn": "2024-05-10T18:19:03Z",
+      "side": 1,
+      "message": "I don\u0027t think this CL is needed in this branch, since I think this branch is specifically for CTS.",
+      "revId": "1deb6fa82c62d786aef49c3894193d169662cc5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
