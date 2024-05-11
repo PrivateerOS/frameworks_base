@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73c1c645_a5649357",
+        "filename": "core/java/android/os/SharedMemory.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-05-11T01:40:35Z",
+      "side": 0,
+      "message": "LOL!",
+      "range": {
+        "startLine": 339,
+        "startChar": 0,
+        "endLine": 343,
+        "endChar": 62
+      },
+      "revId": "a77be890e217905ce354ed7e4b08499ff496cc0b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
