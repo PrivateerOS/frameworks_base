@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8c02bf7_db1dd444",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2024-05-13T19:52:11Z",
+      "side": 1,
+      "message": "only tests like CTS ships out of this branch - what is desired by trying to merge here?",
+      "revId": "86235721bcdfafd24ccd122572c6bed9fe9bba32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
