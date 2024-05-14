@@ -16,7 +16,7 @@ per-file package_item_info.proto = file:/PACKAGE_MANAGER_OWNERS
 per-file usagestatsservice.proto, usagestatsservice_v2.proto = file:/core/java/android/app/usage/OWNERS
 per-file apphibernationservice.proto = file:/core/java/android/apphibernation/OWNERS
 per-file android/hardware/sensorprivacy.proto = ntmyren@google.com,evanseverson@google.com
-per-file background_install_control.proto = wenhaowang@google.com,georgechan@google.com,billylau@google.com
+per-file background_install_control.proto = file:/services/core/java/com/android/server/pm/BACKGROUND_INSTALL_OWNERS
 per-file android/content/intent.proto = file:/PACKAGE_MANAGER_OWNERS
 
 # Biometrics
