@@ -2224,8 +2224,14 @@ final public class MediaCodec {
 
         if (format != null) {
             Map<String, Object> formatMap = format.getMap();
-            keys = new String[formatMap.size()];
-            values = new Object[formatMap.size()];
+            int formatSize = formatMap.size();
+
+            if (format.containsKey(MediaFormat.KEY_AUDIO_SESSION_ID)) {
+                formatSize++;
+            }
+
+            keys = new String[formatSize];
+            values = new Object[formatSize];
 
             int i = 0;
             for (Map.Entry<String, Object> entry: formatMap.entrySet()) {
@@ -2237,6 +2243,9 @@ final public class MediaCodec {
                     catch (Exception e) {
                         throw new IllegalArgumentException("Wrong Session ID Parameter!");
                     }
+                    keys[i] = MediaFormat.KEY_AUDIO_SESSION_ID;
+                    values[i] = sessionId;
+                    i++;
                     keys[i] = "audio-hw-sync";
                     values[i] = AudioSystem.getAudioHwSyncForSession(sessionId);
                 } else {
@@ -4684,8 +4693,16 @@ final public class MediaCodec {
             return;
         }
 
-        String[] keys = new String[params.size()];
-        Object[] values = new Object[params.size()];
+        String[] keys = null;
+        Object[] values = null;
+        int paramSize = params.size();
+
+        if (params.containsKey(MediaFormat.KEY_AUDIO_SESSION_ID)) {
+            paramSize++;
+        }
+
+        keys = new String[paramSize];
+        values = new Object[paramSize];
 
         int i = 0;
         for (final String key: params.keySet()) {
@@ -4696,6 +4713,9 @@ final public class MediaCodec {
                 } catch (Exception e) {
                     throw new IllegalArgumentException("Wrong Session ID Parameter!");
                 }
+                keys[i] = MediaFormat.KEY_AUDIO_SESSION_ID;
+                values[i] = sessionId;
+                i++;
                 keys[i] = "audio-hw-sync";
                 values[i] = AudioSystem.getAudioHwSyncForSession(sessionId);
             } else {
