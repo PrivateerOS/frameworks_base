@@ -17,12 +17,16 @@
 //#define LOG_NDEBUG 0
 #define LOG_TAG "MediaCodec-JNI"
 
+#include "android_media_Streams.h"
 #include "android_runtime/AndroidRuntime.h"
 #include "jni.h"
 
 #include <media/AudioCapabilities.h>
+#include <media/CodecCapabilities.h>
 #include <media/stagefright/foundation/ADebug.h>
+#include <media/stagefright/foundation/AMessage.h>
 #include <nativehelper/JNIHelp.h>
+#include <utils/Log.h>
 
 using namespace android;
 
@@ -72,6 +76,11 @@ static VideoCapabilities::PerformancePoint& getPerformancePoints(JNIEnv *env, jo
 static std::shared_ptr<VideoCapabilities> getVideoCapabilities(JNIEnv *env, jobject thiz) {
     VideoCapabilities* const p = (VideoCapabilities*)env->GetLongField(thiz, fields.context);
     return std::shared_ptr<VideoCapabilities>(p);
+}
+
+static std::shared_ptr<CodecCapabilities> getCodecCapabilities(JNIEnv *env, jobject thiz) {
+    CodecCapabilities* const p = (CodecCapabilities*)env->GetLongField(thiz, fields.context);
+    return std::shared_ptr<CodecCapabilities>(p);
 }
 
 // The Java AudioCapabilities object keep bitrateRange, sampleRates, sampleRateRanges
@@ -214,6 +223,123 @@ jobject getJavaVideoCapabilitiesFromNative(JNIEnv *env, std::shared_ptr<VideoCap
     return jVideoCaps;
 }
 
+// Java CodecCapabilities keeps the defaultFormat, profileLevels, colorFormats, audioCapabilities,
+// videoCapabilities and encoderCapabilities in it to prevent reconsturction when called by getter functions.
+jobject constructJavaCodecCapabilitiesFromNative(
+        JNIEnv *env, std::shared_ptr<CodecCapabilities> codecCaps) {
+    if (codecCaps == nullptr) {
+        return NULL;
+    }
+
+    // Construct defaultFormat
+    sp<AMessage> defaultFormat = codecCaps->getDefaultFormat();
+
+    jobject defaultFormatObj = NULL;
+    if (ConvertMessageToMap(env, defaultFormat, &defaultFormatObj)) {
+        return NULL;
+    }
+
+    // Construct Java ProfileLevelArray
+    std::vector<ProfileLevel> profileLevels = codecCaps->getProfileLevels();
+
+    jclass profileLevelClazz =
+        env->FindClass("android/media/MediaCodecInfo$CodecProfileLevel");
+    CHECK(profileLevelClazz != NULL);
+
+    jobjectArray profileLevelArray =
+            env->NewObjectArray(profileLevels.size(), profileLevelClazz, NULL);
+
+    jfieldID profileField =
+            env->GetFieldID(profileLevelClazz, "profile", "I");
+    jfieldID levelField =
+            env->GetFieldID(profileLevelClazz, "level", "I");
+
+    for (size_t i = 0; i < profileLevels.size(); ++i) {
+        const ProfileLevel &src = profileLevels.at(i);
+
+        jobject profileLevelObj = env->AllocObject(profileLevelClazz);
+
+        env->SetIntField(profileLevelObj, profileField, src.mProfile);
+        env->SetIntField(profileLevelObj, levelField, src.mLevel);
+
+        env->SetObjectArrayElement(profileLevelArray, i, profileLevelObj);
+
+        env->DeleteLocalRef(profileLevelObj);
+        profileLevelObj = NULL;
+    }
+
+    // Construct ColorFormatArray
+    std::vector<uint32_t> colorFormats = codecCaps->getColorFormats();
+
+    jintArray colorFormatsArray = env->NewIntArray(colorFormats.size());
+    for (size_t i = 0; i < colorFormats.size(); ++i) {
+        jint val = colorFormats.at(i);
+        env->SetIntArrayRegion(colorFormatsArray, i, 1, &val);
+    }
+
+    // Construct and set AudioCapabilities
+    jobject jAudioCaps = NULL;
+    std::shared_ptr<AudioCapabilities> audioCaps = codecCaps->getAudioCapabilities();
+    jAudioCaps = getJavaAudioCapabilitiesFromNative(env, audioCaps);
+
+    // Set VideoCapabilities
+    jobject jVideoCaps = NULL;
+    std::shared_ptr<VideoCapabilities> videoCaps = codecCaps->getVideoCapabilities();
+    jVideoCaps = getJavaVideoCapabilitiesFromNative(env, videoCaps);
+
+    // Set EncoderCapabilities
+    jobject jEncoderCaps = NULL;
+    if (codecCaps->isEncoder()) {
+        std::shared_ptr<EncoderCapabilities> encoderCaps = codecCaps->getEncoderCapabilities();
+
+        jclass encoderCapsClazz =
+            env->FindClass("android/media/MediaCodecInfo$EncoderCapabilities");
+        CHECK(encoderCapsClazz != NULL);
+        jmethodID encoderCapsConstructID = env->GetMethodID(encoderCapsClazz, "<init>", "()V");
+        jEncoderCaps = env->NewObject(encoderCapsClazz, encoderCapsConstructID);
+
+        env->SetLongField(jEncoderCaps, fields.context, (jlong)encoderCaps.get());
+    }
+
+    // Construct CodecCapabilities
+    jclass capsClazz =
+        env->FindClass("android/media/MediaCodecInfo$CodecCapabilities");
+    CHECK(capsClazz != NULL);
+
+    jmethodID capsConstructID = env->GetMethodID(capsClazz, "<init>",
+                "([Landroid/media/MediaCodecInfo$CodecProfileLevel;[I"
+                "Ljava/util/Map;Landroid/media/MediaCodecInfo$AudioCapabilities"
+                "Landroid/media/MediaCodecInfo$VideoCapabilities"
+                "Landroid/media/MediaCodecInfo$EncoderCapabilities;)V");
+
+    jobject jCodecCaps = env->NewObject(capsClazz, capsConstructID,
+            profileLevelArray, colorFormatsArray, defaultFormatObj,
+            jAudioCaps, jVideoCaps, jEncoderCaps);
+
+
+    env->DeleteLocalRef(defaultFormatObj);
+    defaultFormatObj = NULL;
+
+    env->DeleteLocalRef(profileLevelArray);
+    profileLevelArray = NULL;
+
+    env->DeleteLocalRef(colorFormatsArray);
+    colorFormatsArray = NULL;
+
+    env->DeleteLocalRef(jAudioCaps);
+    jAudioCaps = NULL;
+
+    env->DeleteLocalRef(jVideoCaps);
+    jVideoCaps = NULL;
+
+    env->DeleteLocalRef(jEncoderCaps);
+    jEncoderCaps = NULL;
+
+    env->SetLongField(jCodecCaps, fields.context, (jlong)codecCaps.get());
+
+    return jCodecCaps;
+}
+
 // ----------------------------------------------------------------------------
 
 static jint android_media_AudioCapabilities_getMaxInputChannelCount(JNIEnv *env, jobject thiz) {
@@ -312,6 +438,120 @@ static jstring android_media_VideoCapabilities_PerformancePoint_toString(JNIEnv 
     return env->NewStringUTF(str.c_str());
 }
 
+// CodecCapabilities
+
+static jint android_media_CodecCapabilities_getMaxSupportedInstances(JNIEnv *env, jobject thiz) {
+    std::shared_ptr<CodecCapabilities> codecCaps = getCodecCapabilities(env, thiz);
+    if (codecCaps == NULL) {
+        jniThrowException(env, "java/lang/IllegalStateException", NULL);
+        return 0;
+    }
+
+    int maxSupportedInstances = codecCaps->getMaxSupportedInstances();
+    return maxSupportedInstances;
+}
+
+static jstring android_media_CodecCapabilities_getMimeType(JNIEnv *env, jobject thiz) {
+    std::shared_ptr<CodecCapabilities> codecCaps = getCodecCapabilities(env, thiz);
+    if (codecCaps == NULL) {
+        jniThrowException(env, "java/lang/IllegalStateException", NULL);
+        return NULL;
+    }
+
+    std::string mediaType = codecCaps->getMediaType();
+    return env->NewStringUTF(mediaType.c_str());
+}
+
+static jboolean android_media_CodecCapabilities_isFeatureRequired(
+        JNIEnv *env, jobject thiz, jstring name) {
+    std::shared_ptr<CodecCapabilities> codecCaps = getCodecCapabilities(env, thiz);
+    if (codecCaps == NULL) {
+        jniThrowException(env, "java/lang/IllegalStateException", NULL);
+        return false;
+    }
+
+    if (name == NULL) {
+        jniThrowException(env, "java/lang/IllegalArgumentException", NULL);
+        return -ENOENT;
+    }
+
+    const char *nameStr = env->GetStringUTFChars(name, NULL);
+    if (nameStr == NULL) {
+        // Out of memory exception already pending.
+        return -ENOENT;
+    }
+
+    bool isFeatureRequired = codecCaps->isFeatureRequired(std::string(nameStr));
+
+    env->ReleaseStringUTFChars(name, nameStr);
+
+    return isFeatureRequired;
+}
+
+static jboolean android_media_CodecCapabilities_isFeatureSupported(
+        JNIEnv *env, jobject thiz, jstring name) {
+    std::shared_ptr<CodecCapabilities> codecCaps = getCodecCapabilities(env, thiz);
+    if (codecCaps == NULL) {
+        jniThrowException(env, "java/lang/IllegalStateException", NULL);
+        return false;
+    }
+
+    if (name == NULL) {
+        jniThrowException(env, "java/lang/IllegalArgumentException", NULL);
+        return -ENOENT;
+    }
+
+    const char *nameStr = env->GetStringUTFChars(name, NULL);
+    if (nameStr == NULL) {
+        // Out of memory exception already pending.
+        return -ENOENT;
+    }
+
+    bool isFeatureSupported = codecCaps->isFeatureSupported(std::string(nameStr));
+
+    env->ReleaseStringUTFChars(name, nameStr);
+
+    return isFeatureSupported;
+}
+
+static jboolean android_media_CodecCapabilities_isFormatSupported(JNIEnv *env, jobject thiz,
+        jobjectArray keys, jobjectArray values) {
+    std::shared_ptr<CodecCapabilities> codecCaps = getCodecCapabilities(env, thiz);
+    if (codecCaps == NULL) {
+        jniThrowException(env, "java/lang/IllegalStateException", NULL);
+        return false;
+    }
+
+    sp<AMessage> format;
+    status_t err = ConvertKeyValueArraysToMessage(env, keys, values, &format);
+    if (err != OK) {
+        jniThrowException(env, "java/lang/IllegalArgumentException", NULL);
+        return -ENOENT;;
+    }
+
+    return codecCaps->isFormatSupported(format);
+}
+
+static jobject android_media_CodecCapabilities_CreateFromProfileLevel(JNIEnv *env,
+        jobject /* thiz */, jstring mediaType, jint profile, jint level) {
+    if (mediaType == NULL) {
+        jniThrowException(env, "java/lang/IllegalArgumentException", NULL);
+        return NULL;
+    }
+
+    const char *mediaTypeStr = env->GetStringUTFChars(mediaType, NULL);
+    if (mediaTypeStr == NULL) {
+        return NULL;
+    }
+
+    std::shared_ptr<CodecCapabilities> codecCaps = CodecCapabilities::CreateFromProfileLevel(
+            mediaTypeStr, profile, level);
+
+    jobject jCodecCaps = constructJavaCodecCapabilitiesFromNative(env, codecCaps);
+
+    return jCodecCaps;
+}
+
 // ----------------------------------------------------------------------------
 
 static const JNINativeMethod gAudioCapsMethods[] = {
@@ -324,6 +564,15 @@ static const JNINativeMethod gPerformancePointMethods[] = {
     {"native_covers", "(Landroid/media/MediaCodecInfo$VideoCapabilities$PerformancePoint)Z", (void *)android_media_VideoCapabilities_PerformancePoint_covers},
     {"native_equals", "(Landroid/media/MediaCodecInfo$VideoCapabilities$PerformancePoint)Z", (void *)android_media_VideoCapabilities_PerformancePoint_equals},
     {"native_toString", "()Ljava/lang/String", (void *)android_media_VideoCapabilities_PerformancePoint_toString}
+};
+
+static const JNINativeMethod gCodecCapsMethods[] = {
+    { "native_getMaxSupportedInstances", "()I", (void *)android_media_CodecCapabilities_getMaxSupportedInstances },
+    { "native_getMimeType", "()Ljava/lang/String", (void *)android_media_CodecCapabilities_getMimeType },
+    { "native_isFeatureRequired", "(Ljava/lang/String)Z", (void *)android_media_CodecCapabilities_isFeatureRequired },
+    { "native_isFeatureSupported", "(Ljava/lang/String)Z", (void *)android_media_CodecCapabilities_isFeatureSupported },
+    { "native_isFormatSupported", "([Ljava/lang/String;[Ljava/lang/Object)Z", (void *)android_media_CodecCapabilities_isFormatSupported},
+    { "native_CreateFromProfileLevel", "(Ljava/lang/String;I;I)Landroid/media/MediaCodecInfo$CodecCapabilities", (void *)android_media_CodecCapabilities_CreateFromProfileLevel},
 };
 
 int register_android_media_CodecCapabilities(JNIEnv *env) {
@@ -339,5 +588,7 @@ int register_android_media_CodecCapabilities(JNIEnv *env) {
         return result;
     }
 
+    result = AndroidRuntime::registerNativeMethods(env, "android/media/MediaCodecInfo$CodecCapabilities",
+            gCodecCapsMethods, NELEM(gCodecCapsMethods));
     return result;
 }
