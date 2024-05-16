@@ -107,6 +107,7 @@ import static com.android.server.am.ProcessList.FOREGROUND_APP_ADJ;
 import static com.android.server.am.ProcessList.HEAVY_WEIGHT_APP_ADJ;
 import static com.android.server.am.ProcessList.HOME_APP_ADJ;
 import static com.android.server.am.ProcessList.INVALID_ADJ;
+import static com.android.server.am.ProcessList.OomAdjProc;
 import static com.android.server.am.ProcessList.PERCEPTIBLE_APP_ADJ;
 import static com.android.server.am.ProcessList.PERCEPTIBLE_LOW_APP_ADJ;
 import static com.android.server.am.ProcessList.PERCEPTIBLE_MEDIUM_APP_ADJ;
@@ -1312,15 +1313,22 @@ public class OomAdjuster {
         double freeSwapPercent =  proactiveKillsEnabled ? getFreeSwapPercent() : 1.00;
         ProcessRecord lruCachedApp = null;
 
+        ArrayList<OomAdjLSPRequest> procsToOomAdj = new ArrayList<OomAdjLSPRequest>();
+        // Preprocess to submit batching oomadj
+        for (int i = numLru - 1; i >= 0; i--) {
+            ProcessRecord app = lruList.get(i);
+            if (!app.isKilledByAm() && app.getThread() != null) {
+                // We don't need to apply the update for the process which didn't get computed
+                procsToOomAdj.add(new OomAdjLSPRequest(app, true, now, nowElapsed, oomAdjReason));
+            }
+        }
+
+        batchApplyOomAdjLSP(procsToOomAdj);
+
         for (int i = numLru - 1; i >= 0; i--) {
             ProcessRecord app = lruList.get(i);
             final ProcessStateRecord state = app.mState;
             if (!app.isKilledByAm() && app.getThread() != null) {
-                // We don't need to apply the update for the process which didn't get computed
-                if (state.getCompletedAdjSeq() == mAdjSeq) {
-                    applyOomAdjLSP(app, true, now, nowElapsed, oomAdjReason);
-                }
-
                 if (app.isPendingFinishAttach()) {
                     // Avoid trimming processes that are still initializing. If they aren't
                     // hosting any components yet because they may be unfairly killed.
@@ -3203,19 +3211,69 @@ public class OomAdjuster {
         mCachedAppOptimizer.onWakefulnessChanged(wakefulness);
     }
 
+    public record OomAdjLSPRequest(ProcessRecord app, boolean doingAll, long now,
+            long nowElapsed, @OomAdjReason int oomAdjReason) {}
+
+    @GuardedBy({"mService", "mProcLock"})
+    protected boolean[] batchApplyOomAdjLSP(ArrayList<OomAdjLSPRequest> requests) {
+        final int total_requests = requests.size();
+        final ProcessStateRecord[] processesState = new ProcessStateRecord[total_requests];
+        final UidRecord[] uidRecods = new UidRecord[total_requests];
+        final ProcessRecord[] processes = new ProcessRecord[total_requests];
+        ArrayList<OomAdjProc> procsToOomAdj = new ArrayList<OomAdjProc>();
+
+        for (int i = 0; i < total_requests; i++) {
+            final ProcessStateRecord state = requests.get(i).app.mState;
+            final UidRecord uidRec = requests.get(i).app.getUidRecord();
+
+            if (state.getCurRawAdj() != state.getSetRawAdj()) {
+                state.setSetRawAdj(state.getCurRawAdj());
+            }
+
+            if (state.getCurAdj() != state.getSetAdj()) {
+                procsToOomAdj.add(new OomAdjProc(requests.get(i).app.getPid(),
+                        requests.get(i).app.uid, state.getCurAdj()));
+                if (DEBUG_SWITCH || DEBUG_OOM_ADJ
+                        || mService.mCurOomAdjUid == requests.get(i).app.info.uid) {
+                    String msg = "Adding for batching:" + requests.get(i).app.getPid()
+                            + " " + requests.get(i).app.processName + " adj "
+                            + state.getCurAdj() + ": " + state.getAdjType();
+                    reportOomAdjMessageLocked(TAG_OOM_ADJ, msg);
+                }
+                state.setSetAdj(state.getCurAdj());
+                if (uidRec != null) {
+                    uidRec.noteProcAdjChanged();
+                }
+                state.setVerifiedAdj(INVALID_ADJ);
+            }
+            processesState[i] = state;
+            uidRecods[i] = uidRec;
+        }
+
+        ProcessList.batchSetOomAdj(procsToOomAdj);
+
+        final boolean[] success_results = new boolean[total_requests];
+
+        for (int i = 0; i < total_requests; i++) {
+            success_results[i] = processOomAdjApp(requests.get(i).app, processesState[i],
+                requests.get(i).doingAll, requests.get(i).now, requests.get(i).nowElapsed,
+                requests.get(i).oomAdjReason);
+        }
+
+        return success_results;
+    }
+
+
     /** Applies the computed oomadj, procstate and sched group values and freezes them in set* */
     @GuardedBy({"mService", "mProcLock"})
     protected boolean applyOomAdjLSP(ProcessRecord app, boolean doingAll, long now,
-            long nowElapsed, @OomAdjReason int oomAdjReson) {
-        boolean success = true;
+            long nowElapsed, @OomAdjReason int oomAdjReason) {
         final ProcessStateRecord state = app.mState;
         final UidRecord uidRec = app.getUidRecord();
 
         if (state.getCurRawAdj() != state.getSetRawAdj()) {
             state.setSetRawAdj(state.getCurRawAdj());
         }
-
-        int changes = 0;
 
         if (state.getCurAdj() != state.getSetAdj()) {
             mCachedAppOptimizer.onOomAdjustChanged(state.getSetAdj(), state.getCurAdj(), app);
@@ -3235,7 +3293,16 @@ public class OomAdjuster {
             state.setVerifiedAdj(INVALID_ADJ);
         }
 
+        return processOomAdjApp(app, state, doingAll, now, nowElapsed, oomAdjReason);
+    }
+
+    @GuardedBy({"mService", "mProcLock"})
+    private boolean processOomAdjApp(ProcessRecord app, ProcessStateRecord state,
+            boolean doingAll, long now, long nowElapsed, @OomAdjReason int oomAdjReason) {
+        int changes = 0;
+        boolean success = true;
         final int curSchedGroup = state.getCurrentSchedulingGroup();
+
         if (state.getSetSchedGroup() != curSchedGroup) {
             int oldSchedGroup = state.getSetSchedGroup();
             state.setSetSchedGroup(curSchedGroup);
@@ -3343,7 +3410,7 @@ public class OomAdjuster {
             changes |= ActivityManagerService.ProcessChangeItem.CHANGE_ACTIVITIES;
         }
 
-        updateAppFreezeStateLSP(app, oomAdjReson);
+        updateAppFreezeStateLSP(app, oomAdjReason);
 
         if (state.getReportedProcState() != state.getCurProcState()) {
             state.setReportedProcState(state.getCurProcState());
