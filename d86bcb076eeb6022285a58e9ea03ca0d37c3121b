@@ -617,6 +617,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "27ca0795_bb95a56c",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2024-05-16T15:08:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8fbe25f2_fcfeea8c",
+      "range": {
+        "startLine": 364,
+        "startChar": 0,
+        "endLine": 364,
+        "endChar": 12
+      },
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b1bae190_f15f4ecc",
@@ -1048,6 +1072,30 @@
         "startChar": 0,
         "endLine": 738,
         "endChar": 8
+      },
+      "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "32156b49_dd27fb1f",
+        "filename": "media/java/android/media/audiopolicy/AudioProductStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 738,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2024-05-16T15:08:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a4b11fdf_81db14e7",
+      "range": {
+        "startLine": 738,
+        "startChar": 8,
+        "endLine": 738,
+        "endChar": 14
       },
       "revId": "d86bcb076eeb6022285a58e9ea03ca0d37c3121b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
