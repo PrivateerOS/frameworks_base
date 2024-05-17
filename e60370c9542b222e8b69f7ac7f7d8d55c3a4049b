@@ -1,0 +1,247 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37285ec7_5873bd0d",
+        "filename": "core/java/android/os/Binder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1368,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-05-17T20:45:02Z",
+      "side": 1,
+      "message": "should it throw an exception to match native behavior? or is this to be consistent with death notifications?",
+      "range": {
+        "startLine": 1368,
+        "startChar": 28,
+        "endLine": 1368,
+        "endChar": 39
+      },
+      "revId": "e60370c9542b222e8b69f7ac7f7d8d55c3a4049b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "120a6eba_4bbc8465",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-05-17T20:45:02Z",
+      "side": 1,
+      "message": "IFrozenStateChangeCallback",
+      "range": {
+        "startLine": 367,
+        "startChar": 14,
+        "endLine": 367,
+        "endChar": 39
+      },
+      "revId": "e60370c9542b222e8b69f7ac7f7d8d55c3a4049b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7169fd3f_c4e5852f",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-05-17T20:45:02Z",
+      "side": 1,
+      "message": "will this be called with true/false for the initial status?",
+      "range": {
+        "startLine": 372,
+        "startChar": 0,
+        "endLine": 372,
+        "endChar": 59
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "e543c3c6_743a2746",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/IBinder.java",
+              "range": {
+                "startLine": 372,
+                "startChar": 0,
+                "endLine": 373,
+                "endChar": 0
+              },
+              "replacement": "         * @param isFrozen Whether the new state is frozen. This will be called with the current\n         * state when the callback is registered.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "e60370c9542b222e8b69f7ac7f7d8d55c3a4049b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5846c2af_bef30023",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-05-17T20:45:02Z",
+      "side": 1,
+      "message": "would we want to use an enum for this for future compat with other levels of state?",
+      "range": {
+        "startLine": 374,
+        "startChar": 56,
+        "endLine": 374,
+        "endChar": 63
+      },
+      "revId": "e60370c9542b222e8b69f7ac7f7d8d55c3a4049b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9ae4ddd_8f41f21b",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-05-17T20:45:02Z",
+      "side": 1,
+      "message": "avoid package-level visibility?",
+      "range": {
+        "startLine": 399,
+        "startChar": 4,
+        "endLine": 399,
+        "endChar": 8
+      },
+      "revId": "e60370c9542b222e8b69f7ac7f7d8d55c3a4049b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f47d83c_00c0fad4",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-05-17T20:45:02Z",
+      "side": 1,
+      "message": "this code and the classes below are copy/pasted. Could they be templated or similar instead to make the structure more clear/maintainable for instance? We want to keep them exactly in sync to make sure developers understand both equally and if they learn about one, it applies to the other.",
+      "range": {
+        "startLine": 572,
+        "startChar": 0,
+        "endLine": 572,
+        "endChar": 5
+      },
+      "revId": "e60370c9542b222e8b69f7ac7f7d8d55c3a4049b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe0d3eb2_6b3f7e46",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 977,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-05-17T20:45:02Z",
+      "side": 1,
+      "message": "is two allocations okay for perf here?",
+      "range": {
+        "startLine": 976,
+        "startChar": 0,
+        "endLine": 977,
+        "endChar": 82
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "bda9d488_7cfa128a",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/jni/android_util_Binder.cpp",
+              "range": {
+                "startLine": 976,
+                "startChar": 0,
+                "endLine": 978,
+                "endChar": 0
+              },
+              "replacement": "    nativeData-\u003emOrgue \u003d new DeathRecipientList();\n    nativeData-\u003emFrozenStateChangCallbackList \u003d new FrozenStateChangeCallbackList();\n"
+            }
+          ]
+        }
+      ],
+      "revId": "e60370c9542b222e8b69f7ac7f7d8d55c3a4049b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e7bf66a_5ebdbeb7",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1662,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-05-17T20:45:02Z",
+      "side": 1,
+      "message": "nit: prefer sp\u003c*\u003e::make",
+      "range": {
+        "startLine": 1662,
+        "startChar": 16,
+        "endLine": 1662,
+        "endChar": 19
+      },
+      "revId": "e60370c9542b222e8b69f7ac7f7d8d55c3a4049b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01b5aac9_3031cfd1",
+        "filename": "core/tests/coretests/aidl/com/android/frameworks/coretests/aidl/IBfsccTestAppCmdService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-05-17T20:45:02Z",
+      "side": 1,
+      "message": "2024 (everywhere)",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "e60370c9542b222e8b69f7ac7f7d8d55c3a4049b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
