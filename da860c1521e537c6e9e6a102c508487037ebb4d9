@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b58b6012_ebeca80c",
+        "filename": "apex/jobscheduler/service/java/com/android/server/DeviceIdleController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4318,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2024-05-18T04:50:16Z",
+      "side": 1,
+      "message": "Should the `frameworks/base/services/core/java/com/android/server/location/injector/SystemDeviceStationaryHelper.java` even register for the stationary listener in the first place?",
+      "revId": "da860c1521e537c6e9e6a102c508487037ebb4d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
