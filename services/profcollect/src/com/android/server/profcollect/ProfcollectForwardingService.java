@@ -235,19 +235,7 @@ public final class ProfcollectForwardingService extends SystemService {
             if (DEBUG) {
                 Log.d(LOG_TAG, "Starting background process job");
             }
-
-            BackgroundThread.get().getThreadHandler().post(
-                    () -> {
-                        try {
-                            if (sSelfService.mIProfcollect == null) {
-                                return;
-                            }
-                            sSelfService.mIProfcollect.process();
-                        } catch (RemoteException e) {
-                            Log.e(LOG_TAG, "Failed to process profiles in background: "
-                                    + e.getMessage());
-                        }
-                    });
+            packAndUploadReport();
             jobFinished(params, false);
             return true;
         }
@@ -385,16 +373,15 @@ public final class ProfcollectForwardingService extends SystemService {
                     Log.i(LOG_TAG, "Usage setting not found: " + e.getMessage());
                 }
 
-                // Prepare profile report
-                String reportName = mIProfcollect.report(usageSetting) + ".zip";
+                // Create profile report
+                final String reportName = mIProfcollect.report(usageSetting) + ".zip";
 
+                // Upload the report
                 if (!context.getResources().getBoolean(
                         R.bool.config_profcollectReportUploaderEnabled)) {
                     Log.i(LOG_TAG, "Upload is not enabled.");
                     return;
                 }
-
-                // Upload the report
                 Intent intent = new Intent()
                         .setPackage("com.android.shell")
                         .setAction("com.android.shell.action.PROFCOLLECT_UPLOAD")
