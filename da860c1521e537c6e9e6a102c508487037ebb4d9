@@ -16,6 +16,24 @@
       "message": "Should the `frameworks/base/services/core/java/com/android/server/location/injector/SystemDeviceStationaryHelper.java` even register for the stationary listener in the first place?",
       "revId": "da860c1521e537c6e9e6a102c508487037ebb4d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d54a237_de928652",
+        "filename": "apex/jobscheduler/service/java/com/android/server/DeviceIdleController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4318,
+      "author": {
+        "id": 1238642
+      },
+      "writtenOn": "2024-05-21T04:46:55Z",
+      "side": 1,
+      "message": "Do you have a preference for where to put this skip logic?",
+      "parentUuid": "b58b6012_ebeca80c",
+      "revId": "da860c1521e537c6e9e6a102c508487037ebb4d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
