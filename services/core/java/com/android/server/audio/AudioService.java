@@ -11324,6 +11324,7 @@ public class AudioService extends IAudioService.Stub
                 if (mHdmiManager == null) return;
                 mHdmiCecVolumeControlEnabled =
                         hdmiCecVolumeControl == HdmiControlManager.VOLUME_CONTROL_ENABLED;
+                updateHdmiCecSinkLocked(mHdmiCecVolumeControlEnabled);
             }
         }
     };
