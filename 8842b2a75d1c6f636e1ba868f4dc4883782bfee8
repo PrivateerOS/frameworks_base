@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62a64cde_c1ae4cc1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2024-05-22T13:31:14Z",
+      "side": 1,
+      "message": "OWNERS rubberstamp -- I\u0027m happy if ART team is happy taking on a JVM implementation in addition to the ART ones.",
+      "revId": "8842b2a75d1c6f636e1ba868f4dc4883782bfee8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
