@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ef900a9_c2f1c4f3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2024-05-22T14:16:17Z",
+      "side": 1,
+      "message": "That\u0027s a possibility for the APIs forked here, yes. But we need to keep them compatible anyway so this is unlikely to be a significant extra burden. We may add new APIs to libnativehelper without reflecting them here, though.",
+      "parentUuid": "81b6de93_753edb85",
+      "revId": "8842b2a75d1c6f636e1ba868f4dc4883782bfee8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b57e9769_549d8377",
