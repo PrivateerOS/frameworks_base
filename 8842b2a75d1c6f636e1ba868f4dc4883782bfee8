@@ -87,6 +87,24 @@
       "message": "Please add a `# Bug component:` stanza.",
       "revId": "8842b2a75d1c6f636e1ba868f4dc4883782bfee8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a09dbf33_da16f62b",
+        "filename": "libs/nativehelper_jvm/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064724
+      },
+      "writtenOn": "2024-05-22T14:35:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b57e9769_549d8377",
+      "revId": "8842b2a75d1c6f636e1ba868f4dc4883782bfee8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
