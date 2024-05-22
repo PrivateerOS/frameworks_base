@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "81b6de93_753edb85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2024-05-22T14:04:00Z",
+      "side": 1,
+      "message": "That\u0027s essentially what I mean by \"taking on\"; any further library development may require the ART team to update both the JVM and ART implementations of libnativehelper since teams will be depending on the signatures remaining identical (and will need JVM implementations in order to use any future additions).",
+      "parentUuid": "6059ef48_aff87fd2",
+      "revId": "8842b2a75d1c6f636e1ba868f4dc4883782bfee8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b57e9769_549d8377",
