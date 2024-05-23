@@ -243,7 +243,7 @@ public final class RingtonePickerActivity extends AlertActivity implements
         }
         p.mOnPrepareListViewListener = this;
 
-        p.mTitle = intent.getCharSequenceExtra(RingtoneManager.EXTRA_RINGTONE_TITLE);
+        p.mTitle = intent.getCharSequenceExtra(RingtoneManager.EXTRA_RINGTONE_TITLE).toString();
         if (p.mTitle == null) {
             if (mType == RingtoneManager.TYPE_ALARM) {
                 p.mTitle = getString(com.android.internal.R.string.ringtone_picker_title_alarm);
