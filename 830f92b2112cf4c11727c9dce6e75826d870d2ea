@@ -16,6 +16,23 @@
       "message": "This change is ready for review.",
       "revId": "830f92b2112cf4c11727c9dce6e75826d870d2ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac0bb28e_e01f36cb",
+        "filename": "core/java/android/window/IWindowOrganizerController.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-05-29T14:02:00Z",
+      "side": 1,
+      "message": "See https://stackoverflow.com/questions/20565075/what-are-the-ordering-guarantees-of-aidl-oneway-remote-calls#answer-45427147\n\nThis will mess up the calling order with other non-oneway methods.",
+      "revId": "830f92b2112cf4c11727c9dce6e75826d870d2ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
