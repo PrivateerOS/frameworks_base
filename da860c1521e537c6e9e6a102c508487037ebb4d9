@@ -34,6 +34,24 @@
       "parentUuid": "b58b6012_ebeca80c",
       "revId": "da860c1521e537c6e9e6a102c508487037ebb4d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "376ad483_639cb05f",
+        "filename": "apex/jobscheduler/service/java/com/android/server/DeviceIdleController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4318,
+      "author": {
+        "id": 1238642
+      },
+      "writtenOn": "2024-05-29T03:36:52Z",
+      "side": 1,
+      "message": "@jji@google.com gentle ping.",
+      "parentUuid": "3d54a237_de928652",
+      "revId": "da860c1521e537c6e9e6a102c508487037ebb4d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
