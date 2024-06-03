@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0ae6b43_69dc499b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-06-03T21:18:29Z",
+      "side": 1,
+      "message": "Hi Dianne,\nI previously briefed you on the performance improvements that Mark and I are prototyping for MessageQueue, including a lock-free implementation and another implementation to replace the singly-linked queue with a min-heap.\nAs part of our effort to introduce new implementations (and a flag to control which implementation is chosen) we\u0027d like to take full ownership of `MessageQueue` and `Message`. We already own `MessageQueueTest` and have taken some steps to improve it.\nPlease let us know what you think.",
+      "revId": "d2593d461f890c531cd1fbd5ee6cff80b8c86b2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
