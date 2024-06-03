@@ -4252,7 +4252,7 @@ public class NotificationStackScrollLayout extends ViewGroup implements Dumpable
                 updateAlgorithmLayoutMinHeight();
             }
         }
-        if (needsAnimation) {
+        if (needsAnimation && !isCurrentlyAnimating()) {
             requestAnimationOnViewResize(row);
         }
         requestChildrenUpdate();
