@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2577f49b_f5a02a73",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-04T19:41:22Z",
+      "side": 1,
+      "message": "btw this has come up some over the years - I kind of agree (or the set functions should return a [[nodiscard]] error), but if an app is tested with this patch (exception), and then it is run on an old device, it will crash the old device, so I think it might be best to keep the behavior the same, so developers don\u0027t get an appcompat issue from this moving forward - since it\u0027s been 9 years. If anyone releases an app, they need to avoid this behavior. WDYT?",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 45
+      },
+      "revId": "50efa372cd7a079130bf590d0e05f9f38a345da9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
