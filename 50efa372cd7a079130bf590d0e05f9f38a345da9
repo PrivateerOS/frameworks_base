@@ -46,6 +46,30 @@
       },
       "revId": "50efa372cd7a079130bf590d0e05f9f38a345da9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b336e80_df784f8b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-04T22:35:24Z",
+      "side": 1,
+      "message": "I read the bug. The fix there is not satisfactory, and I think there is a lot more going wrong, so re-opened.\n\nI think you should leave this as an abort as it is. Apps have lived with it for 9 years. Breaking-\u003esoft is easy, but soft-\u003ebreaking is impossible. If you are hitting this abort, you are doing something very wrong, as in this case, it\u0027s very wrong.",
+      "parentUuid": "e9f26a44_29a014ef",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 45
+      },
+      "revId": "50efa372cd7a079130bf590d0e05f9f38a345da9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
