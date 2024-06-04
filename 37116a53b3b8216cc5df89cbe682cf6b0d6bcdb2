@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f33a1b5_fdd4754f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1120915
+      },
+      "writtenOn": "2024-06-04T02:43:03Z",
+      "side": 1,
+      "message": "This bug is obsolete last year. Could you file a bug a elaborate a bit more? Please also kindly point out how the EventLogTags are generated for DSU. Thanks!",
+      "range": {
+        "startLine": 12,
+        "startChar": 5,
+        "endLine": 12,
+        "endChar": 14
+      },
+      "revId": "37116a53b3b8216cc5df89cbe682cf6b0d6bcdb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
