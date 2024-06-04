@@ -22,6 +22,30 @@
       },
       "revId": "50efa372cd7a079130bf590d0e05f9f38a345da9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9f26a44_29a014ef",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-06-04T20:32:44Z",
+      "side": 1,
+      "message": "Would making this behavior conditional on minSdkVersion (https://developer.android.com/guide/topics/manifest/uses-sdk-element#min) address your concern? Apps which have a min version number greater than the last release would throw an IllegalArgumentException, where other apps would get an abort() call.",
+      "parentUuid": "2577f49b_f5a02a73",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 45
+      },
+      "revId": "50efa372cd7a079130bf590d0e05f9f38a345da9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
