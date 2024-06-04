@@ -46,6 +46,30 @@
       },
       "revId": "37116a53b3b8216cc5df89cbe682cf6b0d6bcdb2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "091c01ce_1dd4dea2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1120915
+      },
+      "writtenOn": "2024-06-04T03:07:29Z",
+      "side": 1,
+      "message": "Thanks for the explanation on why the EventLogTags for DSU were removed. No more questions.",
+      "parentUuid": "3fa08af0_363b4408",
+      "range": {
+        "startLine": 12,
+        "startChar": 5,
+        "endLine": 12,
+        "endChar": 14
+      },
+      "revId": "37116a53b3b8216cc5df89cbe682cf6b0d6bcdb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
