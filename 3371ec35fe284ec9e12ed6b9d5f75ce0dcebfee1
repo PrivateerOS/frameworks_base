@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16216990_74191caa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146013
+      },
+      "writtenOn": "2024-06-05T19:45:00Z",
+      "side": 1,
+      "message": "This is a potentially dangerous breaking change, as this will now crash system server if there are any existing clients that do not conform. Have all existing clients within system server been verified to have an attribution tag set?",
+      "revId": "3371ec35fe284ec9e12ed6b9d5f75ce0dcebfee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
