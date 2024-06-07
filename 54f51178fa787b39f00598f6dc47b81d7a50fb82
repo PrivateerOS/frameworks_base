@@ -16,6 +16,23 @@
       "message": "Needs to be merged as setting a pin via the Device Policy Manager resets it to a password on an Android 11 device.",
       "revId": "54f51178fa787b39f00598f6dc47b81d7a50fb82",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70548257_bf3c3093",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2024-06-07T15:27:49Z",
+      "side": 1,
+      "message": "Android 11 is no longer being released by us so we won\u0027t be able to merge this CL.",
+      "revId": "54f51178fa787b39f00598f6dc47b81d7a50fb82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
