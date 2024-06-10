@@ -33,6 +33,23 @@
       "message": "ping",
       "revId": "6c6a9c322d9ba3caa4a61ce906aa5cdb62756f01",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86a9cf26_dd5bfe52",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1894651
+      },
+      "writtenOn": "2024-06-10T20:33:18Z",
+      "side": 1,
+      "message": "I can\u0027t click submit, but hopefully my setting Autosubmit+1 works?\n\nCould someone set presubmit-ready +1 again?",
+      "revId": "6c6a9c322d9ba3caa4a61ce906aa5cdb62756f01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
