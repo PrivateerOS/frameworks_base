@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e98ffbe_fabd21ca",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 908,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-12T03:30:13Z",
+      "side": 1,
+      "message": "these all still need checks to return in case they are null (and this needs tests, and performance investigation)",
+      "range": {
+        "startLine": 908,
+        "startChar": 0,
+        "endLine": 908,
+        "endChar": 92
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "d2d04ade_9fee15d1",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/jni/android_util_Binder.cpp",
+              "range": {
+                "startLine": 908,
+                "startChar": 0,
+                "endLine": 910,
+                "endChar": 0
+              },
+              "replacement": "        return getBPNativeData(env, obj)-\u003egetUnlessClosed()-\u003emObject;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "47a74c8786ea1eb1d2e0ee3fc02ef5dbc6e70fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
