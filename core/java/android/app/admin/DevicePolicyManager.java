@@ -11978,8 +11978,8 @@ public class DevicePolicyManager {
      * function can be called by a device owner, profile owner, or by a delegate given the
      * {@link #DELEGATION_ENABLE_SYSTEM_APP} scope via {@link #setDelegatedScopes}.
      *
-     * @param admin Which {@link DeviceAdminReceiver} this request is associated with, or
-     *            {@code null} if the caller is an enable system app delegate.
+     * @param admin Which {@link DeviceAdminReceiver} this request is associated with. This
+     *            value cannot be {@code null}.
      * @param packageName The package to be re-enabled in the calling profile.
      * @throws SecurityException if {@code admin} is not a device or profile owner.
      * @see #setDelegatedScopes
