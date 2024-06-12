@@ -3,6 +3,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1df2a6e5_c3fdd867",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-12T03:34:47Z",
+      "side": 1,
+      "message": "Rust people will love this",
+      "range": {
+        "startLine": 827,
+        "startChar": 8,
+        "endLine": 836,
+        "endChar": 0
+      },
+      "revId": "47a74c8786ea1eb1d2e0ee3fc02ef5dbc6e70fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0172db4c_01492dde",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 882,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-12T03:34:47Z",
+      "side": 1,
+      "message": "note this heuristic - when it fails, it may cause leaks, but better than causing errors\n\nNeed to test: if existing AIDL routing in Java hits this multiple times, binders may not be closable in practice",
+      "range": {
+        "startLine": 882,
+        "startChar": 0,
+        "endLine": 882,
+        "endChar": 73
+      },
+      "revId": "47a74c8786ea1eb1d2e0ee3fc02ef5dbc6e70fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1e98ffbe_fabd21ca",
         "filename": "core/jni/android_util_Binder.cpp",
         "patchSetId": 1
