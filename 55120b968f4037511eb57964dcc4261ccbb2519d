@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6cc6ed3e_8d8f54ce",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2024-06-13T10:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3c407ade_9d3e689e",
+      "range": {
+        "startLine": 7,
+        "startChar": 16,
+        "endLine": 7,
+        "endChar": 28
+      },
+      "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "beae7810_acd6911d",
@@ -70,6 +94,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3a8866f_fe9b1477",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2024-06-13T10:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "29f87c13_bf52bfbd",
+      "range": {
+        "startLine": 10,
+        "startChar": 7,
+        "endLine": 10,
+        "endChar": 34
+      },
+      "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "00b2e03d_20f83526",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2024-06-13T10:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "beae7810_acd6911d",
+      "range": {
+        "startLine": 9,
+        "startChar": 42,
+        "endLine": 10,
+        "endChar": 5
+      },
+      "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "68ea457d_9bd60dfb",
@@ -83,6 +155,30 @@
       "writtenOn": "2024-02-28T05:48:04Z",
       "side": 1,
       "message": "\"without the calling application\u0027s identity\" is a more accurate description.",
+      "range": {
+        "startLine": 13,
+        "startChar": 27,
+        "endLine": 14,
+        "endChar": 23
+      },
+      "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86ddebcf_7b1aec99",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1857230
+      },
+      "writtenOn": "2024-06-13T10:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "68ea457d_9bd60dfb",
       "range": {
         "startLine": 13,
         "startChar": 27,
