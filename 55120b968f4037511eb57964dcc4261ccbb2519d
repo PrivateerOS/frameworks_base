@@ -221,6 +221,24 @@
       "message": "Looks OK, left minor comments.\nPlease include - in the same topic - the change to Keystore2 that returns the error code.",
       "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8642bd58_a8d29e48",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1836235
+      },
+      "writtenOn": "2024-06-13T15:17:12Z",
+      "side": 1,
+      "message": "Is this CL supposed to have a Keystore change in the same topic?",
+      "parentUuid": "caf39d27_61c80c9e",
+      "revId": "55120b968f4037511eb57964dcc4261ccbb2519d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

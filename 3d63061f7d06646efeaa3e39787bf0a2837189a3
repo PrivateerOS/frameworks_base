@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63930048_3c1eb02e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1836235
+      },
+      "writtenOn": "2024-06-13T15:17:12Z",
+      "side": 1,
+      "message": "nit: \"completely\"\n\nAlso, it would be nice to line-wrap the commit message",
+      "range": {
+        "startLine": 9,
+        "startChar": 281,
+        "endLine": 9,
+        "endChar": 290
+      },
+      "revId": "3d63061f7d06646efeaa3e39787bf0a2837189a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
