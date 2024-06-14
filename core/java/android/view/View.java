@@ -26858,6 +26858,7 @@ public class View implements Drawable.Callback, KeyEvent.Callback,
      * @return a view with given ID if found, or {@code null} otherwise
      * @see View#requireViewById(int)
      */
+    @FlaggedApi(android.view.flags.Flags.FLAG_FIND_VIEW_BY_ID_NULLABLE)
     @Nullable
     public final <T extends View> T findViewById(@IdRes int id) {
         if (id == NO_ID) {

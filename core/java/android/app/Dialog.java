@@ -18,6 +18,7 @@ package android.app;
 
 import android.annotation.CallSuper;
 import android.annotation.DrawableRes;
+import android.annotation.FlaggedApi;
 import android.annotation.IdRes;
 import android.annotation.LayoutRes;
 import android.annotation.NonNull;
@@ -565,6 +566,7 @@ public class Dialog implements DialogInterface, Window.Callback,
      * @see View#findViewById(int)
      * @see Dialog#requireViewById(int)
      */
+    @FlaggedApi(android.view.flags.Flags.FLAG_FIND_VIEW_BY_ID_NULLABLE)
     @Nullable
     public <T extends View> T findViewById(@IdRes int id) {
         return mWindow.findViewById(id);

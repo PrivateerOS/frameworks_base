@@ -1,0 +1,13 @@
+package: "android.view.flags"
+container: "system"
+
+flag {
+    namespace: "metalava"
+    name: "find_view_by_id_nullable"
+    description: "Preserve @Nullable annotation on findViewById(int) methods"
+    bug: "347204084"
+    is_fixed_read_only: true
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
