@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49f57fea_212a245f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396139
+      },
+      "writtenOn": "2024-06-17T06:51:05Z",
+      "side": 1,
+      "message": "Hello,\n\nWe are developers from Xiaomi team. We found that the command \"adb shell dumpsys appops --uid-state-changes\" would output \"Unknown option\", and then we found that this option was in an unreachable location, so we fixed it.",
+      "revId": "466ce746e7895991ea88810eaec2ade2788fb805",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
