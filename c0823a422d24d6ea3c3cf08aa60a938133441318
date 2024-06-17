@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b37cd735_f831c72c",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5145,
+      "author": {
+        "id": 1150374
+      },
+      "writtenOn": "2024-06-17T11:06:49Z",
+      "side": 1,
+      "message": "nit; [0 - expected size]",
+      "range": {
+        "startLine": 5145,
+        "startChar": 77,
+        "endLine": 5145,
+        "endChar": 95
+      },
+      "revId": "c0823a422d24d6ea3c3cf08aa60a938133441318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6312d7dd_1c21e7b6",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5146,
+      "author": {
+        "id": 1150374
+      },
+      "writtenOn": "2024-06-17T11:06:49Z",
+      "side": 1,
+      "message": "component and the rest is ignored.",
+      "range": {
+        "startLine": 5146,
+        "startChar": 37,
+        "endLine": 5146,
+        "endChar": 46
+      },
+      "revId": "c0823a422d24d6ea3c3cf08aa60a938133441318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ad3842c_9f038637",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5174,
+      "author": {
+        "id": 1150374
+      },
+      "writtenOn": "2024-06-17T11:06:49Z",
+      "side": 1,
+      "message": "setting is ignored.",
+      "range": {
+        "startLine": 5174,
+        "startChar": 71,
+        "endLine": 5174,
+        "endChar": 81
+      },
+      "revId": "c0823a422d24d6ea3c3cf08aa60a938133441318",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
