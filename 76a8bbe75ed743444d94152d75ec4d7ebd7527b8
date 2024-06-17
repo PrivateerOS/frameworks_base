@@ -1,0 +1,68 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "503da312_5444b574",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5146,
+      "author": {
+        "id": 1392607
+      },
+      "writtenOn": "2024-06-17T23:36:13Z",
+      "side": 1,
+      "message": "I think the original wording already covered this case, and I prefer the original one with some change:\n\n```\nIf byte array size is smaller than the expected size, components will ignore the configuration and print an error message. If the byte array exceeds the expected size, components will use the initial portion and ignore the rest.\n```\n\nWhat do you think?",
+      "range": {
+        "startLine": 5144,
+        "startChar": 0,
+        "endLine": 5146,
+        "endChar": 71
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "e5ff1848_9a5246a3",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/MediaCodec.java",
+              "range": {
+                "startLine": 5144,
+                "startChar": 0,
+                "endLine": 5146,
+                "endChar": 0
+              },
+              "replacement": "     * If byte array size is smaller than the expected size, then the parameter setting is ignored.\n     * If byte array size is greater than or equal to the expected size, then [0 - expected size]\n"
+            }
+          ]
+        }
+      ],
+      "revId": "76a8bbe75ed743444d94152d75ec4d7ebd7527b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "823ae757_29dc7dbb",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5160,
+      "author": {
+        "id": 1392607
+      },
+      "writtenOn": "2024-06-17T23:36:13Z",
+      "side": 1,
+      "message": "We should also say \"if the configuration doesn\u0027t follow this pattern, it will be ignored\"",
+      "range": {
+        "startLine": 5159,
+        "startChar": 55,
+        "endLine": 5160,
+        "endChar": 35
+      },
+      "revId": "76a8bbe75ed743444d94152d75ec4d7ebd7527b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
