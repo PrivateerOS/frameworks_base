@@ -117,6 +117,7 @@ cc_library_shared_for_libandroid_runtime {
     ],
 
     defaults: [
+        "aconfig_lib_cc_shared_link.defaults",
         "latest_android_media_audio_common_types_cpp_target_shared",
     ],
 
@@ -364,6 +365,9 @@ cc_library_shared_for_libandroid_runtime {
                 "libimage_io",
                 "libultrahdr",
                 "libperfetto_c",
+            ],
+            defaults: [
+                "aconfig_lib_cc_shared_link.defaults",
             ],
             export_shared_lib_headers: [
                 // our headers include libnativewindow's public headers
