@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "733d9743_e98ccd25",
+        "filename": "services/core/java/com/android/server/wallpaper/WallpaperManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 634,
+      "author": {
+        "id": 1963740
+      },
+      "writtenOn": "2024-06-18T11:49:01Z",
+      "side": 1,
+      "message": "To avoid changing any logic, could you write this in a way that we don\u0027t enter the `else if` condition if `mLastWallpaper \u003d\u003d null`?",
+      "range": {
+        "startLine": 634,
+        "startChar": 18,
+        "endLine": 634,
+        "endChar": 25
+      },
+      "revId": "45eb5ab9fac65fe5951d8c3b7195d4133bf66422",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
