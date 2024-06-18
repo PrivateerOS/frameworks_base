@@ -42,6 +42,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "943629c2_e45ddf76",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5146,
+      "author": {
+        "id": 1959195
+      },
+      "writtenOn": "2024-06-18T04:41:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "503da312_5444b574",
+      "range": {
+        "startLine": 5144,
+        "startChar": 0,
+        "endLine": 5146,
+        "endChar": 71
+      },
+      "revId": "76a8bbe75ed743444d94152d75ec4d7ebd7527b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "823ae757_29dc7dbb",
@@ -55,6 +79,30 @@
       "writtenOn": "2024-06-17T23:36:13Z",
       "side": 1,
       "message": "We should also say \"if the configuration doesn\u0027t follow this pattern, it will be ignored\"",
+      "range": {
+        "startLine": 5159,
+        "startChar": 55,
+        "endLine": 5160,
+        "endChar": 35
+      },
+      "revId": "76a8bbe75ed743444d94152d75ec4d7ebd7527b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "914ed616_8067293e",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5160,
+      "author": {
+        "id": 1959195
+      },
+      "writtenOn": "2024-06-18T04:41:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "823ae757_29dc7dbb",
       "range": {
         "startLine": 5159,
         "startChar": 55,
