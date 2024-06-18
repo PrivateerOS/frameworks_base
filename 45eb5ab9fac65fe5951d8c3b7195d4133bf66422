@@ -22,6 +22,30 @@
       },
       "revId": "45eb5ab9fac65fe5951d8c3b7195d4133bf66422",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ff1edda_e841b42c",
+        "filename": "services/core/java/com/android/server/wallpaper/WallpaperManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 634,
+      "author": {
+        "id": 1963740
+      },
+      "writtenOn": "2024-06-18T15:09:54Z",
+      "side": 1,
+      "message": "Resolved now, thanks",
+      "parentUuid": "733d9743_e98ccd25",
+      "range": {
+        "startLine": 634,
+        "startChar": 18,
+        "endLine": 634,
+        "endChar": 25
+      },
+      "revId": "45eb5ab9fac65fe5951d8c3b7195d4133bf66422",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
