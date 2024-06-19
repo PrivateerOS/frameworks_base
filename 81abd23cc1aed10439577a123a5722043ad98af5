@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc2d2a56_bd3f8b59",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054756
+      },
+      "writtenOn": "2024-06-19T14:44:19Z",
+      "side": 1,
+      "message": "LGTM but it would be good to get someone more familiar with the area to have a look.",
+      "revId": "81abd23cc1aed10439577a123a5722043ad98af5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
