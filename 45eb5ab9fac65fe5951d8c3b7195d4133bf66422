@@ -46,6 +46,30 @@
       },
       "revId": "45eb5ab9fac65fe5951d8c3b7195d4133bf66422",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d85934f1_857de1e8",
+        "filename": "services/core/java/com/android/server/wallpaper/WallpaperManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 634,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2024-06-20T10:46:27Z",
+      "side": 1,
+      "message": "Thank you for you suggestion and i have modify this CL as your suggestion,please help review  again.\nThanks",
+      "parentUuid": "733d9743_e98ccd25",
+      "range": {
+        "startLine": 634,
+        "startChar": 18,
+        "endLine": 634,
+        "endChar": 25
+      },
+      "revId": "45eb5ab9fac65fe5951d8c3b7195d4133bf66422",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
