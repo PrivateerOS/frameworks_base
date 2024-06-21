@@ -140,6 +140,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd37b17a_34210ae1",
+        "filename": "core/java/android/os/SharedMemory.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1894651
+      },
+      "writtenOn": "2024-06-21T18:49:14Z",
+      "side": 1,
+      "message": "(revert^2 with the fix at https://android-review.googlesource.com/c/platform/frameworks/base/+/3140248/1)",
+      "parentUuid": "f56359bf_283b6b8c",
+      "revId": "6c6a9c322d9ba3caa4a61ce906aa5cdb62756f01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b5f0e7dc_718090a2",
