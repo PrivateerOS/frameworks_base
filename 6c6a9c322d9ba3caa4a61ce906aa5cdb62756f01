@@ -106,6 +106,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "809d565b_606b7aeb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1004333
+      },
+      "writtenOn": "2024-06-21T17:08:06Z",
+      "side": 1,
+      "message": "Droidfood blocking bug b/347867443, a revert will be made.",
+      "revId": "6c6a9c322d9ba3caa4a61ce906aa5cdb62756f01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b5f0e7dc_718090a2",
