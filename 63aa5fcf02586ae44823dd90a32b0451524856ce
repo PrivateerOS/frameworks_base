@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fb3c4cb0_537994d2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1013030
+      },
+      "writtenOn": "2024-06-21T17:16:53Z",
+      "side": 1,
+      "message": "do you have an example? I\u0027m trying to wrap my head around what folks are doing.",
+      "range": {
+        "startLine": 10,
+        "startChar": 5,
+        "endLine": 10,
+        "endChar": 9
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3bdd60b7_6560d052",
         "filename": "/COMMIT_MSG",
         "patchSetId": 3
