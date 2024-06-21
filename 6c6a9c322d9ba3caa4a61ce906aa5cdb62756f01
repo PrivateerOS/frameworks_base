@@ -104,6 +104,23 @@
       "parentUuid": "28900ddb_0583cb72",
       "revId": "6c6a9c322d9ba3caa4a61ce906aa5cdb62756f01",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5f0e7dc_718090a2",
+        "filename": "core/tests/coretests/src/android/content/ContentResolverTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-21T17:06:21Z",
+      "side": 1,
+      "message": "is this right? allegedly this is causing\n```\nAbort message: \u0027aborting due to fd leak: see \"open files\" in the tombstone; most common stack (624/30) is\n  0: __open_2+248\n  1: _ZL20__ashmem_open_lockedv+108\n  2: ashmem_create_region+288\n  3: _ZN12_GLOBAL__N_120SharedMemory_nCreateEP7_JNIEnvP8_jobjectP8_jstringi+80\n  4: art_jni_trampoline+124\n  5: nterp_helper+152\n  6: android.os.SharedMemory.create+8\n```",
+      "revId": "6c6a9c322d9ba3caa4a61ce906aa5cdb62756f01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
