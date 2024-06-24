@@ -1521,8 +1521,14 @@ public class LockSettingsService extends ILockSettings.Stub {
         }
 
         for (UserInfo profile : mUserManager.getProfiles(userId)) {
-            if (profile.id == userId) continue;
-            if (!isCredentialSharableWithParent(profile.id)) continue;
+            if (profile.id == userId) {
+                mBiometricDeferredQueue.processPendingLockoutResets(profile.id);
+                continue;
+            }
+            if (!isCredentialSharableWithParent(profile.id)) {
+                mBiometricDeferredQueue.processPendingLockoutResets(profile.id);
+                continue;
+            }
 
             if (hasUnifiedChallenge(profile.id)) {
                 if (mUserManager.isUserRunning(profile.id)) {
@@ -1548,9 +1554,8 @@ public class LockSettingsService extends ILockSettings.Stub {
                     restoreCallingIdentity(ident);
                 }
             }
+            mBiometricDeferredQueue.processPendingLockoutResets(profile.id);
         }
-
-        mBiometricDeferredQueue.processPendingLockoutResets();
     }
 
     private boolean hasUnifiedChallenge(int userId) {

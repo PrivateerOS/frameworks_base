@@ -180,43 +180,51 @@ public class BiometricDeferredQueue {
         });
     }
 
-    void processPendingLockoutResets() {
+    void processPendingLockoutResets(int needLockoutResetUserid) {
         mHandler.post(() -> {
             if (!mPendingResetLockoutsForFace.isEmpty()) {
                 Slog.d(TAG, "Processing pending resetLockout for face");
-                processPendingLockoutsForFace(new ArrayList<>(mPendingResetLockoutsForFace));
+                processPendingLockoutsForFace(new ArrayList<>(mPendingResetLockoutsForFace),needLockoutResetUserid);
                 mPendingResetLockoutsForFace.clear();
             }
 
             if (!mPendingResetLockoutsForFingerprint.isEmpty()) {
                 Slog.d(TAG, "Processing pending resetLockout for fingerprint");
                 processPendingLockoutsForFingerprint(
-                        new ArrayList<>(mPendingResetLockoutsForFingerprint));
+                        new ArrayList<>(mPendingResetLockoutsForFingerprint), needLockoutResetUserid);
                 mPendingResetLockoutsForFingerprint.clear();
             }
 
             if (!mPendingResetLockouts.isEmpty()) {
                 Slog.d(TAG, "Processing pending resetLockouts(Generic)");
                 processPendingLockoutsGeneric(
-                        new ArrayList<>(mPendingResetLockouts));
+                        new ArrayList<>(mPendingResetLockouts),needLockoutResetUserid);
                 mPendingResetLockouts.clear();
             }
 
         });
     }
 
-    private void processPendingLockoutsForFingerprint(List<UserAuthInfo> pendingResetLockouts) {
+    private void processPendingLockoutsForFingerprint(List<UserAuthInfo> pendingResetLockouts , int needLockoutResetUserid) {
         if (mFingerprintManager != null) {
             final List<FingerprintSensorPropertiesInternal> fingerprintSensorProperties =
                     mFingerprintManager.getSensorPropertiesInternal();
             for (FingerprintSensorPropertiesInternal prop : fingerprintSensorProperties) {
                 if (!prop.resetLockoutRequiresHardwareAuthToken) {
                     for (UserAuthInfo user : pendingResetLockouts) {
+                        if ( user.userId != needLockoutResetUserid){
+                            Slog.d(TAG, "user.userId:"+ user.userId + " != needLockoutResetUserid: "+ needLockoutResetUserid+ " , LockoutResetForFingerprint skips this user");
+                            continue;
+                        }
                         mFingerprintManager.resetLockout(prop.sensorId, user.userId,
                                 null /* hardwareAuthToken */);
                     }
                 } else if (!prop.resetLockoutRequiresChallenge) {
                     for (UserAuthInfo user : pendingResetLockouts) {
+                        if ( user.userId != needLockoutResetUserid){
+                            Slog.d(TAG, "user.userId:"+ user.userId + " != needLockoutResetUserid: "+ needLockoutResetUserid+ " , LockoutResetForFingerprint skips this user");
+                            continue;
+                        }
                         Slog.d(TAG, "Resetting fingerprint lockout for sensor: " + prop.sensorId
                                 + ", user: " + user.userId);
                         final byte[] hat = requestHatFromGatekeeperPassword(mSpManager, user,
@@ -233,7 +241,7 @@ public class BiometricDeferredQueue {
         }
     }
 
-    private void processPendingLockoutsForFace(List<UserAuthInfo> pendingResetLockouts) {
+    private void processPendingLockoutsForFace(List<UserAuthInfo> pendingResetLockouts , int needLockoutResetUserid) {
         if (mFaceManager != null) {
             if (mFaceResetLockoutTask != null) {
                 // This code will need to be updated if this problem ever occurs.
@@ -252,6 +260,10 @@ public class BiometricDeferredQueue {
             for (final FaceSensorPropertiesInternal prop : faceSensorProperties) {
                 if (prop.resetLockoutRequiresHardwareAuthToken) {
                     for (UserAuthInfo user : pendingResetLockouts) {
+                        if ( user.userId != needLockoutResetUserid){
+                            Slog.d(TAG, "user.userId:"+ user.userId + " != needLockoutResetUserid: "+ needLockoutResetUserid+ " , LockoutResetForFace skips this user");
+                            continue;
+                        }
                         if (prop.resetLockoutRequiresChallenge) {
                             Slog.d(TAG, "Generating challenge for sensor: " + prop.sensorId
                                     + ", user: " + user.userId);
@@ -275,8 +287,12 @@ public class BiometricDeferredQueue {
         }
     }
 
-    private void processPendingLockoutsGeneric(List<UserAuthInfo> pendingResetLockouts) {
+    private void processPendingLockoutsGeneric(List<UserAuthInfo> pendingResetLockouts , int needLockoutResetUserid) {
         for (UserAuthInfo user : pendingResetLockouts) {
+            if ( user.userId != needLockoutResetUserid){
+                Slog.d(TAG, "LLJ user.userId:"+ user.userId + " != needLockoutResetUserid: "+ needLockoutResetUserid+ " , LockoutReset skips this user");
+                continue;
+            }
             Slog.d(TAG, "Resetting biometric lockout for user: " + user.userId);
             final byte[] hat = requestHatFromGatekeeperPassword(mSpManager, user,
                     0 /* challenge */);
