@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f30032d_3b2c7464",
+        "filename": "api/ApiDocs.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1370655
+      },
+      "writtenOn": "2024-06-25T15:00:38Z",
+      "side": 1,
+      "message": "I wonder if this should be a copy of `ds-docs-kt` instead, as dackka is probably more similar to dokka than doclava?",
+      "revId": "b39f2b38c5051c6149289b96e2a62d96013beb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
