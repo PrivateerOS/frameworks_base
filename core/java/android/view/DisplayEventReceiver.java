@@ -23,6 +23,7 @@ import android.os.Looper;
 import android.os.MessageQueue;
 import android.util.Log;
 
+import com.android.internal.annotations.KeepForWeakReference;
 import com.android.internal.annotations.VisibleForTesting;
 
 import dalvik.annotation.optimization.FastNative;
@@ -81,6 +82,8 @@ public abstract class DisplayEventReceiver {
     // GC'd while the native peer of the receiver is using them.
     private MessageQueue mMessageQueue;
 
+    // Ensure the member is kept to preserve native weak reference lifecycle semantics.
+    @KeepForWeakReference
     private final VsyncEventData mVsyncEventData = new VsyncEventData();
 
     private static native long nativeInit(WeakReference<DisplayEventReceiver> receiver,
