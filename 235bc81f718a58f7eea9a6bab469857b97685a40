@@ -16,6 +16,24 @@
       "message": "By the way, what is the ROI encoding and ROI rect. I cannot see the definition of them though from the documentation",
       "revId": "235bc81f718a58f7eea9a6bab469857b97685a40",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b18de09c_73699387",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1392607
+      },
+      "writtenOn": "2024-06-26T21:19:15Z",
+      "side": 1,
+      "message": "It\u0027s \"region of interest\". Basically you can set the region of interest either in qp_map type or rects type with certain QP offset, and the encoder will use QP calculated from rate control + QP offset from users input for those selected regions with the QP offset and preserve higher video quality.\n\nThis is cover in the documentation. E.g.\n\n\"The QP of target block will be calculated as frameQP + offsetQP. If the result exceeds minQP or maxQP configured then the value will be clamped. Negative offset results in blocks encoded at lower QP than frame QP and positive offsets will result in blocks encoded at higher QP than frame QP. If the areas of negative QP and positive QP are chosen wisely, the overall viewing experience can be improved.\"",
+      "parentUuid": "2127453a_6514f313",
+      "revId": "235bc81f718a58f7eea9a6bab469857b97685a40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
