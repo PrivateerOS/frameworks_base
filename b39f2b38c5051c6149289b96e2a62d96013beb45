@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "36b4ac9f_0428f5f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1962375
+      },
+      "writtenOn": "2024-06-26T17:31:41Z",
+      "side": 1,
+      "message": "IIUC the purpose of importing `dackka` is to replace the obsolete `dockka`. If so why can\u0027t we just replace the `dockka_enabled` property to `dackka_enabled` in the existing targets (`ds-docs-java` and `ds-docs-kotlin`)?",
+      "revId": "b39f2b38c5051c6149289b96e2a62d96013beb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6f30032d_3b2c7464",
         "filename": "api/ApiDocs.bp",
         "patchSetId": 1
