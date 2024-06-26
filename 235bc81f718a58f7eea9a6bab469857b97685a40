@@ -34,6 +34,24 @@
       "parentUuid": "2127453a_6514f313",
       "revId": "235bc81f718a58f7eea9a6bab469857b97685a40",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb7efd07_4ec20884",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1156740
+      },
+      "writtenOn": "2024-06-26T22:13:05Z",
+      "side": 1,
+      "message": "I cannot see the explicit definition(or explanation) of \u0027ROI\u0027 in the doc but used. Could we have explanation regarding ROI in the documentation?",
+      "parentUuid": "b18de09c_73699387",
+      "revId": "235bc81f718a58f7eea9a6bab469857b97685a40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
