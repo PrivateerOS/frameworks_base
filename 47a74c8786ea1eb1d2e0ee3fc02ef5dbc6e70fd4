@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "51821ea9_33850c31",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-27T21:42:22Z",
+      "side": 1,
+      "message": "Joking of course.",
+      "parentUuid": "1df2a6e5_c3fdd867",
+      "range": {
+        "startLine": 827,
+        "startChar": 8,
+        "endLine": 836,
+        "endChar": 0
+      },
+      "revId": "47a74c8786ea1eb1d2e0ee3fc02ef5dbc6e70fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0172db4c_01492dde",
@@ -61,6 +85,30 @@
       "side": 1,
       "message": "(leak until the GC runs)",
       "parentUuid": "0172db4c_01492dde",
+      "range": {
+        "startLine": 882,
+        "startChar": 0,
+        "endLine": 882,
+        "endChar": 73
+      },
+      "revId": "47a74c8786ea1eb1d2e0ee3fc02ef5dbc6e70fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e7b5d9a_717add06",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 882,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-27T21:42:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b3ef5677_3a9c6d3a",
       "range": {
         "startLine": 882,
         "startChar": 0,

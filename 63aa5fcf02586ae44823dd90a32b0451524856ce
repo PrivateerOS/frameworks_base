@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4093a68c_b749bfbe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-27T21:42:22Z",
+      "side": 1,
+      "message": "You can call this method to force the binder to be dropped in another process before GC runs. This way,",
+      "parentUuid": "fb3c4cb0_537994d2",
+      "range": {
+        "startLine": 10,
+        "startChar": 5,
+        "endLine": 10,
+        "endChar": 9
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3bdd60b7_6560d052",
         "filename": "/COMMIT_MSG",
         "patchSetId": 3
@@ -93,6 +117,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c211929_6e706106",
+        "filename": "core/java/android/os/BinderProxy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 504,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-27T21:42:22Z",
+      "side": 1,
+      "message": "yes.",
+      "parentUuid": "dc6fbb18_153ef3a3",
+      "range": {
+        "startLine": 503,
+        "startChar": 24,
+        "endLine": 504,
+        "endChar": 76
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "16e7a3ed_77f1a1b7",
@@ -118,6 +166,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c33d549d_758c7aad",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 837,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-27T21:42:22Z",
+      "side": 1,
+      "message": "TODO: I should comment this, but:\n\nThe reason is for mutual exclusion, in case two threads set \u0027mData \u003d nullptr\u0027 at the same time on the same sp\u003c\u003e, it\u0027s not supported by RefBase. Each sp\u003c\u003e is only supported to be accessed by one thread. RefBase supports concurrent access, but sp\u003c\u003e does not. This could be fixed by forcing sp\u003c\u003e to have atomic-access to m_ptr internally instead of volatile access, but that would add overhead, and while the nullptr set case is okay, the concurrent set of other values is more problematic.\n\nBtw, RefBase will detect and abort in this case, if it does race.\n\nAn alternative implementation would be to keep a raw pointer, and we can call incStrong/decStrong, but in this case, if two threads call close at the same time, we would need to hold the lock to make sure we only call decStrong once.",
+      "parentUuid": "16e7a3ed_77f1a1b7",
+      "range": {
+        "startLine": 837,
+        "startChar": 8,
+        "endLine": 837,
+        "endChar": 32
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "952437ee_9ad1586b",
         "filename": "core/jni/android_util_Binder.cpp",
         "patchSetId": 3
@@ -129,6 +201,30 @@
       "writtenOn": "2024-06-19T06:46:17Z",
       "side": 1,
       "message": "perhaps, but that sounds the behavior could be very non-deterministic. depending on whether the same IBinder was passed in, a call to a closed binder proxy may or may not succeed.\n\nI think another (safer) approach would be creating a new binder proxy object.",
+      "range": {
+        "startLine": 889,
+        "startChar": 51,
+        "endLine": 889,
+        "endChar": 76
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5360435d_180ad6ac",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 889,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-27T21:42:22Z",
+      "side": 1,
+      "message": "Agree, will do, though it\u0027s also weird in code like that of ServiceConnection that that holds onto the Java object, and I\u0027m not sure if we can do much more.",
+      "parentUuid": "952437ee_9ad1586b",
       "range": {
         "startLine": 889,
         "startChar": 51,
