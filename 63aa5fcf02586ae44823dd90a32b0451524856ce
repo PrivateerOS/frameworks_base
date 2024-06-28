@@ -238,6 +238,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f2ab83ff_d5c2c127",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 837,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-06-28T22:19:58Z",
+      "side": 1,
+      "message": "Because a mutex is ~40 bytes, and there are thousands of binders being created and destroyed, so it adds a lot of memory overhead (this change may be too much itself). We can use the one that already exists, it\u0027s already very fine grained.",
+      "parentUuid": "e3fc2b6c_f1f715b6",
+      "range": {
+        "startLine": 837,
+        "startChar": 8,
+        "endLine": 837,
+        "endChar": 32
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "952437ee_9ad1586b",
         "filename": "core/jni/android_util_Binder.cpp",
         "patchSetId": 3
