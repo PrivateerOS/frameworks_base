@@ -214,6 +214,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e3fc2b6c_f1f715b6",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 837,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-06-28T02:18:30Z",
+      "side": 1,
+      "message": "Thanks, but I should have been clearer; the highlight was on \"by the binder\". In other words, can\u0027t we use a local mutex instead?",
+      "parentUuid": "c33d549d_758c7aad",
+      "range": {
+        "startLine": 837,
+        "startChar": 8,
+        "endLine": 837,
+        "endChar": 32
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "952437ee_9ad1586b",
         "filename": "core/jni/android_util_Binder.cpp",
         "patchSetId": 3
@@ -249,6 +273,30 @@
       "side": 1,
       "message": "Agree, will do, though it\u0027s also weird in code like that of ServiceConnection that that holds onto the Java object, and I\u0027m not sure if we can do much more.",
       "parentUuid": "952437ee_9ad1586b",
+      "range": {
+        "startLine": 889,
+        "startChar": 51,
+        "endLine": 889,
+        "endChar": 76
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ce51ebf_02191cbf",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 889,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-06-28T02:18:30Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "5360435d_180ad6ac",
       "range": {
         "startLine": 889,
         "startChar": 51,
