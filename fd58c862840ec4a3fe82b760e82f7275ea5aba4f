@@ -34,6 +34,23 @@
       "parentUuid": "47fb7194_663329e7",
       "revId": "fd58c862840ec4a3fe82b760e82f7275ea5aba4f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8302cadb_c756346c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3336621
+      },
+      "writtenOn": "2024-07-02T18:41:44Z",
+      "side": 1,
+      "message": "Hi @petericci@google.com can you confirm what branch this will be merged to?  Will it be in an r14-* branch?",
+      "revId": "fd58c862840ec4a3fe82b760e82f7275ea5aba4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
