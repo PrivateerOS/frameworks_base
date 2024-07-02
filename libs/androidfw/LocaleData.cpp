@@ -42,7 +42,6 @@ inline bool hasRegion(uint32_t packed_locale) {
 }
 
 const size_t SCRIPT_LENGTH = 4;
-const size_t SCRIPT_PARENTS_COUNT = sizeof(SCRIPT_PARENTS)/sizeof(SCRIPT_PARENTS[0]);
 const uint32_t PACKED_ROOT = 0; // to represent the root locale
 
 uint32_t findParent(uint32_t packed_locale, const char* script) {
