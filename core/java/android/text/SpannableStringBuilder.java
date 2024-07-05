@@ -244,20 +244,19 @@ public class SpannableStringBuilder implements CharSequence, GetChars, Spannable
 
     // Documentation from interface
     public void clearSpans() {
-        for (int i = mSpanCount - 1; i >= 0; i--) {
-            Object what = mSpans[i];
-            int ostart = mSpanStarts[i];
-            int oend = mSpanEnds[i];
-
-            if (ostart > mGapStart)
-                ostart -= mGapLength;
-            if (oend > mGapStart)
-                oend -= mGapLength;
-
-            mSpanCount = i;
-            mSpans[i] = null;
-
-            sendSpanRemoved(what, ostart, oend);
+        synchronized (this) {
+            for (int i = mSpanCount - 1; i >= 0; i--) {
+                Object what = mSpans[i];
+                int ostart = mSpanStarts[i];
+                int oend = mSpanEnds[i];
+                if (ostart > mGapStart)
+                    ostart -= mGapLength;
+                if (oend > mGapStart)
+                    oend -= mGapLength;
+                mSpanCount = i;
+                mSpans[i] = null;
+                sendSpanRemoved(what, ostart, oend);
+            }
         }
         if (mIndexOfSpan != null) {
             mIndexOfSpan.clear();
@@ -757,20 +756,22 @@ public class SpannableStringBuilder implements CharSequence, GetChars, Spannable
             }
         }
 
-        mSpans = GrowingArrayUtils.append(mSpans, mSpanCount, what);
-        mSpanStarts = GrowingArrayUtils.append(mSpanStarts, mSpanCount, start);
-        mSpanEnds = GrowingArrayUtils.append(mSpanEnds, mSpanCount, end);
-        mSpanFlags = GrowingArrayUtils.append(mSpanFlags, mSpanCount, flags);
-        mSpanOrder = GrowingArrayUtils.append(mSpanOrder, mSpanCount, mSpanInsertCount);
-        invalidateIndex(mSpanCount);
-        mSpanCount++;
-        mSpanInsertCount++;
-        // Make sure there is enough room for empty interior nodes.
-        // This magic formula computes the size of the smallest perfect binary
-        // tree no smaller than mSpanCount.
-        int sizeOfMax = 2 * treeRoot() + 1;
-        if (mSpanMax.length < sizeOfMax) {
-            mSpanMax = new int[sizeOfMax];
+        synchronized(this) {
+            mSpans = GrowingArrayUtils.append(mSpans, mSpanCount, what);
+            mSpanStarts = GrowingArrayUtils.append(mSpanStarts, mSpanCount, start);
+            mSpanEnds = GrowingArrayUtils.append(mSpanEnds, mSpanCount, end);
+            mSpanFlags = GrowingArrayUtils.append(mSpanFlags, mSpanCount, flags);
+            mSpanOrder = GrowingArrayUtils.append(mSpanOrder, mSpanCount, mSpanInsertCount);
+            invalidateIndex(mSpanCount);
+            mSpanCount++;
+            mSpanInsertCount++;
+            // Make sure there is enough room for empty interior nodes.
+            // This magic formula computes the size of the smallest perfect binary
+            // tree no smaller than mSpanCount.
+            int sizeOfMax = 2 * treeRoot() + 1;
+            if (mSpanMax.length < sizeOfMax) {
+                mSpanMax = new int[sizeOfMax];
+            }
         }
 
         if (send) {
@@ -1681,7 +1682,7 @@ public class SpannableStringBuilder implements CharSequence, GetChars, Spannable
     // * process i if i < n
     // * traverse right child if i is an interior node and i < n
 
-    private int treeRoot() {
+    private synchronized int treeRoot() {
         return Integer.highestOneBit(mSpanCount) - 1;
     }
 
