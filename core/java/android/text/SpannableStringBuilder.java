@@ -757,14 +757,16 @@ public class SpannableStringBuilder implements CharSequence, GetChars, Spannable
             }
         }
 
-        mSpans = GrowingArrayUtils.append(mSpans, mSpanCount, what);
-        mSpanStarts = GrowingArrayUtils.append(mSpanStarts, mSpanCount, start);
-        mSpanEnds = GrowingArrayUtils.append(mSpanEnds, mSpanCount, end);
-        mSpanFlags = GrowingArrayUtils.append(mSpanFlags, mSpanCount, flags);
-        mSpanOrder = GrowingArrayUtils.append(mSpanOrder, mSpanCount, mSpanInsertCount);
-        invalidateIndex(mSpanCount);
-        mSpanCount++;
-        mSpanInsertCount++;
+        synchronized(mSpans) {
+            mSpans = GrowingArrayUtils.append(mSpans, mSpanCount, what);
+            mSpanStarts = GrowingArrayUtils.append(mSpanStarts, mSpanCount, start);
+            mSpanEnds = GrowingArrayUtils.append(mSpanEnds, mSpanCount, end);
+            mSpanFlags = GrowingArrayUtils.append(mSpanFlags, mSpanCount, flags);
+            mSpanOrder = GrowingArrayUtils.append(mSpanOrder, mSpanCount, mSpanInsertCount);
+            invalidateIndex(mSpanCount);
+            mSpanCount++;
+            mSpanInsertCount++;
+        }
         // Make sure there is enough room for empty interior nodes.
         // This magic formula computes the size of the smallest perfect binary
         // tree no smaller than mSpanCount.
