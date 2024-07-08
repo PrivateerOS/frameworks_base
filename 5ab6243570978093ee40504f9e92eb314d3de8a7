@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42e8b965_4f3c827e",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/pipeline/mobile/domain/interactor/MobileIconsInteractor.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1321491
+      },
+      "writtenOn": "2024-07-08T17:30:39Z",
+      "side": 1,
+      "message": "`.stateIn()` might be unnecessary here because this flow is immediately collected in `init{}`. It\u0027s only usage is in `init{}` as well, so I do not think it needs a replay cache either.\n\nProbably all this logic could be contained in `init{}`, but Caitlin or Evan would know best where to put it.",
+      "range": {
+        "startLine": 227,
+        "startChar": 12,
+        "endLine": 227,
+        "endChar": 71
+      },
+      "revId": "5ab6243570978093ee40504f9e92eb314d3de8a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
