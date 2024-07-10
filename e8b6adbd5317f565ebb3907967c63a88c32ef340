@@ -16,6 +16,24 @@
       "message": "(for c/p, idk what exported means)",
       "revId": "e8b6adbd5317f565ebb3907967c63a88c32ef340",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a51186e_c5a1d55a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2024-07-10T21:05:42Z",
+      "side": 1,
+      "message": "exported means that this library will only contains the API flags. (flag that are marked as exported and use to release new android API)\n\nSo instead of having access to all the flags of the system, we only give access to the API flags\n\nThanks !",
+      "parentUuid": "0a6f3cc8_ccab0f4c",
+      "revId": "e8b6adbd5317f565ebb3907967c63a88c32ef340",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
