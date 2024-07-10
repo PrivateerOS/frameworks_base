@@ -76,6 +76,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "750a7eb4_4bc390c4",
+        "filename": "services/core/java/com/android/server/display/DisplayManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3675,
+      "author": {
+        "id": 1015328
+      },
+      "writtenOn": "2024-07-10T12:50:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5ca4381f_eec6aa3d",
+      "range": {
+        "startLine": 3675,
+        "startChar": 46,
+        "endLine": 3675,
+        "endChar": 47
+      },
+      "revId": "68b55d0d9062d520262a0706e5925d4329eb35da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3fa53bb1_ad67e002",
@@ -119,6 +143,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "29981605_1efc7722",
+        "filename": "services/core/java/com/android/server/display/DisplayManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3676,
+      "author": {
+        "id": 1015328
+      },
+      "writtenOn": "2024-07-10T12:50:24Z",
+      "side": 1,
+      "message": "Alternatively, you can simply loop through the pending events and not add the new one if a duplicate already exists.  This avoids insertions/deletions altogether for duplicate events.",
+      "parentUuid": "3fa53bb1_ad67e002",
+      "range": {
+        "startLine": 3675,
+        "startChar": 46,
+        "endLine": 3676,
+        "endChar": 30
+      },
+      "revId": "68b55d0d9062d520262a0706e5925d4329eb35da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ae399f34_76d63680",
         "filename": "services/core/java/com/android/server/display/DisplayManagerService.java",
         "patchSetId": 3
@@ -130,6 +178,30 @@
       "writtenOn": "2024-07-10T12:45:01Z",
       "side": 1,
       "message": "I dont want to reorder the original events.\n\nWith this code:\nEVENT_SDR_RATIO + EVENT_BRIGHNTESS + EVENT_SDR_RATIO would result in:\nEVENT_BRIGHTNESS + EVENT_SDR_RATIO\n\nThat changes the order of the initial events, and also created a different history for applications that might be relying on the order.  For this reason, I\u0027d like to keep it as is.  The way it\u0027s written  ensures that we aren\u0027t losing any information we are already sending.",
+      "range": {
+        "startLine": 3685,
+        "startChar": 0,
+        "endLine": 3685,
+        "endChar": 66
+      },
+      "revId": "68b55d0d9062d520262a0706e5925d4329eb35da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bcc76e7f_fff1904d",
+        "filename": "services/core/java/com/android/server/display/DisplayManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3685,
+      "author": {
+        "id": 1015328
+      },
+      "writtenOn": "2024-07-10T12:50:24Z",
+      "side": 1,
+      "message": "Actually, since we are dealing with cached apps that are probably going to miss a lot of events anyway, I\u0027m okay with this change, but we still need to fix the off-by-one.",
+      "parentUuid": "ae399f34_76d63680",
       "range": {
         "startLine": 3685,
         "startChar": 0,
