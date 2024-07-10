@@ -1,0 +1,143 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4e20b18_2b2605de",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015328
+      },
+      "writtenOn": "2024-07-10T12:45:01Z",
+      "side": 1,
+      "message": "I dont want to change the ordering of events that are not the same.  EVENT_CHANGE, EVENT_BRIGHTNESS, etc.",
+      "revId": "68b55d0d9062d520262a0706e5925d4329eb35da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "640b55fb_8daef9dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015328
+      },
+      "writtenOn": "2024-07-10T12:45:01Z",
+      "side": 1,
+      "message": "I explained in a comment why I think this would negatively affect the ordering of the data.  For this reason, I would like to avoid this change.",
+      "revId": "68b55d0d9062d520262a0706e5925d4329eb35da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ca4381f_eec6aa3d",
+        "filename": "services/core/java/com/android/server/display/DisplayManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3675,
+      "author": {
+        "id": 1015328
+      },
+      "writtenOn": "2024-07-10T12:45:01Z",
+      "side": 1,
+      "message": "This causes an off-by-one error.  you\u0027d have to do remove(i--) to ensure you revisit the i-th element.",
+      "range": {
+        "startLine": 3675,
+        "startChar": 46,
+        "endLine": 3675,
+        "endChar": 47
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "c3800de7_5d471b68",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/display/DisplayManagerService.java",
+              "range": {
+                "startLine": 3675,
+                "startChar": 0,
+                "endLine": 3676,
+                "endChar": 0
+              },
+              "replacement": "                         mDisplayEvents.remove(i--);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "68b55d0d9062d520262a0706e5925d4329eb35da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3fa53bb1_ad67e002",
+        "filename": "services/core/java/com/android/server/display/DisplayManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3676,
+      "author": {
+        "id": 1015328
+      },
+      "writtenOn": "2024-07-10T12:45:01Z",
+      "side": 1,
+      "message": "This creates an off by one error.  You would need to i-- to adjust for this removal.",
+      "range": {
+        "startLine": 3675,
+        "startChar": 46,
+        "endLine": 3676,
+        "endChar": 30
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "97b4a918_e21f3079",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/display/DisplayManagerService.java",
+              "range": {
+                "startLine": 3689,
+                "startChar": 0,
+                "endLine": 3689,
+                "endChar": 0
+              },
+              "replacement": "                        break;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "68b55d0d9062d520262a0706e5925d4329eb35da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae399f34_76d63680",
+        "filename": "services/core/java/com/android/server/display/DisplayManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3685,
+      "author": {
+        "id": 1015328
+      },
+      "writtenOn": "2024-07-10T12:45:01Z",
+      "side": 1,
+      "message": "I dont want to reorder the original events.\n\nWith this code:\nEVENT_SDR_RATIO + EVENT_BRIGHNTESS + EVENT_SDR_RATIO would result in:\nEVENT_BRIGHTNESS + EVENT_SDR_RATIO\n\nThat changes the order of the initial events, and also created a different history for applications that might be relying on the order.  For this reason, I\u0027d like to keep it as is.  The way it\u0027s written  ensures that we aren\u0027t losing any information we are already sending.",
+      "range": {
+        "startLine": 3685,
+        "startChar": 0,
+        "endLine": 3685,
+        "endChar": 66
+      },
+      "revId": "68b55d0d9062d520262a0706e5925d4329eb35da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
