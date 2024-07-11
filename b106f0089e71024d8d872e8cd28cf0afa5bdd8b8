@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "283e6973_967705c9",
+        "filename": "core/java/android/text/SpannableStringBuilder.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1894606
+      },
+      "writtenOn": "2024-07-11T20:41:50Z",
+      "side": 1,
+      "message": "`SpannableStringBuilder` does not make any synchronization guarantees (like `StringBuilder`). If a consumer of this class needs to access the same instance from multiple threads, it must synchronize access itself.\n\nFurthermore, even if we do need a lock here, using the instance of the class itself as the lock is a bad practice, because external code can also synchronize on it and create a deadlock.",
+      "revId": "b106f0089e71024d8d872e8cd28cf0afa5bdd8b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
