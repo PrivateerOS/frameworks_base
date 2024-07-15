@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8cdcced6_f7763cda",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1947747
+      },
+      "writtenOn": "2024-07-15T08:04:33Z",
+      "side": 1,
+      "message": "Could you please update the commit message to describe the crash is caused by the HAL error rather than no flashlight found? Thanks!",
+      "revId": "7c5878ceb9951b4243215bd3b5ceaa7915cf5a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
