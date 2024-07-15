@@ -2521,6 +2521,13 @@ class RootWindowContainer extends WindowContainer<DisplayContent>
                 display.mTransitionController.requestStartTransition(
                         display.mTransitionController.createTransition(transit),
                         startTask, null /* remoteTransition */, null /* displayChange */);
+                ActivityRecord topAct = getTopResumedActivity();
+                if (topAct != null && topAct.isVisible()
+                        && transit == WindowManager.TRANSIT_KEYGUARD_OCCLUDE) {
+                    if (display.mTransitionController.isCollecting()) {
+                        display.mTransitionController.collect(topAct);
+                    }
+                }
             }
             // Set the sleeping state of the root tasks on the display.
             display.forAllRootTasks(rootTask -> {
