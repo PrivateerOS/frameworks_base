@@ -2219,7 +2219,11 @@ class DisplayContent extends RootDisplayArea implements WindowManagerPolicy.Disp
         // the top of the method, the caller is obligated to call computeNewConfigurationLocked().
         // By updating the Display info here it will be available to
         // #computeScreenConfiguration() later.
-        updateDisplayAndOrientation(null /* outConfig */);
+        // Synchronize the code block to ensure that there are no concurrent issues when updating
+        // display information and screen orientation
+        synchronized (mDisplayInfo) {
+            updateDisplayAndOrientation(null /* outConfig */);
+        }
 
         // NOTE: We disable the rotation in the emulator because
         //       it doesn't support hardware OpenGL emulation yet.
@@ -2471,7 +2475,16 @@ class DisplayContent extends RootDisplayArea implements WindowManagerPolicy.Disp
      * Do not call if mDisplayReady == false.
      */
     void computeScreenConfiguration(Configuration config) {
-        final DisplayInfo displayInfo = updateDisplayAndOrientation(config);
+        DisplayInfo displayInfo = null;
+        // Synchronize the code block to ensure that there are no concurrent issues when updating
+        // display information and screen orientation
+        synchronized (mDisplayInfo) {
+            displayInfo = updateDisplayAndOrientation(config);
+        }
+        if (displayInfo == null) {
+            Slog.w(TAG, "updateDisplayAndOrientation error.");
+            return;
+        }
         final int dw = displayInfo.logicalWidth;
         final int dh = displayInfo.logicalHeight;
         mTmpRect.set(0, 0, dw, dh);
@@ -2901,17 +2914,20 @@ class DisplayContent extends RootDisplayArea implements WindowManagerPolicy.Disp
     }
 
     void updateDisplayInfo(@NonNull DisplayInfo newDisplayInfo) {
-        // Check if display metrics changed and update base values if needed.
-        updateBaseDisplayMetricsIfNeeded(newDisplayInfo);
+        // Synchronize the code block to ensure that there are no concurrent issues when updating
+        // base display metrics and getting display information
+        synchronized (mDisplayInfo) {
+            // Check if display metrics changed and update base values if needed.
+            updateBaseDisplayMetricsIfNeeded(newDisplayInfo);
 
-        // Update mDisplayInfo with (newDisplayInfo + mLastDisplayInfoOverride) as
-        // updateBaseDisplayMetricsIfNeeded could have updated mLastDisplayInfoOverride
-        copyDisplayInfoFields(/* out= */ mDisplayInfo, /* base= */ newDisplayInfo,
-                /* override= */ mLastDisplayInfoOverride, /* fields= */ WM_OVERRIDE_FIELDS);
-        mDisplayInfo.getAppMetrics(mDisplayMetrics, mDisplay.getDisplayAdjustments());
+            // Update mDisplayInfo with (newDisplayInfo + mLastDisplayInfoOverride) as
+            // updateBaseDisplayMetricsIfNeeded could have updated mLastDisplayInfoOverride
+            copyDisplayInfoFields(/* out= */ mDisplayInfo, /* base= */ newDisplayInfo,
+                    /* override= */ mLastDisplayInfoOverride, /* fields= */ WM_OVERRIDE_FIELDS);
+            mDisplayInfo.getAppMetrics(mDisplayMetrics, mDisplay.getDisplayAdjustments());
 
-        onDisplayInfoChanged();
-        onDisplayChanged(this);
+            onDisplayInfoChanged();
+            onDisplayChanged(this);
     }
 
     void updatePrivacyIndicatorBounds(Rect[] staticBounds) {
