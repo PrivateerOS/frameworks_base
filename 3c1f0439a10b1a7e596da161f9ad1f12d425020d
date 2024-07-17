@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1a9c341_b5f2867e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2024-07-17T22:01:25Z",
+      "side": 1,
+      "message": "Thanks for the CL folks, I really appreciate your attention here. I unfortunately think that it\u0027s not the best way to approach the issue. We should implement the config at the repository level and thus make it fully reactive.\n\nAn example of something similar would be the [MobileIconConnectionRepository#inflateSignalStrength](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/pipeline/mobile/data/repository/MobileConnectionRepository.kt;l\u003d48), which similarly just sends a boolean config value down to the interactors based on a config.\n\nIf y\u0027all aren\u0027t comfortable making that change, then you can feel free to forward the bug to our internal teams and we can take a look at it. this kind of transformation is pretty rote in this system. And the initial oversight of putting the config directly in the view model is just something we should have done differently from the beginning, but haven\u0027t yet gotten around to fixing.",
+      "revId": "3c1f0439a10b1a7e596da161f9ad1f12d425020d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6aa1d924_bdffa4e7",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/pipeline/mobile/domain/interactor/MobileIconsInteractor.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2024-07-17T22:01:25Z",
+      "side": 1,
+      "message": "Instead of starting a job just to invalidate the cache in attempt to reset after entering/leaving demo mode, I think that a better fix would be to just make [ConnectivityConstants#shouldShowDataActivityConfig](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/pipeline/shared/ConnectivityConstants.kt;l\u003d49?q\u003dconnectivityconstants.kt) a thing that is read in the MobileConnectionRepository, and thus can be configured in demo mode.\n\nThe issue currently is that the MobileIconviewModels are created on a per-subscription basis, and on init they decide based on this config whether or not to show the data activity UI. ([cs.android.com link](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/pipeline/mobile/ui/viewmodel/MobileIconViewModel.kt;l\u003d314?q\u003dmobileiconviewmodel.kt))\n\nIf instead, we just made that boolean a value surfaced via the repository, we can just make it configurable and the demo repo can decide whether or not to show the data activity UI using the same logic as the old NetworkControllerImpl.\n\nIt\u0027s unfortunately a larger change. But it should be relatively straightforward, and it obviates the need for us to use the internal behavior of how this class caches things in order to properly support the feature.",
+      "range": {
+        "startLine": 230,
+        "startChar": 0,
+        "endLine": 230,
+        "endChar": 76
+      },
+      "revId": "3c1f0439a10b1a7e596da161f9ad1f12d425020d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
