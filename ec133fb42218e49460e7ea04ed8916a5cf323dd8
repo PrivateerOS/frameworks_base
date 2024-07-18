@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7b2489c_f7918bd6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1388435
+      },
+      "writtenOn": "2024-07-18T08:07:07Z",
+      "side": 1,
+      "message": "@yqian@google.com please review the bluetooth change",
+      "revId": "ec133fb42218e49460e7ea04ed8916a5cf323dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
