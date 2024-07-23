@@ -16,6 +16,24 @@
       "message": "wish we can revert this in the \"near\" future. this bloated shell permission has caused many issues, and I don\u0027t want to add to it.",
       "revId": "c89bcd51881439f65adef4d2c0c3bac204b98493",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb093eb8_9532a6c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337669
+      },
+      "writtenOn": "2024-07-23T09:29:24Z",
+      "side": 1,
+      "message": "or we can just don\u0027t add this? \nStrictly speaking this is not strictly required.\nFor development purposes we can always resort to adb-root\n\nadb shell su root am start-activity -a android.virtualization.VM_LAUNCHER\n\n^- should work most of the time just hacky",
+      "parentUuid": "b0a62126_c187a453",
+      "revId": "c89bcd51881439f65adef4d2c0c3bac204b98493",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
