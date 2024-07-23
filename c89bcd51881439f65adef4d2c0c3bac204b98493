@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b0a62126_c187a453",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-07-23T09:25:43Z",
+      "side": 1,
+      "message": "wish we can revert this in the \"near\" future. this bloated shell permission has caused many issues, and I don\u0027t want to add to it.",
+      "revId": "c89bcd51881439f65adef4d2c0c3bac204b98493",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
