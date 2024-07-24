@@ -82,7 +82,7 @@ import java.util.Vector;
 public final class MediaCodecInfo {
     private static final String TAG = "MediaCodecInfo";
 
-    private static final boolean FLAG = false;
+    private static final boolean FLAG = true;
 
     private static final int FLAG_IS_ENCODER = (1 << 0);
     private static final int FLAG_IS_VENDOR = (1 << 1);
@@ -4820,6 +4820,11 @@ public final class MediaCodecInfo {
 
         /* package private */ static Range<Double> getDoubleRange(Double lower, Double upper) {
             return Range.create(lower, upper);
+        }
+
+        /* package private */ static List<VideoCapabilities.PerformancePoint>
+                convertPerformancePointArrayToList(VideoCapabilities.PerformancePoint[] array) {
+            return Arrays.asList(array);
         }
     }
 }
