@@ -33,6 +33,23 @@
       "message": "I evaluated the revert and it looks correct and the test config change looks like it was the cause. Recommend submitting.",
       "revId": "ddfe00c08b381f90ca04d10bbb5cdda5356b9c9e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d04bc6c_e4d804bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1076194
+      },
+      "writtenOn": "2024-07-26T19:15:10Z",
+      "side": 1,
+      "message": "In particular, the test_module_config has the wrong test_suites listed (should be device-test and device-platinum-tests rather than general_tests)",
+      "revId": "ddfe00c08b381f90ca04d10bbb5cdda5356b9c9e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
