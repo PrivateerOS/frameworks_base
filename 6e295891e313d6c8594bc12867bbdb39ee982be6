@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "52cb76a5_3a65389c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-08-02T02:05:04Z",
+      "side": 1,
+      "message": "If the app becomes visible, it should perform relayout the visible window which will update focus at\nhttps://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/services/core/java/com/android/server/wm/WindowManagerService.java;l\u003d2476;drc\u003d7ad4eb3b4dbbe2c0c111833f80121f179cd5ee8b\n\nCould you check if it is called?",
+      "revId": "6e295891e313d6c8594bc12867bbdb39ee982be6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "1c98ef7d_7fbe3aed",
