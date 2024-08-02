@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0cb0033_5e31fc8e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-08-02T08:12:36Z",
+      "side": 1,
+      "message": "Please try to apply this change https://android.googlesource.com/platform/frameworks/base/+/961c7d4%5E%21/#F1\nto see if it also works.",
+      "revId": "6e295891e313d6c8594bc12867bbdb39ee982be6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "1c98ef7d_7fbe3aed",
