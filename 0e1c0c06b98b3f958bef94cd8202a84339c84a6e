@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "880e2373_3c77f5f9",
+        "filename": "packages/EasterEgg/src/com/android/egg/paint/PaintActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-08-05T15:14:28Z",
+      "side": 1,
+      "message": "Not specific to this CL, but is there a lint rule to detect this kind of pattern that we could run for platform targets? If not, worth adding one (separate from this CL) or filing an FR to track? I could help with that.",
+      "range": {
+        "startLine": 61,
+        "startChar": 31,
+        "endLine": 61,
+        "endChar": 39
+      },
+      "revId": "0e1c0c06b98b3f958bef94cd8202a84339c84a6e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
