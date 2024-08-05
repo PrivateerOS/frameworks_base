@@ -1524,7 +1524,8 @@ public class Activity extends ContextThemeWrapper
     }
 
     private void dispatchActivityPostCreated(@Nullable Bundle savedInstanceState) {
-        Object[] callbacks = collectActivityLifecycleCallbacks();
+
+		Object[] callbacks = collectActivityLifecycleCallbacks();
         if (callbacks != null) {
             for (int i = 0; i < callbacks.length; i++) {
                 ((Application.ActivityLifecycleCallbacks) callbacks[i]).onActivityPostCreated(this,
