@@ -22,6 +22,30 @@
       },
       "revId": "0e1c0c06b98b3f958bef94cd8202a84339c84a6e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a508721_502cace0",
+        "filename": "packages/EasterEgg/src/com/android/egg/paint/PaintActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1127078
+      },
+      "writtenOn": "2024-08-05T15:42:39Z",
+      "side": 1,
+      "message": "sounds like a good idea to get some checking. That said, when optimized resource shrinking is enabled this will already be a compile time error (javac) for the targets that use resource shrinking, it is not something that will silently break",
+      "parentUuid": "880e2373_3c77f5f9",
+      "range": {
+        "startLine": 61,
+        "startChar": 31,
+        "endLine": 61,
+        "endChar": 39
+      },
+      "revId": "0e1c0c06b98b3f958bef94cd8202a84339c84a6e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
