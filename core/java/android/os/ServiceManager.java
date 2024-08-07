@@ -256,6 +256,29 @@ public final class ServiceManager {
         }
     }
 
+    /**
+     * Place a new @a service called @a name into the service
+     * manager.
+     *
+     * @param name the name of the new service
+     * @param service the service object
+     * @param allowIsolated set to true to allow isolated sandboxed processes
+     * @param dumpPriority supported dump priority levels as a bitmask
+     * @param enableClientSideCache set to true to allow clients to cache the IBinder of the service
+     * to access this service
+     * @hide
+     */
+    @android.ravenwood.annotation.RavenwoodReplace
+    public static void addService2(String name, IBinder service, boolean allowIsolated,
+            int dumpPriority, boolean enableClientSideCache) {
+        try {
+            getIServiceManager().addService2(
+                    name, service, allowIsolated, dumpPriority, enableClientSideCache);
+        } catch (RemoteException e) {
+            Log.e(TAG, "error in addService", e);
+        }
+    }
+
     /** @hide */
     public static void addService$ravenwood(String name, IBinder service, boolean allowIsolated,
             int dumpPriority) {
@@ -277,7 +300,8 @@ public final class ServiceManager {
             if (service != null) {
                 return service;
             } else {
-                return Binder.allowBlocking(getIServiceManager().checkService(name).getBinder());
+                return Binder.allowBlocking(
+                        getIServiceManager().checkService(name).getServiceWithCacheInfo().service);
             }
         } catch (RemoteException e) {
             Log.e(TAG, "error in checkService", e);
@@ -425,7 +449,8 @@ public final class ServiceManager {
     private static IBinder rawGetService(String name) throws RemoteException {
         final long start = sStatLogger.getTime();
 
-        final IBinder binder = getIServiceManager().getService2(name).getBinder();
+        final IBinder binder =
+                getIServiceManager().getService2(name).getServiceWithCacheInfo().service;
 
         final int time = (int) sStatLogger.logDurationStat(Stats.GET_SERVICE, start);
 
