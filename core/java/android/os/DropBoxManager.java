@@ -320,7 +320,7 @@ public class DropBoxManager {
      * @param data value to store
      */
     public void addText(@NonNull String tag, @NonNull String data) {
-        addData(tag, data.getBytes(StandardCharsets.UTF_8), IS_TEXT);
+        addData(tag, data.getBytes(StandardCharsets.UTF_16), IS_TEXT);
     }
 
     /**
