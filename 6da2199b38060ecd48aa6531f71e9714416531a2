@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c1e57744_d520145e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-08-09T18:31:33Z",
+      "side": 1,
+      "message": "Does it have to happen in AOSP? Can we do it in goog/main instead?",
+      "revId": "6da2199b38060ecd48aa6531f71e9714416531a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
