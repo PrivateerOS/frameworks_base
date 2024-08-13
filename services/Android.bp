@@ -60,7 +60,7 @@ system_optimized_java_defaults {
                 // TODO(b/210510433): Enable optimizations after improving
                 // retracing infra.
                 // See also FULL_SYSTEM_OPTIMIZE_JAVA.
-                optimize: false,
+                optimize: true,
                 shrink: true,
                 ignore_warnings: false,
                 proguard_compatibility: false,
