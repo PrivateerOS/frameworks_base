@@ -77,7 +77,7 @@ final class ServerEndpoint {
     ServerEndpoint(SSLSocketFactory socketFactory, SSLServerSocketFactory serverSocketFactory,
             int messageSize, String[] protocols,
             String[] cipherSuites) throws IOException {
-        this.serverSocket = serverSocketFactory.createServerSocket();
+        this.serverSocket = serverSocketFactory.createServerSocket(0);
         this.socketFactory = socketFactory;
         this.messageSize = messageSize;
         this.protocols = protocols;
