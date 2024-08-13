@@ -53,3 +53,12 @@ flag {
   description: "Flags the TYPE_VPN_OEM_SERVICE and TYPE_VPN_OEM_LEGACY VpnManager API constants"
   bug: "389829981"
 }
+
+flag {
+  name: "connectivity_service_destroy_socket"
+  is_exported: true
+  namespace: "android_core_networking"
+  description: "Flag for moving the socket destroy logic in Netd to the Connectivity service"
+  bug: "314961091"
+  is_fixed_read_only: true
+}
