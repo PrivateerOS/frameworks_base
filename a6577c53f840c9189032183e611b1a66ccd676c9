@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63261a2a_12071a3f",
+        "filename": "core/api/lint-baseline.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2024-08-13T16:41:56Z",
+      "side": 1,
+      "message": "how did this get in?",
+      "range": {
+        "startLine": 248,
+        "startChar": 0,
+        "endLine": 249,
+        "endChar": 138
+      },
+      "revId": "a6577c53f840c9189032183e611b1a66ccd676c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
