@@ -16,6 +16,24 @@
       "message": "curious, how are we supposed to ramp up a flag that is introduced both in AOSP and in internal?",
       "revId": "403343dbc7120c6aeaa835be7f34839fe61bc62c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ed6317d_237d77b9",
+        "filename": "nfc/java/android/nfc/flags.aconfig",
+        "patchSetId": 2
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-08-14T04:33:53Z",
+      "side": 1,
+      "message": "Flag ramp up on release builds cut from internal branches (main, etc). All the code in AOSP ends up in those internal branches. So, there are no duplicate flags in AOSP \u0026 internal.",
+      "parentUuid": "dc7647b7_1c2ba8ca",
+      "revId": "403343dbc7120c6aeaa835be7f34839fe61bc62c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
