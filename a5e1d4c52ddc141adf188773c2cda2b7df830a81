@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3545888_faa375c7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-08-14T22:05:05Z",
+      "side": 1,
+      "message": "If it okay if we do the review and merge on internal gerrit ag/28804210? There are some changes in a couple other projects that need to be merged together, and seems like one of the project needs to be done on internal gerrit.",
+      "revId": "a5e1d4c52ddc141adf188773c2cda2b7df830a81",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
