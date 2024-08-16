@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ffd66b1a_1f733021",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2024-08-16T22:06:07Z",
+      "side": 1,
+      "message": "This is not accurate. We intentionally mark only the primary or default process as persistent (https://android.googlesource.com/platform/frameworks/base/+/fceb1be91e1bd6ca61879dd3fad8ba8bc4fb3e42/services/core/java/com/android/server/am/ProcessList.java#3357). It is not suitable to designate every process within the app as persistent as that would be excessive and would hinder their ability to create short-lived processes.",
+      "range": {
+        "startLine": 10,
+        "startChar": 9,
+        "endLine": 12,
+        "endChar": 11
+      },
+      "revId": "0f31e418b111ee8bba0dc66068a33a13eaa095b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
