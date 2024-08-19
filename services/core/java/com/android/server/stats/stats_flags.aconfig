@@ -8,3 +8,14 @@ flag {
     bug: "309512867"
     is_fixed_read_only: true
 }
+
+# Note: To ensure compatibility across all release configurations, initiate the
+# ramp-up process only after the deployment of com.android.net.flags.netstats_add_entries,
+# which provides the necessary API from the Connectivity module.
+flag {
+    name: "netstats_use_add_entries"
+    namespace: "statsd"
+    description: "Use NetworkStats#addEntries to reduce memory footprint"
+    bug: "335680025"
+    is_fixed_read_only: true
+}
