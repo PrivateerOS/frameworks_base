@@ -22,6 +22,30 @@
       },
       "revId": "0f31e418b111ee8bba0dc66068a33a13eaa095b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4618199e_14e9b1ed",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1464496
+      },
+      "writtenOn": "2024-08-20T07:01:40Z",
+      "side": 1,
+      "message": "@sudheersai@google.com Thanks a lot for the review.\n\n\u003e hinder their ability to create short-lived processes\n\nOn the other hand, the current implementation hinders the ability to create processes with the same properties as the main process, whose `ProcessRecord` is marked as persistent. For example, the `ProcessRecord` of child processes (meaning those created using `android:process`) will have a higher oom_adj value. In general, it is strange that when the entire application is marked as persistent, this property is only assigned to the main process and there is no way to control it for child processes. However, since the `android:persistent` property is for internal use and is not well documented, I understand that this behavior is implementation-defined and the AMS maintainers will decide how it will be handled.\n\nHowever, the current implementation leads to a race condition in the following scenario: https://issuetracker.google.com/issues/355249252. To cut a long story short, when the main process of a persistent application calls `PackageManager::setComponentEnabled` without the `DONT_KILL_APP` flag, a child process is killed, while the main process is not, due to https://cs.android.com/android/platform/superproject/+/main:frameworks/base/services/core/java/com/android/server/am/ProcessList.java;l\u003d2759, since this code checks the persistent property on the `ProcessRecord`, but not at the application level. Normally, child processes should be restarted here: https://cs.android.com/android/platform/superproject/+/main:frameworks/base/services/core/java/com/android/server/am/ActiveServices.java;l\u003d3831. However, if the process is killed before it attaches to AMS and registers in `ProcessRecord::mServices`, this code does not know about it. While the main process is not restared, the component running in a child process is never started again.\n\nThis patch is the most obvious solution to this issue. I couldn\u0027t find a better solution, so if you can suggest another direction for research, I would be very grateful.",
+      "parentUuid": "ffd66b1a_1f733021",
+      "range": {
+        "startLine": 10,
+        "startChar": 9,
+        "endLine": 12,
+        "endChar": 11
+      },
+      "revId": "0f31e418b111ee8bba0dc66068a33a13eaa095b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
