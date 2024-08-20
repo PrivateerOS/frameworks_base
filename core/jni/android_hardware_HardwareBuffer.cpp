@@ -210,6 +210,49 @@ static jlong android_hardware_HardwareBuffer_read(JNIEnv* env, jobject clazz,
     return NULL;
 }
 
+/**
+ * Get view bit masks of all views included in this buffer.
+ *
+ * @param nativeObject the native object handle of this buffer.
+ * @return the view bit masks of all views.
+ */
+static jint android_hardware_HardwareBuffer_getAuxiliaryViewInfo(JNIEnv* env, jobject clazz,
+    jlong nativeObject) {
+    GraphicBuffer* buffer = GraphicBufferWrapper_to_GraphicBuffer(nativeObject);
+    return static_cast<jint>(buffer->getAuxiliaryViewInfo());
+}
+
+/**
+ * Get the auxiliary buffer of the specific view from the raw buffer.
+ *
+ * @param nativeObject the native object handle of the raw buffer.
+ * @param viewMask the view of the auxiliary buffer to get.
+ * @return the native object handle of the auxiliary buffer.
+ */
+static jlong android_hardware_HardwareBuffer_getAuxiliaryBuffer(JNIEnv* env, jobject clazz,
+        jlong nativeObject, jint viewMask) {
+    GraphicBuffer* rawBuffer = GraphicBufferWrapper_to_GraphicBuffer(nativeObject);
+    const native_handle_t* handle = rawBuffer->getAuxiliaryHandle(viewMask);
+
+    sp<GraphicBuffer> buffer = new GraphicBuffer(handle, GraphicBuffer::TAKE_HANDLE,
+                                        rawBuffer->getWidth(),
+                                        rawBuffer->getHeight(),
+                                        rawBuffer->getPixelFormat(),
+                                        rawBuffer->getLayerCount(),
+                                        rawBuffer->getUsage(),
+                                        rawBuffer->getStride());
+    status_t error = buffer->initCheck();
+    if (error != OK) {
+        if (kDebugGraphicBuffer) {
+            ALOGW("getAuxiliaryHandle() failed in HardwareBuffer.getAuxiliaryBuffer()");
+        }
+        return NULL;
+    }
+
+    GraphicBufferWrapper* wrapper = new GraphicBufferWrapper(buffer);
+    return reinterpret_cast<jlong>(wrapper);
+}
+
 // ----------------------------------------------------------------------------
 // Public functions
 // ----------------------------------------------------------------------------
@@ -291,6 +334,11 @@ static const JNINativeMethod gMethods[] = {
     // --------------- @CriticalNative ----------------------
     { "nEstimateSize", "(J)J",  (void*) android_hardware_HardwareBuffer_estimateSize },
     { "nGetId", "(J)J",  (void*) android_hardware_HardwareBuffer_getId },
+
+    { "nGetAuxiliaryViewInfo", "(J)I",
+            (void*) android_hardware_HardwareBuffer_getAuxiliaryViewInfo },
+    { "nGetAuxiliaryBuffer",  "(JI)J",
+            (void*) android_hardware_HardwareBuffer_getAuxiliaryBuffer },
 };
 // clang-format on
 
