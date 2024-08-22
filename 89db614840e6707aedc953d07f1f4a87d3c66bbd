@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dde7db12_4dc69c4d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-08-22T00:34:07Z",
+      "side": 1,
+      "message": "Thanks, this looks correct.  I\u0027m curious why the Gatekeeper re-enrollment flow is being triggered on your device, though.  Gatekeeper only requests re-enrollment if the version of the password handle is less than 2 (https://cs.android.com/android/platform/superproject/main/+/cd55cbb7e4902c3de0dde4635253c01f50ee65af:system/gatekeeper/gatekeeper.cpp;l\u003d156).  But, Gatekeeper has created version 2 password handles since Android 6.0.  So I had suspected that this code path was actually unused.  Do you know why it\u0027s used on your device?",
+      "revId": "89db614840e6707aedc953d07f1f4a87d3c66bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
