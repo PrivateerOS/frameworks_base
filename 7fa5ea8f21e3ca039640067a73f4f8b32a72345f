@@ -67,6 +67,24 @@
       "message": "I don\u0027t understand why `if` is preferred over `switch` in this instance. Could you provide a comment above the code explaining the reasoning?",
       "revId": "7fa5ea8f21e3ca039640067a73f4f8b32a72345f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c47a71de_4387c90e",
+        "filename": "packages/EasterEgg/src/com/android/egg/paint/PaintActivity.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1127078
+      },
+      "writtenOn": "2024-08-23T08:50:42Z",
+      "side": 1,
+      "message": "Added comment, you can only have cases that are based on constants.\nIn the R id class, constants used to look like this\npublic static final int btnBrush \u003d 0x7f040001;\npublic static final int btnColor \u003d 0x7f040001;\nwe now pass a flag to aapt2 to instead generate\npublic static int btnColor \u003d 0x7f040001;\n\nThis means that javac can no longer assume that the value is constant (and it will not inline it).",
+      "parentUuid": "55b535f1_8e7a54fd",
+      "revId": "7fa5ea8f21e3ca039640067a73f4f8b32a72345f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
