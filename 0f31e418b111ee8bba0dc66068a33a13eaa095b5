@@ -46,6 +46,30 @@
       },
       "revId": "0f31e418b111ee8bba0dc66068a33a13eaa095b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68b3e152_4675d8c9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2024-08-23T23:35:52Z",
+      "side": 1,
+      "message": "If there are some continuous and critical tasks that need to be performed, then is there a reason why these tasks can\u0027t be delegated to the main process? Having multiple processes allows OS to manage their importance individually and freeze/kill individual processes as needed depending on their importance. Given that persistent processes are given the highest rank in terms of importance and are never frozen or terminated (if they are killed, they will be restarted), I don\u0027t see the benefit of allowing multiple persistent processes. In the case you mentioned, if it is critical for that service to be running, then the main process should monitor that and restart or bound to that service as needed.",
+      "parentUuid": "4618199e_14e9b1ed",
+      "range": {
+        "startLine": 10,
+        "startChar": 9,
+        "endLine": 12,
+        "endChar": 11
+      },
+      "revId": "0f31e418b111ee8bba0dc66068a33a13eaa095b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
