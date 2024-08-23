@@ -50,6 +50,23 @@
       "message": "ping",
       "revId": "7fa5ea8f21e3ca039640067a73f4f8b32a72345f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55b535f1_8e7a54fd",
+        "filename": "packages/EasterEgg/src/com/android/egg/paint/PaintActivity.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 2016711
+      },
+      "writtenOn": "2024-08-23T08:17:40Z",
+      "side": 1,
+      "message": "I don\u0027t understand why `if` is preferred over `switch` in this instance. Could you provide a comment above the code explaining the reasoning?",
+      "revId": "7fa5ea8f21e3ca039640067a73f4f8b32a72345f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
