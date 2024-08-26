@@ -70,6 +70,30 @@
       },
       "revId": "0f31e418b111ee8bba0dc66068a33a13eaa095b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d157c47b_1cc64f41",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1464496
+      },
+      "writtenOn": "2024-08-26T07:30:23Z",
+      "side": 1,
+      "message": "\u003e If there are some continuous and critical tasks that need to be performed, then is there a reason why these tasks can\u0027t be delegated to the main process?\n\nIn our case, we have a separate process that allows us to isolate a critical amount of code in order to recover the system in case the main process fails. At the moment, it is only possible to isolate this code by creating a separate persistent application. However, in our situation, a lot of the logic is implemented in a native C++ library that is bundled within the APK. Therefore, what we need to do is split the native library into two: one with common code bundled with the first persistent app, and one with critical code bundled with a second app.\n\n\u003e In the case you mentioned, if it is critical for that service to be running, then the main process should monitor that and restart or bound to that service as needed.\n\nThe described issue may occur if the application code calls `bindService` with the `Context.BIND_AUTO_CREATE` flag. Is it expected that Android may not start the service without a any `ServiceConnection` callback being called and the `bindService` method returning true?",
+      "parentUuid": "68b3e152_4675d8c9",
+      "range": {
+        "startLine": 10,
+        "startChar": 9,
+        "endLine": 12,
+        "endChar": 11
+      },
+      "revId": "0f31e418b111ee8bba0dc66068a33a13eaa095b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
