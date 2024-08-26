@@ -102,6 +102,23 @@
       "message": "@brup@google.com Can you please review the change?",
       "revId": "75bda69b869f39f932c2279a041a8f5c598f38c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70019e7f_6eabe339",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2034140
+      },
+      "writtenOn": "2024-08-26T21:03:53Z",
+      "side": 1,
+      "message": "@rgl@google.com can we merge now?",
+      "revId": "75bda69b869f39f932c2279a041a8f5c598f38c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
