@@ -16,6 +16,24 @@
       "message": "Thanks, this looks correct.  I\u0027m curious why the Gatekeeper re-enrollment flow is being triggered on your device, though.  Gatekeeper only requests re-enrollment if the version of the password handle is less than 2 (https://cs.android.com/android/platform/superproject/main/+/cd55cbb7e4902c3de0dde4635253c01f50ee65af:system/gatekeeper/gatekeeper.cpp;l\u003d156).  But, Gatekeeper has created version 2 password handles since Android 6.0.  So I had suspected that this code path was actually unused.  Do you know why it\u0027s used on your device?",
       "revId": "89db614840e6707aedc953d07f1f4a87d3c66bbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f6289ec_6cf09529",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3577909
+      },
+      "writtenOn": "2024-08-26T06:45:14Z",
+      "side": 1,
+      "message": "Hi Eric, the re-enrollment flow is triggered because I am not using the Gatekeeper SW implementation but a vendor specific implementation of the HAL inside TEE. It implements this re-enroll feature based on the version of the password handle as well. This is how I could find this wrong behavior.",
+      "parentUuid": "dde7db12_4dc69c4d",
+      "revId": "89db614840e6707aedc953d07f1f4a87d3c66bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
