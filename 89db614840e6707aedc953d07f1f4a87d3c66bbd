@@ -34,6 +34,24 @@
       "parentUuid": "dde7db12_4dc69c4d",
       "revId": "89db614840e6707aedc953d07f1f4a87d3c66bbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2516dc50_852169fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-08-26T17:08:16Z",
+      "side": 1,
+      "message": "The code I linked to is the reference implementation which is intended to run in the TEE.  Yes, people can ignore it and write their own implementation, but that risks creating problems (like this one).\n\nAnyway it is a bit besides the point, as this might as well be fixed anyway.",
+      "parentUuid": "8f6289ec_6cf09529",
+      "revId": "89db614840e6707aedc953d07f1f4a87d3c66bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
