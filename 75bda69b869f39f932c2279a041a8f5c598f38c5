@@ -154,6 +154,23 @@
       "message": "@rgl@google.com Looks like some infra issue? Can you help with merging this to mainline again?",
       "revId": "75bda69b869f39f932c2279a041a8f5c598f38c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aeb6628a_f6b80f29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2034140
+      },
+      "writtenOn": "2024-08-27T21:19:06Z",
+      "side": 1,
+      "message": "@rgl@google.com Not much details available for cause of failure. Do I need to rebase the patch?",
+      "revId": "75bda69b869f39f932c2279a041a8f5c598f38c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
