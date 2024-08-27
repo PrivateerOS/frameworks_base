@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "ce57b6cf_88fcf3fe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1692997
+      },
+      "writtenOn": "2024-08-27T05:36:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5f4d9b1b_b7f912a6",
+      "range": {
+        "startLine": 10,
+        "startChar": 10,
+        "endLine": 10,
+        "endChar": 11
+      },
+      "revId": "a6577c53f840c9189032183e611b1a66ccd676c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "c859ef30_f9b86617",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -37,6 +61,24 @@
       "writtenOn": "2024-08-15T22:10:09Z",
       "side": 1,
       "message": "Please correct the strange lint-baseline changes. Also because this is an API change, this addition needs to be behind a flag that we need to add before this CL can be submitted",
+      "revId": "a6577c53f840c9189032183e611b1a66ccd676c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7fb5bfe_c5f43489",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1692997
+      },
+      "writtenOn": "2024-08-27T05:36:15Z",
+      "side": 1,
+      "message": "Hi Jean-Michel, \n\nI had a go at adding a @FlaggedApi directive to the new encoding type. Please advise if this is the correct way of adding a flag. \n\nI am not familiar with how to correct the lint-baseline issues unfortunately. Any suggestions would be appreciated.\n\nThanks, Michael",
+      "parentUuid": "c859ef30_f9b86617",
       "revId": "a6577c53f840c9189032183e611b1a66ccd676c9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -54,6 +96,30 @@
       "writtenOn": "2024-08-13T16:41:56Z",
       "side": 1,
       "message": "how did this get in?",
+      "range": {
+        "startLine": 248,
+        "startChar": 0,
+        "endLine": 249,
+        "endChar": 138
+      },
+      "revId": "a6577c53f840c9189032183e611b1a66ccd676c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3973ab88_19937ee0",
+        "filename": "core/api/lint-baseline.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1692997
+      },
+      "writtenOn": "2024-08-27T05:36:15Z",
+      "side": 1,
+      "message": "I didn\u0027t perform any additional steps except for the suggestions provided when compilation failed, after I added a new API entry to AudioFormat.",
+      "parentUuid": "63261a2a_12071a3f",
       "range": {
         "startLine": 248,
         "startChar": 0,
