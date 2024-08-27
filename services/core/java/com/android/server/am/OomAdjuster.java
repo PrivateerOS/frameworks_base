@@ -3530,18 +3530,22 @@ public class OomAdjuster {
         }
 
         if (changes != 0) {
-            if (DEBUG_PROCESS_OBSERVERS) Slog.i(TAG_PROCESS_OBSERVERS,
-                    "Changes in " + app + ": " + changes);
-            ActivityManagerService.ProcessChangeItem item =
-                    mProcessList.enqueueProcessChangeItemLocked(app.getPid(), app.info.uid);
-            item.changes |= changes;
-            item.foregroundActivities = state.hasRepForegroundActivities();
-            if (DEBUG_PROCESS_OBSERVERS) Slog.i(TAG_PROCESS_OBSERVERS,
-                    "Item " + Integer.toHexString(System.identityHashCode(item))
-                            + " " + app.toShortString() + ": changes=" + item.changes
-                            + " foreground=" + item.foregroundActivities
-                            + " type=" + state.getAdjType() + " source=" + state.getAdjSource()
-                            + " target=" + state.getAdjTarget());
+            final Object mProcessChangeLock = mProcessList.getProcessChangeLock();
+            synchronized (mProcessChangeLock) {
+                if (DEBUG_PROCESS_OBSERVERS) Slog.i(TAG_PROCESS_OBSERVERS,
+                        "Changes in " + app + ": " + changes);
+                ActivityManagerService.ProcessChangeItem item =
+                        mProcessList.enqueueProcessChangeItemLocked(app.getPid(),
+                        app.info.uid, changes,
+                        state.hasRepForegroundActivities(),
+                        0);
+                if (DEBUG_PROCESS_OBSERVERS) Slog.i(TAG_PROCESS_OBSERVERS,
+                        "Item " + Integer.toHexString(System.identityHashCode(item))
+                                + " " + app.toShortString() + ": changes=" + item.changes
+                                + " foreground=" + item.foregroundActivities
+                                + " type=" + state.getAdjType() + " source=" + state.getAdjSource()
+                                + " target=" + state.getAdjTarget());
+            }
         }
 
         if (state.isCached() && !state.shouldNotKillOnBgRestrictedAndIdle()) {
