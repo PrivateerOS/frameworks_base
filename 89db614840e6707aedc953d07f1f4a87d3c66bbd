@@ -70,6 +70,24 @@
       "parentUuid": "2516dc50_852169fc",
       "revId": "89db614840e6707aedc953d07f1f4a87d3c66bbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc3a0da9_630e9159",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-08-28T19:35:52Z",
+      "side": 1,
+      "message": "If a Gatekeeper implementation would like old password handles to be replaced with new ones in a certain case, then requesting re-enrollment in that case would achieve that.  As far as I know there is no reason to replace password handles just because the interface version increased.",
+      "parentUuid": "527c5d30_a90320e2",
+      "revId": "89db614840e6707aedc953d07f1f4a87d3c66bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
