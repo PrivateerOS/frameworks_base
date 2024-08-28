@@ -171,6 +171,23 @@
       "message": "@rgl@google.com Not much details available for cause of failure. Do I need to rebase the patch?",
       "revId": "75bda69b869f39f932c2279a041a8f5c598f38c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8429982_6a4e5b20",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1045544
+      },
+      "writtenOn": "2024-08-28T18:34:20Z",
+      "side": 1,
+      "message": "The build failure was an unrelated break on an internal target (some rustc linter error). Let\u0027s try again.",
+      "revId": "75bda69b869f39f932c2279a041a8f5c598f38c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
