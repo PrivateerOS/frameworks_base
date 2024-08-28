@@ -88,6 +88,23 @@
       "parentUuid": "527c5d30_a90320e2",
       "revId": "89db614840e6707aedc953d07f1f4a87d3c66bbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c09f167_a22ad06f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-08-28T19:36:52Z",
+      "side": 1,
+      "message": "Adding Gatekeeper owners swillden@ and subrahmanyaman@ for review",
+      "revId": "89db614840e6707aedc953d07f1f4a87d3c66bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
