@@ -52,6 +52,24 @@
       "parentUuid": "8f6289ec_6cf09529",
       "revId": "89db614840e6707aedc953d07f1f4a87d3c66bbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "527c5d30_a90320e2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3267523
+      },
+      "writtenOn": "2024-08-28T08:54:07Z",
+      "side": 1,
+      "message": "Hi Eric, I have a one question related this one.\nSeems that Romain\u0027s implementation is tracking vendor specific version information inside password handle and if the version is different, return RE-ENROLL.\n \nBut by seeing your comment, it looks like it is not recommended to return re-enroll like Romain \u0027s case.\n\nHowever, by seeing the aidl spec of gatekeeper(https://cs.android.com/android/platform/superproject/main/+/main:hardware/interfaces/gatekeeper/aidl/android/hardware/gatekeeper/IGatekeeper.aidl;l\u003d30)\n\nSpec only says, re-enroll is triggered due to a version change.\nFor me, this looks a bit ambiguous.\nVersion from here usually indicates android aidl/hidl version change, in case of platform upgrade?\n\nCould we get insight for this?",
+      "parentUuid": "2516dc50_852169fc",
+      "revId": "89db614840e6707aedc953d07f1f4a87d3c66bbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
