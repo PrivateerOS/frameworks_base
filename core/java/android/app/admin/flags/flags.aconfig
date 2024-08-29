@@ -72,6 +72,16 @@ flag {
 }
 
 flag {
+  name: "fix_race_condition_in_tie_profile_lock"
+  namespace: "enterprise"
+  description: "Fix race condition in tieProfileLockIfNecessary()"
+  bug: "355905501"
+  metadata {
+    purpose: PURPOSE_BUGFIX
+  }
+}
+
+flag {
   name: "coexistence_migration_for_non_emm_management_enabled"
   namespace: "enterprise"
   description: "Migrate existing APIs to be coexistable, and enable DMRH to call them to support non-EMM device management."
