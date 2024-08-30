@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "873fc4b9_d622ce93",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-08-30T19:22:41Z",
+      "side": 1,
+      "message": "we can\u0027t mix new and old libbinder. If there is a mismatch, it may result in UB. It\u0027s not enough to try, and accept it if it works.",
+      "range": {
+        "startLine": 12,
+        "startChar": 18,
+        "endLine": 14,
+        "endChar": 0
+      },
+      "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
