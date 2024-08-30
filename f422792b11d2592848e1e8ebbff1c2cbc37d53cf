@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f07aae37_cef2c4d4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2024-08-30T13:14:21Z",
+      "side": 1,
+      "message": "Before this, I\u0027d like to explore the alternative to fix `waitForService` to not retry on protocol format errors, cf. http://b/359225070#comment7. @smoreland@google.com?\n\nMaybe this is still motivated as an extra layer of fault tolerance - it depends on how certain we can be that `waitForService` won\u0027t ever hang in this (unsupported) situation.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 62
+      },
+      "revId": "f422792b11d2592848e1e8ebbff1c2cbc37d53cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c274df9_780a16e4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2024-08-30T13:14:21Z",
+      "side": 1,
+      "message": "Spello: \"uses\"",
+      "range": {
+        "startLine": 9,
+        "startChar": 17,
+        "endLine": 9,
+        "endChar": 20
+      },
+      "revId": "f422792b11d2592848e1e8ebbff1c2cbc37d53cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e83fee8_4ff1a396",
+        "filename": "core/java/android/os/ArtModuleServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2024-08-30T13:14:21Z",
+      "side": 1,
+      "message": "Would it be an option to simply move the ctl.start setting below inside the loop? Then it ought to be more robust in this regard and we\u0027ve got less to worry about.\n\n(Doing that would still warrant a comment to explain it, though.)",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 72,
+        "endChar": 63
+      },
+      "revId": "f422792b11d2592848e1e8ebbff1c2cbc37d53cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e23dff08_5a065efa",
+        "filename": "core/java/android/os/ArtModuleServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2024-08-30T13:14:21Z",
+      "side": 1,
+      "message": "Nit: Maybe do the sleep before `getService`? Since `SystemProperties.set` doesn\u0027t block it seems very unlikely that the first `getService` call ever succeeds.",
+      "range": {
+        "startLine": 79,
+        "startChar": 0,
+        "endLine": 82,
+        "endChar": 17
+      },
+      "revId": "f422792b11d2592848e1e8ebbff1c2cbc37d53cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
