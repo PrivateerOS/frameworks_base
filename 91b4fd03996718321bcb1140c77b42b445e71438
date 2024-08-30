@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16892e4d_9ae0ea20",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-08-30T22:12:27Z",
+      "side": 1,
+      "message": "Jiyong, could you look at this file as well? I\u0027ve reviewed it in http://ag/28804210.",
+      "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
