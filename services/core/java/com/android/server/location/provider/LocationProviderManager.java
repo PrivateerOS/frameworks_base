@@ -124,6 +124,7 @@ import com.android.server.location.listeners.ListenerMultiplexer;
 import com.android.server.location.listeners.RemovableListenerRegistration;
 import com.android.server.location.settings.LocationSettings;
 import com.android.server.location.settings.LocationUserSettings;
+import com.android.server.pm.UserManagerService;
 
 import java.io.FileDescriptor;
 import java.io.IOException;
@@ -2740,6 +2741,16 @@ public class LocationProviderManager extends
 
     @Nullable Location getPermittedLocation(@Nullable Location fineLocation,
             @PermissionLevel int permissionLevel) {
+        //if to disallow fine location
+        if (UserManagerService.getInstance().hasUserRestriction(UserManager.DISALLOW_FINE_LOCATION, UserHandle.getCallingUserId())) {
+            if (permissionLevel == PERMISSION_FINE || permissionLevel == PERMISSION_COARSE) {
+              return fineLocation != null ? mLocationFudger.createCoarse(fineLocation) : null;
+            }
+            else {
+              // shouldn't be possible to have a client added without location permissions
+              throw new AssertionError();
+            }
+        }
         switch (permissionLevel) {
             case PERMISSION_FINE:
                 return fineLocation;
@@ -2753,6 +2764,16 @@ public class LocationProviderManager extends
 
     @Nullable LocationResult getPermittedLocationResult(
             @Nullable LocationResult fineLocationResult, @PermissionLevel int permissionLevel) {
+        //if to disallow fine location
+        if (UserManagerService.getInstance().hasUserRestriction(UserManager.DISALLOW_FINE_LOCATION, UserHandle.getCallingUserId())) {
+            if (permissionLevel == PERMISSION_FINE || permissionLevel == PERMISSION_COARSE) {
+              return fineLocationResult != null ? mLocationFudger.createCoarse(fineLocationResult) : null;
+            }
+            else {
+              // shouldn't be possible to have a client added without location permissions
+              throw new AssertionError();
+            }
+        }
         switch (permissionLevel) {
             case PERMISSION_FINE:
                 return fineLocationResult;

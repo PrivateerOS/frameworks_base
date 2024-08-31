@@ -875,6 +875,25 @@ public class UserManager {
     public static final String DISALLOW_CONFIG_LOCATION = "no_config_location";
 
     /**
+     * Specifies if a user is disallowed from seeing fine/precise location option,
+     * and we'll always return coarse/approximate location result.
+     *
+     * <p>A device owner and a profile owner can set this restriction. When it is set by a device
+     * owner, a profile owner on the primary user or by a profile owner of an organization-owned
+     * managed profile on the parent profile, it disallows the primary user from turning fine location
+     * on or off.
+     *
+     * <p>The default value is <code>false</code>.
+     *
+     * <p>Key for user restrictions.
+     * <p>Type: Boolean
+     * @see DevicePolicyManager#addUserRestriction(ComponentName, String)
+     * @see DevicePolicyManager#clearUserRestriction(ComponentName, String)
+     * @see #getUserRestrictions()
+     */
+    public static final String DISALLOW_FINE_LOCATION = "no_fine_location";
+
+    /**
      * Specifies configuring date, time and timezone is disallowed via Settings.
      *
      * <p>A device owner and a profile owner can set this restriction, although the restriction has
