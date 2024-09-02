@@ -22,6 +22,30 @@
       },
       "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2386cf83_be21ee54",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2024-09-02T10:02:21Z",
+      "side": 1,
+      "message": "Sorry, I believe there\u0027s some miscommunication here. The problem of mixing the new and old libbinder has been solved (aosp/3204552, aosp/3224444), so as any other problems with using new libraries. There is no such problem anymore. However, as we are running the service in a chroot environment, there might be other problems that we cannot foresee. When an unforeseen problem occurs, we don\u0027t want it to block the OTA, as we recently learned that anything blocking an OTA is considered a disaster (users will have to take their phone to a store if they can\u0027t OTA). This CL is just a safety net, to bail out in such a case.",
+      "parentUuid": "873fc4b9_d622ce93",
+      "range": {
+        "startLine": 12,
+        "startChar": 18,
+        "endLine": 14,
+        "endChar": 0
+      },
+      "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
