@@ -16,6 +16,93 @@
       "message": "Jiyong, could you look at this file as well? I\u0027ve reviewed it in http://ag/28804210.",
       "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "165694db_38791e10",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-09-02T05:02:13Z",
+      "side": 1,
+      "message": "Do we have an agreement on the need for this?",
+      "parentUuid": "16892e4d_9ae0ea20",
+      "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4420221_3ed81c6f",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-09-02T05:02:13Z",
+      "side": 1,
+      "message": "This no longer is for death only.",
+      "range": {
+        "startLine": 59,
+        "startChar": 0,
+        "endLine": 60,
+        "endChar": 15
+      },
+      "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dcdb5a3e_95b82de8",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 623,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-09-02T05:02:13Z",
+      "side": 1,
+      "message": "I would start creating a new class without sharing the implementation with the death recipient. This may mean some duplication of code, but we could dedup in a follow-up change.",
+      "range": {
+        "startLine": 622,
+        "startChar": 0,
+        "endLine": 623,
+        "endChar": 32
+      },
+      "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5355ac5_007afb8a",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-09-02T05:02:13Z",
+      "side": 1,
+      "message": "For example, this comment may be applicable only for the death recipients.",
+      "range": {
+        "startLine": 699,
+        "startChar": 0,
+        "endLine": 705,
+        "endChar": 90
+      },
+      "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
