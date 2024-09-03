@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "92add6eb_b5cae4bc",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-03T23:48:21Z",
+      "side": 1,
+      "message": "well, I do wish ActivityManager could report the app activity lifecycle to more parts of framework, as freezing the whole app is intense, and there are many framework components that will be buggy here. However, I am enjoying my 3+ day battery life on Android ! :)",
+      "parentUuid": "2e70eea4_37ba20a5",
+      "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e4420221_3ed81c6f",
         "filename": "core/jni/android_util_Binder.cpp",
         "patchSetId": 4
