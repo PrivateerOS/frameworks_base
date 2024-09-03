@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf838138_627167ec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-09-03T17:52:28Z",
+      "side": 1,
+      "message": "Thank you for the review, Jiyong! Please see the replies inline.",
+      "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "16892e4d_9ae0ea20",
@@ -36,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e70eea4_37ba20a5",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-09-03T17:52:28Z",
+      "side": 1,
+      "message": "Yes, there\u0027s strong support for adding this new API. It will become increasingly important for binder callers to know the frozen state as more and more processes become eligible for frozen.\n\nI forwarded an email with more context to you.",
+      "parentUuid": "165694db_38791e10",
+      "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e4420221_3ed81c6f",
@@ -49,6 +84,30 @@
       "writtenOn": "2024-09-02T05:02:13Z",
       "side": 1,
       "message": "This no longer is for death only.",
+      "range": {
+        "startLine": 59,
+        "startChar": 0,
+        "endLine": 60,
+        "endChar": 15
+      },
+      "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a7fae75_6fe66fea",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-09-03T17:52:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e4420221_3ed81c6f",
       "range": {
         "startLine": 59,
         "startChar": 0,
@@ -84,6 +143,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1f454327_a345b5a4",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 623,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-09-03T17:52:28Z",
+      "side": 1,
+      "message": "The initial version (patchset 1) was as what you suggested but it was changed per request from Steven: \"this code and the classes below are copy/pasted. Could they be templated or similar instead to make the structure more clear/maintainable for instance? We want to keep them exactly in sync to make sure developers understand both equally and if they learn about one, it applies to the other.\"\n\nPlease let me know which one you and Steven would like me to go with.",
+      "parentUuid": "dcdb5a3e_95b82de8",
+      "range": {
+        "startLine": 622,
+        "startChar": 0,
+        "endLine": 623,
+        "endChar": 32
+      },
+      "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c5355ac5_007afb8a",
         "filename": "core/jni/android_util_Binder.cpp",
         "patchSetId": 4
@@ -95,6 +178,30 @@
       "writtenOn": "2024-09-02T05:02:13Z",
       "side": 1,
       "message": "For example, this comment may be applicable only for the death recipients.",
+      "range": {
+        "startLine": 699,
+        "startChar": 0,
+        "endLine": 705,
+        "endChar": 90
+      },
+      "revId": "91b4fd03996718321bcb1140c77b42b445e71438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30950d96_09dcf695",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-09-03T17:52:28Z",
+      "side": 1,
+      "message": "Made the comment more general.",
+      "parentUuid": "c5355ac5_007afb8a",
       "range": {
         "startLine": 699,
         "startChar": 0,
