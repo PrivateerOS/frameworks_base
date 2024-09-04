@@ -111,6 +111,24 @@
       "message": "What about throwing an exception if this times out, to make it more clear? As it is, I gather the null return value would cause an exception [here](https://cs.android.com/android/platform/superproject/main/+/main:art/libartservice/service/java/com/android/server/art/prereboot/PreRebootGlobalInjector.java;l\u003d84;drc\u003df61020a0e0d141433c160b20aa9406a150b1d53e) instead.",
       "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62fb7b07_edc3c0b7",
+        "filename": "core/java/android/os/ArtModuleServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2024-09-04T10:37:44Z",
+      "side": 1,
+      "message": "The 5s timeout is a few order of magnitude longer than how long it should take for artd to start, so we likely hit it when artd encounters a fatal error, rather than just being slow. Therefore, returning null seems to be the right behavior, as documented in the javadoc:\n\n```\n@return {@code null} only if there are permission problems or fatal errors.\n```",
+      "parentUuid": "343bad08_76a47d2e",
+      "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
