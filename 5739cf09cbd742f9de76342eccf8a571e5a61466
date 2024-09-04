@@ -147,6 +147,24 @@
       "parentUuid": "62fb7b07_edc3c0b7",
       "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e76a532d_9dbcf5cb",
+        "filename": "core/java/android/os/ArtModuleServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2024-09-04T10:48:58Z",
+      "side": 1,
+      "message": "To be clear, I can agree it\u0027s within the remit of the original catch too, but I thought this timeout code path could be worth highlighting. It\u0027s still possible to deduce, though.",
+      "parentUuid": "4d5bba5b_88008303",
+      "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
