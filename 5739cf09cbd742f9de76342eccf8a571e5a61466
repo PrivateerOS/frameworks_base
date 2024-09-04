@@ -165,6 +165,24 @@
       "parentUuid": "4d5bba5b_88008303",
       "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e570491b_584a35e1",
+        "filename": "core/java/android/os/ArtModuleServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2024-09-04T10:49:03Z",
+      "side": 1,
+      "message": "I mean the timeout is very likely due to a fatal error and should be treated in the same way as other fatal errors, which is to return null.\n\nW.r.t. debuggability, current logging is sufficient to reveal what happened. (We\u0027ll likely see artd repeatedly started and crashing until the 5s timeout expires.)",
+      "parentUuid": "4d5bba5b_88008303",
+      "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
