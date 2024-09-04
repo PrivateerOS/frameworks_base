@@ -70,6 +70,30 @@
       },
       "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7939623_9364d5cb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2024-09-04T09:21:38Z",
+      "side": 1,
+      "message": "Yes, we have [this page](https://pitot-autopush.corp.google.com/metric_detail/906?release\u003ddogfood-all\u0026comparison\u003dtarget\u0026device_view\u003dstandard_next\u0026duration\u003d56\u0026prerebootDexoptJobEndedStatus\u003d4) showing the overall failure rate and [this page](https://pitot.corp.google.com/clusters?release\u003ddogfood-group:Trunk%20Releases\u0026comparison\u003dflexible\u0026device_view\u003dstandard_next\u0026duration\u003d7\u0026errorComponent\u003d2\u0026errorSeverity\u003d2\u0026clusters.search\u003dPreRebootDriver.runFromChroot\u0026compare_to\u003dChgKB3JlbGVhc2USDQoLZG9nZm9vZC1hbGwKEAoIZHVyYXRpb24SBAoCNTYKHAoLZGV2aWNlX3ZpZXcSDQoLQUxMX0RFVklDRVM.:ChAKCGR1cmF0aW9uEgQKAjU2ChgKB3JlbGVhc2USDQoLZG9nZm9vZC1hbGwKHAoLZGV2aWNlX3ZpZXcSDQoLQUxMX0RFVklDRVM.) showing the stack trace if there is any failure caused by a fatal error such as the artd_pre_reboot handle being null.",
+      "parentUuid": "e29193f7_8f488e9e",
+      "range": {
+        "startLine": 12,
+        "startChar": 18,
+        "endLine": 14,
+        "endChar": 0
+      },
+      "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
