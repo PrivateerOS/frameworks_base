@@ -129,6 +129,24 @@
       "parentUuid": "343bad08_76a47d2e",
       "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d5bba5b_88008303",
+        "filename": "core/java/android/os/ArtModuleServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2024-09-04T10:43:21Z",
+      "side": 1,
+      "message": "I was talking about throwing at timeout. It\u0027s afterall a new condition that the original waitForService doesn\u0027t have.",
+      "parentUuid": "62fb7b07_edc3c0b7",
+      "revId": "5739cf09cbd742f9de76342eccf8a571e5a61466",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
