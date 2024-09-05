@@ -22,6 +22,30 @@
       },
       "revId": "e84194999f39f075838840c1946427af52577b61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e6fb3f8_35c867d4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1951823
+      },
+      "writtenOn": "2024-09-05T19:14:09Z",
+      "side": 1,
+      "message": "Good idea, done! I\u0027ve added it to the file as well for good measure.",
+      "parentUuid": "9a6f8ebd_5196d2d8",
+      "range": {
+        "startLine": 14,
+        "startChar": 6,
+        "endLine": 14,
+        "endChar": 10
+      },
+      "revId": "e84194999f39f075838840c1946427af52577b61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
