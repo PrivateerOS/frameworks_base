@@ -1,0 +1,65 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "48281b3c_750025a3",
+        "filename": "apct-tests/perftests/core/src/android/art/ArrayListStress.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1889741
+      },
+      "writtenOn": "2024-09-06T15:36:47Z",
+      "side": 1,
+      "message": "Almaz mentioned these should be androidx i.e.\n```\nimport androidx.benchmark.BenchmarkState;\nimport androidx.benchmark.junit4.BenchmarkRule;\n```\nand do other changes like aosp/3232320 did",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 50
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "d0e9b0f5_768ebe4e",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "apct-tests/perftests/core/src/android/art/ArrayListStress.java",
+              "range": {
+                "startLine": 19,
+                "startChar": 0,
+                "endLine": 22,
+                "endChar": 0
+              },
+              "replacement": "import androidx.benchmark.BenchmarkState;\nimport androidx.benchmark.junit4.BenchmarkRule;\n"
+            },
+            {
+              "path": "apct-tests/perftests/core/src/android/art/ArrayListStress.java",
+              "range": {
+                "startLine": 37,
+                "startChar": 0,
+                "endLine": 38,
+                "endChar": 0
+              },
+              "replacement": "    @Rule public BenchmarkRule mBenchmarkRule \u003d new BenchmarkRule();\n"
+            },
+            {
+              "path": "apct-tests/perftests/core/src/android/art/ArrayListStress.java",
+              "range": {
+                "startLine": 43,
+                "startChar": 0,
+                "endLine": 44,
+                "endChar": 0
+              },
+              "replacement": "        BenchmarkState state \u003d mBenchmarkRule.getState();\n"
+            }
+          ]
+        }
+      ],
+      "revId": "89d56a1891c734832d0814380d7b8115e2844616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
