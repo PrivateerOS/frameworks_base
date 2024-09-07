@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "90393df9_bc1f45d4",
+        "filename": "services/core/java/com/android/server/biometrics/AuthService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 870,
+      "author": {
+        "id": 1997570
+      },
+      "writtenOn": "2024-09-07T16:44:14Z",
+      "side": 1,
+      "message": "FaceSensorConfigurations function need \"final\", so make a tempResetLockoutRequiresChallenge then passing the value to it",
+      "revId": "f19b45e12f397576d961f03bf0de013e5127ce1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
