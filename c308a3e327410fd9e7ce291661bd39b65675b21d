@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c68e4f79_9448b8cb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3623765
+      },
+      "writtenOn": "2024-09-09T03:08:44Z",
+      "side": 1,
+      "message": "Sorry I chose the RELEASE branch for previous commit. Now let\u0027s make it on MASTER!",
+      "revId": "c308a3e327410fd9e7ce291661bd39b65675b21d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
