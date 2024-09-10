@@ -142,6 +142,30 @@
       },
       "revId": "0f31e418b111ee8bba0dc66068a33a13eaa095b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd471f26_06f6dcf2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1464496
+      },
+      "writtenOn": "2024-09-10T10:22:08Z",
+      "side": 1,
+      "message": "@varunshah@google.com gently reminder.",
+      "parentUuid": "1e83dc6e_077157bc",
+      "range": {
+        "startLine": 10,
+        "startChar": 9,
+        "endLine": 12,
+        "endChar": 11
+      },
+      "revId": "0f31e418b111ee8bba0dc66068a33a13eaa095b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
