@@ -34,6 +34,24 @@
       "parentUuid": "6bb2d57a_65bb2650",
       "revId": "b90b46a543cac12c0025dc5639ad52410fc51d6e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "76bd7254_c92bfc7c",
+        "filename": "services/core/java/com/android/server/power/ThermalManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1662,
+      "author": {
+        "id": 2034140
+      },
+      "writtenOn": "2024-09-12T16:55:03Z",
+      "side": 0,
+      "message": "Acknowledged",
+      "parentUuid": "5317a80f_0b849778",
+      "revId": "b90b46a543cac12c0025dc5639ad52410fc51d6e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
