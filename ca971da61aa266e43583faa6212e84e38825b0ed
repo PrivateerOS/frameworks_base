@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af39a804_4118282a",
+        "filename": "packages/SettingsLib/AvatarPicker/src/AvatarPhotoController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 2016516
+      },
+      "writtenOn": "2024-09-12T12:13:07Z",
+      "side": 1,
+      "message": "As mentioned in another change, use the try-with-resources (https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html)",
+      "revId": "ca971da61aa266e43583faa6212e84e38825b0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
