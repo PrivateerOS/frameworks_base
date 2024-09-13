@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "06a29a00_5b7d1a08",
+        "filename": "services/lint-baseline.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2024-09-13T17:26:19Z",
+      "side": 1,
+      "message": "I believe VisibleForTests is only a warning, not an error. Can we remove these from the baseline so they\u0027re still displayed to the user?\n\nSame with the SimpleDateFormat if it\u0027s also a warning.",
+      "revId": "5fab246b65cef46403a609096b142186f6fc5ef3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
