@@ -16,6 +16,24 @@
       "message": "Upstream from Meta! Thanks in advance for reviewing 😊",
       "revId": "1e21dbecb9ff080589ab87bba783789de81081ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d546cc5_3c7f6973",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1963537
+      },
+      "writtenOn": "2024-09-17T13:48:31Z",
+      "side": 1,
+      "message": "This change introduces a new public API. To better understand the requirement, Could you please provide more information on the following:\n\n* Purpose: What is the specific reason for adding this new API? What functionality does it enable?\n* Target Audience: Who are the intended users of this API and the associated restrictions if any?\n* Implementation: How will these restrictions be enforced? Who will be applying these restrictions?\n* Management: What is the process for applying and revoking these restrictions?",
+      "parentUuid": "ee0f6607_d0910267",
+      "revId": "1e21dbecb9ff080589ab87bba783789de81081ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
