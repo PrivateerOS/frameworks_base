@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3509ace_40ef0b03",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-09-17T21:54:36Z",
+      "side": 1,
+      "message": "@patb@google.com is this stupid? I guess this also makes it so you could call `hasSystemFeature(null, ...)` for the reqGlEsVersion, which is probably nonsensical. I could short-circuit that scenario to keep the current hasSystemFeature API semantics, but at that point maybe it\u0027s not worth this change... Thoughts?",
+      "revId": "3ebc9267785211a6b4775914d56a8fcec323b934",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
