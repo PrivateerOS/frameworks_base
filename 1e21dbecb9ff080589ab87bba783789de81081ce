@@ -34,6 +34,29 @@
       "parentUuid": "ee0f6607_d0910267",
       "revId": "1e21dbecb9ff080589ab87bba783789de81081ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a459b31_2c81c95b",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 894,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2024-09-17T18:32:37Z",
+      "side": 1,
+      "message": "At any rate, I think that the Location team may have their own ways of handling this sort of thing, rather than as a UserRestriction living in UserManager, so they should definitely be consulted.\n\n@sooniln@google.com",
+      "range": {
+        "startLine": 894,
+        "startChar": 31,
+        "endLine": 894,
+        "endChar": 53
+      },
+      "revId": "1e21dbecb9ff080589ab87bba783789de81081ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
