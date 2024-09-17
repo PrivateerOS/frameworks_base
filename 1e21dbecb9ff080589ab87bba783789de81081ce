@@ -38,6 +38,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bf06754c_90be22ab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146013
+      },
+      "writtenOn": "2024-09-17T18:37:24Z",
+      "side": 1,
+      "message": "I recall some discussions about restricted users, but that was a long time ago and I\u0027ve likely forgotten most of it. Can you link me to docs about restricted users and why we are doing this? Has this change been reviewed and approved by Location PWG?",
+      "revId": "1e21dbecb9ff080589ab87bba783789de81081ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9a459b31_2c81c95b",
         "filename": "core/java/android/os/UserManager.java",
         "patchSetId": 2
