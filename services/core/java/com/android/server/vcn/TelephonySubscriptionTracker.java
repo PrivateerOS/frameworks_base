@@ -19,6 +19,7 @@ package com.android.server.vcn;
 import static android.telephony.SubscriptionManager.INVALID_SIM_SLOT_INDEX;
 import static android.telephony.SubscriptionManager.INVALID_SUBSCRIPTION_ID;
 import static android.telephony.TelephonyManager.ACTION_MULTI_SIM_CONFIG_CHANGED;
+import static android.telephony.TelephonyManager.CARRIER_PRIVILEGE_STATUS_HAS_ACCESS;
 
 import android.annotation.NonNull;
 import android.annotation.Nullable;
@@ -232,6 +233,9 @@ public class TelephonySubscriptionTracker extends BroadcastReceiver {
             return; // Telephony crashed; no way to verify subscriptions.
         }
 
+        final List<String> allPrivilegedPackages =
+                mTelephonyManager.getCarrierPrivilegedPackagesForAllActiveSubscriptions();
+
         // If allSubs is empty, no subscriptions exist. Cache will be cleared by virtue of no active
         // subscriptions
         for (SubscriptionInfo subInfo : allSubs) {
@@ -257,7 +261,14 @@ public class TelephonySubscriptionTracker extends BroadcastReceiver {
                 final ParcelUuid subGroup = subInfo.getGroupUuid();
                 final Set<String> pkgs =
                         privilegedPackages.getOrDefault(subGroup, new ArraySet<>());
-                pkgs.addAll(subIdSpecificTelephonyManager.getPackagesWithCarrierPrivileges());
+
+                // TODO: b/367831385: Expose and use getPackagesWithCarrierPrivileges
+                for (String p : allPrivilegedPackages) {
+                    if (CARRIER_PRIVILEGE_STATUS_HAS_ACCESS
+                            == subIdSpecificTelephonyManager.checkCarrierPrivilegesForPackage(p)) {
+                        pkgs.add(p);
+                    }
+                }
 
                 privilegedPackages.put(subGroup, pkgs);
             }

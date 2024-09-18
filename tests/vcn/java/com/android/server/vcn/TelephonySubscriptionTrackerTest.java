@@ -23,6 +23,7 @@ import static android.telephony.SubscriptionManager.INVALID_SIM_SLOT_INDEX;
 import static android.telephony.SubscriptionManager.INVALID_SUBSCRIPTION_ID;
 import static android.telephony.TelephonyCallback.ActiveDataSubscriptionIdListener;
 import static android.telephony.TelephonyManager.ACTION_MULTI_SIM_CONFIG_CHANGED;
+import static android.telephony.TelephonyManager.CARRIER_PRIVILEGE_STATUS_HAS_ACCESS;
 
 import static com.android.server.vcn.TelephonySubscriptionTracker.TelephonySubscriptionSnapshot;
 import static com.android.server.vcn.TelephonySubscriptionTracker.TelephonySubscriptionTrackerCallback;
@@ -294,7 +295,15 @@ public class TelephonySubscriptionTrackerTest {
     }
 
     private void setPrivilegedPackagesForMock(@NonNull List<String> privilegedPackages) {
-        doReturn(privilegedPackages).when(mTelephonyManager).getPackagesWithCarrierPrivileges();
+        doReturn(privilegedPackages)
+                .when(mTelephonyManager)
+                .getCarrierPrivilegedPackagesForAllActiveSubscriptions();
+
+        for (String p : privilegedPackages) {
+            doReturn(CARRIER_PRIVILEGE_STATUS_HAS_ACCESS)
+                    .when(mTelephonyManager)
+                    .checkCarrierPrivilegesForPackage(p);
+        }
     }
 
     @Test
