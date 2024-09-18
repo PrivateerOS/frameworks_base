@@ -16232,7 +16232,12 @@ package android.graphics {
     field public static final int UNKNOWN = 0; // 0x0
     field public static final int Y8 = 538982489; // 0x20203859
     field public static final int YCBCR_P010 = 54; // 0x36
+<<<<<<< PATCH SET (4e7aea Add support for P210 format)
+    field public static final int YCBCR_P210 = 60; // 0x3c
+||||||| BASE
+=======
     field @FlaggedApi("android.media.codec.p210_format_support") public static final int YCBCR_P210 = 60; // 0x3c
+>>>>>>> BASE      (403de7 Merge "Create empty VCN libraries" into main)
     field public static final int YUV_420_888 = 35; // 0x23
     field public static final int YUV_422_888 = 39; // 0x27
     field public static final int YUV_444_888 = 40; // 0x28
@@ -18581,7 +18586,12 @@ package android.hardware {
     field public static final long USAGE_VIDEO_ENCODE = 65536L; // 0x10000L
     field public static final int YCBCR_420_888 = 35; // 0x23
     field public static final int YCBCR_P010 = 54; // 0x36
+<<<<<<< PATCH SET (4e7aea Add support for P210 format)
+    field public static final int YCBCR_P210 = 60; // 0x3c
+||||||| BASE
+=======
     field @FlaggedApi("android.media.codec.p210_format_support") public static final int YCBCR_P210 = 60; // 0x3c
+>>>>>>> BASE      (403de7 Merge "Create empty VCN libraries" into main)
   }
 
   @FlaggedApi("android.hardware.flags.overlayproperties_class_api") public final class OverlayProperties implements android.os.Parcelable {
