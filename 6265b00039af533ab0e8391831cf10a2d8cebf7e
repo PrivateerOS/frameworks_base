@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ffdab4b_251f8f28",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1965996
+      },
+      "writtenOn": "2024-09-20T15:26:03Z",
+      "side": 1,
+      "message": "Hi Nicolas, this is a cherry-pick from the internal main to keep the AOSP in sync",
+      "revId": "6265b00039af533ab0e8391831cf10a2d8cebf7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
