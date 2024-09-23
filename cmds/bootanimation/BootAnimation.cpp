@@ -1755,19 +1755,12 @@ bool BootAnimation::playAnimation(const Animation& animation) {
                 break; // exit the infinite non-fading part when it has been played at least once
             }
         }
-    }
-
-    // Free textures created for looping parts now that the animation is done.
-    for (const Animation::Part& part : animation.parts) {
-        if (part.count != 1) {
-            const size_t fcount = part.frames.size();
-            for (size_t j = 0; j < fcount; j++) {
-                const Animation::Frame& frame(part.frames[j]);
-                glDeleteTextures(1, &frame.tid);
-            }
+        // The textures used for this part will be freed once it is complete.
+        for (size_t j = 0; j < fcount; j++) {
+            const Animation::Frame& frame(part.frames[j]);
+            glDeleteTextures(1, &frame.tid);
         }
     }
-
     ALOGD("%sAnimationShownTiming End time: %" PRId64 "ms", mShuttingDown ? "Shutdown" : "Boot",
             elapsedRealtime());
 
