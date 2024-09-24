@@ -152,6 +152,30 @@
       },
       "revId": "a6577c53f840c9189032183e611b1a66ccd676c9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1234b08b_e21a95fb",
+        "filename": "core/api/lint-baseline.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2024-09-24T16:27:53Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "9a0e54be_7b141e74",
+      "range": {
+        "startLine": 248,
+        "startChar": 0,
+        "endLine": 249,
+        "endChar": 138
+      },
+      "revId": "a6577c53f840c9189032183e611b1a66ccd676c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
