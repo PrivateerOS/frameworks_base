@@ -128,6 +128,30 @@
       },
       "revId": "a6577c53f840c9189032183e611b1a66ccd676c9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a0e54be_7b141e74",
+        "filename": "core/api/lint-baseline.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1692997
+      },
+      "writtenOn": "2024-09-24T04:30:36Z",
+      "side": 1,
+      "message": "This change has been reverted in patchset 5.",
+      "parentUuid": "3973ab88_19937ee0",
+      "range": {
+        "startLine": 248,
+        "startChar": 0,
+        "endLine": 249,
+        "endChar": 138
+      },
+      "revId": "a6577c53f840c9189032183e611b1a66ccd676c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
