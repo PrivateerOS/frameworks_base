@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3d331a8e_37773da2",
+        "filename": "AconfigFlags.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 1692997
+      },
+      "writtenOn": "2024-09-25T21:35:02Z",
+      "side": 1,
+      "message": "I\u0027ve removed the flag from here and added it to that .aconfig file under CL https://android-review.googlesource.com/c/platform/frameworks/av/+/3206291",
+      "parentUuid": "6edd6cad_e303563c",
+      "range": {
+        "startLine": 629,
+        "startChar": 0,
+        "endLine": 640,
+        "endChar": 25
+      },
+      "revId": "97528833e8ee3d418851c7f6834b3d1e04cb0d83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cd9e9ca3_1d645500",
         "filename": "media/java/android/media/flags/dolby_ac4_level4.aconfig",
         "patchSetId": 5
@@ -37,6 +61,30 @@
       "writtenOn": "2024-09-25T00:10:22Z",
       "side": 1,
       "message": "nit: this belongs in audio_framework.aconfig",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 19
+      },
+      "revId": "97528833e8ee3d418851c7f6834b3d1e04cb0d83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db9d52f0_5d98604e",
+        "filename": "media/java/android/media/flags/dolby_ac4_level4.aconfig",
+        "patchSetId": 5
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1692997
+      },
+      "writtenOn": "2024-09-25T21:35:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd9e9ca3_1d645500",
       "range": {
         "startLine": 1,
         "startChar": 0,
