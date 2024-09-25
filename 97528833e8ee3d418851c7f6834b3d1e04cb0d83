@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6edd6cad_e303563c",
+        "filename": "AconfigFlags.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2024-09-25T00:10:22Z",
+      "side": 1,
+      "message": "nit: please don\u0027t change this file. Declare them here.\n\nhttps://cs.android.com/android/platform/superproject/main/+/main:frameworks/av/media/audio/aconfig/audio_framework.aconfig?q\u003daudio_framework.aconfig%20%20",
+      "range": {
+        "startLine": 629,
+        "startChar": 0,
+        "endLine": 640,
+        "endChar": 25
+      },
+      "revId": "97528833e8ee3d418851c7f6834b3d1e04cb0d83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd9e9ca3_1d645500",
+        "filename": "media/java/android/media/flags/dolby_ac4_level4.aconfig",
+        "patchSetId": 5
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2024-09-25T00:10:22Z",
+      "side": 1,
+      "message": "nit: this belongs in audio_framework.aconfig",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 19
+      },
+      "revId": "97528833e8ee3d418851c7f6834b3d1e04cb0d83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
