@@ -21,6 +21,7 @@ import static java.lang.annotation.RetentionPolicy.SOURCE;
 import android.annotation.CurrentTimeMillisLong;
 import android.annotation.IntDef;
 import android.annotation.NonNull;
+import android.content.res.Resources;
 import android.os.Build;
 import android.os.Environment;
 import android.os.SystemProperties;
@@ -38,6 +39,8 @@ import java.lang.annotation.Target;
 public final class SystemClockTime {
 
     private static final String TAG = "SystemClockTime";
+    private static final boolean USE_BUILD_TIME = Resources.getSystem().getBoolean(
+            com.android.internal.R.bool.config_useBuildTimeAsFallback);
 
     /**
      * A log that records the decisions / decision metadata that affected the device's system clock
@@ -90,8 +93,11 @@ public final class SystemClockTime {
      * device has a time that is better than a default like 1970-01-01.
      */
     public static void initializeIfRequired() {
-        // Use the most recent of Build.TIME, the root file system's timestamp, and the
-        // value of the ro.build.date.utc system property (which is in seconds).
+        if (!USE_BUILD_TIME) {
+            return;
+        }
+        // Use the most recent of Build.TIME, the root file system's timestamp, and the value of the
+        // ro.build.date.utc system property (which is in seconds).
         final long systemBuildTime = Long.max(
                 1000L * SystemProperties.getLong("ro.build.date.utc", -1L),
                 Long.max(Environment.getRootDirectory().lastModified(), Build.TIME));
