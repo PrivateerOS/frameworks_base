@@ -96,6 +96,7 @@ import android.content.IntentFilter;
 import android.content.pm.PackageManager;
 import android.content.pm.PackageManagerInternal;
 import android.content.pm.UserPackage;
+import android.content.res.Resources;
 import android.net.Uri;
 import android.os.BatteryManager;
 import android.os.BatteryStatsInternal;
@@ -228,6 +229,14 @@ public class AlarmManagerService extends SystemService {
     static final int NEVER_INDEX = 4;
 
     private static final long TEMPORARY_QUOTA_DURATION = INTERVAL_DAY;
+
+    // System properties read on some device configurations to initialize time properly and
+    // perform DST transitions at the bootloader level.
+    private static final String TIMEOFFSET_PROPERTY = "persist.sys.time.offset";
+    private static final String DST_TRANSITION_PROPERTY = "persist.sys.time.dst_transition";
+    private static final String DST_OFFSET_PROPERTY = "persist.sys.time.dst_offset";
+    private static final boolean USE_BUILD_TIME = Resources.getSystem().getBoolean(
+            com.android.internal.R.bool.config_useBuildTimeAsFallback);
 
     private final Intent mBackgroundIntent
             = new Intent().addFlags(Intent.FLAG_FROM_BACKGROUND);
@@ -1847,8 +1856,10 @@ public class AlarmManagerService extends SystemService {
 
             mNextWakeup = mNextNonWakeup = 0;
 
-            // Ensure that we're booting with a halfway sensible current time.
-            mInjector.initializeTimeIfRequired();
+            if (USE_BUILD_TIME) {
+                // Ensure that we're booting with a halfway sensible current time.
+                mInjector.initializeTimeIfRequired();
+            }
 
             mPackageManagerInternal = LocalServices.getService(PackageManagerInternal.class);
             // Determine SysUI's uid
