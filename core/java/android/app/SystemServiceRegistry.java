@@ -227,6 +227,7 @@ import android.security.FileIntegrityManager;
 import android.security.IFileIntegrityService;
 import android.security.attestationverification.AttestationVerificationManager;
 import android.security.attestationverification.IAttestationVerificationManagerService;
+import android.security.keystore.KeyStoreManager;
 import android.service.oemlock.IOemLockService;
 import android.service.oemlock.OemLockManager;
 import android.service.persistentdata.IPersistentDataBlockService;
@@ -1678,6 +1679,17 @@ public final class SystemServiceRegistry {
                                     "ContactKeysManager is not supported");
                         }
                         return new E2eeContactKeysManager(ctx);
+                    }});
+
+        registerService(Context.KEYSTORE_SERVICE, KeyStoreManager.class,
+                new CachedServiceFetcher<KeyStoreManager>() {
+                    @Override
+                    public KeyStoreManager createService(ContextImpl ctx)
+                            throws ServiceNotFoundException {
+                        if (!android.security.Flags.keystoreGrantApi()) {
+                            throw new ServiceNotFoundException("KeyStoreManager is not supported");
+                        }
+                        return KeyStoreManager.getInstance();
                     }});
 
         // DO NOT do a flag check like this unless the flag is read-only.
