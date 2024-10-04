@@ -28,5 +28,12 @@
         <option name="package" value="com.android.frameworks.displayservicetests" />
         <option name="runner" value="androidx.test.runner.AndroidJUnitRunner" />
         <option name="hidden-api-checks" value="false" />
+        <option name="shell-timeout" value="300000" />
+        <option name="test-timeout" value="300000" />
+        <option name="exclude-annotation" value="org.junit.Ignore" />
+        <option name="exclude-annotation" value="androidx.test.filters.FlakyTest" />
+        <option name="exclude-annotation" value="android.platform.test.annotations.FlakyTest" />
+        <option name="instrumentation-arg" key="faas:enabled" value="true" />
+        <option name="disable-duplicate-test-check" value="true" />
     </test>
 </configuration>
