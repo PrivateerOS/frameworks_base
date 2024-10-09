@@ -32,6 +32,7 @@ import com.android.server.locksettings.recoverablekeystore.serialization.KeyChai
 
 import java.io.File;
 import java.io.FileInputStream;
+import java.io.FileNotFoundException;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.security.cert.CertificateEncodingException;
@@ -107,6 +108,8 @@ public class RecoverySnapshotStorage {
         File snapshotFile = getSnapshotFile(uid);
         try (FileInputStream fileInputStream = new FileInputStream(snapshotFile)) {
             return KeyChainSnapshotDeserializer.deserialize(fileInputStream);
+        } catch (FileNotFoundException e) {
+            return null;
         } catch (IOException | KeyChainSnapshotParserException e) {
             // If we fail to read the latest snapshot, we should delete it in case it is in some way
             // corrupted. We can regenerate snapshots anyway.
