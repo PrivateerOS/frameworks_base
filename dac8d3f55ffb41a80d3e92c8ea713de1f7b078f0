@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aec01eb5_601a1418",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-10-10T22:01:47Z",
+      "side": 1,
+      "message": "The code review is done in ag/29710961. This is a clean cherry pick except one merge conflict that in AOSP ConnectivityRepositoryImplTest does not import android.net.VpnTransportInfo",
+      "revId": "dac8d3f55ffb41a80d3e92c8ea713de1f7b078f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
