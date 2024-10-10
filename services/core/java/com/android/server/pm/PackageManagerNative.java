@@ -24,6 +24,9 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.IPackageManagerNative;
 import android.content.pm.IStagedApexObserver;
 import android.content.pm.PackageInfo;
+import android.content.pm.PackageInfoNative;
+import android.content.pm.Signature;
+import android.content.pm.SignatureNative;
 import android.content.pm.StagedApexInfo;
 import android.os.Binder;
 import android.os.RemoteException;
@@ -65,6 +68,33 @@ final class PackageManagerNative extends IPackageManagerNative.Stub {
             Slog.e(TAG, "throwing exception", t);
             throw t;
         }
+    }
+
+    @Override
+    public PackageInfoNative getPackageInfo(String packageName, int flags, int userId) {
+        PackageInfo pInfo = mPm.snapshotComputer().getPackageInfo(packageName, flags, userId);
+        if (pInfo == null)  {
+            return null;
+        }
+
+        PackageInfoNative result = new PackageInfoNative();
+        if (pInfo.signingInfo == null) {
+            return result;
+        }
+
+        Signature[] signatures = pInfo.signingInfo.hasMultipleSigners()
+                ? pInfo.signingInfo.getApkContentsSigners()
+                : pInfo.signingInfo.getSigningCertificateHistory();
+
+        result.signingInfo.apkContentSigners =
+                Arrays.stream(signatures).map(signature -> {
+                    SignatureNative sig = new SignatureNative();
+                    sig.signature = signature.toByteArray();
+                    return sig;
+                }).toArray(
+                        SignatureNative[]::new);
+
+        return result;
     }
 
     @Override
