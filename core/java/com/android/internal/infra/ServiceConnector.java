@@ -637,11 +637,13 @@ public interface ServiceConnector<I extends IInterface> {
                 logTrace();
             }
             mBinding = true;
-            I service = mService;
-            if (service != null) {
-                dispatchOnServiceConnectionStatusChanged(service, false);
-                mService = null;
-            }
+            mHandler.post(() -> {
+                I service = mService;
+                if (service != null) {
+                    dispatchOnServiceConnectionStatusChanged(service, false);
+                    mService = null;
+                }
+            });
         }
 
         @Override
