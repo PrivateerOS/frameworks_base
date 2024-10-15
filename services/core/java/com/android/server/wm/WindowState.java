@@ -3258,6 +3258,10 @@ class WindowState extends WindowContainer<WindowState> implements WindowManagerP
                 android.os.Process.killProcess(mSession.mPid);
             }
         }
+        if (!clientVisible && mActivityRecord != null && mWinAnimator.mDrawState == HAS_DRAWN) {
+            mWinAnimator.resetDrawState();
+            forceReportingResized();
+        }
     }
 
     void onStartFreezingScreen() {
