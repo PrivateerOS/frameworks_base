@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0b7197a_df7f176d",
+        "filename": "api/Android.bp",
+        "patchSetId": 13
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1962375
+      },
+      "writtenOn": "2024-10-16T16:57:44Z",
+      "side": 1,
+      "message": "Can you flag-guard this module using the select statement, as seen below? This change itself is a no-op, but I believe it\u0027s better to do it now than \"come back and flag-guard it once this is not a no-op anymore\"",
+      "revId": "70a651ea08016341f1224f4593c6c4dc8ca807c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
