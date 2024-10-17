@@ -34,6 +34,23 @@
       "parentUuid": "cdd0e7fd_0f4f95d8",
       "revId": "d5108f48477ddc8c2d37fa09831bc45645b81acb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0c48ddf_6305db1c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2024-10-17T17:33:00Z",
+      "side": 1,
+      "message": "Similar functionality has now been implemented in https://android-review.git.corp.google.com/c/platform/frameworks/base/+/3311238\n\nIs there any objection to abandoning this change?",
+      "revId": "d5108f48477ddc8c2d37fa09831bc45645b81acb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
