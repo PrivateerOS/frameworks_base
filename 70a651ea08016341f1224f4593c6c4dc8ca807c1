@@ -33,6 +33,24 @@
       "message": "Can you flag-guard this module using the select statement, as seen below? This change itself is a no-op, but I believe it\u0027s better to do it now than \"come back and flag-guard it once this is not a no-op anymore\"",
       "revId": "70a651ea08016341f1224f4593c6c4dc8ca807c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3fc8a338_6059542a",
+        "filename": "api/Android.bp",
+        "patchSetId": 13
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-10-17T01:00:09Z",
+      "side": 1,
+      "message": "Hi Jihoon,\nWe are moving existing platform code to an existing mainline module. As the first step, we move the code from framework-minus-apex.jar to a non-updatable framework-vcn.jar. This is pure refactoring and thus does not need to be flag gated.\n\nI\u0027m following go/mainline-onboarding-in-trunk-stable and here is a comment thread about flags in this case: https://docs.google.com/document/d/1T7WZevQ3ZT0IrUYtGG17A_5I5eVH4BkNkM-45tCoSvw/edit?disco\u003dAAABVt5_UXQ",
+      "parentUuid": "d0b7197a_df7f176d",
+      "revId": "70a651ea08016341f1224f4593c6c4dc8ca807c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
