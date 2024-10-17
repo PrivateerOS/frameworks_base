@@ -51,6 +51,24 @@
       "parentUuid": "d0b7197a_df7f176d",
       "revId": "70a651ea08016341f1224f4593c6c4dc8ca807c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0126802c_49a6b475",
+        "filename": "api/Android.bp",
+        "patchSetId": 13
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-10-17T13:45:38Z",
+      "side": 1,
+      "message": "So there could be multiple ways of doing this and I believe it\u0027s not possible to flag-guard everything.\n\nBelow for crashrecovery, I created 2 separate libraries (one still [pending to be merged](https://googleplex-android-review.git.corp.google.com/q/topic:%22platformcrashrecovery%22)) and other one for the apex (framework-crashrecovery).\n`framework-crashrecovery` is behind flag but `framework-platformcrashrecovery` is not, based on the recovery flag only one of them will be used.\n\nIf the API boundary is clean and the library does not access hidden api, we could simply create a sdk lib which is not behind any flag, and use a separate flag to control whether it is part of apex or platform, as mentioned in the doc.",
+      "parentUuid": "3fc8a338_6059542a",
+      "revId": "70a651ea08016341f1224f4593c6c4dc8ca807c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
