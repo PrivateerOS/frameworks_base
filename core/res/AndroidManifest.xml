@@ -2390,6 +2390,18 @@
         android:label="@string/permlab_bluetooth_advertise"
         android:protectionLevel="dangerous" />
 
+    <!-- @SystemApi
+         Required to be able to suspend and wakeup Bluetooth.
+         <p>Protection level: dangerous
+         @FlaggedApi("com.android.bluetooth.flags.bt_suspend_resume_apis")
+         @hide
+    -->
+    <permission android:name="android.permission.BLUETOOTH_POWER"
+        android:permissionGroup="android.permission-group.UNDEFINED"
+        android:description="@string/permdesc_bluetooth_power"
+        android:label="@string/permlab_bluetooth_power"
+        android:protectionLevel="dangerous" />
+
     <!-- Required to be able to range to devices using ultra-wideband.
          <p>Protection level: dangerous -->
     <permission android:name="android.permission.UWB_RANGING"
