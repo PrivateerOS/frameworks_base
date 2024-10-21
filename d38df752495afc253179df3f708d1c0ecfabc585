@@ -16,6 +16,52 @@
       "message": "@Lee, PTAL? (1/2)",
       "revId": "d38df752495afc253179df3f708d1c0ecfabc585",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9065c30a_3555cf54",
+        "filename": "core/tests/coretests/src/android/app/PropertyInvalidatedCacheTests.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1891746
+      },
+      "writtenOn": "2024-10-21T23:05:55Z",
+      "side": 1,
+      "message": "nit: remove these unused imports?",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 24,
+        "endChar": 53
+      },
+      "revId": "d38df752495afc253179df3f708d1c0ecfabc585",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b0f89227_ee8e8765",
+        "filename": "core/tests/coretests/src/android/os/IpcDataCacheTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1891746
+      },
+      "writtenOn": "2024-10-21T23:05:55Z",
+      "side": 1,
+      "message": "nit: ditto",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 53
+      },
+      "revId": "d38df752495afc253179df3f708d1c0ecfabc585",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
