@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3dc67464_67197445",
+        "filename": "packages/Vcn/framework-vcn/Android.bp",
+        "patchSetId": 19
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-10-23T20:22:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "02ea06b2_ab4db8a8",
+      "range": {
+        "startLine": 45,
+        "startChar": 21,
+        "endLine": 45,
+        "endChar": 24
+      },
+      "revId": "4ee99c9064f4689bb2648ca4d6d2fbbc127ef211",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "70a49ad2_285300e4",
@@ -37,6 +61,24 @@
       "writtenOn": "2024-10-23T02:06:59Z",
       "side": 1,
       "message": "It\u0027s not clear why this is necessary as opposed to private visibility in this file, or even not using a filegroup and just having \"src/**/*.java\" in \"service-vcn-defaults\". Is this really needed ? If yes a comment would help clarify.",
+      "revId": "4ee99c9064f4689bb2648ca4d6d2fbbc127ef211",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eea1418e_7005a911",
+        "filename": "packages/Vcn/service-vcn/Android.bp",
+        "patchSetId": 19
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-10-23T20:22:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "70a49ad2_285300e4",
       "revId": "4ee99c9064f4689bb2648ca4d6d2fbbc127ef211",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -58,6 +100,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e5b9c1c_5c7a3f36",
+        "filename": "packages/Vcn/service-vcn/Android.bp",
+        "patchSetId": 19
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-10-23T20:22:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09d3944b_7722ac04",
+      "revId": "4ee99c9064f4689bb2648ca4d6d2fbbc127ef211",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2730b47b_3fe4109b",
@@ -71,6 +131,24 @@
       "writtenOn": "2024-10-23T02:06:59Z",
       "side": 1,
       "message": "I think the intention is to move this to tethering ? A TODO comment would clarify the intended direction",
+      "revId": "4ee99c9064f4689bb2648ca4d6d2fbbc127ef211",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e55b6176_9fb5d60c",
+        "filename": "packages/Vcn/service-vcn/Android.bp",
+        "patchSetId": 19
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-10-23T20:22:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2730b47b_3fe4109b",
       "revId": "4ee99c9064f4689bb2648ca4d6d2fbbc127ef211",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
