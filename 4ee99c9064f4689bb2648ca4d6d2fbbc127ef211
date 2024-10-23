@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02ea06b2_ab4db8a8",
+        "filename": "packages/Vcn/framework-vcn/Android.bp",
+        "patchSetId": 19
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2024-10-23T02:06:59Z",
+      "side": 1,
+      "message": "framework-connectivity-b ? As suggested in aosp/3283064. I think (?) VCN happens to be the only one moving APIs in that release, but if there are several projects, we wouldn\u0027t want to separate one jar per effort (it is not good for performance)",
+      "range": {
+        "startLine": 45,
+        "startChar": 21,
+        "endLine": 45,
+        "endChar": 24
+      },
+      "revId": "4ee99c9064f4689bb2648ca4d6d2fbbc127ef211",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70a49ad2_285300e4",
+        "filename": "packages/Vcn/service-vcn/Android.bp",
+        "patchSetId": 19
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2024-10-23T02:06:59Z",
+      "side": 1,
+      "message": "It\u0027s not clear why this is necessary as opposed to private visibility in this file, or even not using a filegroup and just having \"src/**/*.java\" in \"service-vcn-defaults\". Is this really needed ? If yes a comment would help clarify.",
+      "revId": "4ee99c9064f4689bb2648ca4d6d2fbbc127ef211",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09d3944b_7722ac04",
+        "filename": "packages/Vcn/service-vcn/Android.bp",
+        "patchSetId": 19
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2024-10-23T02:06:59Z",
+      "side": 1,
+      "message": "Is this going to be reused elsewhere apart from service-vcn-pre-jarjar ? If not maybe it can be folded into it ?\n\nIf it is going to be used elsewhere, a defaults_visibility with a comment explaining how/why would make it clearer",
+      "revId": "4ee99c9064f4689bb2648ca4d6d2fbbc127ef211",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2730b47b_3fe4109b",
+        "filename": "packages/Vcn/service-vcn/Android.bp",
+        "patchSetId": 19
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2024-10-23T02:06:59Z",
+      "side": 1,
+      "message": "I think the intention is to move this to tethering ? A TODO comment would clarify the intended direction",
+      "revId": "4ee99c9064f4689bb2648ca4d6d2fbbc127ef211",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
