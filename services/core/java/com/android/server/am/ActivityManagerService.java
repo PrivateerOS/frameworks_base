@@ -2875,7 +2875,6 @@ public class ActivityManagerService extends IActivityManager.Stub
             // IMPORTANT: Before adding services here, make sure ephemeral apps can access them too.
             // Enable the check in ApplicationThread.bindApplication() to make sure.
             if (!android.server.Flags.removeJavaServiceManagerCache()) {
-                addServiceToMap(mAppBindArgs, "permissionmgr");
                 addServiceToMap(mAppBindArgs, Context.ALARM_SERVICE);
                 addServiceToMap(mAppBindArgs, Context.DISPLAY_SERVICE);
                 addServiceToMap(mAppBindArgs, Context.NETWORKMANAGEMENT_SERVICE);
@@ -2897,9 +2896,11 @@ public class ActivityManagerService extends IActivityManager.Stub
             // Getting the window service and package service binder from servicemanager
             // is blocked for Apps. However they are necessary for apps.
             // Removing User Service and App Ops Service from cache breaks boot for auto.
+            // Removing permissionmgr breaks test_mapping_presubmit_cloud_auto_car_services.
             // TODO: remove exception
             addServiceToMap(mAppBindArgs, Context.APP_OPS_SERVICE);
             addServiceToMap(mAppBindArgs, "package");
+            addServiceToMap(mAppBindArgs, "permissionmgr");
             addServiceToMap(mAppBindArgs, Context.WINDOW_SERVICE);
             addServiceToMap(mAppBindArgs, Context.USER_SERVICE);
         }
