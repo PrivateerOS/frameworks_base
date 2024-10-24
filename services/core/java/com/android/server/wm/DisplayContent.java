@@ -666,6 +666,9 @@ class DisplayContent extends RootDisplayArea implements WindowManagerPolicy.Disp
      */
     WindowState mInputMethodWindow;
 
+    boolean mWaitForSyncTransactionCommit = false;
+    boolean mFreezeAfterTransaction = false;
+
     /**
      * This just indicates the window the input method is on top of, not
      * necessarily the window its input is going to.
@@ -2824,6 +2827,21 @@ class DisplayContent extends RootDisplayArea implements WindowManagerPolicy.Disp
                     new LogMaker(MetricsEvent.ACTION_PHONE_ORIENTATION_CHANGED)
                             .setSubtype(getConfiguration().orientation)
                             .addTaggedData(MetricsEvent.FIELD_DISPLAY_ID, getDisplayId()));
+        }
+    }
+
+    @Override
+    void waitForSyncTransactionCommit(ArraySet<WindowContainer> wcAwaitingCommit) {
+        super.waitForSyncTransactionCommit(wcAwaitingCommit);
+        mWaitForSyncTransactionCommit = true;
+    }
+    @Override
+    void onSyncTransactionCommitted(SurfaceControl.Transaction t) {
+        super.onSyncTransactionCommitted(t);
+        mWaitForSyncTransactionCommit = false;
+        if (mFreezeAfterTransaction) {
+            mTransitionController.collectVisibleChange(this);
+            mFreezeAfterTransaction = false;
         }
     }
 

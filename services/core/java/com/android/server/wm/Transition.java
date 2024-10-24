@@ -820,6 +820,15 @@ class Transition implements BLASTSyncEngine.TransactionReadyListener {
             }
         }
 
+        if (wc.asDisplayContent() != null) {
+            final DisplayContent displayContent = wc.asDisplayContent();
+            if (displayContent.mWaitForSyncTransactionCommit) {
+                displayContent.mFreezeAfterTransaction = true;
+                Slog.d(TAG, "freezeAfterTransaction " + wc +", mSyncId = " + mSyncId);
+                return;
+            }
+        }
+
         if (mContainerFreezer == null) {
             mContainerFreezer = new ScreenshotFreezer();
         }
