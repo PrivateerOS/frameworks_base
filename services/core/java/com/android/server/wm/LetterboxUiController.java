@@ -853,7 +853,7 @@ final class LetterboxUiController {
             // inherits from the first opaque activity beneath and also takes care of the scaling
             // in case of activities in size compat mode.
             final Rect innerFrame = mActivityRecord.mTransparentPolicy.isRunning()
-                    ? mActivityRecord.getBounds() : w.getFrame();
+                    ? mActivityRecord.getBounds() : w.getBounds();
             mLetterbox.layout(spaceToFill, innerFrame, mTmpPoint);
             if (mDoubleTapEvent) {
                 // We need to notify Shell that letterbox position has changed.
