@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b228b91b_de870ebc",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9745,
+      "author": {
+        "id": 1955661
+      },
+      "writtenOn": "2024-10-28T16:34:00Z",
+      "side": 1,
+      "message": "Please mark this as `@hide` since we cannot add new public API for now",
+      "range": {
+        "startLine": 9745,
+        "startChar": 5,
+        "endLine": 9745,
+        "endChar": 7
+      },
+      "revId": "2d479cef2bfafa825081f7166304ec54f2a15c2d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
