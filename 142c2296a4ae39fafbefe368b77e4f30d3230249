@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "940525c4_df068458",
+        "filename": "keystore/java/android/security/keystore/KeyProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2024-10-29T17:06:26Z",
+      "side": 1,
+      "message": "Auto-formatter did this.",
+      "range": {
+        "startLine": 33,
+        "startChar": 20,
+        "endLine": 33,
+        "endChar": 30
+      },
+      "revId": "142c2296a4ae39fafbefe368b77e4f30d3230249",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
