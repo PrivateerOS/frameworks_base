@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e37e33f1_cba14f61",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1069095
+      },
+      "writtenOn": "2024-10-29T19:59:42Z",
+      "side": 1,
+      "message": "I forgot some context surround that - looks like this is fine.",
+      "revId": "80bf4797565cbcdc02eb756950294dc2f097fe6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d17357be_c7c44dd6",
@@ -14,6 +31,30 @@
       "writtenOn": "2024-10-29T19:17:30Z",
       "side": 1,
       "message": "Are we sure that we want to limit the intent to only PACKAGE_ADDED? How about other PACKAGE related actions like PACKAGE_CHANGED or PACKAGE_REMOVED or PACKAGE_REPLACED?",
+      "range": {
+        "startLine": 1563,
+        "startChar": 49,
+        "endLine": 1563,
+        "endChar": 76
+      },
+      "revId": "80bf4797565cbcdc02eb756950294dc2f097fe6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e960c29a_05ac0912",
+        "filename": "services/core/java/com/android/server/BinaryTransparencyService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1563,
+      "author": {
+        "id": 1069095
+      },
+      "writtenOn": "2024-10-29T19:59:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d17357be_c7c44dd6",
       "range": {
         "startLine": 1563,
         "startChar": 49,
