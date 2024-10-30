@@ -20,6 +20,8 @@ import android.ravenwood.annotation.RavenwoodRedirect;
 import android.ravenwood.annotation.RavenwoodRedirectionClass;
 import android.ravenwood.annotation.RavenwoodReplace;
 
+import com.android.internal.util.Preconditions;
+
 /**
  * Class to interact with the Ravenwood environment.
  */
@@ -28,36 +30,48 @@ import android.ravenwood.annotation.RavenwoodReplace;
 public final class RavenwoodEnvironment {
     public static final String TAG = "RavenwoodEnvironment";
 
-    private static final RavenwoodEnvironment sInstance;
-    private static final Workaround sWorkaround;
+    private static RavenwoodEnvironment sInstance = getDefault();
 
-    private RavenwoodEnvironment() {
-    }
-
-    static {
-        sInstance = new RavenwoodEnvironment();
-        sWorkaround = new Workaround();
-        ensureRavenwoodInitialized();
-    }
+    private final int mUid;
+    private final int mPid;
 
     public static RuntimeException notSupportedOnDevice() {
         return new UnsupportedOperationException("This method can only be used on Ravenwood");
+    }
+
+    @RavenwoodReplace
+    private static RavenwoodEnvironment getDefault() {
+        return new RavenwoodEnvironment(-1, -1);
+    }
+
+    private static RavenwoodEnvironment getDefault$ravenwood() {
+        return null;
+    }
+
+    /**
+     * Initialize the environment with custom values.
+     */
+    public static void init(int uid, int pid) {
+        sInstance = new RavenwoodEnvironment(uid, pid);
+    }
+
+    /**
+     * Reset the environment.
+     */
+    public static void reset() {
+        sInstance = null;
     }
 
     /**
      * @return the singleton instance.
      */
     public static RavenwoodEnvironment getInstance() {
-        return sInstance;
+        return Preconditions.requireNonNullViaRavenwoodRule(sInstance);
     }
 
-    /**
-     * Initialize the ravenwood environment if it hasn't happened already, if running on Ravenwood.
-     *
-     * No-op if called on the device side.
-     */
-    @RavenwoodRedirect
-    public static void ensureRavenwoodInitialized() {
+    private RavenwoodEnvironment(int uid, int pid) {
+        mUid = uid;
+        mPid = pid;
     }
 
     /**
@@ -82,6 +96,30 @@ public final class RavenwoodEnvironment {
     }
 
     /**
+     * @return the custom UID set in RavenwoodConfig.
+     */
+    @RavenwoodReplace
+    public int getUid() {
+        throw notSupportedOnDevice();
+    }
+
+    private int getUid$ravenwood() {
+        return mUid;
+    }
+
+    /**
+     * @return the custom PID set in RavenwoodConfig.
+     */
+    @RavenwoodReplace
+    public int getPid() {
+        throw notSupportedOnDevice();
+    }
+
+    private int getPid$ravenwood() {
+        return mPid;
+    }
+
+    /**
      * Get the object back from the address obtained from
      * {@link dalvik.system.VMRuntime#addressOf(Object)}.
      */
@@ -91,38 +129,10 @@ public final class RavenwoodEnvironment {
     }
 
     /**
-     * See {@link Workaround}. It's only usable on Ravenwood.
-     */
-    @RavenwoodReplace
-    public static Workaround workaround() {
-        throw notSupportedOnDevice();
-    }
-
-    private static Workaround workaround$ravenwood() {
-        return sWorkaround;
-    }
-
-    /**
      * @return the "ravenwood-runtime" directory.
      */
     @RavenwoodRedirect
     public String getRavenwoodRuntimePath() {
         throw notSupportedOnDevice();
-    }
-
-    /**
-     * A set of APIs used to work around missing features on Ravenwood. Ideally, this class should
-     * be empty, and all its APIs should be able to be implemented properly.
-     */
-    public static class Workaround {
-        Workaround() {
-        }
-
-        /**
-         * @return whether the app's target SDK level is at least Q.
-         */
-        public boolean isTargetSdkAtLeastQ() {
-            return true;
-        }
     }
 }

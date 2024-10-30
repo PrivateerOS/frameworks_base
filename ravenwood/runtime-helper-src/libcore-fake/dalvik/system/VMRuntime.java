@@ -26,6 +26,8 @@ import java.lang.reflect.Array;
 public class VMRuntime {
     private static final VMRuntime THE_ONE = new VMRuntime();
 
+    private int mTargetSdkVersion;
+
     private VMRuntime() {
     }
 
@@ -51,5 +53,13 @@ public class VMRuntime {
 
     public long addressOf(Object obj) {
         return JvmWorkaround.getInstance().addressOf(obj);
+    }
+
+    public int getTargetSdkVersion() {
+        return mTargetSdkVersion;
+    }
+
+    public void setTargetSdkVersion(int targetSdkVersion) {
+        mTargetSdkVersion = targetSdkVersion;
     }
 }

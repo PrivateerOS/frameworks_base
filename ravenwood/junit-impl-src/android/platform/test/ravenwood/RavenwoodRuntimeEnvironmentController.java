@@ -51,11 +51,14 @@ import androidx.test.platform.app.InstrumentationRegistry;
 
 import com.android.hoststubgen.hosthelper.HostTestUtils;
 import com.android.internal.os.RuntimeInit;
+import com.android.internal.ravenwood.RavenwoodEnvironment;
 import com.android.ravenwood.RavenwoodRuntimeNative;
 import com.android.ravenwood.common.RavenwoodCommonUtils;
 import com.android.ravenwood.common.RavenwoodRuntimeException;
 import com.android.ravenwood.common.SneakyThrow;
 import com.android.server.LocalServices;
+
+import dalvik.system.VMRuntime;
 
 import org.junit.runner.Description;
 
@@ -221,7 +224,8 @@ public class RavenwoodRuntimeEnvironmentController {
             Thread.setDefaultUncaughtExceptionHandler(sUncaughtExceptionHandler);
         }
 
-        android.os.Process.init$ravenwood(config.mUid, config.mPid);
+        RavenwoodEnvironment.init(config.mUid, config.mPid);
+        VMRuntime.getRuntime().setTargetSdkVersion(config.mTargetSdkLevel);
         sOriginalIdentityToken = Binder.clearCallingIdentity();
         reinit();
         setSystemProperties(config.mSystemProperties);
@@ -348,7 +352,8 @@ public class RavenwoodRuntimeEnvironmentController {
         if (sOriginalIdentityToken != -1) {
             Binder.restoreCallingIdentity(sOriginalIdentityToken);
         }
-        android.os.Process.reset$ravenwood();
+        RavenwoodEnvironment.reset();
+        VMRuntime.getRuntime().setTargetSdkVersion(Build.VERSION_CODES.CUR_DEVELOPMENT);
 
         DeviceConfig_host.reset();
 

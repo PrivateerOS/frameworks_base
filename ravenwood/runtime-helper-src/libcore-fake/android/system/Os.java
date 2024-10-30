@@ -97,4 +97,8 @@ public final class Os {
     public static void setenv(String name, String value, boolean overwrite) throws ErrnoException {
         RavenwoodRuntimeNative.setenv(name, value, overwrite);
     }
+
+    public static int gettid() {
+        return RavenwoodRuntimeNative.gettid();
+    }
 }
