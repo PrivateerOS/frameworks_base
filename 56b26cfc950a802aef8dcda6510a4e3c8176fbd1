@@ -22,6 +22,30 @@
       },
       "revId": "56b26cfc950a802aef8dcda6510a4e3c8176fbd1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd0986d6_f7f30890",
+        "filename": "services/core/java/com/android/server/BinaryTransparencyService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1562,
+      "author": {
+        "id": 1950860
+      },
+      "writtenOn": "2024-10-30T00:16:54Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "a03ff2b7_44efd64f",
+      "range": {
+        "startLine": 1562,
+        "startChar": 12,
+        "endLine": 1562,
+        "endChar": 74
+      },
+      "revId": "56b26cfc950a802aef8dcda6510a4e3c8176fbd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
