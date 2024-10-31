@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9504df06_6ad8449c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1108919
+      },
+      "writtenOn": "2024-10-31T14:43:36Z",
+      "side": 1,
+      "message": "some quick observations.",
+      "revId": "238a82cce0cb3b220cff29e6652fd8132b70c106",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2a383c2_9f21a440",
+        "filename": "media/java/android/media/MediaCodecInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2570,
+      "author": {
+        "id": 1108919
+      },
+      "writtenOn": "2024-10-31T14:43:36Z",
+      "side": 1,
+      "message": "the tricky part here is that this assumes that all codecs can handle that 90 degree rotation.",
+      "range": {
+        "startLine": 2568,
+        "startChar": 16,
+        "endLine": 2570,
+        "endChar": 94
+      },
+      "revId": "238a82cce0cb3b220cff29e6652fd8132b70c106",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12a8ac63_0b7fec1c",
+        "filename": "media/java/android/media/MediaCodecInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2575,
+      "author": {
+        "id": 1108919
+      },
+      "writtenOn": "2024-10-31T14:43:36Z",
+      "side": 1,
+      "message": "this is probably bad -- looking at height and then checking rate.",
+      "range": {
+        "startLine": 2574,
+        "startChar": 14,
+        "endLine": 2575,
+        "endChar": 35
+      },
+      "revId": "238a82cce0cb3b220cff29e6652fd8132b70c106",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
