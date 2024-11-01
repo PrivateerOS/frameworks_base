@@ -68,6 +68,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2e02c2ec_f410f7c4",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2024-11-01T20:30:07Z",
+      "side": 1,
+      "message": "Thanks - can you please add some more information about the expected result for a frozen binder here if the user tries to perform an IPC on a frozen object (if this isnt explained somewhere else).",
+      "parentUuid": "2c0c4131_9993d354",
+      "range": {
+        "startLine": 406,
+        "startChar": 12,
+        "endLine": 406,
+        "endChar": 24
+      },
+      "revId": "1b85c6973e8d225216548d639911702ff1dcd54d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f1d8f499_726950e8",
         "filename": "core/java/android/os/IBinder.java",
         "patchSetId": 1
@@ -103,6 +127,30 @@
       "side": 1,
       "message": "The API guideline for this starts with \"When registering callbacks that have no explicit threading expectations\". addFrozenStateChangeCallback has a clear threading expectation of invoking the callbacks from the binder thread.\n\nThat said, I am happy to make the change if you think that\u0027s the right way to do it. Just let me know.",
       "parentUuid": "f1d8f499_726950e8",
+      "range": {
+        "startLine": 450,
+        "startChar": 17,
+        "endLine": 450,
+        "endChar": 45
+      },
+      "revId": "1b85c6973e8d225216548d639911702ff1dcd54d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b262efc3_be979fac",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2024-11-01T20:30:07Z",
+      "side": 1,
+      "message": "All IPC calls have a threading expectation of invoking callbacks from a binder thread :) To me that seems there are no explicit threading expectations here and an app can choose which thread they want to use to handle the callback. An explicit threading expectation would be something like \"MUST\" be handled on the main thread (for UI toolkits, for example).\n\nI think for consistency with the API guidelines, it would be helpful to have an Executor here unless there is a strong reason not to.",
+      "parentUuid": "b7416dc5_72f026f6",
       "range": {
         "startLine": 450,
         "startChar": 17,
