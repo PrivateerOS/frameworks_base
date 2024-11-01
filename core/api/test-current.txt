@@ -2044,6 +2044,11 @@ package android.media {
     method public boolean isAidlHal();
   }
 
+  public final class MediaCodec {
+    method @FlaggedApi("android.media.codec.codec_availability") @NonNull public static java.util.List<android.util.Pair<java.lang.Integer,java.lang.Integer>> getAvailableDeviceResources();
+    method @FlaggedApi("android.media.codec.codec_availability") @NonNull public java.util.List<android.util.Pair<java.lang.Integer,java.lang.Integer>> getRequiredDeviceResources();
+  }
+
   public static final class MediaCodecInfo.VideoCapabilities.PerformancePoint {
     ctor public MediaCodecInfo.VideoCapabilities.PerformancePoint(int, int, int, int, @NonNull android.util.Size);
     ctor public MediaCodecInfo.VideoCapabilities.PerformancePoint(@NonNull android.media.MediaCodecInfo.VideoCapabilities.PerformancePoint, @NonNull android.util.Size);
