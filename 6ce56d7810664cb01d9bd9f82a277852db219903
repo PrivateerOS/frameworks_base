@@ -142,6 +142,30 @@
       },
       "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "be5a664d_d5372fc5",
+        "filename": "nfc/java/android/nfc/cardemulation/ApduServiceInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2024-11-01T22:37:24Z",
+      "side": 1,
+      "message": "We read it per-service on the associated services. We read it at the application level in the role holder.",
+      "parentUuid": "59f12bec_2f827e78",
+      "range": {
+        "startLine": 325,
+        "startChar": 0,
+        "endLine": 328,
+        "endChar": 59
+      },
+      "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
