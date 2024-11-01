@@ -94,6 +94,30 @@
       },
       "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64aa99db_267fecac",
+        "filename": "nfc/java/android/nfc/cardemulation/ApduServiceInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2024-11-01T21:38:08Z",
+      "side": 1,
+      "message": "Which service is the preferred service for the role holder? That\u0027s an undocumented thing, AFAIK. I think we\u0027d actually like to get away from the whole concept of a \"preferred service\" and more like \"preferred package\".",
+      "parentUuid": "a865285f_08bbcccf",
+      "range": {
+        "startLine": 325,
+        "startChar": 0,
+        "endLine": 328,
+        "endChar": 59
+      },
+      "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
