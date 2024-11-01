@@ -44,6 +44,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2c0c4131_9993d354",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-01T18:53:41Z",
+      "side": 1,
+      "message": "A RemoteException would be thrown for sync binder transactions, and for async transactions if the buffer is full.",
+      "parentUuid": "09be8057_ce9032f1",
+      "range": {
+        "startLine": 406,
+        "startChar": 12,
+        "endLine": 406,
+        "endChar": 24
+      },
+      "revId": "1b85c6973e8d225216548d639911702ff1dcd54d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f1d8f499_726950e8",
         "filename": "core/java/android/os/IBinder.java",
         "patchSetId": 1
@@ -55,6 +79,30 @@
       "writtenOn": "2024-11-01T18:28:47Z",
       "side": 1,
       "message": "As per API documentation, callbacks usually require an Executor: go/android-api-guidelines#provide-executor. Do you have a strong reason why you are omitting the Executor in this callback?",
+      "range": {
+        "startLine": 450,
+        "startChar": 17,
+        "endLine": 450,
+        "endChar": 45
+      },
+      "revId": "1b85c6973e8d225216548d639911702ff1dcd54d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7416dc5_72f026f6",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-01T18:53:41Z",
+      "side": 1,
+      "message": "The API guideline for this starts with \"When registering callbacks that have no explicit threading expectations\". addFrozenStateChangeCallback has a clear threading expectation of invoking the callbacks from the binder thread.\n\nThat said, I am happy to make the change if you think that\u0027s the right way to do it. Just let me know.",
+      "parentUuid": "f1d8f499_726950e8",
       "range": {
         "startLine": 450,
         "startChar": 17,
