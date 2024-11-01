@@ -118,6 +118,30 @@
       },
       "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59f12bec_2f827e78",
+        "filename": "nfc/java/android/nfc/cardemulation/ApduServiceInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-11-01T22:01:48Z",
+      "side": 1,
+      "message": "The current implementation seems to be reading this property per component - `info.getComponentInfo().getComponentName()` - [getProperty](https://developer.android.com/reference/android/content/pm/PackageManager#getProperty(java.lang.String,%20android.content.ComponentName))\n\nIs that intended or do you want to use the packageName version of the method? If it is per component, then what difference does this have over a manifest field in ApduService registration?",
+      "parentUuid": "64aa99db_267fecac",
+      "range": {
+        "startLine": 325,
+        "startChar": 0,
+        "endLine": 328,
+        "endChar": 59
+      },
+      "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
