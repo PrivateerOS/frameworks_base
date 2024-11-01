@@ -16,6 +16,7 @@
 
 package android.media;
 
+import static android.media.codec.Flags.FLAG_CODEC_AVAILABILITY;
 import static android.media.codec.Flags.FLAG_NULL_OUTPUT_SURFACE;
 import static android.media.codec.Flags.FLAG_REGION_OF_INTEREST;
 
@@ -28,6 +29,7 @@ import android.annotation.NonNull;
 import android.annotation.Nullable;
 import android.annotation.RequiresPermission;
 import android.annotation.SystemApi;
+import android.annotation.TestApi;
 import android.compat.annotation.UnsupportedAppUsage;
 import android.graphics.ImageFormat;
 import android.graphics.Rect;
@@ -41,6 +43,7 @@ import android.os.IHwBinder;
 import android.os.Looper;
 import android.os.Message;
 import android.os.PersistableBundle;
+import android.util.Pair;
 import android.view.Surface;
 
 import java.io.IOException;
@@ -2285,6 +2288,23 @@ final public class MediaCodec {
     }
 
     /**
+     * @hide
+     * Get a list of available device codec resources.
+     *
+     * This returns a {@link android.util.Pair} list of device resources.
+     * For every {@link android.util.Pair} in the list, the first value represents the
+     * identifier for the Resource type, and the second value represents the
+     * available count of this Resource type.
+     *
+     * @return List of available resources if any.
+     */
+    @FlaggedApi(FLAG_CODEC_AVAILABILITY)
+    @TestApi
+    public static @NonNull List<Pair<Integer, Integer>> getAvailableDeviceResources() {
+        return new ArrayList<>();
+    }
+
+    /**
      * Configures a component.
      *
      * @param format The format of the input data (decoder) or the desired
@@ -2423,6 +2443,26 @@ final public class MediaCodec {
                 mHasSurface = true;
             }
         }
+    }
+
+    /**
+     * @hide
+     * Get a list of required device codec resources for this configuration.
+     *
+     * This returns a {@link android.util.Pair} list of device resources.
+     * For every {@link android.util.Pair} in the list, the first value represents the
+     * identifier for the Resource type, and the second value represents the
+     * required count of this Resource type.
+     *
+     * NOTE: This may only be called after {@link #configure} and before {@link #start}.
+     *
+     * @return List of required resources if any.
+     * @throws IllegalStateException if not in the Configured state.
+     */
+    @FlaggedApi(FLAG_CODEC_AVAILABILITY)
+    @TestApi
+    public @NonNull List<Pair<Integer, Integer>> getRequiredDeviceResources() {
+        return new ArrayList<>();
     }
 
     /**
