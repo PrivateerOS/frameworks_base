@@ -70,6 +70,30 @@
       },
       "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a865285f_08bbcccf",
+        "filename": "nfc/java/android/nfc/cardemulation/ApduServiceInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-11-01T21:11:41Z",
+      "side": 1,
+      "message": "\u003e I think both the role holder and the associated services should each have to opt-in.\n\nThat can be implicitly determined by the preferred service setting the `share_role_priority` set to true in their manifest. If the preferred service sets `share_role_priority \u003d true`, then all HceServices with the same app signature and   `share_role_priority \u003d true` get priority.",
+      "parentUuid": "d7c76e6f_89dfbec3",
+      "range": {
+        "startLine": 325,
+        "startChar": 0,
+        "endLine": 328,
+        "endChar": 59
+      },
+      "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
