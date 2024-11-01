@@ -22,6 +22,30 @@
       },
       "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62810b6e_9f42d25c",
+        "filename": "nfc/java/android/nfc/cardemulation/ApduServiceInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-11-01T20:16:52Z",
+      "side": 1,
+      "message": "All  the ApduService that wants to share priority can set a new shareRolePriority boolean in their manifest. That also provides wallet apps the ability to control which of their host apdu services get grouped or not. With a global flag, all associated services gets forcibly opted-in.",
+      "parentUuid": "1d64f190_7777bfd0",
+      "range": {
+        "startLine": 325,
+        "startChar": 0,
+        "endLine": 328,
+        "endChar": 59
+      },
+      "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
