@@ -16,6 +16,23 @@
       "message": "Can we just make the existing flag fixed read only instead?",
       "revId": "6709bbb15252d9b1e73ddcc491936f103cb4110f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c29553d_796801ca",
+        "filename": "core/java/android/database/sqlite/flags.aconfig",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2024-11-04T17:05:25Z",
+      "side": 1,
+      "message": "As I pointed out in PS2, you cannot change the type of a flag. This _must_ be a new flag.",
+      "revId": "6709bbb15252d9b1e73ddcc491936f103cb4110f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
