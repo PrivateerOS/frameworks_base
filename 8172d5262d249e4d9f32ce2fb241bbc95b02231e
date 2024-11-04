@@ -16,6 +16,23 @@
       "message": "PTAL",
       "revId": "8172d5262d249e4d9f32ce2fb241bbc95b02231e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acee890a_d4c3612d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2024-11-04T14:37:41Z",
+      "side": 1,
+      "message": "LGTM, but will defer to Shai for +2.",
+      "revId": "8172d5262d249e4d9f32ce2fb241bbc95b02231e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
