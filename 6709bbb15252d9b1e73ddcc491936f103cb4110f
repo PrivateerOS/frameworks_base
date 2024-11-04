@@ -51,6 +51,24 @@
       "parentUuid": "0c29553d_796801ca",
       "revId": "6709bbb15252d9b1e73ddcc491936f103cb4110f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3d95778_539e5ea5",
+        "filename": "core/java/android/database/sqlite/flags.aconfig",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2024-11-04T17:08:17Z",
+      "side": 1,
+      "message": "I have stopped flag advancement (I hope) for the original, incorrect flag.",
+      "parentUuid": "40e7323a_1fb63969",
+      "revId": "6709bbb15252d9b1e73ddcc491936f103cb4110f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
