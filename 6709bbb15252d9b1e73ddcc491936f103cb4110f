@@ -123,6 +123,24 @@
       "parentUuid": "9941e9c0_4a9d9d3d",
       "revId": "6709bbb15252d9b1e73ddcc491936f103cb4110f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4de2a34c_1ec8e16c",
+        "filename": "core/java/android/database/sqlite/flags.aconfig",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2024-11-04T17:18:37Z",
+      "side": 1,
+      "message": "I recommend Linus split this into two CLs just to avoid any issues with Gantry: https://android-review.git.corp.google.com/c/platform/frameworks/base/+/3330455/1\n\nI _think_ this is okay though, so up to you, I just try to avoid anything that might confuse Gantry :)",
+      "parentUuid": "7e1793bb_187927fa",
+      "revId": "6709bbb15252d9b1e73ddcc491936f103cb4110f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
