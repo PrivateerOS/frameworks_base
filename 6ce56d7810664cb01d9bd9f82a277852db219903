@@ -166,6 +166,30 @@
       },
       "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc8af589_301607dd",
+        "filename": "nfc/java/android/nfc/cardemulation/ApduServiceInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2024-11-04T14:35:32Z",
+      "side": 1,
+      "message": "What if we continued to use the \u003cproperty\u003e for the role holder, but used an attribute for the associated services?",
+      "parentUuid": "be5a664d_d5372fc5",
+      "range": {
+        "startLine": 325,
+        "startChar": 0,
+        "endLine": 328,
+        "endChar": 59
+      },
+      "revId": "6ce56d7810664cb01d9bd9f82a277852db219903",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
