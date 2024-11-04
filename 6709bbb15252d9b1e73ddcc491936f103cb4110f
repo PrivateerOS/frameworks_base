@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1893bb53_dfa9776f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-04T16:54:02Z",
+      "side": 1,
+      "message": "Can we just make the existing flag fixed read only instead?",
+      "revId": "6709bbb15252d9b1e73ddcc491936f103cb4110f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
