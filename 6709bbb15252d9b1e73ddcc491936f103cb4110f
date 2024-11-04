@@ -87,6 +87,24 @@
       "parentUuid": "a3d95778_539e5ea5",
       "revId": "6709bbb15252d9b1e73ddcc491936f103cb4110f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9941e9c0_4a9d9d3d",
+        "filename": "core/java/android/database/sqlite/flags.aconfig",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-04T17:17:53Z",
+      "side": 1,
+      "message": "Never mind, I see that you\u0027re already doing this in a follow-up change.",
+      "parentUuid": "7e1793bb_187927fa",
+      "revId": "6709bbb15252d9b1e73ddcc491936f103cb4110f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
