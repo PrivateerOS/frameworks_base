@@ -69,6 +69,24 @@
       "parentUuid": "40e7323a_1fb63969",
       "revId": "6709bbb15252d9b1e73ddcc491936f103cb4110f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e1793bb_187927fa",
+        "filename": "core/java/android/database/sqlite/flags.aconfig",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-04T17:14:40Z",
+      "side": 1,
+      "message": "Thank you. In that case is it ok to delete the old flag if it\u0027s no longer used?",
+      "parentUuid": "a3d95778_539e5ea5",
+      "revId": "6709bbb15252d9b1e73ddcc491936f103cb4110f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
