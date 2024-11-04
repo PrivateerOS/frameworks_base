@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "01735dd6_05a3291c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2024-11-04T13:54:32Z",
+      "side": 1,
+      "message": "You can\u0027t modify the type of an existing flag, you\u0027ll need to create a new flag if you need it to be fixed read-only.\n\ngo/android-read-only-flags#how-to-create",
+      "revId": "80d13c0f31e8c708485067e0d73219a5d59d3edc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
