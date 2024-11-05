@@ -1,0 +1,556 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "195aa8f1_d32fe2b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "It\u0027s a good thing that you\u0027re adding extra javadoc about freezer.\nBut it\u0027s also making me realize that we really should extend the class-level javadoc for IBinder to explain the idea of freezing. Class-level javadoc is a better place to introduce these concepts and to give some advice than in Javadoc over remote process frozen state.\nI\u0027ll see if I can write up something worthy on top of your change.",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58a2e5a5_5d08f315",
+        "filename": "core/java/android/os/BinderProxy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "FIXME",
+      "fixSuggestions": [
+        {
+          "fixId": "2e73b26d_0132315d",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/BinderProxy.java",
+              "range": {
+                "startLine": 657,
+                "startChar": 0,
+                "endLine": 658,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05c2bb35_fd6d5d58",
+        "filename": "core/java/android/os/BinderProxy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 658,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "No longer a list",
+      "range": {
+        "startLine": 658,
+        "startChar": 12,
+        "endLine": 658,
+        "endChar": 16
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "88b21234_7838863f",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/BinderProxy.java",
+              "range": {
+                "startLine": 658,
+                "startChar": 0,
+                "endLine": 659,
+                "endChar": 0
+              },
+              "replacement": "     * This map is to hold strong reference to the frozen state callbacks. The callbacks are only\n"
+            }
+          ]
+        }
+      ],
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c704f8fc_cbce2bfc",
+        "filename": "core/java/android/os/BinderProxy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "This class is a good choice when you need fully concurrent retrieval and highly concurrent updates. How many callbacks do you expect will be registered per instance? How much contention do you expect to see between adds and removes? If not that much then consider the simpler `Collections#synchronizedSet`.",
+      "range": {
+        "startLine": 663,
+        "startChar": 16,
+        "endLine": 663,
+        "endChar": 33
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "90549418_301225ff",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/BinderProxy.java",
+              "range": {
+                "startLine": 40,
+                "startChar": 0,
+                "endLine": 41,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "core/java/android/os/BinderProxy.java",
+              "range": {
+                "startLine": 663,
+                "startChar": 0,
+                "endLine": 664,
+                "endChar": 0
+              },
+              "replacement": "            Collections.synchronizedMap(new HashMap\u003c\u003e());\n"
+            }
+          ]
+        }
+      ],
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "185d34b3_b7465ca6",
+        "filename": "core/java/android/os/BinderProxy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "This leaks an implementation detail - that you are using some kind of collection to keep track of registered callbacks. Instead maybe throw `IllegalArgumentException`. Also, add `@throws ...` to the Javadoc.",
+      "range": {
+        "startLine": 690,
+        "startChar": 22,
+        "endLine": 690,
+        "endChar": 44
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "9b9bfcdf_31a1594c",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/BinderProxy.java",
+              "range": {
+                "startLine": 39,
+                "startChar": 0,
+                "endLine": 40,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "core/java/android/os/BinderProxy.java",
+              "range": {
+                "startLine": 687,
+                "startChar": 0,
+                "endLine": 688,
+                "endChar": 0
+              },
+              "replacement": "    public boolean removeFrozenStateChangeCallback(FrozenStateChangeCallback callback)\n            throws IllegalArgumentException {\n"
+            },
+            {
+              "path": "core/java/android/os/BinderProxy.java",
+              "range": {
+                "startLine": 690,
+                "startChar": 0,
+                "endLine": 691,
+                "endChar": 0
+              },
+              "replacement": "            throw new IllegalArgumentException();\n"
+            }
+          ]
+        }
+      ],
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7188552a_35b09b09",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "It\u0027s not the binder that\u0027s frozen, it\u0027s the process that has the remote side of this `IBinder`.\nTry using language that is consistent with existing `IBinder` javadoc. For instance, the class-level javadoc describes `pingBinder()` as follows:\n\nThe pingBinder() method can be called, and will return false if the remote process no longer exists.\n\nIn the javadoc for `pingBinder()` I see:\n\nReturns false if the hosting process is gone, otherwise the result (always by default true) returned by the pingBinder() implementation on the other side.\n\nGenerally \"the remote process\" and \"the hosting process\" are used interchangeably throughout `IBinder` javadoc.\nSo maybe the first sentence here could be:\nRepresents the frozen state of the remote process.\n(because it\u0027s understood from context that this is referring to the remote process that hosts the remote end of this IBinder instance)\nOr:\nRepresents the frozen state of the hosting process.",
+      "range": {
+        "startLine": 403,
+        "startChar": 26,
+        "endLine": 403,
+        "endChar": 57
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9eecefd_96407c4d",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "```suggestion\n         * While in this state, the remote process won\u0027t be able to receive and handle a transaction.\n```\n(avoid implementation details if possible and just tell the reader the relevant outcome0",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4afedeaf_72ac26a9",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "```suggestion\n         * Therefore, any calls to the binder object will be buffered and delivered when the process is\n```",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "977edef9_2d2f5112",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "Not really any calls, right? Only async calls will be buffered? Sync calls will hang, which is why currently we have to detect this in system_server and kill the remote process.",
+      "range": {
+        "startLine": 406,
+        "startChar": 11,
+        "endLine": 406,
+        "endChar": 20
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36e872cd_aee54486",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "Are these \"calls to the binder object\" or \"transactions\"?",
+      "range": {
+        "startLine": 406,
+        "startChar": 15,
+        "endLine": 406,
+        "endChar": 41
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "bc23841a_d38b65dc",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/IBinder.java",
+              "range": {
+                "startLine": 406,
+                "startChar": 0,
+                "endLine": 407,
+                "endChar": 0
+              },
+              "replacement": "         * Any transactions to the binder object will be buffered and delivered when the process is\n"
+            }
+          ]
+        }
+      ],
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a1689eb_b38d3ead",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 409,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "```suggestion\n         * Buffered transactions may be stale by the time that the process is unfrozen and handles\n```\n(replace \"processes\" with \"handles\" because \"process\" is already a loaded term in this context, and using it to mean something else could be confusing)",
+      "range": {
+        "startLine": 409,
+        "startChar": 91,
+        "endLine": 409,
+        "endChar": 100
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e464627_6c9afaa9",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "Change \"recipient\" to \"remote\" or \"host\" for consistency.\nCurrently the term \"recipient\" is only used in `IBinder` docs in the context of `DeathRecipient`, so this might be confusing to the reader.",
+      "range": {
+        "startLine": 410,
+        "startChar": 72,
+        "endLine": 410,
+        "endChar": 81
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "557e2c71_2b810a88",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "```suggestion\n         * To avoid overwhelming the remote process with stale events or overflowing their buffers, it\u0027s best\n```",
+      "range": {
+        "startLine": 411,
+        "startChar": 33,
+        "endLine": 411,
+        "endChar": 42
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66f88230_90f2753b",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "```suggestion\n         * to avoid sending binder transactions to a frozen process.\n```",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "446a7db3_5b754f99",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "Should this be the \"0\" state?",
+      "fixSuggestions": [
+        {
+          "fixId": "1c0f4ac0_24b6191f",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/IBinder.java",
+              "range": {
+                "startLine": 401,
+                "startChar": 0,
+                "endLine": 401,
+                "endChar": 0
+              },
+              "replacement": "\n        /**\n         * Represents the unfrozen state of a binder object.\n         *\n         * In this state, the process hosting the object can execute and is not restricted\n         * by the freezer from using the CPU or responding to binder transactions.\n         */\n        int STATE_UNFROZEN \u003d 0;\n"
+            },
+            {
+              "path": "core/java/android/os/IBinder.java",
+              "range": {
+                "startLine": 414,
+                "startChar": 0,
+                "endLine": 423,
+                "endChar": 0
+              },
+              "replacement": "        int STATE_FROZEN \u003d 1;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1dfebf62_1129a995",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "I don\u0027t know if this should be \"UNFROZEN\" or \"NOT_FROZEN\".\nChoose whichever one you like, or go with previous choices you\u0027ve made for consistency.",
+      "range": {
+        "startLine": 422,
+        "startChar": 12,
+        "endLine": 422,
+        "endChar": 26
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a387048_55fc7b7d",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 428,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "Can this method be annotated `@BinderThread` instead of noting this in Javadoc?",
+      "fixSuggestions": [
+        {
+          "fixId": "fb7e2603_78638e09",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/IBinder.java",
+              "range": {
+                "startLine": 24,
+                "startChar": 0,
+                "endLine": 24,
+                "endChar": 0
+              },
+              "replacement": "import android.annotation.BinderThread;\n"
+            },
+            {
+              "path": "core/java/android/os/IBinder.java",
+              "range": {
+                "startLine": 428,
+                "startChar": 0,
+                "endLine": 430,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "core/java/android/os/IBinder.java",
+              "range": {
+                "startLine": 433,
+                "startChar": 0,
+                "endLine": 433,
+                "endChar": 0
+              },
+              "replacement": "        @BinderThread\n"
+            }
+          ]
+        }
+      ],
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9175794_d88ac666",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 454,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:05:59Z",
+      "side": 1,
+      "message": "```suggestion\n     * @param executor The executor on which to run the callback. If \u003ccode\u003enull\u003c/code\u003e\n```\n(this form is more common across framework javadoc)",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
