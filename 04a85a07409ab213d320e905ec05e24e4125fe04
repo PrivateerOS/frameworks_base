@@ -829,6 +829,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "60d64bee_7460195c",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:42:01Z",
+      "side": 1,
+      "message": "As discussed offline, will leave this as is. Everyone should be using the defined constants so I am not sure how much the actual value matters.",
+      "parentUuid": "b5126cc0_34d10d95",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4a387048_55fc7b7d",
