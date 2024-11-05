@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "32117a03_48c4baf5",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2024-11-05T19:02:13Z",
+      "side": 1,
+      "message": "What is the reason to include this variant of `addFrozenStateChangeCallback`? The user could call `addFrozenStateChangeCallback(context.getMainExecutor(), callback)`, if they wanted to use the main thread, for example.",
+      "range": {
+        "startLine": 466,
+        "startChar": 8,
+        "endLine": 467,
+        "endChar": 53
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "be3e9545_c8d6cd91",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/IBinder.java",
+              "range": {
+                "startLine": 464,
+                "startChar": 0,
+                "endLine": 474,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "91e6e9f04d6a060035b203e24eeb13bba7dff6e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
