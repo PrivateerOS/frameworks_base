@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c160564b_3c2ebe09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-05T05:06:46Z",
+      "side": 1,
+      "message": "Would also be a good opportunity to explain how to keep the remote from being frozen while you\u0027re not frozen (use IBinder only while bound, and which binding flags to use).",
+      "parentUuid": "195aa8f1_d32fe2b8",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "58a2e5a5_5d08f315",
