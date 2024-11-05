@@ -64,6 +64,30 @@
       },
       "revId": "91e6e9f04d6a060035b203e24eeb13bba7dff6e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "124e3dca_1fc6c454",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T21:11:57Z",
+      "side": 1,
+      "message": "Oh.. hmm actually RemoteCallbackList does use this API right now and that code is internal. Not sure how I can remove this API and move RemoteCallbackList away from it in a single merge.\n\nI will temporarily bring this API back, update RemoteCallbackList, and then follow up with a change to remove this API. What do you think? Please let me know if there\u0027s a better way to do this.",
+      "parentUuid": "0b0679ef_f763d91b",
+      "range": {
+        "startLine": 466,
+        "startChar": 8,
+        "endLine": 467,
+        "endChar": 53
+      },
+      "revId": "91e6e9f04d6a060035b203e24eeb13bba7dff6e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
