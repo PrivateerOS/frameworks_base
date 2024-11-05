@@ -112,6 +112,30 @@
       },
       "revId": "91e6e9f04d6a060035b203e24eeb13bba7dff6e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6d77c64_67cec806",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T21:43:46Z",
+      "side": 1,
+      "message": "Done. Marked this API as @hide.",
+      "parentUuid": "848c8e58_cdb10408",
+      "range": {
+        "startLine": 466,
+        "startChar": 8,
+        "endLine": 467,
+        "endChar": 53
+      },
+      "revId": "91e6e9f04d6a060035b203e24eeb13bba7dff6e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
