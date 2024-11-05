@@ -71,6 +71,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7de8537_269da7e2",
+        "filename": "core/java/android/os/BinderProxy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "58a2e5a5_5d08f315",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "05c2bb35_fd6d5d58",
@@ -108,6 +126,30 @@
           ]
         }
       ],
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb410cab_156a83c7",
+        "filename": "core/java/android/os/BinderProxy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 658,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "05c2bb35_fd6d5d58",
+      "range": {
+        "startLine": 658,
+        "startChar": 12,
+        "endLine": 658,
+        "endChar": 16
+      },
       "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -159,6 +201,30 @@
           ]
         }
       ],
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c38c1b41_1ec464bc",
+        "filename": "core/java/android/os/BinderProxy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Updated to use Collections.synchronizedMap",
+      "parentUuid": "c704f8fc_cbce2bfc",
+      "range": {
+        "startLine": 663,
+        "startChar": 16,
+        "endLine": 663,
+        "endChar": 33
+      },
       "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -224,6 +290,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "54e7fa0e_46cb7509",
+        "filename": "core/java/android/os/BinderProxy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "185d34b3_b7465ca6",
+      "range": {
+        "startLine": 690,
+        "startChar": 22,
+        "endLine": 690,
+        "endChar": 44
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7188552a_35b09b09",
@@ -247,6 +337,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e85d31d_95493bae",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7188552a_35b09b09",
+      "range": {
+        "startLine": 403,
+        "startChar": 26,
+        "endLine": 403,
+        "endChar": 57
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d9eecefd_96407c4d",
@@ -260,6 +374,24 @@
       "writtenOn": "2024-11-05T05:05:59Z",
       "side": 1,
       "message": "```suggestion\n         * While in this state, the remote process won\u0027t be able to receive and handle a transaction.\n```\n(avoid implementation details if possible and just tell the reader the relevant outcome0",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69f82423_28266c4a",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d9eecefd_96407c4d",
       "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -345,6 +477,72 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "30282b60_007d3477",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Updated the comment to say that sync call will result in an error.",
+      "parentUuid": "977edef9_2d2f5112",
+      "range": {
+        "startLine": 406,
+        "startChar": 11,
+        "endLine": 406,
+        "endChar": 20
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72560069_df936c51",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4afedeaf_72ac26a9",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c569282_29e454ae",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36e872cd_aee54486",
+      "range": {
+        "startLine": 406,
+        "startChar": 15,
+        "endLine": 406,
+        "endChar": 41
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0a1689eb_b38d3ead",
@@ -358,6 +556,30 @@
       "writtenOn": "2024-11-05T05:05:59Z",
       "side": 1,
       "message": "```suggestion\n         * Buffered transactions may be stale by the time that the process is unfrozen and handles\n```\n(replace \"processes\" with \"handles\" because \"process\" is already a loaded term in this context, and using it to mean something else could be confusing)",
+      "range": {
+        "startLine": 409,
+        "startChar": 91,
+        "endLine": 409,
+        "endChar": 100
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "497639c3_5c450797",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 409,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0a1689eb_b38d3ead",
       "range": {
         "startLine": 409,
         "startChar": 91,
@@ -391,6 +613,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d6eb5d3_1face407",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Took out the entire sentence \"if overflown would cause the recipient process to crash\" because I remembered you said the detailed behavior might be subject to change in https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/29640352/comment/c2ce83d3_e6a887f9/",
+      "parentUuid": "3e464627_6c9afaa9",
+      "range": {
+        "startLine": 410,
+        "startChar": 72,
+        "endLine": 410,
+        "endChar": 81
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "557e2c71_2b810a88",
@@ -414,6 +660,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5622457_bf002604",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "557e2c71_2b810a88",
+      "range": {
+        "startLine": 411,
+        "startChar": 33,
+        "endLine": 411,
+        "endChar": 42
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "66f88230_90f2753b",
@@ -427,6 +697,24 @@
       "writtenOn": "2024-11-05T05:05:59Z",
       "side": 1,
       "message": "```suggestion\n         * to avoid sending binder transactions to a frozen process.\n```",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c3a62a3_60d789f7",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "66f88230_90f2753b",
       "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -499,6 +787,48 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5126cc0_34d10d95",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Will do this in the separate change as it involves native Binder code as well.",
+      "parentUuid": "446a7db3_5b754f99",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "def79872_e4aa3ed0",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "I\u0027ve used UNFROZEN elsewhere.",
+      "parentUuid": "1dfebf62_1129a995",
+      "range": {
+        "startLine": 422,
+        "startChar": 12,
+        "endLine": 422,
+        "endChar": 26
+      },
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4a387048_55fc7b7d",
@@ -554,6 +884,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "950a0998_edc20385",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 428,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Oops this comment is outdated. Removed.\n\nWe now call this on the supplied executor, or on the Main thread if no executor is provided. This is documented in the javadoc of addFrozenStateChangeCallback.",
+      "parentUuid": "4a387048_55fc7b7d",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e9175794_d88ac666",
@@ -567,6 +915,24 @@
       "writtenOn": "2024-11-05T05:05:59Z",
       "side": 1,
       "message": "```suggestion\n     * @param executor The executor on which to run the callback. If \u003ccode\u003enull\u003c/code\u003e\n```\n(this form is more common across framework javadoc)",
+      "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bdd0a4dd_a57ec2d0",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 454,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T17:29:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e9175794_d88ac666",
       "revId": "04a85a07409ab213d320e905ec05e24e4125fe04",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
