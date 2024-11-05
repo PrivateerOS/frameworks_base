@@ -40,6 +40,30 @@
       ],
       "revId": "91e6e9f04d6a060035b203e24eeb13bba7dff6e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b0679ef_f763d91b",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-05T20:08:42Z",
+      "side": 1,
+      "message": "Removed",
+      "parentUuid": "32117a03_48c4baf5",
+      "range": {
+        "startLine": 466,
+        "startChar": 8,
+        "endLine": 467,
+        "endChar": 53
+      },
+      "revId": "91e6e9f04d6a060035b203e24eeb13bba7dff6e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
