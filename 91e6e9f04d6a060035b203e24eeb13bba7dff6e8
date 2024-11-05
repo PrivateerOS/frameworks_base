@@ -88,6 +88,30 @@
       },
       "revId": "91e6e9f04d6a060035b203e24eeb13bba7dff6e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "848c8e58_cdb10408",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2024-11-05T21:17:25Z",
+      "side": 1,
+      "message": "Can you either:\n1) modify RemoteCallbackList to use `addFrozenStateChangeCallback(Runnable::run, callback)`, or\n2) Mark this version of the API as @hide and then internally call `addFrozenStateChangeCallback(Runnable::run, callback)` to have the callback run on the binder thread",
+      "parentUuid": "124e3dca_1fc6c454",
+      "range": {
+        "startLine": 466,
+        "startChar": 8,
+        "endLine": 467,
+        "endChar": 53
+      },
+      "revId": "91e6e9f04d6a060035b203e24eeb13bba7dff6e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
