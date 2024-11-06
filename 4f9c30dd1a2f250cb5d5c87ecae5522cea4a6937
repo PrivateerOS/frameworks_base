@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "abbd4852_2f3f76ea",
+        "filename": "core/res/res/values/attrs.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4490,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2024-11-06T19:17:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2bd5c541_63fb17ea",
+      "revId": "4f9c30dd1a2f250cb5d5c87ecae5522cea4a6937",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "507f66bb_b906fd79",
@@ -64,6 +82,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8d875c9_a4854b3c",
+        "filename": "core/res/res/values/public-final.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2024-11-06T19:17:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9ed6b22d_2c06d48f",
+      "range": {
+        "startLine": 3867,
+        "startChar": 0,
+        "endLine": 0,
+        "endChar": 0
+      },
+      "revId": "4f9c30dd1a2f250cb5d5c87ecae5522cea4a6937",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f708e83d_200b35d9",
+        "filename": "core/res/res/values/public-final.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2024-11-06T19:17:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "507f66bb_b906fd79",
+      "range": {
+        "startLine": 3867,
+        "startChar": 0,
+        "endLine": 0,
+        "endChar": 0
+      },
+      "revId": "4f9c30dd1a2f250cb5d5c87ecae5522cea4a6937",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9b4b8dd6_25d39646",
@@ -77,6 +143,30 @@
       "writtenOn": "2024-11-05T19:44:46Z",
       "side": 1,
       "message": "nit: Also add a note on how apps should use this. \n\nhttps://developer.android.com/guide/topics/manifest/property-element\n\n\n```\n\u003capplication\u003e\n...\n\u003cproperty android:name\u003d\"android.nfc.cardemulation.PROPERTY_ALLOW_SHARED_ROLE_PRIORITY\" android:value\u003d”true” /\u003e\n...\n\u003c/application\u003e\n```",
+      "range": {
+        "startLine": 185,
+        "startChar": 5,
+        "endLine": 185,
+        "endChar": 7
+      },
+      "revId": "4f9c30dd1a2f250cb5d5c87ecae5522cea4a6937",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "46bc0d99_363e4120",
+        "filename": "nfc/java/android/nfc/cardemulation/CardEmulation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2024-11-06T19:17:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9b4b8dd6_25d39646",
       "range": {
         "startLine": 185,
         "startChar": 5,
