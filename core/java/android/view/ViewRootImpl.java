@@ -4414,7 +4414,11 @@ public final class ViewRootImpl implements ViewParent,
                                 if (mFirstFramePresentedTimeNs == -1) {
                                     // Only trigger once per {@link ViewRootImpl} instance.
                                     mFirstFramePresentedTimeNs = presentFence.getSignalTime();
-                                    maybeSendAppStartTimes();
+                                    if (mAdd && mRemoved) {
+                                        mHandler.post(() -> maybeSendAppStartTimes());
+                                    } else {
+                                        maybeSendAppStartTimes();
+                                    }
                                 }
                             }
                             presentFence.close();
