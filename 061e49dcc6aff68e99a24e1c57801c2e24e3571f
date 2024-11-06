@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "269e716b_41d908f0",
+        "filename": "services/core/java/com/android/server/utils/LazyJniRegistrar.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-06T00:57:46Z",
+      "side": 1,
+      "message": "Should `UsedByNative` default to keeping the class and any `native` methods, such that users won\u0027t need to specify `kind \u003d `?",
+      "revId": "061e49dcc6aff68e99a24e1c57801c2e24e3571f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
