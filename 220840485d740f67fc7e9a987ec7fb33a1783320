@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1db5aee5_822a8c20",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2303,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-07T17:48:42Z",
+      "side": 1,
+      "message": "will this return null if a HAL does not implement availability API, or throw an exception?",
+      "range": {
+        "startLine": 2303,
+        "startChar": 19,
+        "endLine": 2303,
+        "endChar": 26
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81b9b968_9b59fc4d",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2303,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-07T17:48:42Z",
+      "side": 1,
+      "message": "these names sound a bit too similar. This would be the global resources, where as the instance method would be the resources for the instance. How about:\n\ngetGloballyAvailableResources() and getRequiredResources()?\n\nIt could return a DeviceResources object.",
+      "range": {
+        "startLine": 2303,
+        "startChar": 56,
+        "endLine": 2303,
+        "endChar": 83
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3280a39_96a08178",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2460,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-07T17:48:42Z",
+      "side": 1,
+      "message": "a created Codec 2.0 component is always in a configured state. Is there a reason to limit this test API?",
+      "range": {
+        "startLine": 2460,
+        "startChar": 37,
+        "endLine": 2460,
+        "endChar": 67
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3aeed8be_10c0e9c9",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2464,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-07T17:48:42Z",
+      "side": 1,
+      "message": "do we also need an onRequiredResourcesChanged() test event for when configUpdate contains resource changes?",
+      "range": {
+        "startLine": 2464,
+        "startChar": 49,
+        "endLine": 2464,
+        "endChar": 75
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34f46b6d_76d3b170",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2464,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-07T17:48:42Z",
+      "side": 1,
+      "message": "same question.",
+      "range": {
+        "startLine": 2464,
+        "startChar": 12,
+        "endLine": 2464,
+        "endChar": 19
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8871ec86_26de9108",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2464,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-07T17:48:42Z",
+      "side": 1,
+      "message": "can we define a hidden object for this?\n\nIdeally this will have 3 fields:\n\nInstanceCodecResource\n{\nString name\nLong   staticAmount\nLong   perFrameAmount\n}\n\nFor the global resource, there is no perFrame amount, so it could be\n\nGlobalCodecResource\n{\nString name\nLong   capacity\nLong   available\n}",
+      "range": {
+        "startLine": 2464,
+        "startChar": 20,
+        "endLine": 2464,
+        "endChar": 49
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
