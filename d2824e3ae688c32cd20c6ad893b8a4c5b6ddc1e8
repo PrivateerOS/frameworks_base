@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f06bed9_c5103bdc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-11-07T12:19:03Z",
+      "side": 1,
+      "message": "This should fix the build breakage in https://r.android.com/3342394.",
+      "revId": "d2824e3ae688c32cd20c6ad893b8a4c5b6ddc1e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
