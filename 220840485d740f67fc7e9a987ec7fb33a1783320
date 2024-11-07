@@ -49,6 +49,54 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0ce57f4b_edec06ba",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2303,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-07T19:57:05Z",
+      "side": 1,
+      "message": "I should add:\n```\n     * @throws IllegalStateException if not implemented.\n```",
+      "parentUuid": "1db5aee5_822a8c20",
+      "range": {
+        "startLine": 2303,
+        "startChar": 19,
+        "endLine": 2303,
+        "endChar": 26
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2408ddb4_1d401369",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2303,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-07T19:57:05Z",
+      "side": 1,
+      "message": "Thank you, I will change it to getGloballyAvailableResources.\n\nSince it is test only API, I was thinking of avoiding defining a test only class/object to encapsulate device resources and ended up picking List of Pairs.\n\nPlease let me know if your preference is DeviceResources.",
+      "parentUuid": "81b9b968_9b59fc4d",
+      "range": {
+        "startLine": 2303,
+        "startChar": 56,
+        "endLine": 2303,
+        "endChar": 83
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d3280a39_96a08178",
         "filename": "media/java/android/media/MediaCodec.java",
         "patchSetId": 2
@@ -60,6 +108,30 @@
       "writtenOn": "2024-11-07T17:48:42Z",
       "side": 1,
       "message": "a created Codec 2.0 component is always in a configured state. Is there a reason to limit this test API?",
+      "range": {
+        "startLine": 2460,
+        "startChar": 37,
+        "endLine": 2460,
+        "endChar": 67
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7bfc95e2_ea6c1522",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2460,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-07T19:57:05Z",
+      "side": 1,
+      "message": "The configured state is specific to MediaCodec object here. We want to fail the API if its called before configuring (as component/hal won\u0027t have any information to calculate resource requirement).\n\nWe could still return Required resources while the codec is in executing state. The rational behind restricting to \"configured\" state is:\n- Since this is a Test API, limiting it to the specific test usecase.\n- Since post MediaCodec.start, the required resources are committed to the codec/component, I used that nuance to limit it.\n\nThis could as well be extended beyond configured state (until released)",
+      "parentUuid": "d3280a39_96a08178",
       "range": {
         "startLine": 2460,
         "startChar": 37,
@@ -129,6 +201,78 @@
       "writtenOn": "2024-11-07T17:48:42Z",
       "side": 1,
       "message": "can we define a hidden object for this?\n\nIdeally this will have 3 fields:\n\nInstanceCodecResource\n{\nString name\nLong   staticAmount\nLong   perFrameAmount\n}\n\nFor the global resource, there is no perFrame amount, so it could be\n\nGlobalCodecResource\n{\nString name\nLong   capacity\nLong   available\n}",
+      "range": {
+        "startLine": 2464,
+        "startChar": 20,
+        "endLine": 2464,
+        "endChar": 49
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c65c156_37c0b43e",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2464,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-07T19:57:05Z",
+      "side": 1,
+      "message": "I will change it to:\n\n     * @throws IllegalStateException if not implemented or \u003cWhatever state we decide on\u003e.",
+      "parentUuid": "34f46b6d_76d3b170",
+      "range": {
+        "startLine": 2464,
+        "startChar": 12,
+        "endLine": 2464,
+        "endChar": 19
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0eb0e653_decf95d6",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2464,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-07T19:57:05Z",
+      "side": 1,
+      "message": "I will add MediaCodc.Callback.onRequiredResourcesChanged test event.",
+      "parentUuid": "3aeed8be_10c0e9c9",
+      "range": {
+        "startLine": 2464,
+        "startChar": 49,
+        "endLine": 2464,
+        "endChar": 75
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6a870771_40c5129c",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2464,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-07T19:57:05Z",
+      "side": 1,
+      "message": "I will work on this.",
+      "parentUuid": "8871ec86_26de9108",
       "range": {
         "startLine": 2464,
         "startChar": 20,
