@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f76cc862_5f203ae5",
+        "filename": "media/jni/android_media_MediaCodec.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-08T20:13:02Z",
+      "side": 1,
+      "message": "I don;t think this is neeeded.",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 26
+      },
+      "revId": "4cfd4a9ec8a74a66837fd5a2074a4c9844309b03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d6d8d22_14cdb2ca",
+        "filename": "media/jni/android_media_MediaCodec.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 1470,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-08T20:13:02Z",
+      "side": 1,
+      "message": "technically this is always nonnull when the message gets created.",
+      "range": {
+        "startLine": 1470,
+        "startChar": 16,
+        "endLine": 1470,
+        "endChar": 34
+      },
+      "revId": "4cfd4a9ec8a74a66837fd5a2074a4c9844309b03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
