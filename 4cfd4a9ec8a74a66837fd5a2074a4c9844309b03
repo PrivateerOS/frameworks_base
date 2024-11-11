@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c23758dd_8abfb8a5",
+        "filename": "media/jni/android_media_MediaCodec.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-11T21:34:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f76cc862_5f203ae5",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 26
+      },
+      "revId": "4cfd4a9ec8a74a66837fd5a2074a4c9844309b03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9d6d8d22_14cdb2ca",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-11-08T20:13:02Z",
       "side": 1,
       "message": "technically this is always nonnull when the message gets created.",
+      "range": {
+        "startLine": 1470,
+        "startChar": 16,
+        "endLine": 1470,
+        "endChar": 34
+      },
+      "revId": "4cfd4a9ec8a74a66837fd5a2074a4c9844309b03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad38c156_5b6bd313",
+        "filename": "media/jni/android_media_MediaCodec.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 1470,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-11T21:34:08Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "9d6d8d22_14cdb2ca",
       "range": {
         "startLine": 1470,
         "startChar": 16,
