@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e01a376e_ade004d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-11T23:31:47Z",
+      "side": 1,
+      "message": "presumptive +2 once throws is updated to distinguish not-implemented vs. wrong state.",
+      "revId": "0821d818930249888b6267aca2f4978b923f2d1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0ce8958_231175a3",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 2036,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-11T23:31:47Z",
+      "side": 1,
+      "message": "should this carry the change, or is the expectation that client will re-query the codec.",
+      "range": {
+        "startLine": 2036,
+        "startChar": 34,
+        "endLine": 2036,
+        "endChar": 60
+      },
+      "revId": "0821d818930249888b6267aca2f4978b923f2d1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "32f5af8b_416fb9db",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 2563,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-11-11T23:31:47Z",
+      "side": 1,
+      "message": "is there a way to distinguish between these two?\n\nPerhaps we could throw java.lang.UnsupportedOperationException if not implemented here and above.",
+      "range": {
+        "startLine": 2562,
+        "startChar": 15,
+        "endLine": 2563,
+        "endChar": 55
+      },
+      "revId": "0821d818930249888b6267aca2f4978b923f2d1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
