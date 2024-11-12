@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c14d605f_e6bc8182",
+        "filename": "nfc/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2901,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-11-12T18:03:18Z",
+      "side": 1,
+      "message": "Reword - `Bring up the settings page that allows the user to enable or disable tag intent reception for apps`",
+      "range": {
+        "startLine": 2901,
+        "startChar": 24,
+        "endLine": 2901,
+        "endChar": 86
+      },
+      "revId": "0bd36f99ba033934f4b69b12d948e2080dd79e5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7778e7e8_eb7bc408",
+        "filename": "nfc/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2909,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-11-12T18:03:18Z",
+      "side": 1,
+      "message": "typo - `ACTION`",
+      "range": {
+        "startLine": 2909,
+        "startChar": 31,
+        "endLine": 2909,
+        "endChar": 38
+      },
+      "revId": "0bd36f99ba033934f4b69b12d948e2080dd79e5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "94f06248_330ddb10",
+        "filename": "nfc/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2914,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-11-12T18:03:18Z",
+      "side": 1,
+      "message": "Since getTagIntentAppPreferenceForUser() is a @SystemAPI, we cannot add documentation for that in a 3p API. I would reword this as:\n\n```\nChecks whether the user has disabled the calling app from receiving NFC tag intents.\n```",
+      "range": {
+        "startLine": 2913,
+        "startChar": 2,
+        "endLine": 2914,
+        "endChar": 29
+      },
+      "revId": "0bd36f99ba033934f4b69b12d948e2080dd79e5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c90f759_b0867841",
+        "filename": "nfc/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2918,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-11-12T18:03:18Z",
+      "side": 1,
+      "message": "same as above, don\u0027t refer to @SystemApi from 3p API.\n\n```\n\u003cp\u003eThis method checks whether the caller package name is either not present in the user disabled list or is explicitly allowed by the user.\n```",
+      "range": {
+        "startLine": 2916,
+        "startChar": 6,
+        "endLine": 2918,
+        "endChar": 37
+      },
+      "revId": "0bd36f99ba033934f4b69b12d948e2080dd79e5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7484f5c1_6f89b798",
+        "filename": "nfc/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2922,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-11-12T18:03:18Z",
+      "side": 1,
+      "message": "Should we upgrade this to a 3p API?",
+      "range": {
+        "startLine": 2922,
+        "startChar": 46,
+        "endLine": 2922,
+        "endChar": 79
+      },
+      "revId": "0bd36f99ba033934f4b69b12d948e2080dd79e5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
