@@ -86,6 +86,24 @@
       "parentUuid": "43ebad60_3e3f6843",
       "revId": "c7ff3af6ad14c52632e166d74485322e0517dd42",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f33569fc_06b2b48c",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 5884,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2024-11-12T23:44:53Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "45b5cc75_915b4ff3",
+      "revId": "c7ff3af6ad14c52632e166d74485322e0517dd42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
