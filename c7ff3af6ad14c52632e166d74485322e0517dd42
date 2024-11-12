@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9db2f866_e9ea187f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 18
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2024-11-12T21:36:00Z",
+      "side": 1,
+      "message": "A doc request and a question about the callback and how sensitive it would be for apps to start using it.",
+      "revId": "c7ff3af6ad14c52632e166d74485322e0517dd42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "327d9cc3_1ceac2e7",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 2518,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2024-11-12T21:36:00Z",
+      "side": 1,
+      "message": "Maybe add a note about why we don\u0027t want this to be public (presumably because we don\u0027t want to commit to just these specific resource info items yet)",
+      "revId": "c7ff3af6ad14c52632e166d74485322e0517dd42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43ebad60_3e3f6843",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 5884,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2024-11-12T21:36:00Z",
+      "side": 1,
+      "message": "how bad would it be for apps to override this calllback and use it for something? It\u0027s harder to enforce this not being used outside of tests, as I understand it, since apps don\u0027t invoke this method but instead implement it. (So if they just add a method called onRequiredResourcesChanged to their listener, it might just work?)\n\nWe might want a bit more enforcement here somehow, maybe some way that only enables this callback only when other test APIs have been already used?",
+      "revId": "c7ff3af6ad14c52632e166d74485322e0517dd42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
