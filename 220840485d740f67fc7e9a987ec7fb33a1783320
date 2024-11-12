@@ -95,6 +95,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e116b602_52e5afa5",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2303,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-12T03:37:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2408ddb4_1d401369",
+      "range": {
+        "startLine": 2303,
+        "startChar": 56,
+        "endLine": 2303,
+        "endChar": 83
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c641b87c_aaa4b0e4",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2303,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-12T03:37:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ce57f4b_edec06ba",
+      "range": {
+        "startLine": 2303,
+        "startChar": 19,
+        "endLine": 2303,
+        "endChar": 26
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d3280a39_96a08178",
@@ -132,6 +180,30 @@
       "side": 1,
       "message": "The configured state is specific to MediaCodec object here. We want to fail the API if its called before configuring (as component/hal won\u0027t have any information to calculate resource requirement).\n\nWe could still return Required resources while the codec is in executing state. The rational behind restricting to \"configured\" state is:\n- Since this is a Test API, limiting it to the specific test usecase.\n- Since post MediaCodec.start, the required resources are committed to the codec/component, I used that nuance to limit it.\n\nThis could as well be extended beyond configured state (until released)",
       "parentUuid": "d3280a39_96a08178",
+      "range": {
+        "startLine": 2460,
+        "startChar": 37,
+        "endLine": 2460,
+        "endChar": 67
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c1ec21b_2236f2cc",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2460,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-12T03:37:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7bfc95e2_ea6c1522",
       "range": {
         "startLine": 2460,
         "startChar": 37,
@@ -273,6 +345,78 @@
       "side": 1,
       "message": "I will work on this.",
       "parentUuid": "8871ec86_26de9108",
+      "range": {
+        "startLine": 2464,
+        "startChar": 20,
+        "endLine": 2464,
+        "endChar": 49
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6d24673_3c491230",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2464,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-12T03:37:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7c65c156_37c0b43e",
+      "range": {
+        "startLine": 2464,
+        "startChar": 12,
+        "endLine": 2464,
+        "endChar": 19
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b465f6c9_06a42814",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2464,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-12T03:37:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0eb0e653_decf95d6",
+      "range": {
+        "startLine": 2464,
+        "startChar": 49,
+        "endLine": 2464,
+        "endChar": 75
+      },
+      "revId": "220840485d740f67fc7e9a987ec7fb33a1783320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d34ccc2f_7736c508",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2464,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-12T03:37:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6a870771_40c5129c",
       "range": {
         "startLine": 2464,
         "startChar": 20,

@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd73e99c_91b7138e",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 2036,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-12T03:37:55Z",
+      "side": 1,
+      "message": "Yeah, the expectation is to query again. I have documented the same under onRequiredResourcesChanged callback.\n\nUpon receiving this notification, the updated resource requirement can be queried through {@link #getRequiredResources}.",
+      "parentUuid": "a0ce8958_231175a3",
+      "range": {
+        "startLine": 2036,
+        "startChar": 34,
+        "endLine": 2036,
+        "endChar": 60
+      },
+      "revId": "0821d818930249888b6267aca2f4978b923f2d1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "32f5af8b_416fb9db",
@@ -54,6 +78,30 @@
       "writtenOn": "2024-11-11T23:31:47Z",
       "side": 1,
       "message": "is there a way to distinguish between these two?\n\nPerhaps we could throw java.lang.UnsupportedOperationException if not implemented here and above.",
+      "range": {
+        "startLine": 2562,
+        "startChar": 15,
+        "endLine": 2563,
+        "endChar": 55
+      },
+      "revId": "0821d818930249888b6267aca2f4978b923f2d1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc09754d_ef511e85",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 2563,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-12T03:37:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "32f5af8b_416fb9db",
       "range": {
         "startLine": 2562,
         "startChar": 15,
