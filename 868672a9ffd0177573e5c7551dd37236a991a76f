@@ -16,6 +16,75 @@
       "message": "Hello @schfan@google.com,Could you help me review this CL,thanks",
       "revId": "868672a9ffd0177573e5c7551dd37236a991a76f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "344d2530_50c34fc3",
+        "filename": "core/java/android/content/pm/PackageManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1061144
+      },
+      "writtenOn": "2024-11-12T15:13:57Z",
+      "side": 1,
+      "message": "We probably need to update the javadoc for the class to mention that equals \u0026 hash were not accurate in Android 15 and below or similar.",
+      "range": {
+        "startLine": 293,
+        "startChar": 7,
+        "endLine": 294,
+        "endChar": 27
+      },
+      "revId": "868672a9ffd0177573e5c7551dd37236a991a76f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a98dfdf6_4cd37b59",
+        "filename": "core/java/android/content/pm/PackageManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 539,
+      "author": {
+        "id": 1061144
+      },
+      "writtenOn": "2024-11-12T15:13:57Z",
+      "side": 1,
+      "message": "TYPE_RESOURCE?",
+      "range": {
+        "startLine": 539,
+        "startChar": 30,
+        "endLine": 539,
+        "endChar": 42
+      },
+      "revId": "868672a9ffd0177573e5c7551dd37236a991a76f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "658e47e1_f2ef941a",
+        "filename": "core/java/android/content/pm/PackageManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 1061144
+      },
+      "writtenOn": "2024-11-12T15:13:57Z",
+      "side": 1,
+      "message": "TYPE_RESOURCE?",
+      "range": {
+        "startLine": 550,
+        "startChar": 32,
+        "endLine": 550,
+        "endChar": 44
+      },
+      "revId": "868672a9ffd0177573e5c7551dd37236a991a76f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
