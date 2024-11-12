@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acaeec2f_70841cb9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1472174
+      },
+      "writtenOn": "2024-11-12T08:09:16Z",
+      "side": 1,
+      "message": "Do we still review this cl ? I looked into the discussion and the root cause is not relevant to the concurrency of the listeners.",
+      "revId": "521dbce035e3008c1c1c17f0cef30d93aee40b6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
