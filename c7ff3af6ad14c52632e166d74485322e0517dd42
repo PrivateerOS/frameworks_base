@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7bff7a1_77059090",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 2518,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-12T22:00:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "327d9cc3_1ceac2e7",
+      "revId": "c7ff3af6ad14c52632e166d74485322e0517dd42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "43ebad60_3e3f6843",
@@ -48,6 +66,24 @@
       "writtenOn": "2024-11-12T21:36:00Z",
       "side": 1,
       "message": "how bad would it be for apps to override this calllback and use it for something? It\u0027s harder to enforce this not being used outside of tests, as I understand it, since apps don\u0027t invoke this method but instead implement it. (So if they just add a method called onRequiredResourcesChanged to their listener, it might just work?)\n\nWe might want a bit more enforcement here somehow, maybe some way that only enables this callback only when other test APIs have been already used?",
+      "revId": "c7ff3af6ad14c52632e166d74485322e0517dd42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45b5cc75_915b4ff3",
+        "filename": "media/java/android/media/MediaCodec.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 5884,
+      "author": {
+        "id": 1951601
+      },
+      "writtenOn": "2024-11-12T22:00:53Z",
+      "side": 1,
+      "message": "It is flagged and marked as TestApi, so I am not sure if it can be implemented outside of cts.\nI will discuss with you offline.",
+      "parentUuid": "43ebad60_3e3f6843",
       "revId": "c7ff3af6ad14c52632e166d74485322e0517dd42",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
