@@ -16,6 +16,23 @@
       "message": "Updated.",
       "revId": "9840396a0d80a6fe8e0ad54e903d82eed8fd0f3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15b83097_7ca51e1f",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 11
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 1351609
+      },
+      "writtenOn": "2024-11-12T18:16:25Z",
+      "side": 1,
+      "message": "Note to API council: The health part of new APIs is a cherry-pick of APIs that are already merged internally in ag/29736460",
+      "revId": "9840396a0d80a6fe8e0ad54e903d82eed8fd0f3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
