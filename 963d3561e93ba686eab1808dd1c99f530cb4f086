@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c017e082_9db00804",
+        "filename": "core/java/android/app/AppOpsManager.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2591,
+      "author": {
+        "id": 1895602
+      },
+      "writtenOn": "2024-11-12T16:04:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9e19baae_4f841c4d",
+      "revId": "963d3561e93ba686eab1808dd1c99f530cb4f086",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a8f78893_26d46147",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-11-11T17:58:50Z",
       "side": 1,
       "message": "This doesn\u0027t look 100% okay because theoretically people may persist the op name and it may have mismatch.",
+      "revId": "963d3561e93ba686eab1808dd1c99f530cb4f086",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b25a3f4_563dafa0",
+        "filename": "core/java/android/app/AppOpsManager.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 3102,
+      "author": {
+        "id": 1895602
+      },
+      "writtenOn": "2024-11-12T16:04:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a8f78893_26d46147",
       "revId": "963d3561e93ba686eab1808dd1c99f530cb4f086",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
