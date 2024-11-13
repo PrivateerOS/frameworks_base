@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c89cfa1b_bee335a6",
+        "filename": "core/java/android/os/BinderProxy.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 683,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-13T19:24:17Z",
+      "side": 1,
+      "message": "Do we want to keep this form, or always require an executor?\nEncouraging apps to run callbacks on their main thread is risky.",
+      "range": {
+        "startLine": 683,
+        "startChar": 37,
+        "endLine": 683,
+        "endChar": 75
+      },
+      "revId": "e8680e73720856cd6d47de7c68e478ff81d36a8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc5246e7_37ddc061",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 471,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-11-13T19:24:17Z",
+      "side": 1,
+      "message": "Do we want to keep this form, or always require an executor?\nLetting apps run callbacks on binder threads risks causing binder thread exhaustion and deadlocks.",
+      "revId": "e8680e73720856cd6d47de7c68e478ff81d36a8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
