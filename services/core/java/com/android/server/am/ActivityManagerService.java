@@ -13041,24 +13041,25 @@ public class ActivityManagerService extends IActivityManager.Stub
                 }
             }
             if (!brief) {
+                /* estimate how much memory would be freed by killing all
+                 * cached processes. exclude pages in the PSS that are swapped out,
+                 * since freeing a swapped-out page doesn't result in freeing an
+                 * actual page */
+                long cachedAvailablePss = cachedPss - cachedSwapPss;
                 if (!opts.isCompact) {
                     pw.print("Total RAM: "); pw.print(stringifyKBSize(memInfo.getTotalSizeKb()));
                     pw.print(" (status ");
                     mAppProfiler.dumpLastMemoryLevelLocked(pw);
                     pw.print(" Free RAM: ");
-                    pw.print(stringifyKBSize(cachedPss + memInfo.getCachedSizeKb()
-                            + memInfo.getFreeSizeKb()));
+                    pw.print(stringifyKBSize(cachedAvailablePss + memInfo.getAvailableSizeKb()));
                     pw.print(" (");
-                    pw.print(stringifyKBSize(cachedPss));
+                    pw.print(stringifyKBSize(cachedAvailablePss));
                     pw.print(" cached pss + ");
                     pw.print(stringifyKBSize(memInfo.getCachedSizeKb()));
-                    pw.print(" cached kernel + ");
-                    pw.print(stringifyKBSize(memInfo.getFreeSizeKb()));
-                    pw.println(" free)");
+                    pw.println(" available)");
                 } else {
                     pw.print("ram,"); pw.print(memInfo.getTotalSizeKb()); pw.print(",");
-                    pw.print(cachedPss + memInfo.getCachedSizeKb()
-                            + memInfo.getFreeSizeKb()); pw.print(",");
+                    pw.print(cachedAvailablePss + memInfo.getAvailableSizeKb()); pw.print(",");
                     pw.println(ss[INDEX_TOTAL_PSS] - cachedPss);
                 }
             }

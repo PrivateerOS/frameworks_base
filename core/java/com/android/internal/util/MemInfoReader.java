@@ -88,6 +88,13 @@ public final class MemInfoReader {
     }
 
     /**
+     * Approximate amount of RAM that is available.
+     */
+    public long getAvailableSizeKb() {
+        return mInfos[Debug.MEMINFO_AVAILABLE];
+    }
+
+    /**
      * Amount of RAM that the kernel is being used for caches, not counting caches
      * that are mapped in to processes.
      */

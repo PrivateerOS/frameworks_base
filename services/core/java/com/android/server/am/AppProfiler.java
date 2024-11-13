@@ -1856,8 +1856,7 @@ public class AppProfiler {
             memInfoBuilder.append(" volatile\n");
         }
         memInfoBuilder.append("  Free RAM: ");
-        memInfoBuilder.append(stringifyKBSize(cachedPss + memInfo.getCachedSizeKb()
-                + memInfo.getFreeSizeKb()));
+        memInfoBuilder.append(stringifyKBSize(cachedPss + memInfo.getAvailableSizeKb()));
         memInfoBuilder.append("\n");
         long kernelUsed = memInfo.getKernelUsedSizeKb();
         final long ionHeap = Debug.getIonHeapsSizeKb();
@@ -1934,10 +1933,11 @@ public class AppProfiler {
 
         // Note: ION/DMA-BUF heap pools are reclaimable and hence, they are included as part of
         // memInfo.getCachedSizeKb().
+        long lostRAM = memInfo.getTotalSizeKb() - memInfo.getAvailableSizeKb()
+                - memInfo.getKernelUsedSizeForLostRamKb() - memInfo.getZramTotalSizeKb()
+                - totalPss;
         memInfoBuilder.append("  Lost RAM: ");
-        memInfoBuilder.append(stringifyKBSize(memInfo.getTotalSizeKb()
-                - (totalPss - totalSwapPss) - memInfo.getFreeSizeKb() - memInfo.getCachedSizeKb()
-                - kernelUsed - memInfo.getZramTotalSizeKb()));
+        memInfoBuilder.append(stringifyKBSize(lostRAM));
         memInfoBuilder.append("\n");
         Slog.i(TAG, "Low on memory:");
         Slog.i(TAG, shortNativeBuilder.toString());
