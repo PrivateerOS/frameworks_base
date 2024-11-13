@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cafadb9e_ba48c52b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2024-11-13T18:35:54Z",
+      "side": 1,
+      "message": "Check with Ted to know the best way to be able to progress the flag workflow after this change. E.g. your existing workflow may get stuck after this CL so you might want to roll it back. (Check with Ted for the correct sequence of steps)",
+      "revId": "2c2b652c07e37514130555c2c7295b2b994a29e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
