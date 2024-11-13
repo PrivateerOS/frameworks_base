@@ -34,6 +34,23 @@
       "parentUuid": "cafadb9e_ba48c52b",
       "revId": "2c2b652c07e37514130555c2c7295b2b994a29e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46bc9f1c_13655bcb",
+        "filename": "AconfigFlags.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1065,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2024-11-13T20:54:41Z",
+      "side": 1,
+      "message": "This is changing the container from system, but leaving it in the framework-minus-apex-aconfig-declarations gorup above, which means that framework code is using the un-exported version of the generated code that will be owned by another container.\n\nI also see that the matching CTS test is using this non-exported version of the flags and not compiling with `sdk_version: test` (or current), which is wrong too.  https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:cts/tests/tests/vcn/Android.bp;l\u003d43\n\nPlease see go/android-flag-containers",
+      "revId": "2c2b652c07e37514130555c2c7295b2b994a29e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
