@@ -373,6 +373,10 @@ public final class MediaSessionManager {
             @NonNull OnActiveSessionsChangedListener sessionListener,
             @Nullable ComponentName notificationListener, int userId,
             @Nullable Executor executor) {
+        if (mService == null) {
+            Log.e(TAG, "MediaSessionService handle is null.");
+            return;
+        }
         Objects.requireNonNull(sessionListener, "sessionListener shouldn't be null");
         if (executor == null) {
             executor = new HandlerExecutor(new Handler());
