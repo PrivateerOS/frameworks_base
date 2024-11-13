@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "935c22fa_d2b9b75d",
+        "filename": "core/java/android/content/pm/PackageManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1902359
+      },
+      "writtenOn": "2024-11-13T01:48:55Z",
+      "side": 1,
+      "message": "I have added comments according to your reply. Could you please confirm if this meets your expectation?",
+      "parentUuid": "344d2530_50c34fc3",
+      "range": {
+        "startLine": 293,
+        "startChar": 7,
+        "endLine": 294,
+        "endChar": 27
+      },
+      "revId": "868672a9ffd0177573e5c7551dd37236a991a76f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a98dfdf6_4cd37b59",
         "filename": "core/java/android/content/pm/PackageManager.java",
         "patchSetId": 3
@@ -54,6 +78,30 @@
       "writtenOn": "2024-11-12T15:13:57Z",
       "side": 1,
       "message": "TYPE_RESOURCE?",
+      "range": {
+        "startLine": 539,
+        "startChar": 30,
+        "endLine": 539,
+        "endChar": 42
+      },
+      "revId": "868672a9ffd0177573e5c7551dd37236a991a76f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2dad5957_4aa74fea",
+        "filename": "core/java/android/content/pm/PackageManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 539,
+      "author": {
+        "id": 1902359
+      },
+      "writtenOn": "2024-11-13T01:48:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a98dfdf6_4cd37b59",
       "range": {
         "startLine": 539,
         "startChar": 30,
@@ -77,6 +125,30 @@
       "writtenOn": "2024-11-12T15:13:57Z",
       "side": 1,
       "message": "TYPE_RESOURCE?",
+      "range": {
+        "startLine": 550,
+        "startChar": 32,
+        "endLine": 550,
+        "endChar": 44
+      },
+      "revId": "868672a9ffd0177573e5c7551dd37236a991a76f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ac0c827_dcdad108",
+        "filename": "core/java/android/content/pm/PackageManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 1902359
+      },
+      "writtenOn": "2024-11-13T01:48:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "658e47e1_f2ef941a",
       "range": {
         "startLine": 550,
         "startChar": 32,
