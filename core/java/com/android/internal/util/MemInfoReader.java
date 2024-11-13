@@ -88,10 +88,18 @@ public final class MemInfoReader {
     }
 
     /**
+<<<<<<< PATCH SET (d62231 address negative free RAM &  improve reporting of available )
+     * Approximate amount of RAM that is available.
+     */
+    public long getAvailableSizeKb() {
+        return mInfos[Debug.MEMINFO_AVAILABLE];
+||||||| BASE
+=======
      * Amount of RAM that used by shared memory (shmem) and tmpfs
      */
     public long getShmemSizeKb() {
         return mInfos[Debug.MEMINFO_SHMEM];
+>>>>>>> BASE      (9fe821 Merge "Revert "Compat-framework on ravenwood"" into main)
     }
 
     /**
