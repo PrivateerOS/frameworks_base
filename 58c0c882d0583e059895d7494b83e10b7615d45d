@@ -50,6 +50,30 @@
       ],
       "revId": "58c0c882d0583e059895d7494b83e10b7615d45d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42b5bf09_e337e0f6",
+        "filename": "core/java/android/os/RemoteCallbackList.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-11-14T21:01:35Z",
+      "side": 1,
+      "message": "Yes this is intended. We want the caller to use this API to provide an Executor for the same reason that we want addFrozenStateChangeCallback to take an Executor.",
+      "parentUuid": "095fa736_615bfcfb",
+      "range": {
+        "startLine": 298,
+        "startChar": 32,
+        "endLine": 298,
+        "endChar": 43
+      },
+      "revId": "58c0c882d0583e059895d7494b83e10b7615d45d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
