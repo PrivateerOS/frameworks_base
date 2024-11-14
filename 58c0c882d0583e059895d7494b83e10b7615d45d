@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "095fa736_615bfcfb",
+        "filename": "core/java/android/os/RemoteCallbackList.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2024-11-14T20:51:22Z",
+      "side": 1,
+      "message": "This is now marked as an API (same with the getter), was this intended or should this be @hide?",
+      "range": {
+        "startLine": 298,
+        "startChar": 32,
+        "endLine": 298,
+        "endChar": 43
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "3f4df9f4_b31a5dca",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/RemoteCallbackList.java",
+              "range": {
+                "startLine": 298,
+                "startChar": 0,
+                "endLine": 299,
+                "endChar": 0
+              },
+              "replacement": "        public @NonNull Builder setExecutor(@NonNull @CallbackExecutor Executor executor)\n                throws UnsupportedOperationException {\n"
+            },
+            {
+              "path": "core/java/android/os/RemoteCallbackList.java",
+              "range": {
+                "startLine": 371,
+                "startChar": 0,
+                "endLine": 372,
+                "endChar": 0
+              },
+              "replacement": "    public @Nullable Executor getExecutor() throws UnsupportedOperationException {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "58c0c882d0583e059895d7494b83e10b7615d45d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
