@@ -16,6 +16,23 @@
       "message": "Spoke with @rpius@google.com offline. Given the additional security benefits that I\u0027ve been told ranging offers over other proximity technologies, it is conceivable that a developer building a device companion app or similar might want to avoid distributing to devices that don\u0027t support this.",
       "revId": "1ef797766904e32acc48a3ca775147123b855e81",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "817bd8d8_fa24eaa8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-11-14T19:22:12Z",
+      "side": 1,
+      "message": "Adding tyler for API +2.",
+      "revId": "1ef797766904e32acc48a3ca775147123b855e81",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
