@@ -74,6 +74,30 @@
       },
       "revId": "58c0c882d0583e059895d7494b83e10b7615d45d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad1e6dc5_9b99fb28",
+        "filename": "core/java/android/os/RemoteCallbackList.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2024-11-14T21:16:39Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "42b5bf09_e337e0f6",
+      "range": {
+        "startLine": 298,
+        "startChar": 32,
+        "endLine": 298,
+        "endChar": 43
+      },
+      "revId": "58c0c882d0583e059895d7494b83e10b7615d45d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
