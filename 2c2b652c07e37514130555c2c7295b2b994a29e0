@@ -51,6 +51,24 @@
       "message": "This is changing the container from system, but leaving it in the framework-minus-apex-aconfig-declarations gorup above, which means that framework code is using the un-exported version of the generated code that will be owned by another container.\n\nI also see that the matching CTS test is using this non-exported version of the flags and not compiling with `sdk_version: test` (or current), which is wrong too.  https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:cts/tests/tests/vcn/Android.bp;l\u003d43\n\nPlease see go/android-flag-containers",
       "revId": "2c2b652c07e37514130555c2c7295b2b994a29e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a42b0ce5_5a399c8b",
+        "filename": "AconfigFlags.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1065,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-11-14T05:52:00Z",
+      "side": 1,
+      "message": "Thanks for the guidance! I updated the the framework code and CTS to include the \"exported\" mode flag lib. Can you take another look?\n\nAs for the `sdk_version` for CTS, we access three hidden APIs in the tests and I agree we should have exposed them as @TestApi. However, the VCN code will be moved to mainline module. Mainline does not support @TestApi and our API councilor\u0027s guidance is to not expose these interfaces as @SystemApi and let the tests access hidden APIs.",
+      "parentUuid": "46bc9f1c_13655bcb",
+      "revId": "2c2b652c07e37514130555c2c7295b2b994a29e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
