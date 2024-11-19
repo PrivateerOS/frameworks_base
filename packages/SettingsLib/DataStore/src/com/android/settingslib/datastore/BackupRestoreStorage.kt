@@ -245,6 +245,22 @@ abstract class BackupRestoreStorage : BackupHelper {
             }
             state.clear()
         }
+        finally {
+            if (dataInputStream != null) {
+                try {
+                    dataInputStream.close();
+                } catch (e: IOException) {
+                    Log.d(LOG_TAG, "dataInputStream close exception")
+                }
+            }
+            if (fileInputStream != null) {
+                try {
+                    fileInputStream.close();
+                } catch (e: IOException) {
+                    Log.d(LOG_TAG, "fileInputStream close exception")
+                }
+            }
+        }
     }
 
     private fun ParcelFileDescriptor.writeAndClearEntityStates() {
