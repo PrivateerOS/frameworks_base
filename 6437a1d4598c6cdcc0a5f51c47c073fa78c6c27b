@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9d3cbbd_698c3053",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2024-11-19T21:57:34Z",
+      "side": 1,
+      "message": "Please make sure to take the updated patch from patchset 2, as the original one had a bug with duplicated assets in the new AseetManager",
+      "revId": "6437a1d4598c6cdcc0a5f51c47c073fa78c6c27b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
