@@ -16,6 +16,24 @@
       "message": "I think this should be defined [where the flag is declared](https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:packages/modules/Uwb/ranging/flags/Android.bp), not here.  That module owns the contents of this library, not the framework.",
       "revId": "0f7fc8f08291d82838d8a4e86ff22f4ba55dfbf1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a33fe814_8e6ab445",
+        "filename": "AconfigFlags.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1476,
+      "author": {
+        "id": 1944425
+      },
+      "writtenOn": "2024-11-19T15:33:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "734985ae_2a067faa",
+      "revId": "0f7fc8f08291d82838d8a4e86ff22f4ba55dfbf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
