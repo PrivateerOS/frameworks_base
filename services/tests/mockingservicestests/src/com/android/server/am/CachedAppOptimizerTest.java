@@ -1056,7 +1056,13 @@ public final class CachedAppOptimizerTest {
         }
 
         @Override
-        public void performCompaction(CachedAppOptimizer.CompactProfile profile, int pid)
+        public void performCompaction(CachedAppOptimizer.CompactProfile profile, int uid, int pid)
+                throws IOException {
+            mRss = mRssAfterCompaction;
+        }
+
+        @Override
+        public void performNativeCompaction(CachedAppOptimizer.CompactProfile profile, int pid)
                 throws IOException {
             mRss = mRssAfterCompaction;
         }
