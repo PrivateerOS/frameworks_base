@@ -58,7 +58,8 @@ public class DecorContext extends ContextThemeWrapper {
             displayContext = baseContext.createConfigurationContext(Configuration.EMPTY);
             displayContext.updateDisplay(Display.DEFAULT_DISPLAY);
         } else {
-            displayContext = baseContext.createDisplayContext(display);
+            displayContext = baseContext.createConfigurationContext(Configuration.EMPTY);
+            displayContext.updateDisplay(display.getDisplayId());
         }
         attachBaseContext(displayContext);
     }
