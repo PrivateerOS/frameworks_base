@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "67795bef_f10a11c2",
+        "filename": "media/java/android/media/MediaCodecInfo.java",
+        "patchSetId": 33
+      },
+      "lineNbr": 1071,
+      "author": {
+        "id": 1895465
+      },
+      "writtenOn": "2024-11-25T22:47:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "feff96d8_de824ced",
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "c91a9e50_b3fb2613",
         "filename": "media/java/android/media/MediaCodecInfo.java",
         "patchSetId": 33
@@ -48,6 +66,24 @@
       "writtenOn": "2024-11-25T21:19:39Z",
       "side": 1,
       "message": "nit: for consistency, `native_createFromProfileLevel`",
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69b2f478_fdbd211d",
+        "filename": "media/java/android/media/MediaCodecInfo.java",
+        "patchSetId": 33
+      },
+      "lineNbr": 1396,
+      "author": {
+        "id": 1895465
+      },
+      "writtenOn": "2024-11-25T22:47:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "17922f1f_647095dc",
       "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -93,6 +129,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "370e9076_c5fe1576",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1895465
+      },
+      "writtenOn": "2024-11-25T22:47:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "85126790_a5fde1cc",
+      "range": {
+        "startLine": 406,
+        "startChar": 0,
+        "endLine": 410,
+        "endChar": 0
+      },
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "89a47e7e_f7358f9e",
@@ -128,6 +188,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b075d2c4_7c0fb95e",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1895465
+      },
+      "writtenOn": "2024-11-25T22:47:27Z",
+      "side": 1,
+      "message": "Deleted",
+      "parentUuid": "89a47e7e_f7358f9e",
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fd6af0e0_856d2c34",
@@ -159,6 +237,24 @@
           ]
         }
       ],
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ffc78ffb_41f3c27a",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 459,
+      "author": {
+        "id": 1895465
+      },
+      "writtenOn": "2024-11-25T22:47:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fd6af0e0_856d2c34",
       "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -214,6 +310,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6126ce61_916c3b10",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 735,
+      "author": {
+        "id": 1895465
+      },
+      "writtenOn": "2024-11-25T22:47:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a827769a_1ddbdf6a",
+      "range": {
+        "startLine": 735,
+        "startChar": 58,
+        "endLine": 735,
+        "endChar": 69
+      },
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9cd4cd71_ccda0098",
@@ -249,6 +369,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "eccc0269_bebfb118",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 787,
+      "author": {
+        "id": 1895465
+      },
+      "writtenOn": "2024-11-25T22:47:27Z",
+      "side": 1,
+      "message": "Yes it is",
+      "parentUuid": "9cd4cd71_ccda0098",
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4fcc5f1f_f4d1737d",
@@ -262,6 +400,24 @@
       "writtenOn": "2024-11-25T21:19:39Z",
       "side": 1,
       "message": "move this definition to a header file `android_media_CodecCapabilities.h` and include the header in this and other files.",
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f35ac0f0_51438711",
+        "filename": "media/jni/android_media_MediaCodec.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1895465
+      },
+      "writtenOn": "2024-11-25T22:47:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4fcc5f1f_f4d1737d",
       "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
