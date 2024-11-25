@@ -1,0 +1,269 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "feff96d8_de824ced",
+        "filename": "media/java/android/media/MediaCodecInfo.java",
+        "patchSetId": 33
+      },
+      "lineNbr": 1071,
+      "author": {
+        "id": 1018606
+      },
+      "writtenOn": "2024-11-25T21:19:39Z",
+      "side": 1,
+      "message": "we might just want to throw NullPointerException here.",
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c91a9e50_b3fb2613",
+        "filename": "media/java/android/media/MediaCodecInfo.java",
+        "patchSetId": 33
+      },
+      "lineNbr": 1284,
+      "author": {
+        "id": 1018606
+      },
+      "writtenOn": "2024-11-25T21:19:39Z",
+      "side": 1,
+      "message": "optional: these can be easily cached into the Java object",
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17922f1f_647095dc",
+        "filename": "media/java/android/media/MediaCodecInfo.java",
+        "patchSetId": 33
+      },
+      "lineNbr": 1396,
+      "author": {
+        "id": 1018606
+      },
+      "writtenOn": "2024-11-25T21:19:39Z",
+      "side": 1,
+      "message": "nit: for consistency, `native_createFromProfileLevel`",
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85126790_a5fde1cc",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1018606
+      },
+      "writtenOn": "2024-11-25T21:19:39Z",
+      "side": 1,
+      "message": "nit: use a single SetIntArrayRegion()",
+      "range": {
+        "startLine": 406,
+        "startChar": 0,
+        "endLine": 410,
+        "endChar": 0
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "1c116293_7e93a341",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/jni/android_media_CodecCapabilities.cpp",
+              "range": {
+                "startLine": 406,
+                "startChar": 0,
+                "endLine": 410,
+                "endChar": 0
+              },
+              "replacement": "    env-\u003eSetIntArrayRegion(colorFormatsArray, 0, colorFormats.size(),\n            reinterpret_cast\u003cconst jint*\u003e(colorFormats.data()));\n"
+            }
+          ]
+        }
+      ],
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89a47e7e_f7358f9e",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1018606
+      },
+      "writtenOn": "2024-11-25T21:19:39Z",
+      "side": 1,
+      "message": "is this check necessary? convertToJavaXXX() handles nullptr so doesn\u0027t seem necessary",
+      "fixSuggestions": [
+        {
+          "fixId": "f624c9d2_b9d43e16",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/jni/android_media_CodecCapabilities.cpp",
+              "range": {
+                "startLine": 423,
+                "startChar": 0,
+                "endLine": 427,
+                "endChar": 0
+              },
+              "replacement": "    std::shared_ptr\u003cEncoderCapabilities\u003e encoderCaps \u003d codecCaps-\u003egetEncoderCapabilities();\n    jEncoderCaps \u003d convertToJavaEncoderCapabilities(env, encoderCaps);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd6af0e0_856d2c34",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 459,
+      "author": {
+        "id": 1018606
+      },
+      "writtenOn": "2024-11-25T21:19:39Z",
+      "side": 1,
+      "message": "nit: comment on the lifetime",
+      "fixSuggestions": [
+        {
+          "fixId": "370b03d4_48738ce7",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/jni/android_media_CodecCapabilities.cpp",
+              "range": {
+                "startLine": 459,
+                "startChar": 0,
+                "endLine": 459,
+                "endChar": 0
+              },
+              "replacement": "    // The native CodecCapabilities won\u0027t be destructed until process ends.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a827769a_1ddbdf6a",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 735,
+      "author": {
+        "id": 1018606
+      },
+      "writtenOn": "2024-11-25T21:19:39Z",
+      "side": 1,
+      "message": "this may be unnecessary as const char * -\u003e string conversion is implicit",
+      "range": {
+        "startLine": 735,
+        "startChar": 58,
+        "endLine": 735,
+        "endChar": 69
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "e80758de_329efffa",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/jni/android_media_CodecCapabilities.cpp",
+              "range": {
+                "startLine": 735,
+                "startChar": 0,
+                "endLine": 736,
+                "endChar": 0
+              },
+              "replacement": "    bool isFeatureRequired \u003d codecCaps-\u003eisFeatureRequired(nameStr);\n"
+            },
+            {
+              "path": "media/jni/android_media_CodecCapabilities.cpp",
+              "range": {
+                "startLine": 761,
+                "startChar": 0,
+                "endLine": 762,
+                "endChar": 0
+              },
+              "replacement": "    bool isFeatureSupported \u003d codecCaps-\u003eisFeatureSupported(nameStr);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9cd4cd71_ccda0098",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 787,
+      "author": {
+        "id": 1018606
+      },
+      "writtenOn": "2024-11-25T21:19:39Z",
+      "side": 1,
+      "message": "if this object is not used then this should be a static native from Java",
+      "fixSuggestions": [
+        {
+          "fixId": "c6d0f001_dc91dfaf",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/jni/android_media_CodecCapabilities.cpp",
+              "range": {
+                "startLine": 786,
+                "startChar": 0,
+                "endLine": 788,
+                "endChar": 0
+              },
+              "replacement": "static jobject android_media_CodecCapabilities_CreateFromProfileLevel(JNIEnv *env, jstring mediaType,\n        jint profile, jint level) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4fcc5f1f_f4d1737d",
+        "filename": "media/jni/android_media_MediaCodec.cpp",
+        "patchSetId": 33
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1018606
+      },
+      "writtenOn": "2024-11-25T21:19:39Z",
+      "side": 1,
+      "message": "move this definition to a header file `android_media_CodecCapabilities.h` and include the header in this and other files.",
+      "revId": "4973d7f7dea018b0d1fdd9332d3b424c65adfa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
