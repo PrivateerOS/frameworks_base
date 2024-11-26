@@ -1,0 +1,49 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58ff667e_0600a72a",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 36
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1018606
+      },
+      "writtenOn": "2024-11-26T00:08:07Z",
+      "side": 1,
+      "message": "nit: convertToJavaCodecCapabiliites",
+      "fixSuggestions": [
+        {
+          "fixId": "9eda84ef_8885114a",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/jni/android_media_CodecCapabilities.cpp",
+              "range": {
+                "startLine": 360,
+                "startChar": 0,
+                "endLine": 361,
+                "endChar": 0
+              },
+              "replacement": "jobject convertToJavaCodecCapabilities(\n"
+            },
+            {
+              "path": "media/jni/android_media_CodecCapabilities.cpp",
+              "range": {
+                "startLine": 818,
+                "startChar": 0,
+                "endLine": 819,
+                "endChar": 0
+              },
+              "replacement": "    jobject jCodecCaps \u003d convertToJavaCodecCapabilities(env, codecCaps);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "62c41fc73e44b91b4c819a2958aa9075646dd309",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
