@@ -44,6 +44,24 @@
       ],
       "revId": "62c41fc73e44b91b4c819a2958aa9075646dd309",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8749b1cd_7974bb56",
+        "filename": "media/jni/android_media_CodecCapabilities.cpp",
+        "patchSetId": 36
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1895465
+      },
+      "writtenOn": "2024-11-26T00:13:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "58ff667e_0600a72a",
+      "revId": "62c41fc73e44b91b4c819a2958aa9075646dd309",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
