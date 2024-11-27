@@ -16,6 +16,29 @@
       "message": "This fix looks OK as a precaution, but I\u0027m surprised if we\u0027re actually encountering null `extras` bundles in practice? AFAIK, NFC should *always* provide some `EXTRA_INTENT` when invoking this activity.",
       "revId": "c5c47cc19eac90ad44271513e2714cfeb9dcdc5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7d50459a_61000884",
+        "filename": "core/java/com/android/internal/app/NfcResolverActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1809300
+      },
+      "writtenOn": "2024-11-27T14:30:43Z",
+      "side": 1,
+      "message": "This should probably use the same `getText()` call for the default if there\u0027s no extras.",
+      "range": {
+        "startLine": 51,
+        "startChar": 88,
+        "endLine": 51,
+        "endChar": 93
+      },
+      "revId": "c5c47cc19eac90ad44271513e2714cfeb9dcdc5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
