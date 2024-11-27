@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "897fb574_98a6ab09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1809300
+      },
+      "writtenOn": "2024-11-27T14:28:25Z",
+      "side": 1,
+      "message": "This fix looks OK as a precaution, but I\u0027m surprised if we\u0027re actually encountering null `extras` bundles in practice? AFAIK, NFC should *always* provide some `EXTRA_INTENT` when invoking this activity.",
+      "revId": "c5c47cc19eac90ad44271513e2714cfeb9dcdc5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
