@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "947a3729_53b8e061",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3414932
+      },
+      "writtenOn": "2024-11-27T18:35:18Z",
+      "side": 1,
+      "message": "This is and alternative solution to https://android-review.googlesource.com/c/platform/frameworks/base/+/3338478 by adding an attribute to AndroidManifest.xml to let apps toggle XOM for execute-only sections.",
+      "revId": "b29a9e3c513908a53ad9455a73c2f602c4c5f940",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
