@@ -45,6 +45,8 @@ import com.google.zxing.common.HybridBinarizer;
 import java.io.IOException;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.Executors;
@@ -402,9 +404,16 @@ public class QrCamera extends Handler {
         final double winRatio = getRatio(windowSize.getWidth(), windowSize.getHeight());
         double bestChoiceRatio = 0;
         Size bestChoice = new Size(0, 0);
-        for (Camera.Size size : parameters.getSupportedPreviewSizes()) {
+        List<Camera.Size> supportedPreviewSizes = parameters.getSupportedPreviewSizes();
+        Collections.sort(supportedPreviewSizes, new Comparator<Camera.Size>() {
+            @Override
+            public int compare(Camera.Size size1, Camera.Size size2) {
+                return Integer.compare(size1.width * size1.height, size2.width * size2.height);
+            }
+        });
+        for (Camera.Size size : supportedPreviewSizes) {
             double ratio = getRatio(size.width, size.height);
-            if (size.height * size.width > bestChoice.getWidth() * bestChoice.getHeight()
+            if (size.height * size.width >= bestChoice.getWidth() * bestChoice.getHeight()
                     && (Math.abs(bestChoiceRatio - winRatio) / winRatio > minRatioDiffPercent
                     || Math.abs(ratio - winRatio) / winRatio <= minRatioDiffPercent)) {
                 bestChoice = new Size(size.width, size.height);
