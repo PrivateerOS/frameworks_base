@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7835fed7_fd55b459",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1030,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-28T08:49:51Z",
+      "side": 1,
+      "message": "How is the error ensured? User won\u0027t experience the error if they called tryDrop once, but never call it again.",
+      "range": {
+        "startLine": 1030,
+        "startChar": 11,
+        "endLine": 1030,
+        "endChar": 30
+      },
+      "revId": "54b99a36f14aa40e8b98506501f8af270cc803f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
