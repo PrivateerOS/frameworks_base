@@ -16,6 +16,24 @@
       "message": "`android.net.HttpEngine.Builder` should be `android.net.HttpEngine$Builder` as it is an inner class, the same for `ndroid.net.UrlRequest.Builder`",
       "revId": "758e3de17e4f8048c2a04df278581651f4f68bf9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2158191_7cc1e774",
+        "filename": "config/preloaded-classes",
+        "patchSetId": 1
+      },
+      "lineNbr": 5611,
+      "author": {
+        "id": 1979915
+      },
+      "writtenOn": "2024-11-28T16:36:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1123d586_6314dbbd",
+      "revId": "758e3de17e4f8048c2a04df278581651f4f68bf9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
