@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42e47d0c_c2c83630",
+        "filename": "boot/preloaded-classes",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1556717
+      },
+      "writtenOn": "2024-11-28T16:45:48Z",
+      "side": 1,
+      "message": "I am worried that changes to this file would be immediately reverted by automated tools such as http://ag/29952708 - what assurances do we have this won\u0027t happen? Should we have these in frameworks/base/boot/boot-image-profile-extra.txt instead (or in addition)?",
+      "revId": "3f5a9652031235ec27a04e73bdf437b967791029",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af9907c0_d5dcb539",
+        "filename": "boot/preloaded-classes",
+        "patchSetId": 4
+      },
+      "lineNbr": 5606,
+      "author": {
+        "id": 1556717
+      },
+      "writtenOn": "2024-11-28T16:45:48Z",
+      "side": 1,
+      "message": "I would only keep this one, which will eventually preload everything else in its static initializer. Listing other classes is pointless and confusing.\n\nSame in other file.",
+      "range": {
+        "startLine": 5606,
+        "startChar": 0,
+        "endLine": 5606,
+        "endChar": 22
+      },
+      "revId": "3f5a9652031235ec27a04e73bdf437b967791029",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
