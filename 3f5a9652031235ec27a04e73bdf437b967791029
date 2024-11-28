@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6908910b_cf5bf8ca",
+        "filename": "boot/preloaded-classes",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1979915
+      },
+      "writtenOn": "2024-11-28T17:29:26Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "f4feff8c_ea0d3354",
+      "revId": "3f5a9652031235ec27a04e73bdf437b967791029",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "af9907c0_d5dcb539",
@@ -49,6 +67,30 @@
       "writtenOn": "2024-11-28T16:45:48Z",
       "side": 1,
       "message": "I would only keep this one, which will eventually preload everything else in its static initializer. Listing other classes is pointless and confusing.\n\nSame in other file.",
+      "range": {
+        "startLine": 5606,
+        "startChar": 0,
+        "endLine": 5606,
+        "endChar": 22
+      },
+      "revId": "3f5a9652031235ec27a04e73bdf437b967791029",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8510cab6_c156a8bc",
+        "filename": "boot/preloaded-classes",
+        "patchSetId": 4
+      },
+      "lineNbr": 5606,
+      "author": {
+        "id": 1979915
+      },
+      "writtenOn": "2024-11-28T17:29:26Z",
+      "side": 1,
+      "message": "I don\u0027t have a super strong opinion.\nOn one hand I don\u0027t want us to diverge too far from the list the automation outputs based on the benchmark. On the other hand, we are updateable code and this file is not, so I imagine we will have to mimic what the automation writes here over time in the updateable static initialiser.",
+      "parentUuid": "af9907c0_d5dcb539",
       "range": {
         "startLine": 5606,
         "startChar": 0,
