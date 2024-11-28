@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "21dd5a78_e0e7560c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-11-28T01:04:26Z",
+      "side": 1,
+      "message": "also added in comment.",
+      "parentUuid": "3863d16c_2a8f7733",
+      "range": {
+        "startLine": 10,
+        "startChar": 5,
+        "endLine": 10,
+        "endChar": 9
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3bdd60b7_6560d052",
@@ -95,6 +119,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1bec62a_caba04a1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-11-28T01:04:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3bdd60b7_6560d052",
+      "range": {
+        "startLine": 34,
+        "startChar": 17,
+        "endLine": 34,
+        "endChar": 19
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d43286c1_ef5cea9a",
@@ -108,6 +156,30 @@
       "writtenOn": "2024-06-19T06:46:17Z",
       "side": 1,
       "message": "i think the word \"close\" here is a bit misleading or has a room for different interpretations. it\u0027s not closing anything. in my understanding, this method provides a way to drop IBinder earlier, without having to wait for BinderProxy to be GC\u0027ed. i\u0027d suggest using \"drop\".\n\nin addition, unlike other methods in this class, this method does not operate on the remote binder object, but on the proxy itself.\n\nlastly, the name doesn\u0027t reflect the fact that this may fail.\n\nso, how about `tryDrop`, `tryDropBeforeGc`, or similar?",
+      "range": {
+        "startLine": 496,
+        "startChar": 21,
+        "endLine": 496,
+        "endChar": 26
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d60ebac2_535690ea",
+        "filename": "core/java/android/os/BinderProxy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-11-28T01:04:26Z",
+      "side": 1,
+      "message": "-\u003e tryDrop",
+      "parentUuid": "d43286c1_ef5cea9a",
       "range": {
         "startLine": 496,
         "startChar": 21,
@@ -369,6 +441,30 @@
       "side": 1,
       "message": "(let me try your idea though)",
       "parentUuid": "2ce51ebf_02191cbf",
+      "range": {
+        "startLine": 889,
+        "startChar": 51,
+        "endLine": 889,
+        "endChar": 76
+      },
+      "revId": "63aa5fcf02586ae44823dd90a32b0451524856ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50bb0ba9_00190065",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 889,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-11-28T01:04:26Z",
+      "side": 1,
+      "message": "Updated comment to reflect what you said.",
+      "parentUuid": "50dd827e_652cb9fe",
       "range": {
         "startLine": 889,
         "startChar": 51,
