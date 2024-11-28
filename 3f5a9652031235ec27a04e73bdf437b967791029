@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f4feff8c_ea0d3354",
+        "filename": "boot/preloaded-classes",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1965996
+      },
+      "writtenOn": "2024-11-28T17:07:54Z",
+      "side": 1,
+      "message": "We can add it to the `frameworks/base/boot/boot-image-profile-extra.txt` but this is an extra profile and doesn\u0027t guarantee the class to be preloaded (likely it will be preloaded normally if no blocker), but the preloaded-classes file is enforcing the preloading, so I recommend keeping them at preloaded-classes\n\nI can add those two classes to our automation to make sure we keep them when we update!",
+      "parentUuid": "42e47d0c_c2c83630",
+      "revId": "3f5a9652031235ec27a04e73bdf437b967791029",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "af9907c0_d5dcb539",
         "filename": "boot/preloaded-classes",
         "patchSetId": 4
