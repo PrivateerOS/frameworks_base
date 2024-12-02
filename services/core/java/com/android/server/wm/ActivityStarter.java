@@ -1361,7 +1361,8 @@ class ActivityStarter {
                 request.voiceInteractor, startFlags, checkedOptions,
                 inTask, inTaskFragment, balVerdict, intentGrants, realCallingUid);
 
-        if (request.outActivity != null) {
+        if (request.outActivity != null &&
+                ActivityManager.isStartResultSuccessful(mLastStartActivityResult)) {
             request.outActivity[0] = mLastStartActivityRecord;
         }
 
