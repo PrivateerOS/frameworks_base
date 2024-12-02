@@ -22,6 +22,30 @@
       },
       "revId": "54b99a36f14aa40e8b98506501f8af270cc803f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65194afb_9404ebcb",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1030,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-02T18:04:30Z",
+      "side": 1,
+      "message": "Yeah, if tryDrop is called once, then there is no error, and the resources are freed.\n\nThe error case should happen when you have:\n\n1. sp\u003cIBinder\u003e a \u003d make native binder;\n2. java IBinder b \u003d ... javaObjectForIBinder(a);\n3. b.tryDrop(); // returns true\n4. java IBinder c \u003d ... javaObjectForIBinder(b);\n\nIf (4) happens before \u0027b\u0027 is deleted, then the proxy map may still return \u0027b\u0027 instead of creating a new object. It is not such a great error case though, let me add more tests/examples for it.",
+      "parentUuid": "7835fed7_fd55b459",
+      "range": {
+        "startLine": 1030,
+        "startChar": 11,
+        "endLine": 1030,
+        "endChar": 30
+      },
+      "revId": "54b99a36f14aa40e8b98506501f8af270cc803f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
