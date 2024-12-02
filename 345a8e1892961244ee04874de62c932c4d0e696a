@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53c756ca_5376f472",
+        "filename": "nfc/java/android/nfc/cardemulation/ApduServiceInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-12-02T21:57:40Z",
+      "side": 1,
+      "message": "Can we use the existing OEM extension flag here also please? No need to add a new flag for this.",
+      "range": {
+        "startLine": 169,
+        "startChar": 0,
+        "endLine": 169,
+        "endChar": 4
+      },
+      "revId": "345a8e1892961244ee04874de62c932c4d0e696a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
