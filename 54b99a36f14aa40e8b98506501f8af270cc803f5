@@ -70,6 +70,30 @@
       },
       "revId": "54b99a36f14aa40e8b98506501f8af270cc803f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e323d2c_c0c61a57",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1030,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-03T01:41:49Z",
+      "side": 1,
+      "message": "The return result represents whether the native object is dropped. Adding a way to detect when the Java object is GC\u0027d seems expensive, and I don\u0027t understand the benefit yet.\n\n\u003e I was thinking that we may want to check, during 4, if tryDrop was called previously on actualNativeData.\n\nWe can easily check this here (this is why I comment here, the value to check here is \u0027actualNativeData-\u003emDataWeak.promote() \u003d\u003d nullptr\u0027, which will tell you if it\u0027s already closed). However, why I didn\u0027t do this, and why I added the comment instead is because, if we do change the behavior based on this, then (3) and (4) may race. So, you still won\u0027t get deterministic behavior.\n\nIn the current implementation, what happens, if you get (4) then (3), it will work. However, if you get (3) then (4), once the caller of (4) tries to use the binder, they will get an exception that the binder is already closed, and we\u0027ll know that we should remove the call to \u0027close\u0027.\n\nSo, what is your suggestion then, if we find that actualNativeData is already closed here, are you saying we should recreate the actualNativeData then? or provide a nice error? recreating it could work, though it breaks Binder.equals from working, which is why I prefer the error (and then knowing to remove the \u0027close\u0027 call, since it\u0027s wrong).",
+      "parentUuid": "22f6eaa7_7de3f04a",
+      "range": {
+        "startLine": 1030,
+        "startChar": 11,
+        "endLine": 1030,
+        "endChar": 30
+      },
+      "revId": "54b99a36f14aa40e8b98506501f8af270cc803f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
