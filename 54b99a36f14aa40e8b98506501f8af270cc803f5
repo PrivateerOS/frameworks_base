@@ -46,6 +46,30 @@
       },
       "revId": "54b99a36f14aa40e8b98506501f8af270cc803f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22f6eaa7_7de3f04a",
+        "filename": "core/jni/android_util_Binder.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1030,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-03T01:11:37Z",
+      "side": 1,
+      "message": "Thanks for confirming. \n\nI was thinking that we may want to check, during 4, if tryDrop was called previously on actualNativeData.\n\nThis implies that the return value of tryDrop should better be a Future\u003cBoolean\u003e which is set to true only after the Java Binder is fully deleted.",
+      "parentUuid": "65194afb_9404ebcb",
+      "range": {
+        "startLine": 1030,
+        "startChar": 11,
+        "endLine": 1030,
+        "endChar": 30
+      },
+      "revId": "54b99a36f14aa40e8b98506501f8af270cc803f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
