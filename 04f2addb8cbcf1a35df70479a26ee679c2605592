@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6e58a12_d7123da6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1547934
+      },
+      "writtenOn": "2024-12-04T13:04:31Z",
+      "side": 1,
+      "message": "This change seems irrelevant to the exception message in b/381933929 comment #3\n\nFurthermore, there is a follow-up CL submitted on top of this. So I think reverting this CL will make matters worse.",
+      "revId": "04f2addb8cbcf1a35df70479a26ee679c2605592",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
