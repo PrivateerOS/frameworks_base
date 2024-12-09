@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "28c6f8df_6f25160c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2024-12-09T23:22:33Z",
+      "side": 1,
+      "message": "I\u0027m not sure under what circumstances extras will be empty, but to avoid this situation, we\u0027d better make a judgment, just like other AOSP sources.",
+      "parentUuid": "897fb574_98a6ab09",
+      "revId": "c5c47cc19eac90ad44271513e2714cfeb9dcdc5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7d50459a_61000884",
@@ -31,6 +49,30 @@
       "writtenOn": "2024-11-27T14:30:43Z",
       "side": 1,
       "message": "This should probably use the same `getText()` call for the default if there\u0027s no extras.",
+      "range": {
+        "startLine": 51,
+        "startChar": 88,
+        "endLine": 51,
+        "endChar": 93
+      },
+      "revId": "c5c47cc19eac90ad44271513e2714cfeb9dcdc5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "227cc107_1f4508f5",
+        "filename": "core/java/com/android/internal/app/NfcResolverActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2024-12-09T23:22:33Z",
+      "side": 1,
+      "message": "OK,I have modified this CL as your suggestion,please help review this CL again.\nThanks.",
+      "parentUuid": "7d50459a_61000884",
       "range": {
         "startLine": 51,
         "startChar": 88,
