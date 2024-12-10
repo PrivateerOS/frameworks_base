@@ -50,6 +50,23 @@
       "message": "yamasani@google.com could you PTAL at this CL for a final +1 ?",
       "revId": "a9de3aa8e71373f6ec2d312b0662ded7664bee07",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15ee86a9_e9faf614",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2002580
+      },
+      "writtenOn": "2024-12-10T02:14:18Z",
+      "side": 1,
+      "message": "Hi @omakoto@google.com, may you, please, review for +2? Thanks!",
+      "revId": "a9de3aa8e71373f6ec2d312b0662ded7664bee07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
