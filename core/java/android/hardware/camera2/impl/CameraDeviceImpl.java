@@ -2270,14 +2270,24 @@ public class CameraDeviceImpl extends CameraDevice
                 }
 
                 // TODO: Handle CameraCharacteristics access from CaptureResult correctly.
-                result.set(CameraCharacteristics.LENS_INFO_SHADING_MAP_SIZE,
-                        getCharacteristics().get(CameraCharacteristics.LENS_INFO_SHADING_MAP_SIZE));
+                // MIUI MOD: Camera_PerformanceEnhance
+                //result.set(CameraCharacteristics.LENS_INFO_SHADING_MAP_SIZE,
+                //        getCharacteristics().get(CameraCharacteristics.LENS_INFO_SHADING_MAP_SIZE));
+                // END Camera_PerformanceEnhance
 
                 final CaptureCallbackHolder holder =
                         CameraDeviceImpl.this.mCaptureCallbackMap.get(requestId);
 
                 boolean isPartialResult =
                         (resultExtras.getPartialResultCount() < mTotalPartialCount);
+
+                // MIUI ADD: Camera_PerformanceEnhance
+                if(isPartialResult == false)
+                {
+                    result.set(CameraCharacteristics.LENS_INFO_SHADING_MAP_SIZE,
+                            getCharacteristics().get(CameraCharacteristics.LENS_INFO_SHADING_MAP_SIZE));
+                }
+                // END Camera_PerformanceEnhance
 
                 // Check if we have a callback for this
                 if (holder == null) {
