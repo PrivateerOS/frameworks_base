@@ -34,6 +34,24 @@
       "parentUuid": "9c59da55_0d57ecea",
       "revId": "a762d208a2498042d5fc4bb738064ec7ef9835cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8faf9ffb_db461c69",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2024-12-11T19:25:53Z",
+      "side": 1,
+      "message": "This patch has been merged into the internal repository, and verified",
+      "parentUuid": "c524992d_94782615",
+      "revId": "a762d208a2498042d5fc4bb738064ec7ef9835cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
