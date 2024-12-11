@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c59da55_0d57ecea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1895587
+      },
+      "writtenOn": "2024-12-11T02:55:12Z",
+      "side": 1,
+      "message": "Hi Yurri,\nDoes this patch need to be re-verified? We hope that Google can merge this patch as soon as possible to solve this serious problem, thanks",
+      "revId": "a762d208a2498042d5fc4bb738064ec7ef9835cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
