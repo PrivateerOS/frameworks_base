@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1629f9ce_247b5805",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2024-12-11T11:26:48Z",
+      "side": 1,
+      "message": "The lint error is a false positive. This CL only makes an existing module lib API public, not adding a new API. The existing API is already covered by an existing CTS test `CompilationTest#testSdmOk`.",
+      "revId": "94c12e2c7425898462046066c8e9adb4392b510f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
