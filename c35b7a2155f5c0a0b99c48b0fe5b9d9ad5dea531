@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbcb70d7_42920cfe",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2024-12-11T19:21:01Z",
+      "side": 1,
+      "message": "Please fix this ERROR reported by API Test Coverage: This CL adds new API(s), but it doesn\u0027t include any CTS/GTS test to test them. Please add CTS/GTS test(s) in a change and include the change in the same topic. After adding that change, you may need to upload a new patchset such as updating...\n\nAnalyzer Description: Validates new APIs are tested by CTS/GTS.\nOwner: android-tooltopia@google.com\n\nThis CL adds new API(s), but it doesn\u0027t include any CTS/GTS test to test them. Please add CTS/GTS test(s) in a change and include the change in the same topic. After adding that change, you may need to upload a new patchset such as updating commit message to rerun this presubmit test. If you are unable to add CTS/GTS test(s) now, please file a tracking bug via go/new-api-coverage-bug and add \"API-Coverage-Bug: \u003cbug id\u003e\" in this CL\u0027s commit message to pass this presubmit. Refer to b/269059598 for bug  examples. For more information, please refer to go/api-test-coverage.",
+      "range": {
+        "startLine": 0,
+        "startChar": 0,
+        "endLine": 0,
+        "endChar": 0
+      },
+      "revId": "c35b7a2155f5c0a0b99c48b0fe5b9d9ad5dea531",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
