@@ -171,6 +171,24 @@
       "message": "@xwxw@google.com\nThis modification  needs  another pre build to pass the outdate Presubmit-Verified,please help handle this.\n\nThanks.",
       "revId": "90ef63e94f69ca2ee3021c78db446882fb73002c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cef90043_ef2dad28",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1933945
+      },
+      "writtenOn": "2024-12-12T03:16:03Z",
+      "side": 1,
+      "message": "Are you able to vote Presubmit-Ready +1? That will trigger it (I manually started too)",
+      "parentUuid": "580fe6dd_6ae5c930",
+      "revId": "90ef63e94f69ca2ee3021c78db446882fb73002c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
