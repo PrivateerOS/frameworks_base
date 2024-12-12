@@ -189,6 +189,23 @@
       "parentUuid": "580fe6dd_6ae5c930",
       "revId": "90ef63e94f69ca2ee3021c78db446882fb73002c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a410c3ab_e1a447e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2024-12-12T03:36:38Z",
+      "side": 1,
+      "message": "@xwxw@google.com\n I have no permission to trigger the pre build,only the google colleagues can Presubmit-Ready.\n \n Thanks.",
+      "revId": "90ef63e94f69ca2ee3021c78db446882fb73002c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
