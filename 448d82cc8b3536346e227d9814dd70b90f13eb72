@@ -1,0 +1,145 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08a3d606_afa499c2",
+        "filename": "media/java/android/media/MediaCodecInfo.java",
+        "patchSetId": 45
+      },
+      "lineNbr": 851,
+      "author": {
+        "id": 1021605
+      },
+      "writtenOn": "2024-12-13T21:57:25Z",
+      "side": 1,
+      "message": "if your concern is that the native object may not exist even if this flag is true (because upon construction the flag was off), you could use the \"is native object constructed\" as your flag.\n\nSince the native object construction is already gated by the same flag, it is technically equivalent to checking the flag.",
+      "range": {
+        "startLine": 851,
+        "startChar": 16,
+        "endLine": 851,
+        "endChar": 76
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "91345dba_1e21d5de",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/MediaCodecInfo.java",
+              "range": {
+                "startLine": 835,
+                "startChar": 0,
+                "endLine": 836,
+                "endChar": 0
+              },
+              "replacement": "            if (mNativeContext !\u003d 0) {\n"
+            },
+            {
+              "path": "media/java/android/media/MediaCodecInfo.java",
+              "range": {
+                "startLine": 851,
+                "startChar": 0,
+                "endLine": 852,
+                "endChar": 0
+              },
+              "replacement": "            if (mNativeContext !\u003d 0) {\n"
+            },
+            {
+              "path": "media/java/android/media/MediaCodecInfo.java",
+              "range": {
+                "startLine": 948,
+                "startChar": 0,
+                "endLine": 949,
+                "endChar": 0
+              },
+              "replacement": "            if (mNativeContext !\u003d 0) {\n"
+            },
+            {
+              "path": "media/java/android/media/MediaCodecInfo.java",
+              "range": {
+                "startLine": 1069,
+                "startChar": 0,
+                "endLine": 1070,
+                "endChar": 0
+              },
+              "replacement": "            if (mNativeContext !\u003d 0) {\n"
+            },
+            {
+              "path": "media/java/android/media/MediaCodecInfo.java",
+              "range": {
+                "startLine": 1285,
+                "startChar": 0,
+                "endLine": 1286,
+                "endChar": 0
+              },
+              "replacement": "            if (mNativeContext !\u003d 0) {\n"
+            },
+            {
+              "path": "media/java/android/media/MediaCodecInfo.java",
+              "range": {
+                "startLine": 1303,
+                "startChar": 0,
+                "endLine": 1304,
+                "endChar": 0
+              },
+              "replacement": "            if (mNativeContext !\u003d 0) {\n"
+            },
+            {
+              "path": "media/java/android/media/MediaCodecInfo.java",
+              "range": {
+                "startLine": 1378,
+                "startChar": 0,
+                "endLine": 1379,
+                "endChar": 0
+              },
+              "replacement": "            if (mNativeContext !\u003d 0) {\n"
+            },
+            {
+              "path": "media/java/android/media/MediaCodecInfo.java",
+              "range": {
+                "startLine": 1574,
+                "startChar": 0,
+                "endLine": 1575,
+                "endChar": 0
+              },
+              "replacement": "                if (parent.mNativeContext !\u003d 0) {\n"
+            },
+            {
+              "path": "media/java/android/media/MediaCodecInfo.java",
+              "range": {
+                "startLine": 2387,
+                "startChar": 0,
+                "endLine": 2388,
+                "endChar": 0
+              },
+              "replacement": "                if (mNativeContext !\u003d 0) {\n"
+            },
+            {
+              "path": "media/java/android/media/MediaCodecInfo.java",
+              "range": {
+                "startLine": 2412,
+                "startChar": 0,
+                "endLine": 2413,
+                "endChar": 0
+              },
+              "replacement": "                    if (mNativeContext !\u003d 0) {\n"
+            },
+            {
+              "path": "media/java/android/media/MediaCodecInfo.java",
+              "range": {
+                "startLine": 2609,
+                "startChar": 0,
+                "endLine": 2610,
+                "endChar": 0
+              },
+              "replacement": "                if (parent.mNativeContext !\u003d 0) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "448d82cc8b3536346e227d9814dd70b90f13eb72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
