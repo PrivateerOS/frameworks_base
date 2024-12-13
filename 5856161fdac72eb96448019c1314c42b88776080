@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b5328e0_1e5006f6",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1996,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2024-12-13T02:21:08Z",
+      "side": 1,
+      "message": "Question:\n1. If a user is removed, is it normal that we can still query it with getUserInfo?\nIf so, is this case abnormal?\nIf not, what is the difference between \na) onUserRemoved with UserInfo\nb) onUserRemoved without UserInfo \n\n\n2. What would happen if we failed to run l.2014 and l.2017?",
+      "range": {
+        "startLine": 1996,
+        "startChar": 12,
+        "endLine": 1996,
+        "endChar": 16
+      },
+      "revId": "5856161fdac72eb96448019c1314c42b88776080",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
