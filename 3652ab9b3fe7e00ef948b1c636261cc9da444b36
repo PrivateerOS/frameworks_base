@@ -16,6 +16,23 @@
       "message": "cp from ag/28052664",
       "revId": "3652ab9b3fe7e00ef948b1c636261cc9da444b36",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f000993_a2dbb8ce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2024-12-13T20:24:27Z",
+      "side": 1,
+      "message": "Cherrypick of already-merged and approved API into AOSP",
+      "revId": "3652ab9b3fe7e00ef948b1c636261cc9da444b36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
