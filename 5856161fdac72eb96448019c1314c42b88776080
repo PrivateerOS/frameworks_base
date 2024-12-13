@@ -22,6 +22,30 @@
       },
       "revId": "5856161fdac72eb96448019c1314c42b88776080",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d97effbd_2a42ebce",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1996,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2024-12-13T07:55:13Z",
+      "side": 1,
+      "message": "\u003e 1. If a user is removed, is it normal that we can still query it with getUserInfo?\n\nIt\u0027s not guaranteed. I add a TODO item and will address this problem in a follow up change.\n\n\u003e 2. What would happen if we failed to run l.2014 and l.2017?\n\nAs discussed offline, this issue can be avoided by ensuring successful retrieval of user information.",
+      "parentUuid": "3b5328e0_1e5006f6",
+      "range": {
+        "startLine": 1996,
+        "startChar": 12,
+        "endLine": 1996,
+        "endChar": 16
+      },
+      "revId": "5856161fdac72eb96448019c1314c42b88776080",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
