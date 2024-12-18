@@ -140,6 +140,30 @@
       ],
       "revId": "448d82cc8b3536346e227d9814dd70b90f13eb72",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a52b5505_97f5c6f9",
+        "filename": "media/java/android/media/MediaCodecInfo.java",
+        "patchSetId": 45
+      },
+      "lineNbr": 851,
+      "author": {
+        "id": 1895465
+      },
+      "writtenOn": "2024-12-18T20:46:31Z",
+      "side": 1,
+      "message": "Thanks for the suggestion. Currently only check the flag while creating impl objects instead of checking flag for each API call.",
+      "parentUuid": "08a3d606_afa499c2",
+      "range": {
+        "startLine": 851,
+        "startChar": 16,
+        "endLine": 851,
+        "endChar": 76
+      },
+      "revId": "448d82cc8b3536346e227d9814dd70b90f13eb72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
