@@ -141,42 +141,44 @@ public final class ClientSocketPerfTest {
         message = newTextMessage(512);
 
         // Always use the same server for consistency across the benchmarks.
-        server = config.serverFactory().newServer(
+        try (server = config.serverFactory().newServer(
                 config.messageSize(), config.protocol().getProtocols(),
-                ciphers(config));
-
-        server.setMessageProcessor(new ServerEndpoint.MessageProcessor() {
-            @Override
-            public void processMessage(byte[] inMessage, int numBytes, OutputStream os) {
-                if (recording.get()) {
-                    // Server received a message, increment the count.
-                    bytesCounter.addAndGet(numBytes);
-                }
-            }
-        });
-        Future<?> connectedFuture = server.start();
-
-        client = config.clientFactory().newClient(
-            config.channelType(), server.port(), config.protocol().getProtocols(), ciphers(config));
-        client.start();
-
-        // Wait for the initial connection to complete.
-        connectedFuture.get(5, TimeUnit.SECONDS);
-
-        executor = Executors.newSingleThreadExecutor();
-        sendingFuture = executor.submit(new Runnable() {
-            @Override
-            public void run() {
-                try {
-                    Thread thread = Thread.currentThread();
-                    while (!stopping && !thread.isInterrupted()) {
-                        client.sendMessage(message);
+                ciphers(config))) {
+            server.setMessageProcessor(new ServerEndpoint.MessageProcessor() {
+                @Override
+                public void processMessage(byte[] inMessage, int numBytes, OutputStream os) {
+                    if (recording.get()) {
+                        // Server received a message, increment the count.
+                        bytesCounter.addAndGet(numBytes);
                     }
-                } finally {
-                    client.flush();
                 }
-            }
-        });
+            });
+            Future<?> connectedFuture = server.start();
+
+            client = config.clientFactory().newClient(
+                config.channelType(), server.port(), config.protocol().getProtocols(), ciphers(config));
+            client.start();
+
+            // Wait for the initial connection to complete.
+            connectedFuture.get(5, TimeUnit.SECONDS);
+
+            executor = Executors.newSingleThreadExecutor();
+            sendingFuture = executor.submit(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        Thread thread = Thread.currentThread();
+                        while (!stopping && !thread.isInterrupted()) {
+                            client.sendMessage(message);
+                        }
+                    } finally {
+                        client.flush();
+                    }
+                }
+            });
+        } finally {
+            close();
+        }
     }
 
     void close() throws Exception {

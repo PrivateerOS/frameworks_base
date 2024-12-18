@@ -130,62 +130,65 @@ public final class ServerSocketPerfTest {
 
         final ChannelType channelType = config.channelType();
 
-        server = config.serverFactory().newServer(config.messageSize(),
-            new String[] {"TLSv1.3", "TLSv1.2"}, ciphers(config));
-        server.setMessageProcessor(new MessageProcessor() {
-            @Override
-            public void processMessage(byte[] inMessage, int numBytes, OutputStream os) {
-                try {
+        try (server = config.serverFactory().newServer(config.messageSize(),
+            new String[] {"TLSv1.3", "TLSv1.2"}, ciphers(config))) {
+            server.setMessageProcessor(new MessageProcessor() {
+                @Override
+                public void processMessage(byte[] inMessage, int numBytes, OutputStream os) {
                     try {
-                        while (!stopping) {
-                            os.write(inMessage, 0, numBytes);
+                        try {
+                            while (!stopping) {
+                                os.write(inMessage, 0, numBytes);
+                            }
+                        } finally {
+                            os.flush();
                         }
-                    } finally {
-                        os.flush();
-                    }
-                } catch (SocketException e) {
-                    // Just ignore.
-                } catch (IOException e) {
-                    throw new RuntimeException(e);
-                }
-            }
-        });
-
-        Future<?> connectedFuture = server.start();
-
-        // Always use the same client for consistency across the benchmarks.
-        client = config.clientFactory().newClient(
-                ChannelType.CHANNEL, server.port(),
-                new String[] {"TLSv1.3", "TLSv1.2"}, ciphers(config));
-        client.start();
-
-        // Wait for the initial connection to complete.
-        connectedFuture.get(5, TimeUnit.SECONDS);
-
-        // Start the server-side streaming by sending a message to the server.
-        client.sendMessage(message);
-        client.flush();
-
-        executor = Executors.newSingleThreadExecutor();
-        receivingFuture = executor.submit(new Runnable() {
-            @Override
-            public void run() {
-                Thread thread = Thread.currentThread();
-                byte[] buffer = new byte[config.messageSize()];
-                while (!stopping && !thread.isInterrupted()) {
-                    int numBytes = client.readMessage(buffer);
-                    if (numBytes < 0) {
-                        return;
-                    }
-                    assertEquals(config.messageSize(), numBytes);
-
-                    // Increment the message counter if we're recording.
-                    if (recording.get()) {
-                        bytesCounter.addAndGet(numBytes);
+                    } catch (SocketException e) {
+                        // Just ignore.
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
                     }
                 }
-            }
-        });
+            });
+
+            Future<?> connectedFuture = server.start();
+
+            // Always use the same client for consistency across the benchmarks.
+            client = config.clientFactory().newClient(
+                    ChannelType.CHANNEL, server.port(),
+                    new String[] {"TLSv1.3", "TLSv1.2"}, ciphers(config));
+            client.start();
+
+            // Wait for the initial connection to complete.
+            connectedFuture.get(5, TimeUnit.SECONDS);
+
+            // Start the server-side streaming by sending a message to the server.
+            client.sendMessage(message);
+            client.flush();
+
+            executor = Executors.newSingleThreadExecutor();
+            receivingFuture = executor.submit(new Runnable() {
+                @Override
+                public void run() {
+                    Thread thread = Thread.currentThread();
+                    byte[] buffer = new byte[config.messageSize()];
+                    while (!stopping && !thread.isInterrupted()) {
+                        int numBytes = client.readMessage(buffer);
+                        if (numBytes < 0) {
+                            return;
+                        }
+                        assertEquals(config.messageSize(), numBytes);
+
+                        // Increment the message counter if we're recording.
+                        if (recording.get()) {
+                            bytesCounter.addAndGet(numBytes);
+                        }
+                    }
+                }
+            });
+        } finalize() {
+            close();
+        }
     }
 
     void close() throws Exception {
