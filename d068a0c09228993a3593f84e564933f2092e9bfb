@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22bdc3c0_e4113cea",
+        "filename": "media/java/android/media/session/MediaSessionManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 617,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-12-20T07:28:47Z",
+      "side": 0,
+      "message": "Maybe change this `getBasePackageName` instead, then it will return the owner package, i.e. com.android.systemui, and it can pass the check of `MediaServerUtils.enforcePackageName`.",
+      "range": {
+        "startLine": 617,
+        "startChar": 52,
+        "endLine": 617,
+        "endChar": 66
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "c68e6de0_6de8ed10",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/session/MediaSessionManager.java",
+              "range": {
+                "startLine": 617,
+                "startChar": 0,
+                "endLine": 618,
+                "endChar": 0
+              },
+              "replacement": "            mService.dispatchMediaKeyEvent(mContext.getBasePackageName(), asSystemService, keyEvent,\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d068a0c09228993a3593f84e564933f2092e9bfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
