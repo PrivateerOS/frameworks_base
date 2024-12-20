@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "bd01591e_87262de4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-12-20T05:55:33Z",
+      "side": 1,
+      "message": "It seems that any one uses createPackageContext with a different uid to add a focusable window will encounter the issue.\nMediaSessionService throws exception when the calling package (from context) doesn\u0027t match the calling uid.\nSo this doesn\u0027t seems to be the proper approach.",
+      "revId": "196f55abdf76d86d1a18907e21d4252ebd3684ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "b265e905_5136ef16",
