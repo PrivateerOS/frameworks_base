@@ -88,7 +88,12 @@ public final class CompletableFutureUtil {
                 } catch (InterruptedException e) {
                     interrupted = true;
                 } catch (TimeoutException e) {
-                    logTimeoutInternal(tag, methodName, timeoutMillis);
+                    boolean shouldCancelAll = cancellationGroup != null
+                            ? !cancellationGroup.isCanceled() : false;
+                    if (shouldCancelAll) {
+                        cancellationGroup.cancelAll();
+                    }
+                    logTimeoutInternal(tag, methodName, timeoutMillis, shouldCancelAll);
                     return null;
                 } catch (Throwable e) {
                     logErrorInternal(tag, methodName, e.getMessage());
@@ -107,11 +112,17 @@ public final class CompletableFutureUtil {
 
     @AnyThread
     private static void logTimeoutInternal(@Nullable String tag, @Nullable String methodName,
-            @DurationMillisLong long timeout) {
+            @DurationMillisLong long timeout, boolean shouldCancelAll) {
         if (tag == null || methodName == null) {
             return;
         }
-        Log.w(tag, methodName + " didn't respond in " + timeout + " msec.");
+        if (shouldCancelAll) {
+            Log.w(tag, "App process is frozen, " + methodName + " does not response within "
+                    + timeout + " milliseconds, all content will be ignored, "
+                    + "shouldCancelAll: " + shouldCancelAll);
+        } else {
+            Log.w(tag, methodName + " didn't respond in " + timeout + " msec.");
+        }
     }
 
     @AnyThread
