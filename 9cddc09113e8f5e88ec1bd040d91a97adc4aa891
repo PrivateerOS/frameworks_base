@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "385cee52_4e2fef2a",
+        "filename": "core/java/com/android/internal/inputmethod/CompletableFutureUtil.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1072749
+      },
+      "writtenOn": "2024-12-23T19:44:24Z",
+      "side": 1,
+      "message": "isCanceled",
+      "range": {
+        "startLine": 92,
+        "startChar": 49,
+        "endLine": 92,
+        "endChar": 59
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "d0ebfcef_9566708e",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/com/android/internal/inputmethod/CompletableFutureUtil.java",
+              "range": {
+                "startLine": 92,
+                "startChar": 0,
+                "endLine": 93,
+                "endChar": 0
+              },
+              "replacement": "                            ? !cancellationGroup.isCanceled() : false;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "9cddc09113e8f5e88ec1bd040d91a97adc4aa891",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
