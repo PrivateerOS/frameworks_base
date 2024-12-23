@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23bd277c_a44034d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-12-23T23:08:58Z",
+      "side": 1,
+      "message": "I\u0027m filing a separate bug for infra improvements relating to Android Lint. Sadly, applying fixes in-place from Android Lint requires a lot of script hackery right now.\n\nHappy to redirect review if you\u0027re already OOO for the holidays!",
+      "revId": "9a8ea67c0effff34a340df5e4bff8d7fa934d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
