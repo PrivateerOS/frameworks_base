@@ -16,6 +16,57 @@
       "message": "I\u0027m filing a separate bug for infra improvements relating to Android Lint. Sadly, applying fixes in-place from Android Lint requires a lot of script hackery right now.\n\nHappy to redirect review if you\u0027re already OOO for the holidays!",
       "revId": "9a8ea67c0effff34a340df5e4bff8d7fa934d3a0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54f34669_f8d8f342",
+        "filename": "tools/systemfeatures/errorprone/java/com/android/systemfeatures/errorprone/RoSystemFeaturesChecker.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-12-23T23:43:41Z",
+      "side": 1,
+      "message": "You can also fix up the imports.\nIf you do this then you\u0027ll need to `import com.google.errorprone.apply.ImportStatements;` above, and fix the tests accordingly.\n\n```suggestion\n        ImportStatements importStatements \u003d ImportStatements.forCompilation(tree);\n        // Import RoSystemFeatures\n        importStatements.addImports(RO_SYSTEM_FEATURE_CLASS);\n        // Remove PackageManager import if no longer needed\n        if (!importStatements.isImportUsedInCompilation(PACKAGE_MANAGER_CLASS)) {\n            importStatements.removeImport(PACKAGE_MANAGER_CLASS);\n        }\n        SuggestedFix fix \u003d SuggestedFix.builder()\n            .replace(tree, replacement)\n            .merge(importStatements.build())\n            .build();\n```",
+      "revId": "9a8ea67c0effff34a340df5e4bff8d7fa934d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9a1b66a_83e280fb",
+        "filename": "tools/systemfeatures/errorprone/tests/java/com/android/systemfeatures/errorprone/RoSystemFeaturesCheckerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-12-23T23:43:41Z",
+      "side": 1,
+      "message": "Java 15 text blocks would have been really nice here, but I don\u0027t believe this is supported for our use yet.",
+      "revId": "9a8ea67c0effff34a340df5e4bff8d7fa934d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3afdc07_5edc3871",
+        "filename": "tools/systemfeatures/errorprone/tests/java/com/android/systemfeatures/errorprone/RoSystemFeaturesCheckerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-12-23T23:43:41Z",
+      "side": 1,
+      "message": "Is it possible to emit:\n```\nimport com.android.internal.pm.RoSystemFeatures;\nRoSystemFeatures.hasFeaturePc(mContext);\n```",
+      "revId": "9a8ea67c0effff34a340df5e4bff8d7fa934d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
