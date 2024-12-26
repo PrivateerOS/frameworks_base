@@ -104,13 +104,17 @@ final class BlurController {
 
     boolean registerCrossWindowBlurEnabledListener(ICrossWindowBlurEnabledListener listener) {
         if (listener == null) return false;
-        mBlurEnabledListeners.register(listener);
+        synchronized (mLock) {
+            mBlurEnabledListeners.register(listener);
+        }
         return getBlurEnabled();
     }
 
     void unregisterCrossWindowBlurEnabledListener(ICrossWindowBlurEnabledListener listener) {
         if (listener == null) return;
-        mBlurEnabledListeners.unregister(listener);
+        synchronized (mLock) {
+            mBlurEnabledListeners.unregister(listener);
+        }
     }
 
     boolean getBlurEnabled() {
