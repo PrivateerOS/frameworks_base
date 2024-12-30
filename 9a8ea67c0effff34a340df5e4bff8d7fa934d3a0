@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "90c9e545_769f5044",
+        "filename": "tools/systemfeatures/errorprone/java/com/android/systemfeatures/errorprone/RoSystemFeaturesChecker.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-12-30T20:51:43Z",
+      "side": 1,
+      "message": "Oh nice, though it\u0027s kind of hilarious that Gemini hallucinated almost all of the the ImportStatements API. It\u0027s not quite as smart as it would suggest, and can\u0027t automatically remove imports for the suggested update. For now, I\u0027ll just add the necessary import. Android Lint is a lot better in this respect, sigh.",
+      "parentUuid": "54f34669_f8d8f342",
+      "revId": "9a8ea67c0effff34a340df5e4bff8d7fa934d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d9a1b66a_83e280fb",
@@ -52,6 +70,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "272233a2_85f4587d",
+        "filename": "tools/systemfeatures/errorprone/tests/java/com/android/systemfeatures/errorprone/RoSystemFeaturesCheckerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-12-30T20:51:43Z",
+      "side": 1,
+      "message": "We can! At leasts for tests. Updated.",
+      "parentUuid": "d9a1b66a_83e280fb",
+      "revId": "9a8ea67c0effff34a340df5e4bff8d7fa934d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f3afdc07_5edc3871",
@@ -65,6 +101,24 @@
       "writtenOn": "2024-12-23T23:43:41Z",
       "side": 1,
       "message": "Is it possible to emit:\n```\nimport com.android.internal.pm.RoSystemFeatures;\nRoSystemFeatures.hasFeaturePc(mContext);\n```",
+      "revId": "9a8ea67c0effff34a340df5e4bff8d7fa934d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cbc4811_3d25ca4c",
+        "filename": "tools/systemfeatures/errorprone/tests/java/com/android/systemfeatures/errorprone/RoSystemFeaturesCheckerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-12-30T20:51:43Z",
+      "side": 1,
+      "message": "Yeah, I went back and forth on this. the motivation for the current approach was to align with recommendations for aconfig flags (where we fully qualify the package name), but maybe we don\u0027t care about that. Updated.",
+      "parentUuid": "f3afdc07_5edc3871",
       "revId": "9a8ea67c0effff34a340df5e4bff8d7fa934d3a0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
