@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc07075c_b6f5ae6b",
+        "filename": "tools/systemfeatures/README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-12-30T22:51:48Z",
+      "side": 1,
+      "message": "Unnecessary indentation by one space here and elsewhere?",
+      "revId": "5647c2f0df83a2fe44e13e370d75b30c544dce26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
