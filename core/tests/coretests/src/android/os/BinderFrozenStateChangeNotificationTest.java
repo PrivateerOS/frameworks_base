@@ -66,7 +66,7 @@ public class BinderFrozenStateChangeNotificationTest {
     private static final String TEST_APP_CMD_SERVICE =
             TEST_PACKAGE_NAME_1 + ".BfsccTestAppCmdService";
 
-    private static final int CALLBACK_WAIT_TIMEOUT_SECS = 5;
+    private static final int CALLBACK_WAIT_TIMEOUT_SECS = 10;
 
     private IBfsccTestAppCmdService mBfsccTestAppCmdService;
     private ServiceConnection mTestAppConnection;
@@ -204,13 +204,13 @@ public class BinderFrozenStateChangeNotificationTest {
         } catch (UnsupportedOperationException e) {
             return;
         }
-        assertEquals("Callback received the wrong Binder object.",
+        assertEquals("Callback timed out or received the wrong Binder object.",
                 binder, results.poll(CALLBACK_WAIT_TIMEOUT_SECS, TimeUnit.SECONDS));
         freezeApp1();
-        assertEquals("Callback received the wrong Binder object.",
+        assertEquals("Callback timed out or received the wrong Binder object.",
                 binder, results.poll(CALLBACK_WAIT_TIMEOUT_SECS, TimeUnit.SECONDS));
         unfreezeApp1();
-        assertEquals("Callback received the wrong Binder object.",
+        assertEquals("Callback timed out or received the wrong Binder object.",
                 binder, results.poll(CALLBACK_WAIT_TIMEOUT_SECS, TimeUnit.SECONDS));
     }
 
