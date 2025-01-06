@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68b22eea_aaeaf6e0",
+        "filename": "core/java/android/os/GraphicsEnvironment.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 544,
+      "author": {
+        "id": 1941946
+      },
+      "writtenOn": "2025-01-06T22:32:47Z",
+      "side": 1,
+      "message": "Before this change, native ANGLE can be loaded:\n\nIf `queryAngleChoice()` returns `ANGLE_GL_DRIVER_CHOICE_DEFAULT`, this branch https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:frameworks/native/opengl/libs/EGL/Loader.cpp;l\u003d292;drc\u003d35d298326ad9712f6b827c939274ff4ba6283c43 is taken.\n\nIf `queryAngleChoice()` returns `ANGLE_GL_DRIVER_CHOICE_NATIVE`, this branch https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:frameworks/native/opengl/libs/EGL/Loader.cpp;l\u003d280;drc\u003d35d298326ad9712f6b827c939274ff4ba6283c43 is taken.\n\nIn both cases, the loader will be able to loade native ANGLE by reading `ro.hardware.egl` prop value.\n\nCan I ask why we need to skip the `queryAngleChoice()` code when ANGLE is the native driver?",
+      "revId": "73fb21d9530ac47a8c86550305277ae562856e76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
