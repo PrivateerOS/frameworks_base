@@ -34,6 +34,24 @@
       "parentUuid": "68b22eea_aaeaf6e0",
       "revId": "73fb21d9530ac47a8c86550305277ae562856e76",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9291bcf1_96deebf3",
+        "filename": "core/java/android/os/GraphicsEnvironment.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 544,
+      "author": {
+        "id": 1941946
+      },
+      "writtenOn": "2025-01-06T23:22:06Z",
+      "side": 1,
+      "message": "\u003e which means we never setup ANGLE on devices where ANGLE is the native driver.\n\nWe don\u0027t call `setupAngleFromApk` or `setupAngleFromSystem`, but native ANGLE is still loaded (the code that loads native ANGLE is in the code search links I pasted above). The purpose of `setupAngleFromApk` or `setupAngleFromSystem` is to pass information to the Loader so that it knows which GLES driver to load. In case of device with native ANGLE and `ANGLE_GL_DRIVER_CHOICE_DEFAULT`, Loader is able to load the ANGLE in system partition, so I think things are working as expected.\n\nWhat devices and which Android builds are you seeing problems?",
+      "parentUuid": "53fd4a36_14070406",
+      "revId": "73fb21d9530ac47a8c86550305277ae562856e76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
