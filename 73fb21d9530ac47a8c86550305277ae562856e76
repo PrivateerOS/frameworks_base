@@ -52,6 +52,24 @@
       "parentUuid": "53fd4a36_14070406",
       "revId": "73fb21d9530ac47a8c86550305277ae562856e76",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "28d9391d_9b078cc2",
+        "filename": "core/java/android/os/GraphicsEnvironment.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 544,
+      "author": {
+        "id": 1941946
+      },
+      "writtenOn": "2025-01-06T23:53:53Z",
+      "side": 1,
+      "message": "resolved offline. In case where ANGLE is native driver and GL driver choice is set to `ANGLE_GL_DRIVER_CHOICE_DEFAULT`, ANGLE can be loaded, but `setAngleInfo()` is skipped, which is required for a future feature work. `setupAngleFromApk()` is also skipped, which elminates the option for those devices to load ANGLE from a an ANGLE development apk.",
+      "parentUuid": "9291bcf1_96deebf3",
+      "revId": "73fb21d9530ac47a8c86550305277ae562856e76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
