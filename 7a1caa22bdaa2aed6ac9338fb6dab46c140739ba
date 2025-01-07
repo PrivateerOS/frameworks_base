@@ -57,6 +57,30 @@
       ],
       "revId": "7a1caa22bdaa2aed6ac9338fb6dab46c140739ba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fce632df_a6512fb3",
+        "filename": "core/java/android/os/GraphicsEnvironment.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1368430
+      },
+      "writtenOn": "2025-01-07T18:05:29Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "ed819a46_a0c8b0a2",
+      "range": {
+        "startLine": 546,
+        "startChar": 65,
+        "endLine": 546,
+        "endChar": 71
+      },
+      "revId": "7a1caa22bdaa2aed6ac9338fb6dab46c140739ba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
