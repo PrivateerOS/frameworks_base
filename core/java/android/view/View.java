@@ -22970,7 +22970,9 @@ public class View implements Drawable.Callback, KeyEvent.Callback,
             // could mutate the list by calling the various add/remove methods. This prevents
             // the array from being modified while we iterate it.
             for (OnAttachStateChangeListener listener : listeners) {
-                listener.onViewDetachedFromWindow(this);
+                if(listener != null){
+                   listener.onViewDetachedFromWindow(this);
+                }
             }
         }
 
