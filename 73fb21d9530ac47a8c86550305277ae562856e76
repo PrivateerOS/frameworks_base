@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "db805a7c_91d2782e",
+        "filename": "core/java/android/os/GraphicsEnvironment.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1097542
+      },
+      "writtenOn": "2025-01-07T17:16:13Z",
+      "side": 1,
+      "message": "What I mean is, ANGLE is a layered driver, not a native driver.  I know folks have already shipped ANGLE as the driver.  Referring to it as native has caused confusion.",
+      "parentUuid": "ca1675e1_5fe3d03d",
+      "range": {
+        "startLine": 528,
+        "startChar": 27,
+        "endLine": 528,
+        "endChar": 33
+      },
+      "revId": "73fb21d9530ac47a8c86550305277ae562856e76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "68b22eea_aaeaf6e0",
         "filename": "core/java/android/os/GraphicsEnvironment.java",
         "patchSetId": 1
