@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b1d353f_786c7bd9",
+        "filename": "core/java/android/os/GraphicsEnvironment.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1368430
+      },
+      "writtenOn": "2025-01-07T17:24:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db805a7c_91d2782e",
+      "range": {
+        "startLine": 528,
+        "startChar": 27,
+        "endLine": 528,
+        "endChar": 33
+      },
+      "revId": "73fb21d9530ac47a8c86550305277ae562856e76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "68b22eea_aaeaf6e0",
