@@ -1,0 +1,62 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c9551d8_ea0fa0d9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1097542
+      },
+      "writtenOn": "2025-01-07T17:31:54Z",
+      "side": 1,
+      "message": "+1 to allow Yuxin a chance for final feedback",
+      "revId": "7a1caa22bdaa2aed6ac9338fb6dab46c140739ba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed819a46_a0c8b0a2",
+        "filename": "core/java/android/os/GraphicsEnvironment.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1097542
+      },
+      "writtenOn": "2025-01-07T17:31:54Z",
+      "side": 1,
+      "message": "system driver",
+      "range": {
+        "startLine": 546,
+        "startChar": 65,
+        "endLine": 546,
+        "endChar": 71
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "69f12474_183f99ab",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/GraphicsEnvironment.java",
+              "range": {
+                "startLine": 546,
+                "startChar": 0,
+                "endLine": 547,
+                "endChar": 0
+              },
+              "replacement": "        // The ANGLE choice only makes sense if ANGLE is not the system driver.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "7a1caa22bdaa2aed6ac9338fb6dab46c140739ba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
