@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8c73ef3c_6feab235",
+        "filename": "core/java/android/os/GraphicsEnvironment.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1097542
+      },
+      "writtenOn": "2025-01-07T00:11:26Z",
+      "side": 1,
+      "message": "Can you switch to `system` or `system_default` driver instead of native?  ANGLE is never native.",
+      "range": {
+        "startLine": 528,
+        "startChar": 27,
+        "endLine": 528,
+        "endChar": 33
+      },
+      "revId": "73fb21d9530ac47a8c86550305277ae562856e76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "68b22eea_aaeaf6e0",
         "filename": "core/java/android/os/GraphicsEnvironment.java",
         "patchSetId": 1
