@@ -70,6 +70,23 @@
       "parentUuid": "9291bcf1_96deebf3",
       "revId": "73fb21d9530ac47a8c86550305277ae562856e76",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4e04f13_77605129",
+        "filename": "core/java/android/os/GraphicsEnvironment.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1941946
+      },
+      "writtenOn": "2025-01-07T00:00:38Z",
+      "side": 1,
+      "message": "Suggest changing the comment to:\n\n```\n// If we reach here, it means either:\n// 1. native driver is not ANGLE, but app requests to load ANGLE.\n// 2. native driver is ANGLE.\n// in both cases, setup ANGLE info\n```",
+      "revId": "73fb21d9530ac47a8c86550305277ae562856e76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
