@@ -809,7 +809,9 @@ public final class MediaRoute2Info implements Parcelable {
      * Returns whether this route is visible to the package with the given name.
      * @hide
      */
-    public boolean isVisibleTo(String packageName) {
+    @SuppressWarnings("UnflaggedApi") // @TestApi without associated feature.
+    @TestApi
+    public boolean isVisibleTo(@Nullable String packageName) {
         return !mIsVisibilityRestricted || getPackageName().equals(packageName)
                 || mAllowedPackages.contains(packageName);
     }
@@ -1320,7 +1322,9 @@ public final class MediaRoute2Info implements Parcelable {
          * Sets the package name of the route.
          * @hide
          */
+        @SuppressWarnings("UnflaggedApi") // @TestApi without associated feature.
         @NonNull
+        @TestApi
         public Builder setPackageName(@NonNull String packageName) {
             mPackageName = packageName;
             return this;

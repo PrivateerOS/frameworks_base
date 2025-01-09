@@ -2098,6 +2098,11 @@ package android.media {
 
   public final class MediaRoute2Info implements android.os.Parcelable {
     method @NonNull public String getOriginalId();
+    method public boolean isVisibleTo(@Nullable String);
+  }
+
+  public static final class MediaRoute2Info.Builder {
+    method @NonNull public android.media.MediaRoute2Info.Builder setPackageName(@NonNull String);
   }
 
   public class MediaRouter2.RoutingController {
