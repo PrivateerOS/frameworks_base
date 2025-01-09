@@ -16,6 +16,41 @@
       "message": "could you please review",
       "revId": "8bebae8bd4a78f0c581a4d89893ac228820c6473",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3722b7c7_f6cfa3df",
+        "filename": "libs/WindowManager/Shell/src/com/android/wm/shell/taskview/TaskViewTaskController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 1109308
+      },
+      "writtenOn": "2025-01-09T19:16:54Z",
+      "side": 1,
+      "message": "Do you mind updating this comment to match the style in L528? It would be great if you can expand this comment a bit by saying when mTaskToken can be cleared.",
+      "fixSuggestions": [
+        {
+          "fixId": "b52fc1dd_ba12a1f3",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libs/WindowManager/Shell/src/com/android/wm/shell/taskview/TaskViewTaskController.java",
+              "range": {
+                "startLine": 532,
+                "startChar": 0,
+                "endLine": 533,
+                "endChar": 0
+              },
+              "replacement": "        // Cache it to avoid NPE due to timing issue.\n        // mTaskToken can be cleared in onTaskVanished() when the task is removed.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "8bebae8bd4a78f0c581a4d89893ac228820c6473",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
