@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52d9e537_af13c09f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2025-01-10T21:59:06Z",
+      "side": 1,
+      "message": "There is an internal counterpart to this that had to land due to other merge conflicts, but it looks like this code is AOSP-first so I split this part out (ag/31218956).",
+      "revId": "6295552dbfd1e063ef591bbb3f5160e4b6d50f1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
