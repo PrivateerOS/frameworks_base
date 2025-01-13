@@ -703,11 +703,13 @@ public class ProcessCpuTracker {
     }
 
     final public float getTotalCpuPercent() {
-        int denom = mRelUserTime+mRelSystemTime+mRelIrqTime+mRelIdleTime;
+        int denom = mRelUserTime + mRelSystemTime + mRelIoWaitTime
+                + mRelIrqTime + mRelSoftIrqTime + mRelIdleTime;
         if (denom <= 0) {
             return 0;
         }
-        return ((float)(mRelUserTime+mRelSystemTime+mRelIrqTime)*100) / denom;
+        return ((float)(mRelUserTime + mRelSystemTime + mRelIoWaitTime
+                + mRelIrqTime + mRelSoftIrqTime) * 100) / denom;
     }
 
     final void buildWorkingProcs() {
