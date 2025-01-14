@@ -23,12 +23,10 @@ import com.android.hoststubgen.asm.toJvmClassName
 import com.android.hoststubgen.log
 import com.android.hoststubgen.normalizeTextLine
 import com.android.hoststubgen.whitespaceRegex
-import org.objectweb.asm.tree.ClassNode
-import java.io.BufferedReader
-import java.io.FileReader
+import java.io.File
 import java.io.PrintWriter
-import java.io.Reader
 import java.util.regex.Pattern
+import org.objectweb.asm.tree.ClassNode
 
 /**
  * Print a class node as a "keep" policy.
@@ -50,7 +48,7 @@ fun printAsTextPolicy(pw: PrintWriter, cn: ClassNode) {
 
 private const val FILTER_REASON = "file-override"
 
-enum class SpecialClass {
+private enum class SpecialClass {
     NotSpecial,
     Aidl,
     FeatureFlags,
@@ -58,58 +56,10 @@ enum class SpecialClass {
     RFile,
 }
 
-/**
- * This receives [TextFileFilterPolicyBuilder] parsing result.
- */
-interface PolicyFileProcessor {
-    /** "package" directive. */
-    fun onPackage(name: String, policy: FilterPolicyWithReason)
-
-    /** "rename" directive. */
-    fun onRename(pattern: Pattern, prefix: String)
-
-    /** "class" directive. */
-    fun onSimpleClassStart(className: String)
-    fun onSimpleClassPolicy(className: String, policy: FilterPolicyWithReason)
-    fun onSimpleClassEnd(className: String)
-
-    fun onSubClassPolicy(superClassName: String, policy: FilterPolicyWithReason)
-    fun onRedirectionClass(fromClassName: String, toClassName: String)
-    fun onClassLoadHook(className: String, callback: String)
-    fun onSpecialClassPolicy(type: SpecialClass, policy: FilterPolicyWithReason)
-
-    /** "field" directive. */
-    fun onField(className: String, fieldName: String, policy: FilterPolicyWithReason)
-
-    /** "method" directive. */
-    fun onSimpleMethodPolicy(
-        className: String,
-        methodName: String,
-        methodDesc: String,
-        policy: FilterPolicyWithReason,
-    )
-    fun onMethodInClassReplace(
-        className: String,
-        methodName: String,
-        methodDesc: String,
-        targetName: String,
-        policy: FilterPolicyWithReason,
-    )
-    fun onMethodOutClassReplace(
-        className: String,
-        methodName: String,
-        methodDesc: String,
-        replaceSpec: TextFilePolicyMethodReplaceFilter.MethodCallReplaceSpec,
-        policy: FilterPolicyWithReason,
-    )
-}
-
-class TextFileFilterPolicyBuilder(
+class TextFileFilterPolicyParser(
     private val classes: ClassNodes,
     fallback: OutputFilter
 ) {
-    private val parser = TextFileFilterPolicyParser()
-
     private val subclassFilter = SubclassFilter(classes, fallback)
     private val packageFilter = PackageFilter(subclassFilter)
     private val imf = InMemoryOutputFilter(classes, packageFilter)
@@ -121,19 +71,30 @@ class TextFileFilterPolicyBuilder(
     private val methodReplaceSpec =
         mutableListOf<TextFilePolicyMethodReplaceFilter.MethodCallReplaceSpec>()
 
-    /**
-     * Parse a given policy file. This method can be called multiple times to read from
-     * multiple files. To get the resulting filter, use [createOutputFilter]
-     */
-    fun parse(file: String) {
-        // We may parse multiple files, but we reuse the same parser, because the parser
-        // will make sure there'll be no dupplicating "special class" policies.
-        parser.parse(FileReader(file), file, Processor())
-    }
+    private lateinit var currentClassName: String
 
     /**
-     * Generate the resulting [OutputFilter].
+     * Read a given "policy" file and return as an [OutputFilter]
      */
+    fun parse(file: String) {
+        log.i("Loading offloaded annotations from $file ...")
+        log.withIndent {
+            var lineNo = 0
+            try {
+                File(file).forEachLine {
+                    lineNo++
+                    val line = normalizeTextLine(it)
+                    if (line.isEmpty()) {
+                        return@forEachLine // skip empty lines.
+                    }
+                    parseLine(line)
+                }
+            } catch (e: ParseException) {
+                throw e.withSourceInfo(file, lineNo)
+            }
+        }
+    }
+
     fun createOutputFilter(): OutputFilter {
         var ret: OutputFilter = imf
         if (typeRenameSpec.isNotEmpty()) {
@@ -151,200 +112,14 @@ class TextFileFilterPolicyBuilder(
         return ret
     }
 
-    private inner class Processor : PolicyFileProcessor {
-        override fun onPackage(name: String, policy: FilterPolicyWithReason) {
-            packageFilter.addPolicy(name, policy)
-        }
-
-        override fun onRename(pattern: Pattern, prefix: String) {
-            typeRenameSpec += TextFilePolicyRemapperFilter.TypeRenameSpec(
-                pattern, prefix
-            )
-        }
-
-        override fun onSimpleClassStart(className: String) {
-        }
-
-        override fun onSimpleClassEnd(className: String) {
-        }
-
-        override fun onSimpleClassPolicy(className: String, policy: FilterPolicyWithReason) {
-            imf.setPolicyForClass(className, policy)
-        }
-
-        override fun onSubClassPolicy(
-            superClassName: String,
-            policy: FilterPolicyWithReason,
-            ) {
-            log.i("class extends $superClassName")
-            subclassFilter.addPolicy( superClassName, policy)
-        }
-
-        override fun onRedirectionClass(fromClassName: String, toClassName: String) {
-            imf.setRedirectionClass(fromClassName, toClassName)
-        }
-
-        override fun onClassLoadHook(className: String, callback: String) {
-            imf.setClassLoadHook(className, callback)
-        }
-
-        override fun onSpecialClassPolicy(
-            type: SpecialClass,
-            policy: FilterPolicyWithReason,
-        ) {
-            log.i("class special $type $policy")
-            when (type) {
-                SpecialClass.NotSpecial -> {} // Shouldn't happen
-
-                SpecialClass.Aidl -> {
-                    aidlPolicy = policy
-                }
-
-                SpecialClass.FeatureFlags -> {
-                    featureFlagsPolicy = policy
-                }
-
-                SpecialClass.Sysprops -> {
-                    syspropsPolicy = policy
-                }
-
-                SpecialClass.RFile -> {
-                    rFilePolicy = policy
-                }
-            }
-        }
-
-        override fun onField(className: String, fieldName: String, policy: FilterPolicyWithReason) {
-            imf.setPolicyForField(className, fieldName, policy)
-        }
-
-        override fun onSimpleMethodPolicy(
-            className: String,
-            methodName: String,
-            methodDesc: String,
-            policy: FilterPolicyWithReason,
-        ) {
-            imf.setPolicyForMethod(className, methodName, methodDesc, policy)
-        }
-
-        override fun onMethodInClassReplace(
-            className: String,
-            methodName: String,
-            methodDesc: String,
-            targetName: String,
-            policy: FilterPolicyWithReason,
-        ) {
-            imf.setPolicyForMethod(className, methodName, methodDesc, policy)
-
-            // Make sure to keep the target method.
-            imf.setPolicyForMethod(
-                className,
-                targetName,
-                methodDesc,
-                FilterPolicy.Keep.withReason(FILTER_REASON)
-            )
-            // Set up the rename.
-            imf.setRenameTo(className, targetName, methodDesc, methodName)
-        }
-
-        override fun onMethodOutClassReplace(
-            className: String,
-            methodName: String,
-            methodDesc: String,
-            replaceSpec: TextFilePolicyMethodReplaceFilter.MethodCallReplaceSpec,
-            policy: FilterPolicyWithReason,
-        ) {
-            imf.setPolicyForMethod(className, methodName, methodDesc, policy)
-            methodReplaceSpec.add(replaceSpec)
-        }
-    }
-}
-
-/**
- * Parses a filer policy text file.
- */
-class TextFileFilterPolicyParser {
-    private lateinit var processor: PolicyFileProcessor
-    private var currentClassName: String? = null
-
-    private var aidlPolicy: FilterPolicyWithReason? = null
-    private var featureFlagsPolicy: FilterPolicyWithReason? = null
-    private var syspropsPolicy: FilterPolicyWithReason? = null
-    private var rFilePolicy: FilterPolicyWithReason? = null
-
-    /** Name of the file that's currently being processed.  */
-    var filename: String? = null
-        private set
-
-    /** 1-based line number in the current file */
-    var lineNumber = -1
-        private set
-
-    /**
-     * Parse a given "policy" file.
-     */
-    fun parse(reader: Reader, inputName: String, processor: PolicyFileProcessor) {
-        filename = inputName
-
-        log.i("Parsing text policy file $inputName ...")
-        this.processor = processor
-        BufferedReader(reader).use { rd ->
-            lineNumber = 0
-            try {
-                while (true) {
-                    var line = rd.readLine()
-                    if (line == null) {
-                        break
-                    }
-                    lineNumber++
-                    line = normalizeTextLine(line) // Remove comment and trim.
-                    if (line.isEmpty()) {
-                        continue
-                    }
-                    parseLine(line)
-                }
-                finishLastClass()
-            } catch (e: ParseException) {
-                throw e.withSourceInfo(inputName, lineNumber)
-            }
-        }
-    }
-
-    private fun finishLastClass() {
-        currentClassName?.let { className ->
-            processor.onSimpleClassEnd(className)
-            currentClassName = null
-        }
-    }
-
-    private fun ensureInClass(directive: String): String {
-        return currentClassName ?:
-            throw ParseException("Directive '$directive' must follow a 'class' directive")
-    }
-
     private fun parseLine(line: String) {
         val fields = line.split(whitespaceRegex).toTypedArray()
         when (fields[0].lowercase()) {
-            "p", "package" -> {
-                finishLastClass()
-                parsePackage(fields)
-            }
-            "c", "class" -> {
-                finishLastClass()
-                parseClass(fields)
-            }
-            "f", "field" -> {
-                ensureInClass("field")
-                parseField(fields)
-            }
-            "m", "method" -> {
-                ensureInClass("method")
-                parseMethod(fields)
-            }
-            "r", "rename" -> {
-                finishLastClass()
-                parseRename(fields)
-            }
+            "p", "package" -> parsePackage(fields)
+            "c", "class" -> parseClass(fields)
+            "f", "field" -> parseField(fields)
+            "m", "method" -> parseMethod(fields)
+            "r", "rename" -> parseRename(fields)
             else -> throw ParseException("Unknown directive \"${fields[0]}\"")
         }
     }
@@ -409,20 +184,20 @@ class TextFileFilterPolicyParser {
         if (!policy.isUsableWithClasses) {
             throw ParseException("Package can't have policy '$policy'")
         }
-        processor.onPackage(name, policy.withReason(FILTER_REASON))
+        packageFilter.addPolicy(name, policy.withReason(FILTER_REASON))
     }
 
     private fun parseClass(fields: Array<String>) {
         if (fields.size < 3) {
             throw ParseException("Class ('c') expects 2 fields.")
         }
-        val className = fields[1]
+        currentClassName = fields[1]
 
         // superClass is set when the class name starts with a "*".
-        val superClass = resolveExtendingClass(className)
+        val superClass = resolveExtendingClass(currentClassName)
 
         // :aidl, etc?
-        val classType = resolveSpecialClass(className)
+        val classType = resolveSpecialClass(currentClassName)
 
         if (fields[2].startsWith("!")) {
             if (classType != SpecialClass.NotSpecial) {
@@ -433,8 +208,7 @@ class TextFileFilterPolicyParser {
             }
             // It's a redirection class.
             val toClass = fields[2].substring(1)
-
-            processor.onRedirectionClass(className, toClass)
+            imf.setRedirectionClass(currentClassName, toClass)
         } else if (fields[2].startsWith("~")) {
             if (classType != SpecialClass.NotSpecial) {
                 // We could support it, but not needed at least for now.
@@ -444,8 +218,7 @@ class TextFileFilterPolicyParser {
             }
             // It's a class-load hook
             val callback = fields[2].substring(1)
-
-            processor.onClassLoadHook(className, callback)
+            imf.setClassLoadHook(currentClassName, callback)
         } else {
             val policy = parsePolicy(fields[2])
             if (!policy.isUsableWithClasses) {
@@ -456,27 +229,26 @@ class TextFileFilterPolicyParser {
                 SpecialClass.NotSpecial -> {
                     // TODO: Duplicate check, etc
                     if (superClass == null) {
-                        currentClassName = className
-                        processor.onSimpleClassStart(className)
-                        processor.onSimpleClassPolicy(className, policy.withReason(FILTER_REASON))
+                        imf.setPolicyForClass(
+                            currentClassName, policy.withReason(FILTER_REASON)
+                        )
                     } else {
-                        processor.onSubClassPolicy(
+                        subclassFilter.addPolicy(
                             superClass,
-                            policy.withReason("extends $superClass"),
+                            policy.withReason("extends $superClass")
                         )
                     }
                 }
+
                 SpecialClass.Aidl -> {
                     if (aidlPolicy != null) {
                         throw ParseException(
                             "Policy for AIDL classes already defined"
                         )
                     }
-                    val p = policy.withReason(
+                    aidlPolicy = policy.withReason(
                         "$FILTER_REASON (special-class AIDL)"
                     )
-                    processor.onSpecialClassPolicy(classType, p)
-                    aidlPolicy = p
                 }
 
                 SpecialClass.FeatureFlags -> {
@@ -485,11 +257,9 @@ class TextFileFilterPolicyParser {
                             "Policy for feature flags already defined"
                         )
                     }
-                    val p = policy.withReason(
+                    featureFlagsPolicy = policy.withReason(
                         "$FILTER_REASON (special-class feature flags)"
                     )
-                    processor.onSpecialClassPolicy(classType, p)
-                    featureFlagsPolicy = p
                 }
 
                 SpecialClass.Sysprops -> {
@@ -498,11 +268,9 @@ class TextFileFilterPolicyParser {
                             "Policy for sysprops already defined"
                         )
                     }
-                    val p = policy.withReason(
+                    syspropsPolicy = policy.withReason(
                         "$FILTER_REASON (special-class sysprops)"
                     )
-                    processor.onSpecialClassPolicy(classType, p)
-                    syspropsPolicy = p
                 }
 
                 SpecialClass.RFile -> {
@@ -511,11 +279,9 @@ class TextFileFilterPolicyParser {
                             "Policy for R file already defined"
                         )
                     }
-                    val p = policy.withReason(
+                    rFilePolicy = policy.withReason(
                         "$FILTER_REASON (special-class R file)"
                     )
-                    processor.onSpecialClassPolicy(classType, p)
-                    rFilePolicy = p
                 }
             }
         }
@@ -530,16 +296,17 @@ class TextFileFilterPolicyParser {
         if (!policy.isUsableWithFields) {
             throw ParseException("Field can't have policy '$policy'")
         }
+        require(this::currentClassName.isInitialized)
 
         // TODO: Duplicate check, etc
-        processor.onField(currentClassName!!, name, policy.withReason(FILTER_REASON))
+        imf.setPolicyForField(currentClassName, name, policy.withReason(FILTER_REASON))
     }
 
     private fun parseMethod(fields: Array<String>) {
         if (fields.size < 3 || fields.size > 4) {
             throw ParseException("Method ('m') expects 3 or 4 fields.")
         }
-        val methodName = fields[1]
+        val name = fields[1]
         val signature: String
         val policyStr: String
         if (fields.size <= 3) {
@@ -556,48 +323,44 @@ class TextFileFilterPolicyParser {
             throw ParseException("Method can't have policy '$policy'")
         }
 
-        val className = currentClassName!!
+        require(this::currentClassName.isInitialized)
 
-        val policyWithReason = policy.withReason(FILTER_REASON)
-        if (policy != FilterPolicy.Substitute) {
-            processor.onSimpleMethodPolicy(className, methodName, signature, policyWithReason)
-        } else {
-            val targetName = policyStr.substring(1)
+        imf.setPolicyForMethod(
+            currentClassName, name, signature,
+            policy.withReason(FILTER_REASON)
+        )
+        if (policy == FilterPolicy.Substitute) {
+            val fromName = policyStr.substring(1)
 
-            if (targetName == methodName) {
+            if (fromName == name) {
                 throw ParseException(
                     "Substitution must have a different name"
                 )
             }
 
-            val classAndMethod = splitWithLastPeriod(targetName)
+            // Set the policy for the "from" method.
+            imf.setPolicyForMethod(
+                currentClassName, fromName, signature,
+                FilterPolicy.Keep.withReason(FILTER_REASON)
+            )
+
+            val classAndMethod = splitWithLastPeriod(fromName)
             if (classAndMethod != null) {
                 // If the substitution target contains a ".", then
                 // it's a method call redirect.
-                val spec = TextFilePolicyMethodReplaceFilter.MethodCallReplaceSpec(
-                        currentClassName!!.toJvmClassName(),
-                        methodName,
+                methodReplaceSpec.add(
+                    TextFilePolicyMethodReplaceFilter.MethodCallReplaceSpec(
+                        currentClassName.toJvmClassName(),
+                        name,
                         signature,
                         classAndMethod.first.toJvmClassName(),
                         classAndMethod.second,
                     )
-                processor.onMethodOutClassReplace(
-                    className,
-                    methodName,
-                    signature,
-                    spec,
-                    policyWithReason,
                 )
             } else {
                 // It's an in-class replace.
                 // ("@RavenwoodReplace" equivalent)
-                processor.onMethodInClassReplace(
-                    className,
-                    methodName,
-                    signature,
-                    targetName,
-                    policyWithReason,
-                )
+                imf.setRenameTo(currentClassName, fromName, signature, name)
             }
         }
     }
@@ -615,7 +378,7 @@ class TextFileFilterPolicyParser {
         // applied. (Which is needed for services.jar)
         val prefix = fields[2].trimStart('/')
 
-        processor.onRename(
+        typeRenameSpec += TextFilePolicyRemapperFilter.TypeRenameSpec(
             pattern, prefix
         )
     }
