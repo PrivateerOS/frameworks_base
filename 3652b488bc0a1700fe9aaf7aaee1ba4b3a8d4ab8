@@ -16,6 +16,78 @@
       "message": "+Anton for volume dialog",
       "revId": "3652b488bc0a1700fe9aaf7aaee1ba4b3a8d4ab8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "755a7ac8_fca73201",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1988990
+      },
+      "writtenOn": "2025-01-14T15:53:35Z",
+      "side": 1,
+      "message": "Thanks for the change! Looks good to me 😊",
+      "revId": "3652b488bc0a1700fe9aaf7aaee1ba4b3a8d4ab8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03e7b6fe_04be9556",
+        "filename": "packages/SystemUI/src/com/android/systemui/volume/VolumeDialogControllerImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 569,
+      "author": {
+        "id": 1988990
+      },
+      "writtenOn": "2025-01-14T15:53:35Z",
+      "side": 1,
+      "message": "Please move the mask the device is being checked against in a separated field to improve readability here.",
+      "fixSuggestions": [
+        {
+          "fixId": "177aac87_79eb69f2",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "packages/SystemUI/src/com/android/systemui/volume/VolumeDialogControllerImpl.java",
+              "range": {
+                "startLine": 125,
+                "startChar": 0,
+                "endLine": 125,
+                "endChar": 0
+              },
+              "replacement": "    private static final int MUSIC_STREAM_BLUETOOTH_DEVICES_MASK \u003d\n            AudioManager.DEVICE_OUT_BLUETOOTH_A2DP\n                    | AudioManager.DEVICE_OUT_BLUETOOTH_A2DP_HEADPHONES\n                    | AudioManager.DEVICE_OUT_BLUETOOTH_A2DP_SPEAKER\n                    | AudioManager.DEVICE_OUT_BLE_HEADSET;\n    private static final int MUSIC_STREAM_HEADSET_DEVICES_MASK \u003d\n            AudioManager.DEVICE_OUT_WIRED_HEADSET\n                    | AudioManager.DEVICE_OUT_WIRED_HEADPHONE\n                    | AudioManager.DEVICE_OUT_USB_HEADSET;\n\n"
+            },
+            {
+              "path": "packages/SystemUI/src/com/android/systemui/volume/VolumeDialogControllerImpl.java",
+              "range": {
+                "startLine": 534,
+                "startChar": 0,
+                "endLine": 539,
+                "endChar": 0
+              },
+              "replacement": "                                            \u0026 MUSIC_STREAM_BLUETOOTH_DEVICES_MASK)\n"
+            },
+            {
+              "path": "packages/SystemUI/src/com/android/systemui/volume/VolumeDialogControllerImpl.java",
+              "range": {
+                "startLine": 569,
+                "startChar": 0,
+                "endLine": 572,
+                "endChar": 0
+              },
+              "replacement": "                     \u0026 MUSIC_STREAM_HEADSET_DEVICES_MASK) !\u003d 0;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "3652b488bc0a1700fe9aaf7aaee1ba4b3a8d4ab8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
