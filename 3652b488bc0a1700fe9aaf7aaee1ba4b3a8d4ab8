@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d603666_03321055",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1385606
+      },
+      "writtenOn": "2025-01-14T15:48:30Z",
+      "side": 1,
+      "message": "+Anton for volume dialog",
+      "revId": "3652b488bc0a1700fe9aaf7aaee1ba4b3a8d4ab8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
