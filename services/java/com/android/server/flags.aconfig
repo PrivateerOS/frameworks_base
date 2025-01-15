@@ -17,6 +17,7 @@ flag {
 }
 
 flag {
+<<<<<<< HEAD   (697c98 Merge "[ravenwood] Add a tool to convert text policy to anno)
      name: "remove_wearable_sensing_service_from_wear"
      namespace: "wear_frameworks"
      description: "Remove WearableSensingManagerService on Wear"
@@ -31,6 +32,9 @@ flag {
 }
 
 flag {
+||||||| BASE
+=======
+>>>>>>> BRANCH (9056d9 Re-enable NetworkTimeUpdateService for Wear)
     name: "allow_network_time_update_service"
     namespace: "wear_systems"
     description: "Allow NetworkTimeUpdateService on Wear"
