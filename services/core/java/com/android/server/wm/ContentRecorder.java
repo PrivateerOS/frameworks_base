@@ -177,7 +177,7 @@ final class ContentRecorder implements WindowContainerListener {
         // Recording has already begun, but update recording since the display is now on.
         if (mRecordedWindowContainer == null) {
             ProtoLog.v(WM_DEBUG_CONTENT_RECORDING,
-                    "Content Recording: Unexpectedly null window container; unable to update "
+                    "Content Recording: Unexpectedly null window container, unable to update "
                             + "recording for display %d",
                     mDisplayContent.getDisplayId());
             return;
