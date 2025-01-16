@@ -207,6 +207,14 @@ final class ContentRecorder implements WindowContainerListener {
             );
         }
 
+        if (mRecordedWindowContainer.mDisplayContent == null) {
+            ProtoLog.v(WM_DEBUG_CONTENT_RECORDING,
+                    "Content Recording: The input display content of window container is null "
+                            + "due to display change, unable to update recording for display %d",
+                    mDisplayContent.getDisplayId());
+            return;
+        }
+
         ProtoLog.v(WM_DEBUG_CONTENT_RECORDING,
                 "Content Recording: Display %d was already recording, so apply "
                         + "transformations if necessary",
@@ -347,6 +355,14 @@ final class ContentRecorder implements WindowContainerListener {
         if (mRecordedWindowContainer == null) {
             // Either the token is missing, or the window associated with the token is missing.
             // Error has already been handled, so just leave.
+            return;
+        }
+
+        if (mRecordedWindowContainer.mDisplayContent == null) {
+            ProtoLog.v(WM_DEBUG_CONTENT_RECORDING,
+                    "Content Recording: Unable to start recording for display %d since "
+                            + "the input display content of window container is null.",
+                    mDisplayContent.getDisplayId());
             return;
         }
 
