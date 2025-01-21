@@ -16,6 +16,97 @@
       "message": "done edit",
       "revId": "af23e3d8afb084ac1c11f16af9ab44fb570fbee6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81e318b7_b30d5b1d",
+        "filename": "core/java/com/android/internal/inputmethod/CompletableFutureUtil.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1072749
+      },
+      "writtenOn": "2025-01-21T19:58:19Z",
+      "side": 1,
+      "message": "rename to shouldCancelAll",
+      "range": {
+        "startLine": 91,
+        "startChar": 28,
+        "endLine": 91,
+        "endChar": 38
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "ecb1d600_a0e05e13",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/com/android/internal/inputmethod/CompletableFutureUtil.java",
+              "range": {
+                "startLine": 91,
+                "startChar": 0,
+                "endLine": 92,
+                "endChar": 0
+              },
+              "replacement": "                    boolean shouldCancelAll \u003d cancellationGroup !\u003d null\n"
+            },
+            {
+              "path": "core/java/com/android/internal/inputmethod/CompletableFutureUtil.java",
+              "range": {
+                "startLine": 93,
+                "startChar": 0,
+                "endLine": 94,
+                "endChar": 0
+              },
+              "replacement": "                    if (shouldCancelAll) {\n"
+            },
+            {
+              "path": "core/java/com/android/internal/inputmethod/CompletableFutureUtil.java",
+              "range": {
+                "startLine": 96,
+                "startChar": 0,
+                "endLine": 97,
+                "endChar": 0
+              },
+              "replacement": "                    logTimeoutInternal(tag, methodName, timeoutMillis, shouldCancelAll);\n"
+            },
+            {
+              "path": "core/java/com/android/internal/inputmethod/CompletableFutureUtil.java",
+              "range": {
+                "startLine": 115,
+                "startChar": 0,
+                "endLine": 116,
+                "endChar": 0
+              },
+              "replacement": "            @DurationMillisLong long timeout, boolean shouldCancelAll) {\n"
+            },
+            {
+              "path": "core/java/com/android/internal/inputmethod/CompletableFutureUtil.java",
+              "range": {
+                "startLine": 119,
+                "startChar": 0,
+                "endLine": 120,
+                "endChar": 0
+              },
+              "replacement": "        if (shouldCancelAll) {\n"
+            },
+            {
+              "path": "core/java/com/android/internal/inputmethod/CompletableFutureUtil.java",
+              "range": {
+                "startLine": 122,
+                "startChar": 0,
+                "endLine": 123,
+                "endChar": 0
+              },
+              "replacement": "                    + \"shouldCancelAll: \" + shouldCancelAll);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "af23e3d8afb084ac1c11f16af9ab44fb570fbee6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
