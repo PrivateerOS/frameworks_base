@@ -25,6 +25,6 @@ import com.android.systemui.dagger.GlobalRootComponent
  */
 class SystemUIInitializerImpl(context: Context) : SystemUIInitializer(context) {
     override fun getGlobalRootComponentBuilder(): GlobalRootComponent.Builder {
-        return DaggerReferenceGlobalRootComponent.builder()
+      return DaggerReferenceGlobalRootComponent.builder()
     }
 }
