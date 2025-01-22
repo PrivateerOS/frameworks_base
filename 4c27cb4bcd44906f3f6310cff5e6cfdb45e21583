@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d37c022f_985575a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1965132
+      },
+      "writtenOn": "2025-01-22T07:27:19Z",
+      "side": 1,
+      "message": "FYI: `oneway xxxxAsync()` is recommended at https://groups.google.com/a/google.com/g/android-idl-discuss/c/u3BqxuwIlfM/m/Akvj0oiXCgAJ",
+      "revId": "4c27cb4bcd44906f3f6310cff5e6cfdb45e21583",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
