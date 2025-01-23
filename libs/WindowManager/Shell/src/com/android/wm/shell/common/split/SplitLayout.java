@@ -798,7 +798,6 @@ public final class SplitLayout implements DisplayInsetsController.OnInsetsChange
             Rect start, Rect end, float offsetX, float offsetY, boolean roundCorners,
             boolean isGoingBehind, boolean addVeil) {
         final boolean isApp = stage != null; // check if this is an app or a divider
-        final SurfaceControl leash = isApp ? stage.getRootLeash() : getDividerLeash();
         final ActivityManager.RunningTaskInfo taskInfo = isApp ? stage.getRunningTaskInfo() : null;
         final SplitDecorManager decorManager = isApp ? stage.getDecorManager() : null;
 
@@ -826,7 +825,8 @@ public final class SplitLayout implements DisplayInsetsController.OnInsetsChange
         // shrinking, growing) overrides it with a different interpolator later.
         animator.setInterpolator(LINEAR);
         animator.addUpdateListener(animation -> {
-            if (leash == null) return;
+            final SurfaceControl leash = isApp ? stage.getRootLeash() : getDividerLeash();
+            if (leash == null || !leash.isValid()) return;
             if (roundCorners) {
                 // Add rounded corners to the task leash while it is animating.
                 t.setCornerRadius(leash, cornerRadius);
