@@ -214,7 +214,8 @@ public class AsyncProcessStartTest {
                 any(), any(),
                 any(), any(),
                 any(), any(),
-                anyLong(), anyLong());
+                anyLong(), anyLong(),
+                any());
 
         final ProcessRecord r = spy(new ProcessRecord(mAms, ai, ai.processName, ai.uid));
         r.setPid(myPid());
@@ -278,7 +279,8 @@ public class AsyncProcessStartTest {
                 null,
                 null, null, null,
                 null, null, null,
-                0, 0);
+                0, 0,
+                null);
 
         // Sleep until timeout should have triggered
         if (wedge) {

@@ -217,7 +217,8 @@ public class ProcessObserverTest {
                 any(), any(),
                 any(), any(),
                 any(), any(),
-                anyLong(), anyLong());
+                anyLong(), anyLong(),
+                any());
         final ProcessRecord r = spy(new ProcessRecord(mAms, ai, ai.processName, ai.uid));
         r.setPid(myPid());
         r.setStartUid(myUid());
@@ -266,7 +267,8 @@ public class ProcessObserverTest {
                 null,
                 null, null, null,
                 null, null, null,
-                0, 0);
+                0, 0,
+                null);
         return app;
     }
 

@@ -35,6 +35,7 @@ import android.content.pm.ParceledListSlice;
 import android.content.pm.ProviderInfo;
 import android.content.pm.ProviderInfoList;
 import android.content.pm.ServiceInfo;
+import android.content.pm.SystemFeaturesCache;
 import android.content.res.CompatibilityInfo;
 import android.content.res.Configuration;
 import android.net.Uri;
@@ -92,7 +93,8 @@ oneway interface IApplicationThread {
             in Bundle coreSettings, in String buildSerial, in AutofillOptions autofillOptions,
             in ContentCaptureOptions contentCaptureOptions, in long[] disabledCompatChanges,
             in long[] loggableCompatChanges, in SharedMemory serializedSystemFontMap,
-            long startRequestedElapsedTime, long startRequestedUptime);
+            long startRequestedElapsedTime, long startRequestedUptime,
+            in SystemFeaturesCache systemFeaturesCache);
     void runIsolatedEntryPoint(in String entryPoint, in String[] entryPointArgs);
     void scheduleExit();
     void scheduleServiceArgs(IBinder token, in ParceledListSlice args);

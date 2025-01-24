@@ -102,6 +102,7 @@ import android.content.pm.PermissionInfo;
 import android.content.pm.ProviderInfo;
 import android.content.pm.ProviderInfoList;
 import android.content.pm.ServiceInfo;
+import android.content.pm.SystemFeaturesCache;
 import android.content.res.AssetManager;
 import android.content.res.CompatibilityInfo;
 import android.content.res.Configuration;
@@ -580,6 +581,8 @@ public final class ActivityThread extends ClientTransactionHandler
 
     Bundle mCoreSettings = null;
 
+    private SystemFeaturesCache mSystemFeaturesCache;
+
     /**
      * The lock word for the {@link #mCoreSettings}.
      */
@@ -985,6 +988,12 @@ public final class ActivityThread extends ClientTransactionHandler
         long[] disabledCompatChanges;
         long[] mLoggableCompatChanges;
 
+        /**
+         * Non-null iff android.content.pm.Flags.cacheSdkSystemFeatures() is enabled.
+         */
+        @Nullable
+        SystemFeaturesCache mSystemFeaturesCache;
+
         SharedMemory mSerializedSystemFontMap;
 
         long startRequestedElapsedTime;
@@ -1302,7 +1311,8 @@ public final class ActivityThread extends ClientTransactionHandler
                 long[] loggableCompatChanges,
                 SharedMemory serializedSystemFontMap,
                 long startRequestedElapsedTime,
-                long startRequestedUptime) {
+                long startRequestedUptime,
+                SystemFeaturesCache systemFeaturesCache) {
             if (services != null) {
                 if (false) {
                     // Test code to make sure the app could see the passed-in services.
@@ -1358,6 +1368,7 @@ public final class ActivityThread extends ClientTransactionHandler
             data.mSerializedSystemFontMap = serializedSystemFontMap;
             data.startRequestedElapsedTime = startRequestedElapsedTime;
             data.startRequestedUptime = startRequestedUptime;
+            data.mSystemFeaturesCache = systemFeaturesCache;
             updateCompatOverrideScale(compatInfo);
             CompatibilityInfo.applyOverrideScaleIfNeeded(config);
             sendMessage(H.BIND_APPLICATION, data);
@@ -3249,6 +3260,20 @@ public final class ActivityThread extends ClientTransactionHandler
             //Slog.i(TAG, "**** WE DO, WE DO WANT TO GC!");
             BinderInternal.forceGc(reason);
         }
+    }
+
+    /** @hide */
+    public void setSystemFeaturesCache(@Nullable SystemFeaturesCache systemFeaturesCache) {
+        if (mSystemFeaturesCache != null) {
+            throw new IllegalArgumentException("SystemFeaturesCache already initialized.");
+        }
+        mSystemFeaturesCache = systemFeaturesCache;
+    }
+
+    /** @hide */
+    @Nullable
+    public SystemFeaturesCache getSystemFeaturesCache() {
+        return mSystemFeaturesCache;
     }
 
     private static final String HEAP_FULL_COLUMN =
@@ -7389,6 +7414,8 @@ public final class ActivityThread extends ClientTransactionHandler
          * Set the LocaleList. This may change once we create the App Context.
          */
         LocaleList.setDefault(data.config.getLocales());
+
+        setSystemFeaturesCache(data.mSystemFeaturesCache);
 
         if (Typeface.ENABLE_LAZY_TYPEFACE_INITIALIZATION) {
             try {
