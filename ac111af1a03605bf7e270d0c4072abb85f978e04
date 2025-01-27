@@ -16,6 +16,23 @@
       "message": "Changing the check in Transition.java seems fine.\n\nI think @lus@google.com might be better to evaluate the change in ActivityRecordInputSink",
       "revId": "ac111af1a03605bf7e270d0c4072abb85f978e04",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "820f73d1_648a569b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1053813
+      },
+      "writtenOn": "2025-01-27T14:42:50Z",
+      "side": 1,
+      "message": "ActivityRecordInputSink shouldn\u0027t look at the visiblitly of AR. \n\nIt is already a childsurface of AR. If the AR is hidden then ARIS should be disabled by that. If there is a bug in that logic then the correct fix is to make sure SurfaceFlinger is notificed that the AR surface is hidden (and it will in trun update the input stack)",
+      "revId": "ac111af1a03605bf7e270d0c4072abb85f978e04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
