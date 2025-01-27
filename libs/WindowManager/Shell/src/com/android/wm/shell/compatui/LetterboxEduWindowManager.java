@@ -23,6 +23,7 @@ import android.annotation.NonNull;
 import android.annotation.Nullable;
 import android.app.TaskInfo;
 import android.content.Context;
+import android.content.pm.PackageManager;
 import android.graphics.Rect;
 import android.provider.Settings;
 import android.util.Pair;
@@ -129,6 +130,10 @@ class LetterboxEduWindowManager extends CompatUIWindowManagerAbstract {
         mLayout = null;
     }
 
+    private boolean isAutomotive() {
+        return mContext.getPackageManager().hasSystemFeature(PackageManager.FEATURE_AUTOMOTIVE);
+    }
+
     @Override
     protected boolean eligibleToShowLayout() {
         // - The letterbox education should not be visible if the device is docked.
@@ -137,9 +142,10 @@ class LetterboxEduWindowManager extends CompatUIWindowManagerAbstract {
         //   the controller will create a new instance of this class since this one isn't eligible).
         // - If the layout isn't null then it was previously showing, and we shouldn't check if the
         //   user has seen the letterbox education before.
+        // - If the device is automotive, don't show letterbox education.
         return mEligibleForLetterboxEducation && !isTaskbarEduShowing() && (mLayout != null
                 || !mCompatUIConfiguration.getHasSeenLetterboxEducation(mUserId))
-                && !mDockStateReader.isDocked();
+                && !mDockStateReader.isDocked() && !isAutomotive();
     }
 
     @Override

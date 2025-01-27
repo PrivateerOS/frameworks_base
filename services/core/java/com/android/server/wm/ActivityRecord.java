@@ -967,6 +967,13 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
     /** Non-zero to pause dispatching configuration changes to the client. */
     int mPauseConfigurationDispatchCount = 0;
 
+    // Whether the Activity needs to be in the safe region bounds.
+    boolean mNeedsSafeRegionBounds = false;
+    // Denotes the safe region bounds. Can be null if the activity or the ancestors do not have
+    // any safe region bounds.
+    @Nullable
+    private Rect mSafeRegionBounds = null;
+
     private final Runnable mPauseTimeoutRunnable = new Runnable() {
         @Override
         public void run() {
@@ -5034,6 +5041,21 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
         return mLaunchedFromBubble;
     }
 
+    /**
+     * Check whether activity needs to be letterboxed only because of the safe region. This
+     * condition is only applied after the size compat, fixed orientation, and aspect ratio
+     * conditions are not met. This is because if any of the three conditions are satisfied, the
+     * parent bounds get sandboxed to the safe region bounds. But if those conditions are not met,
+     * the safe region bounds are applied as is.
+     *
+     * @return {@code true} if the activity is letterboxed only due to the safe region being set on
+     * the current or ancestor window container.
+     */
+    boolean isLetterboxedForSafeRegionOnly() {
+        return getAppCompatState(/* ignoreVisibility= */ true)
+                == APP_COMPAT_STATE_CHANGED__STATE__NOT_LETTERBOXED && mNeedsSafeRegionBounds;
+    }
+
     private void setOptions(@NonNull ActivityOptions options) {
         mLaunchedFromBubble = options.getLaunchedFromBubble();
         mPendingOptions = options;
@@ -5041,6 +5063,9 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
             mPendingRemoteAnimation = options.getRemoteAnimationAdapter();
         }
         mPendingRemoteTransition = options.getRemoteTransition();
+        if (options.getNeedsSafeRegionBounds()) {
+            mNeedsSafeRegionBounds = true;
+        }
     }
 
     void applyOptionsAnimation() {
@@ -8166,6 +8191,7 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
 
     /**
      * Returns the app's preferred orientation regardless of its current visibility state taking
+<<<<<<< HEAD
      * into account orientation per-app overrides applied by the device manufacturers.
      */
     @Override
@@ -8174,6 +8200,19 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
         final int candidateOrientation;
         if (!mWmService.mConstants.mIgnoreActivityOrientationRequest
                 || info.applicationInfo.category == ApplicationInfo.CATEGORY_GAME) {
+=======
+                mAppCompatController.getAspectRatioPolicy();
+        aspectRatioPolicy.reset();
+        mAppCompatController.getLetterboxPolicy().resetFixedOrientationLetterboxEligibility();
+        // Read safe region bounds here since the activity has not been attached to the parent
+        // container when the ActivityRecord is instantiated.
+        mSafeRegionBounds = getSafeRegionBounds();
+        mResolveConfigHint.resolveTmpOverrides(mDisplayContent, newParentConfiguration,
+                isFixedRotationTransforming(), mSafeRegionBounds);
+
+        // Can't use resolvedConfig.windowConfiguration.getWindowingMode() because it can be
+        // different from windowing mode of the task (PiP) during transition from fullscreen to PiP
+>>>>>>> PATCH
             candidateOrientation = super.getOverrideOrientation();
         } else {
             candidateOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED;
@@ -8202,12 +8241,25 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
         mLastReportedConfiguration.setGlobalConfiguration(config);
     }
 
+<<<<<<< HEAD
     /**
      * Set the last reported configuration to the client. Should be called whenever
      * a new merged configuration is sent to the client for this activity.
      */
     void setLastReportedConfiguration(@NonNull Configuration global,
             @NonNull Configuration override) {
+=======
+            }
+        }
+
+        if (isLetterboxedForSafeRegionOnly()) {
+            resolveSafeRegionBoundsConfiguration(resolvedConfig, newParentConfiguration);
+        }
+
+        if (isFixedOrientationLetterboxAllowed
+                || scmPolicy.hasAppCompatDisplayInsetsWithoutInheritance()
+                // In fullscreen, can be letterboxed for aspect ratio.
+>>>>>>> PATCH
         mLastReportedConfiguration.setConfiguration(global, override);
     }
 
@@ -8817,6 +8869,19 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
     }
 
     /**
+     * Computes bounds when letterboxing is required only for the safe region bounds.
+     */
+    private void resolveSafeRegionBoundsConfiguration(@NonNull Configuration resolvedConfig,
+            @NonNull Configuration newParentConfig) {
+        if (mSafeRegionBounds == null) {
+            return;
+        }
+        resolvedConfig.windowConfiguration.setBounds(mSafeRegionBounds);
+        resolvedConfig.windowConfiguration.setAppBounds(mSafeRegionBounds);
+        computeConfigByResolveHint(resolvedConfig, newParentConfig);
+    }
+
+    /**
      * Computes bounds (letterbox or pillarbox) when either:
      * 1. The parent doesn't handle the orientation change and the requested orientation is
      *    different from the parent (see {@link DisplayContent#setIgnoreOrientationRequest()}.
@@ -8828,7 +8893,7 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
      * in this method.
      */
     private void resolveFixedOrientationConfiguration(@NonNull Configuration newParentConfig) {
-        final Rect parentBounds = newParentConfig.windowConfiguration.getBounds();
+        final Rect parentBounds = mResolveConfigHint.mParentBoundsOverride;
         final Rect stableBounds = new Rect();
         final Rect outNonDecorBounds = mTmpBounds;
         // If orientation is respected when insets are applied, then stableBounds will be empty.

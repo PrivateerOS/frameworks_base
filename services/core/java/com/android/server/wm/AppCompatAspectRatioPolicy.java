@@ -238,6 +238,7 @@ class AppCompatAspectRatioPolicy {
         final float containingRatio = AppCompatUtils.computeAspectRatio(containingAppBounds);
 
         if (aspectRatioToApply < 1) {
+<<<<<<< HEAD
             aspectRatioToApply = containingRatio;
         }
 
@@ -245,6 +246,15 @@ class AppCompatAspectRatioPolicy {
             aspectRatioToApply = maxAspectRatio;
         } else if (minAspectRatio >= 1 && aspectRatioToApply < minAspectRatio) {
             aspectRatioToApply = minAspectRatio;
+=======
+        final Configuration resolvedConfig = mActivityRecord.getResolvedOverrideConfiguration();
+        final Rect parentAppBounds =
+                mActivityRecord.mResolveConfigHint.mParentAppBoundsOverride;
+        final Rect parentBounds = mActivityRecord.mResolveConfigHint.mParentBoundsOverride;
+        final Rect resolvedBounds = resolvedConfig.windowConfiguration.getBounds();
+        // Use tmp bounds to calculate aspect ratio so we can know whether the activity should
+        // use restricted size (resolved bounds may be the requested override bounds).
+>>>>>>> PATCH
         }
 
         int activityWidth = containingAppWidth;

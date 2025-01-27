@@ -459,6 +459,14 @@ public class ActivityOptions extends ComponentOptions {
      */
     public static final String KEY_LAUNCH_COOKIE = "android.activity.launchCookie";
 
+    /**
+     * See {@link #setNeedsSafeRegionBounds(boolean)}.
+     *
+     * @hide
+     */
+    public static final String KEY_NEEDS_SAFE_REGION_BOUNDS =
+            "android.activity.needsSafeRegionBounds";
+
     /** @hide */
     public static final int ANIM_UNDEFINED = -1;
     /** @hide */
@@ -552,12 +560,22 @@ public class ActivityOptions extends ComponentOptions {
     private boolean mDismissKeyguardIfInsecure;
     @BackgroundActivityStartMode
     private int mPendingIntentCreatorBackgroundActivityStartMode =
+<<<<<<< HEAD
             MODE_BACKGROUND_ACTIVITY_START_SYSTEM_DEFINED;
     private boolean mDisableStartingWindow;
 
     /**
      * Create an ActivityOptions specifying a custom animation to run when
      * the activity is displayed.
+=======
+            MODE_BACKGROUND_ACTIVITY_START_SYSTEM_DEFINED;
+    private boolean mDisableStartingWindow;
+    private boolean mAllowPassThroughOnTouchOutside;
+    private boolean mNeedsSafeRegionBounds;
+
+    /**
+     * Create an ActivityOptions specifying a custom animation to run when
+>>>>>>> PATCH
      *
      * @param context Who is defining this.  This is the application that the
      * animation resources will be loaded from.
@@ -1408,12 +1426,22 @@ public class ActivityOptions extends ComponentOptions {
         mLaunchedFromBubble = opts.getBoolean(KEY_LAUNCHED_FROM_BUBBLE);
         mTransientLaunch = opts.getBoolean(KEY_TRANSIENT_LAUNCH);
         mSplashScreenStyle = opts.getInt(KEY_SPLASH_SCREEN_STYLE);
+<<<<<<< HEAD
         mLaunchIntoPipParams = opts.getParcelable(KEY_LAUNCH_INTO_PIP_PARAMS, android.app.PictureInPictureParams.class);
         mIsEligibleForLegacyPermissionPrompt =
                 opts.getBoolean(KEY_LEGACY_PERMISSION_PROMPT_ELIGIBLE);
         mDismissKeyguardIfInsecure = opts.getBoolean(KEY_DISMISS_KEYGUARD_IF_INSECURE);
         mPendingIntentCreatorBackgroundActivityStartMode = opts.getInt(
                 KEY_PENDING_INTENT_CREATOR_BACKGROUND_ACTIVITY_START_MODE,
+=======
+        mAllowPassThroughOnTouchOutside = opts.getBoolean(KEY_ALLOW_PASS_THROUGH_ON_TOUCH_OUTSIDE);
+        mAnimationAbortListener = IRemoteCallback.Stub.asInterface(
+                opts.getBinder(KEY_ANIM_ABORT_LISTENER));
+        mNeedsSafeRegionBounds = opts.getBoolean(KEY_NEEDS_SAFE_REGION_BOUNDS);
+    }
+
+    /**
+>>>>>>> PATCH
                 MODE_BACKGROUND_ACTIVITY_START_SYSTEM_DEFINED);
         mDisableStartingWindow = opts.getBoolean(KEY_DISABLE_STARTING_WINDOW);
         mAnimationAbortListener = IRemoteCallback.Stub.asInterface(
@@ -2196,6 +2224,25 @@ public class ActivityOptions extends ComponentOptions {
     }
 
     /**
+     * Sets whether safe region bounds are needed.
+     * @hide
+     */
+    @FlaggedApi(com.android.window.flags.Flags.FLAG_SAFE_REGION_LETTERBOXING)
+    public ActivityOptions setNeedsSafeRegionBounds(boolean needsSafeRegionBounds) {
+        mNeedsSafeRegionBounds = needsSafeRegionBounds;
+        return this;
+    }
+
+    /**
+     * @return whether the safe region bounds are needed.
+     * @hide
+     */
+    @FlaggedApi(com.android.window.flags.Flags.FLAG_SAFE_REGION_LETTERBOXING)
+    public boolean getNeedsSafeRegionBounds() {
+        return mNeedsSafeRegionBounds;
+    }
+
+    /**
      * Sets whether the activity launch is part of a transient operation. If it is, it will not
      * cause lifecycle changes in existing activities even if it were to occlude them (ie. other
      * activities occluded by this one will not be paused or stopped until the launch is committed).
@@ -2522,6 +2569,9 @@ public class ActivityOptions extends ComponentOptions {
         }
         b.putBinder(KEY_ANIM_ABORT_LISTENER,
                 mAnimationAbortListener != null ? mAnimationAbortListener.asBinder() : null);
+        if (mNeedsSafeRegionBounds) {
+            b.putBoolean(KEY_NEEDS_SAFE_REGION_BOUNDS, mNeedsSafeRegionBounds);
+        }
         return b;
     }
 

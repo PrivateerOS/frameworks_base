@@ -3948,11 +3948,27 @@ class WindowState extends WindowContainer<WindowState> implements WindowManagerP
      * Returns {@code true} if activity bounds are letterboxed or letterboxed for display cutout.
      *
      * <p>Note that letterbox UI may not be shown even when this returns {@code true}. See {@link
-     * AppCompatLetterboxOverrides#shouldShowLetterboxUi} for more context.
+     * AppCompatLetterboxPolicy#shouldShowLetterboxUi} for more context.
      */
     boolean areAppWindowBoundsLetterboxed() {
-        return mActivityRecord != null && !isStartingWindowAssociatedToTask()
-                && (mActivityRecord.areBoundsLetterboxed() || isLetterboxedForDisplayCutout());
+        return mActivityRecord != null && !isStartingWindowAssociatedToTask() && (
+                mActivityRecord.areBoundsLetterboxed() || isLetterboxedForDisplayCutout()
+                        || isLetterboxedForSafeRegionOnly());
+    }
+
+    /**
+     * Returns {@code true} if the window is letterboxed for the safe region only.
+     *
+     * <p>Note that this will return not true if the activity is letterboxed due to other app compat
+     * policies. The other app compat policies already take the safe region into the calculation.
+     * See {@link TaskFragment.ConfigOverrideHint} for more context.
+     */
+    boolean isLetterboxedForSafeRegionOnly() {
+        if (mActivityRecord == null) {
+            // Only windows with an ActivityRecord are letterboxed.
+            return false;
+        }
+        return mActivityRecord.isLetterboxedForSafeRegionOnly();
     }
 
     /** Returns {@code true} if the window is letterboxed for the display cutout. */

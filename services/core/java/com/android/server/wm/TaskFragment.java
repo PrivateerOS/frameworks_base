@@ -2240,15 +2240,21 @@ class TaskFragment extends WindowContainer<WindowContainer> {
         @Nullable DisplayInfo mTmpOverrideDisplayInfo;
         @Nullable AppCompatDisplayInsets mTmpCompatInsets;
         @Nullable Rect mParentAppBoundsOverride;
+        @Nullable Rect mParentBoundsOverride;
         int mTmpOverrideConfigOrientation;
         boolean mUseOverrideInsetsForConfig;
 
         void resolveTmpOverrides(DisplayContent dc, Configuration parentConfig,
-                boolean isFixedRotationTransforming) {
-            mParentAppBoundsOverride = new Rect(parentConfig.windowConfiguration.getAppBounds());
-            mTmpOverrideConfigOrientation = parentConfig.orientation;
+                boolean isFixedRotationTransforming, Rect safeRegionBounds) {
+            mParentAppBoundsOverride = safeRegionBounds != null ? safeRegionBounds : new Rect(
+                    parentConfig.windowConfiguration.getAppBounds());
+            mParentBoundsOverride = safeRegionBounds != null ? safeRegionBounds : new Rect(
+                    parentConfig.windowConfiguration.getBounds());
+            mTmpOverrideConfigOrientation =
+                    mParentAppBoundsOverride.height() >= mParentAppBoundsOverride.width()
+                            ? ORIENTATION_PORTRAIT : ORIENTATION_LANDSCAPE;
             final Insets insets;
-            if (mUseOverrideInsetsForConfig && dc != null
+            if (safeRegionBounds == null && mUseOverrideInsetsForConfig && dc != null
                     && !isFloating(parentConfig.windowConfiguration.getWindowingMode())) {
                 // Insets are decoupled from configuration by default from V+, use legacy
                 // compatibility behaviour for apps targeting SDK earlier than 35

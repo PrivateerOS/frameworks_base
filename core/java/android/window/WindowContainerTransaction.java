@@ -997,6 +997,23 @@ public final class WindowContainerTransaction implements Parcelable {
     }
 
     /**
+     * Sets a given safe region {@code Rect} on the {@code container}.
+     *
+     * @param container The window container that the safe region bounds are set on
+     * @param safeRegionBounds The rect for the safe region bounds
+     * @hide
+     */
+    @NonNull
+    public WindowContainerTransaction setSafeRegionBounds(
+            @NonNull WindowContainerToken container,
+            @NonNull Rect safeRegionBounds) {
+        mHierarchyOps.add(
+                HierarchyOp.createForSetSafeRegionBounds(container.asBinder(),
+                        safeRegionBounds));
+        return this;
+    }
+
+    /**
      * Merges another WCT into this one.
      * @param transfer When true, this will transfer everything from other potentially leaving
      *                 other in an unusable state. When false, other is left alone, but
@@ -1473,12 +1490,22 @@ public final class WindowContainerTransaction implements Parcelable {
 
         @Nullable
         private IBinder mInsetsFrameOwner;
+<<<<<<< HEAD
 
         // Moves/reparents to top of parent when {@code true}, otherwise moves/reparents to bottom.
         private boolean mToTop;
 
         private boolean mReparentTopOnly;
 
+=======
+        public static final int HIERARCHY_OP_TYPE_SET_KEYGUARD_STATE = 22;
+        public static final int HIERARCHY_OP_TYPE_SET_DISABLE_LAUNCH_ADJACENT = 23;
+        public static final int HIERARCHY_OP_TYPE_REMOVE_ROOT_TASK = 24;
+        public static final int HIERARCHY_OP_TYPE_SET_SAFE_REGION_BOUNDS = 25;
+
+        @IntDef(prefix = {"HIERARCHY_OP_TYPE_"}, value = {
+                HIERARCHY_OP_TYPE_REPARENT,
+>>>>>>> PATCH
         @Nullable
         private int[]  mWindowingModes;
 
@@ -1569,12 +1596,23 @@ public final class WindowContainerTransaction implements Parcelable {
                     .setReparentContainer(root2)
                     .build();
         }
+<<<<<<< HEAD
 
         /** Create a hierarchy op for launching a task. */
         public static HierarchyOp createForTaskLaunch(int taskId, @Nullable Bundle options) {
             final Bundle fullOptions = options == null ? new Bundle() : options;
             fullOptions.putInt(LAUNCH_KEY_TASK_ID, taskId);
             return new HierarchyOp.Builder(HIERARCHY_OP_TYPE_LAUNCH_TASK)
+=======
+
+        private boolean mLaunchAdjacentDisabled;
+
+        private Rect mSafeRegionBounds;
+
+        /** Creates a hierarchy operation for reparenting a container within the hierarchy. */
+        @NonNull
+        public static HierarchyOp createForReparent(
+>>>>>>> PATCH
                     .setToTop(true)
                     .setLaunchOptions(fullOptions)
                     .build();
@@ -1709,12 +1747,32 @@ public final class WindowContainerTransaction implements Parcelable {
         public boolean getToTop() {
             return mToTop;
         }
+<<<<<<< HEAD
 
         public boolean getReparentTopOnly() {
             return mReparentTopOnly;
         }
 
         public int[] getWindowingModes() {
+=======
+                    .build();
+        }
+
+        /** Create a hierarchy op for setting the safe region bounds. */
+        @NonNull
+        @FlaggedApi(Flags.FLAG_SAFE_REGION_LETTERBOXING)
+        public static HierarchyOp createForSetSafeRegionBounds(@NonNull IBinder container,
+                Rect safeRegionBounds) {
+            return new Builder(HIERARCHY_OP_TYPE_SET_SAFE_REGION_BOUNDS)
+                    .setContainer(container)
+                    .setSafeRegionBounds(safeRegionBounds)
+                    .build();
+        }
+
+        /** Only creates through {@link Builder}. */
+        private HierarchyOp(@HierarchyOpType int type) {
+            mType = type;
+>>>>>>> PATCH
             return mWindowingModes;
         }
 
@@ -1729,12 +1787,22 @@ public final class WindowContainerTransaction implements Parcelable {
 
         @Nullable
         public Intent getActivityIntent() {
+<<<<<<< HEAD
             return mActivityIntent;
         }
 
         public boolean isAlwaysOnTop() {
             return mAlwaysOnTop;
         }
+=======
+            mIsTrimmableFromRecents = copy.mIsTrimmableFromRecents;
+            mExcludeInsetsTypes = copy.mExcludeInsetsTypes;
+            mLaunchAdjacentDisabled = copy.mLaunchAdjacentDisabled;
+            mSafeRegionBounds = copy.mSafeRegionBounds;
+        }
+
+        private HierarchyOp(@NonNull Parcel in) {
+>>>>>>> PATCH
 
         public boolean isReparentLeafTaskIfRelaunch() {
             return mReparentLeafTaskIfRelaunch;
@@ -1746,12 +1814,22 @@ public final class WindowContainerTransaction implements Parcelable {
         }
 
         @Nullable
+<<<<<<< HEAD
         public PendingIntent getPendingIntent() {
             return mPendingIntent;
         }
 
         @Nullable
         public ShortcutInfo getShortcutInfo() {
+=======
+            mIsTrimmableFromRecents = in.readBoolean();
+            mExcludeInsetsTypes = in.readInt();
+            mLaunchAdjacentDisabled = in.readBoolean();
+            mSafeRegionBounds = in.readTypedObject(Rect.CREATOR);
+        }
+
+        @HierarchyOpType
+>>>>>>> PATCH
             return mShortcutInfo;
         }
 
@@ -1860,18 +1938,37 @@ public final class WindowContainerTransaction implements Parcelable {
                     sb.append("container=").append(mContainer);
                     break;
                 case HIERARCHY_OP_TYPE_SET_REPARENT_LEAF_TASK_IF_RELAUNCH:
+<<<<<<< HEAD
                     sb.append("container= ").append(mContainer)
                             .append(" reparentLeafTaskIfRelaunch= ")
                             .append(mReparentLeafTaskIfRelaunch);
                     break;
                 case HIERARCHY_OP_TYPE_ADD_TASK_FRAGMENT_OPERATION:
                     sb.append("fragmentToken= ").append(mContainer)
+=======
+            return mLaunchAdjacentDisabled;
+        }
+
+        /** Denotes the safe region bounds */
+        public Rect getSafeRegionBounds() {
+            return mSafeRegionBounds;
+        }
+
+        /** Gets a string representation of a hierarchy-op type. */
+        public static String hopToString(@HierarchyOpType int type) {
+            switch (type) {
+>>>>>>> PATCH
                             .append(" operation= ").append(mTaskFragmentOperation);
                     break;
                 case HIERARCHY_OP_TYPE_SET_IS_TRIMMABLE:
                     sb.append("container= ").append(mContainer)
                             .append(" isTrimmable= ")
                             .append(mIsTrimmableFromRecents);
+                    break;
+                case HIERARCHY_OP_TYPE_SET_SAFE_REGION_BOUNDS:
+                    sb.append("container= ").append(mContainer)
+                            .append(" safeRegionBounds= ")
+                            .append(mSafeRegionBounds);
                 default:
                     sb.append("container=").append(mContainer)
                             .append(" reparent=").append(mReparent)
@@ -1884,22 +1981,42 @@ public final class WindowContainerTransaction implements Parcelable {
 
         @Override
         public void writeToParcel(Parcel dest, int flags) {
+<<<<<<< HEAD
             dest.writeInt(mType);
             dest.writeStrongBinder(mContainer);
             dest.writeTypedObject(mBounds, flags);
             dest.writeBoolean(mIncludingParents);
             dest.writeStrongBinder(mReparent);
             dest.writeTypedObject(mInsetsFrameProvider, flags);
+=======
+                case HIERARCHY_OP_TYPE_RESTORE_BACK_NAVIGATION: return "restoreBackNav";
+                case HIERARCHY_OP_TYPE_SET_EXCLUDE_INSETS_TYPES: return "setExcludeInsetsTypes";
+                case HIERARCHY_OP_TYPE_SET_KEYGUARD_STATE: return "setKeyguardState";
+                case HIERARCHY_OP_TYPE_SET_SAFE_REGION_BOUNDS: return "setSafeRegionBounds";
+                default: return "HOP(" + type + ")";
+            }
+        }
+>>>>>>> PATCH
             dest.writeStrongBinder(mInsetsFrameOwner);
             dest.writeBoolean(mToTop);
             dest.writeBoolean(mReparentTopOnly);
             dest.writeIntArray(mWindowingModes);
+<<<<<<< HEAD
             dest.writeIntArray(mActivityTypes);
             dest.writeBundle(mLaunchOptions);
             dest.writeTypedObject(mActivityIntent, flags);
             dest.writeTypedObject(mTaskFragmentOperation, flags);
             dest.writeTypedObject(mPendingIntent, flags);
             dest.writeTypedObject(mShortcutInfo, flags);
+=======
+            dest.writeBoolean(mIsTrimmableFromRecents);
+            dest.writeInt(mExcludeInsetsTypes);
+            dest.writeBoolean(mLaunchAdjacentDisabled);
+            dest.writeTypedObject(mSafeRegionBounds, flags);
+        }
+
+        @Override
+>>>>>>> PATCH
             dest.writeBoolean(mAlwaysOnTop);
             dest.writeBoolean(mReparentLeafTaskIfRelaunch);
             dest.writeBoolean(mIsTrimmableFromRecents);
@@ -1967,12 +2084,23 @@ public final class WindowContainerTransaction implements Parcelable {
             private Rect mBounds;
 
             private boolean mIncludingParents;
+<<<<<<< HEAD
 
             private boolean mAlwaysOnTop;
 
             private boolean mReparentLeafTaskIfRelaunch;
 
             private boolean mIsTrimmableFromRecents;
+=======
+
+            private boolean mLaunchAdjacentDisabled;
+
+            private Rect mSafeRegionBounds;
+
+            Builder(@HierarchyOpType int type) {
+                mType = type;
+            }
+>>>>>>> PATCH
 
             Builder(int type) {
                 mType = type;
@@ -2074,12 +2202,26 @@ public final class WindowContainerTransaction implements Parcelable {
                 hierarchyOp.mContainer = mContainer;
                 hierarchyOp.mReparent = mReparent;
                 hierarchyOp.mWindowingModes = mWindowingModes != null
+<<<<<<< HEAD
                         ? Arrays.copyOf(mWindowingModes, mWindowingModes.length)
                         : null;
                 hierarchyOp.mActivityTypes = mActivityTypes != null
                         ? Arrays.copyOf(mActivityTypes, mActivityTypes.length)
                         : null;
                 hierarchyOp.mInsetsFrameProvider = mInsetsFrameProvider;
+=======
+                return this;
+            }
+
+            Builder setSafeRegionBounds(Rect safeRegionBounds) {
+                mSafeRegionBounds = safeRegionBounds;
+                return this;
+            }
+
+            @NonNull
+            HierarchyOp build() {
+                final HierarchyOp hierarchyOp = new HierarchyOp(mType);
+>>>>>>> PATCH
                 hierarchyOp.mInsetsFrameOwner = mInsetsFrameOwner;
                 hierarchyOp.mToTop = mToTop;
                 hierarchyOp.mReparentTopOnly = mReparentTopOnly;
@@ -2094,6 +2236,7 @@ public final class WindowContainerTransaction implements Parcelable {
                 hierarchyOp.mReparentLeafTaskIfRelaunch = mReparentLeafTaskIfRelaunch;
                 hierarchyOp.mIsTrimmableFromRecents = mIsTrimmableFromRecents;
 
+<<<<<<< HEAD
                 return hierarchyOp;
             }
         }
@@ -2101,6 +2244,15 @@ public final class WindowContainerTransaction implements Parcelable {
 
     /**
      * Helper class for building an options Bundle that can be used to set adjacent rules of
+=======
+                hierarchyOp.mIsTrimmableFromRecents = mIsTrimmableFromRecents;
+                hierarchyOp.mExcludeInsetsTypes = mExcludeInsetsTypes;
+                hierarchyOp.mLaunchAdjacentDisabled = mLaunchAdjacentDisabled;
+                hierarchyOp.mSafeRegionBounds = mSafeRegionBounds;
+                return hierarchyOp;
+            }
+        }
+>>>>>>> PATCH
      * TaskFragments.
      */
     public static class TaskFragmentAdjacentParams {

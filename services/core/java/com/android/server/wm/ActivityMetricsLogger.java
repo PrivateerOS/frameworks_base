@@ -1597,7 +1597,7 @@ class ActivityMetricsLogger {
         }
     }
 
-    private static boolean isAppCompateStateChangedToLetterboxed(int state) {
+    private static boolean isAppCompatStateChangedToLetterboxed(int state) {
         return state == APP_COMPAT_STATE_CHANGED__STATE__LETTERBOXED_FOR_ASPECT_RATIO
                 || state == APP_COMPAT_STATE_CHANGED__STATE__LETTERBOXED_FOR_FIXED_ORIENTATION
                 || state == APP_COMPAT_STATE_CHANGED__STATE__LETTERBOXED_FOR_SIZE_COMPAT_MODE;
@@ -1607,6 +1607,7 @@ class ActivityMetricsLogger {
              PackageCompatStateInfo compatStateInfo) {
         compatStateInfo.mLastLoggedState = state;
         compatStateInfo.mLastLoggedActivity = activity;
+<<<<<<< HEAD
         int packageUid = activity.info.applicationInfo.uid;
 
         int positionToLog = APP_COMPAT_STATE_CHANGED__LETTERBOX_POSITION__NOT_LETTERBOXED_POSITION;
@@ -1614,6 +1615,15 @@ class ActivityMetricsLogger {
             positionToLog = activity.mAppCompatController.getAppCompatReachabilityOverrides()
                     .getLetterboxPositionForLogging();
         }
+=======
+        int packageUid = activity.info.applicationInfo.uid;
+
+        int positionToLog = APP_COMPAT_STATE_CHANGED__LETTERBOX_POSITION__NOT_LETTERBOXED_POSITION;
+        if (isAppCompatStateChangedToLetterboxed(state)) {
+            positionToLog = activity.mAppCompatController.getReachabilityOverrides()
+                    .getLetterboxPositionForLogging();
+        }
+>>>>>>> PATCH
         FrameworkStatsLog.write(FrameworkStatsLog.APP_COMPAT_STATE_CHANGED,
                 packageUid, state, positionToLog);
 

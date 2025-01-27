@@ -178,12 +178,27 @@ class WindowContainer<E extends WindowContainer> extends ConfigurationContainer<
 
     // List of children for this window container. List is in z-order as the children appear on
     // screen with the top-most window container at the tail of the list.
+<<<<<<< HEAD
     protected final ArrayList<E> mChildren = new ArrayList<E>();
 
     // The specified orientation for this window container.
     // Shouldn't be accessed directly since subclasses can override getOverrideOrientation.
     @ScreenOrientation
     private int mOverrideOrientation = SCREEN_ORIENTATION_UNSET;
+=======
+     */
+    protected @InsetsType int mMergedExcludeInsetsTypes = 0;
+    private @InsetsType int mExcludeInsetsTypes = 0;
+    /**
+     * Bounds for the safe region for this window container. The value is null if there are no safe
+     * region bounds for the window container.
+     */
+    @Nullable
+    private Rect mSafeRegionBounds;
+
+    @Nullable
+    private ArrayMap<IBinder, DeathRecipient> mInsetsOwnerDeathRecipientMap;
+>>>>>>> PATCH
 
     /**
      * The window container which decides its orientation since the last time
@@ -568,12 +583,49 @@ class WindowContainer<E extends WindowContainer> extends ConfigurationContainer<
 
     @Override
     protected E getChildAt(int index) {
+<<<<<<< HEAD
         return mChildren.get(index);
     }
 
     @Override
     public void onConfigurationChanged(Configuration newParentConfig) {
         super.onConfigurationChanged(newParentConfig);
+=======
+                mParent != null ? mParent.mMergedExcludeInsetsTypes : 0);
+    }
+
+    /**
+     * Returns the safe region bounds on the window container. If the window container has no safe
+     * region bounds set, the safe region bounds in the parent hierarchy is returned.
+     *
+     * @return safeRegionBounds the safe region {@link Rect} that should be returned for the window
+     * container. This can correspond to the safe region bounds set on some parent in the
+     * hierarchy.
+     */
+    Rect getSafeRegionBounds() {
+        if (mSafeRegionBounds != null) {
+            return mSafeRegionBounds;
+        }
+        if (mParent == null) {
+            return null;
+        }
+        return mParent.getSafeRegionBounds();
+    }
+
+    /**
+     * Sets the safe region bounds on the window container.
+     *
+     * @param safeRegionBounds the safe region {@link Rect} that should be set on this
+     *                         WindowContainer
+     */
+    void setSafeRegionBounds(@NonNull Rect safeRegionBounds) {
+        mSafeRegionBounds = safeRegionBounds;
+    }
+
+    private void mergeExcludeInsetsTypesAndNotifyInsetsChanged(
+            @InsetsType int excludeInsetsTypesFromParent) {
+        final ArraySet<WindowState> changedWindows = new ArraySet<>();
+>>>>>>> PATCH
         if (mParent == null) {
             // Avoid unnecessary surface operation before attaching to a parent.
             return;
@@ -3645,6 +3697,9 @@ class WindowContainer<E extends WindowContainer> extends ConfigurationContainer<
             for (int i = 0; i < mLocalInsetsSources.size(); ++i) {
                 mLocalInsetsSources.valueAt(i).dump(childPrefix, pw);
             }
+        }
+        if (mSafeRegionBounds != null) {
+            pw.println(prefix + mSafeRegionBounds + " SafeRegionBounds");
         }
     }
 
