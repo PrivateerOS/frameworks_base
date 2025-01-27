@@ -16,6 +16,29 @@
       "message": "done",
       "revId": "b04cb6209f193657ace607d76eca088079daacf6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe4e2924_99a7fa18",
+        "filename": "core/java/com/android/internal/inputmethod/CompletableFutureUtil.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2025-01-27T20:52:01Z",
+      "side": 1,
+      "message": "This seems problematic: the IME will appear broken for all subsequent interactions, and the only possible way to recover is for the user to trigger a new IME binding (by launching a new app or window).\n\nIt\u0027s also not possible for the IME or app to detect this error condition. (which is an API design issue, see also: https://android.googlesource.com/platform/developers/docs/+/refs/heads/main/api-guidelines/methods.md#return-error)\n\nFor a complete fix:\n- the cancellation due to timeout should be exposed to the InputMethodManager in the app process so that it can re-establish a binding if the process recovers\n- expose the fact that the IME connection has been severed to the IME (not sure if through a new API or by calling the existing lifecycle callbacks)\n\nAdditionally, to improve the error handling here, we should consider (separate from this change):\n- hitting a timeout here should probably result in an ANR being sent to the app process, similar to when apps stop processing input events\n- rather than just logs here this should be instrumented with metrics\n\n@tarandeep@google.com @marvinramin@google.com",
+      "range": {
+        "startLine": 94,
+        "startChar": 0,
+        "endLine": 94,
+        "endChar": 41
+      },
+      "revId": "b04cb6209f193657ace607d76eca088079daacf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
