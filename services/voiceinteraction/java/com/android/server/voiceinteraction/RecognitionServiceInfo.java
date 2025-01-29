@@ -64,7 +64,8 @@ class RecognitionServiceInfo {
                 context.getPackageManager().queryIntentServicesAsUser(
                         new Intent(RecognitionService.SERVICE_INTERFACE),
                         PackageManager.MATCH_DIRECT_BOOT_AWARE
-                                | PackageManager.MATCH_DIRECT_BOOT_UNAWARE,
+                                | PackageManager.MATCH_DIRECT_BOOT_UNAWARE 
+                                | PackageManager.GET_META_DATA,
                         user);
         for (ResolveInfo resolveInfo : resolveInfos) {
             RecognitionServiceInfo service =
