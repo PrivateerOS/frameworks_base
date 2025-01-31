@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.server;
+package com.android.server.memory;
 
 import android.app.job.JobInfo;
 import android.app.job.JobParameters;
@@ -61,19 +61,19 @@ public class ZramMaintenance extends JobService {
     private static final String FIRST_DELAY_SECONDS_PROP =
             "zram.maintenance.first_delay_seconds";
     // The default is 1 hour.
-    private static final long DEFAULT_FIRST_DELAY_SECONDS = 3600;
+    private static final long DEFAULT_FIRST_DELAY_SECONDS = 10;
     private static final String PERIODIC_DELAY_SECONDS_PROP =
             "zram.maintenance.periodic_delay_seconds";
     // The default is 1 hour.
-    private static final long DEFAULT_PERIODIC_DELAY_SECONDS = 3600;
+    private static final long DEFAULT_PERIODIC_DELAY_SECONDS = 10;
     private static final String REQUIRE_DEVICE_IDLE_PROP =
             "zram.maintenance.require_device_idle";
     private static final boolean DEFAULT_REQUIRE_DEVICE_IDLE =
-            true;
+            false;
     private static final String REQUIRE_BATTERY_NOT_LOW_PROP =
             "zram.maintenance.require_battry_not_low";
     private static final boolean DEFAULT_REQUIRE_BATTERY_NOT_LOW =
-            true;
+            false;
 
     @Override
     public boolean onStartJob(JobParameters params) {
