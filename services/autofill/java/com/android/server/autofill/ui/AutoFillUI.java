@@ -461,9 +461,17 @@ public final class AutoFillUI {
                         }
 
                         @Override
+<<<<<<< HEAD   (aeaeab Merge "Remove NFC HCE Latency Flag from non-updatable flags.)
                         public void onShown(int datasetsShown) {
                             if (mCallback != null) {
                                 mCallback.onShown(UI_TYPE_DIALOG, datasetsShown);
+||||||| BASE
+                        public void onShown() {
+=======
+                        public void onShown() {
+                            if (mCallback != null) {
+                                mCallback.onShown(UI_TYPE_DIALOG, response.getDatasets().size());
+>>>>>>> BRANCH (cf4598 Add null check for mCallback in AutoFillUI)
                             }
                         }
 
