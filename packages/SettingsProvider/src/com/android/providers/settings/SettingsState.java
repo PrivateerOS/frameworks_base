@@ -156,14 +156,6 @@ final class SettingsState {
      */
     private static final String CONFIG_STAGED_PREFIX = "staged/";
 
-    private static final List<String> sAconfigTextProtoFilesOnDevice = List.of(
-            "/system/etc/aconfig_flags.pb",
-            "/product/etc/aconfig_flags.pb",
-            "/vendor/etc/aconfig_flags.pb");
-
-    private static final String APEX_DIR = "/apex";
-    private static final String APEX_ACONFIG_PATH_SUFFIX = "/etc/aconfig_flags.pb";
-
     /**
      * This tag is applied to all aconfig default value-loaded flags.
      */
@@ -253,10 +245,6 @@ final class SettingsState {
     @GuardedBy("mLock")
     @NonNull
     private Map<String, Map<String, String>> mNamespaceDefaults;
-
-    // TOBO(b/312444587): remove the comparison logic after Test Mission 2.
-    @NonNull
-    private Map<String, AconfigdFlagInfo> mAconfigDefaultFlags;
 
     public static final int SETTINGS_TYPE_GLOBAL = 0;
     public static final int SETTINGS_TYPE_SYSTEM = 1;
@@ -355,144 +343,12 @@ final class SettingsState {
                 Build.IS_DEBUGGABLE ? new ArrayList<>(HISTORICAL_OPERATION_COUNT) : null;
 
         mNamespaceDefaults = new HashMap<>();
-        mAconfigDefaultFlags = new HashMap<>();
 
         ProtoOutputStream requests = null;
 
         synchronized (mLock) {
             readStateSyncLocked();
-
-            if (Flags.loadAconfigDefaults()) {
-                if (isConfigSettingsKey(mKey)) {
-                    loadAconfigDefaultValuesLocked(sAconfigTextProtoFilesOnDevice);
-                }
-            }
-
-            if (Flags.loadApexAconfigProtobufs()) {
-                if (isConfigSettingsKey(mKey)) {
-                    List<String> apexProtoPaths = listApexProtoPaths();
-                    loadAconfigDefaultValuesLocked(apexProtoPaths);
-                }
-            }
-
-            if (enableAconfigStorageDaemon()) {
-                if (isConfigSettingsKey(mKey)) {
-                    getAllAconfigFlagsFromSettings(mAconfigDefaultFlags);
-                }
-            }
         }
-    }
-
-    @GuardedBy("mLock")
-    public int getAllAconfigFlagsFromSettings(
-            @NonNull Map<String, AconfigdFlagInfo> flagInfoDefault) {
-        Map<String, AconfigdFlagInfo> ret = new HashMap<>();
-        int numSettings = mSettings.size();
-        int num_requests = 0;
-        for (int i = 0; i < numSettings; i++) {
-            String name = mSettings.keyAt(i);
-            Setting setting = mSettings.valueAt(i);
-            AconfigdFlagInfo flag =
-                    getFlagOverrideToSync(name, setting.getValue(), flagInfoDefault);
-            if (flag == null) {
-                continue;
-            }
-            if (flag.getIsReadWrite()) {
-                ++num_requests;
-            }
-        }
-        Slog.i(LOG_TAG, num_requests + " flag override requests created");
-        return num_requests;
-    }
-
-    // TODO(b/341764371): migrate aconfig flag push to GMS core
-    @VisibleForTesting
-    @GuardedBy("mLock")
-    @Nullable
-    public AconfigdFlagInfo getFlagOverrideToSync(
-            String name, String value, @NonNull Map<String, AconfigdFlagInfo> flagInfoDefault) {
-        int slashIdx = name.indexOf("/");
-        if (slashIdx <= 0 || slashIdx >= name.length() - 1) {
-            Slog.e(LOG_TAG, "invalid flag name " + name);
-            return null;
-        }
-
-        String namespace = name.substring(0, slashIdx);
-        namespace = namespace.intern();  // Many configs have the same namespace.
-        String fullFlagName = name.substring(slashIdx + 1);
-        boolean isLocal = false;
-
-        // get actual fully qualified flag name <package>.<flag>, note this is done
-        // after staged flag is applied, so no need to check staged flags
-        if (namespace.equals("device_config_overrides")) {
-            int colonIdx = fullFlagName.indexOf(":");
-            if (colonIdx == -1) {
-                Slog.e(LOG_TAG, "invalid local override flag name " + name);
-                return null;
-            }
-            namespace = fullFlagName.substring(0, colonIdx);
-            fullFlagName = fullFlagName.substring(colonIdx + 1);
-            isLocal = true;
-        }
-        // get package name and flag name
-        int dotIdx = fullFlagName.lastIndexOf(".");
-        if (dotIdx == -1) {
-            Slog.e(LOG_TAG, "invalid override flag name " + name);
-            return null;
-        }
-        AconfigdFlagInfo flag = flagInfoDefault.get(fullFlagName);
-        if (flag == null || !namespace.equals(flag.getNamespace())) {
-            return null;
-        }
-
-        if (isLocal) {
-            flag.setLocalFlagValue(value);
-        } else {
-            flag.setServerFlagValue(value);
-        }
-        return flag;
-    }
-
-    @GuardedBy("mLock")
-    private void loadAconfigDefaultValuesLocked(List<String> filePaths) {
-        for (String fileName : filePaths) {
-            try (FileInputStream inputStream = new FileInputStream(fileName)) {
-                loadAconfigDefaultValues(
-                        inputStream.readAllBytes(), mNamespaceDefaults, mAconfigDefaultFlags);
-            } catch (IOException e) {
-                Slog.e(LOG_TAG, "failed to read protobuf", e);
-            }
-        }
-    }
-
-    private List<String> listApexProtoPaths() {
-        LinkedList<String> paths = new LinkedList();
-
-        File apexDirectory = new File(APEX_DIR);
-        if (!apexDirectory.isDirectory()) {
-            return paths;
-        }
-
-        File[] subdirs = apexDirectory.listFiles();
-        if (subdirs == null) {
-            return paths;
-        }
-
-        for (File prefix : subdirs) {
-            // For each mainline modules, there are two directories, one <modulepackage>/,
-            // and one <modulepackage>@<versioncode>/. Just read the former.
-            if (prefix.getAbsolutePath().contains("@")) {
-                continue;
-            }
-
-            File protoPath = new File(prefix + APEX_ACONFIG_PATH_SUFFIX);
-            if (!protoPath.exists()) {
-                continue;
-            }
-
-            paths.add(protoPath.getAbsolutePath());
-        }
-        return paths;
     }
 
     @VisibleForTesting
@@ -500,41 +356,6 @@ final class SettingsState {
     public void addAconfigDefaultValuesFromMap(
             @NonNull Map<String, Map<String, String>> defaultMap) {
         mNamespaceDefaults.putAll(defaultMap);
-    }
-
-    @VisibleForTesting
-    @GuardedBy("mLock")
-    public static void loadAconfigDefaultValues(
-            byte[] fileContents,
-            @NonNull Map<String, Map<String, String>> defaultMap,
-            @NonNull Map<String, AconfigdFlagInfo> flagInfoDefault) {
-        try {
-            parsed_flags parsedFlags = parsed_flags.parseFrom(fileContents);
-            for (parsed_flag flag : parsedFlags.getParsedFlagList()) {
-                if (!defaultMap.containsKey(flag.getNamespace())) {
-                    Map<String, String> defaults = new HashMap<>();
-                    defaultMap.put(flag.getNamespace(), defaults);
-                }
-                String fullFlagName = flag.getPackage() + "." + flag.getName();
-                String flagName = flag.getNamespace() + "/" + fullFlagName;
-                String flagValue = flag.getState() == flag_state.ENABLED ? "true" : "false";
-                boolean isReadWrite = flag.getPermission() == flag_permission.READ_WRITE;
-                defaultMap.get(flag.getNamespace()).put(flagName, flagValue);
-                if (!flagInfoDefault.containsKey(fullFlagName)) {
-                    flagInfoDefault.put(
-                            fullFlagName,
-                            AconfigdFlagInfo.newBuilder()
-                                    .setPackageName(flag.getPackage())
-                                    .setFlagName(flag.getName())
-                                    .setDefaultFlagValue(flagValue)
-                                    .setIsReadWrite(isReadWrite)
-                                    .setNamespace(flag.getNamespace())
-                                    .build());
-                }
-            }
-        } catch (IOException e) {
-            Slog.e(LOG_TAG, "failed to parse protobuf", e);
-        }
     }
 
     // The settings provider must hold its lock when calling here.
@@ -592,13 +413,6 @@ final class SettingsState {
     public Map<String, Map<String, String>> getAconfigDefaultValues() {
         synchronized (mLock) {
             return mNamespaceDefaults;
-        }
-    }
-
-    @NonNull
-    public Map<String, AconfigdFlagInfo> getAconfigDefaultFlags() {
-        synchronized (mLock) {
-            return mAconfigDefaultFlags;
         }
     }
 
