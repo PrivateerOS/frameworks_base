@@ -13,8 +13,6 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-#undef ANDROID_UTILS_REF_BASE_DISABLE_IMPLICIT_CONSTRUCTION // TODO:remove this and fix code
-
 #define LOG_TAG "InputQueue"
 
 #include <fcntl.h>
@@ -47,10 +45,12 @@ enum {
     MSG_FINISH_INPUT = 1,
 };
 
-InputQueue::InputQueue(jobject inputQueueObj, const sp<Looper>& looper,
-        int dispatchReadFd, int dispatchWriteFd) :
-        mDispatchReadFd(dispatchReadFd), mDispatchWriteFd(dispatchWriteFd),
-        mDispatchLooper(looper), mHandler(new WeakMessageHandler(this)) {
+InputQueue::InputQueue(jobject inputQueueObj, const sp<Looper>& looper, int dispatchReadFd,
+                       int dispatchWriteFd)
+      : mDispatchReadFd(dispatchReadFd),
+        mDispatchWriteFd(dispatchWriteFd),
+        mDispatchLooper(looper),
+        mHandler(sp<WeakMessageHandler>::make(wp<MessageHandler>::fromExisting(this))) {
     JNIEnv* env = AndroidRuntime::getJNIEnv();
     mInputQueueWeakGlobal = env->NewGlobalRef(inputQueueObj);
 }
@@ -129,7 +129,8 @@ void InputQueue::finishEvent(InputEvent* event, bool handled) {
     Mutex::Autolock _l(mLock);
     mFinishedEvents.push(key_value_pair_t<InputEvent*, bool>(event, handled));
     if (mFinishedEvents.size() == 1) {
-        mDispatchLooper->sendMessage(this, Message(MSG_FINISH_INPUT));
+        mDispatchLooper->sendMessage(sp<MessageHandler>::fromExisting(this),
+                                     Message(MSG_FINISH_INPUT));
     }
 }
 
@@ -186,7 +187,7 @@ void InputQueue::enqueueEvent(InputEvent* event) {
     }
 }
 
-InputQueue* InputQueue::createQueue(jobject inputQueueObj, const sp<Looper>& looper) {
+sp<InputQueue> InputQueue::createQueue(jobject inputQueueObj, const sp<Looper>& looper) {
     int pipeFds[2];
     if (pipe(pipeFds)) {
         ALOGW("Could not create native input dispatching pipe: %s", strerror(errno));
@@ -194,7 +195,7 @@ InputQueue* InputQueue::createQueue(jobject inputQueueObj, const sp<Looper>& loo
     }
     fcntl(pipeFds[0], F_SETFL, O_NONBLOCK);
     fcntl(pipeFds[1], F_SETFL, O_NONBLOCK);
-    return new InputQueue(inputQueueObj, looper, pipeFds[0], pipeFds[1]);
+    return sp<InputQueue>::make(inputQueueObj, looper, pipeFds[0], pipeFds[1]);
 }
 
 static jlong nativeInit(JNIEnv* env, jobject clazz, jobject queueWeak, jobject jMsgQueue) {
@@ -213,7 +214,7 @@ static jlong nativeInit(JNIEnv* env, jobject clazz, jobject queueWeak, jobject j
 }
 
 static void nativeDispose(JNIEnv* env, jobject clazz, jlong ptr) {
-    sp<InputQueue> queue = reinterpret_cast<InputQueue*>(ptr);
+    sp<InputQueue> queue = sp<InputQueue>::fromExisting(reinterpret_cast<InputQueue*>(ptr));
     queue->detachLooper();
     queue->decStrong(&gInputQueueClassInfo);
 }
@@ -233,7 +234,7 @@ static jlong nativeSendKeyEvent(JNIEnv* env, jobject clazz, jlong ptr, jobject e
 }
 
 static jlong nativeSendMotionEvent(JNIEnv* env, jobject clazz, jlong ptr, jobject eventObj) {
-    sp<InputQueue> queue = reinterpret_cast<InputQueue*>(ptr);
+    sp<InputQueue> queue = sp<InputQueue>::fromExisting(reinterpret_cast<InputQueue*>(ptr));
     MotionEvent* originalEvent = android_view_MotionEvent_getNativePtr(env, eventObj);
     if (!originalEvent) {
         jniThrowRuntimeException(env, "Could not obtain MotionEvent pointer.");

@@ -56,12 +56,14 @@ public:
 
     void enqueueEvent(InputEvent* event);
 
-    static InputQueue* createQueue(jobject inputQueueObj, const sp<Looper>& looper);
+    static sp<InputQueue> createQueue(jobject inputQueueObj, const sp<Looper>& looper);
 
 protected:
     virtual void handleMessage(const Message& message);
 
 private:
+    friend class sp<InputQueue>;
+
     InputQueue(jobject inputQueueObj, const sp<Looper>& looper,
             int readDispatchFd, int writeDispatchFd);
 
