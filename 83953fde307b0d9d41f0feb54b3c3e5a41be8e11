@@ -16,6 +16,24 @@
       "message": "The patch caused the presubmit failed on [PackageManagerTest#testInstallArchivedApiFromArchived](https://cs.android.com/android/platform/superproject/main/+/main:cts/tests/tests/content/src/android/content/pm/cts/PackageManagerTest.java;drc\u003d27b5ff26b6d5fba5340eafb0b36bce5f24c05cad;l\u003d3260) with the below error messags. Could you take a loot at it and fix it? Thanks.\n\n```\njava.lang.RuntimeException: Caught exception\n\tat com.android.compatibility.common.util.SystemUtil.runWithShellPermissionIdentity(SystemUtil.java:288)\n\tat android.content.pm.cts.PackageManagerTest.installArchivedAsUser(PackageManagerTest.java:2117)\n\tat android.content.pm.cts.PackageManagerTest.installArchived(PackageManagerTest.java:2106)\n\tat android.content.pm.cts.PackageManagerTest.installArchived(PackageManagerTest.java:2100)\n\tat android.content.pm.cts.PackageManagerTest.testInstallArchivedApiFromArchived(PackageManagerTest.java:3274)\n\t... 8 trimmed\nCaused by: java.lang.NullPointerException: archivedPackageInfo cannot be null\n\tat java.util.Objects.requireNonNull(Objects.java:259)\n\tat android.content.pm.PackageInstaller.installPackageArchived(PackageInstaller.java:1144)\n\tat android.content.pm.cts.PackageManagerTest.lambda$installArchivedAsUser$19(PackageManagerTest.java:2119)\n\tat android.content.pm.cts.PackageManagerTest$$ExternalSyntheticLambda50.run(D8$$SyntheticClass:0)\n\tat com.android.compatibility.common.util.SystemUtil.runWithShellPermissionIdentity(SystemUtil.java:286)\n\t... 13 more\n```",
       "revId": "83953fde307b0d9d41f0feb54b3c3e5a41be8e11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24c56a97_9fa6af6b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1319385
+      },
+      "writtenOn": "2025-02-05T13:35:19Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "ae700f2a_17a2a37a",
+      "revId": "83953fde307b0d9d41f0feb54b3c3e5a41be8e11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
