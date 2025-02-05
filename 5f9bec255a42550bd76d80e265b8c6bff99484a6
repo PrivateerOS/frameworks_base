@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2377ae45_47f139e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-02-05T22:37:14Z",
+      "side": 1,
+      "message": "Extremely useful, long needed in the tree. Nice.",
+      "revId": "5f9bec255a42550bd76d80e265b8c6bff99484a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cbc11dea_1c8620ac",
+        "filename": "tools/aosp/upload_aosp.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-02-05T22:37:14Z",
+      "side": 1,
+      "message": "these are the only lines that would cause this to only work on googleplex, but this script could be extremely useful for other partners. Would you consider avoiding \u0027goog_url\u0027 since it\u0027s informational only?\n\nfor calculating \u0027aosp\u0027 url, could it be more hardcoded, rather than removing the prefix?",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 50
+      },
+      "revId": "5f9bec255a42550bd76d80e265b8c6bff99484a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5870535_0c569609",
+        "filename": "tools/aosp/upload_aosp.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-02-05T22:37:14Z",
+      "side": 1,
+      "message": "nit: maybe warn in this case, rather than overriding the permission?",
+      "range": {
+        "startLine": 83,
+        "startChar": 0,
+        "endLine": 86,
+        "endChar": 2
+      },
+      "revId": "5f9bec255a42550bd76d80e265b8c6bff99484a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ffe1268_716a5573",
+        "filename": "tools/aosp/upload_aosp.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-02-05T22:37:14Z",
+      "side": 1,
+      "message": "nit: `if (!A) { C } else { B }` -\u003e `if (A) { B } else { C }`",
+      "range": {
+        "startLine": 98,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 4
+      },
+      "revId": "5f9bec255a42550bd76d80e265b8c6bff99484a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
