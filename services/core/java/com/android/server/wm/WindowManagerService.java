@@ -724,7 +724,11 @@ public class WindowManagerService extends IWindowManager.Stub
 
     IDisplayChangeWindowController mDisplayChangeController = null;
     private final DeathRecipient mDisplayChangeControllerDeath =
-            () -> mDisplayChangeController = null;
+            () -> {
+                synchronized (mGlobalLock) {
+                    mDisplayChangeController = null;
+                }
+            };
 
     final DisplayWindowListenerController mDisplayNotificationController;
     final TaskSystemBarsListenerController mTaskSystemBarsListenerController;
