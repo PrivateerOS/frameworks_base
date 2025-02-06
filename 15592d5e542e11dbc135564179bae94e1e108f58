@@ -1,5 +1,29 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e670ead7_aa135241",
+        "filename": "tools/aosp/upload_aosp.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1080813
+      },
+      "writtenOn": "2025-02-06T07:31:12Z",
+      "side": 1,
+      "message": "How about adding an option to specify --depth?\n\ne.g., git fetch --depth\u003d1 ...\n\nOtherwise, it might take long time to fetch a giant repo like frameworks/base",
+      "range": {
+        "startLine": 98,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 32
+      },
+      "revId": "15592d5e542e11dbc135564179bae94e1e108f58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
