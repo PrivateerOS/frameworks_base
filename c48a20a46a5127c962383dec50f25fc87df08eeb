@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "185390c5_51faa925",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2025-02-06T20:45:32Z",
+      "side": 1,
+      "message": "@patb@google.com let me know if you\u0027d like to see some additional tests for this behavior with the flag explicitly enabled (versus implicit coverage as we ramp the flag, which should be plentiful?).\n\nAlso happy to explore safeguards for `SystemConfig` itself in terms of ordering and executionl. One thought might be to move it into the framework within `com/android/internal`, to avoid \"accidental\" dependencies on other system server services or bits. But that\u0027s not a perfect solution either, as there are other framework APIs that can end up tickling system services or binder anyway.",
+      "revId": "c48a20a46a5127c962383dec50f25fc87df08eeb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
