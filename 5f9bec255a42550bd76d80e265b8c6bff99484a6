@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7f0d45b_309dc7f3",
+        "filename": "tools/aosp/upload_aosp.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2025-02-06T00:42:22Z",
+      "side": 1,
+      "message": "Good point. I have it use the existing \u0027aosp\u0027 remote if present. Also added option to explicitly pass in the aosp repo url.",
+      "parentUuid": "cbc11dea_1c8620ac",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 50
+      },
+      "revId": "5f9bec255a42550bd76d80e265b8c6bff99484a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f5870535_0c569609",
@@ -64,6 +88,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e488daa1_b7a6b7da",
+        "filename": "tools/aosp/upload_aosp.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2025-02-06T00:42:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f5870535_0c569609",
+      "range": {
+        "startLine": 83,
+        "startChar": 0,
+        "endLine": 86,
+        "endChar": 2
+      },
+      "revId": "5f9bec255a42550bd76d80e265b8c6bff99484a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6ffe1268_716a5573",
@@ -77,6 +125,30 @@
       "writtenOn": "2025-02-05T22:37:14Z",
       "side": 1,
       "message": "nit: `if (!A) { C } else { B }` -\u003e `if (A) { B } else { C }`",
+      "range": {
+        "startLine": 98,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 4
+      },
+      "revId": "5f9bec255a42550bd76d80e265b8c6bff99484a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2abf345e_56ff1c19",
+        "filename": "tools/aosp/upload_aosp.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2025-02-06T00:42:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ffe1268_716a5573",
       "range": {
         "startLine": 98,
         "startChar": 0,
