@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "beddf81e_74e7629e",
+        "filename": "tools/aosp/upload_aosp.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2025-02-06T14:14:38Z",
+      "side": 1,
+      "message": "Yeah, seems fine to me. I\u0027ll try to post a followup with some other fixes.",
+      "parentUuid": "e670ead7_aa135241",
+      "range": {
+        "startLine": 98,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 32
+      },
+      "revId": "15592d5e542e11dbc135564179bae94e1e108f58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3aa31c7c_922393d8",
@@ -37,6 +61,24 @@
       "writtenOn": "2025-02-06T09:15:55Z",
       "side": 1,
       "message": "Instead of checking out a temporary branch and restore later, which can potentially mess up any pending changes in tree,  consider checking out the temporary branch in a clean git-worktree. This way you don\u0027t need to do any potentially dangerous checkout\u0026\u0026reset--hard",
+      "revId": "15592d5e542e11dbc135564179bae94e1e108f58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5edae532_f0dd60e5",
+        "filename": "tools/aosp/upload_aosp.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1974730
+      },
+      "writtenOn": "2025-02-06T14:14:38Z",
+      "side": 1,
+      "message": "Yeah, that could be better. I\u0027m just not very familiar with worktree. Patches accepted!",
+      "parentUuid": "3aa31c7c_922393d8",
       "revId": "15592d5e542e11dbc135564179bae94e1e108f58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
