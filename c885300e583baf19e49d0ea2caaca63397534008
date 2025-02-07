@@ -16,6 +16,24 @@
       "message": "@louischang@google.com\n\nAre those TODO still needed?",
       "revId": "c885300e583baf19e49d0ea2caaca63397534008",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96883753_beed3176",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2025-02-07T08:39:52Z",
+      "side": 1,
+      "message": "This should be the legacy code from the old times where the code was separated in am/ and wm/ packages. \n\nI think the TODO is saying that this should be done while removing the Task from the display vs. reset the mDisplayContent while the task parent changes to `null`, which sounds still makes sense to me.",
+      "parentUuid": "afcdbe92_8f6ccee6",
+      "revId": "c885300e583baf19e49d0ea2caaca63397534008",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
