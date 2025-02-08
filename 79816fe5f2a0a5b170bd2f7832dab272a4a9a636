@@ -33,6 +33,103 @@
       "message": "guanxin@google.com could you PTAL at this CL? Thanks.",
       "revId": "79816fe5f2a0a5b170bd2f7832dab272a4a9a636",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9325839f_4327a96e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1960915
+      },
+      "writtenOn": "2025-02-08T15:29:47Z",
+      "side": 1,
+      "message": "Could you provide more details about the case here?",
+      "revId": "79816fe5f2a0a5b170bd2f7832dab272a4a9a636",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c228ad3e_62a2b02c",
+        "filename": "apex/jobscheduler/service/java/com/android/server/usage/AppStandbyController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2342,
+      "author": {
+        "id": 1960915
+      },
+      "writtenOn": "2025-02-08T15:29:47Z",
+      "side": 1,
+      "message": "Any specific reason to remove ```elapsedRealtime``` here?",
+      "fixSuggestions": [
+        {
+          "fixId": "cc002519_1c4f1bfd",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "apex/jobscheduler/service/java/com/android/server/usage/AppStandbyController.java",
+              "range": {
+                "startLine": 2342,
+                "startChar": 0,
+                "endLine": 2343,
+                "endChar": 0
+              },
+              "replacement": "                            elapsedRealtime + mSystemUpdateUsageTimeoutMillis);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "79816fe5f2a0a5b170bd2f7832dab272a4a9a636",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d3af8f2_e9e3822c",
+        "filename": "apex/jobscheduler/service/java/com/android/server/usage/AppStandbyController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2343,
+      "author": {
+        "id": 1960915
+      },
+      "writtenOn": "2025-02-08T15:29:47Z",
+      "side": 1,
+      "message": "```initializeDefaultsForSystemApps``` is supposed to be called during boot up and there will be a full idle check after the boot completes.",
+      "fixSuggestions": [
+        {
+          "fixId": "a290f603_3dd02842",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "apex/jobscheduler/service/java/com/android/server/usage/AppStandbyController.java",
+              "range": {
+                "startLine": 2335,
+                "startChar": 0,
+                "endLine": 2336,
+                "endChar": 0
+              },
+              "replacement": "                    mAppIdleHistory.reportUsage(\n"
+            },
+            {
+              "path": "apex/jobscheduler/service/java/com/android/server/usage/AppStandbyController.java",
+              "range": {
+                "startLine": 2343,
+                "startChar": 0,
+                "endLine": 2345,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "79816fe5f2a0a5b170bd2f7832dab272a4a9a636",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
