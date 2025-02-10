@@ -34,6 +34,24 @@
       "parentUuid": "afcdbe92_8f6ccee6",
       "revId": "c885300e583baf19e49d0ea2caaca63397534008",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a071d25_6f08c550",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2025-02-10T03:42:33Z",
+      "side": 1,
+      "message": "Currrently WindowContainer#onDisplayChanged is only called for non-null display (From WindowContainer#setParent). Unless we want to change that, otherwise I think these TODO can be removed and replaced the comment with `// Unset mDisplayContent to avoid keeping the references by RecentTasks.`",
+      "parentUuid": "96883753_beed3176",
+      "revId": "c885300e583baf19e49d0ea2caaca63397534008",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
