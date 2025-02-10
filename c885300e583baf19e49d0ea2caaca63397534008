@@ -70,6 +70,24 @@
       "parentUuid": "8a071d25_6f08c550",
       "revId": "c885300e583baf19e49d0ea2caaca63397534008",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "229b50e8_e20b014a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2025-02-10T06:54:25Z",
+      "side": 1,
+      "message": "SG and maybe only need to put `mDisplayContent \u003d null;` there.",
+      "parentUuid": "d37fc6ea_7d42391f",
+      "revId": "c885300e583baf19e49d0ea2caaca63397534008",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
