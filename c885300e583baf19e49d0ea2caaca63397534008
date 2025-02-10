@@ -52,6 +52,24 @@
       "parentUuid": "96883753_beed3176",
       "revId": "c885300e583baf19e49d0ea2caaca63397534008",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d37fc6ea_7d42391f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2025-02-10T06:30:14Z",
+      "side": 1,
+      "message": "How about consolidate it into `Task#removeImmediately` where sets the parent container to `null` in `super.removeImmediately()`?",
+      "parentUuid": "8a071d25_6f08c550",
+      "revId": "c885300e583baf19e49d0ea2caaca63397534008",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
