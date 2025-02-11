@@ -124,6 +124,24 @@
       "parentUuid": "911d5dbe_0472c6fa",
       "revId": "c885300e583baf19e49d0ea2caaca63397534008",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92512b66_6983fbce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2025-02-11T05:58:04Z",
+      "side": 1,
+      "message": "OK,I get it .I will abandon this CL\n\nThanks.",
+      "parentUuid": "0b773982_56f9d915",
+      "revId": "c885300e583baf19e49d0ea2caaca63397534008",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
