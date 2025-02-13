@@ -123,8 +123,12 @@ import java.util.Set;
  *                            overwritten and deleted as a "best-effort" attempt to support secure
  *                            deletion when hardware support for secure deletion is unavailable.
  *                            Doesn't exist for LSKF-based protectors that use Weaver.
- *       WEAVER_SLOT: Contains the Weaver slot number used by this protector.  Only exists if the
- *                    protector uses Weaver.
+ *       WEAVER_SLOT_NAME: Contains the Weaver slot number used by this protector.  Only exists if
+ *                         the protector uses Weaver.
+ *       FAILURE_COUNTER_NAME: Contains the failure counter for the software rate-limiter.  Only
+ *                             exists for LSKF-based protectors.  Note that deleting this file
+ *                             resets the software rate-limiter but has no effect on the hardware
+ *                             (Gatekeeper or Weaver) rate-limiter which operates concurrently.
  */
 class SyntheticPasswordManager {
     private static final String SP_BLOB_NAME = "spblob";
@@ -137,6 +141,7 @@ class SyntheticPasswordManager {
     private static final String WEAVER_SLOT_NAME = "weaver";
     private static final String PASSWORD_METRICS_NAME = "metrics";
     private static final String VENDOR_AUTH_SECRET_NAME = "vendor_auth_secret";
+    private static final String FAILURE_COUNTER_NAME = "failure_counter";
 
     // used for files associated with the SP itself, not with a particular protector
     public static final long NULL_PROTECTOR_ID = 0L;
@@ -2057,5 +2062,17 @@ class SyntheticPasswordManager {
         }
         return SyntheticPasswordCrypto.decrypt(
                 sp.deriveVendorAuthSecretEncryptionKey(), new byte[0], encrypted);
+    }
+
+    /** Reads a failure counter. */
+    public FailureCounter readFailureCounter(long protectorId, @UserIdInt int userId) {
+        return FailureCounter.fromBytes(loadState(FAILURE_COUNTER_NAME, protectorId, userId));
+    }
+
+    /** Synchronously writes a failure counter. */
+    public void writeFailureCounter(FailureCounter counter, long protectorId,
+            @UserIdInt int userId) {
+        saveState(FAILURE_COUNTER_NAME, counter.toBytes(), protectorId, userId);
+        syncState(userId);
     }
 }
