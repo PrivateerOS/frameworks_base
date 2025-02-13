@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e376920_a3689678",
+        "filename": "media/java/android/media/MediaCodecInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4502,
+      "author": {
+        "id": 1133568
+      },
+      "writtenOn": "2025-02-13T23:50:41Z",
+      "side": 1,
+      "message": "could we add a similar reference to the ETSI standard in the AudioFormat encoding types as well?",
+      "range": {
+        "startLine": 4502,
+        "startChar": 12,
+        "endLine": 4502,
+        "endChar": 88
+      },
+      "revId": "f42760076589879679b67e8453448504f385cf6e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
