@@ -16,6 +16,24 @@
       "message": "Tangential to this CL: there look to be existing utilities that do the same as these utilities. Might be worth looking to deduplicate or contribute to the centralized utilities rather than having keystore-specific versions.\n\nhttps://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/java/com/android/internal/util/ArrayUtils.java;l\u003d857;drc\u003d3366756f141c921f7ef5210e6be34877b7d4dc3f",
       "revId": "27e87c669ad49d68f371be6b3dc93032bd716622",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3661c4a_418b2325",
+        "filename": "keystore/java/android/security/keystore/ArrayUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2025-02-13T19:04:10Z",
+      "side": 1,
+      "message": "+1, this was a follow-up I wanted to look at. As it is there are already too many Utils classes in KS, many of which have methods that only have a single reference.",
+      "parentUuid": "4323d218_70ac6f46",
+      "revId": "27e87c669ad49d68f371be6b3dc93032bd716622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
