@@ -33,6 +33,24 @@
       "message": "Thanks for the CL - we\u0027ve actually patched this internally already (cc @jernej@google.com), and the fix will be available with the next release.",
       "revId": "616396c597b1ae98bdc5acc241ccfa14b0fd6835",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed46d0dd_90d9c64b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2025-02-14T18:54:04Z",
+      "side": 1,
+      "message": "Thanks, we found yet more ways to make it crash so I switched over to runCatching {}.getOrNull()\nAs long as that\u0027s fixed on your side I\u0027m good.",
+      "parentUuid": "715d7339_aa8e970d",
+      "revId": "616396c597b1ae98bdc5acc241ccfa14b0fd6835",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
