@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "35f20a2b_91c5d7a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2025-02-14T17:05:24Z",
+      "side": 1,
+      "message": "The Media3 Controller Test app seems to be able to trigger the issue as well via the library navigation \u003e albums section",
+      "revId": "616396c597b1ae98bdc5acc241ccfa14b0fd6835",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
