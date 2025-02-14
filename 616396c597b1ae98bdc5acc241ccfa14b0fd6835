@@ -16,6 +16,23 @@
       "message": "The Media3 Controller Test app seems to be able to trigger the issue as well via the library navigation \u003e albums section",
       "revId": "616396c597b1ae98bdc5acc241ccfa14b0fd6835",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "715d7339_aa8e970d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1385606
+      },
+      "writtenOn": "2025-02-14T18:50:07Z",
+      "side": 1,
+      "message": "Thanks for the CL - we\u0027ve actually patched this internally already (cc @jernej@google.com), and the fix will be available with the next release.",
+      "revId": "616396c597b1ae98bdc5acc241ccfa14b0fd6835",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
