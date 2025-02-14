@@ -22,6 +22,30 @@
       },
       "revId": "f42760076589879679b67e8453448504f385cf6e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1a22b10_0d3182b6",
+        "filename": "media/java/android/media/MediaCodecInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4502,
+      "author": {
+        "id": 1281351
+      },
+      "writtenOn": "2025-02-14T00:25:03Z",
+      "side": 1,
+      "message": "Yes, we can add these references to the AudioFormat encoding types too.",
+      "parentUuid": "7e376920_a3689678",
+      "range": {
+        "startLine": 4502,
+        "startChar": 12,
+        "endLine": 4502,
+        "endChar": 88
+      },
+      "revId": "f42760076589879679b67e8453448504f385cf6e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
