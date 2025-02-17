@@ -50,6 +50,24 @@
       "message": "Hello,jreck：\n  Excuse me，Are the changes in the patch effective? If it is invalid, I will abandon the patch.",
       "revId": "a2462bd2b3df9db58902a608d15da5f4e6d490af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "68b7effb_861c6192",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2010302
+      },
+      "writtenOn": "2025-02-17T08:35:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "60e61893_b0666f9a",
+      "revId": "a2462bd2b3df9db58902a608d15da5f4e6d490af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
