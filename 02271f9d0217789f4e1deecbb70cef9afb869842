@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75a7d10e_4ee91985",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3869011
+      },
+      "writtenOn": "2025-02-17T00:51:11Z",
+      "side": 1,
+      "message": "Hmm... responsible for: Why my ril does not work on LineageOS 19.1 ...",
+      "revId": "02271f9d0217789f4e1deecbb70cef9afb869842",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
