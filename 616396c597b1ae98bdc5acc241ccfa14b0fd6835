@@ -51,6 +51,24 @@
       "parentUuid": "715d7339_aa8e970d",
       "revId": "616396c597b1ae98bdc5acc241ccfa14b0fd6835",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "951901a5_d0fc4742",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1358176
+      },
+      "writtenOn": "2025-02-17T18:58:07Z",
+      "side": 1,
+      "message": "Hey Luca, I\u0027ve cherry-picked the fix to public branch so you can pick it up at https://android-review.git.corp.google.com/c/platform/frameworks/base/+/3498428 if you need it. Thanks for your time!",
+      "parentUuid": "ed46d0dd_90d9c64b",
+      "revId": "616396c597b1ae98bdc5acc241ccfa14b0fd6835",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
