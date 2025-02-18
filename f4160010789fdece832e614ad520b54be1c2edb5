@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9869a4b2_433eb1f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2025-02-18T17:57:52Z",
+      "side": 1,
+      "message": "Per OOB discussion with Guojing:\n(1) Ownership proposed is too broad: It will let everyone listed approve changes to all files under services/core/java/com/android/server/security and most files there are not AVF related.\n(2) The primary owners file is in /core/java/android/security/OWNERS, just having OWNERS in services/core/java would not be enough.\n\nI suggest adding a new AVF subdirectory and adding your OWNERS and other files there, that is what the intrusion detection, RKP, etc teams do.",
+      "revId": "f4160010789fdece832e614ad520b54be1c2edb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
