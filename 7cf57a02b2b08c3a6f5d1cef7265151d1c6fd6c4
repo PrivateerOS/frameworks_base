@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0afa66c1_ef285024",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2025-02-20T17:15:17Z",
+      "side": 1,
+      "message": "Thanks for the CL, this is already fixed in main (replied on the bug with the sha)",
+      "revId": "7cf57a02b2b08c3a6f5d1cef7265151d1c6fd6c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
