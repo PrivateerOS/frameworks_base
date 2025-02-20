@@ -120,12 +120,33 @@ public class TestLooperManager {
             // This is being called from the thread it should be executed on, we can just dispatch.
             message.target.dispatchMessage(message);
         } else {
+<<<<<<< HEAD
             MessageExecution execution = new MessageExecution();
             execution.m = message;
             synchronized (execution) {
                 mExecuteQueue.add(execution);
                 // Wait for the message to be executed.
                 try {
+=======
+    }
+
+    /**
+     * Checks whether the Looper is currently blocked on a sync barrier.
+     *
+     * A Looper is blocked on a sync barrier if there is a Message in the Looper's
+     * queue that is ready for execution but is behind a sync barrier
+     */
+    @FlaggedApi(Flags.FLAG_MESSAGE_QUEUE_TESTABILITY)
+    public boolean isBlockedOnSyncBarrier() {
+        checkReleased();
+        return mQueue.isBlockedOnSyncBarrier();
+    }
+
+    /**
+     * Releases the looper to continue standard looping and processing of messages, no further
+     * interactions with TestLooperManager will be allowed after release() has been called.
+     */
+>>>>>>> PATCH
                     execution.wait();
                 } catch (InterruptedException e) {
                 }
