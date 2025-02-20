@@ -34762,12 +34762,22 @@ package android.preference {
     method @Deprecated public void restoreHierarchyState(android.os.Bundle);
     method @Deprecated public void saveHierarchyState(android.os.Bundle);
     method @Deprecated public void setDefaultValue(Object);
+<<<<<<< HEAD
     method @Deprecated public void setDependency(String);
     method @Deprecated public void setEnabled(boolean);
     method @Deprecated public void setFragment(String);
     method @Deprecated public void setIcon(android.graphics.drawable.Drawable);
     method @Deprecated public void setIcon(@DrawableRes int);
     method @Deprecated public void setIconSpaceReserved(boolean);
+=======
+    method public android.os.MessageQueue getMessageQueue();
+    method public boolean hasMessages(android.os.Handler, Object, int);
+    method public boolean hasMessages(android.os.Handler, Object, Runnable);
+    method @FlaggedApi("android.os.message_queue_testability") public boolean isBlockedOnSyncBarrier();
+    method public android.os.Message next();
+    method @FlaggedApi("android.os.message_queue_testability") @Nullable public Long peekWhen();
+    method @FlaggedApi("android.os.message_queue_testability") @Nullable public android.os.Message pop();
+>>>>>>> PATCH
     method @Deprecated public void setIntent(android.content.Intent);
     method @Deprecated public void setKey(String);
     method @Deprecated public void setLayoutResource(@LayoutRes int);
