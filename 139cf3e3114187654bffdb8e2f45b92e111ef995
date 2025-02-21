@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d34de13_fc768ce8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2025-02-21T19:11:00Z",
+      "side": 1,
+      "message": "We might need a flag for a pemission change on a system API.\nJean-Michel?",
+      "revId": "139cf3e3114187654bffdb8e2f45b92e111ef995",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
