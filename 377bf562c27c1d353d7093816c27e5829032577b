@@ -33,6 +33,23 @@
       "message": "I will create a fix forward by setting the min_sdk_version to 30",
       "revId": "377bf562c27c1d353d7093816c27e5829032577b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95739b05_f3a99620",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2025-02-21T21:49:38Z",
+      "side": 1,
+      "message": "Drafted a fix with aosp/3503058 and thus I don\u0027t think we need to revert the CL",
+      "revId": "377bf562c27c1d353d7093816c27e5829032577b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
