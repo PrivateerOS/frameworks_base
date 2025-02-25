@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2a5054f_3812af33",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2025-02-25T06:48:18Z",
+      "side": 1,
+      "message": "The correct appraoch should be to make that run on the same UI thread, otherwise the additional check won\u0027t fix race condition.",
+      "range": {
+        "startLine": 11,
+        "startChar": 171,
+        "endLine": 11,
+        "endChar": 185
+      },
+      "revId": "057c645bd22ff6ff48373425703a4bac04cdd611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "f0352185_cdff0b36",
