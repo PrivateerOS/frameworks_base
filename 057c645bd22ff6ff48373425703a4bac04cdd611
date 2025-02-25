@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f26d243_92e7b436",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 2015495
+      },
+      "writtenOn": "2025-02-25T07:00:56Z",
+      "side": 1,
+      "message": "Thanks for your reply, so what you mean is that the application should ensure that it stays on the same UI thread when executing the draw() method, rather than the system side circumventing it?",
+      "parentUuid": "a2a5054f_3812af33",
+      "range": {
+        "startLine": 11,
+        "startChar": 171,
+        "endLine": 11,
+        "endChar": 185
+      },
+      "revId": "057c645bd22ff6ff48373425703a4bac04cdd611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "f0352185_cdff0b36",
