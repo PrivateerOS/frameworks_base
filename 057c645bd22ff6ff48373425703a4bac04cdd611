@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "45a33a75_525527c4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 2015495
+      },
+      "writtenOn": "2025-02-25T07:07:28Z",
+      "side": 1,
+      "message": "Got it, I\u0027ll let the app check their code first, thank you.",
+      "parentUuid": "767d495f_2ebbe6aa",
+      "range": {
+        "startLine": 11,
+        "startChar": 171,
+        "endLine": 11,
+        "endChar": 185
+      },
+      "revId": "057c645bd22ff6ff48373425703a4bac04cdd611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "f0352185_cdff0b36",
