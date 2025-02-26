@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e515d8e7_bd1d2734",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2233,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2025-02-26T03:26:51Z",
+      "side": 1,
+      "message": "Since the platform switched to use mainline prebuilt, I need to think more about how to safely merge the two CLs in the topic",
+      "range": {
+        "startLine": 2213,
+        "startChar": 0,
+        "endLine": 2233,
+        "endChar": 13
+      },
+      "revId": "4c7ba916121dd74efeef299b07fdbb2b868def82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
