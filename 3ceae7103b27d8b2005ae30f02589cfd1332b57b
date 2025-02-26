@@ -67,6 +67,30 @@
       ],
       "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f9aeed6_c1244f53",
+        "filename": "libs/hwui/apex/include/android/graphics/bitmap.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 3663186
+      },
+      "writtenOn": "2025-02-26T19:25:45Z",
+      "side": 1,
+      "message": "All the various formats seem to be generally consistent with one another. I.e. `AndroidBitmapFormat`, `ui::PixelFormat` and `AHardwareBuffer_Format` all look like they have the same values assigned to corresponding formats.\n\nAlso note that `AHardwareBuffer_Format` uses a similar pattern where the enum is defined with gaps in [android/hardware_buffer.h](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/native/libs/nativewindow/include/android/hardware_buffer.h) and extra members are declared in [vndk/hardware_buffer.h](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/native/libs/nativewindow/include/vndk/hardware_buffer.h).\n\nI think you would get compile errors for duplicate switch cases if you tried to add support for an overriding enum member, but other than that, I\u0027m not aware if there\u0027s any better way to prevent it.",
+      "parentUuid": "6696626e_aca10ce7",
+      "range": {
+        "startLine": 93,
+        "startChar": 4,
+        "endLine": 93,
+        "endChar": 35
+      },
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
