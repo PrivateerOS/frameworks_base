@@ -16,6 +16,57 @@
       "message": "+sashamcintosh@ for color-related in-team review.",
       "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6696626e_aca10ce7",
+        "filename": "libs/hwui/apex/include/android/graphics/bitmap.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 3593604
+      },
+      "writtenOn": "2025-02-26T18:35:36Z",
+      "side": 1,
+      "message": "How do we ensure that this enum isn\u0027t overriden in AndroidBitmapFormat? It looks like there are gaps in the enum values but I\u0027m not clear on why that is.",
+      "range": {
+        "startLine": 93,
+        "startChar": 4,
+        "endLine": 93,
+        "endChar": 35
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "024706d9_76b52892",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libs/hwui/apex/include/android/graphics/bitmap.h",
+              "range": {
+                "startLine": 92,
+                "startChar": 0,
+                "endLine": 94,
+                "endChar": 0
+              },
+              "replacement": "enum AndroidBitmapFormat {\n    ANDROID_BITMAP_FORMAT_BGRA_8888 \u003d 5, // 0x5\n"
+            },
+            {
+              "path": "libs/hwui/apex/include/android/graphics/bitmap.h",
+              "range": {
+                "startLine": 95,
+                "startChar": 0,
+                "endLine": 95,
+                "endChar": 0
+              },
+              "replacement": "static_assert(ANDROID_BITMAP_FORMAT_BGRA_8888 \u003d\u003d 5);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
