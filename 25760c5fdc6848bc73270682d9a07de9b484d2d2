@@ -1,0 +1,166 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3ea1004_8878992b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2025-02-26T16:44:46Z",
+      "side": 1,
+      "message": "Cool -- some nits on the code style but otherwise, the logic looks great!\n\nLet\u0027s update the golden files and make sure the presubmit passes.\n\nWhen you update the RELEASE_TARGET_JAVA21 version, you update `build/release/flag_declarations/RELEASE_TARGET_JAVA_21.textproto` and use `GOLDEN_DIR\u003dgolden-output.RELEASE_TARGET_JAVA_21/ ./diff-and-update-golden.sh -u`. The other day, I said \"manually move the generated files\" but I forgot I already added the `$GOLDEN_DIR` support.",
+      "revId": "25760c5fdc6848bc73270682d9a07de9b484d2d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "120534c1_ed030428",
+        "filename": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2025-02-26T16:44:46Z",
+      "side": 1,
+      "message": "nit: it\u0027s now scattering the same logic (\"if it\u0027s invoke specail\") in two places, but that seems unnecessary.\n\n```\nif (INVOKESPECIAL) {\n   val toDesc \u003d changeMethodDescriptorReturnType(...)\n   // rest of the code\n} else {\n   val toDesc \u003d if (INVOKESTATIC)  {descriptor} else {...}\n   mv.visitMethodInsn(...);\n}\n\n```\n\nAnd I\u0027d actually flip the outer if, like so:\n```\nif (opcode !\u003d INVOKESPECIAL) {\n   // If it\u0027s a statci or virtual call.... (see my suggestion below.)\n   val toDesc \u003d if (INVOKESTATIC)  {descriptor} else {...}\n   mv.visitMethodInsn(...);\n} else {\n   val toDesc \u003d changeMethodDescriptorReturnType(...)\n   // rest of the code\n}\n```\n\nThat\u0027s because it\u0027s a lot easy to read if you put the common case / short case.\n\n(Or, if you extract the \"Next, we need to remove both the uninitialized objects out of the stack\" part to a separate method, both would be short enough to read and the order may not matter)",
+      "fixSuggestions": [
+        {
+          "fixId": "c49f77c1_689b5a41",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+              "range": {
+                "startLine": 408,
+                "startChar": 0,
+                "endLine": 411,
+                "endChar": 0
+              },
+              "replacement": "            if (opcode \u003d\u003d INVOKESPECIAL) {\n"
+            },
+            {
+              "path": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+              "range": {
+                "startLine": 412,
+                "startChar": 0,
+                "endLine": 416,
+                "endChar": 0
+              },
+              "replacement": "                val toDesc \u003d changeMethodDescriptorReturnType(descriptor, owner)\n"
+            },
+            {
+              "path": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+              "range": {
+                "startLine": 417,
+                "startChar": 0,
+                "endLine": 418,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+              "range": {
+                "startLine": 449,
+                "startChar": 0,
+                "endLine": 449,
+                "endChar": 0
+              },
+              "replacement": "                val toDesc \u003d prependArgTypeToMethodDescriptor(descriptor, owner)\n"
+            }
+          ]
+        }
+      ],
+      "revId": "25760c5fdc6848bc73270682d9a07de9b484d2d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1200c07_03fab553",
+        "filename": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2025-02-26T16:44:46Z",
+      "side": 1,
+      "message": "So maybe extract this part to \"adjustStackForConstructorRedirection()\".",
+      "fixSuggestions": [
+        {
+          "fixId": "8cdd8ff9_aba63842",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+              "range": {
+                "startLine": 418,
+                "startChar": 0,
+                "endLine": 445,
+                "endChar": 0
+              },
+              "replacement": "                adjustStackForConstructorRedirection(to.className, to.methodName, toDesc)\n"
+            },
+            {
+              "path": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+              "range": {
+                "startLine": 461,
+                "startChar": 0,
+                "endLine": 461,
+                "endChar": 0
+              },
+              "replacement": "\n        private fun adjustStackForConstructorRedirection(\n            className: String,\n            methodName: String,\n            descriptor: String\n        ) {\n            // Because an object initializer does not return a value, the newly created\n            // but uninitialized object will be dup-ed at the bottom of the stack.\n            // We first call the target method to consume the constructor arguments at the top.\n\n            // Stack: { uninitialized, uninitialized, args... }\n\n            mv.visitMethodInsn(\n                INVOKESTATIC,\n                className,\n                methodName,\n                descriptor,\n                false\n            )\n\n            // Next, we need to remove both the uninitialized objects out of the stack\n\n            // Stack: { uninitialized, uninitialized, obj }\n            mv.visitInsn(Opcodes.SWAP)\n            // Stack: { uninitialized, obj, uninitialized }\n            mv.visitInsn(Opcodes.POP)\n            // Stack: { uninitialized, obj }\n            mv.visitInsn(Opcodes.SWAP)\n            // Stack: { obj, uninitialized }\n            mv.visitInsn(Opcodes.POP)\n            // Stack: { obj }\n\n            // We end up with only the desired object on the stack\n        }\n"
+            }
+          ]
+        }
+      ],
+      "revId": "25760c5fdc6848bc73270682d9a07de9b484d2d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03233d86_b1963e87",
+        "filename": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2025-02-26T16:44:46Z",
+      "side": 1,
+      "message": "This comment now looks like \"if opcode is not INVOKESPECIAL, it\u0027s a non-static call\", which is wrong somethign like this:\n```\n// It\u0027s either a static method call or virtual method call.\n// Either way, we don\u0027t manipulate the stack and send the original arguments\n// as is to the target method.\n//\n// If the call is a virtual call (INVOKEVIRTUAL or INVOKEINTERFACE), then\n// the first argument in the stack is the \"this\" object, so the target\n// method must have an extra argument as the first argument to receive it.\n// We update the method descriptor with prependArgTypeToMethodDescriptor()\n// to absorb this difference.\n```",
+      "fixSuggestions": [
+        {
+          "fixId": "d4398fb1_a1278b2d",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+              "range": {
+                "startLine": 446,
+                "startChar": 0,
+                "endLine": 447,
+                "endChar": 0
+              },
+              "replacement": "                // It\u0027s either a static method call or virtual method call.\n                // Either way, the target method\u0027s first argument will receive \"this\".\n"
+            }
+          ]
+        }
+      ],
+      "revId": "25760c5fdc6848bc73270682d9a07de9b484d2d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
