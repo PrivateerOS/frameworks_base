@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2703152c_3966bc8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1891746
+      },
+      "writtenOn": "2025-02-26T22:59:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c3ea1004_8878992b",
+      "revId": "25760c5fdc6848bc73270682d9a07de9b484d2d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "120534c1_ed030428",
@@ -83,6 +101,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c6b4dfd_08433358",
+        "filename": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1891746
+      },
+      "writtenOn": "2025-02-26T22:59:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "120534c1_ed030428",
+      "revId": "25760c5fdc6848bc73270682d9a07de9b484d2d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d1200c07_03fab553",
@@ -128,6 +164,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f403839_ec95faad",
+        "filename": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1891746
+      },
+      "writtenOn": "2025-02-26T22:59:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d1200c07_03fab553",
+      "revId": "25760c5fdc6848bc73270682d9a07de9b484d2d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "03233d86_b1963e87",
@@ -159,6 +213,24 @@
           ]
         }
       ],
+      "revId": "25760c5fdc6848bc73270682d9a07de9b484d2d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "865e9186_d34d0ce9",
+        "filename": "ravenwood/tools/hoststubgen/src/com/android/hoststubgen/visitors/ImplGeneratingAdapter.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1891746
+      },
+      "writtenOn": "2025-02-26T22:59:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "03233d86_b1963e87",
       "revId": "25760c5fdc6848bc73270682d9a07de9b484d2d2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
