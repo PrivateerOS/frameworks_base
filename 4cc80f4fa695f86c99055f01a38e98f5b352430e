@@ -16,6 +16,24 @@
       "message": "The condition described sounds like the bug is located at the point where AttachInfo is mutated from a thread other than the window\u0027s UI thread, not at the point where AttachInfo fields are read on the UI thread later and the exception is thrown. It is invalid to access or mutate attached views from a thread other than the window\u0027s UI thread.\n\nWere this a supported use case, the mitigations proposed in this CL would still permit races between null check and access, as the object field is accessed again after the null checks instead of using a final local that cannot change between check and use.\n\nIf fields of the AttachInfo of a view are changing from off of the associated UI thread, the fix is to only mutate the AttachInfo from the associated UI thread.",
       "revId": "4cc80f4fa695f86c99055f01a38e98f5b352430e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b57dd739_8868048e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2015495
+      },
+      "writtenOn": "2025-02-26T02:29:08Z",
+      "side": 1,
+      "message": "Thank you, got it.",
+      "parentUuid": "420e81cb_eb7cd27c",
+      "revId": "4cc80f4fa695f86c99055f01a38e98f5b352430e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
