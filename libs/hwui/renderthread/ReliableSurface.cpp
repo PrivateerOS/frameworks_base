@@ -149,9 +149,24 @@ ANativeWindowBuffer* ReliableSurface::acquireFallbackBuffer(int error) {
         return AHardwareBuffer_to_ANativeWindowBuffer(mScratchBuffer.get());
     }
 
+    int width = -1;
+    int err = mWindow->query(mWindow, NATIVE_WINDOW_DEFAULT_WIDTH, &width);
+    if (err != 0 || width < 0) {
+        ALOGW("Failed to query window default width: %s (%d) value=%d", strerror(-err), err, width);
+        width = 1;
+    }
+
+    int height = -1;
+    err = mWindow->query(mWindow, NATIVE_WINDOW_DEFAULT_HEIGHT, &height);
+    if (err != 0 || height < 0) {
+        ALOGW("Failed to query window default height: %s (%d) value=%d", strerror(-err), err,
+              height);
+        height = 1;
+    }
+
     AHardwareBuffer_Desc desc = AHardwareBuffer_Desc{
-            .width = 1,
-            .height = 1,
+            .width = static_cast<uint32_t>(width),
+            .height = static_cast<uint32_t>(height),
             .layers = 1,
             .format = mFormat,
             .usage = mUsage,
