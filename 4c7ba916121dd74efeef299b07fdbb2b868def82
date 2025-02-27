@@ -22,6 +22,30 @@
       },
       "revId": "4c7ba916121dd74efeef299b07fdbb2b868def82",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c93c59e_03ad7ac9",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2233,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2025-02-27T01:58:41Z",
+      "side": 1,
+      "message": "I\u0027m going to update the mainline prebuilt first with the ability to register VCN and a mechanism to avoid dup register. An then merge the platform change",
+      "parentUuid": "e515d8e7_bd1d2734",
+      "range": {
+        "startLine": 2213,
+        "startChar": 0,
+        "endLine": 2233,
+        "endChar": 13
+      },
+      "revId": "4c7ba916121dd74efeef299b07fdbb2b868def82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
