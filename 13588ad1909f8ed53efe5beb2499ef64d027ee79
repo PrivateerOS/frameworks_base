@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86fcedaa_cb30d092",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2025-02-27T01:36:41Z",
+      "side": 1,
+      "message": "Not sure this is the right policy to implement. If a combo device is used it is because the use case reauires speaker + a2dp and in this case only the speaker volume must be adjusted to be consistent with what happens when the volume adjusment comes from the phone volume  keys",
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
