@@ -16,6 +16,93 @@
       "message": "Not sure this is the right policy to implement. If a combo device is used it is because the use case reauires speaker + a2dp and in this case only the speaker volume must be adjusted to be consistent with what happens when the volume adjusment comes from the phone volume  keys",
       "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ce1f7bc_ad32d9dc",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4931,
+      "author": {
+        "id": 1570284
+      },
+      "writtenOn": "2025-02-27T02:07:33Z",
+      "side": 1,
+      "message": "Might be easier to pass the flag to this method and make sure to return the absolute volume device in case the flag is either FLAG_BLUETOOTH_ABS_VOLUME or FLAG_ABSOLUTE_VOLUME",
+      "range": {
+        "startLine": 4931,
+        "startChar": 18,
+        "endLine": 4931,
+        "endChar": 36
+      },
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3d15a12_e113f764",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4939,
+      "author": {
+        "id": 1570284
+      },
+      "writtenOn": "2025-02-27T02:07:33Z",
+      "side": 1,
+      "message": "This should be done for all absolute volume devices. Might need to also check the flag for FLAG_ABSOLUTE_VOLUME.",
+      "range": {
+        "startLine": 4939,
+        "startChar": 46,
+        "endLine": 4939,
+        "endChar": 69
+      },
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49c89c63_8ecc43bd",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4945,
+      "author": {
+        "id": 1570284
+      },
+      "writtenOn": "2025-02-27T02:07:33Z",
+      "side": 1,
+      "message": "For consistency reasons, the same logic needs to be applied in the adjustStreamVolume method.",
+      "range": {
+        "startLine": 4937,
+        "startChar": 8,
+        "endLine": 4945,
+        "endChar": 9
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "3db0c995_af69dd31",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/audio/AudioService.java",
+              "range": {
+                "startLine": 4939,
+                "startChar": 0,
+                "endLine": 4944,
+                "endChar": 0
+              },
+              "replacement": "            final int a2dpDevice \u003d AudioSystem.intersectionAudioDeviceTypes(\n                    AudioSystem.DEVICE_OUT_ALL_A2DP_SET, devices).toArray(new Integer[0])[0]\n                    .intValue();\n            if (a2dpDevice !\u003d -1) {\n                device \u003d a2dpDevice;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
