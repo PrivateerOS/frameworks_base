@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bcc0c861_0b10abf5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3851829
+      },
+      "writtenOn": "2025-02-28T06:04:38Z",
+      "side": 1,
+      "message": "This issue occurs when adjusting the volume of the A2DP Device using the volume buttons on the A2DP Device itself. Even during multiple audio output, the A2DP volume should change accordingly.\nFor more details, could you please refer to \"Bug:",
+      "parentUuid": "86fcedaa_cb30d092",
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9ce1f7bc_ad32d9dc",
@@ -43,6 +61,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b48c4513_c8fbb94e",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4931,
+      "author": {
+        "id": 3851829
+      },
+      "writtenOn": "2025-02-28T06:04:38Z",
+      "side": 1,
+      "message": "Do you mean we should create a new private method such as \"private getDeviceForStream(int streamType, int flags)\"?",
+      "parentUuid": "9ce1f7bc_ad32d9dc",
+      "range": {
+        "startLine": 4931,
+        "startChar": 18,
+        "endLine": 4931,
+        "endChar": 36
+      },
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d3d15a12_e113f764",
         "filename": "services/core/java/com/android/server/audio/AudioService.java",
         "patchSetId": 3
@@ -54,6 +96,30 @@
       "writtenOn": "2025-02-27T02:07:33Z",
       "side": 1,
       "message": "This should be done for all absolute volume devices. Might need to also check the flag for FLAG_ABSOLUTE_VOLUME.",
+      "range": {
+        "startLine": 4939,
+        "startChar": 46,
+        "endLine": 4939,
+        "endChar": 69
+      },
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b5545af_22355d86",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4939,
+      "author": {
+        "id": 3851829
+      },
+      "writtenOn": "2025-02-28T06:04:38Z",
+      "side": 1,
+      "message": "I would like to properly understand your intention. I understand that FLAG_ABSOLUTE_VOLUME is used for HDMI-CEC. While this commit addresses a Bluetooth A2DP issue, should we also address the HDMI-CEC related matters at the same time?",
+      "parentUuid": "d3d15a12_e113f764",
       "range": {
         "startLine": 4939,
         "startChar": 46,
@@ -101,6 +167,30 @@
           ]
         }
       ],
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2e6db99_dc6ef19d",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4945,
+      "author": {
+        "id": 3851829
+      },
+      "writtenOn": "2025-02-28T06:04:38Z",
+      "side": 1,
+      "message": "・Regarding adjustStreamVolume\nThis implementation specifically addresses FLAG_BLUETOOTH_ABS_VOLUME, which is related to absolute volume.\nWe did not implement adjustStreamVolume as we considered it redundant.\nEven if we support FLAG_ABSOLUTE_VOLUME, it would still be related to absolute volume. While FLAG_ABSOLUTE_VOLUME may include mute, we understand that mute is not processed on a per-device.\n\n\n・Regarding \"Suggested edit\"\nI agree with your implementation.",
+      "parentUuid": "49c89c63_8ecc43bd",
+      "range": {
+        "startLine": 4937,
+        "startChar": 8,
+        "endLine": 4945,
+        "endChar": 9
+      },
       "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
