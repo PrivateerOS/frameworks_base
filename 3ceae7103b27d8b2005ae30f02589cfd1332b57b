@@ -190,6 +190,30 @@
       },
       "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d6698a4_49cb016a",
+        "filename": "libs/input/SpriteController.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 3663186
+      },
+      "writtenOn": "2025-02-28T21:29:08Z",
+      "side": 1,
+      "message": "Exactly, I thought it made sense to keep these in a consolidated location. The reason they can\u0027t go in `SpriteController.cpp` is because `kSpriteBitmapFormat` is also used in `com_android_server_input_InputManagerService.cpp`.",
+      "parentUuid": "a8ac1e3e_40fe29a7",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 0
+      },
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
