@@ -72,6 +72,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d5669802_2a04694d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3663186
+      },
+      "writtenOn": "2025-02-28T21:37:36Z",
+      "side": 1,
+      "message": "I should also add that there\u0027s an accessibility option to change the pointer color, which I found useful for checking the swizzle behavior.",
+      "parentUuid": "d75a1d89_012e7c35",
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6696626e_aca10ce7",
         "filename": "libs/hwui/apex/include/android/graphics/bitmap.h",
         "patchSetId": 10
