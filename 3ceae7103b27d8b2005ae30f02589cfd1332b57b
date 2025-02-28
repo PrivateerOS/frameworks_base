@@ -166,6 +166,30 @@
       },
       "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8ac1e3e_40fe29a7",
+        "filename": "libs/input/SpriteController.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2025-02-28T21:25:15Z",
+      "side": 1,
+      "message": "It seems easier to track this for consistenty, so that only this value needs to be updated if the pixel format were to change, right?",
+      "parentUuid": "59b63f23_33ded2f9",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 0
+      },
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
