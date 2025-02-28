@@ -37,6 +37,41 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d75a1d89_012e7c35",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2025-02-28T21:17:40Z",
+      "side": 1,
+      "message": "Enabling \"show touches\" in developer options, and also connecting a mouse to the device (either bluetooth or USB should work) could be good ways to test on the phone.",
+      "parentUuid": "9dcceb97_d3363b0b",
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c9d2bbf_6af8d6b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2025-02-28T21:17:40Z",
+      "side": 1,
+      "message": "Hey @prabirmsp@google.com,\n\nDo you have any test apps that set up custom pointer icons?",
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6696626e_aca10ce7",
         "filename": "libs/hwui/apex/include/android/graphics/bitmap.h",
         "patchSetId": 10
@@ -105,6 +140,29 @@
         "startChar": 4,
         "endLine": 93,
         "endChar": 35
+      },
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59b63f23_33ded2f9",
+        "filename": "libs/input/SpriteController.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2025-02-28T21:17:40Z",
+      "side": 1,
+      "message": "why not just use the new constants in the cpp file directly?",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 0
       },
       "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
