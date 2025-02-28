@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9dcceb97_d3363b0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470474
+      },
+      "writtenOn": "2025-02-28T17:48:22Z",
+      "side": 1,
+      "message": "@Siarhei -- we need a way to test this on phones, and I\u0027m not sure off the top of my head how to do so.\n\nIn particular, I\u0027m worried that if we\u0027re changing how the sprite is swizzled, then a device\u0027s gralloc implementation wouldn\u0027t be able to correctly allocate a ABGR buffer with a CURSOR usage bit.",
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6696626e_aca10ce7",
         "filename": "libs/hwui/apex/include/android/graphics/bitmap.h",
         "patchSetId": 10
