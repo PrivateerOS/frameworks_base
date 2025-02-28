@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c42f1aa3_cf6b8911",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2025-02-28T16:30:54Z",
+      "side": 1,
+      "message": "I understand the problme in the bug but this is not a good reason enough to break the policy that in case of device combo with a spekaer, the speaker is the only devic driving the volume.\nIn the absence of a proper multi device volume UI, we should not change this policy.\nIf we consider changing this, then the change should be in getDeviceForStream() sot hat it applies consistently every where and not just in this particular case",
+      "parentUuid": "bcc0c861_0b10abf5",
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9ce1f7bc_ad32d9dc",
