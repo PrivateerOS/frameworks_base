@@ -108,6 +108,41 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "eb1d876a_0aec8409",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470474
+      },
+      "writtenOn": "2025-02-28T21:46:15Z",
+      "side": 1,
+      "message": "CTS is probably okay enough. The virtual display test just won\u0027t test scanout behavior, but it should validate that GPU fallback works + we didn\u0027t blow anything uop during buffer allocation.",
+      "parentUuid": "296dd88c_5c4fea4c",
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "731cc83f_beba96bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470474
+      },
+      "writtenOn": "2025-02-28T21:46:15Z",
+      "side": 1,
+      "message": "There\u0027s merge conflicts internally, so you\u0027ll need to cherrypick this btw",
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6696626e_aca10ce7",
         "filename": "libs/hwui/apex/include/android/graphics/bitmap.h",
         "patchSetId": 10
