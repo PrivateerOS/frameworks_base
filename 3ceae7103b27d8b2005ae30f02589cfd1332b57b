@@ -90,6 +90,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "296dd88c_5c4fea4c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2025-02-28T21:43:43Z",
+      "side": 1,
+      "message": "We also have screenshot-based testing for cursor rendering using Virtual Displays in CTS ([PointerIconTest](https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:cts/tests/input/src/android/input/cts/PointerIconTest.kt) - this should get triggered in presubmit/postsubmit). Not sure if the virtual display rendering pipeline is sufficiently similar to the physical display case for it to give us confidence in the change, though.",
+      "parentUuid": "d5669802_2a04694d",
+      "revId": "3ceae7103b27d8b2005ae30f02589cfd1332b57b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6696626e_aca10ce7",
         "filename": "libs/hwui/apex/include/android/graphics/bitmap.h",
         "patchSetId": 10
