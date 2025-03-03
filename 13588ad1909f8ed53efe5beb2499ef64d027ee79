@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "87fc19c3_883c0bbb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3851829
+      },
+      "writtenOn": "2025-03-03T01:53:21Z",
+      "side": 1,
+      "message": "I understand the policy that in case of device combo with a spekaer, the speaker volume should be controlled by phone volume keys. However, I believe the Audio Framework should properly maintain the Bluetooth A2DP volume index when the Bluetooth A2DP device reports its own volume index. Otherwise, a mismatch will occur between the volume index in the Audio Framework and the actual volume index of the Bluetooth A2DP device. I believe this changing is effective even if an android device doesn\u0027t have a proper multi device volume UI.\n\nI understand the comment of getDeviceForStream. We are currently discussing this in another comment thread.",
+      "parentUuid": "c42f1aa3_cf6b8911",
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9ce1f7bc_ad32d9dc",
