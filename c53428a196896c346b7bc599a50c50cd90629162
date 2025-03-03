@@ -16,6 +16,23 @@
       "message": "Ping.",
       "revId": "c53428a196896c346b7bc599a50c50cd90629162",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "afb65adc_4e276c0c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1583551
+      },
+      "writtenOn": "2025-03-03T18:53:17Z",
+      "side": 1,
+      "message": "LGTM but I don\u0027t feel like I am well enough aware of the nuances here to give a +2",
+      "revId": "c53428a196896c346b7bc599a50c50cd90629162",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
