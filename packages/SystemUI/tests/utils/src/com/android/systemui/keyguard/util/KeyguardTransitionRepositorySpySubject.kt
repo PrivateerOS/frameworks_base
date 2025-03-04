@@ -114,15 +114,15 @@ private constructor(
     companion object {
         fun assertThat(
             repository: KeyguardTransitionRepository
-        ): KeyguardTransitionRepositorySpySubject =
-            assertAbout { failureMetadata, repository: KeyguardTransitionRepository ->
+        ): KeyguardTransitionRepositorySpySubject? =
+                assertAbout { failureMetadata, repository: KeyguardTransitionRepository? ->
                     if (!Mockito.mockingDetails(repository).isSpy) {
                         fail(
-                            "Cannot assert on a non-spy KeyguardTransitionRepository. " +
-                                "Use Mockito.spy(keyguardTransitionRepository)."
+                                "Cannot assert on a non-spy KeyguardTransitionRepository. " +
+                                        "Use Mockito.spy(keyguardTransitionRepository)."
                         )
                     }
-                    KeyguardTransitionRepositorySpySubject(failureMetadata, repository)
+                    KeyguardTransitionRepositorySpySubject(failureMetadata, repository!!)
                 }
                 .that(repository)
     }
