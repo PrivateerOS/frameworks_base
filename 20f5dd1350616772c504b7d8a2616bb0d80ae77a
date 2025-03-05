@@ -40,6 +40,30 @@
       ],
       "revId": "20f5dd1350616772c504b7d8a2616bb0d80ae77a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "038fa266_3c3a6a08",
+        "filename": "media/java/android/media/AudioManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4959,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-03-05T19:31:00Z",
+      "side": 1,
+      "message": "Resolve internally.",
+      "parentUuid": "79f00edb_6d483d1b",
+      "range": {
+        "startLine": 4959,
+        "startChar": 16,
+        "endLine": 4959,
+        "endChar": 24
+      },
+      "revId": "20f5dd1350616772c504b7d8a2616bb0d80ae77a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
