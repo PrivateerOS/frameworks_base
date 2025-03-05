@@ -145,6 +145,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c999c3f7_05d68352",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4931,
+      "author": {
+        "id": 3851829
+      },
+      "writtenOn": "2025-03-05T11:16:09Z",
+      "side": 1,
+      "message": "I have uploaded the proposed implementation changes.\nThe flags is passed to getDeviceForStream.",
+      "parentUuid": "b053e592_41aadf81",
+      "range": {
+        "startLine": 4931,
+        "startChar": 18,
+        "endLine": 4931,
+        "endChar": 36
+      },
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d3d15a12_e113f764",
         "filename": "services/core/java/com/android/server/audio/AudioService.java",
         "patchSetId": 3
@@ -204,6 +228,30 @@
       "side": 1,
       "message": "You are right. But in the future we are thinking about having a more unified way of handling absolute volume by using the AudioDeviceVolumeManager API (not just for HDMI CEC) and possibly deprecating FLAB_BLUETOOTH_ABS_VOLUME. Also this logic should be implemented for all absolute volume devices not just A2DP",
       "parentUuid": "1b5545af_22355d86",
+      "range": {
+        "startLine": 4939,
+        "startChar": 46,
+        "endLine": 4939,
+        "endChar": 69
+      },
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a312f0c2_47ac2f90",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4939,
+      "author": {
+        "id": 3851829
+      },
+      "writtenOn": "2025-03-05T11:16:09Z",
+      "side": 1,
+      "message": "I have uploaded the proposed implementation changes.\nSupport for FLAG_ABSOLUTE_VOLUME has been added.",
+      "parentUuid": "d98b6296_063e82ec",
       "range": {
         "startLine": 4939,
         "startChar": 46,
@@ -293,6 +341,30 @@
       "side": 1,
       "message": "Apologies, the suggested edit was added by AI based on my comment, forgot to disable it :)\n\nThe adjustStreamVolume also handles absolute volume cases for A2DP. It is true that currently I am seeing less and less absolute volume usages and the calls to adjustStreamVolume were replaced with setStreamVolume. Regardless we need to support both cases. Like Eric mentioned, the best way to handle this without code duplication is to adjust the getDeviceForStream method",
       "parentUuid": "c2e6db99_dc6ef19d",
+      "range": {
+        "startLine": 4937,
+        "startChar": 8,
+        "endLine": 4945,
+        "endChar": 9
+      },
+      "revId": "13588ad1909f8ed53efe5beb2499ef64d027ee79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f1b4d69_2bb8ff3d",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4945,
+      "author": {
+        "id": 3851829
+      },
+      "writtenOn": "2025-03-05T11:16:09Z",
+      "side": 1,
+      "message": "I have uploaded the proposed implementation changes.\nThe implementation has been migrated to getDeviceForStream and modified to be called from the Methods that uses flags.",
+      "parentUuid": "e4d11a94_5fa77884",
       "range": {
         "startLine": 4937,
         "startChar": 8,
