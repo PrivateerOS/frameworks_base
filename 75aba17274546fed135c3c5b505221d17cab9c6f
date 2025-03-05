@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4086849_b2790f34",
+        "filename": "services/core/java/com/android/server/pm/DexOptHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 801,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2025-03-05T17:45:48Z",
+      "side": 0,
+      "message": "I remember there was an issue we encountered around these lines (see ag/29873048 and ag/10406044), but looks like ART doesn\u0027t use `realPkgSetting` at all now, so it should be safe to remove them.\n\n@tymtsai@google.com can you also take a look here? Notice that the AOSP code here has differed quite a lot from internal main since our refactoring.",
+      "range": {
+        "startLine": 793,
+        "startChar": 0,
+        "endLine": 801,
+        "endChar": 85
+      },
+      "revId": "75aba17274546fed135c3c5b505221d17cab9c6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
