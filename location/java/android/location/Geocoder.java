@@ -55,6 +55,11 @@ import java.util.concurrent.TimeoutException;
  * <p class="note"><strong>Warning:</strong> Geocoding services may provide no guarantees on
  * availability or accuracy. Results are a best guess, and are not guaranteed to be meaningful or
  * correct. Do not use this API for any safety-critical or regulatory compliance purpose.
+ *
+ * <p class="note"><strong>Warning:</strong> Geocoding services may choose to reject requests during
+ * periods of high load, or for apps which send synchronized traffic spikes across many devices.
+ * It's recommended to use random jitter to spread requests out over time and using exponential
+ * backoff if retrying requests.
  */
 public final class Geocoder {
 
