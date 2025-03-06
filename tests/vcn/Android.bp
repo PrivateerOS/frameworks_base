@@ -20,6 +20,7 @@ android_test {
     // Tethering module is released in R so this test needs to be installable
     // on R
     min_sdk_version: "30",
+    target_sdk_version: "34",
 
     srcs: [
         "java/**/*.java",
