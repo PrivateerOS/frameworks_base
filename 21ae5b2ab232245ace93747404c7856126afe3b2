@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a4d7629_730e80ad",
+        "filename": "media/java/android/media/AudioManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 8718,
+      "author": {
+        "id": 1002682
+      },
+      "writtenOn": "2025-03-07T18:27:04Z",
+      "side": 1,
+      "message": "changing the signature will require a flag. I suggest you modify this patch to just do the enforcement in AudioService aidl/java, and do the flagging/API update in a separate patch.",
+      "range": {
+        "startLine": 8718,
+        "startChar": 4,
+        "endLine": 8718,
+        "endChar": 85
+      },
+      "revId": "21ae5b2ab232245ace93747404c7856126afe3b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
