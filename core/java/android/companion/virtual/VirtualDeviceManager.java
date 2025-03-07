@@ -1086,6 +1086,10 @@ public final class VirtualDeviceManager {
                 throw new UnsupportedOperationException(
                         "Flag is not enabled: %s".formatted(Flags.FLAG_VIRTUAL_CAMERA));
             }
+            if (!android.companion.virtualdevice.flags.Flags.cameraDeviceAwareness()) {
+                throw new UnsupportedOperationException("Flag is not enabled: %s".formatted(
+                        android.companion.virtualdevice.flags.Flags.FLAG_CAMERA_DEVICE_AWARENESS));
+            }
             return mVirtualDeviceInternal.createVirtualCamera(Objects.requireNonNull(config));
         }
 
