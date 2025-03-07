@@ -207,13 +207,28 @@ public abstract class TvInputService extends Service {
             }
 
             @Override
-            public List<String>  getAvailableExtensionInterfaceNames() {
-                return TvInputService.this.getAvailableExtensionInterfaceNames();
+            public List<String> getAvailableExtensionInterfaceNames() {
+                List<String> extensionNames =
+                        TvInputService.this.getAvailableExtensionInterfaceNames();
+                extensionNames.addAll(
+                        TvInputServiceExtensionManager.getStandardExtensionInterfaceNames());
+                return extensionNames;
             }
 
             @Override
             public IBinder getExtensionInterface(String name) {
-                return TvInputService.this.getExtensionInterface(name);
+                IBinder binder = TvInputService.this.getExtensionInterface(name);
+                if (name != null
+                        && TvInputServiceExtensionManager.checkIsStandardizedInterfaces(name)) {
+                    if (TvInputServiceExtensionManager.checkIsStandardizedIBinder(name,
+                            binder)) {
+                        return binder;
+                    } else {
+                        // binder with standardized name is not standardized
+                        return null;
+                    }
+                }
+                return binder;
             }
 
             @Override
