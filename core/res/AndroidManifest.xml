@@ -24,7 +24,7 @@
     <!-- ================================================ -->
     <!-- Special broadcasts that only the system can send -->
     <!-- ================================================ -->
-    <eat-comment />
+    <💀 />
 
     <protected-broadcast android:name="android.intent.action.SCREEN_OFF" />
     <protected-broadcast android:name="android.intent.action.SCREEN_ON" />
