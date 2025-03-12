@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84f22ec1_4ccbbc91",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 7711,
+      "author": {
+        "id": 1570284
+      },
+      "writtenOn": "2025-03-12T22:43:55Z",
+      "side": 1,
+      "message": "You should add here also the check if it is an LE audio device: AudioSystem.isLeAudioDeviceType(device)",
+      "range": {
+        "startLine": 7711,
+        "startChar": 58,
+        "endLine": 7711,
+        "endChar": 59
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "ccdcc7a3_f2d278a6",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/audio/AudioService.java",
+              "range": {
+                "startLine": 7711,
+                "startChar": 0,
+                "endLine": 7712,
+                "endChar": 0
+              },
+              "replacement": "                    if (isA2dpAbsoluteVolumeDevice(device)\n                            || AudioSystem.isLeAudioDeviceType(device)) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "0e2c8575c774fe139a5c2d46703a7bebe9db1282",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
