@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbe4124a_913dd057",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1083168
+      },
+      "writtenOn": "2025-03-13T15:53:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c1f1da4f_720ba73e",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 8
+      },
+      "revId": "c6e861727988aa03a586183e20313e83b78b2778",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cb34d31a_dbd5996d",
@@ -37,6 +61,24 @@
       "writtenOn": "2025-03-13T15:32:31Z",
       "side": 1,
       "message": "why remove the `static`? this doesn\u0027t seem to use the enclosing class instance?",
+      "revId": "c6e861727988aa03a586183e20313e83b78b2778",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "26879f32_1b0726c4",
+        "filename": "services/core/java/com/android/server/adb/AdbDebuggingManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 1083168
+      },
+      "writtenOn": "2025-03-13T15:53:20Z",
+      "side": 1,
+      "message": "`AdbConnectionPortPoller` uses the mHandler from the `AdbDebuggingManager`.\n\n```\nAdbDebuggingManager.java:366: error: non-static variable mHandler cannot be referenced from a sta\ntic context\n```",
+      "parentUuid": "cb34d31a_dbd5996d",
       "revId": "c6e861727988aa03a586183e20313e83b78b2778",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
