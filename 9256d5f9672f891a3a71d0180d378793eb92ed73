@@ -16,6 +16,23 @@
       "message": "I will wait for the mainline weekly prebuilt drop (go/mainline-dessert-prebuilts, b/400459863) before merging the platform change",
       "revId": "9256d5f9672f891a3a71d0180d378793eb92ed73",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bdc28c10_f42f637e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2025-03-14T22:06:34Z",
+      "side": 1,
+      "message": "mainline predbuilt is updated; verified with https://android-build.corp.google.com/builds/abtd/run/L32900030010390410",
+      "revId": "9256d5f9672f891a3a71d0180d378793eb92ed73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
