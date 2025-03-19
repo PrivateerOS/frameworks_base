@@ -534,9 +534,10 @@ public class SyncStorageEngine {
 
         mCal = Calendar.getInstance(TimeZone.getTimeZone("GMT+0"));
 
-        mDefaultMasterSyncAutomatically = mContext.getResources().getBoolean(
-                com.android.internal.R.bool.config_syncstorageengine_masterSyncAutomatically);
-
+       // mDefaultMasterSyncAutomatically = mContext.getResources().getBoolean(
+                //com.android.internal.R.bool.config_syncstorageengine_masterSyncAutomatically);
+        mDefaultMasterSyncAutomatically =
+                getIdentifierResBoolean(mContext, "config_syncstorageengine_masterSyncAutomatically");
         mPackageManagerInternal = LocalServices.getService(PackageManagerInternal.class);
 
         File systemDir = new File(dataDir, "system");
@@ -563,6 +564,15 @@ public class SyncStorageEngine {
         }
     }
 
+    private boolean getIdentifierResBoolean(Context context, String resName) {
+        int resId = context.getResources().getIdentifier(resName, "bool", "andrioid");
+        boolean resBoolean = false;
+        if (resId > 0) {
+            resBoolean = context.getResources().getBoolean(resId);
+        }
+        Slog.d(TAG, "getIdentifierResBoolean,resName= " + resName + ", resId= " + resId);
+        return resBoolean;
+    }
     public static SyncStorageEngine newTestInstance(Context context) {
         return new SyncStorageEngine(context, context.getFilesDir(), Looper.getMainLooper());
     }
