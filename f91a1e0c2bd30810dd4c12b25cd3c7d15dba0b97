@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21169be0_a0d19df2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1953015
+      },
+      "writtenOn": "2025-03-19T15:22:16Z",
+      "side": 1,
+      "message": "Adding the feature flag change to 12L GSI build.",
+      "revId": "f91a1e0c2bd30810dd4c12b25cd3c7d15dba0b97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
