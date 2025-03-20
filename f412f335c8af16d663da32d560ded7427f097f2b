@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2687398_b51ffc76",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1963225
+      },
+      "writtenOn": "2025-03-20T03:24:13Z",
+      "side": 1,
+      "message": "You may need to add new fields to `StreamState` as well.\n\nhttps://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/packages/SystemUI/plugin/src/com/android/systemui/plugins/VolumeDialogController.java#84",
+      "revId": "f412f335c8af16d663da32d560ded7427f097f2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
