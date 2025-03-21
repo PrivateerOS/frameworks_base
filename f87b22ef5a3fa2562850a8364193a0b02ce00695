@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c24a850_1cad9a80",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2025-03-21T16:53:11Z",
+      "side": 1,
+      "message": "My concern is that the current design allows the debug code to be stripped by r8/d8.  Making the debug variable non-final means the debug code cannot be removed.  \n\nHow often are you using debug mode?  It was only intended to debug the cache code itself, and hasn\u0027t been used locally for four years.",
+      "revId": "f87b22ef5a3fa2562850a8364193a0b02ce00695",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
