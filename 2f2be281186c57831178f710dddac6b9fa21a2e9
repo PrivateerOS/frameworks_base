@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9465b9bb_c4b32c88",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096713
+      },
+      "writtenOn": "2025-03-27T19:12:33Z",
+      "side": 1,
+      "message": "AOSP is read-only now.  Moving to go/ag/32558779",
+      "revId": "2f2be281186c57831178f710dddac6b9fa21a2e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
