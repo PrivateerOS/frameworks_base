@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "995924ba_c9e1f96a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3715827
+      },
+      "writtenOn": "2025-04-01T01:33:32Z",
+      "side": 1,
+      "message": "Oki",
+      "revId": "ff1cddd02183020fd15461a9918e33d799ce2db4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
