@@ -76,7 +76,6 @@ import java.util.Objects;
  * PrecomputedText.
  */
 public class PrecomputedText implements Spannable {
-    private static final char LINE_FEED = '\n';
 
     /**
      * The information required for building {@link PrecomputedText}.
@@ -501,13 +500,14 @@ public class PrecomputedText implements Spannable {
         LineBreakConfig config = null;
         int paraEnd = 0;
         for (int paraStart = start; paraStart < end; paraStart = paraEnd) {
-            paraEnd = TextUtils.indexOf(text, LINE_FEED, paraStart, end);
+            paraEnd = TextUtils.nextLineSeparator(text, paraStart, end);
             if (paraEnd < 0) {
-                // No LINE_FEED(U+000A) character found. Use end of the text as the paragraph
-                // end.
+                // No break character found. Use end of the text as the
+                // paragraph end.
                 paraEnd = end;
             } else {
-                paraEnd++;  // Includes LINE_FEED(U+000A) to the prev paragraph.
+                // Include the break character in the paragraph.
+                paraEnd += Character.charCount(paraEnd);
             }
 
             if (config == null) {

@@ -166,6 +166,49 @@ public class TextUtils {
         }
     }
 
+    public static int nextLineSeparator(CharSequence s, int start, int end) {
+        Class<? extends CharSequence> c = s.getClass();
+
+        if (s instanceof GetChars || c == StringBuffer.class ||
+            c == StringBuilder.class || c == String.class) {
+            final int INDEX_INCREMENT = 500;
+            char[] temp = obtain(INDEX_INCREMENT);
+
+            while (start < end) {
+                int segend = start + INDEX_INCREMENT;
+                if (segend > end)
+                    segend = end;
+
+                getChars(s, start, segend, temp, 0);
+
+                int count = segend - start;
+                int lastIdx = 0; // we may have a broken surrogate at last idx
+                for (int idx = 0; idx < count; idx += Character.charCount(idx)) {
+                    lastIdx = idx;
+                    int character = Character.codePointAt(temp, idx);
+                    if (character == Character.LINE_FEED ||
+                            character == Character.LINE_SEPARATOR ||
+                            character == Character.PARAGRAPH_SEPARATOR
+                    ) {
+                        recycle(temp);
+                        return idx + start;
+                    }
+                }
+
+                start += lastIdx;
+            }
+
+            recycle(temp);
+            return -1;
+        }
+
+        for (int i = start; i < end; i++)
+            if (s.charAt(i) == ch)
+                return i;
+
+        return -1;
+    }
+
     @android.ravenwood.annotation.RavenwoodKeep
     public static int indexOf(CharSequence s, char ch) {
         return indexOf(s, ch, 0);
@@ -198,6 +241,7 @@ public class TextUtils {
                 getChars(s, start, segend, temp, 0);
 
                 int count = segend - start;
+
                 for (int i = 0; i < count; i++) {
                     if (temp[i] == ch) {
                         recycle(temp);
