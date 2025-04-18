@@ -16,6 +16,24 @@
       "message": "Merged internally with the same change id",
       "revId": "113840a2947d7f4090e754a5d321b51c99fbedfd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "39912a73_8f657510",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2025-04-18T08:10:39Z",
+      "side": 1,
+      "message": "Thanks.",
+      "parentUuid": "afd7ada7_a14ea65f",
+      "revId": "113840a2947d7f4090e754a5d321b51c99fbedfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
