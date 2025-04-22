@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fc024e0_0636381c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1895227
+      },
+      "writtenOn": "2025-04-22T10:43:03Z",
+      "side": 1,
+      "message": "This issue has already been fixed by ag/29799367 (Change-Id: I3b9de74fc74fc586656ea962b4efafc2442cf5d1)",
+      "revId": "e1969d3ac8360b79fa2af481a2977ac0968efab6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
