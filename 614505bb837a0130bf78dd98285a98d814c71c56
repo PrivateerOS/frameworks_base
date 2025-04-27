@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b9e419e_41e93581",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4027720
+      },
+      "writtenOn": "2025-04-27T10:27:13Z",
+      "side": 1,
+      "message": "cmd notification disallow_assistant is the real command,but usage wrong",
+      "revId": "614505bb837a0130bf78dd98285a98d814c71c56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
