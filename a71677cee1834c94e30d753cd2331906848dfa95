@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": true,
       "key": {
         "uuid": "d03e8280_dcc5293b",
         "filename": "/COMMIT_MSG",
@@ -20,10 +21,10 @@
         "endChar": 28
       },
       "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "cf7fbf69_7badbeaa",
         "filename": "/COMMIT_MSG",
@@ -43,10 +44,10 @@
         "endChar": 65
       },
       "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "9f4c0e8e_097d1b9a",
         "filename": "core/java/android/bluetooth/BluetoothGatt.java",
@@ -66,10 +67,50 @@
         "endChar": 62
       },
       "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc8fe0eb_0736c5a9",
+        "filename": "core/java/android/bluetooth/BluetoothGatt.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 348,
+      "author": {
+        "id": 1889142
+      },
+      "writtenOn": "2025-05-03T20:05:12Z",
+      "side": 1,
+      "message": "```suggestion\nif (DBG) {\n            Log.d(TAG, \"onServiceChanged(): Ignored for non-matching address: \" + address);\n        }\n                        return;\n```",
+      "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc63d379_e01f32cc",
+        "filename": "core/java/android/bluetooth/BluetoothGatt.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 1889142
+      },
+      "writtenOn": "2025-05-03T20:05:12Z",
+      "side": 1,
+      "message": "```suggestion\n                    runOrQueueCallback(() -\u003e {\n        BluetoothGattCallback callback \u003d mCallback;\n        if (callback !\u003d null) {\n            callback.onServiceChanged(BluetoothGatt.this);\n        }\n    });\n```",
+      "range": {
+        "startLine": 351,
+        "startChar": 20,
+        "endLine": 359,
+        "endChar": 23
+      },
+      "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
       "key": {
         "uuid": "c1590f25_4a5526c1",
         "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
@@ -89,10 +130,10 @@
         "endChar": 79
       },
       "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "6997bb79_71d915ce",
         "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
@@ -112,10 +153,10 @@
         "endChar": 64
       },
       "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "2eb7f3a5_72c3feaa",
         "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
@@ -135,10 +176,10 @@
         "endChar": 90
       },
       "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "ecf359db_f40dec92",
         "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
@@ -158,8 +199,7 @@
         "endChar": 14
       },
       "revId": "a71677cee1834c94e30d753cd2331906848dfa95",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
