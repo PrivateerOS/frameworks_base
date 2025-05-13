@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "00488613_e39e6c10",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951823
+      },
+      "writtenOn": "2025-05-13T16:08:28Z",
+      "side": 1,
+      "message": "Ah, I just read https://source.android.com/docs/setup/about/faqs#android-latest-release. Please ignore this comment.",
+      "parentUuid": "79fc460b_c947b9bc",
+      "revId": "3d3a1d294f72f8a13af003a657aa8b8b0da188d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "064c3bb5_0af7bf1b",
@@ -36,6 +54,29 @@
         "startChar": 0,
         "endLine": 640,
         "endChar": 101
+      },
+      "revId": "3d3a1d294f72f8a13af003a657aa8b8b0da188d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c7a4c6a_28192fc1",
+        "filename": "core/java/android/view/KeyEvent.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 942,
+      "author": {
+        "id": 1951823
+      },
+      "writtenOn": "2025-05-13T16:08:28Z",
+      "side": 1,
+      "message": "Nit: I don\u0027t think it\u0027s worth trying to align the `\u003d` signs, to be honest — we\u0027ve got a wide variety of identifiers and with the documentation comments it\u0027s not that easy to skim the numbers vertically as a column anyway.",
+      "range": {
+        "startLine": 942,
+        "startChar": 49,
+        "endLine": 942,
+        "endChar": 52
       },
       "revId": "3d3a1d294f72f8a13af003a657aa8b8b0da188d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
