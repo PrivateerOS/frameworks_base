@@ -72,6 +72,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2332d9cf_105d18a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951823
+      },
+      "writtenOn": "2025-05-14T10:38:25Z",
+      "side": 1,
+      "message": "For Googlers\u0027 reference, the internal CL is ag/33545221.",
+      "parentUuid": "64ce6f88_872801bc",
+      "revId": "3d3a1d294f72f8a13af003a657aa8b8b0da188d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "064c3bb5_0af7bf1b",
