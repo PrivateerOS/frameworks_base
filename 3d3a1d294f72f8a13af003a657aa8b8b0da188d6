@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "64ce6f88_872801bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951823
+      },
+      "writtenOn": "2025-05-14T08:24:25Z",
+      "side": 1,
+      "message": "Great, LGTM! I\u0027ll cherry-pick this to our internal branch for inclusion in the next release. Thanks again!",
+      "parentUuid": "afa06c5e_dd905257",
+      "revId": "3d3a1d294f72f8a13af003a657aa8b8b0da188d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "064c3bb5_0af7bf1b",
@@ -91,6 +109,30 @@
       "side": 1,
       "message": "I can\u0027t follow that link to alint. I\u0027m sure it\u0027s a very useful tool. :+ )",
       "parentUuid": "064c3bb5_0af7bf1b",
+      "range": {
+        "startLine": 640,
+        "startChar": 0,
+        "endLine": 640,
+        "endChar": 101
+      },
+      "revId": "3d3a1d294f72f8a13af003a657aa8b8b0da188d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6c3543b_bbb0c7cf",
+        "filename": "core/java/android/view/KeyEvent.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 1951823
+      },
+      "writtenOn": "2025-05-14T08:24:25Z",
+      "side": 1,
+      "message": "Yeah, it\u0027s an internal link. Looks good, thanks!",
+      "parentUuid": "1e2a6309_1897b6d2",
       "range": {
         "startLine": 640,
         "startChar": 0,
