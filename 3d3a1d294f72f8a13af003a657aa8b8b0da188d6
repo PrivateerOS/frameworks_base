@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "afa06c5e_dd905257",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4052942
+      },
+      "writtenOn": "2025-05-14T05:28:08Z",
+      "side": 1,
+      "message": "I\u0027ve addressed your two comments both of which were fair. I don\u0027t think I have access to that `alint` tool but I\u0027ve fixed that one instance of a long line, and there are no other lines exceeding the limit.",
+      "parentUuid": "00488613_e39e6c10",
+      "revId": "3d3a1d294f72f8a13af003a657aa8b8b0da188d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "064c3bb5_0af7bf1b",
@@ -59,6 +77,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e2a6309_1897b6d2",
+        "filename": "core/java/android/view/KeyEvent.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 4052942
+      },
+      "writtenOn": "2025-05-14T05:28:08Z",
+      "side": 1,
+      "message": "I can\u0027t follow that link to alint. I\u0027m sure it\u0027s a very useful tool. :+ )",
+      "parentUuid": "064c3bb5_0af7bf1b",
+      "range": {
+        "startLine": 640,
+        "startChar": 0,
+        "endLine": 640,
+        "endChar": 101
+      },
+      "revId": "3d3a1d294f72f8a13af003a657aa8b8b0da188d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1c7a4c6a_28192fc1",
@@ -72,6 +114,30 @@
       "writtenOn": "2025-05-13T16:08:28Z",
       "side": 1,
       "message": "Nit: I don\u0027t think it\u0027s worth trying to align the `\u003d` signs, to be honest — we\u0027ve got a wide variety of identifiers and with the documentation comments it\u0027s not that easy to skim the numbers vertically as a column anyway.",
+      "range": {
+        "startLine": 942,
+        "startChar": 49,
+        "endLine": 942,
+        "endChar": 52
+      },
+      "revId": "3d3a1d294f72f8a13af003a657aa8b8b0da188d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "61acb2e9_069483df",
+        "filename": "core/java/android/view/KeyEvent.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 942,
+      "author": {
+        "id": 4052942
+      },
+      "writtenOn": "2025-05-14T05:28:08Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "1c7a4c6a_28192fc1",
       "range": {
         "startLine": 942,
         "startChar": 49,

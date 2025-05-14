@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21081b68_5644ae65",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4052942
+      },
+      "writtenOn": "2025-05-14T05:28:08Z",
+      "side": 1,
+      "message": "Thanks for the review, it is heartening to see that the change from main to release branches was just as confusing for you as it was for me. :+ )",
+      "revId": "7aaa9d0963ff2d7a50c5661fa3c9fb8a8c3c9c2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
