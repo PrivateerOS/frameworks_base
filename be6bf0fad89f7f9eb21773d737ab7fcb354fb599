@@ -16,6 +16,23 @@
       "message": "This pull is ready for review.",
       "revId": "be6bf0fad89f7f9eb21773d737ab7fcb354fb599",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13729671_1e300000",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951036
+      },
+      "writtenOn": "2025-05-15T09:25:32Z",
+      "side": 1,
+      "message": "Link to the screenshot \u0026 screen recording - https://drive.google.com/drive/folders/1zGEsH8hgjYFxt_vjfVzNLvnFX3Bi61lR?usp\u003ddrive_link\n\nCrash logs:\n\n```\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: FATAL EXCEPTION: ConnectivityThread\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: Process: com.google.android.printservice.recommendation, PID: 20998\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: java.util.ConcurrentModificationException\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat java.util.HashMap$HashIterator.nextNode(HashMap.java:1603)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat java.util.HashMap$KeyIterator.next(HashMap.java:1626)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat com.android.printservice.recommendation.plugin.hp.ServiceListener.printerRemoved(ServiceListener.java:134)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat com.android.printservice.recommendation.plugin.hp.ServiceListener.-$$Nest$mprinterRemoved(Unknown Source:0)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat com.android.printservice.recommendation.plugin.hp.ServiceListener$1.onServiceLost(ServiceListener.java:180)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat com.android.printservice.recommendation.util.DiscoveryListenerMultiplexer$MultiListener.onServiceLost(DiscoveryListenerMultiplexer.java:173)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat android.net.nsd.NsdManager$ServiceHandler.lambda$handleMessage$3(NsdManager.java:1081)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat android.net.nsd.NsdManager$ServiceHandler$$ExternalSyntheticLambda11.run(D8$$SyntheticClass:0)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat android.net.nsd.NsdManager$$ExternalSyntheticLambda0.execute(D8$$SyntheticClass:0)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat android.net.nsd.NsdManager$ServiceHandler.handleMessage(NsdManager.java:1081)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat android.os.Handler.dispatchMessage(Handler.java:106)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat android.os.Looper.loopOnce(Looper.java:226)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat android.os.Looper.loop(Looper.java:313)\n05-02 15:38:28.145 20998 21020 E AndroidRuntime: \tat android.os.HandlerThread.run(HandlerThread.java:67)```",
+      "revId": "be6bf0fad89f7f9eb21773d737ab7fcb354fb599",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
