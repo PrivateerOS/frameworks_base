@@ -90,6 +90,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6d1f654_62d5312d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951823
+      },
+      "writtenOn": "2025-05-16T12:14:06Z",
+      "side": 1,
+      "message": "The internal cherry-pick has merged and will be included in the next release, so marking this CL as \"abandoned\" (even though it\u0027s been accepted — looks like our tooling doesn\u0027t have another way to mark it).",
+      "parentUuid": "2332d9cf_105d18a9",
+      "revId": "3d3a1d294f72f8a13af003a657aa8b8b0da188d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "064c3bb5_0af7bf1b",
