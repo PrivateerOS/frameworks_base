@@ -50,6 +50,24 @@
       "message": "Thanks for the fix.  We can\u0027t submit code directly from AOSP any more, but I\u0027ll make sure this gets cherry picked to the internal host and included in the next QPR.",
       "revId": "be6bf0fad89f7f9eb21773d737ab7fcb354fb599",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6726ac93_e91ab405",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1249497
+      },
+      "writtenOn": "2025-05-22T14:29:54Z",
+      "side": 1,
+      "message": "We\u0027ve landed this in the internal host.  I\u0027ll abandon this CL since it\u0027s now redundant.  Thanks again for the fix.",
+      "parentUuid": "74d261e4_065b3d3b",
+      "revId": "be6bf0fad89f7f9eb21773d737ab7fcb354fb599",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
