@@ -16,6 +16,24 @@
       "message": "Hello Sir\nPlease help to submit this change",
       "revId": "409aefd05c8b051c504bb584c44be44767efaf70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8fcbd08d_3567be85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2025-05-28T10:07:15Z",
+      "side": 1,
+      "message": "Hi, could you help to verify if the issue is still reproducible on the most recent AOSP version, like on an Android emulator? And provide updates on the bug 273901491 if the issue is still reproducible. Thanks!",
+      "parentUuid": "ebf275a9_43281ccf",
+      "revId": "409aefd05c8b051c504bb584c44be44767efaf70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
