@@ -27,6 +27,7 @@ import android.os.SystemProperties;
 import android.util.LocalLog;
 import android.util.Slog;
 
+import java.io.File;
 import java.io.PrintWriter;
 import java.lang.annotation.Retention;
 import java.lang.annotation.Target;
@@ -96,8 +97,17 @@ public final class SystemClockTime {
                 1000L * SystemProperties.getLong("ro.build.date.utc", -1L),
                 Long.max(Environment.getRootDirectory().lastModified(), Build.TIME));
         long currentTimeMillis = getCurrentTimeMillis();
-        if (currentTimeMillis < systemBuildTime) {
-            String logMsg = "Current time only " + currentTimeMillis
+        final long dataDirectoryTime = new File("/data").lastModified();
+        String logMsg;
+        if (dataDirectoryTime > systemBuildTime && dataDirectoryTime > currentTimeMillis) {
+            logMsg = "First boot: current time = " + currentTimeMillis
+                    + ", /data ctime = " + dataDirectoryTime
+                    + ", system build time = " + systemBuildTime
+                    + ". Setting time to /data ctime.";
+            Slog.i(TAG, logMsg);
+            setTimeAndConfidence(dataDirectoryTime, TIME_CONFIDENCE_LOW, logMsg);
+        } else if (currentTimeMillis < systemBuildTime) {
+            logMsg = "Current time only " + currentTimeMillis
                     + ", advancing to build time " + systemBuildTime;
             Slog.i(TAG, logMsg);
             setTimeAndConfidence(systemBuildTime, TIME_CONFIDENCE_LOW, logMsg);
