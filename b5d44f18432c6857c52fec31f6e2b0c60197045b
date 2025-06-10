@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e8b4663_4b275606",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1501264
+      },
+      "writtenOn": "2025-06-10T14:33:30Z",
+      "side": 1,
+      "message": "Sorry for the late reply.\n\nThanks for the propose, understand this is not the best setup for everyone.\n\nThis follows androidx\u0027s setup (https://android.googlesource.com/platform/tools/external/gradle/+/refs/heads/androidx-main), to mitigate slow network issues.",
+      "revId": "b5d44f18432c6857c52fec31f6e2b0c60197045b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
