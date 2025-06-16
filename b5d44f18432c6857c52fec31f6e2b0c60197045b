@@ -34,6 +34,24 @@
       "parentUuid": "1e8b4663_4b275606",
       "revId": "b5d44f18432c6857c52fec31f6e2b0c60197045b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38afea09_dc4100cc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1501264
+      },
+      "writtenOn": "2025-06-16T05:37:54Z",
+      "side": 1,
+      "message": "Good point, I am ok to remove this large bin, and replaced with url.\n\nWould you like to rebase this cl, and resolve the conflict?",
+      "parentUuid": "105e2042_9797619c",
+      "revId": "b5d44f18432c6857c52fec31f6e2b0c60197045b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
