@@ -52,6 +52,24 @@
       "parentUuid": "105e2042_9797619c",
       "revId": "b5d44f18432c6857c52fec31f6e2b0c60197045b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "484c00a9_9d825df8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1497372
+      },
+      "writtenOn": "2025-06-16T06:15:41Z",
+      "side": 1,
+      "message": "Sure, just rebased it.",
+      "parentUuid": "38afea09_dc4100cc",
+      "revId": "b5d44f18432c6857c52fec31f6e2b0c60197045b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
