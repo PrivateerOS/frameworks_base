@@ -16,6 +16,24 @@
       "message": "Sorry for the late reply.\n\nThanks for the propose, understand this is not the best setup for everyone.\n\nThis follows androidx\u0027s setup (https://android.googlesource.com/platform/tools/external/gradle/+/refs/heads/androidx-main), to mitigate slow network issues.",
       "revId": "b5d44f18432c6857c52fec31f6e2b0c60197045b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "105e2042_9797619c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1497372
+      },
+      "writtenOn": "2025-06-16T03:10:40Z",
+      "side": 1,
+      "message": "Thanks for your reply. Now I understand that this is to mitigate slow network issues.\nThe frameworks/base.git is too large, and we usually have some customizations here. Each time when we need to publish a release to github, we have to force push to remove these large files from the git history, because they exceed the github\u0027s file size limitation (100MB). Is it possible to put these large files in a separate git?\nThank you.",
+      "parentUuid": "1e8b4663_4b275606",
+      "revId": "b5d44f18432c6857c52fec31f6e2b0c60197045b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
