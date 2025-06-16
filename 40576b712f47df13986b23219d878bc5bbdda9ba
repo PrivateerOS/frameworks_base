@@ -1,0 +1,49 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04fa6b9d_53b865a6",
+        "filename": "core/java/android/os/CombinedMessageQueue/MessageQueue.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2743,
+      "author": {
+        "id": 1965080
+      },
+      "writtenOn": "2025-06-16T20:37:50Z",
+      "side": 1,
+      "message": "I think this should be one line up in the `if (queue.remove(msg)) {` stanza",
+      "fixSuggestions": [
+        {
+          "fixId": "e9223f10_f267d38d",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/os/CombinedMessageQueue/MessageQueue.java",
+              "range": {
+                "startLine": 2742,
+                "startChar": 0,
+                "endLine": 2742,
+                "endChar": 0
+              },
+              "replacement": "                        found \u003d true;\n"
+            },
+            {
+              "path": "core/java/android/os/CombinedMessageQueue/MessageQueue.java",
+              "range": {
+                "startLine": 2743,
+                "startChar": 0,
+                "endLine": 2744,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "40576b712f47df13986b23219d878bc5bbdda9ba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
