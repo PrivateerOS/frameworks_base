@@ -16,6 +16,24 @@
       "message": "My concern is that the current design allows the debug code to be stripped by r8/d8.  Making the debug variable non-final means the debug code cannot be removed.  \n\nHow often are you using debug mode?  It was only intended to debug the cache code itself, and hasn\u0027t been used locally for four years.",
       "revId": "f87b22ef5a3fa2562850a8364193a0b02ce00695",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f0aa52d7_20a7af5c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1075873
+      },
+      "writtenOn": "2025-06-17T02:12:14Z",
+      "side": 1,
+      "message": "Thanks for review, We try to add more api use ipc data cache, so we need debug often while do the ipc data cache development currently.\n\nIf this change will affect the debug code strip optimization, I will abondon this change.",
+      "parentUuid": "0c24a850_1cad9a80",
+      "revId": "f87b22ef5a3fa2562850a8364193a0b02ce00695",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
