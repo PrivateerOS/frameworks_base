@@ -33,6 +33,24 @@
       "message": "Looks like the main branch is locked, we might need to upload to another branch.\n\nhttps://source.android.com/docs/whatsnew/site-updates#aosp-changes",
       "revId": "c751d787523ea98024d330a757403220cb146198",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d7de166_e2e6d8e2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1497372
+      },
+      "writtenOn": "2025-06-19T06:38:02Z",
+      "side": 1,
+      "message": "Yes, see another patch for android16-release branch:\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/3669051",
+      "parentUuid": "18e01b29_2c774df6",
+      "revId": "c751d787523ea98024d330a757403220cb146198",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
