@@ -16,6 +16,23 @@
       "message": "Add more reviewers as suggestion..",
       "revId": "c751d787523ea98024d330a757403220cb146198",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18e01b29_2c774df6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1501264
+      },
+      "writtenOn": "2025-06-19T04:37:08Z",
+      "side": 1,
+      "message": "Looks like the main branch is locked, we might need to upload to another branch.\n\nhttps://source.android.com/docs/whatsnew/site-updates#aosp-changes",
+      "revId": "c751d787523ea98024d330a757403220cb146198",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
