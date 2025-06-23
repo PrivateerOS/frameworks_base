@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c289e2a2_f3b9b35f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1565948
+      },
+      "writtenOn": "2025-06-23T19:26:12Z",
+      "side": 1,
+      "message": "Can you please file a bug with more details?\n\nThis fix doesn\u0027t look right at first glance, but we\u0027re happy to help review and find a solution if you can better describe the problem you\u0027re trying to solve.",
+      "revId": "4c1eeeed0ed7cd9e0c8498fa6b425e87a4112257",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
