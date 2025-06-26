@@ -83,23 +83,23 @@ public class SliceClientPermissions implements DirtyTracker, Persistable {
         return mAuths.get(authority);
     }
 
-    public boolean hasFullAccess() {
+    public synchronized boolean hasFullAccess() {
         return mHasFullAccess;
     }
 
-    public void setHasFullAccess(boolean hasFullAccess) {
+    public synchronized void setHasFullAccess(boolean hasFullAccess) {
         if (mHasFullAccess == hasFullAccess) return;
         mHasFullAccess = hasFullAccess;
         mTracker.onPersistableDirty(this);
     }
 
-    public void removeAuthority(String authority, int userId) {
+    public synchronized void removeAuthority(String authority, int userId) {
         if (mAuths.remove(new PkgUser(authority, userId)) != null) {
             mTracker.onPersistableDirty(this);
         }
     }
 
-    public synchronized boolean hasPermission(Uri uri, int userId) {
+    public boolean hasPermission(Uri uri, int userId) {
         if (!Objects.equals(ContentResolver.SCHEME_CONTENT, uri.getScheme())) return false;
         SliceAuthority authority = getAuthority(new PkgUser(uri.getAuthority(), userId));
         return authority != null && authority.hasPermission(uri.getPathSegments());
@@ -119,7 +119,7 @@ public class SliceClientPermissions implements DirtyTracker, Persistable {
         authority.removePath(uri.getPathSegments());
     }
 
-    public void clear() {
+    public synchronized void clear() {
         if (!mHasFullAccess && mAuths.isEmpty()) return;
         mHasFullAccess = false;
         mAuths.clear();
@@ -223,7 +223,7 @@ public class SliceClientPermissions implements DirtyTracker, Persistable {
             return mPkg;
         }
 
-        void addPath(List<String> path) {
+        synchronized void addPath(List<String> path) {
             String[] pathSegs = path.toArray(new String[path.size()]);
             for (int i = mPaths.size() - 1; i >= 0; i--) {
                 String[] existing = mPaths.valueAt(i);
@@ -239,7 +239,7 @@ public class SliceClientPermissions implements DirtyTracker, Persistable {
             mTracker.onPersistableDirty(this);
         }
 
-        void removePath(List<String> path) {
+        synchronized void removePath(List<String> path) {
             boolean changed = false;
             String[] pathSegs = path.toArray(new String[path.size()]);
             for (int i = mPaths.size() - 1; i >= 0; i--) {
@@ -258,7 +258,7 @@ public class SliceClientPermissions implements DirtyTracker, Persistable {
             return new ArraySet<>(mPaths);
         }
 
-        public boolean hasPermission(List<String> path) {
+        public synchronized boolean hasPermission(List<String> path) {
             for (String[] p : mPaths) {
                 if (isPathPrefixMatch(p, path.toArray(new String[path.size()]))) {
                     return true;
@@ -351,7 +351,7 @@ public class SliceClientPermissions implements DirtyTracker, Persistable {
         }
 
         @Override
-        public String toString() {
+        public synchronized String toString() {
             return String.format("(%s, %s: %s)", mAuthority, mPkg.toString(), pathToString(mPaths));
         }
 
