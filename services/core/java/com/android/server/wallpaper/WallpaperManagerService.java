@@ -977,8 +977,14 @@ public class WallpaperManagerService extends IWallpaperManager.Stub
 
         void forEachDisplayConnector(Consumer<DisplayConnector> action) {
             for (int i = mDisplayConnector.size() - 1; i >= 0; i--) {
-                final DisplayConnector connector = mDisplayConnector.valueAt(i);
-                action.accept(connector);
+                // MIUI MOD: Wallpaper_MIUIWallpaperFrame
+                // final DisplayConnector connector = mDisplayConnector.valueAt(i);
+                // action.accept(connector);
+                if (i < mDisplayConnector.size()) {
+                     final DisplayConnector connector = mDisplayConnector.valueAt(i);
+                     action.accept(connector);
+                }
+                // END Wallpaper_MIUIWallpaperFrame
             }
         }
 
