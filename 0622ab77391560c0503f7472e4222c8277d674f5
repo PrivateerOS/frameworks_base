@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79b99c52_29f5e1b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1883287
+      },
+      "writtenOn": "2025-06-30T07:10:12Z",
+      "side": 1,
+      "message": "Could you review carrier privileges annotation update?",
+      "revId": "0622ab77391560c0503f7472e4222c8277d674f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
