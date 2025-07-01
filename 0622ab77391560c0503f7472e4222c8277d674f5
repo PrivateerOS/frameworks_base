@@ -16,6 +16,23 @@
       "message": "Could you review carrier privileges annotation update?",
       "revId": "0622ab77391560c0503f7472e4222c8277d674f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b03a57ab_0313179d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1883287
+      },
+      "writtenOn": "2025-07-01T02:24:59Z",
+      "side": 1,
+      "message": "Amruth sent me your way to review the CL. Could you take a look?",
+      "revId": "0622ab77391560c0503f7472e4222c8277d674f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
