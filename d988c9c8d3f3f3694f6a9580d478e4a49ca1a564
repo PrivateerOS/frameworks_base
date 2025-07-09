@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eefaae93_1fa6d6ca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2025-07-09T17:21:19Z",
+      "side": 1,
+      "message": "Adam, do you know who on the uitookit side could take a look at the CL?",
+      "revId": "d988c9c8d3f3f3694f6a9580d478e4a49ca1a564",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
