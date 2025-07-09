@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "edd44293_362f8568",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1971115
+      },
+      "writtenOn": "2025-07-09T07:49:00Z",
+      "side": 1,
+      "message": "AOSP has been turned down, I think partner contributions need to go to https://partner-android.googlesource.com/",
+      "revId": "8c6682a83df3a225cac49992c33056da84c04830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
