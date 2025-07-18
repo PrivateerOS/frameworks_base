@@ -16,6 +16,23 @@
       "message": "cmd notification disallow_assistant is the real command,but usage wrong",
       "revId": "614505bb837a0130bf78dd98285a98d814c71c56",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a181daa1_b78f2a9c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1206103
+      },
+      "writtenOn": "2025-07-18T10:16:09Z",
+      "side": 1,
+      "message": "Can you make the description more meaningful?\n\nSomething like \"Fix NotificationShellCmd usage instructions\" would be enough.\n\nThanks!",
+      "revId": "614505bb837a0130bf78dd98285a98d814c71c56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
