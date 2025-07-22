@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "227bc1e9_ad6a9745",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1870696
+      },
+      "writtenOn": "2025-07-22T20:59:20Z",
+      "side": 1,
+      "message": "This is a platform change and we do not need it in android15-tests-dev which is a test branch. This change is already in the android15 V.CAR branch so no need to merge it.",
+      "revId": "f6c14f95ee8d209ed502fbe2e27d0513c6ba9852",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
