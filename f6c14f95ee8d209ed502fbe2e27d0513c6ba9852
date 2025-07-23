@@ -16,6 +16,24 @@
       "message": "This is a platform change and we do not need it in android15-tests-dev which is a test branch. This change is already in the android15 V.CAR branch so no need to merge it.",
       "revId": "f6c14f95ee8d209ed502fbe2e27d0513c6ba9852",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0b57479_3836e791",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4223511
+      },
+      "writtenOn": "2025-07-23T02:22:59Z",
+      "side": 1,
+      "message": "Hi @bkchoi@google.com\nThis is for GSI.\nPlease find https://partnerissuetracker.corp.google.com/issues/431672376 for the details.",
+      "parentUuid": "227bc1e9_ad6a9745",
+      "revId": "f6c14f95ee8d209ed502fbe2e27d0513c6ba9852",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
