@@ -1935,13 +1935,21 @@ public final class ActiveServices {
                 if (DEBUG_FOREGROUND_SERVICE) Slog.d(TAG, "Updating foreground apps for user "
                         + smap.mUserId);
                 smap.mPendingRemoveForegroundApps.clear();
-                for (int i = smap.mActiveForegroundApps.size()-1; i >= 0; i--) {
-                    ActiveForegroundApp aa = smap.mActiveForegroundApps.valueAt(i);
+                List<String> keys = new ArrayList<>(smap.mActiveForegroundApps.size());
+                for (int i = smap.mActiveForegroundApps.size() - 1; i >= 0; i--) {
+                    keys.add(smap.mActiveForegroundApps.keyAt(i));
+                }
+                for (String key : keys) {
+                    ActiveForegroundApp aa = smap.mActiveForegroundApps.get(key);
+                    if (aa == null) {
+                        continue;
+                    }
+
                     if (aa.mEndTime != 0) {
                         boolean canRemove = foregroundAppShownEnoughLocked(aa, now);
                         if (canRemove) {
                             // This was up for longer than the timeout, so just remove immediately.
-                            smap.mPendingRemoveForegroundApps.add(smap.mActiveForegroundApps.keyAt(i));
+                            smap.mPendingRemoveForegroundApps.add(key);
                             smap.mActiveForegroundAppsChanged = true;
                             continue;
                         }
