@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7092d19e_2d00228d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2025-07-28T16:00:37Z",
+      "side": 1,
+      "message": "Adding Dennis (code owner) to review",
+      "revId": "0b7955b7ffed81f66d19d76bdfe7ef2b12c7183b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "83252dd9_a95f7d57",
+        "filename": "packages/SettingsProvider/src/com/android/providers/settings/DeviceConfigService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2025-07-28T16:00:37Z",
+      "side": 1,
+      "message": "nit: use try-with-resources",
+      "range": {
+        "startLine": 158,
+        "startChar": 11,
+        "endLine": 158,
+        "endChar": 32
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "a7e9741a_e0fb04bc",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "packages/SettingsProvider/src/com/android/providers/settings/DeviceConfigService.java",
+              "range": {
+                "startLine": 158,
+                "startChar": 0,
+                "endLine": 161,
+                "endChar": 0
+              },
+              "replacement": "            try (FileInputStream input \u003d new FileInputStream(fileName)) {\n"
+            },
+            {
+              "path": "packages/SettingsProvider/src/com/android/providers/settings/DeviceConfigService.java",
+              "range": {
+                "startLine": 173,
+                "startChar": 0,
+                "endLine": 180,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "0b7955b7ffed81f66d19d76bdfe7ef2b12c7183b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
