@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "adaf7c76_1a3fec2f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4270511
+      },
+      "writtenOn": "2025-08-12T02:44:51Z",
+      "side": 1,
+      "message": "When pressing the Home key to return to the desktop, the primary startActivity flow and updateProcessInfo execute on the android.ui thread. This change sustainably boosts the android.ui thread\u0027s CPU acquisition capability during the home-to-desktop transition and mitigates potential blocking caused by the android.display thread executing unrelated tasks.",
+      "revId": "232c8ad403ca2f795673e4a15d2cb407229154a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
