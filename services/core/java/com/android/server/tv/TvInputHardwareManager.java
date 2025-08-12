@@ -233,6 +233,23 @@ class TvInputHardwareManager implements TvInputHal.Callback {
             }
             int previousConfigsLength = connection.getConfigsLengthLocked();
             int previousCableConnectionStatus = connection.getInputStateLocked();
+
+            /* This method is called when a new connection is created or when there is a change in
+            the stream configuration. When a new connection is created, mConfigs is null. If the
+            stream is updated and a new config is generated, it is added to the configs array by
+            TvInputHal. This new added configuration has to be marked as the current active config
+            for this connection. */
+            TvStreamConfig nextActiveConfig = configs[0];
+            for (TvStreamConfig config : configs) {
+                if (config.getGeneration() > nextActiveConfig.getGeneration()) {
+                    nextActiveConfig = config;
+                }
+            }
+            final TvInputHardwareImpl hardwareImpl = connection.getHardwareImplLocked();
+            if (hardwareImpl != null) {
+                hardwareImpl.mActiveConfig = nextActiveConfig;
+            }
+
             connection.updateConfigsLocked(configs);
             String inputId = mHardwareInputIdMap.get(deviceId);
             if (inputId != null) {
