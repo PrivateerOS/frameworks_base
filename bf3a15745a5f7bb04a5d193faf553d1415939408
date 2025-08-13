@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33cf516c_ce692afc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1898255
+      },
+      "writtenOn": "2025-08-13T03:29:55Z",
+      "side": 1,
+      "message": "Submit the patch on main by rewriting the comment to understand easily.\n\nAlso we have standard format for commit message like below\n\u003c Commit Message \u003e\n\n\u003cBug : --- \u003e\n\u003cFlag : --- \u003e\n\u003cTest : --- \u003e",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 104
+      },
+      "revId": "bf3a15745a5f7bb04a5d193faf553d1415939408",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
