@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "56cd96b7_d4dfdbc1",
+        "filename": "services/core/java/com/android/server/am/ActiveServices.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1245797
+      },
+      "writtenOn": "2025-08-15T21:00:26Z",
+      "side": 0,
+      "message": "The solution to the issue described might be a bit simpler.\nI think this `||` should be an `\u0026\u0026`. I am assuming the goal of this method is to stop the FGS for a given app, not all the apps within a given uid.",
+      "range": {
+        "startLine": 606,
+        "startChar": 20,
+        "endLine": 606,
+        "endChar": 22
+      },
+      "revId": "99b01a65cc4c104933788b3143285ab6bae65827",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
