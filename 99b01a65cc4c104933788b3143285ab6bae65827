@@ -22,6 +22,30 @@
       },
       "revId": "99b01a65cc4c104933788b3143285ab6bae65827",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "247a6f96_5b409e95",
+        "filename": "services/core/java/com/android/server/am/ActiveServices.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1377660
+      },
+      "writtenOn": "2025-08-18T14:32:48Z",
+      "side": 0,
+      "message": "Thanks for you suggestion.\n\nFor clarity, I have prepared the CL as per your suggestion with a new one(in the same topic):\n\n  https://android-review.googlesource.com/c/platform/frameworks/base/+/3736246\n\n\n\nThe new CL can also work, it can also pass the atest unit test case(in the same topic):\n\n  https://android-review.googlesource.com/c/platform/frameworks/base/+/3720003\n\nPlease help to review again.\n\n\nNote: \n. just abandon the old two patches if they are unnecessary.\n. do you think whether the above atest unit test case CL is needed to be integrated?\n\nThanks.",
+      "parentUuid": "56cd96b7_d4dfdbc1",
+      "range": {
+        "startLine": 606,
+        "startChar": 20,
+        "endLine": 606,
+        "endChar": 22
+      },
+      "revId": "99b01a65cc4c104933788b3143285ab6bae65827",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
