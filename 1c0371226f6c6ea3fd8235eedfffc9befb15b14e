@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7deaade8_1d49573e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4270511
+      },
+      "writtenOn": "2025-08-18T12:20:56Z",
+      "side": 1,
+      "message": "Technical Context:\nWhen the Home button is pressed to return to the launcher from an application interface, the PhoneWindowManager#DisplayHomeButtonHandler thread (i.e., the android.ui thread) is utilized. This thread executes logic including startActivityInner(), and eventually triggers updateProcessInfo() via ActivityRecord.setState().\n\nModification Summary:\nWe have introduced conditional constraints to ensure the continuity of the android.ui thread throughout this call chain. This guarantees that the entire process (from Home button dispatch to updateProcessInfo()) executes exclusively on the android.ui thread.\n\nPurpose:\nThis change enables our platform to designate the android.ui thread as a high-priority scheduling entity (VIP scheduling), ensuring expedited execution during the transition to the launcher.",
+      "revId": "1c0371226f6c6ea3fd8235eedfffc9befb15b14e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
