@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "edd2567a_8ed850fd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 4270511
+      },
+      "writtenOn": "2025-08-26T11:05:22Z",
+      "side": 1,
+      "message": "pls check：https://partnerissuetracker.corp.google.com/issues/422656135",
+      "parentUuid": "1eb19ace_6816244e",
+      "revId": "232c8ad403ca2f795673e4a15d2cb407229154a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "adaf7c76_1a3fec2f",
@@ -52,6 +70,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "42ac14d1_62a64c6c",
+        "filename": "services/core/java/com/android/server/wm/WindowProcessController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1392,
+      "author": {
+        "id": 4270511
+      },
+      "writtenOn": "2025-08-26T11:05:22Z",
+      "side": 1,
+      "message": "In activityChange scenarios, our test data shows that using UiHandler actually improves the smoothness of transition animations because:\n\n- UI thread usually has more appropriate scheduling priority\n- It has closer integration with the display subsystem\n- It avoids delays caused by thread switching",
+      "parentUuid": "cb026b26_5332ea4d",
+      "revId": "232c8ad403ca2f795673e4a15d2cb407229154a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "393b7a89_cb6cab31",
@@ -65,6 +101,24 @@
       "writtenOn": "2025-08-12T04:47:38Z",
       "side": 1,
       "message": "updateProcessInfo can be called from various cases, could you narrow down the necessary cases which are related to transition speed?",
+      "revId": "232c8ad403ca2f795673e4a15d2cb407229154a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3dd0ab4_423b2e4e",
+        "filename": "services/core/java/com/android/server/wm/WindowProcessController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1395,
+      "author": {
+        "id": 4270511
+      },
+      "writtenOn": "2025-08-26T11:05:22Z",
+      "side": 1,
+      "message": "We have introduced conditional constraints to ensure the continuity of the android.ui thread throughout this call chain. This guarantees that the entire process (from Home button dispatch to updateProcessInfo()) executes exclusively on the android.ui thread.",
+      "parentUuid": "393b7a89_cb6cab31",
       "revId": "232c8ad403ca2f795673e4a15d2cb407229154a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
