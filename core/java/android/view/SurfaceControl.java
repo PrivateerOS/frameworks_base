@@ -3782,6 +3782,10 @@ public final class SurfaceControl implements Parcelable {
          */
         public Transaction setBlurRegions(SurfaceControl sc, float[][] regions) {
             checkPreconditions(sc);
+            if (SurfaceControlRegistry.sCallStackDebuggingEnabled) {
+                SurfaceControlRegistry.getProcessInstance().checkCallStackDebugging(
+                        "setBlurRegions", this, sc, "regions length=" + regions.length);
+            }
             nativeSetBlurRegions(mNativeObject, sc.mNativeObject, regions, regions.length);
             return this;
         }
