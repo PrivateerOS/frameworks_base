@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab763cee_6404506b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2025-08-29T06:45:52Z",
+      "side": 1,
+      "message": "Thanks. Looks like RankTaskLayersRunnable is waiting for lock so it occupies display thread a awhile. Message #201 (IDLE_NOW_MSG) may also block.\n\nSo it could be better to avoid the blocking messages on display thread.\n\nFrom the provided traces, the latency from `dispatchAppVisibility` to `setProcessGroup com.transsion.hilauncher to 5`:\nTECNO_KM6_without patches.perfetto-trace: 113ms\nTECNO_KM6_with_patches.perfetto-trace: 31ms\n\nWith https://android-review.googlesource.com/c/platform/frameworks/base/+/3749911\nthat avoids the blocking messages, the delay could be even \u003c 5ms",
+      "parentUuid": "edd2567a_8ed850fd",
+      "revId": "232c8ad403ca2f795673e4a15d2cb407229154a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "adaf7c76_1a3fec2f",
@@ -102,6 +120,24 @@
       "side": 1,
       "message": "In activityChange scenarios, our test data shows that using UiHandler actually improves the smoothness of transition animations because:\n\n- UI thread usually has more appropriate scheduling priority\n- It has closer integration with the display subsystem\n- It avoids delays caused by thread switching",
       "parentUuid": "cb026b26_5332ea4d",
+      "revId": "232c8ad403ca2f795673e4a15d2cb407229154a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a6f7f99_61304acd",
+        "filename": "services/core/java/com/android/server/wm/WindowProcessController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1392,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2025-08-29T06:45:52Z",
+      "side": 1,
+      "message": "- Display thread\u0027s priority (THREAD_PRIORITY_DISPLAY + 1 \u003d -3) is higher than UI thread (THREAD_PRIORITY_FOREGROUND \u003d -2).\n- If another thread is not blocking, post to another will be faster if current thread still needs to spend time to complete current operation.\n- It might be also better to use the same thread for the method of mListener, in case there is any order dependency.",
+      "parentUuid": "42ac14d1_62a64c6c",
       "revId": "232c8ad403ca2f795673e4a15d2cb407229154a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
