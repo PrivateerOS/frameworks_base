@@ -69,6 +69,10 @@ public final class LmkdStatsReporter {
             final int thrashing = inputData.readInt();
             final int maxThrashing = inputData.readInt();
             final String procName = inputData.readUTF();
+            ProcessRecord app = service.getProcessRecordLocked(procName, uid);
+            if (app != null) {
+                app.setKilledByLmk(true);
+            }
             FrameworkStatsLog.write(FrameworkStatsLog.LMK_KILL_OCCURRED, uid, procName, oomScore,
                     pgFault, pgMajFault, rssInBytes, cacheInBytes, swapInBytes, processStartTimeNS,
                     minOomScore, freeMemKb, freeSwapKb, mapKillReason(killReason), thrashing,
