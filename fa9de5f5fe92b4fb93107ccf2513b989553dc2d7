@@ -16,6 +16,23 @@
       "message": "https://android-review.googlesource.com/c/platform/frameworks/base/+/3556003?forceReload\u003dtrue",
       "revId": "fa9de5f5fe92b4fb93107ccf2513b989553dc2d7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad397593_6f904b8c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4337920
+      },
+      "writtenOn": "2025-09-11T00:59:38Z",
+      "side": 1,
+      "message": "https://android-review.googlesource.com/c/platform/frameworks/base/+/3556003?forceReload\u003dtrue",
+      "revId": "fa9de5f5fe92b4fb93107ccf2513b989553dc2d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
