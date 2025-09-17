@@ -16,6 +16,24 @@
       "message": "Hi, Yurii, Could you please help confirm whether this change is reasonable? thanks",
       "revId": "4a426ab5918bcc8b67da6bbd672251c6bf9a7732",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "81af2716_91bf7241",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2025-09-17T17:21:58Z",
+      "side": 1,
+      "message": "I\u0027m sorry for late update, I was out for a few weeks.\nThis is a correct fix for the issue I missed during the original implementation, thanks for debugging it and submitting the fix. I have cherry-picked it into the internal repository",
+      "parentUuid": "a1d9b02f_b9c13e37",
+      "revId": "4a426ab5918bcc8b67da6bbd672251c6bf9a7732",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
