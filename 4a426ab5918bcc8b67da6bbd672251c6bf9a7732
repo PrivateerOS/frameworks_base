@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1d9b02f_b9c13e37",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1880722
+      },
+      "writtenOn": "2025-09-17T08:14:11Z",
+      "side": 1,
+      "message": "Hi, Yurii, Could you please help confirm whether this change is reasonable? thanks",
+      "revId": "4a426ab5918bcc8b67da6bbd672251c6bf9a7732",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
