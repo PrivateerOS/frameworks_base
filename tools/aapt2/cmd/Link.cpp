@@ -901,6 +901,7 @@ class Linker {
                                             << "failed to load include path " << path);
           return false;
         }
+        collections_.push_back(std::move(zip_collection));
       }
     }
 
