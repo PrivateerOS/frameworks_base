@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c19aa17_650dd6b9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1390168
+      },
+      "writtenOn": "2025-09-29T01:42:16Z",
+      "side": 1,
+      "message": "Hello AOSP team, the code is ready for review",
+      "revId": "1fb813bb6f50378a86fbcd449b91fb70c6ceee9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
