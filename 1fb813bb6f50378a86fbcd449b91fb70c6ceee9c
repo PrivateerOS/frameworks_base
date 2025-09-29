@@ -16,6 +16,23 @@
       "message": "Hello AOSP team, the code is ready for review",
       "revId": "1fb813bb6f50378a86fbcd449b91fb70c6ceee9c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07421b5e_bdcee719",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2025-09-29T16:47:46Z",
+      "side": 1,
+      "message": "Hi Yuxin, just left a comment on the bug for a bit more clarification to understand how we are actually getting into this scenario",
+      "revId": "1fb813bb6f50378a86fbcd449b91fb70c6ceee9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
