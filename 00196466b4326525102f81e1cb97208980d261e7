@@ -33,6 +33,24 @@
       "message": "This just defers retrieving the queue that was already created when vkCreateDevice was called. On what driver does this do anything significant?",
       "revId": "00196466b4326525102f81e1cb97208980d261e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8557bb2b_c55a2633",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1945881
+      },
+      "writtenOn": "2025-10-02T01:57:48Z",
+      "side": 1,
+      "message": "Since in most cases, `contextType` will not be `ContextType::kUploadThread`, it makes no sense to obtain `mAHBUploadQueue` every time (`VulkanManager::initialize`).",
+      "parentUuid": "70eece6b_148f1108",
+      "revId": "00196466b4326525102f81e1cb97208980d261e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
