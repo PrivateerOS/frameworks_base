@@ -47,6 +47,7 @@ import static android.os.storage.StorageManager.FLAG_STORAGE_CE;
 import static android.os.storage.StorageManager.FLAG_STORAGE_DE;
 import static android.os.storage.StorageManager.FLAG_STORAGE_EXTERNAL;
 
+import static com.android.internal.os.RoSystemProperties.FACTORYMODE;
 import static com.android.server.pm.InstructionSets.getAppDexInstructionSets;
 import static com.android.server.pm.PackageManagerException.INTERNAL_ERROR_ARCHIVE_NO_INSTALLER_TITLE;
 import static com.android.server.pm.PackageManagerService.APP_METADATA_FILE_NAME;
@@ -192,8 +193,10 @@ import com.android.server.utils.WatchedLongSparseArray;
 
 import dalvik.system.VMRuntime;
 
+import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileInputStream;
+import java.io.FileReader;
 import java.io.IOException;
 import java.security.DigestException;
 import java.security.DigestInputStream;
@@ -229,6 +232,7 @@ final class InstallPackageHelper {
     private final SharedLibrariesImpl mSharedLibraries;
     private final PackageManagerServiceInjector mInjector;
     private final UpdateOwnershipHelper mUpdateOwnershipHelper;
+    private ArrayList<String> mEnableOnFactoryModePaths;
 
     private final Object mInternalLock = new Object();
     @GuardedBy("mInternalLock")
@@ -3820,12 +3824,19 @@ final class InstallPackageHelper {
 
         // Submit files for parsing in parallel
         int fileCount = 0;
+        readEnableOnFactoryModePaths(new File("/vendor/etc/enable.paths.on.factory.mode.txt"));
         for (File file : files) {
             final boolean isPackage = (isApkFile(file) || file.isDirectory())
                     && !PackageInstallerService.isStageName(file.getName());
             if (!isPackage) {
                 // Ignore entries which are not packages
                 continue;
+            }
+            if (FACTORYMODE && !mEnableOnFactoryModePaths.contains(file.getPath())) {
+                Log.d(TAG, "Skip file : " + file.getPath());
+                continue;
+            } else {
+                Log.d(TAG, "Process file : " + file.getPath());
             }
             if ((scanFlags & SCAN_DROP_CACHE) != 0) {
                 final PackageCacher cacher = new PackageCacher(mPm.getCacheDir(),
@@ -3877,6 +3888,22 @@ final class InstallPackageHelper {
                         "Deleting invalid package at " + parseResult.scanFile);
                 mRemovePackageHelper.removeCodePath(parseResult.scanFile);
             }
+        }
+    }
+
+    void readEnableOnFactoryModePaths(File listFile) {
+        mEnableOnFactoryModePaths = new ArrayList<String>();
+        try (BufferedReader br = new BufferedReader(new FileReader(listFile))) {
+            String line;
+            while ((line = br.readLine()) != null) {
+                if (line.isEmpty() || line.startsWith("#")) {
+                    continue;
+                }
+                String p = line.trim();
+                mEnableOnFactoryModePaths.add(p);
+            }
+        } catch (IOException e) {
+            Slog.w(TAG, "Failed to read enable on factory mode paths config file " + listFile, e);
         }
     }
 
