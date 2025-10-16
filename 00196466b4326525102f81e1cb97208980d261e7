@@ -51,6 +51,24 @@
       "parentUuid": "70eece6b_148f1108",
       "revId": "00196466b4326525102f81e1cb97208980d261e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a78dda3_2c21ea67",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2025-10-16T19:16:27Z",
+      "side": 1,
+      "message": "But what is the problem with obtaining it? Is there any performance gain from making this lazy, and if so from where and how much?",
+      "parentUuid": "8557bb2b_c55a2633",
+      "revId": "00196466b4326525102f81e1cb97208980d261e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
