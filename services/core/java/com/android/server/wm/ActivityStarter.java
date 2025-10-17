@@ -1227,11 +1227,21 @@ class ActivityStarter {
         }
 
         boolean abort;
+        ActivityOptions checkedOptions;
         try {
             abort = !mSupervisor.checkStartAnyActivityPermission(intent, aInfo, resultWho,
                     requestCode, callingPid, callingUid, callingPackage, callingFeatureId,
                     request.ignoreTargetSecurity, inTask != null, callerApp, resultRecord,
                     resultRootTask);
+            abort |= !mService.mIntentFirewall.checkStartActivity(intent, callingUid,
+                    callingPid, resolvedType, aInfo.applicationInfo);
+            abort |= !mService.getPermissionPolicyInternal().checkStartActivity(intent, callingUid,
+                    callingPackage);
+
+            // Merge the two options bundles, while realCallerOptions takes precedence.
+            checkedOptions = options != null
+                    ? options.getOptions(intent, aInfo, callerApp, mSupervisor)
+                    : null;
         } catch (SecurityException e) {
             // Return activity not found for the explicit intent if the caller can't see the target
             // to prevent the disclosure of package existence.
@@ -1254,10 +1264,6 @@ class ActivityStarter {
             }
             throw e;
         }
-        abort |= !mService.mIntentFirewall.checkStartActivity(intent, callingUid,
-                callingPid, resolvedType, aInfo.applicationInfo);
-        abort |= !mService.getPermissionPolicyInternal().checkStartActivity(intent, callingUid,
-                callingPackage);
 
         if (intentCreatorUid != Request.DEFAULT_INTENT_CREATOR_UID) {
             try {
@@ -1291,10 +1297,6 @@ class ActivityStarter {
             }
         }
         intent.removeCreatorToken();
-
-        // Merge the two options bundles, while realCallerOptions takes precedence.
-        ActivityOptions checkedOptions = options != null
-                ? options.getOptions(intent, aInfo, callerApp, mSupervisor) : null;
 
         final BalVerdict balVerdict;
         if (!abort) {
