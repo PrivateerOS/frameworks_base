@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6119ef3_4f229009",
+        "filename": "services/core/java/com/android/server/display/LogicalDisplayMapper.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 854,
+      "author": {
+        "id": 1936915
+      },
+      "writtenOn": "2025-10-27T13:39:42Z",
+      "side": 1,
+      "message": "I don\u0027t quite see how this bug can happen, it looks like we already initialize `logicalDisplayEventMask` to `LOGICAL_DISPLAY_EVENT_BASE`, because `mLogicalDisplaysToUpdate` is always empty at the beginning of this method. Do you have repro steps?\n\nI guess it won\u0027t hurt marking `getDisplayLocked()` with `@Nullable` and not calling `mListener.onLogicalDisplayEventLocked(display, eventsToDispatch);` if the display is null",
+      "revId": "96073f0ba6607565c13988ee9b16078ec2bd9e77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
