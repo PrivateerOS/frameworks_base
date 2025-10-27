@@ -16,7 +16,6 @@
 
 package com.android.server.biometrics.sensors;
 
-import android.util.SparseArray;
 
 import java.util.concurrent.ConcurrentHashMap;
 
@@ -49,11 +48,11 @@ public class PerformanceTracker {
     }
 
     // Keyed by UserId
-    private final SparseArray<Info> mAllUsersInfo;
+    private final ConcurrentHashMap<Integer, Info> mAllUsersInfo;
     private int mHALDeathCount;
 
     private PerformanceTracker() {
-        mAllUsersInfo = new SparseArray<>();
+        mAllUsersInfo = new ConcurrentHashMap<>();
     }
 
     private void createUserEntryIfNecessary(int userId) {
