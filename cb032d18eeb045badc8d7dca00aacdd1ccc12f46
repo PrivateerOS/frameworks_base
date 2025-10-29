@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "90f96e24_3d1d3de6",
+        "filename": "core/java/android/telephony/TelephonyCallback.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1469,
+      "author": {
+        "id": 1931377
+      },
+      "writtenOn": "2025-10-29T00:11:06Z",
+      "side": 1,
+      "message": "move to the existing CallForwardingIndicatorListener above and make this a \"default\" method on that interface.",
+      "range": {
+        "startLine": 1469,
+        "startChar": 13,
+        "endLine": 1469,
+        "endChar": 50
+      },
+      "revId": "cb032d18eeb045badc8d7dca00aacdd1ccc12f46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e08784eb_43c21d55",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1931377
+      },
+      "writtenOn": "2025-10-29T00:11:06Z",
+      "side": 1,
+      "message": "Since the public API only supports indicating video call forwarding and not forwarding per class, this key can be KEY_VIDEO_CALL_FORWARDING_INDICATOR_SUPPORTED_BOOL.",
+      "range": {
+        "startLine": 200,
+        "startChar": 31,
+        "endLine": 200,
+        "endChar": 83
+      },
+      "revId": "cb032d18eeb045badc8d7dca00aacdd1ccc12f46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf8fae02_c476ea69",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1931377
+      },
+      "writtenOn": "2025-10-29T00:11:06Z",
+      "side": 1,
+      "message": "Lets reuse the constants defined in ImsSsData instead of redefining them here.",
+      "range": {
+        "startLine": 156,
+        "startChar": 22,
+        "endLine": 156,
+        "endChar": 38
+      },
+      "revId": "cb032d18eeb045badc8d7dca00aacdd1ccc12f46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
