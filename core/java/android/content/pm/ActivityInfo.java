@@ -1839,6 +1839,8 @@ public class ActivityInfo extends ComponentInfo implements Parcelable {
         theme = orig.theme;
         launchMode = orig.launchMode;
         documentLaunchMode = orig.documentLaunchMode;
+        persistableMode = orig.persistableMode;
+        maxRecents = orig.maxRecents;
         permission = orig.permission;
         mKnownActivityEmbeddingCerts = orig.mKnownActivityEmbeddingCerts;
         taskAffinity = orig.taskAffinity;
@@ -1850,7 +1852,6 @@ public class ActivityInfo extends ComponentInfo implements Parcelable {
         softInputMode = orig.softInputMode;
         uiOptions = orig.uiOptions;
         parentActivityName = orig.parentActivityName;
-        maxRecents = orig.maxRecents;
         lockTaskLaunchMode = orig.lockTaskLaunchMode;
         windowLayout = orig.windowLayout;
         resizeMode = orig.resizeMode;
