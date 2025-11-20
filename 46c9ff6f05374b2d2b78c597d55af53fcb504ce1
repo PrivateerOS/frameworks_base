@@ -1,0 +1,186 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "da10594f_765653d2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015544
+      },
+      "writtenOn": "2025-11-20T19:33:02Z",
+      "side": 1,
+      "message": "Moving slow operations out of main thread is good. I have a small concern with adding a permanently running thread (per app) for a relatively rare event (bug report).\n\nApplications doing more expensive / blocking operations to generate the bugreport and on dumpsys is not unreasonable - usually it returns state that is in memory, but the docs don\u0027t require it.",
+      "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2142ac3_2e9790a0",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1015544
+      },
+      "writtenOn": "2025-11-20T19:33:02Z",
+      "side": 1,
+      "message": "Small suggestion: while it is the best practice to use thread pools / executors - given that regular users will never call dumpsys and developers don\u0027t call it very often either it may be better to just create a thread and let it die. The cost of a permanently running thread may not seem high, but the savings of keeping a thread running all the time just for a rare dumpsys is also low.\n\nIf we find other slow/blocking operations on the main thread - it may make sense to have a shared executor to offload, but adding one single-threaded executor for each use case would be excessive.",
+      "fixSuggestions": [
+        {
+          "fixId": "cab7c3df_b79060e0",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 291,
+                "startChar": 0,
+                "endLine": 294,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 407,
+                "startChar": 0,
+                "endLine": 419,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 1500,
+                "startChar": 0,
+                "endLine": 1502,
+                "endChar": 0
+              },
+              "replacement": "            // Handle the dump work on a new thread.\n            new Thread(() -\u003e {\n"
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 1503,
+                "startChar": 0,
+                "endLine": 1504,
+                "endChar": 0
+              },
+              "replacement": "            }, \"dump-thread\").start();\n"
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 1577,
+                "startChar": 0,
+                "endLine": 1579,
+                "endChar": 0
+              },
+              "replacement": "            // Handle the dump work on a new thread.\n            new Thread(() -\u003e {\n"
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 1580,
+                "startChar": 0,
+                "endLine": 1581,
+                "endChar": 0
+              },
+              "replacement": "            }, \"dump-thread\").start();\n"
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 1626,
+                "startChar": 0,
+                "endLine": 1628,
+                "endChar": 0
+              },
+              "replacement": "            // Handle the dump work on a new thread.\n            new Thread(() -\u003e {\n"
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 1629,
+                "startChar": 0,
+                "endLine": 1630,
+                "endChar": 0
+              },
+              "replacement": "            }, \"dump-thread\").start();\n"
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 1645,
+                "startChar": 0,
+                "endLine": 1647,
+                "endChar": 0
+              },
+              "replacement": "            // Handle the dump work on a new thread.\n            new Thread(() -\u003e {\n"
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 1648,
+                "startChar": 0,
+                "endLine": 1649,
+                "endChar": 0
+              },
+              "replacement": "            }, \"dump-thread\").start();\n"
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 1663,
+                "startChar": 0,
+                "endLine": 1665,
+                "endChar": 0
+              },
+              "replacement": "            // Handle the dump work on a new thread.\n            new Thread(() -\u003e {\n"
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 1666,
+                "startChar": 0,
+                "endLine": 1667,
+                "endChar": 0
+              },
+              "replacement": "            }, \"dump-thread\").start();\n"
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 2018,
+                "startChar": 0,
+                "endLine": 2020,
+                "endChar": 0
+              },
+              "replacement": "            // Handle the dump work on a new thread.\n            new Thread(() -\u003e {\n"
+            },
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 2021,
+                "startChar": 0,
+                "endLine": 2022,
+                "endChar": 0
+              },
+              "replacement": "            }, \"dump-thread\").start();\n"
+            }
+          ]
+        }
+      ],
+      "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
