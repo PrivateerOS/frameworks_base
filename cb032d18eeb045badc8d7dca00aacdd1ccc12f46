@@ -188,6 +188,30 @@
       },
       "revId": "cb032d18eeb045badc8d7dca00aacdd1ccc12f46",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0576933_9bf03a4b",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1605425
+      },
+      "writtenOn": "2025-11-21T09:59:48Z",
+      "side": 1,
+      "message": "We can remove ServiceClassType and we can keep CallForwardingCondition",
+      "parentUuid": "f0ae91ff_e7ae2d2a",
+      "range": {
+        "startLine": 156,
+        "startChar": 22,
+        "endLine": 156,
+        "endChar": 38
+      },
+      "revId": "cb032d18eeb045badc8d7dca00aacdd1ccc12f46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
