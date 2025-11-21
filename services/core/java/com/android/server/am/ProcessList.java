@@ -3171,15 +3171,17 @@ public final class ProcessList {
             // make sure to freeze the targeted package for all users if called with USER_ALL.
             final boolean doFreeze = killingUserApp && UserHandle.getAppId(packageUID) == appId;
 
-            if (doFreeze) freezeBinderAndPackageCgroup(uidProcs, packageUID);
+            try {
+                if (doFreeze) freezeBinderAndPackageCgroup(uidProcs, packageUID);
 
-            for (Pair<ProcessRecord, Boolean> proc : uidProcs) {
-                removeProcessLocked(proc.first, callerWillRestart, allowRestart || proc.second,
-                        reasonCode, subReason, reason, !doFreeze /* async */);
+                for (Pair<ProcessRecord, Boolean> proc : uidProcs) {
+                    removeProcessLocked(proc.first, callerWillRestart, allowRestart || proc.second,
+                            reasonCode, subReason, reason, !doFreeze /* async */);
+                }
+                killAppZygotesLocked(packageName, appId, userId, false /* force */);
+            } finally {
+                if (doFreeze) unfreezePackageCgroup(packageUID);
             }
-            killAppZygotesLocked(packageName, appId, userId, false /* force */);
-
-            if (doFreeze) unfreezePackageCgroup(packageUID);
 
             idx += uidProcs.size();
         }
