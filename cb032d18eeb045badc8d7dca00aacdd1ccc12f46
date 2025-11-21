@@ -164,6 +164,30 @@
       },
       "revId": "cb032d18eeb045badc8d7dca00aacdd1ccc12f46",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f0ae91ff_e7ae2d2a",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1605425
+      },
+      "writtenOn": "2025-11-21T09:55:41Z",
+      "side": 1,
+      "message": "ImsSsData.ServiceType will have more values, is that fine to reuse?",
+      "parentUuid": "bf8fae02_c476ea69",
+      "range": {
+        "startLine": 156,
+        "startChar": 22,
+        "endLine": 156,
+        "endChar": 38
+      },
+      "revId": "cb032d18eeb045badc8d7dca00aacdd1ccc12f46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
