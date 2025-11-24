@@ -181,6 +181,23 @@
       ],
       "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "412b7441_3961a800",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1646,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2025-11-24T02:16:39Z",
+      "side": 1,
+      "message": "Some components still need to dump on the thread where it executes.\nOtherwise it may hit synchronization problem or even crash when dumping.",
+      "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
