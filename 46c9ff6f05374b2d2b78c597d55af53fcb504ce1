@@ -198,6 +198,24 @@
       "message": "Some components still need to dump on the thread where it executes.\nOtherwise it may hit synchronization problem or even crash when dumping.",
       "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b6bc964_9019767c",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1646,
+      "author": {
+        "id": 3588953
+      },
+      "writtenOn": "2025-11-24T10:12:05Z",
+      "side": 1,
+      "message": "Hi Riddle so you are suggesting running handleDumpActivity in the same thread?",
+      "parentUuid": "412b7441_3961a800",
+      "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
