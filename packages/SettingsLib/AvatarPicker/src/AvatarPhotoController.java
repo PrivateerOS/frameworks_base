@@ -168,15 +168,14 @@ class AvatarPhotoController {
     private void copyAndCropPhoto(final Uri pictureUri, boolean delayBeforeCrop) {
         ListenableFuture<Uri> future = ThreadUtils.getBackgroundExecutor().submit(() -> {
             final ContentResolver cr = mContextInjector.getContentResolver();
-            try {
-                InputStream in = cr.openInputStream(pictureUri);
-                OutputStream out = cr.openOutputStream(mPreCropPictureUri);
-                Streams.copy(in, out);
-                return mPreCropPictureUri;
-            } catch (IOException e) {
-                Log.w(TAG, "Failed to copy photo", e);
-                return null;
-            }
+            try (InputStream in = cr.openInputStream(pictureUri);
+                 OutputStream out = cr.openOutputStream(mPreCropPictureUri)) {
+                 Streams.copy(in, out);
+                 return mPreCropPictureUri;
+            } catch (Exception e) {
+                 Log.w(TAG, "Failed to copy photo", e);
+                 return null;
+             }
         });
         Futures.addCallback(future, new FutureCallback<>() {
             @Override
@@ -290,11 +289,12 @@ class AvatarPhotoController {
      */
     private int getRotation(Uri selectedImage) {
         int rotation = -1;
-        try {
-            InputStream imageStream =
-                    mContextInjector.getContentResolver().openInputStream(selectedImage);
-            ExifInterface exif = new ExifInterface(imageStream);
-            rotation = exif.getAttributeInt(ExifInterface.TAG_ORIENTATION, -1);
+        try (InputStream imageStream = mContextInjector.getContentResolver().openInputStream(selectedImage)) {
+            ExifInterface exif = null;
+            if (imageStream != null) {
+                exif = new ExifInterface(imageStream);
+                rotation = exif.getAttributeInt(ExifInterface.TAG_ORIENTATION, -1);
+            }
         } catch (IOException exception) {
             Log.e(TAG, "Error while getting rotation", exception);
         }
