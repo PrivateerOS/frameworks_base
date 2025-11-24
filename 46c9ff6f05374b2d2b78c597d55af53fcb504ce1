@@ -251,6 +251,24 @@
       "parentUuid": "412b7441_3961a800",
       "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "698cae9d_b394cc2e",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1646,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2025-11-24T11:13:06Z",
+      "side": 1,
+      "message": "Yeah, just keep as it was in main thread.",
+      "parentUuid": "1b6bc964_9019767c",
+      "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
