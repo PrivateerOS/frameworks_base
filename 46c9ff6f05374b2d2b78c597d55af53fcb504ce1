@@ -269,6 +269,24 @@
       "parentUuid": "1b6bc964_9019767c",
       "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61eff51d_71f3a20a",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1646,
+      "author": {
+        "id": 1015544
+      },
+      "writtenOn": "2025-11-26T18:08:30Z",
+      "side": 1,
+      "message": "Very good point - there are risks of breaking code relying on running on the main thread, need to check/fix each of them, and perhaps starting with only one handler (the one where you observe problems) instead of moving all at once.\n\nThe problem (which is also visible in the system process) is that main thread is not intended for blocking or slow operations - and under memory pressure infrequently or never used code pages get reclaimed. A lot of the code associated with dump is not frequently used so it\u0027ll pagefault and result in IO and ANR. Bugreport hits a lot of apps so a lot of pagefaults and increased pressure, trashing - which may even cause system server to restart. So having the ability to move blocking/slow operations from the main thread is very useful - but can\u0027t break existing code.",
+      "parentUuid": "698cae9d_b394cc2e",
+      "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
