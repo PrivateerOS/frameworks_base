@@ -323,6 +323,24 @@
       "parentUuid": "3e77d23c_d6711e3b",
       "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47644cf6_3ddac63d",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1646,
+      "author": {
+        "id": 1045544
+      },
+      "writtenOn": "2025-12-01T12:02:31Z",
+      "side": 1,
+      "message": "+1 if the aim is to reduce ANRs during bugreports, and not to actually make the apps more responsive during the bugreports, then just directly avoiding ANRs seems like it\u0027s going to work better.\n\nAs it is, we probably have to leave dumping on the main thread for current apps because so far there\u0027s been no reason for them to not assume they\u0027re on the main thread.",
+      "parentUuid": "1b962845_908e5f9c",
+      "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
