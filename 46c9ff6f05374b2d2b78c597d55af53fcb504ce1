@@ -305,6 +305,24 @@
       "parentUuid": "61eff51d_71f3a20a",
       "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b962845_908e5f9c",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1646,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2025-12-01T09:55:09Z",
+      "side": 1,
+      "message": "Another idea could be marking the process as dumping during thread.dumpService (e.g. from am.ActiveServices). Then skip reporting ANR if it is dumping.",
+      "parentUuid": "3e77d23c_d6711e3b",
+      "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
