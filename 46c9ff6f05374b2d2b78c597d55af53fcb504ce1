@@ -287,6 +287,24 @@
       "parentUuid": "698cae9d_b394cc2e",
       "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e77d23c_d6711e3b",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1646,
+      "author": {
+        "id": 3588953
+      },
+      "writtenOn": "2025-12-01T09:42:11Z",
+      "side": 1,
+      "message": "Hi @costin@google.com and @riddlehsu@google.com\n\nI have updated the patch based on your suggestion. Please check and provide feedback on the same.\n\nRegards,\nPariat",
+      "parentUuid": "61eff51d_71f3a20a",
+      "revId": "46c9ff6f05374b2d2b78c597d55af53fcb504ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
