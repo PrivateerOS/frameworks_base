@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "77a968f2_986b7af9",
+        "filename": "core/java/android/telephony/TelephonyCallback.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1469,
+      "author": {
+        "id": 1605425
+      },
+      "writtenOn": "2025-12-10T10:59:56Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "7977a1c9_f2f98b1b",
+      "range": {
+        "startLine": 1469,
+        "startChar": 13,
+        "endLine": 1469,
+        "endChar": 50
+      },
+      "revId": "cb032d18eeb045badc8d7dca00aacdd1ccc12f46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e08784eb_43c21d55",
@@ -143,6 +167,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9cf1a7f_89c07aa2",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1605425
+      },
+      "writtenOn": "2025-12-10T10:59:56Z",
+      "side": 1,
+      "message": "ya make sense to change as KEY_VIDEO_CALL_FORWARDING_INDICATOR_SUPPORTED_BOOL, will update.",
+      "parentUuid": "6c393203_fa67acea",
+      "range": {
+        "startLine": 200,
+        "startChar": 31,
+        "endLine": 200,
+        "endChar": 83
+      },
+      "revId": "cb032d18eeb045badc8d7dca00aacdd1ccc12f46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bf8fae02_c476ea69",
@@ -204,6 +252,30 @@
       "side": 1,
       "message": "We can remove ServiceClassType and we can keep CallForwardingCondition",
       "parentUuid": "f0ae91ff_e7ae2d2a",
+      "range": {
+        "startLine": 156,
+        "startChar": 22,
+        "endLine": 156,
+        "endChar": 38
+      },
+      "revId": "cb032d18eeb045badc8d7dca00aacdd1ccc12f46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fca1389e_1c573500",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsUtImplBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1605425
+      },
+      "writtenOn": "2025-12-10T10:59:56Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "e0576933_9bf03a4b",
       "range": {
         "startLine": 156,
         "startChar": 22,
