@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44d79e29_77b0051f",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1487,
+      "author": {
+        "id": 1248808
+      },
+      "writtenOn": "2025-12-11T02:23:17Z",
+      "side": 1,
+      "message": "Creating unmanaged threads with new Thread() is generally discouraged in the Android framework, as it can lead to resource exhaustion if the operation is triggered many times in quick succession (which is common during a dumpsys).\n\nRecommendation: Please use a shared Executor instead. ActivityThread already has examples of this, such as AsyncTask.THREAD_POOL_EXECUTOR used in dumpDbInfo. This would be a more robust and efficient approach.",
+      "range": {
+        "startLine": 1484,
+        "startChar": 0,
+        "endLine": 1487,
+        "endChar": 38
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "83a7c68e_012bb879",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/app/ActivityThread.java",
+              "range": {
+                "startLine": 1484,
+                "startChar": 0,
+                "endLine": 1488,
+                "endChar": 0
+              },
+              "replacement": "            // Handle the dump work on a thread pool.\n            AsyncTask.THREAD_POOL_EXECUTOR.execute(() -\u003e handleDumpService(data));\n"
+            }
+          ]
+        }
+      ],
+      "revId": "67d91c6eecdee8fd408d4d8d1ef60dd7d6635091",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
