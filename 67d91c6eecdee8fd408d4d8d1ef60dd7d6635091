@@ -40,6 +40,29 @@
       ],
       "revId": "67d91c6eecdee8fd408d4d8d1ef60dd7d6635091",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d755719e_a003eafe",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1487,
+      "author": {
+        "id": 1248808
+      },
+      "writtenOn": "2025-12-11T02:29:31Z",
+      "side": 1,
+      "message": "The main issue with this patch is that it introduces a race condition. The mServices field is an ArrayMap, which is not thread-safe. This field is consistently read from and written to on the application\u0027s main thread without synchronization.\nYour change introduces a new thread (\"dump-thread\") that calls handleDumpService, which then reads from mServices via mServices.get(info.token). This read can happen concurrently with a write operation on the main thread (e.g., in handleCreateService or handleStopService), leading to unpredictable behavior or crashes.\n\nRecommendation: To fix this, you should retrieve the Service object on the Binder thread (inside the dumpService method) before spawning the new thread. Then, pass the Service object to the worker thread.",
+      "range": {
+        "startLine": 1485,
+        "startChar": 0,
+        "endLine": 1487,
+        "endChar": 14
+      },
+      "revId": "67d91c6eecdee8fd408d4d8d1ef60dd7d6635091",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
