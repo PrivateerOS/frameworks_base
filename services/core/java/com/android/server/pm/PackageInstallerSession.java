@@ -4553,8 +4553,10 @@ public class PackageInstallerSession extends IPackageInstallerSession.Stub {
                         "Invalid filename: " + targetName);
             }
 
-            // Yell loudly if installers drop attribute installLocation when apps explicitly set.
-            if (apk.getInstallLocation() != PackageInfo.INSTALL_LOCATION_UNSPECIFIED) {
+            // Yell loudly if installers drop attribute installLocation when apps explicitly set
+            // an explicit location.
+            if (apk.getInstallLocation() != PackageInfo.INSTALL_LOCATION_UNSPECIFIED
+                && apk.getInstallLocation() != PackageInfo.INSTALL_LOCATION_AUTO) {
                 final String installerPackageName = getInstallerPackageName();
                 if (installerPackageName != null
                         && (params.installLocation != apk.getInstallLocation())) {
