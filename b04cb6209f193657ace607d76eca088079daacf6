@@ -39,6 +39,30 @@
       },
       "revId": "b04cb6209f193657ace607d76eca088079daacf6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2d3ef4c_bc8eb779",
+        "filename": "core/java/com/android/internal/inputmethod/CompletableFutureUtil.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 3776256
+      },
+      "writtenOn": "2025-12-29T07:28:30Z",
+      "side": 1,
+      "message": "OK, got it, thank you very much!",
+      "parentUuid": "fe4e2924_99a7fa18",
+      "range": {
+        "startLine": 94,
+        "startChar": 0,
+        "endLine": 94,
+        "endChar": 41
+      },
+      "revId": "b04cb6209f193657ace607d76eca088079daacf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
