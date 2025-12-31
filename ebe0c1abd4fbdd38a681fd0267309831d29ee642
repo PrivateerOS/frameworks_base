@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7ea72ff_3ffe5e7b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1969763
+      },
+      "writtenOn": "2025-12-31T00:51:11Z",
+      "side": 1,
+      "message": "Jorge feedback: This fix only works for RuntimeXfermode and will break other RuntimeEffects. he is working on another fix",
+      "revId": "ebe0c1abd4fbdd38a681fd0267309831d29ee642",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
