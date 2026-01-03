@@ -247,7 +247,7 @@ public class HdmiCecMessage {
             case Constants.MESSAGE_USER_CONTROL_PRESSED:
                 return "User Control Pressed";
             case Constants.MESSAGE_USER_CONTROL_RELEASED:
-                return "User Control Release";
+                return "User Control Released";
             case Constants.MESSAGE_GIVE_OSD_NAME:
                 return "Give Osd Name";
             case Constants.MESSAGE_SET_OSD_NAME:
