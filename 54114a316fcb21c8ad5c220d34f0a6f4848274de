@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed8e6217_667ae440",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1870696
+      },
+      "writtenOn": "2026-01-08T18:47:58Z",
+      "side": 1,
+      "message": "This is a CP of ag/29448518, which we need in andrdoid15-tests-dev for CTS on GSI.",
+      "revId": "54114a316fcb21c8ad5c220d34f0a6f4848274de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
