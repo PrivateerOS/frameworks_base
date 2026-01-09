@@ -1660,9 +1660,10 @@ public final class CameraManager {
     public static CameraCompatibilityInfo getRotationOverride(@Nullable Context context,
             @Nullable PackageManager packageManager, @Nullable String packageName) {
         if (com.android.window.flags.Flags
-                .enableCameraCompatCompatibilityInfoRotateAndCropBugfix()
-                && isCameraCompatibilityInfoRequested()) {
-            return CompatibilityInfo.getCameraCompatibilityInfo();
+                .enableCameraCompatCompatibilityInfoRotateAndCropBugfix()) {
+            if (isCameraCompatibilityInfoRequested()) {
+                return CompatibilityInfo.getCameraCompatibilityInfo();
+            }
         } else {
             // Isolated process does not have access to ActivityTaskManager service, which is used
             // indirectly in `ActivityManager.getAppTasks()`.
@@ -1672,6 +1673,9 @@ public final class CameraManager {
                 if (activityManager != null) {
                     for (ActivityManager.AppTask appTask : activityManager.getAppTasks()) {
                         final TaskInfo taskInfo = appTask.getTaskInfo();
+                        if (taskInfo == null) {
+                            continue;
+                        }
                         final int cameraCompatMode = taskInfo.appCompatTaskInfo
                                 .cameraCompatTaskInfo.cameraCompatMode;
                         if (isInCameraCompatibilityInfo(cameraCompatMode)
