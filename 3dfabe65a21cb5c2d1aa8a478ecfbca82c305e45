@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5737ddbe_2991ab9f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1391574
+      },
+      "writtenOn": "2026-01-14T22:49:23Z",
+      "side": 1,
+      "message": "Please add Test: \u003cHow you verified this change\u003e",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 17
+      },
+      "revId": "3dfabe65a21cb5c2d1aa8a478ecfbca82c305e45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ee4aab7_0163d8dd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1391574
+      },
+      "writtenOn": "2026-01-14T22:49:23Z",
+      "side": 1,
+      "message": "Please fix WARN for Lines longer than 100 characters and Please open a CL on partner branch for review and upstreaming.",
+      "revId": "3dfabe65a21cb5c2d1aa8a478ecfbca82c305e45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
