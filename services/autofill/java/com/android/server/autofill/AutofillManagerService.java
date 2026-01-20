@@ -456,6 +456,28 @@ public final class AutofillManagerService
         mAutofillCompatState.removeCompatibilityModeRequests(userId);
     }
 
+    @GuardedBy("mLock")
+    @Override
+    protected void onDeviceProvisionedLocked() {
+        final List<UserInfo> users = getSupportedUsers();
+        final String defaultService = getContext().getString(
+                        com.android.internal.R.string.config_defaultAutofillService);
+        for (int i = 0; i < users.size(); i++) {
+            final int userId = users.get(i).id;
+            final String componentName = mServiceNameResolver.getServiceName(userId);
+            if (TextUtils.isEmpty(componentName)) {
+                continue;
+            }
+            final AutofillManagerServiceImpl service = getServiceForUserLocked(userId);
+            if (service.getServiceInfo() == null) {
+                Slog.i(TAG, "Invalid autofill service setting " + componentName + " for user "
+                        + userId + "; resetting to default");
+                Settings.Secure.putStringForUser(getContext().getContentResolver(),
+                        getServiceSettingsProperty(), defaultService, userId);
+            }
+        }
+    }
+
     @Override // from AbstractMasterSystemService
     protected void onServiceEnabledLocked(@NonNull AutofillManagerServiceImpl service,
             @UserIdInt int userId) {
