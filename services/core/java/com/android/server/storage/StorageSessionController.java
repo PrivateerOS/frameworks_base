@@ -256,9 +256,12 @@ public final class StorageSessionController {
         final long token = Binder.clearCallingIdentity();
         try {
             StorageUserConnection connection = onVolumeRemove(vol);
+            int userId = getConnectionUserIdForVolume(vol);
             Slog.i(TAG, "On volume unmount " + vol);
             if (connection != null) {
               connection.removeSessionAndWait(sessionId);
+              connection.close();
+              mConnections.delete(userId);
             }
         } catch (ExternalStorageServiceException e) {
             Slog.e(TAG, "Failed to end session for vol with id: " + sessionId, e);

@@ -1576,7 +1576,7 @@ class StorageManagerService extends IStorageManager.Stub
             }
 
             if (vol != null) {
-                mStorageSessionController.onVolumeRemove(vol.getImmutableVolumeInfo());
+                mStorageSessionController.onVolumeUnmount(vol.getImmutableVolumeInfo());
                 try {
                     if (vol.getType() == VolumeInfo.TYPE_PRIVATE) {
                         mInstaller.onPrivateVolumeRemoved(vol.getFsUuid());
