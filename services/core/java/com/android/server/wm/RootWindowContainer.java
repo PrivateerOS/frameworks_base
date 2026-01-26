@@ -444,10 +444,22 @@ class RootWindowContainer extends WindowContainer<DisplayContent>
 
     private final Consumer<WindowState> mCloseSystemDialogsConsumer = w -> {
         if (w.mHasSurface) {
-            try {
-                w.mClient.closeSystemDialogs(mCloseSystemDialogsReason);
-            } catch (RemoteException e) {
-            }
+            final android.view.IWindow client = w.mClient;
+            final String reason = mCloseSystemDialogsReason;
+            final String targetWindowName = w.getName();
+
+            if (client == null) return;
+
+            // Offload the binder call to the handler thread to avoid locking mGlobalLock
+            // while waiting for the client process.
+            mService.mH.post(() -> {
+                try {
+                    client.closeSystemDialogs(reason);
+                } catch (android.os.RemoteException e) {
+                    Slog.w(TAG, "Failed to deliver closeSystemDialogs to dead window: "
+                           + targetWindowName + ". Reason: " + reason);
+                }
+            });
         }
     };
 
