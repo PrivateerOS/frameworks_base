@@ -285,6 +285,7 @@ public final class DisplayManagerService extends SystemService {
     private static final int[] EMPTY_ARRAY = new int[0];
     private static final HdrConversionMode HDR_CONVERSION_MODE_UNSUPPORTED = new HdrConversionMode(
             HDR_CONVERSION_UNSUPPORTED);
+    private static final int[] ARRAY_DEFAULT_DISPLAY_ONLY = new int[] { Display.DEFAULT_DISPLAY };
 
     private final Context mContext;
     private final DisplayManagerHandler mHandler;
@@ -1539,12 +1540,35 @@ public final class DisplayManagerService extends SystemService {
                 if (mWifiDisplayAdapter != null) {
                     mWifiDisplayAdapter.requestStartScanLocked();
                 }
+<<<<<<< HEAD
             }
         }
     }
 
     private void stopWifiDisplayScanInternal(int callingPid) {
         synchronized (mSyncRoot) {
+=======
+        return overriddenInfo;
+    }
+
+    private int[] getDisplayIdsInternal(int callingUid, boolean includeDisabled) {
+        if (!Flags.displayInfoCopyOnWriteCacheEnabled()) {
+            synchronized (mSyncRoot) {
+                return mLogicalDisplayMapper.getDisplayIdsLocked(callingUid, includeDisabled);
+            }
+        }
+        if (mDisplayInfoCache.size() <= 1) {
+            return ARRAY_DEFAULT_DISPLAY_ONLY;
+        }
+        return mDisplayInfoCache.filteredKeys((Integer key, CachedDisplayInfo value) ->
+                (includeDisabled || value.isEnabled())
+                        && doesCallingUidHaveAccessToDisplay(callingUid, value.info()));
+    }
+
+    private DisplayInfo getDisplayInfoInternal(int displayId, int callingUid) {
+        if (Flags.displayInfoCopyOnWriteCacheEnabled()) {
+            CachedDisplayInfo info = mDisplayInfoCache.get(displayId);
+>>>>>>> PATCH
             CallbackRecord record = mCallbacks.get(callingPid);
             if (record == null) {
                 throw new IllegalStateException("The calling process has not "
@@ -4681,6 +4705,7 @@ public final class DisplayManagerService extends SystemService {
                 Binder.restoreCallingIdentity(token);
             }
         }
+<<<<<<< HEAD
 
         /**
          * Returns the list of all display ids.
@@ -4690,6 +4715,17 @@ public final class DisplayManagerService extends SystemService {
             final int callingUid = Binder.getCallingUid();
             final long token = Binder.clearCallingIdentity();
             try {
+=======
+                return;
+            }
+            Message msg = mHandler.obtainMessage(MSG_DELIVER_DISPLAY_SNAPSHOT, mUid, 0);
+            int[] connected = (isConnectedRequested) ? getDisplayIdsInternal(
+                    mUid, /* includeDisabled= */ true) : new int[0];
+            int[] added = (isAddedRequested) ?  getDisplayIdsInternal(
+                    mUid, /* includeDisabled= */ false) : new int[0];
+            msg.obj = new PendingSnapshotEvent(connected, added);
+            if (mExtraDisplayEventLogging) {
+>>>>>>> PATCH
                 synchronized (mSyncRoot) {
                     return mLogicalDisplayMapper.getDisplayIdsLocked(callingUid, includeDisabled);
                 }
@@ -5224,6 +5260,7 @@ public final class DisplayManagerService extends SystemService {
                 }
             } finally {
                 Binder.restoreCallingIdentity(token);
+<<<<<<< HEAD
             }
         }
 
@@ -5233,6 +5270,15 @@ public final class DisplayManagerService extends SystemService {
             setBrightness_enforcePermission();
             if (Float.isNaN(brightness)) {
                 Slog.w(TAG, "Attempted to set invalid brightness: " + brightness);
+=======
+            final int callingUid = Binder.getCallingUid();
+            final long token = Binder.clearCallingIdentity();
+            try {
+                return getDisplayIdsInternal(callingUid, includeDisabled);
+            } finally {
+                Binder.restoreCallingIdentity(token);
+            }
+>>>>>>> PATCH
                 return;
             }
             MathUtils.constrain(brightness, PowerManager.BRIGHTNESS_MIN,
@@ -6008,14 +6054,8 @@ public final class DisplayManagerService extends SystemService {
         }
 
         @Override
-        public IntArray getDisplayIds() {
-            IntArray displayIds = new IntArray();
-            synchronized (mSyncRoot) {
-                mLogicalDisplayMapper.forEachLocked((logicalDisplay -> {
-                    displayIds.add(logicalDisplay.getDisplayIdLocked());
-                }), /* includeDisabled= */ false);
-            }
-            return displayIds;
+        public int[] getDisplayIds(boolean includeDisabled) {
+            return getDisplayIdsInternal(Process.myUid(), includeDisabled);
         }
 
         @Override

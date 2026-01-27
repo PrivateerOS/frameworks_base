@@ -333,12 +333,28 @@ public final class DisplayManagerGlobal {
         try {
             return mDm.isUidPresentOnDisplay(uid, displayId);
         } catch (RemoteException ex) {
+<<<<<<< HEAD
             throw ex.rethrowFromSystemServer();
         }
     }
 
     /**
      * Gets information about a logical display.
+=======
+     * @return An array containing all display ids.
+     */
+    public int[] getDisplayIds(boolean includeDisabled) {
+        if (mDmInternal != null) {
+            if (DEBUG) {
+                Log.d(TAG, "getDisplayIds: includeDisabled=" + includeDisabled
+                        + ", using internal service");
+            }
+            return mDmInternal.getDisplayIds(includeDisabled);
+        }
+        try {
+            synchronized (mLock) {
+                if (mDisplayIdsCache != null) {
+>>>>>>> PATCH
      *
      * The display metrics may be adjusted to provide compatibility
      * for legacy applications or limited screen areas.

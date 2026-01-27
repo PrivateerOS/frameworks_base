@@ -316,6 +316,7 @@ final class LogicalDisplay {
 
     /**
      * Clears the list of uids that needs to be updated about their frame rate override
+<<<<<<< HEAD
      */
     public void clearPendingFrameRateOverrideUids() {
         mPendingFrameRateOverrideUids = new ArraySet<>();
@@ -323,6 +324,16 @@ final class LogicalDisplay {
 
     /**
      * @see DisplayManagerInternal#getNonOverrideDisplayInfo(int, DisplayInfo)
+=======
+        copyDisplayInfoFields(info, mBaseDisplayInfo, mOverrideDisplayInfo,
+                WM_OVERRIDE_FIELDS);
+        if (Flags.displayInfoCopyOnWriteCacheEnabled() && info.supportedModes.length > 0) {
+            mDisplayInfoCache.put(info.displayId,
+                    new CachedDisplayInfo(mIsEnabled, info, mFrameRateOverrides));
+        }
+        return info;
+    }
+>>>>>>> PATCH
      */
     void getNonOverrideDisplayInfoLocked(DisplayInfo outInfo) {
         outInfo.copyFrom(mBaseDisplayInfo);
@@ -1176,3 +1187,13 @@ final class LogicalDisplay {
         return sw.toString();
     }
 }
+<<<<<<< HEAD
+=======
+     */
+    @SuppressWarnings("ArrayRecordComponent")
+    public record CachedDisplayInfo(
+            boolean isEnabled,
+            DisplayInfo info,
+            DisplayEventReceiver.FrameRateOverride[] frameRateOverrides) { }
+}
+>>>>>>> PATCH
