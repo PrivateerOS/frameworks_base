@@ -37,6 +37,7 @@ import android.os.SystemClock;
 import android.os.SystemProperties;
 import android.text.TextUtils;
 import android.util.ArrayMap;
+import android.util.CopyOnWriteSparseArray;
 import android.util.IndentingPrintWriter;
 import android.util.Slog;
 import android.util.SparseArray;
@@ -216,6 +217,7 @@ class LogicalDisplayMapper implements DisplayDeviceRepository.Listener {
     private final DisplayManagerFlags mFlags;
     private final SyntheticModeManager mSyntheticModeManager;
     private final FeatureFlags mDeviceStateManagerFlags;
+<<<<<<< HEAD
 
     LogicalDisplayMapper(@NonNull Context context, FoldSettingProvider foldSettingProvider,
             FoldGracePeriodProvider foldGracePeriodProvider,
@@ -234,7 +236,50 @@ class LogicalDisplayMapper implements DisplayDeviceRepository.Listener {
             @NonNull DisplayDeviceRepository repo,
             @NonNull Listener listener, @NonNull DisplayManagerService.SyncRoot syncRoot,
             @NonNull Handler handler, @NonNull DeviceStateToLayoutMap deviceStateToLayoutMap,
+=======
+    private final Context mContext;
+    private final DisplayGroupAllocator mDisplayGroupAllocator;
+<<<<<<< HEAD
+    private final Predicate<DisplayInfo> mIsDisplayAllowedInTopology;
+    private final CopyOnWriteSparseArray<LogicalDisplay.CachedDisplayInfo> mDisplayInfoCache;
+
+    LogicalDisplayMapper(@NonNull Context context, FoldSettingProvider foldSettingProvider,
+            @NonNull DisplayDeviceRepository repo,
+            @NonNull Listener listener, @NonNull DisplayManagerService.SyncRoot syncRoot,
+            @NonNull Handler handler, DisplayManagerFlags flags,
+=======
+            @NonNull Handler handler, @NonNull DeviceStateToLayoutMap deviceStateToLayoutMap,
+            DisplayManagerFlags flags, SyntheticModeManager syntheticModeManager,
+            DisplayGroupAllocator displayGroupAllocator,
+            Predicate<DisplayInfo> isDisplayAllowedInTopology,
+            CopyOnWriteSparseArray<LogicalDisplay.CachedDisplayInfo> displayInfoCache) {
+        mSyncRoot = syncRoot;
+        mContext = context;
+        mPowerManager = context.getSystemService(PowerManager.class);
+>>>>>>> PATCH
+            Predicate<DisplayInfo> isDisplayAllowedInTopology, boolean stableEdidsFlag,
+            CopyOnWriteSparseArray<LogicalDisplay.CachedDisplayInfo> displayInfoCache) {
+        this(context, foldSettingProvider, repo, listener, syncRoot, handler,
+                new DeviceStateToLayoutMap(
+                        (isDefault) -> isDefault ? DEFAULT_DISPLAY
+                                : sNextNonDefaultDisplayId++, stableEdidsFlag),
+                flags, new SyntheticModeManager(flags), new DisplayGroupAllocator(context),
+<<<<<<< HEAD
+                isDisplayAllowedInTopology, displayInfoCache);
+    }
+
+    LogicalDisplayMapper(@NonNull Context context, FoldSettingProvider foldSettingProvider,
+>>>>>>> PATCH
             DisplayManagerFlags flags, SyntheticModeManager syntheticModeManager) {
+=======
+        mDeviceStateManagerFlags = new FeatureFlagsImpl();
+        mDisplayGroupAllocator = displayGroupAllocator;
+        mIsDisplayAllowedInTopology = isDisplayAllowedInTopology;
+        mDisplayInfoCache = displayInfoCache;
+    }
+
+    @Override
+>>>>>>> PATCH
         mSyncRoot = syncRoot;
         mPowerManager = context.getSystemService(PowerManager.class);
         mInteractive = mPowerManager.isInteractive();
@@ -838,6 +883,10 @@ class LogicalDisplayMapper implements DisplayDeviceRepository.Listener {
                 } else {
                     // This display never left this class, safe to remove without notification
                     mLogicalDisplays.removeAt(i);
+                    if (Flags.displayInfoCopyOnWriteCacheEnabled()
+                            && displayId != Display.DEFAULT_DISPLAY) {
+                        mDisplayInfoCache.remove(displayId);
+                    }
                 }
                 mLogicalDisplaysToUpdate.put(displayId, logicalDisplayEventMask);
                 continue;
@@ -1026,12 +1075,25 @@ class LogicalDisplayMapper implements DisplayDeviceRepository.Listener {
                 int deviceIndex = mDeviceDisplayGroupIds.indexOfValue(id);
                 if (deviceIndex >= 0) {
                     mDeviceDisplayGroupIds.removeAt(deviceIndex);
+<<<<<<< HEAD
                 }
             }
         }
     }
 
     /** This method should be called before LogicalDisplay.updateLocked,
+=======
+
+            if ((eventsToDispatch & LOGICAL_DISPLAY_EVENT_DISCONNECTED) != 0) {
+                mLogicalDisplays.delete(id);
+                if (Flags.displayInfoCopyOnWriteCacheEnabled()
+                        && id != Display.DEFAULT_DISPLAY) {
+                    mDisplayInfoCache.remove(id);
+                }
+            }
+        }
+    }
+>>>>>>> PATCH
      * DisplayInfo in LogicalDisplay (display.getDisplayInfoLocked()) is not updated yet,
      * and should not be used directly or indirectly in this method */
     private void assignDisplayGroupLocked(LogicalDisplay display) {
@@ -1301,6 +1363,7 @@ class LogicalDisplayMapper implements DisplayDeviceRepository.Listener {
                 mDeviceDisplayGroupIds.put(linkedDeviceUniqueId, deviceDisplayGroupId);
             }
             return deviceDisplayGroupId;
+<<<<<<< HEAD
         }
         if (!isOwnDisplayGroup) return Display.DEFAULT_DISPLAY_GROUP;
         Integer displayGroupId = mDisplayGroupIdsByName.get(displayGroupName);
@@ -1308,6 +1371,15 @@ class LogicalDisplayMapper implements DisplayDeviceRepository.Listener {
             displayGroupId = Integer.valueOf(mNextNonDefaultGroupId++);
             mDisplayGroupIdsByName.put(displayGroupName, displayGroupId);
         }
+=======
+        final int layerStack = assignLayerStackLocked(displayId);
+        final LogicalDisplay display = new LogicalDisplay(displayId, layerStack, device,
+                mFlags.isSyncedResolutionSwitchEnabled(), mFlags.isSyntheticModesV2Enabled(),
+                mFlags.isSizeOverrideForExternalDisplaysEnabled(), mDisplayInfoCache);
+        display.updateLocked(mDisplayDeviceRepo, mSyntheticModeManager);
+
+        final DisplayInfo info = display.getDisplayInfoLocked();
+>>>>>>> PATCH
         return displayGroupId;
     }
 

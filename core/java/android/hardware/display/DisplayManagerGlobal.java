@@ -49,6 +49,7 @@ import android.os.Handler;
 import android.os.HandlerExecutor;
 import android.os.IBinder;
 import android.os.Looper;
+import android.os.Process;
 import android.os.RemoteException;
 import android.os.ServiceManager;
 import android.os.Trace;
@@ -62,12 +63,22 @@ import android.view.Display;
 import android.view.DisplayAdjustments;
 import android.view.DisplayInfo;
 import android.view.Surface;
+<<<<<<< HEAD
 
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.server.display.feature.flags.Flags;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
+=======
+import android.window.DesktopExperienceFlags;
+
+import com.android.internal.annotations.VisibleForTesting;
+import com.android.server.LocalServices;
+import com.android.server.display.feature.flags.Flags;
+
+import java.lang.annotation.Retention;
+>>>>>>> PATCH
 import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
@@ -162,6 +173,7 @@ public final class DisplayManagerGlobal {
 
     @UnsupportedAppUsage
     private final IDisplayManager mDm;
+    private final @Nullable DisplayManagerInternal mDmInternal;
 
     private DisplayManagerCallback mCallback;
     private @InternalEventFlag long mRegisteredInternalEventFlag = 0;
@@ -183,6 +195,11 @@ public final class DisplayManagerGlobal {
     @VisibleForTesting
     public DisplayManagerGlobal(IDisplayManager dm) {
         mDm = dm;
+        if (Flags.displayInfoCopyOnWriteCacheEnabled() && Process.myUid() == Process.SYSTEM_UID) {
+            mDmInternal = LocalServices.getService(DisplayManagerInternal.class);
+        } else {
+            mDmInternal = null;
+        }
         initExtraLogging();
 
         try {
@@ -243,6 +260,12 @@ public final class DisplayManagerGlobal {
      */
     @UnsupportedAppUsage
     public DisplayInfo getDisplayInfo(int displayId) {
+        if (mDmInternal != null) {
+            if (DEBUG) {
+                Log.d(TAG, "getDisplayInfo: displayId=" + displayId + ", using internal service");
+            }
+            return mDmInternal.getDisplayInfo(displayId);
+        }
         synchronized (mLock) {
             return getDisplayInfoLocked(displayId);
         }
@@ -258,6 +281,10 @@ public final class DisplayManagerGlobal {
             info = mDisplayCache.query(displayId);
         } else {
             try {
+                if (DEBUG) {
+                    Log.d(TAG, "getDisplayInfo: displayId=" + displayId
+                            + ", package=" + ActivityThread.currentPackageName());
+                }
                 info = mDm.getDisplayInfo(displayId);
             } catch (RemoteException ex) {
                 ex.rethrowFromSystemServer();
