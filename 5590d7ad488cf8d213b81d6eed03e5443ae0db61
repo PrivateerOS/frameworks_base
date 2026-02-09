@@ -16,6 +16,47 @@
       "message": "Hi Eric Laurent, can you help me to review? thank you!",
       "revId": "5590d7ad488cf8d213b81d6eed03e5443ae0db61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d6201ba_0ec60a90",
+        "filename": "services/core/java/com/android/server/audio/AudioDeviceBroker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2508,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2026-02-09T18:14:50Z",
+      "side": 1,
+      "message": "I think this condition can be removed anyway given messageMutesMusic is only called by checkMessagesMuteMusic() which is only relevant for messages in MESSAGES_MUTE_MUSIC which includes all messages we are interested in here (MSG_L_SET_FORCE_BT_A2DP_USE is deprecated)",
+      "range": {
+        "startLine": 2506,
+        "startChar": 13,
+        "endLine": 2508,
+        "endChar": 66
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "fe5e84d0_6f417ccb",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/audio/AudioDeviceBroker.java",
+              "range": {
+                "startLine": 2506,
+                "startChar": 0,
+                "endLine": 2510,
+                "endChar": 0
+              },
+              "replacement": "        if (AudioSystem.isStreamActive(AudioSystem.STREAM_MUSIC, 0)\n"
+            }
+          ]
+        }
+      ],
+      "revId": "5590d7ad488cf8d213b81d6eed03e5443ae0db61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
