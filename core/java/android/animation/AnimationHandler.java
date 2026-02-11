@@ -67,7 +67,7 @@ public class AnimationHandler {
      * These animators should be resume()'d when the activity returns to the foreground.
      */
     private final ArrayList<Animator> mPausedAnimators = new ArrayList<>();
-
+    private final static int mHHH;
     /**
      * This structure is used to store the currently active objects (ViewRootImpls or
      * WallpaperService.Engines) in the process. Each of these objects sends a request to
