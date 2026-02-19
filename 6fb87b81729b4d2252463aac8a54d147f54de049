@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9fcac197_478fb5ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2016083
+      },
+      "writtenOn": "2026-02-19T15:43:19Z",
+      "side": 1,
+      "message": "Could you please review the fix which would avoid deadlock between AMS and AlarmManagerService",
+      "revId": "6fb87b81729b4d2252463aac8a54d147f54de049",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
